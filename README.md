@@ -42,3 +42,7 @@ BABEL Language learing app
 英/日/西语沿用原有词典和复习系统。法/葡/中文仅原文阅读，暂无本地词典/复习；可用已配置的巴别塔AI主动查词。存档仍保存在原有IndexedDB/可选云端，导出存档包含导入文章。
 
 跨项目接口与开发约定见[联动协议](docs/INTERMISSION_IMPORT.md)。验证：`node --test tests/intermission.test.js`，改脚本后继续运行`python tools/update_manifest.py`更新PWA缓存。
+
+## 西语查词词典
+
+`es/dict/` 是西语查词词典（3 万词目标，中文释义），说明见 [docs/DICTIONARY.md](docs/DICTIONARY.md)。词表和英文参考释义来自 [Wiktionary](https://en.wiktionary.org/)（经 [kaikki.org](https://kaikki.org/) 抽取），词频来自 [wordfreq](https://github.com/rspeer/wordfreq)，两者许可证都是 **CC BY-SA 4.0**；中文释义由 AI 起草、人工抽查。本目录按 CC BY-SA 4.0 提供。
