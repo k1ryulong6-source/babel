@@ -4,7 +4,8 @@
   python3 tools/dict_merge.py dict_drafts/es/out/001.json ...           只校验
   python3 tools/dict_merge.py --apply dict_drafts/es/out/*.json         校验通过的条目合并进 es/dict/
 
-批次文件格式：{"lang": "es", "dict": {"词": ["性别", [["词性", "中文释义"], ...]]}}
+批次文件格式：{"lang": "es", "dict": {"词": ["性别", [["词性", "中文释义"], ...]]}, "skip": ["不收的词", ...]}
+  skip：输入里极罕用、只是变位形或拼写变体、或根本不是常用西语的词，列在这里不收
   性别：名词 m / f / mf（两性同形）/ pl（只用复数）；其他词性写空字符串
   词性：名 动 形 副 代 数 介 连 冠 叹 限定 短语 缩合
   每词 1–4 个义项；每个义项的中文释义不超过 40 字，多个近义用"；"隔开
@@ -67,11 +68,12 @@ def main():
             print(f"✗ {f}: lang 应为 {' / '.join(OUT)}")
             continue
         d = p.get("dict") or {}
-        print(f"— {f}：{len(d)} 条")
+        print(f"— {f}：{len(d)} 条，跳过 {len(p.get('skip') or [])} 个")
         src = f.replace("/out/", "/in/")
         if src != f and os.path.exists(src):
             want = [x["w"] for x in json.load(open(src, encoding="utf-8"))]
-            miss = [w for w in want if w not in d]
+            skip = set(p.get("skip") or [])
+            miss = [w for w in want if w not in d and w not in skip]
             extra = [w for w in d if w not in set(want)]
             if miss:
                 print(f"  ! 漏了 {len(miss)} 个：{'、'.join(miss[:20])}{' …' if len(miss) > 20 else ''}")
