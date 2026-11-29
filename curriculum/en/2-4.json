@@ -1900,5 +1900,652 @@
     ]
    }
   ]
- }
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The report on the ___ of the new software is on your desk.",
+   "o": [
+    "rely",
+    "reliability",
+    "reliable",
+    "reliably"
+   ],
+   "e": "the 后缺名词，-ity 表性质。-able 是形容词，-ly 是副词。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "I called the help desk for ___ with my password.",
+   "o": [
+    "assistance",
+    "assisted",
+    "assistant",
+    "assist"
+   ],
+   "e": "for 后用名词，-ance 表帮助。assistant 前缺冠词。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The technician showed us how to ___ the cost of each order.",
+   "o": [
+    "calculated",
+    "calculates",
+    "calculate",
+    "calculation"
+   ],
+   "e": "how to 后接动词原形。-ation 结尾的词是名词。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "These replacement parts remain ___ even after the price change.",
+   "o": [
+    "affordably",
+    "affordable",
+    "afford",
+    "affordability"
+   ],
+   "e": "remain 后用形容词说明零件仍实惠。-ably 结尾的是副词。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The supplier made a very ___ offer, so we decided to buy in bulk.",
+   "o": [
+    "favorably",
+    "favor",
+    "favorable",
+    "favors"
+   ],
+   "e": "offer 前用形容词说明条件有利。favorably 是副词。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Can the new system ___ send an update to every supplier?",
+   "o": [
+    "reliable",
+    "reliably",
+    "reliance",
+    "reliability"
+   ],
+   "e": "-ly 形式修饰 send，说明发送是否可靠。reliable 是形容词。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "We decided to ___ the aisle so the forklift could pass. (wide)",
+   "a": [
+    "widen"
+   ],
+   "e": "decided to 后接动词原形。wide 加 -en 变成 widen，表示把通道加宽，wide 本身是形容词。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Each ___ must be made by the end of the month. (pay)",
+   "a": [
+    "payment"
+   ],
+   "e": "Each 后接单数名词。pay 加 -ment 变成 payment，make a payment 表示付款。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "这个工具既耐用又多用途。",
+   "a": [
+    "This tool is both durable and versatile.",
+    "This tool is durable and versatile."
+   ],
+   "e": "用 durable 和 versatile 两个形容词说明工具的特点。durability 是名词，不能和 versatile 并列作表语。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "这项服务仍然可行。",
+   "a": [
+    "This service remains feasible.",
+    "This service is still feasible."
+   ],
+   "e": "remain 自带「仍然」的意思，用 is 时可加 still。两种写法都用形容词 feasible 作表语，feasibility 是名词。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "The supplier gave us an exclusive discount.",
+   "zh": "供应商给了我们一项专属折扣。",
+   "e": "gave 后先接表示收受方的 us，再接给出的折扣。exclusive 修饰 discount，放在 an 和 discount 之间。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "We have ample time to review the contract.",
+   "e": "ample 是形容词，修饰 time。听写时留意 review 前弱读的 to。to review the contract 说明有充足时间做什么。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The supplier has ___ agreed to a lower price, but nothing is final yet.",
+   "o": [
+    "tentatively",
+    "tent",
+    "tentative",
+    "tentativeness"
+   ],
+   "e": "副词修饰 agreed，表示暂时同意。tentative 是形容词。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The courier carried the fragile parcel ___.",
+   "o": [
+    "carefully",
+    "careful",
+    "care",
+    "caring"
+   ],
+   "e": "宾语已完整，句尾用副词说明怎么搬运。careful 修饰名词。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The new shelves are ___ easy to install, even without a user manual.",
+   "o": [
+    "extremes",
+    "extremely",
+    "extremity",
+    "extreme"
+   ],
+   "e": "副词 extremely 修饰 easy，表示程度。extreme 是形容词。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The repairs were too ___ for our small business.",
+   "o": [
+    "cost",
+    "costing",
+    "costly",
+    "costs"
+   ],
+   "e": "too 后用形容词说明维修太贵。costly 以 -ly 结尾但不是副词。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The technician tried very ___ to save the old data before the server was shut down.",
+   "o": [
+    "hardest",
+    "hardly",
+    "harder",
+    "hard"
+   ],
+   "e": "hard 作副词表示努力。hardly 表示几乎不，very 后用原级。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The director gave the plan only ___ approval, so we cannot place an order yet.",
+   "o": [
+    "provision",
+    "provisionally",
+    "provisional",
+    "provisions"
+   ],
+   "e": "approval 前用形容词，表示暂时批准。-ly 形式是副词。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "We have used this supplier ___ since our first order. (exclusive)",
+   "a": [
+    "exclusively"
+   ],
+   "e": "宾语 this supplier 后用副词说明我们只用这家供应商。exclusive 是形容词，放在这里不能修饰 used。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "The intern was so ___ that she found a mistake in the sales report. (diligence)",
+   "a": [
+    "diligent"
+   ],
+   "e": "was so 后用形容词 diligent 说明实习生做事勤勉。diligence 是名词，diligently 是副词。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我们定期更新用户手册。",
+   "a": [
+    "We update the user manual periodically.",
+    "We periodically update the user manual."
+   ],
+   "e": "periodically 表示「定期」，可以放在宾语后或 update 前。periodic 是形容词，不能直接修饰动作。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "客服人员对新顾客很友好。",
+   "a": [
+    "The customer service staff are very friendly to new customers.",
+    "The customer service team is very friendly to new customers."
+   ],
+   "e": "friendly 虽然以 -ly 结尾，仍是形容词，放在 be 后描述客服人员。对某人友好用 friendly to。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "A meticulous review takes time.",
+   "zh": "细致的审查需要时间。",
+   "e": "meticulous 修饰 review，放在冠词和名词之间。主语 A meticulous review 为单数，所以用 takes。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "Orders are consistently delivered on time.",
+   "e": "consistently 放在 are 和过去分词 delivered 之间，说明订单始终按时送达。听写时别漏掉被动结构里的 are。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "So far this month, our team ___ two training sessions for new employees.",
+   "o": [
+    "is organized",
+    "has organized",
+    "had organized",
+    "will organize"
+   ],
+   "e": "so far 表示截至现在，用现在完成时。had 指向过去时点。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The warehouse will open next Monday. By then, the technicians ___ all the new equipment.",
+   "o": [
+    "will have installed",
+    "have installed",
+    "had installed",
+    "installed"
+   ],
+   "e": "by then 指下周一前已完成，用将来完成时。have 指截至现在。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "If the supplier's new price ___ our budget, we will cut the order in half.",
+   "o": [
+    "exceeding",
+    "will exceed",
+    "exceeds",
+    "exceed"
+   ],
+   "e": "if 从句用现在时表将来，price 单数加 -s。will 放在主句。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Yesterday, service to the airport ___ by the shuttle company.",
+   "o": [
+    "discontinued",
+    "was discontinued",
+    "was discontinuing",
+    "has been discontinued"
+   ],
+   "e": "昨天停运，用过去时。服务被取消，用被动。has been 时态不合。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The new software ___ the payroll process when we installed it last year.",
+   "o": [
+    "streamlined",
+    "streamlines",
+    "has streamlined",
+    "was streamlined"
+   ],
+   "e": "软件简化流程，用主动。last year 用过去时，不能用现在完成时。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "To avoid a delay, this shipment must ___ before noon.",
+   "o": [
+    "be expediting",
+    "expedited",
+    "expedite",
+    "be expedited"
+   ],
+   "e": "货物是被加急处理的，must 后接 be 加过去分词。不能漏掉 be。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "The training session ___ at nine yesterday and ended before noon. (commence)",
+   "a": [
+    "commenced"
+   ],
+   "e": "yesterday 指已经过去的时间，而且后面并列的 ended 也是过去式，因此用 commenced。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Customers cannot log in until their email addresses have been ___. (verify)",
+   "a": [
+    "verified"
+   ],
+   "e": "邮箱地址是被核实的。have been 后接过去分词 verified 构成完成时的被动，不能填原形 verify。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "这项决定得到了两位经理的支持。",
+   "a": [
+    "The decision was endorsed by two managers.",
+    "Two managers endorsed the decision."
+   ],
+   "e": "以决定为主语时用 was endorsed 表示受到支持。若让经理作主语，就用主动过去式 endorsed，the decision 作宾语。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "从三月份起，这个团队就一直负责这个项目。",
+   "a": [
+    "This team has overseen this project since March.",
+    "This team has been in charge of this project since March."
+   ],
+   "e": "since March 表示从三月持续到现在，用现在完成时。oversee 的过去分词是 overseen，不能用过去式 oversaw。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "We will begin after the technician checks the server.",
+   "zh": "技术员检查完服务器后，我们就开始。",
+   "e": "will begin 放在主句。after 引出的时间从句用现在时表示将来，主语 the technician 是单数，所以用 checks。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "The old order forms were replaced two weeks ago.",
+   "e": "two weeks ago 指过去，表格是被替换的，所以用过去时的被动。主语 forms 为复数，听写时别把 were 写成 was。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The steps for using the copier ___ printed on the first page of the manual.",
+   "o": [
+    "has",
+    "was",
+    "are",
+    "is"
+   ],
+   "e": "steps 是复数，用 are。copier 在介词短语里。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The number of prospective clients ___ each week as people call to ask about our products.",
+   "o": [
+    "have changed",
+    "changes",
+    "change",
+    "are changing"
+   ],
+   "e": "主语是单数 number，each week 表规律。change 未加 -s。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "A number of patrons ___ already paid for their tickets, so we can open the doors now.",
+   "o": [
+    "has",
+    "was",
+    "is",
+    "have"
+   ],
+   "e": "a number of 表许多，主语按复数处理。has 配单数。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Every recipient ___ a copy of the report by email as part of our usual process.",
+   "o": [
+    "receive",
+    "receives",
+    "is received",
+    "receiving"
+   ],
+   "e": "every 后主语按单数处理。收件人主动接收，用 receives。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "One of the notices ___ the wrong date, so we need to take it off the bulletin board.",
+   "o": [
+    "showing",
+    "show",
+    "are showing",
+    "shows"
+   ],
+   "e": "主语核心是 one，谓语用 shows。复数 notices 在 of 后。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Either the director or the supervisors ___ each orientation session.",
+   "o": [
+    "lead",
+    "leads",
+    "is led",
+    "leading"
+   ],
+   "e": "or 后的 supervisors 最靠近谓语，是复数。leads 配单数。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Under the current policy, each of the trainees ___ expected to submit a timesheet every Friday. (be)",
+   "a": [
+    "is"
+   ],
+   "e": "each 指每一名受训者，按单数处理。现行政策用 is expected，不能因 trainees 是复数就填 are。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Right now, the lights in the adjacent offices ___ off. (be)",
+   "a": [
+    "are"
+   ],
+   "e": "in the adjacent offices 说明地点，主语核心是复数 lights。描述当前状态用 are off，were 会把时间改为过去。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "这家供应商的订货单都在同一个活页夹里。",
+   "a": [
+    "The order forms from this supplier are all in the same binder.",
+    "All the order forms from this supplier are in the same binder."
+   ],
+   "e": "from this supplier 说明订货单的来源。主语核心是复数 order forms，用 are，不能跟着单数 supplier 用 is。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "经理和接待员都知道新的截止日期。",
+   "a": [
+    "Both the manager and the receptionist know the new deadline.",
+    "The manager and the receptionist both know the new deadline."
+   ],
+   "e": "经理和接待员构成复数主语，谓语用 know。即使紧挨动词的 receptionist 是单数，也不能写 knows。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Every purchase order shows the price in dollars.",
+   "zh": "每份采购订单都以美元标价。",
+   "e": "Every 修饰单数 purchase order，谓语相应用 shows。宾语 the price 放在谓语后，in dollars 说明币种。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "The door to the offices is still locked.",
+   "e": "听写时保留 to the offices，它说明门通向哪里。主语核心是单数 door，后面应写 is，别被 offices 的复数带偏。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The first shipment arrived on time, but all ___ shipments were late.",
+   "o": [
+    "subsequence",
+    "subsequently",
+    "subsequences",
+    "subsequent"
+   ],
+   "e": "空后是 shipments，用形容词表示后续。subsequently 是副词。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The warehouse manager ___ feedback from the couriers at the end of every month.",
+   "o": [
+    "solicits",
+    "is solicited",
+    "solicit",
+    "soliciting"
+   ],
+   "e": "每月例行征求意见，manager 是单数，用主动 solicits。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Please ___ the payment directly to the supplier after you receive the order.",
+   "o": [
+    "solicit",
+    "waive",
+    "remit",
+    "yield"
+   ],
+   "e": "remit 指汇付。waive 是免除，solicit 是索取。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "___ the copier was still under warranty, we had to pay for the repair.",
+   "o": [
+    "Despite",
+    "Although",
+    "Due to",
+    "During"
+   ],
+   "e": "后面是完整从句，表让步用 Although。Despite 后接名词。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The courier could not leave the parcel at the front desk ___ the new company policy.",
+   "o": [
+    "while",
+    "although",
+    "because",
+    "because of"
+   ],
+   "e": "政策是名词短语，表原因用 because of。because 后接从句。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "You can look through the catalog ___ I check the price of the replacement part.",
+   "o": [
+    "due to",
+    "during",
+    "despite",
+    "while"
+   ],
+   "e": "I check 是主谓结构，两件事同时发生用 while。during 接名词。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "The technician finished the repair on time ___ having to wait for a replacement part. (Use one word meaning 'in spite of'.)",
+   "a": [
+    "despite"
+   ],
+   "e": "等零件本可能拖延维修，这里表示「尽管」。despite 可直接接 having to wait，不能写 despite of。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "We have ___ a whole week for staff training. (allocate)",
+   "a": [
+    "allocated"
+   ],
+   "e": "先看 have，完成时需要过去分词 allocated。allocate a week for training 表示为培训安排一周。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "虽然仓库关着，司机还是把货送到了办公室。",
+   "a": [
+    "Although the warehouse was closed, the driver delivered the shipment to the office.",
+    "Even though the warehouse was closed, the driver delivered the shipment to the office."
+   ],
+   "e": "the warehouse was closed 是完整从句，可用 although 或 even though 引出。若用 despite，就要改成名词短语或接 the fact that。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "由于需求增加，我们需要使用旁边的办公室。",
+   "a": [
+    "Because of the increase in demand, we need to use the adjacent office.",
+    "Due to the increase in demand, we need to use the adjacent office."
+   ],
+   "e": "the increase in demand 是名词短语，可以接在 because of 或 due to 后。若用 because，要补出主语和谓语。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "The supplier must show compliance before we place an order.",
+   "zh": "我们下单前，供应商必须证明自己符合规定。",
+   "e": "must 后用动词原形 show，名词 compliance 作宾语。before 引出时间从句，place an order 表示下单。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "The team will discuss the results at a subsequent meeting.",
+   "e": "subsequent 修饰 meeting，指之后的一场会议。听写时别加副词词尾 -ly，will 后的 discuss 也要保留原形。"
+  }
+ ]
 }
