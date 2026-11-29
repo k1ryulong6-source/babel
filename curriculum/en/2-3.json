@@ -1860,5 +1860,668 @@
     ]
    }
   ]
- }
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "How long will it take to unload the shipment?",
+   "o": [
+    "Yes, the courier is here.",
+    "About half an hour.",
+    "At the warehouse.",
+    "About thirty boxes."
+   ],
+   "e": "How long 问耗时，应答半小时。地点和箱数都答非所问。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Why did you move the fragile boxes?",
+   "o": [
+    "To make room for the new shipment.",
+    "Just before lunch.",
+    "Over by the door.",
+    "There are six boxes."
+   ],
+   "e": "Why 问原因，腾地方说明搬箱子的目的。门边只说明地点。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "How much did we pay for the lamps?",
+   "o": [
+    "We paid on Friday.",
+    "They were on the shelf.",
+    "I'll ask the supervisor.",
+    "There were six lamps."
+   ],
+   "e": "问花了多少钱，可以去问主管。六盏是数量，周五是时间。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "___ do you send inventory updates to your manager? — Every Friday.",
+   "o": [
+    "Why",
+    "How often",
+    "Where",
+    "How long"
+   ],
+   "e": "每周五是频率，用 How often。How long 问时长。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The supplier hasn't chosen a courier yet, so who will pick up the shipment ___.",
+   "o": [
+    "was decided yesterday",
+    "has already been confirmed",
+    "is still not clear",
+    "is already clear"
+   ],
+   "e": "供应商还没选快递，取货人还不确定。昨天已定与前文矛盾。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "We have no lamps left to sell, but we still have three desks. Only the lamps are ___ at the moment.",
+   "o": [
+    "in stock",
+    "ready to ship",
+    "available now",
+    "out of stock"
+   ],
+   "e": "台灯卖光了，用 out of stock。其他选项都表示还有货。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "___ crates are on that pallet? — Six.",
+   "a": [
+    "How many"
+   ],
+   "e": "六个是箱子的数量，而且 crates 是可数名词复数，用 How many。How much 可问价格或不可数事物的量。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Who will sign for the shipment? — That hasn't been ___ (decide) yet.",
+   "a": [
+    "decided"
+   ],
+   "e": "签收人还没定，可以用这句话间接回应。hasn't been 后用过去分词 decided，不能填原形 decide。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "你是怎么得知这家新供货商的？",
+   "a": [
+    "How did you hear about the new vendor?",
+    "How did you find out about the new vendor?"
+   ],
+   "e": "问消息是通过什么方式得知的，用 How。did 已标明过去，后面用 hear 或 find 的原形。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我不确定库存还有多少。我查一下。",
+   "a": [
+    "I'm not sure how much inventory we have left. I'll check.",
+    "I'm not sure how much inventory is left. Let me check."
+   ],
+   "e": "库存总量用 how much inventory。疑问内容接在 I'm not sure 后，用 we have left 的陈述语序。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "You'd better ask the vendor about that price.",
+   "zh": "那个价格你最好问问供货商。",
+   "e": "这句可以间接回应询价。You'd better 后接原形 ask，about that price 放在询问对象 the vendor 后。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "Where do we keep the inventory records?",
+   "e": "Where 问存放地点。do 放在主语 we 前，keep 用原形，句尾的 records 要听出复数。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Can I get a copy of the purchase order?",
+   "o": [
+    "I'll send it to you by e-mail.",
+    "Your parcel arrived yesterday.",
+    "Yes, the copier is in the hall.",
+    "The order is for ten chairs."
+   ],
+   "e": "答应发邮件就是同意给副本。订了多少椅子和复印机在哪都不切题。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Has the store restocked these lamps?",
+   "o": [
+    "We sell desks, too.",
+    "They put six more on the shelf this morning.",
+    "Yes, I turned off the lights.",
+    "The store closes at six."
+   ],
+   "e": "上午又上架六盏，说明补了货。六点关门和关灯都不能说明库存。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Isn't the catalog free?",
+   "o": [
+    "No, it's two dollars.",
+    "Yes, it costs two dollars.",
+    "I ordered a lamp.",
+    "There are two pages."
+   ],
+   "e": "目录收费，所以答 No。答 Yes 却说要付两美元，前后矛盾。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We haven't sent the catalog to any customers yet, ___?",
+   "o": [
+    "did we",
+    "have they",
+    "have we",
+    "haven't we"
+   ],
+   "e": "否定句用肯定附加问句，助动词沿用 have，did 是过去时。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "You don't need to buy more postage, do you? — ___ The postage is already paid in full.",
+   "o": [
+    "No, the postage still hasn't been paid.",
+    "Yes, I still need to pay for it.",
+    "Yes, I do.",
+    "No, I don't."
+   ],
+   "e": "邮费已付清，无需再买，所以答 No。说仍欠邮费也与后句矛盾。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The ten lamps on this order are all ___. None of them turns on.",
+   "o": [
+    "working well",
+    "defective",
+    "ready for use",
+    "in working order"
+   ],
+   "e": "十盏灯都打不开，是 defective。其余选项都表示灯能正常使用。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "You can dispatch the parcel today, ___? (can)",
+   "a": [
+    "can't you"
+   ],
+   "e": "陈述部分用肯定的 can，附加问句用否定的 can't you。主语仍是 you，不能改成 it。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Can you check the order form for me? — I'll finish ___ (check) it before lunch.",
+   "a": [
+    "checking"
+   ],
+   "e": "给出核对完成的时间，就是答应帮忙。finish 后接 checking，不能接 to check。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "你的订单里有替换零件吗？我只订了台灯。",
+   "a": [
+    "Does your order include any replacement parts? I only ordered desk lamps.",
+    "Are there any replacement parts in your order? I only ordered desk lamps."
+   ],
+   "e": "只订了台灯已经回答了是否订了替换零件。用 Does 提问时，include 保持原形。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "你们昨天没补货吗？补了，不过今天又卖完了。",
+   "a": [
+    "Didn't you restock yesterday? Yes, we did, but we're out of stock again today.",
+    "Didn't you restock yesterday? We did, but we sold out again today."
+   ],
+   "e": "事实是昨天补了货，所以答 Yes, we did，或直接说 We did。问题里的 didn't 不决定答 Yes 还是 No。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "The supplier takes bulk orders, doesn't it?",
+   "zh": "这家供应商接大宗订单，对吧？",
+   "e": "前半句是一般现在时的肯定句，附加问句用 doesn't。it 指这家供应公司，不能用助动词 don't。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "I can send the catalog with your next shipment.",
+   "e": "这句可以回应索要目录的请求。can 后听原形 send，with 表示目录会随下一批货一起寄。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Would you like to use the voucher now or save it for your next order?",
+   "o": [
+    "I'll use it on this order.",
+    "The last order arrived on Monday.",
+    "The hotline opens at nine.",
+    "Yes, I'd like to."
+   ],
+   "e": "这单就用，选的是现在。Yes 没选一项，上次订单何时到也无关。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Should the technician come this morning or this afternoon?",
+   "o": [
+    "The office is on the second floor.",
+    "Yes, she should.",
+    "The technician fixed the copier last week.",
+    "Neither. We'll be here this evening."
+   ],
+   "e": "Neither 排除上午和下午，并给出晚上。Yes 没有选时间。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Do I have to pay for the repair?",
+   "o": [
+    "The catalog has ten pages.",
+    "Your subscription ends in May.",
+    "It's free under the warranty.",
+    "The technician called at nine."
+   ],
+   "e": "保修内免费，直接回答了费用问题。订阅结束时间与维修费无关。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Would you like the technician to call you at work or at home? — ___ I can take the call in both places.",
+   "o": [
+    "Neither will work.",
+    "I can't take calls at work.",
+    "I can't take calls at home.",
+    "Either is fine."
+   ],
+   "e": "两处都能接电话，用 Either。Neither 表示两处都不行。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "All guests can park here without paying anything. Parking is ___.",
+   "o": [
+    "only for staff",
+    "available at a cost",
+    "complimentary",
+    "charged by the hour"
+   ],
+   "e": "客人停车不用付钱，用 complimentary。按小时收费显然不符。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "You paid for the lamp and for postage, but we can only refund the price of the lamp. The postage is ___.",
+   "o": [
+    "refundable",
+    "included in the refund",
+    "free",
+    "nonrefundable"
+   ],
+   "e": "付过邮费却不能退，用 nonrefundable。free 指起初就没收费。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Should we put the new copier in the corridor or in the lounge? — ___ of those two places will work. There's no room for it in either place.",
+   "a": [
+    "Neither"
+   ],
+   "e": "走廊和休息室都放不下，两者都不行用 Neither。None 用于三个及以上，Either 则表示两处任选。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "We ___ (apologize) for the long wait when we called back yesterday.",
+   "a": [
+    "apologized",
+    "apologised"
+   ],
+   "e": "道歉发生在昨天回电话时，原形要改成过去式 apologized 或英式拼法 apologised。for 引出道歉的原因。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "您的反馈是关于这个产品，还是关于我们的服务？",
+   "a": [
+    "Is your feedback about this product or about our service?",
+    "Is your feedback about this product or our service?"
+   ],
+   "e": "用 or 并列两个反馈主题，about 可重复也可共用。若用 and，就不再是在两项间作选择。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "如果您取消订阅，我们会退还这笔费用。",
+   "a": [
+    "If you cancel your subscription, we'll refund this charge.",
+    "We'll refund this charge if you cancel your subscription."
+   ],
+   "e": "refund this charge 指退还这笔费用。主句用 will 表示处理结果，if 从句用现在时 cancel。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "The warranty doesn't cover this repair.",
+   "zh": "这次维修不在保修范围内。",
+   "e": "warranty 是单数主语，否定用 doesn't，后面接原形 cover。this repair 是未纳入保修的项目。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "Should we repair the lamp or send it back to the vendor?",
+   "e": "or 并列 repair 和 send 两个处理办法，同用句首的 Should，两处动词都用原形。send it back 是把它退回去。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "The projector won't turn on, and the meeting starts in five minutes.",
+   "o": [
+    "Let's use the one in the next room.",
+    "The last meeting was on Monday.",
+    "The projector is black.",
+    "I put the agenda on your desk."
+   ],
+   "e": "投影仪坏了，换用隔壁那台能解急。议程和机器颜色都解决不了。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Tech support fixed the glitch in the order form.",
+   "o": [
+    "The form is two pages long.",
+    "Great. I'll try to place the order again.",
+    "No, I didn't call the courier.",
+    "The meeting starts at nine."
+   ],
+   "e": "故障修好了，正好重试下单。提到表格页数只是重复话题。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Why don't we show the trainees how to log in before the meeting?",
+   "o": [
+    "The password has eight letters.",
+    "Good idea. I'll ask them to come early.",
+    "The copier is next to the door.",
+    "Because they went home early yesterday."
+   ],
+   "e": "这是会前培训的建议。让学员早到能配合安排，昨天早退不切题。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "I made a backup of the report before the outage. — ___",
+   "o": [
+    "The report was ready on Monday.",
+    "The user manual is in the filing cabinet.",
+    "Great, then we still have a copy.",
+    "The meeting room is on the left."
+   ],
+   "e": "做了备份就还有副本。报告何时写好虽相关，却没回应备份的消息。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Shall I take the computer to the help desk for you? — ___ I need someone to take it there now.",
+   "o": [
+    "Thanks, but it can wait until tomorrow.",
+    "No, it doesn't need to go to the help desk.",
+    "No, I want to keep it here.",
+    "That would be great."
+   ],
+   "e": "对方主动帮忙，正好可以接受。说能等到明天与现在就需要矛盾。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The system was down for two hours. The help desk reported the loss of service as ___.",
+   "o": [
+    "an update",
+    "an outage",
+    "a backup",
+    "a password change"
+   ],
+   "e": "系统中断两小时叫 outage。update 是更新，backup 是备份。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Would you mind ___ (bring) the user manual to my desk? — Not at all.",
+   "a": [
+    "bringing"
+   ],
+   "e": "Would you mind 是客气的请求，mind 后接 bringing。Not at all 表示不介意帮忙。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "The technician is ___ (troubleshoot) the server now, so we'll use the backup for today's work.",
+   "a": [
+    "troubleshooting"
+   ],
+   "e": "正在排查服务器故障，所以先用备份继续工作。is 后用 troubleshooting，不能填动词原形。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我下午要重启服务器。请在两点前保存你的工作。",
+   "a": [
+    "I'm going to reboot the server this afternoon. Please save your work before two.",
+    "I'll restart the server this afternoon. Please save your work before two o'clock."
+   ],
+   "e": "reboot 或 restart 都可表示重启。before two 指两点之前，at two 会变成两点整再保存。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "麻烦您在离开前给技术支持打个电话，好吗？",
+   "a": [
+    "Could you call tech support before you leave?",
+    "Would you mind calling tech support before you leave?"
+   ],
+   "e": "这句在请求对方帮忙。Could you 后用原形 call，Would you mind 后用 calling。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Would you like me to show you how to make a backup?",
+   "zh": "要我给您演示一下怎么做备份吗？",
+   "e": "Would you like me to 表示说话人主动帮忙。me 发出演示动作，you 是接受演示的人，不能把两者对调。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "The new technician starts work on Monday.",
+   "e": "这是通知新技术员的上班时间。technician 是单数，starts 要听出词尾的 s。星期几前用 on。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Can I take two carry-on bags on this flight?",
+   "o": [
+    "I took two bags on a different airline last week.",
+    "Your flight leaves at ten.",
+    "Those bags are new.",
+    "Let me check the airline's policy."
+   ],
+   "e": "得查本航司的随身行李规定。上周搭别家航班的经历不能作准。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Will we stay at the airport during the layover?",
+   "o": [
+    "I booked a round-trip ticket.",
+    "I work at the airport.",
+    "We stayed at the airport last time.",
+    "That depends on how much time we have."
+   ],
+   "e": "是否留在机场要看转机时间。上次留在机场不能说明这次的计划。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "🎧 Listen and choose the best response.",
+   "say": "Who will meet us at baggage claim?",
+   "o": [
+    "It takes an hour to get to the hotel.",
+    "A colleague from the local office.",
+    "The round-trip fare was $200.",
+    "I had meat for lunch."
+   ],
+   "e": "Who 问来接机的人。meat 与 meet 同音，却说的是午饭。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Do we know what time the travel agency will call? — ___ They haven't given us a time.",
+   "o": [
+    "They said they'd call at noon.",
+    "They called at nine yesterday.",
+    "I'm not sure when they'll call.",
+    "They gave us a time this morning."
+   ],
+   "e": "对方没给时间，只能说还不确定。昨天九点打过不能回答这次几点打。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "What time will the airport shuttle leave tomorrow? — ___",
+   "o": [
+    "It left at seven this morning.",
+    "The airport is an hour away.",
+    "The shuttle has ten seats.",
+    "At seven in the morning."
+   ],
+   "e": "问明天几点发车，答早上七点。今天七点出发虽有时间却答错日期。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "We land in one city to change planes. The city where our trip ends is our ___.",
+   "o": [
+    "baggage claim",
+    "layover",
+    "itinerary",
+    "destination"
+   ],
+   "e": "旅程终点叫 destination。layover 指中途转机停留。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Is the hotel shuttle running tonight? — It ___ (depend) on the weather.",
+   "a": [
+    "depends"
+   ],
+   "e": "要看天气，车今晚开不开还不能确定。主语是 it，用第三人称单数 depends。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "When ___ you give us the itinerary? — Tomorrow morning. (Use the future tense.)",
+   "a": [
+    "will"
+   ],
+   "e": "回答说明天上午，问的是将来的安排，用 will。若听到昨天之类的时间，不能拿来回答这句。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我还不知道酒店几点让我们办理入住。我去问问旅行社。",
+   "a": [
+    "I'm not sure what time we can check in at the hotel. I'll ask the travel agency.",
+    "I don't know yet when we can check in at the hotel. I'll check with the travel agency."
+   ],
+   "e": "不确定时可以说明要向谁核实。what time 后用陈述语序 we can check in，不能倒装成 can we。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我们在哪儿取租来的车？就在机场外面。",
+   "a": [
+    "Where do we pick up the rental car? Just outside the airport.",
+    "Where can we pick up our rental car? Right outside the airport."
+   ],
+   "e": "Where 要的是取车地点。just outside 表示就在外面，回答车的颜色或租金都没有给出地点。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "I'll find out if the fare includes a carry-on.",
+   "zh": "我去查一下这个票价是否包含一件随身行李。",
+   "e": "暂时不清楚时可以答应查询。find out 后用 if 表示是否，后面按 the fare includes 的陈述语序排列。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "Do we have to show our boarding passes again after the layover?",
+   "e": "boarding passes 是登机牌的复数，passes 词尾多一个音节。after the layover 说明问的是转机停留之后。"
+  }
+ ]
 }

@@ -1912,5 +1912,656 @@
     ]
    }
   ]
- }
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "There ___ a bulletin board at the end of the hall. Staff can read the office news there.",
+   "o": [
+    "have",
+    "has",
+    "is",
+    "are"
+   ],
+   "e": "公告栏是单数，用 there is。are 配复数，不能用 has。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "There ___ three workstations by the door, but only one has a computer.",
+   "o": [
+    "has",
+    "are",
+    "is",
+    "be"
+   ],
+   "e": "三个工位是复数，用 are。is 配单数，be 是原形。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The supply closet is on one side of the hall, and the meeting room is on the other. The closet is ___ the meeting room.",
+   "o": [
+    "across from",
+    "inside",
+    "in the corner of",
+    "next to"
+   ],
+   "e": "在走廊两侧，用 across from。next to 表示相邻。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "We can't open the new office yet. We still don't have ___ furniture.",
+   "o": [
+    "many",
+    "a few",
+    "enough",
+    "several"
+   ],
+   "e": "enough 可修饰不可数的 furniture。many 只跟可数复数。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "A projector is a piece of ___ that we use at meetings.",
+   "o": [
+    "stationery",
+    "equipment",
+    "furniture",
+    "information"
+   ],
+   "e": "投影仪是设备，用 a piece of 计数。家具和文具是别的类别。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "To make copies of the agenda, use the ___ by the door.",
+   "o": [
+    "stapler",
+    "whiteboard",
+    "copier",
+    "projector"
+   ],
+   "e": "复印用复印机。投影仪显示画面，订书机装订，白板用来写字。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "There ___ any chairs in the corner now. We moved them to the meeting room. (use be and not)",
+   "a": [
+    "aren't",
+    "are not"
+   ],
+   "e": "椅子都移走了，这里用否定式。chairs 是复数，要用 aren't 或 are not，不能用 isn't。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "We need one ___ of furniture for the corner: a small table. (starts with p)",
+   "a": [
+    "piece"
+   ],
+   "e": "furniture 不可数，要数一件就说 one piece of furniture。one 后面用单数 piece。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "电梯旁有两个空隔间。",
+   "a": [
+    "There are two empty cubicles next to the elevator.",
+    "There are two empty cubicles by the elevator."
+   ],
+   "e": "用 There are 引出两个空隔间，地点放后面。next to 要带 to，by 可直接接地点。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我们的文具不多，但纸够用。",
+   "a": [
+    "We don't have much stationery, but we have enough paper.",
+    "We don't have a lot of stationery, but we have enough paper."
+   ],
+   "e": "stationery 不可数，用 much 或 a lot of，不能用 many。纸够用说 enough paper。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "There is a filing cabinet next to each workstation.",
+   "zh": "每个工位旁边都有一个文件柜。",
+   "e": "There is 引出一个文件柜。next to each workstation 说明它在每个工位旁边，each 后用单数 workstation。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "We keep the old binders in a filing cabinet.",
+   "e": "binder 是活页夹，听到词尾音时要写复数 binders。filing cabinet 是文件柜，单数前有 a。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The client doesn't need to visit, so the visit won't take place at all. We have decided to ___ it.",
+   "o": [
+    "reschedule",
+    "postpone",
+    "move up",
+    "cancel"
+   ],
+   "e": "来访完全取消用 cancel。其余三个动词都只是改时间。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The client can come only in the morning, so we had to ___ from 3 p.m. to 10 a.m. on the same day.",
+   "o": [
+    "adjourn the meeting",
+    "move the meeting up",
+    "cancel the meeting",
+    "put the meeting off"
+   ],
+   "e": "同一天从下午改到上午是提前。put off 是推迟。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I promise I ___ the minutes as soon as the meeting ends.",
+   "o": [
+    "have sent",
+    "will send",
+    "will sent",
+    "sends"
+   ],
+   "e": "承诺会后再发，用 will send。have sent 表示已发。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The schedule shows that both workshops ___ at noon every Friday.",
+   "o": [
+    "ending",
+    "ends",
+    "has ended",
+    "end"
+   ],
+   "e": "固定日程用一般现在时。主语是复数，end 不加 s。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We've already agreed on the time. We ___ in the meeting room at nine tomorrow to brainstorm ideas for the new project.",
+   "o": [
+    "are meeting",
+    "is meeting",
+    "have met",
+    "will meeting"
+   ],
+   "e": "已约好用进行时，we 配 are。have met 表示见过。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The meeting is over. The attendees want a record of what the team decided, so they read the ___.",
+   "o": [
+    "agenda",
+    "minutes",
+    "availability",
+    "deadline"
+   ],
+   "e": "查会上的决定要看会议记录。agenda 是会前议程。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "We don't have a new time yet. Let's ___ the workshop until we know when everyone is free. (use put and a word beginning with o)",
+   "a": [
+    "put off"
+   ],
+   "e": "等有合适的时间再开是推迟，用 put off。put on 指举办活动，Let's 后用原形。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "A: I don't have the agenda with me. B: No problem. ___ you mine. (I, give, use will)",
+   "a": [
+    "I'll give",
+    "I will give"
+   ],
+   "e": "听到对方没带议程，才决定把自己的给对方，用 will give。will 后接原形 give。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "如果您周四没空，我们可以重新安排研讨会的时间。",
+   "a": [
+    "If you're not free on Thursday, we can reschedule the workshop.",
+    "We can reschedule the workshop if you're not available on Thursday."
+   ],
+   "e": "reschedule 表示另定时间，未说明往前还是往后。postpone 只表示往后推，范围更窄。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我们明天要一起为会议想点子。（已经约好）",
+   "a": [
+    "We're brainstorming ideas for the meeting together tomorrow.",
+    "Tomorrow, we're brainstorming ideas for the meeting together."
+   ],
+   "e": "已经约好就用 we're brainstorming。只写 we brainstorm 容易被理解成平时的做法，tomorrow 放句首或句末都可以。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "Can we put off sending the agenda until Friday?",
+   "zh": "我们能把发议程的事推迟到周五吗？",
+   "e": "Can we 后用 put off 表示推迟，接 sending 作宾语，不能接 to send。until Friday 交代推迟到哪天。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "Please check everyone's availability before you choose a time.",
+   "e": "everyone's 表示每个人的，所有格别漏撇号。availability 指有空的时间，拼写时在 avail 后接 ability。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I'm writing ___ that the price is the same as last year.",
+   "o": [
+    "confirm",
+    "to confirming",
+    "to confirmed",
+    "to confirm"
+   ],
+   "e": "写信目的用 to 加原形。confirm 单用缺 to。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Enclosed ___ the forms you asked for. Please sign both and send them back.",
+   "o": [
+    "are",
+    "is",
+    "has",
+    "have"
+   ],
+   "e": "纸质信随附多份表格用 Enclosed are。单数才用 is。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Please let me ___ whether you received the attachment.",
+   "o": [
+    "knew",
+    "know",
+    "to know",
+    "knowing"
+   ],
+   "e": "let me 后接原形 know，不能加 to 或改用过去式。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "We still use the old forms today. Please use the new ones ___ tomorrow.",
+   "o": [
+    "as of",
+    "two days before",
+    "on behalf of",
+    "prior to"
+   ],
+   "e": "新表格明天开始用。prior to 会把使用时间提前。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Please wait for our next email before you use the new system. The system will remain closed ___.",
+   "o": [
+    "since last Friday",
+    "until further notice",
+    "until yesterday",
+    "two days ago"
+   ],
+   "e": "等下次通知才开放。其余选项的时间均在过去。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I received your email this morning, but now I can't find it in my ___.",
+   "o": [
+    "memo",
+    "agenda",
+    "attachment",
+    "inbox"
+   ],
+   "e": "邮件进收件箱 inbox。attachment 是邮件所附的文件。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "We look forward to ___ what you think of the new system. (hear)",
+   "a": [
+    "hearing"
+   ],
+   "e": "look forward to 的 to 是介词，后面的动作要用 hearing，不能直接接 hear。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Please check the information on your form prior to ___ it back to us. (send)",
+   "a": [
+    "sending"
+   ],
+   "e": "prior to 表示在某个动作之前，to 是介词，所以用 sending，不能接原形 send。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我代表销售团队感谢您的帮助。",
+   "a": [
+    "On behalf of the sales team, thank you for your help.",
+    "On behalf of the sales team, I'd like to thank you for your help."
+   ],
+   "e": "on behalf of 表示代表团队，of 不能漏。thank you for 后接感谢的原因。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "附件里有两份表格，请只填写第一份。",
+   "a": [
+    "I've attached two forms. Please fill in only the first one.",
+    "Please find attached two forms. Please fill in only the first one."
+   ],
+   "e": "邮件里可以用 I've attached 或 Please find attached 引出附件。only 放在 the first one 前，限制填写的范围。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "I'm writing regarding your request for a new workstation.",
+   "zh": "我写信是想谈谈您申请新工位的事。",
+   "e": "I'm writing 先交代正在写信，regarding 后接名词短语。这里是 request for a new workstation，别漏 for。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "The information in this memo is confidential.",
+   "e": "information 不可数，后面用 is。in this memo 说明消息来自哪里，confidential 指内容须保密。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "A: Hello. I missed a call from this number. B: ___ the receptionist. I called to confirm your visit.",
+   "o": [
+    "This is",
+    "That is",
+    "These are",
+    "There is"
+   ],
+   "e": "电话里用 This is 自报身份。That is 指别的人或事。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Could I ___ the intern who left a message for me?",
+   "o": [
+    "speak to",
+    "speaking to",
+    "to speak to",
+    "speak"
+   ],
+   "e": "找人用 speak to。speak 单用少了 to，Could 后用原形。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Could you ___ that last word a little more slowly?",
+   "o": [
+    "say",
+    "to say",
+    "said",
+    "saying"
+   ],
+   "e": "请对方慢点说，用 Could you 加原形 say。不能加 to。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "I have the report here. ___ read it to you over the phone?",
+   "o": [
+    "May you",
+    "Are you",
+    "May I",
+    "Was I"
+   ],
+   "e": "征求许可用 May I。Are you 后不能接 read 原形。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "A: Would you mind putting me through to the receptionist? B: ___ I'll do it now.",
+   "o": [
+    "Please don't put me through.",
+    "Not at all.",
+    "Yes, I mind.",
+    "I can't put you through."
+   ],
+   "e": "马上转接说明不介意。Yes, I mind 表示介意。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The doctor told my supervisor not to work this week, so she's taking three days of ___.",
+   "o": [
+    "overtime",
+    "sick leave",
+    "office work",
+    "meetings"
+   ],
+   "e": "生病停工用 sick leave。加班、开会和办公都还在工作。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Before I put you through, could you tell me ___? (who, call)",
+   "a": [
+    "who's calling",
+    "who is calling"
+   ],
+   "e": "转接前先问来电者是谁。who 是 calling 的主语，用 who is calling；call 不能单独接在 who 后。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Would you mind ___ me the time of the workshop again? (tell)",
+   "a": [
+    "telling"
+   ],
+   "e": "请对方再说一遍时间，Would you mind 后用 telling。to tell 是不定式，这里接不上。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "您好，我是实习生莉娜。我打电话是想问一下会议几点开始。",
+   "a": [
+    "Hello, this is Lina, the intern. I'm calling to ask what time the meeting starts.",
+    "Hello, Lina speaking. I'm the intern, and I'm calling to ask when the meeting starts."
+   ],
+   "e": "电话里先用 This is Lina 或 Lina speaking 自报姓名。ask 后是间接疑问，the meeting 放在 starts 前。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我能占用您几分钟，谈谈工作量吗？",
+   "a": [
+    "May I speak with you for a few minutes about the workload?",
+    "Could I talk to you for a few minutes about the workload?"
+   ],
+   "e": "说话人请求允许，用 May I 或 Could I。speak with 或 talk to 后接交谈对象，with 或 to 不能省。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Is there anyone in Sales I can speak to?",
+   "zh": "请问我能和销售部的人通话吗？",
+   "e": "Is there anyone 先问有没有合适的人，in Sales 限定部门，I can speak to 修饰 anyone，句尾的 to 不能省。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "My coworker is on the phone right now.",
+   "e": "on the phone 表示正在通话，别写成 in the phone。right now 连起来读，两个词都要写。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The receptionist ___ all the new forms every Friday before lunch.",
+   "o": [
+    "check",
+    "are checking",
+    "have checked",
+    "checks"
+   ],
+   "e": "every Friday 表示惯例。主语为单数，check 要加 s。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Please wait. The trainees ___ their timesheets right now, and some still need to write down their hours.",
+   "o": [
+    "filled in",
+    "are filling in",
+    "have filled in",
+    "fills in"
+   ],
+   "e": "此刻还没填完，用进行时。have filled in 表示已经填完。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Last Friday, Payroll ___ me an email about my overtime hours.",
+   "o": [
+    "sent",
+    "is sending",
+    "sends",
+    "has sent"
+   ],
+   "e": "上周五是明确的过去时间，用 sent，不能用完成时。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "After you check the hours on your timesheet, please ___ it to your supervisor so she can sign it.",
+   "o": [
+    "look at",
+    "fill in",
+    "sign",
+    "submit"
+   ],
+   "e": "把工时表交给主管用 submit。sign 是签名，不能表提交。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The manager ___ the work to two trainees. Each trainee will do half.",
+   "o": [
+    "was assigned",
+    "has assign",
+    "assigned",
+    "assigning"
+   ],
+   "e": "经理主动分派工作，用 assigned。was assigned 是被动。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "I usually finish work at five, but yesterday I worked until seven. I put those last two hours on my timesheet as ___.",
+   "o": [
+    "an evaluation",
+    "overtime",
+    "sick leave",
+    "orientation"
+   ],
+   "e": "下班后多做的两小时算加班。病假是因病缺勤。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "So far, my supervisor ___ only one of my two forms. I haven't sent the other one yet. (receive, use the present perfect)",
+   "a": [
+    "has received"
+   ],
+   "e": "so far 表示到现在为止，强调目前收到几份。my supervisor 是单数，用 has received，不能用 have。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "The project needs more people, so the manager decided ___ two trainees to it. (assign)",
+   "a": [
+    "to assign"
+   ],
+   "e": "decide 后用 to assign，不能用 assigning。assign two trainees to it 表示把两名受训员工分到项目上。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我下周要去总部参加入职培训。（已安排）",
+   "a": [
+    "I'm going to headquarters for orientation next week.",
+    "Next week, I'm going to headquarters for orientation.",
+    "I'm attending orientation at headquarters next week."
+   ],
+   "e": "已经排好的下周行程可以用 I'm going 或 I'm attending。orientation 指入职培训，这里不指工作评估。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "这份评估表应该交给谁？",
+   "a": [
+    "Who should I submit this evaluation form to?",
+    "Who should this evaluation form be submitted to?"
+   ],
+   "e": "submit 后先接要交的表格，再用 to 引出接收人。以表格为主语时用 be submitted；两种问法的 to 都要保留。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "No one has been assigned to the new project yet.",
+   "zh": "目前还没有人被分到这个新项目。",
+   "e": "no one 作单数主语，用 has been assigned 表示截至目前没有人被指派。to 引出项目，yet 放句尾。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "I usually work from home, but this week I'm working at headquarters.",
+   "e": "usually 后的 work 表示习惯，I'm working 表示本周的临时安排。headquarters 词尾有 s，听写时别漏。"
+  }
+ ]
 }
