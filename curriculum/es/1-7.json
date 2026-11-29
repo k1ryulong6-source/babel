@@ -1702,5 +1702,690 @@
     "zh": "我觉得是个好主意。"
    }
   ]
- }
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "¿Vais a cenar en casa? —Sí, ___ a cocinar aquí.",
+   "o": [
+    "vamos",
+    "van",
+    "vais"
+   ],
+   "e": "对方用 vais 问你们，回答说我们，用 vamos。van 指他们。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "La semana que viene, Ana va a ___ en avión.",
+   "o": [
+    "viajar",
+    "viaja",
+    "viajan"
+   ],
+   "e": "va 已经随 Ana 变位，a 后用原形 viajar。另两项都变了位。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Yo trabajo el sábado. Mis hermanos ___ a ir a la playa.",
+   "o": [
+    "voy",
+    "van",
+    "va"
+   ],
+   "e": "去的是兄弟们，用复数 van。voy 指我，va 是单数。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Para viajar necesito mi ___, pero no lo encuentro.",
+   "o": [
+    "maleta",
+    "pasaporte",
+    "vacaciones"
+   ],
+   "e": "lo 指阳性单数 pasaporte。箱子用 la，假期用 las。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Mis ___ son en agosto. Voy a estar en la montaña.",
+   "o": [
+    "maleta",
+    "regalo",
+    "vacaciones"
+   ],
+   "e": "vacaciones 是复数，配 mis 和 son。另两项是单数。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "¿A qué hora ___ a coger el tren, Ana y Luis? (ir, vosotros)",
+   "a": [
+    "vais"
+   ],
+   "e": "同时问安娜和路易斯，用 vosotros 对应的 vais。空后已有 a，别在空里再写一次。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Esta noche voy a ___ con mis padres. (la cena)",
+   "a": [
+    "cenar"
+   ],
+   "e": "la cena 是晚饭，表示吃晚饭用 cenar。voy a 后接完整的动词原形，不能填变位形式 ceno。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Mis padres van a viajar en tren, pero yo ___ a coger el autobús. (ir)",
+   "a": [
+    "voy"
+   ],
+   "e": "前半句主语是父母，所以用 van。后半句换成 yo，要重新按人称变位，用 voy。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "下个月，你们要坐飞机去墨西哥吗？（用 vosotros）",
+   "a": [
+    "¿Vais a viajar a México en avión el próximo mes?",
+    "¿Vais a ir a México en avión el próximo mes?",
+    "¿El próximo mes vais a ir a México en avión?"
+   ],
+   "e": "用 vais a 加 viajar 或 ir 的原形问计划。a México 另用一个 a 标明目的地，交通工具前用 en。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我今晚打算给妈妈打电话。",
+   "a": [
+    "Esta noche voy a llamar a mi madre.",
+    "Voy a llamar a mi madre esta noche."
+   ],
+   "e": "esta noche 可放句首或句尾。voy a 里的 a 引出原形 llamar，llamar 后的 a 引出打电话的对象，两个 a 都要保留。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Voy a buscar la maleta en el dormitorio.",
+   "p": [
+    "Voy a",
+    "buscar",
+    "la maleta",
+    "en el dormitorio."
+   ],
+   "zh": "我打算在卧室里找行李箱。",
+   "e": "Voy a 后接原形 buscar，la maleta 是找的东西。卧室是寻找发生的地点，用 en。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "¡Vamos a comer en la playa!",
+   "p": [
+    "¡Vamos",
+    "a",
+    "comer",
+    "en la playa!"
+   ],
+   "zh": "我们在海边吃饭吧！",
+   "e": "用 Vamos a 加原形 comer 提议一起吃饭，不能把 a 漏掉。en la playa 表示吃饭的地点。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Mis amigos no ___ el nombre de la película. (recordar)",
+   "o": [
+    "recuerda",
+    "recuerdan",
+    "recordan"
+   ],
+   "e": "朋友们用复数 recuerdan。recordan 没变干，recuerda 是单数。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Tú y yo ___ que el viaje es muy caro. (pensar)",
+   "o": [
+    "pensamos",
+    "piensamos",
+    "piensan"
+   ],
+   "e": "你和我等于我们，不变干，用 pensamos。piensan 指他们。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "¿Por qué no vienes a la fiesta? —Yo no ___ ir. Trabajo hasta las diez.",
+   "o": [
+    "podo",
+    "puedo",
+    "puedes"
+   ],
+   "e": "yo 用变干的 puedo。podo 漏了变干，puedes 指你。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "En vacaciones, los niños ___ hasta las diez. (dormir)",
+   "o": [
+    "duermen",
+    "dormen",
+    "duermes"
+   ],
+   "e": "孩子们用 duermen。dormen 漏变干，duermes 指你。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "¿___ vosotros comer antes de la película? (preferir)",
+   "o": [
+    "Prefiere",
+    "Preferís",
+    "Prefierís"
+   ],
+   "e": "vosotros 用不变干的 preferís。prefiere 是第三人称单数。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Marta ___ a trabajar a las nueve y come a las dos. (empezar)",
+   "a": [
+    "empieza"
+   ],
+   "e": "玛尔塔是第三人称单数，empezar 的词干 e 要变 ie。empeza 漏了词干变化，a trabajar 里的 trabajar 保持原形。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "El lunes voy en tren y el martes ___ en autobús. (volver, yo)",
+   "a": [
+    "vuelvo"
+   ],
+   "e": "两段行程都是说话者的安排。volver 的 yo 形式要把词干 o 变成 ue，不能按规则变成 volvo。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "¿Tu hermano y tú ___ español? (entender, vosotros)",
+   "a": [
+    "entendéis"
+   ],
+   "e": "你和你兄弟合起来是 vosotros，用 entendéis。重音落在词尾，词干不变，不能写成 entiendéis。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我弟弟早上睡觉，晚上上班。",
+   "a": [
+    "Mi hermano duerme por la mañana y trabaja por la noche.",
+    "Por la mañana duerme mi hermano y por la noche trabaja.",
+    "Por la mañana mi hermano duerme y por la noche trabaja."
+   ],
+   "e": "mi hermano 对应第三人称单数。dormir 要把 o 变 ue，trabajar 是规则动词。两个时段用 por la mañana 和 por la noche。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我记得你妹妹叫什么。",
+   "a": [
+    "Recuerdo cómo se llama tu hermana.",
+    "Recuerdo el nombre de tu hermana."
+   ],
+   "e": "recordar 的 yo 形式是 recuerdo，不能漏掉 o 变 ue。cómo se llama 表示叫什么，el nombre 也能表达同一信息。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "¿Podéis ir al cine después de cenar?",
+   "p": [
+    "¿Podéis",
+    "ir",
+    "al cine",
+    "después de",
+    "cenar?"
+   ],
+   "zh": "你们吃完晚饭后能去看电影吗？（用 vosotros）",
+   "e": "vosotros 的 poder 不变干，用 podéis。能做什么直接接原形 ir，别在 podéis 和 ir 之间加 a。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "Prefiero ir a pie porque la tienda está cerca.",
+   "p": [
+    "Prefiero",
+    "ir a pie",
+    "porque",
+    "la tienda",
+    "está cerca."
+   ],
+   "zh": "我更愿意走路去，因为商店很近。",
+   "e": "prefiero 是 yo 的变干形式，后接原形 ir。porque 引出走路的原因，表示商店的位置用 está cerca。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Tú traes el pan y yo ___ el queso. (traer)",
+   "o": [
+    "traigo",
+    "trao",
+    "trae"
+   ],
+   "e": "traer 的 yo 形式是 traigo，不能写 trao。trae 是第三人称。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "¿___ vosotros qué día es hoy? (saber)",
+   "o": [
+    "Sabéis",
+    "Saben",
+    "Sé"
+   ],
+   "e": "问星期几用 saber，vosotros 用 sabéis。另两项人称不符。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Yo ___ leer en español, pero mi hermano no.",
+   "o": [
+    "sabo",
+    "conozco",
+    "sé"
+   ],
+   "e": "会做某事用 saber 加原形。yo 用 sé，不能写 sabo 或用 conozco。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Marta vive en este barrio y lo ___ muy bien.",
+   "o": [
+    "conozco",
+    "conocen",
+    "conoce"
+   ],
+   "e": "熟悉街区用 conocer。主语是她，用 conoce。另两项指我和他们。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "¿Por qué ___ tú mi nombre? (repetir)",
+   "o": [
+    "repetes",
+    "repites",
+    "repite"
+   ],
+   "e": "tú 用 repites。repetes 漏变干，repite 少了 tú 的词尾 s。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Yo ___ que sí, pero mi hermano dice que no. (decir)",
+   "a": [
+    "digo"
+   ],
+   "e": "前半句主语是 yo，用不规则的 digo。后半句 dice 的主语是兄弟，不能把他的形式照搬到 yo 上。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Nosotros siempre ___ la cuenta después del postre. (pedir)",
+   "a": [
+    "pedimos"
+   ],
+   "e": "pedir 在 nosotros 形式中保留词干的 e，所以是 pedimos。pidimos 把别的人称的变干套过来了。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Yo ___ a mi vecino todos los días en el parque. (ver)",
+   "a": [
+    "veo"
+   ],
+   "e": "ver 的 yo 形式是 veo，词干里的 e 要保留。a mi vecino 中的 a 标记被看见的是一个具体的人。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我不知道火车几点到。",
+   "a": [
+    "No sé a qué hora llega el tren.",
+    "No sé a qué hora va a llegar el tren."
+   ],
+   "e": "到站时间是信息，用 saber 的 yo 形式 sé。几点用 a qué hora，陈述未知信息时不用在从句外另加问号。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "这位是我的邻居。你认识她吗？",
+   "a": [
+    "Esta es mi vecina. ¿La conoces?",
+    "Esta mujer es mi vecina. ¿La conoces?"
+   ],
+   "e": "认识某人用 conocer。la 代替 mi vecina，放在变位动词前。若写出具体的人，如 a mi vecina，才在名词短语前加 a。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Hago la cena y mi hermano pone la mesa.",
+   "p": [
+    "Hago",
+    "la cena",
+    "y",
+    "mi hermano",
+    "pone",
+    "la mesa."
+   ],
+   "zh": "我做晚饭，我哥摆餐具。",
+   "e": "做饭的是我，用 hago。摆餐具的是我哥，poner 要变成 pone。pongo 表示我摆，不能跟 mi hermano 搭配。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "No conozco la ciudad y no sé dónde está el museo.",
+   "p": [
+    "No",
+    "conozco",
+    "la ciudad",
+    "y no",
+    "sé",
+    "dónde está",
+    "el museo."
+   ],
+   "zh": "我不熟悉这座城市，也不知道博物馆在哪儿。",
+   "e": "熟不熟悉城市用 conocer，知不知道位置用 saber。两个分句都是否定，各自要在变位动词前放 no。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "En la montaña hace ___ frío por la noche.",
+   "o": [
+    "mucho",
+    "muy",
+    "mucha"
+   ],
+   "e": "frío 在这里是阳性名词，用 mucho。muy 不修饰名词，mucha 是阴性。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Ahora ___ lloviendo. Vamos a coger un taxi.",
+   "o": [
+    "hace",
+    "es",
+    "está"
+   ],
+   "e": "正在下雨用 está lloviendo。es 和 hace 都不能这样接 lloviendo。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "¿Podéis abrir la ventana? Nosotros ___ calor.",
+   "o": [
+    "hacemos",
+    "tiene",
+    "tenemos"
+   ],
+   "e": "我们觉得热用 tenemos calor。tiene 是单数，天气热用 hace。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "No vamos a la playa. Allí ___ nublado.",
+   "o": [
+    "hace",
+    "hay",
+    "está"
+   ],
+   "e": "nublado 描述天气状态，搭配 está。hay 和 hace 在天气表达中接名词。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "En mi ciudad ___ niebla por la mañana.",
+   "o": [
+    "hay",
+    "es",
+    "está"
+   ],
+   "e": "说某处有雾，用 hay niebla。es 和 está 不能在这里表示有雾。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "En otoño ___ mucho en mi ciudad. (llover)",
+   "a": [
+    "llueve"
+   ],
+   "e": "说下雨用 llover 的第三人称单数 llueve，词干 o 变 ue。mucho 放在动词后表示下雨多。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Hoy no voy a viajar en coche porque ___ mucho. (nevar)",
+   "a": [
+    "nieva"
+   ],
+   "e": "下雪直接用 nevar 的第三人称单数，e 变 ie，填 nieva。因为下雪才能接成完整的原因分句，不能直接用原形。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Mi hermana está en la playa y ___ mucho calor. (tener)",
+   "a": [
+    "tiene"
+   ],
+   "e": "觉得热的是 mi hermana，用第三人称单数 tiene，词干 e 变 ie。要说海边的天气热，才用 hace calor。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "秋天，这里有时会刮风。",
+   "a": [
+    "En otoño a veces hace viento aquí.",
+    "Aquí a veces hace viento en otoño.",
+    "En otoño aquí hace viento a veces."
+   ],
+   "e": "刮风用 hace viento，viento 是名词。en otoño 表示秋天，a veces 表示有时，不能用表示现在的 ahora。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "外面很冷，但我们在家里不觉得冷。",
+   "a": [
+    "En la calle hace mucho frío, pero en casa no tenemos frío.",
+    "Hace mucho frío en la calle, pero no tenemos frío en casa."
+   ],
+   "e": "外面的天气冷用 hace mucho frío。人的感觉用 tener，主语是我们，所以在 tenemos frío 前加 no 来否定。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Hace sol, pero mis hijos tienen frío.",
+   "p": [
+    "Hace",
+    "sol,",
+    "pero",
+    "mis hijos",
+    "tienen frío."
+   ],
+   "zh": "天气晴朗，但我的孩子们觉得冷。",
+   "e": "出太阳用 hace sol。冷的是孩子们，用复数 tienen frío，不能用 hace frío 来表达他们的感受。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "En primavera llueve mucho, pero hoy hace sol.",
+   "p": [
+    "En primavera",
+    "llueve",
+    "mucho,",
+    "pero",
+    "hoy",
+    "hace sol."
+   ],
+   "zh": "春天雨很多，不过今天阳光明媚。",
+   "e": "llueve 是完整的天气动词，把 mucho 放在它后面表示下雨多。sol 是名词，放在 hace 后表示出太阳。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Mi hermana toca la guitarra y yo ___ al tenis.",
+   "o": [
+    "juego",
+    "toco",
+    "hago"
+   ],
+   "e": "打网球用 jugar al tenis。tocar 接乐器，做运动说 hacer deporte。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Trabajo mucho, pero voy a la piscina dos veces ___.",
+   "o": [
+    "a la mes",
+    "a el mes",
+    "al mes"
+   ],
+   "e": "mes 是阳性，用 el。a 和 el 必须缩合为 al，所以说 al mes。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "A mí no me ___ nada estos deportes.",
+   "o": [
+    "gustan",
+    "gusto",
+    "gusta"
+   ],
+   "e": "estos deportes 是复数，用 gustan。动词不跟表示感受者的 me 变。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "A mi hermano ___ gusta nada el deporte.",
+   "o": [
+    "no le",
+    "no les",
+    "le"
+   ],
+   "e": "nada 放在 gusta 后，前面要有 no。兄弟是一个人，用 le。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Casi ___ voy al gimnasio. Voy una vez al mes.",
+   "o": [
+    "nunca",
+    "siempre",
+    "todos los días"
+   ],
+   "e": "每月只去一次，是 casi nunca。另两项都表示去得很勤。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "¿Tocas la guitarra todos los días? —No, la ___ una vez a la semana. (tocar)",
+   "a": [
+    "toco"
+   ],
+   "e": "问的是你，回答说的是我，tocar 要用 toco，不能沿用问句里的 tocas。la 指前面提到的吉他。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "A nosotros no ___ gusta nada dormir en el tren.",
+   "a": [
+    "nos"
+   ],
+   "e": "a nosotros 指我们，要配 nos。me 只指我，les 指他们或你们。dormir 是一件事，所以用单数 gusta。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Yo nado dos veces al mes. ¿Cuántas veces ___ tú? (nadar)",
+   "a": [
+    "nadas"
+   ],
+   "e": "cuántas veces 问次数，动词跟实际游泳的人变位。这里问 tú，所以填 nadas，不能沿用前一句的 nado。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我每周日做运动，每周一休息。",
+   "a": [
+    "Hago deporte los domingos y descanso los lunes.",
+    "Los domingos hago deporte y los lunes descanso."
+   ],
+   "e": "做运动用 hacer deporte，我做是 hago。los domingos 和 los lunes 表示每周规律发生，el domingo 往往指某一个周日。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我很喜欢在海边游泳，但一点也不喜欢去游泳池。",
+   "a": [
+    "Me gusta mucho nadar en la playa, pero no me gusta nada ir a la piscina.",
+    "Nadar en la playa me gusta mucho, pero ir a la piscina no me gusta nada."
+   ],
+   "e": "很喜欢用 me gusta mucho。一点也不喜欢用 no me gusta nada，不能漏掉 no。游泳或去游泳池都是一件事，用单数 gusta。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "Después de trabajar, mi padre juega al fútbol con sus amigos.",
+   "p": [
+    "Después de",
+    "trabajar,",
+    "mi padre",
+    "juega",
+    "al fútbol",
+    "con sus amigos."
+   ],
+   "zh": "下班后，我爸爸和他的朋友们一起踢足球。",
+   "e": "Después de 后用原形 trabajar。爸爸对应 juega，球类前的 a 和 el 要缩合成 al，不能写成 a el fútbol。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "No me gustan nada los gimnasios, pero me encanta andar.",
+   "p": [
+    "No me",
+    "gustan",
+    "nada",
+    "los gimnasios,",
+    "pero me",
+    "encanta",
+    "andar."
+   ],
+   "zh": "我一点也不喜欢健身房，但特别喜欢走路。",
+   "e": "nada 在动词后，要在前面加 no。los gimnasios 是复数，用 gustan。andar 是原形，和单数 encanta 搭配。"
+  }
+ ]
 }
