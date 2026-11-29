@@ -109,7 +109,8 @@
         "下一步题：听结尾",
         "主旨 / 目的题：听开头"
        ],
-       "a": 2
+       "a": 2,
+       "e": "问为什么打电话是在问目的，答案通常在开头。它不考数字，也不问下一步。"
       },
       {
        "t": "c",
@@ -119,7 +120,8 @@
         "对话的中间",
         "对话的最后"
        ],
-       "a": 2
+       "a": 2,
+       "e": "问下一步做什么，线索通常在对话最后。开头多交代目的，中间多给细节。"
       },
       {
        "t": "c",
@@ -221,7 +223,8 @@
         "Print some name tags",
         "Set up a booth"
        ],
-       "a": 1
+       "a": 1,
+       "e": "男士请她在参展商到达前打印姓名牌。见参展商和布置展位都没提到。"
       },
       {
        "t": "c",
@@ -231,7 +234,8 @@
         "Calling the host",
         "Joining a different webinar"
        ],
-       "a": 0
+       "a": 0,
+       "e": "Why don't you 是提建议，建议查看确认邮件。没提给主持人打电话或换网络研讨会。"
       }
      ]
     },
@@ -273,7 +277,8 @@
       "Hotel guests",
       "Students in a classroom"
      ],
-     "a": 0
+     "a": 0,
+     "e": "广播提到参展商和展位，听众是展会工作人员。不是酒店客人或学生。"
     },
     {
      "t": "c",
@@ -284,7 +289,8 @@
       "webinar",
       "keynote"
      ],
-     "a": 1
+     "a": 1,
+     "e": "会议地点是 venue。booth 是展位，webinar 是网络研讨会，keynote 是主旨演讲。"
     },
     {
      "t": "c",
@@ -295,7 +301,8 @@
       "coordinate",
       "exhibit"
      ],
-     "a": 1
+     "a": 1,
+     "e": "请对方回复是否出席用 RSVP。register for 后要接名词，coordinate 是协调，exhibit 是展出。"
     },
     {
      "t": "f",
@@ -437,7 +444,8 @@
         "The flight is full.",
         "The flight has been sold to another airline."
        ],
-       "a": 1
+       "a": 1,
+       "e": "所有座位都卖完了，就是航班满了。没提清洁座位，也不是航班卖给别家。"
       },
       {
        "t": "c",
@@ -447,7 +455,8 @@
         "The castle is closed to guests.",
         "Guests can take a trip at no cost."
        ],
-       "a": 2
+       "a": 2,
+       "e": "对酒店客人免费就是 at no cost。录音没说酒店靠近城堡，也没说城堡不开放。"
       },
       {
        "t": "c",
@@ -588,7 +597,8 @@
       "He has an early flight.",
       "The airport hotel has a pool."
      ],
-     "a": 0
+     "a": 0,
+     "e": "男士说市中心酒店都超过两百美元，所以订了机场附近。没提早班机或泳池。"
     },
     {
      "t": "c",
@@ -599,7 +609,8 @@
       "concierge",
       "carousel"
      ],
-     "a": 2
+     "a": 2,
+     "e": "帮忙订餐厅的是礼宾员 concierge。suite 是套房，commuter 是通勤者，carousel 是行李转盘。"
     },
     {
      "t": "c",
@@ -610,7 +621,8 @@
       "booking",
       "excursion"
      ],
-     "a": 1
+     "a": 1,
+     "e": "修路时车辆要绕行 detour。checkout 是退房，booking 是预订，excursion 是短途游览。"
     },
     {
      "t": "c",
@@ -621,7 +633,8 @@
       "Concierge",
       "Checkout"
      ],
-     "a": 1
+     "a": 1,
+     "e": "机票涨价所以改坐火车，用 Airfare。Lodging 是住宿，另两项不表示价格。"
     },
     {
      "t": "f",
@@ -754,7 +767,8 @@
         "To say he is not available",
         "To ask for help with interviews"
        ],
-       "a": 1
+       "a": 1,
+       "e": "连着面试到六点，意思是下午没空审报告。不是说喜欢工作或请人帮忙。"
       },
       {
        "t": "c",
@@ -764,7 +778,8 @@
         "The company should hire more.",
         "Last year was a good year."
        ],
-       "a": 0
+       "a": 0,
+       "e": "比去年全年还多，表示数字高得出人意料。她没建议多招人，也没夸去年。"
       },
       {
        "t": "c",
@@ -774,7 +789,8 @@
         "He prefers taking the stairs.",
         "He is annoyed about the problem."
        ],
-       "a": 2
+       "a": 2,
+       "e": "本月第二次坏了，表示他很恼火。他没说要去修，也没说爱走楼梯。"
       }
      ]
     },
@@ -901,7 +917,8 @@
       "mentor",
       "retain"
      ],
-     "a": 0
+     "a": 0,
+     "e": "总部迁到新加坡用 relocate。telecommute 是远程办公，mentor 是指导，retain 是留住。"
     },
     {
      "t": "c",
@@ -912,7 +929,8 @@
       "morale",
       "headcount"
      ],
-     "a": 1
+     "a": 1,
+     "e": "免费停车是工作福利 perks。probation 是试用期，morale 是士气，headcount 是人数。"
     },
     {
      "t": "c",
@@ -923,7 +941,8 @@
       "retention",
       "probation"
      ],
-     "a": 3
+     "a": 3,
+     "e": "新员工的三个月试用期是 probation period。另三项不能和 period 搭配成这个意思。"
     },
     {
      "t": "f",
@@ -1068,7 +1087,8 @@
         "Gate 5",
         "Gate 11"
        ],
-       "a": 0
+       "a": 0,
+       "e": "去丹佛的 422 航班在 8 号登机口。5 号去波士顿，11 号去迈阿密。"
       },
       {
        "t": "c",
@@ -1078,7 +1098,8 @@
         "Thursday",
         "Wednesday"
        ],
-       "a": 2
+       "a": 2,
+       "e": "客户来访在周二，后一天是周三。周二是来访当天，周四是董事会。"
       },
       {
        "t": "c",
@@ -1168,7 +1189,8 @@
         "$40",
         "$55"
        ],
-       "a": 2
+       "a": 2,
+       "e": "第二便宜的是 Plan B，55 美元。40 美元最便宜，70 美元排第三。"
       },
       {
        "t": "c",
@@ -1178,7 +1200,8 @@
         "a rebate",
         "a deficit"
        ],
-       "a": 2
+       "a": 2,
+       "e": "花的比赚的多就是赤字 deficit。surplus 是盈余，rebate 是返款。"
       },
       {
        "t": "f",
@@ -1227,7 +1250,8 @@
       "The kitchen",
       "Room B"
      ],
-     "a": 2
+     "a": 2,
+     "e": "Room B 在 Room A 对面，面试在 Room B。厨房在走廊尽头。"
     },
     {
      "t": "c",
@@ -1238,7 +1262,8 @@
       "surplus",
       "deficit"
      ],
-     "a": 2
+     "a": 2,
+     "e": "销售强劲，年底有盈余 surplus。surcharge 是附加费，markdown 是降价，deficit 是赤字。"
     },
     {
      "t": "c",
@@ -1249,7 +1274,8 @@
       "expenditures",
       "projections"
      ],
-     "a": 3
+     "a": 3,
+     "e": "对明年收入的预测是 projections。rebates 是返款，clearances 是清仓，expenditures 是支出。"
     },
     {
      "t": "c",
@@ -1260,7 +1286,8 @@
       "clearance",
       "projection"
      ],
-     "a": 2
+     "a": 2,
+     "e": "所有东西都要卖掉，是清仓大甩卖 clearance sale。另三项都不和 sale 构成这个意思。"
     },
     {
      "t": "f",
@@ -1395,7 +1422,8 @@
         "At an airport",
         "In a hospital"
        ],
-       "a": 0
+       "a": 0,
+       "e": "Attention, shoppers 说明是在商店里。机场和医院不会这样称呼听众。"
       },
       {
        "t": "c",
@@ -1405,7 +1433,8 @@
         "A radio advertisement",
         "A tour"
        ],
-       "a": 0
+       "a": 0,
+       "e": "自报姓名并回复对方来电，是电话留言。不是广告，也不是导游讲解。"
       }
      ]
     },
@@ -1555,7 +1584,8 @@
       "utilities",
       "tenants"
      ],
-     "a": 2
+     "a": 2,
+     "e": "水、燃气、电属于公用事业费 utilities。renovations 是装修，contractors 是承包商，tenants 是租户。"
     },
     {
      "t": "c",
@@ -1566,7 +1596,8 @@
       "landlord",
       "electrician"
      ],
-     "a": 1
+     "a": 1,
+     "e": "每晚打扫走廊的是保洁员 custodian。tenant 是租户，landlord 是房东，electrician 是电工。"
     },
     {
      "t": "c",
@@ -1577,7 +1608,8 @@
       "out of order",
       "in renovation"
      ],
-     "a": 2
+     "a": 2,
+     "e": "机器坏了用 out of order。另三项都不是正确的固定搭配。"
     },
     {
      "t": "f",
@@ -1740,7 +1772,7 @@
       "very expensive"
      ],
      "a": 1,
-     "e": "",
+     "e": "overbooked 指订满了，近义是 fully reserved。它和新建或价格贵无关。",
      "rdq": true
     },
     {
@@ -1799,7 +1831,8 @@
      "To decline the request",
      "To ask about a train"
     ],
-    "a": 1
+    "a": 1,
+    "e": "两点半的火车，说明三点没法替班，是在婉拒。不是说会早到或问火车。"
    },
    {
     "t": "c",
@@ -1809,7 +1842,8 @@
      "Workshop 1",
      "Workshop 3"
     ],
-    "a": 0
+    "a": 0,
+    "e": "午饭前最后一场是 11:30 的 Workshop 2。10 点太早，2 点在午饭后。"
    },
    {
     "t": "c",
@@ -1819,7 +1853,8 @@
      "The speaker arrived early.",
      "The keynote will be longer."
     ],
-    "a": 0
+    "a": 0,
+    "e": "主讲人临时取消，就是他不能出席了。没说早到或演讲变长。"
    },
    {
     "t": "c",
@@ -1830,7 +1865,8 @@
      "rebate",
      "perk"
     ],
-    "a": 1
+    "a": 1,
+    "e": "成本高于收入就是赤字 deficit。surplus 是盈余，rebate 是返款，perk 是福利。"
    },
    {
     "t": "c",
@@ -1841,7 +1877,8 @@
      "carousels",
      "booths"
     ],
-    "a": 3
+    "a": 3,
+    "e": "参展商要搭的是展位 booths。keynotes 是演讲，venues 是场地，carousels 是转盘。"
    },
    {
     "t": "c",
@@ -1851,7 +1888,8 @@
      "At ten thirty",
      "At ten"
     ],
-    "a": 0
+    "a": 0,
+    "e": "Oh, wait 后面改了时间，会议在十一点。十点是原定时间，十点半没提到。"
    },
    {
     "t": "tr",

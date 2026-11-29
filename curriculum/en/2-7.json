@@ -109,7 +109,8 @@
         "To announce a resignation",
         "To arrange an appraisal"
        ],
-       "a": 1
+       "a": 1,
+       "e": "信里说销售经理已辞职，目的是通知辞职。没有招聘，也没有安排考评。"
       },
       {
        "t": "c",
@@ -119,7 +120,8 @@
         "A job description",
         "A résumé"
        ],
-       "a": 0
+       "a": 0,
+       "e": "Please find enclosed 说明随信附上合同。没提职位描述或简历。"
       },
       {
        "t": "c",
@@ -129,7 +131,8 @@
         "Send a résumé",
         "Attend a meeting on Monday"
        ],
-       "a": 0
+       "a": 0,
+       "e": "请对方周一前确认是否出席，就是周一前回复。会议不一定在周一。"
       }
      ]
     },
@@ -194,7 +197,8 @@
         "A university degree",
         "Sales experience"
        ],
-       "a": 1
+       "a": 1,
+       "e": "要求驾照和销售经验，西语只是加分项。大学学历根本没提到。"
       },
       {
        "t": "c",
@@ -204,7 +208,8 @@
         "It will be held online.",
         "It will take less than an hour."
        ],
-       "a": 2
+       "a": 2,
+       "e": "面试约四十分钟，不到一小时。面试官是招聘主管，不是总裁，也没说在线。"
       },
       {
        "t": "c",
@@ -214,7 +219,8 @@
         "They are optional.",
         "They happen once a year."
        ],
-       "a": 2
+       "a": 2,
+       "e": "每年十二月考评，就是一年一次。原文没提加薪，也没说可以不参加。"
       }
      ]
     },
@@ -233,7 +239,8 @@
       "appraisal",
       "vacancy"
      ],
-     "a": 3
+     "a": 3,
+     "e": "有人退休留下空缺是 vacancy。credential 是资历证明，recruiter 是招聘人员，appraisal 是考评。"
     },
     {
      "t": "c",
@@ -244,7 +251,8 @@
       "appraisal",
       "resignation"
      ],
-     "a": 3
+     "a": 3,
+     "e": "letter of resignation 是辞职信。aptitude 是天资，vacancy 是空缺，appraisal 是考评。"
     },
     {
      "t": "c",
@@ -255,7 +263,8 @@
       "vacancies",
       "recruiters"
      ],
-     "a": 1
+     "a": 1,
+     "e": "被邀请参加二面的是求职者 applicants。interviewers 和 recruiters 是招聘方，vacancies 是空缺。"
     },
     {
      "t": "c",
@@ -266,7 +275,8 @@
       "expertise",
       "vacancy"
      ],
-     "a": 2
+     "a": 2,
+     "e": "在国际法方面的专长是 expertise。另三项是考评、辞职、空缺。"
     },
     {
      "t": "c",
@@ -277,7 +287,8 @@
       "appraise",
       "recruit"
      ],
-     "a": 3
+     "a": 3,
+     "e": "今年招二十名工程师用 recruit。resign 是辞职，shortlist 是列入候选名单，appraise 是评估。"
     },
     {
      "t": "f",
@@ -420,7 +431,8 @@
         "A wedding dress shop",
         "A food service company"
        ],
-       "a": 2
+       "a": 2,
+       "e": "承办婚宴和商务午餐，是餐饮服务公司。不是办公用品店或婚纱店。"
       },
       {
        "t": "c",
@@ -430,7 +442,8 @@
         "Run in the race",
         "Register at the community center"
        ],
-       "a": 2
+       "a": 2,
+       "e": "要在三月二十五日前到社区中心报名。不需要自带点心，也不是去跑步。"
       },
       {
        "t": "c",
@@ -440,7 +453,8 @@
         "It is closing soon.",
         "It is selling used books."
        ],
-       "a": 0
+       "a": 0,
+       "e": "sponsored by 说明书店赞助这次活动。原文没提书店关门或卖旧书。"
       }
      ]
     },
@@ -518,7 +532,8 @@
         "Some coats may be discounted less than 30%.",
         "Every coat is exactly 30% off."
        ],
-       "a": 1
+       "a": 1,
+       "e": "Up to 30% 表示最多打七折，有些折扣会小一些。活动只有本周末。"
       },
       {
        "t": "c",
@@ -528,7 +543,8 @@
         "Visitors pay for special exhibitions on Sundays.",
         "The museum is closed on Sundays."
        ],
-       "a": 1
+       "a": 1,
+       "e": "周日免费但特展除外，所以周日看特展要付费。不是天天免费，周日也开门。"
       },
       {
        "t": "c",
@@ -538,7 +554,8 @@
         "only for managers",
         "required for all staff"
        ],
-       "a": 0
+       "a": 0,
+       "e": "encouraged 表示鼓励参加但不强制。没说只限经理，也不是必须参加。"
       }
      ]
     },
@@ -557,7 +574,8 @@
       "volunteers",
       "catering"
      ],
-     "a": 3
+     "a": 3,
+     "e": "会议提供的餐饮服务是 catering。sponsorship 是赞助，admission 是入场，volunteers 是志愿者。"
     },
     {
      "t": "c",
@@ -568,7 +586,8 @@
       "sponsors",
       "banquets"
      ],
-     "a": 0
+     "a": 0,
+     "e": "茶歇时提供的冷热饮是 beverages。fundraisers 是募捐活动，sponsors 是赞助方，banquets 是宴会。"
     },
     {
      "t": "c",
@@ -579,7 +598,8 @@
       "vegetarian",
       "banquet"
      ],
-     "a": 1
+     "a": 1,
+     "e": "过敏等饮食限制是 dietary restrictions。vegetarian 只是素食，另两项不能搭配 restrictions。"
     },
     {
      "t": "c",
@@ -590,7 +610,8 @@
       "cater",
       "volunteer for"
      ],
-     "a": 0
+     "a": 0,
+     "e": "公司赞助马拉松用 sponsor。admit 是承认，cater 是承办餐饮，volunteer for 是自愿参加。"
     },
     {
      "t": "c",
@@ -601,7 +622,8 @@
       "beverage",
       "luncheon"
      ],
-     "a": 1
+     "a": 1,
+     "e": "为买电脑筹款举办的是募捐活动 fundraiser。refreshment 是茶点，luncheon 是午餐会。"
     },
     {
      "t": "f",
@@ -738,7 +760,8 @@
         "It is on Monday.",
         "It can be booked online."
        ],
-       "a": 0
+       "a": 0,
+       "e": "行程表的脚注说渡轮游是自选项目，要当面预订，所以不是必须参加，也不能网上订。"
       },
       {
        "t": "c",
@@ -748,7 +771,8 @@
         "On Wednesday afternoon",
         "On Wednesday morning"
        ],
-       "a": 1
+       "a": 1,
+       "e": "按行程表，Mr. Ford 周三下午离开温哥华。看错行就会选成周二晚上或周三上午。"
       },
       {
        "t": "c",
@@ -758,7 +782,8 @@
         "$45",
         "$70"
        ],
-       "a": 0
+       "a": 0,
+       "e": "脚注说儿童半价，午餐游船 70 美元，孩子付 35 美元。"
       }
      ]
     },
@@ -828,7 +853,8 @@
         "Room B",
         "Room C"
        ],
-       "a": 1
+       "a": 1,
+       "e": "培训在 B 室，所以写信人在 Room B。A 室开预算会，C 室接待客户。"
       },
       {
        "t": "c",
@@ -838,7 +864,8 @@
         "The city walk",
         "The landmark bus tour"
        ],
-       "a": 2
+       "a": 2,
+       "e": "第二贵的是 35 美元的地标巴士游。夜游最贵，城市步行最便宜。"
       },
       {
        "t": "c",
@@ -848,7 +875,8 @@
         "Request the call at midnight",
         "Call the hotel at 6 a.m."
        ],
-       "a": 0
+       "a": 0,
+       "e": "叫醒服务要在晚上 11 点前预约，他半夜才回来，所以要提前预约。"
       }
      ]
     },
@@ -867,7 +895,8 @@
       "Landmark",
       "Cruise"
      ],
-     "a": 1
+     "a": 1,
+     "e": "航站楼是 Terminal。Ferry 是渡轮，Landmark 是地标，Cruise 是游船。"
     },
     {
      "t": "c",
@@ -878,7 +907,8 @@
       "terminal",
       "landmark"
      ],
-     "a": 0
+     "a": 0,
+     "e": "过河去岛上坐渡轮 ferry。per diem 是每日津贴，terminal 是航站楼。"
     },
     {
      "t": "c",
@@ -889,7 +919,8 @@
       "landmarks",
       "tour guides"
      ],
-     "a": 2
+     "a": 2,
+     "e": "埃菲尔铁塔是著名地标 landmarks。cruises 是游船，terminals 是航站楼。"
     },
     {
      "t": "c",
@@ -900,7 +931,8 @@
       "wake-up call",
       "per diem"
      ],
-     "a": 0
+     "a": 0,
+     "e": "交通拥堵的时段是高峰期 rush hour。jet lag 是时差反应，per diem 是每日津贴。"
     },
     {
      "t": "c",
@@ -911,7 +943,8 @@
       "terminal",
       "per diem"
      ],
-     "a": 3
+     "a": 3,
+     "e": "出差每天六十美元餐补是 per diem。另三项是地标、游船、航站楼。"
     },
     {
      "t": "f",
@@ -1054,7 +1087,8 @@
         "The proposal was reviewed.",
         "The proposal was delayed."
        ],
-       "a": 0
+       "a": 0,
+       "e": "turned down 意为拒绝，等于 rejected。不是审查，也不是推迟。"
       },
       {
        "t": "c",
@@ -1064,7 +1098,8 @@
         "Review a document",
         "Sign a contract"
        ],
-       "a": 1
+       "a": 1,
+       "e": "go over 意为仔细查看，即审阅文件。不是取消会议或签合同。"
       },
       {
        "t": "c",
@@ -1074,7 +1109,8 @@
         "The blue model is the most popular.",
         "The blue model is currently unavailable."
        ],
-       "a": 2
+       "a": 2,
+       "e": "run out of 意为卖完了，即目前没货。不是打折，也没说最受欢迎。"
       },
       {
        "t": "c",
@@ -1084,7 +1120,8 @@
         "Close an office",
         "Become responsible for an office"
        ],
-       "a": 2
+       "a": 2,
+       "e": "take over 意为接管，即负责东京办公室。不是度假，也不是关闭办公室。"
       }
      ]
     },
@@ -1158,7 +1195,8 @@
         "speak to",
         "write to"
        ],
-       "a": 1
+       "a": 1,
+       "e": "address the staff 意为对员工讲话，等于 speak to。deal with 是处理问题时的意思。"
       },
       {
        "t": "c",
@@ -1168,7 +1206,8 @@
         "topic",
         "edition"
        ],
-       "a": 2
+       "a": 2,
+       "e": "杂志的三月号是 edition。issue 在这里不是问题或话题。"
       },
       {
        "t": "c",
@@ -1178,7 +1217,8 @@
         "includes",
         "reports on"
        ],
-       "a": 1
+       "a": 1,
+       "e": "covers entry 指包含入场，等于 includes。hides 是遮盖，reports on 是报道。"
       }
      ]
     },
@@ -1197,7 +1237,8 @@
       "put off",
       "carried out"
      ],
-     "a": 2
+     "a": 2,
+     "e": "因主管生病推迟会议用 put off。turned down 是拒绝，taken over 是接管，carried out 是执行。"
     },
     {
      "t": "c",
@@ -1208,7 +1249,8 @@
       "hand in",
       "run out of"
      ],
-     "a": 1
+     "a": 1,
+     "e": "安装新电脑用 set up。put off 是推迟，hand in 是提交，run out of 是用完。"
     },
     {
      "t": "c",
@@ -1219,7 +1261,8 @@
       "make up for",
       "hand in"
      ],
-     "a": 3
+     "a": 3,
+     "e": "提交工时表用 hand in。look into 是调查，go over 是审阅，make up for 是弥补。"
     },
     {
      "t": "c",
@@ -1230,7 +1273,8 @@
       "accounting for",
       "running out of"
      ],
-     "a": 1
+     "a": 1,
+     "e": "调查火灾原因用 look into。另三项是弥补、解释、用完。"
     },
     {
      "t": "c",
@@ -1241,7 +1285,8 @@
       "take over",
       "keep track of"
      ],
-     "a": 3
+     "a": 3,
+     "e": "没有表格很难记录开支，用 keep track of。另三项是拒绝、推迟、接管。"
     },
     {
      "t": "f",
@@ -1381,7 +1426,8 @@
         "To inform customers about a product problem",
         "To advertise a new coffee maker"
        ],
-       "a": 1
+       "a": 1,
+       "e": "通知标题是产品召回，目的是告知产品问题。不是涨价，也不是推销新咖啡机。"
       },
       {
        "t": "c",
@@ -1472,7 +1518,8 @@
         "Prices will rise next month.",
         "Prices never change."
        ],
-       "a": 0
+       "a": 0,
+       "e": "subject to change 表示价格可能变动，涨跌都有可能。没说下月涨价。"
       },
       {
        "t": "c",
@@ -1482,7 +1529,8 @@
         "It is popular.",
         "It is no longer made."
        ],
-       "a": 1
+       "a": 1,
+       "e": "需求大导致送货慢，说明产品很受欢迎。没提价格，也没停产。"
       },
       {
        "t": "c",
@@ -1492,7 +1540,8 @@
         "It is trusted in its field.",
         "It will sell the building."
        ],
-       "a": 1
+       "a": 1,
+       "e": "reputable 加上四十年经验，说明这家公司在业内值得信赖。不是新公司，也不卖楼。"
       }
      ]
     },
@@ -1511,7 +1560,8 @@
       "batch",
       "component"
      ],
-     "a": 2
+     "a": 2,
+     "e": "每一批产品是 batch。defect 是缺陷，inspection 是检查，component 是部件。"
     },
     {
      "t": "c",
@@ -1522,7 +1572,8 @@
       "defect",
       "component"
      ],
-     "a": 3
+     "a": 3,
+     "e": "发动机是汽车最重要的部件 component。另三项是检查、批次、缺陷。"
     },
     {
      "t": "c",
@@ -1533,7 +1584,8 @@
       "be subject to",
       "in the event of"
      ],
-     "a": 1
+     "a": 1,
+     "e": "遵守法规用 comply with。be subject to 后面接受约束的对象，另两项不是动词。"
     },
     {
      "t": "c",
@@ -1544,7 +1596,8 @@
       "At no extra charge",
       "In the event of"
      ],
-     "a": 3
+     "a": 3,
+     "e": "In the event of 表示如果发生，后接 fire。另三项不能接名词表示条件。"
     },
     {
      "t": "c",
@@ -1555,7 +1608,8 @@
       "batch",
       "quality control"
      ],
-     "a": 3
+     "a": 3,
+     "e": "检查每件产品的是质检团队 quality control。另三项不能修饰 team。"
     },
     {
      "t": "f",
@@ -1669,7 +1723,7 @@
       "To announce a new hotel"
      ],
      "a": 1,
-     "e": "",
+     "e": "这则启事在招聘活动协调员。宴会只是工作内容，酒店也不是新开的。",
      "rdq": true
     },
     {
@@ -1705,7 +1759,7 @@
       "reduce"
      ],
      "a": 0,
-     "e": "",
+     "e": "keep track of 意为跟踪记录，近义 monitor。不是支付，也不是削减。",
      "rdq": true
     },
     {
@@ -1751,7 +1805,8 @@
      "To confirm a booking",
      "To request a payment"
     ],
-    "a": 1
+    "a": 1,
+    "e": "信里写确认宴会厅的预订。没有取消活动，也没要求付款。"
    },
    {
     "t": "c",
@@ -1761,7 +1816,8 @@
      "Some laptops are discounted.",
      "All laptops are 40% off."
     ],
-    "a": 1
+    "a": 1,
+    "e": "Up to 40% on selected laptops 指部分笔记本打折。不是全部，也不是免费。"
    },
    {
     "t": "c",
@@ -1771,7 +1827,8 @@
      "Monday",
      "Wednesday"
     ],
-    "a": 0
+    "a": 0,
+    "e": "报告周三交，前一天是周二。周一是培训。"
    },
    {
     "t": "c",
@@ -1781,7 +1838,8 @@
      "The launch was successful.",
      "The launch has been postponed."
     ],
-    "a": 2
+    "a": 2,
+    "e": "put off 意为推迟，等于 postponed。不是永久取消，也不是已经成功发布。"
    },
    {
     "t": "c",
@@ -1791,7 +1849,8 @@
      "includes",
      "protects"
     ],
-    "a": 1
+    "a": 1,
+    "e": "费用包含午餐和材料，covers 在这里等于 includes。不是报道，也不是保护。"
    },
    {
     "t": "c",
@@ -1801,7 +1860,8 @@
      "Attendance is recommended.",
      "Attendance is required."
     ],
-    "a": 1
+    "a": 1,
+    "e": "encouraged 表示鼓励参加，即推荐但不强制。也没说只限经理。"
    },
    {
     "t": "c",
@@ -1811,7 +1871,8 @@
      "A degree",
      "Work experience"
     ],
-    "a": 0
+    "a": 0,
+    "e": "要求是金融学位和三年经验，没提第二语言。"
    },
    {
     "t": "c",
@@ -1821,7 +1882,8 @@
      "operates",
      "hurries"
     ],
-    "a": 1
+    "a": 1,
+    "e": "渡轮每三十分钟一班，runs 等于 operates。不是管理，也不是匆忙。"
    },
    {
     "t": "tr",
