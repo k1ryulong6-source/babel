@@ -1,69 +1,629 @@
 {
-  "unit": "en.1.7",
-  "questions": [
-    {"l": 1, "t": "c", "q": "I was ___ to hear that my wife got the job. I wanted to tell everyone.", "o": ["excited", "exciting", "tired", "tiring"], "e": "听到好消息感到兴奋用 excited，exciting 指令人兴奋。"},
-    {"l": 1, "t": "c", "q": "The new system was ___ to use. I didn't know what to do first.", "o": ["confusing", "confused", "excited", "surprised"], "e": "系统让人困惑，用 confusing；confused 形容人的感受。"},
-    {"l": 1, "t": "c", "q": "The whole class was ___ by the news. No one thought the school would close.", "o": ["surprised", "surprising", "exciting", "interesting"], "e": "全班听到消息感到意外，用 surprised；surprising 描述消息。"},
-    {"l": 1, "t": "c", "q": "The service at this shop is very ___, and I always want to come back.", "o": ["good", "well", "hardly", "lately"], "e": "形容店里的服务用 good；well 作形容词时指身体好。"},
-    {"l": 1, "t": "c", "q": "I go to work by car now. I ___ ever take the bus.", "o": ["hardly", "hard", "late", "lately"], "e": "hardly ever 指几乎从不；hard 表示努力，不能表达频率。"},
-    {"l": 1, "t": "c", "q": "We got to the meeting ten minutes ___ and missed the first part.", "o": ["late", "lately", "hard", "hardly"], "e": "ten minutes late 表示晚了十分钟；lately 指最近。"},
-    {"l": 1, "t": "f", "q": "We were tired after the trip. It was a ___ trip. (Use the -ing adjective.)", "a": ["tiring"], "e": "旅途让人疲倦，用完整的形容词 tiring 修饰 trip；tired 说明我们当时的感受。"},
-    {"l": 1, "t": "f", "q": "I haven't had much time to read ___. (Use the form of late that means recently.)", "a": ["lately"], "e": "句子说最近没多少时间读书，用 lately；late 指时间晚，不能表示最近这段时间。"},
-    {"l": 1, "t": "tr", "zh": "看完那本书后，我对艺术产生了兴趣。", "a": ["I became interested in art after I read that book.", "After I read that book, I became interested in art.", "I got interested in art after I read that book."], "e": "用 became 或 got 表示兴趣是后来产生的。人的感受用 interested，感兴趣的对象用 in 引出。"},
-    {"l": 1, "t": "tr", "zh": "她学习很努力，因为她想找一份新工作。", "a": ["She studies hard because she wants to find a new job.", "Because she wants to find a new job, she studies hard.", "She works hard at her studies because she wants to find a new job."], "e": "hard 作副词紧跟 studies 或 works，表示努力。hardly 是几乎不，用它会把学习的积极程度说反。"},
-    {"l": 1, "t": "o", "a": "His wife has a strong voice.", "zh": "他的妻子嗓音洪亮。", "e": "His wife 作主语，has 作谓语。strong 修饰 voice，要放在名词前面。冠词 a 放在 strong 前。"},
-    {"l": 1, "t": "dict", "a": "We made an effort to understand the whole story.", "e": "made an effort 表示付出了努力，别漏听单数 effort 前的 an。whole 修饰 story，表示整个故事。"},
-
-    {"l": 2, "t": "c", "q": "This window is bigger than every other window in the house. It's the ___ of them all.", "o": ["biggest", "bigger", "big", "most big"], "e": "从所有窗中选最大，用最高级 biggest，不能用比较级 bigger。"},
-    {"l": 2, "t": "c", "q": "My last report had a lot of mistakes. This one has just one, so it's much ___.", "o": ["better", "best", "good", "more good"], "e": "与上份报告相比用 better；much 修饰比较级，good 的变化不规则。"},
-    {"l": 2, "t": "c", "q": "We spend ___ money on food now than we did last year.", "o": ["less", "little", "least", "the least"], "e": "than 引出去年，用比较级 less；least 表示最少。"},
-    {"l": 2, "t": "c", "q": "We tried to leave as ___ as the other team, but we had to wait for our car.", "o": ["early", "earlier", "earliest", "the earliest"], "e": "两个 as 之间用副词原级 early；earlier 是比较级。"},
-    {"l": 2, "t": "c", "q": "I can't see as ___ as I could last year.", "o": ["well", "better", "best", "the best"], "e": "用副词原级 well 修饰 see；better 和 best 都已变级。"},
-    {"l": 2, "t": "c", "q": "I paid the same price ___ you did, but I got a bigger room.", "o": ["as", "than", "to", "of"], "e": "同样的价格用 the same price as；than 跟比较级。"},
-    {"l": 2, "t": "f", "q": "The new system has a lot of problems. It's much ___ (bad) than the old one.", "a": ["worse"], "e": "than 表明是在和旧系统比较。bad 的比较级是 worse，worst 留给最高级。"},
-    {"l": 2, "t": "f", "q": "We have very little time. Please explain your decision as ___ (quick) as possible.", "a": ["quickly"], "e": "explain 是动作，用副词 quickly 修饰。两个 as 之间放原级，不能用 more quickly。"},
-    {"l": 2, "t": "tr", "zh": "这份工作比我上一份工作更累人。", "a": ["This job is more tiring than my last one.", "This job is more tiring than my last job.", "My last job was less tiring than this one."], "e": "tiring 表示让人累，比较时用 more tiring。反过来比较可用 less tiring，同时交换两份工作的位置。"},
-    {"l": 2, "t": "tr", "zh": "我儿子的房间没有我的房间大。", "a": ["My son's room isn't as big as mine.", "My son's room is not as big as my room.", "My son's room is smaller than mine."], "e": "用 not as big as 表示没有那么大，两个 as 之间用 big。改用 smaller 时，比较对象由 than 引出。"},
-    {"l": 2, "t": "o", "a": "We need your decision as soon as possible.", "zh": "我们需要你尽快作出决定。", "e": "need 后接宾语 your decision，句末加 as soon as possible 表示尽快。两个 as 中间用原级 soon。"},
-    {"l": 2, "t": "dict", "a": "This is the worst place to wait for a bus.", "e": "the worst 是 bad 的最高级，别听成比较级 worse。wait for 后接所等的对象 a bus。"},
-
-    {"l": 3, "t": "c", "q": "The company will call you back ___ 2:30 tomorrow.", "o": ["at", "on", "in", "of"], "e": "2:30 是具体时刻，用 at；on 用于某一天，in 用于较长时段。"},
-    {"l": 3, "t": "c", "q": "We usually drive, but ___ Friday morning we're taking the train.", "o": ["on", "at", "in", "to"], "e": "周五上午属于特定的一天，用 on；泛指上午才说 in the morning。"},
-    {"l": 3, "t": "c", "q": "A lot of people come to this town ___ July. The weather is good that month.", "o": ["in", "on", "at", "of"], "e": "July 是月份，用 in；on 接具体日期，at 接时刻。"},
-    {"l": 3, "t": "c", "q": "Please put the photo up ___ the wall in my office.", "o": ["on", "in", "at", "of"], "e": "照片要贴在墙面上，用 on；in 表示在墙内，at 只指出位置。"},
-    {"l": 3, "t": "c", "q": "The office door is closed. We're standing ___ the door. We can't go in yet.", "o": ["at", "in", "on", "to"], "e": "站在门口用 at 表示位置；in 指内部，on 指表面。"},
-    {"l": 3, "t": "c", "q": "I left the book ___ the car, on the back seat.", "o": ["in", "on", "at", "by"], "e": "后座在车内，用 in；on the car 指在车的外表面上。"},
-    {"l": 3, "t": "f", "q": "We talked about the new road yesterday. We'll talk about it again ___. (Two words for the week after this one.)", "a": ["next week"], "e": "next week 整体作时间状语，直接放在句末。前面加 in 或 on 都是多余的。"},
-    {"l": 3, "t": "f", "q": "I don't drive, so I go to work ___ bus. (One preposition.)", "a": ["by"], "e": "by bus 表示通勤方式，bus 前不加冠词。on the bus 说的是人在车上，on bus 少了冠词。"},
-    {"l": 3, "t": "tr", "zh": "我周六上午没空，但晚上有空。", "a": ["I'm not free on Saturday morning, but I'm free in the evening.", "I am not free on Saturday morning, but I am free in the evening.", "I'm not free Saturday morning, but I'm free in the evening."], "e": "明确说周六上午时可用 on，美式口语也可省略。后半句只说 the evening，前面用 in。"},
-    {"l": 3, "t": "tr", "zh": "火车上人很多，所以我们站了一个小时。", "a": ["There were a lot of people on the train, so we stood for an hour.", "There were lots of people on the train, so we stood for an hour.", "There were many people on the train, so we stood for an hour."], "e": "人在火车上用 on the train，by train 表示乘火车这一方式。站了一小时是持续时长，用 for an hour。"},
-    {"l": 3, "t": "o", "a": "Both classes start at the same time.", "zh": "两节课同时开始。", "e": "Both classes 是复数，动词用 start，不加 s。at the same time 整体放在句末，表示同时。"},
-    {"l": 3, "t": "dict", "a": "There's a great view of the town from this road.", "e": "a great view of the town 说明能看到镇上的好景色，from this road 交代观看的位置。留意弱读的 of。"},
-
-    {"l": 4, "t": "c", "q": "Because the room was full, ___ the meeting in another room.", "o": ["we had", "so we had", "because we had", "and we had"], "e": "Because 已引出原因，逗号后直接接主句；再加 so 会多一个连词。"},
-    {"l": 4, "t": "c", "q": "Although the new model costs less, ___ the old one.", "o": ["I like", "but I like", "so I like", "although I like"], "e": "Although 已表让步，主句直接用 I like，不能再加 but。"},
-    {"l": 4, "t": "c", "q": "___ the office was closed all day, we called the next morning.", "o": ["Because", "Because of", "So", "But"], "e": "办公室关门是原因，主谓齐全，用 Because；Because of 接名词。"},
-    {"l": 4, "t": "c", "q": "The price went up ___ the new tax.", "o": ["because of", "because", "although", "so"], "e": "新税是涨价的原因，名词前用 because of；because 接分句。"},
-    {"l": 4, "t": "c", "q": "We decided to join the program ___ its high price.", "o": ["despite", "although", "because", "so"], "e": "虽贵仍参加，名词短语前用 despite；although 要接分句。"},
-    {"l": 4, "t": "c", "q": "The office was closed, so ___ an email.", "o": ["I sent", "because I sent", "although I sent", "and I sent"], "e": "so 已引出结果，后面直接写 I sent；再加连词会破坏结构。"},
-    {"l": 4, "t": "f", "q": "A: Why didn't you join us for lunch? B: ___ I had to finish a report. (Use the word that can also go before of.)", "a": ["Because"], "e": "回答 Why 时，Because 可以直接引出有主语 I 和谓语 had 的原因分句。because of 后面接名词短语。"},
-    {"l": 4, "t": "f", "q": "I like the new model. My wife likes it ___ well. (Add one word to mean also.)", "a": ["as"], "e": "as well 放在句末表示也。well 单独使用表示好，不能表达妻子也喜欢。"},
-    {"l": 4, "t": "tr", "zh": "因为我弄丢了钥匙，我就给妻子打了电话。", "a": ["Because I lost my keys, I called my wife.", "I called my wife because I lost my keys.", "I lost my keys, so I called my wife."], "e": "because 引出丢钥匙这个原因，后面接完整分句。用 so 时先写原因再写结果，同一对分句只选一种接法。"},
-    {"l": 4, "t": "tr", "zh": "虽然服务不错，我还是不喜欢这家店。", "a": ["Although the service is good, I don't like this shop.", "The service is good, but I still don't like this shop.", "I don't like this shop, although the service is good."], "e": "although 引出服务好的让步分句。也可以先写服务好，再用 but 转向不喜欢店这一事实，两种连词择一。"},
-    {"l": 4, "t": "o", "a": "The shop was busy because of the low prices.", "zh": "因为价格低，这家店生意很好。", "e": "先组成 The shop was busy，再接原因。the low prices 是名词短语，要保留 because 后的 of。"},
-    {"l": 4, "t": "dict", "a": "We sell not only books but also games.", "e": "not only 和 but also 分别放在 books 和 games 前面，两边都是 sell 的宾语。注意不要漏听 also。"},
-
-    {"l": 5, "t": "c", "q": "The director might ___ the day of the meeting.", "o": ["change", "changes", "changing", "to change"], "e": "might 后用原形 change，主语是单数也不加 s，更不加 to。"},
-    {"l": 5, "t": "c", "q": "What time ___ be back at the office?", "o": ["should I", "I should", "do I should", "should I to"], "e": "问句把 should 放在 I 前面，直接接 be，无需 do 或 to。"},
-    {"l": 5, "t": "c", "q": "There isn't much space here. We ___ move the table before the meeting, or there won't be room for everyone.", "o": ["had better", "had better to", "had better moving", "have better"], "e": "地方不够，最好先搬桌子。had better 后直接用原形 move。"},
-    {"l": 5, "t": "c", "q": "You may take photos outside the building. The sign in this room says 'No photos,' so you ___ take any here.", "o": ["mustn't", "don't have to", "may", "have to"], "e": "标牌禁止拍照，用 mustn't；don't have to 只是不用拍。"},
-    {"l": 5, "t": "c", "q": "Black shoes are fine, and white shoes are fine too. You ___ wear white shoes.", "o": ["don't have to", "mustn't", "must", "can't"], "e": "白鞋可穿可不穿，用 don't have to；mustn't 是禁止。"},
-    {"l": 5, "t": "c", "q": "The game can't start until the director checks every player's name, so the director ___ check the names first.", "o": ["has to", "doesn't have to", "mustn't", "might"], "e": "核对名字是开赛条件，用 has to；might 只表示可能。"},
-    {"l": 5, "t": "f", "q": "The director says we can't ___ (recorded) the meeting.", "a": ["record"], "e": "can't 已经表达不能，后面的动作直接用原形 record。recorded 的过去式词尾要去掉。"},
-    {"l": 5, "t": "f", "q": "Our school says all new students ___ write their names on this paper. (Use a form of have.)", "a": ["have to"], "e": "按学校规定必须写名字，填完整的 have to。students 是复数，不能用 has to。"},
-    {"l": 5, "t": "tr", "zh": "能请你把这张纸交给负责人吗？", "a": ["Could you give this paper to the director?", "Could you give the director this paper?"], "e": "礼貌请求把 Could 放在 you 前，接原形 give。先说纸再说收件人时，用 to 引出收件人。"},
-    {"l": 5, "t": "tr", "zh": "你最好现在打电话，否则就太晚了。", "a": ["You'd better call now, or it will be too late.", "You had better call now, or it will be too late.", "You'd better call now, or it'll be too late."], "e": "这里提醒不及时行动的后果，用 had better 接原形 call。You'd 在这里是 You had 的缩写。"},
-    {"l": 5, "t": "o", "a": "You mustn't put your bag on the ground.", "zh": "你不许把包放在地上。", "e": "禁令用 mustn't，紧接原形 put，再接宾语和地点。don't have to 只表示不必。"},
-    {"l": 5, "t": "dict", "a": "You don't have to bring your own paper.", "e": "don't have to 表示无需自带，允许带。听写时把弱读的 to 写全，后面接原形 bring。"}
-  ]
+ "unit": "en.1.7",
+ "questions": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "I was ___ to hear that my wife got the job. I wanted to tell everyone.",
+   "o": [
+    "excited",
+    "exciting",
+    "tired",
+    "tiring"
+   ],
+   "e": "听到好消息感到兴奋用 excited，exciting 指令人兴奋。"
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The new system was ___ to use. I didn't know what to do first.",
+   "o": [
+    "confusing",
+    "confused",
+    "excited",
+    "surprised"
+   ],
+   "e": "系统让人困惑，用 confusing；confused 形容人的感受。"
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The whole class was ___ by the news. No one thought the school would close.",
+   "o": [
+    "surprised",
+    "surprising",
+    "exciting",
+    "interesting"
+   ],
+   "e": "全班听到消息感到意外，用 surprised；surprising 描述消息。"
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The service at this shop is very ___, and I always want to come back.",
+   "o": [
+    "good",
+    "well",
+    "hardly",
+    "lately"
+   ],
+   "e": "形容店里的服务用 good；well 作形容词时指身体好。"
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "I go to work by car now. I ___ ever take the bus.",
+   "o": [
+    "hardly",
+    "hard",
+    "late",
+    "lately"
+   ],
+   "e": "hardly ever 指几乎从不；hard 表示努力，不能表达频率。"
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "We got to the meeting ten minutes ___ and missed the first part.",
+   "o": [
+    "late",
+    "lately",
+    "hard",
+    "hardly"
+   ],
+   "e": "ten minutes late 表示晚了十分钟；lately 指最近。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "We were tired after the trip. It was a ___ trip. (Use the -ing adjective.)",
+   "a": [
+    "tiring"
+   ],
+   "e": "旅途让人疲倦，用完整的形容词 tiring 修饰 trip；tired 说明我们当时的感受。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "I haven't had much time to read ___. (Use the form of late that means recently.)",
+   "a": [
+    "lately"
+   ],
+   "e": "句子说最近没多少时间读书，用 lately；late 指时间晚，不能表示最近这段时间。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "看完那本书后，我对艺术产生了兴趣。",
+   "a": [
+    "I became interested in art after I read that book.",
+    "After I read that book, I became interested in art.",
+    "I got interested in art after I read that book."
+   ],
+   "e": "用 became 或 got 表示兴趣是后来产生的。人的感受用 interested，感兴趣的对象用 in 引出。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "她学习很努力，因为她想找一份新工作。",
+   "a": [
+    "She studies hard because she wants to find a new job.",
+    "Because she wants to find a new job, she studies hard.",
+    "She works hard at her studies because she wants to find a new job."
+   ],
+   "e": "hard 作副词紧跟 studies 或 works，表示努力。hardly 是几乎不，用它会把学习的积极程度说反。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "His wife has a strong voice.",
+   "zh": "他的妻子嗓音洪亮。",
+   "e": "His wife 作主语，has 作谓语。strong 修饰 voice，要放在名词前面。冠词 a 放在 strong 前。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "We made an effort to understand the whole story.",
+   "e": "made an effort 表示付出了努力，别漏听单数 effort 前的 an。whole 修饰 story，表示整个故事。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "This window is bigger than every other window in the house. It's the ___ of them all.",
+   "o": [
+    "biggest",
+    "bigger",
+    "big",
+    "most big"
+   ],
+   "e": "从所有窗中选最大，用最高级 biggest，不能用比较级 bigger。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "My last report had a lot of mistakes. This one has just one, so it's much ___.",
+   "o": [
+    "better",
+    "best",
+    "good",
+    "more good"
+   ],
+   "e": "与上份报告相比用 better；much 修饰比较级，good 的变化不规则。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We spend ___ money on food now than we did last year.",
+   "o": [
+    "less",
+    "little",
+    "least",
+    "the least"
+   ],
+   "e": "than 引出去年，用比较级 less；least 表示最少。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We tried to leave as ___ as the other team, but we had to wait for our car.",
+   "o": [
+    "early",
+    "earlier",
+    "earliest",
+    "the earliest"
+   ],
+   "e": "两个 as 之间用副词原级 early；earlier 是比较级。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I can't see as ___ as I could last year.",
+   "o": [
+    "well",
+    "better",
+    "best",
+    "the best"
+   ],
+   "e": "用副词原级 well 修饰 see；better 和 best 都已变级。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I paid the same price ___ you did, but I got a bigger room.",
+   "o": [
+    "as",
+    "than",
+    "to",
+    "of"
+   ],
+   "e": "同样的价格用 the same price as；than 跟比较级。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "The new system has a lot of problems. It's much ___ (bad) than the old one.",
+   "a": [
+    "worse"
+   ],
+   "e": "than 表明是在和旧系统比较。bad 的比较级是 worse，worst 留给最高级。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "We have very little time. Please explain your decision as ___ (quick) as possible.",
+   "a": [
+    "quickly"
+   ],
+   "e": "explain 是动作，用副词 quickly 修饰。两个 as 之间放原级，不能用 more quickly。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "这份工作比我上一份工作更累人。",
+   "a": [
+    "This job is more tiring than my last one.",
+    "This job is more tiring than my last job.",
+    "My last job was less tiring than this one."
+   ],
+   "e": "tiring 表示让人累，比较时用 more tiring。反过来比较可用 less tiring，同时交换两份工作的位置。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我儿子的房间没有我的房间大。",
+   "a": [
+    "My son's room isn't as big as mine.",
+    "My son's room is not as big as my room.",
+    "My son's room is smaller than mine."
+   ],
+   "e": "用 not as big as 表示没有那么大，两个 as 之间用 big。改用 smaller 时，比较对象由 than 引出。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "We need your decision as soon as possible.",
+   "zh": "我们需要你尽快作出决定。",
+   "e": "need 后接宾语 your decision，句末加 as soon as possible 表示尽快。两个 as 中间用原级 soon。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "This is the worst place to wait for a bus.",
+   "e": "the worst 是 bad 的最高级，别听成比较级 worse。wait for 后接所等的对象 a bus。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The company will call you back ___ 2:30 tomorrow.",
+   "o": [
+    "at",
+    "on",
+    "in",
+    "of"
+   ],
+   "e": "2:30 是具体时刻，用 at；on 用于某一天，in 用于较长时段。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "We usually drive, but ___ Friday morning we're taking the train.",
+   "o": [
+    "on",
+    "at",
+    "in",
+    "to"
+   ],
+   "e": "周五上午属于特定的一天，用 on；泛指上午才说 in the morning。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "A lot of people come to this town ___ July. The weather is good that month.",
+   "o": [
+    "in",
+    "on",
+    "at",
+    "of"
+   ],
+   "e": "July 是月份，用 in；on 接具体日期，at 接时刻。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Please put the photo up ___ the wall in my office.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "of"
+   ],
+   "e": "照片要贴在墙面上，用 on；in 表示在墙内，at 只指出位置。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The office door is closed. We're standing ___ the door. We can't go in yet.",
+   "o": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "e": "站在门口用 at 表示位置；in 指内部，on 指表面。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I left the book ___ the car, on the back seat.",
+   "o": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "e": "后座在车内，用 in；on the car 指在车的外表面上。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "We talked about the new road yesterday. We'll talk about it again ___. (Two words for the week after this one.)",
+   "a": [
+    "next week"
+   ],
+   "e": "next week 整体作时间状语，直接放在句末。前面加 in 或 on 都是多余的。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "I don't drive, so I go to work ___ bus. (One preposition.)",
+   "a": [
+    "by"
+   ],
+   "e": "by bus 表示通勤方式，bus 前不加冠词。on the bus 说的是人在车上，on bus 少了冠词。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我周六上午没空，但晚上有空。",
+   "a": [
+    "I'm not free on Saturday morning, but I'm free in the evening.",
+    "I am not free on Saturday morning, but I am free in the evening.",
+    "I'm not free Saturday morning, but I'm free in the evening."
+   ],
+   "e": "明确说周六上午时可用 on，美式口语也可省略。后半句只说 the evening，前面用 in。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "火车上人很多，所以我们站了一个小时。",
+   "a": [
+    "There were a lot of people on the train, so we stood for an hour.",
+    "There were lots of people on the train, so we stood for an hour.",
+    "There were many people on the train, so we stood for an hour."
+   ],
+   "e": "人在火车上用 on the train，by train 表示乘火车这一方式。站了一小时是持续时长，用 for an hour。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Both classes start at the same time.",
+   "zh": "两节课同时开始。",
+   "e": "Both classes 是复数，动词用 start，不加 s。at the same time 整体放在句末，表示同时。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "There's a great view of the town from this road.",
+   "e": "a great view of the town 说明能看到镇上的好景色，from this road 交代观看的位置。留意弱读的 of。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Because the room was full, ___ the meeting in another room.",
+   "o": [
+    "we had",
+    "so we had",
+    "because we had",
+    "and we had"
+   ],
+   "e": "Because 已引出原因，逗号后直接接主句；再加 so 会多一个连词。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Although the new model costs less, ___ the old one.",
+   "o": [
+    "I like",
+    "but I like",
+    "so I like",
+    "although I like"
+   ],
+   "e": "Although 已表让步，主句直接用 I like，不能再加 but。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "___ the office was closed all day, we called the next morning.",
+   "o": [
+    "Because",
+    "Because of",
+    "So",
+    "But"
+   ],
+   "e": "办公室关门是原因，主谓齐全，用 Because；Because of 接名词。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The price went up ___ the new tax.",
+   "o": [
+    "because of",
+    "because",
+    "although",
+    "so"
+   ],
+   "e": "新税是涨价的原因，名词前用 because of；because 接分句。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "We decided to join the program ___ its high price.",
+   "o": [
+    "despite",
+    "although",
+    "because",
+    "so"
+   ],
+   "e": "虽贵仍参加，名词短语前用 despite；although 要接分句。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The office was closed, so ___ an email.",
+   "o": [
+    "I sent",
+    "because I sent",
+    "although I sent",
+    "and I sent"
+   ],
+   "e": "so 已引出结果，后面直接写 I sent；再加连词会破坏结构。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "A: Why didn't you join us for lunch? B: ___ I had to finish a report. (Use the word that can also go before of.)",
+   "a": [
+    "Because"
+   ],
+   "e": "回答 Why 时，Because 可以直接引出有主语 I 和谓语 had 的原因分句。because of 后面接名词短语。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "I like the new model. My wife likes it ___ well. (Add one word to mean also.)",
+   "a": [
+    "as"
+   ],
+   "e": "as well 放在句末表示也。well 单独使用表示好，不能表达妻子也喜欢。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "因为我弄丢了钥匙，我就给妻子打了电话。",
+   "a": [
+    "Because I lost my keys, I called my wife.",
+    "I called my wife because I lost my keys.",
+    "I lost my keys, so I called my wife."
+   ],
+   "e": "because 引出丢钥匙这个原因，后面接完整分句。用 so 时先写原因再写结果，同一对分句只选一种接法。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "虽然服务不错，我还是不喜欢这家店。",
+   "a": [
+    "Although the service is good, I don't like this shop.",
+    "The service is good, but I still don't like this shop.",
+    "I don't like this shop, although the service is good."
+   ],
+   "e": "although 引出服务好的让步分句。也可以先写服务好，再用 but 转向不喜欢店这一事实，两种连词择一。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "The shop was busy because of the low prices.",
+   "zh": "因为价格低，这家店生意很好。",
+   "e": "先组成 The shop was busy，再接原因。the low prices 是名词短语，要保留 because 后的 of。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "We sell not only books but also games.",
+   "e": "not only 和 but also 分别放在 books 和 games 前面，两边都是 sell 的宾语。注意不要漏听 also。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The director might ___ the day of the meeting.",
+   "o": [
+    "change",
+    "changes",
+    "changing",
+    "to change"
+   ],
+   "e": "might 后用原形 change，主语是单数也不加 s，更不加 to。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "What time ___ be back at the office?",
+   "o": [
+    "should I",
+    "I should",
+    "do I should",
+    "should I to"
+   ],
+   "e": "问句把 should 放在 I 前面，直接接 be，无需 do 或 to。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "There isn't much space here. We ___ move the table before the meeting, or there won't be room for everyone.",
+   "o": [
+    "had better",
+    "had better to",
+    "had better moving",
+    "have better"
+   ],
+   "e": "地方不够，最好先搬桌子。had better 后直接用原形 move。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "You may take photos outside the building. The sign in this room says 'No photos,' so you ___ take any here.",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "may",
+    "have to"
+   ],
+   "e": "标牌禁止拍照，用 mustn't；don't have to 只是不用拍。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Black shoes are fine, and white shoes are fine too. You ___ wear white shoes.",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "must",
+    "can't"
+   ],
+   "e": "白鞋可穿可不穿，用 don't have to；mustn't 是禁止。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The game can't start until the director checks every player's name, so the director ___ check the names first.",
+   "o": [
+    "has to",
+    "doesn't have to",
+    "mustn't",
+    "might"
+   ],
+   "e": "核对名字是开赛条件，用 has to；might 只表示可能。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "The director says we can't ___ (record / the meeting).",
+   "a": [
+    "record the meeting"
+   ],
+   "e": "can't 后面接动词原形 record，再接宾语 the meeting。不能写成 recorded 或 to record。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Our school says all new students ___ write their names on this paper. (Use a form of have.)",
+   "a": [
+    "have to"
+   ],
+   "e": "按学校规定必须写名字，填完整的 have to。students 是复数，不能用 has to。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "能请你把这张纸交给负责人吗？",
+   "a": [
+    "Could you give this paper to the director?",
+    "Could you give the director this paper?"
+   ],
+   "e": "礼貌请求把 Could 放在 you 前，接原形 give。先说纸再说收件人时，用 to 引出收件人。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "你最好现在打电话，否则就太晚了。",
+   "a": [
+    "You'd better call now, or it will be too late.",
+    "You had better call now, or it will be too late.",
+    "You'd better call now, or it'll be too late."
+   ],
+   "e": "这里提醒不及时行动的后果，用 had better 接原形 call。You'd 在这里是 You had 的缩写。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "You mustn't put your bag on the ground.",
+   "zh": "你不许把包放在地上。",
+   "e": "禁令用 mustn't，紧接原形 put，再接宾语和地点。don't have to 只表示不必。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "You don't have to bring your own paper.",
+   "e": "don't have to 表示无需自带，允许带。听写时把弱读的 to 写全，后面接原形 bring。"
+  }
+ ]
 }
