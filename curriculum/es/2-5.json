@@ -1941,5 +1941,695 @@
     ]
    }
   ]
- }
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Compré un abrigo para el viaje y ahora ___ llevo todos los días.",
+   "o": [
+    "lo",
+    "la",
+    "los"
+   ],
+   "e": "穿的是阳性单数 abrigo，用 lo。la 是阴性，los 是复数。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Estas camisetas son bonitas, pero no ___ compro porque ya tengo dos.",
+   "o": [
+    "la",
+    "las",
+    "los"
+   ],
+   "e": "camisetas 是阴性复数，用 las。否定时 no 在代词前。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "¿Qué hiciste con la falda? —___ devolví porque me quedaba grande.",
+   "o": [
+    "La",
+    "Las",
+    "Lo"
+   ],
+   "e": "裙子是阴性单数，用 la。lo 是阳性，las 是复数。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "A mis abuelos ___ visito una vez a la semana.",
+   "o": [
+    "los",
+    "las",
+    "lo"
+   ],
+   "e": "abuelos 是阳性复数宾语，用 los。前有 a 也用宾格。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "—El vestido cuesta cien euros. —¿Cien euros? No ___ creo.",
+   "o": [
+    "los",
+    "lo",
+    "la"
+   ],
+   "e": "不信的是整个报价，用中性 lo。los 要指阳性复数名词。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "No entiendo por qué cierran tan pronto. → No ___ entiendo.",
+   "o": [
+    "las",
+    "la",
+    "lo"
+   ],
+   "e": "lo 指整个原因疑问。la 和 las 要有阴性名词作指代对象。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Me gustan estos pantalones, pero solo ___ llevo para trabajar. (estos pantalones)",
+   "a": [
+    "los"
+   ],
+   "e": "穿的是这条裤子。pantalones 在西语里是阳性复数，所以用 los，不能按中文的一条误填 lo。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Mi hermana trabaja en el centro. A veces ___ espero a la salida. (mi hermana)",
+   "a": [
+    "la"
+   ],
+   "e": "等的人是姐姐，单数女性作直接宾语，用 la。说 espero a mi hermana 时才在名词前加 a。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我在试衣间试了那件外套，后来把它买了。",
+   "a": [
+    "Me probé esa chaqueta en el probador y luego la compré.",
+    "Me probé esa chaqueta en el probador. Después la compré."
+   ],
+   "e": "自己试穿用 me probé。买的是阴性单数 chaqueta，第二次提到时用 la，放在 compré 前。别把 me 和 la 混用。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我昨天邀请了我表姐，今天给她打了电话。",
+   "a": [
+    "Ayer invité a mi prima y hoy la he llamado.",
+    "Invité a mi prima ayer. Hoy la llamé."
+   ],
+   "e": "invité 后面的 a 引出被邀请的人。打电话的对象也是表姐，按本课用法用 la，放在 llamé 或 he 前。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Me gustan esos zapatos, pero no los necesito.",
+   "p": [
+    "Me gustan",
+    "esos zapatos,",
+    "pero",
+    "no",
+    "los",
+    "necesito."
+   ],
+   "zh": "我喜欢那双鞋，但我不需要它们。",
+   "e": "这里的 me 表示喜欢鞋的人。后半句 los 指阳性复数 zapatos，否定句按 no、los、necesito 的顺序排。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "A mi hermana pequeña la cuido todos los sábados.",
+   "p": [
+    "A mi hermana pequeña",
+    "la",
+    "cuido",
+    "todos los sábados."
+   ],
+   "zh": "我每周六都照顾我妹妹。",
+   "e": "把妹妹放在句首作话题，仍要在 cuido 前用 la 指回她。句首的 a 标记的是人作直接宾语，不能因此改用 le。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "A mis abuelos ___ gusta el té más que el café.",
+   "o": [
+    "los",
+    "le",
+    "les"
+   ],
+   "e": "喜欢茶的是祖父母，用复数与格 les。gusta 的主语是茶。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "A ella ___ conté por qué no fui al aniversario.",
+   "o": [
+    "les",
+    "le",
+    "la"
+   ],
+   "e": "她是听的人，用单数与格 le。la 是宾格，les 是复数。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Señoras, ¿___ puedo ofrecer café a todas?",
+   "o": [
+    "las",
+    "les",
+    "le"
+   ],
+   "e": "各位女士是复数接收者，用 les。le 是单数，las 是宾格。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Mi tía estaba triste y por eso ___ invité al cine.",
+   "o": [
+    "lo",
+    "las",
+    "la"
+   ],
+   "e": "姑姑是被邀请的人，用阴性单数宾格 la。lo 和 las 性数不符。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Mis dos primas aprobaron el examen y ___ felicité por teléfono.",
+   "o": [
+    "los",
+    "las",
+    "la"
+   ],
+   "e": "祝贺的对象是两位表姐妹，用阴性复数宾格 las，不能用单数 la。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "No vi a tu madre ayer, pero ___ escribí un mensaje.",
+   "o": [
+    "le",
+    "les",
+    "la"
+   ],
+   "e": "写的是消息，收消息的是你妈妈，用单数与格 le。la 可配 vi。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "—¿Me puedes mostrar las fotos de la boda? —Sí, ___ muestro una ahora. (a ti)",
+   "a": [
+    "te"
+   ],
+   "e": "答话时，问句里的 me 换成 te，因为看照片的是对方。una 指照片，前面的 te 表示给谁看。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "La dependienta estaba ocupada, así que ___ esperé a la entrada. (la dependienta)",
+   "a": [
+    "la"
+   ],
+   "e": "等的是女店员，她是 esperar 的直接宾语，用 la。句尾的 a la entrada 只说明等候的地点。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我们借给他们一张桌子。",
+   "a": [
+    "Les prestamos una mesa.",
+    "A ellos les prestamos una mesa."
+   ],
+   "e": "借出的是桌子，收到桌子的是他们，用 les。把 a ellos 放到前面明确指谁时，仍要保留 les。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我去看了她，还给她带了一个礼物。",
+   "a": [
+    "La visité y le llevé un regalo.",
+    "Fui a verla y le llevé un regalo."
+   ],
+   "e": "看望的对象是她，用 la。带去的是礼物，她是接收者，第二个动作要换成 le。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "A mis padres les agradecí la ayuda.",
+   "p": [
+    "A mis padres",
+    "les",
+    "agradecí",
+    "la ayuda."
+   ],
+   "zh": "我感谢了父母给我的帮助。",
+   "e": "感谢的是帮助，父母是接受感谢的人。用复数 les 放在 agradecí 前，别让代词跟着单数 ayuda 变成 le。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "La llamé y le pregunté la hora de la fiesta.",
+   "p": [
+    "La",
+    "llamé",
+    "y",
+    "le",
+    "pregunté",
+    "la hora de la fiesta."
+   ],
+   "zh": "我给她打了电话，问她聚会是几点。",
+   "e": "llamar 直接作用在她身上，用 la。preguntar 问的是时间，向她问用 le。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Si quieres ver la estantería, ___ muestro ahora.",
+   "o": [
+    "te las",
+    "te lo",
+    "te la"
+   ],
+   "e": "先用 te 表示给你看，再用 la 指阴性单数 estantería。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Nos dieron una lámpara para la casa nueva. → ___ dieron para la casa nueva.",
+   "o": [
+    "Me la",
+    "Nos lo",
+    "Nos la"
+   ],
+   "e": "给我们用 nos，台灯用 la。me 缩成我一人，lo 性别不符。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "—¿Cuándo te trajo tu hermano el espejo? —___ trajo ayer.",
+   "o": [
+    "Te lo",
+    "Me lo",
+    "Me la"
+   ],
+   "e": "问句的 te 换成答话者的 me。镜子是阳性，后面接 lo。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Le presté mi lámpara a mi hermana porque su dormitorio estaba oscuro. → ___ presté porque su dormitorio estaba oscuro.",
+   "o": [
+    "Te la",
+    "Se lo",
+    "Se la"
+   ],
+   "e": "借给姐姐用 le，遇到指台灯的 la 变 se。te 指听话的人。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "—¿Cómo les llevaste los muebles a tus vecinos? —___ llevé en mi coche.",
+   "o": [
+    "Nos los",
+    "Se las",
+    "Se los"
+   ],
+   "e": "邻居是收件人，用 les。接阳性复数 los 时变成 se。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "—¿A quién le enseñó Ana las fotos de la mudanza? —___ enseñó a mis padres.",
+   "o": [
+    "Se las",
+    "Os las",
+    "Se los"
+   ],
+   "e": "给父母看用 les，接 las 时变 se。fotos 是阴性，os 指你们。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "—¿Dónde están mis llaves? —___ dejé en la estantería. (a ti, las llaves)",
+   "a": [
+    "Te las"
+   ],
+   "e": "钥匙的主人是听话的人，先用 te，再用 las 指钥匙。别把表示东西的 las 放在 te 前。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Mis tíos querían mi alfombra para el salón. Al final ___ vendí. (dos pronombres)",
+   "a": [
+    "se la"
+   ],
+   "e": "叔叔他们是买家，用 les。卖的是阴性单数 alfombra，用 la。les 后接 la 时必须改成 se。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "你们想看看这些家具吗？我明天给你们看。",
+   "a": [
+    "¿Queréis ver estos muebles? Os los muestro mañana.",
+    "¿Queréis ver estos muebles? Mañana os los enseño."
+   ],
+   "e": "第一句 queréis 表明是在和你们说。第二句先放 os 表示给你们看，再放 los 指阳性复数 muebles。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我们把那把椅子卖给了她，把镜子卖给了他。",
+   "a": [
+    "La silla se la vendimos a ella y el espejo se lo vendimos a él.",
+    "A ella le vendimos la silla. El espejo se lo vendimos a él."
+   ],
+   "e": "两个买家都可用 le。省去家具名词时，椅子用 la，镜子用 lo，前面的 le 改成 se。a ella 和 a él 说明各卖给谁。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "No nos la mostró porque estaba oscura.",
+   "p": [
+    "No",
+    "nos",
+    "la",
+    "mostró",
+    "porque estaba oscura."
+   ],
+   "zh": "他没带我们看那个房间，因为里面太暗了。",
+   "e": "给我们看用 nos，房间是阴性单数，用 la。两个代词放在 mostró 前，否定词 no 放在它们前面。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Se las llevé a usted, no a su vecino.",
+   "p": [
+    "Se",
+    "las",
+    "llevé",
+    "a usted,",
+    "no a su vecino."
+   ],
+   "zh": "那些椅子我是给您送去的，没给您的邻居送。",
+   "e": "las 指椅子，le 遇到 las 变成 se。后面的 a usted 明确收件人是您，不能只靠 se 区分您和邻居。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "¿El tomate? Ya estoy ___ para la ensalada.",
+   "o": [
+    "cortandolo",
+    "cortándolo",
+    "cortándola"
+   ],
+   "e": "tomate 用 lo。副动词后接代词，写 á 保住原来的重音。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Tengo que darle la sartén a Ana antes de cenar. → Tengo que ___ antes de cenar.",
+   "o": [
+    "dársela",
+    "dárselo",
+    "dártela"
+   ],
+   "e": "锅用 la，给安娜的 le 变 se。两个代词贴在 dar 后要加重音。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Las cebollas ya están aquí. No ___ voy a cortar hasta las ocho.",
+   "o": [
+    "la",
+    "las",
+    "los"
+   ],
+   "e": "洋葱是阴性复数，用 las。放在 voy 前时，no 在代词前。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "¿Y el ajo? ___ a la sopa, por favor. (añadir, tú)",
+   "o": [
+    "Añádela",
+    "Añádelo",
+    "Añádelos"
+   ],
+   "e": "蒜是阳性单数，用 lo。肯定命令把代词贴在 añade 后。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Las patatas ya están en el plato. ___ con el pollo, por favor. (mezclar, tú)",
+   "o": [
+    "Mézclalas",
+    "Mézclala",
+    "Mézclalos"
+   ],
+   "e": "土豆是阴性复数，用 las。贴在 mezcla 后，用 é 保住重音。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "¿Tienes las cucharas? Las necesito. ___, por favor. (dar, tú)",
+   "o": [
+    "Dámelas",
+    "Dámelos",
+    "Dámela"
+   ],
+   "e": "给我用 me，勺子用 las。两个代词都贴在 da 后并标重音。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "¿El arroz? Voy a ___ con las verduras. (mezclar + pronombre)",
+   "a": [
+    "mezclarlo"
+   ],
+   "e": "arroz 是阳性单数，用 lo。这个空在 a 后，只能把 lo 连写在原形后。若把 lo 放在前面，应放在 voy 前。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "¿Ves los tomates? ___ para la sopa, por favor. (pelar, tú, con pronombre)",
+   "a": [
+    "Pélalos"
+   ],
+   "e": "肯定命令用 pela，后面连写指西红柿的 los。重音仍在第一个音节，所以要写 é。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我可以帮你们切这块面包。你们有刀吗？",
+   "a": [
+    "Este pan os lo puedo cortar. ¿Tenéis un cuchillo?",
+    "¿Este pan? Puedo cortároslo. ¿Tenéis un cuchillo?"
+   ],
+   "e": "os 指你们，lo 指面包。两词一起放在 puedo 前，或一起接在 cortar 后。后接时要写 cortároslo，别漏掉重音。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "把那只鸡放进烤箱，再把汤热一下。",
+   "a": [
+    "¿El pollo? Mételo en el horno y calienta la sopa.",
+    "El pollo, ponlo en el horno y calienta la sopa."
+   ],
+   "e": "命令对方把鸡放进去时，lo 要贴在 mete 或 pon 后面。mételo 需要写重音，ponlo 按一般规则读在第一个音节。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Estoy añadiéndole un poco de sal a la sopa.",
+   "p": [
+    "Estoy",
+    "añadiéndole",
+    "un poco de sal",
+    "a la sopa."
+   ],
+   "zh": "我正在往汤里加一点盐。",
+   "e": "加的是盐，汤是加盐的对象，用 le。这里 le 接在 añadiendo 后，保留原来的重音，写 añadiéndole。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Saca la tarta del horno y déjala en la mesa.",
+   "p": [
+    "Saca",
+    "la tarta",
+    "del horno",
+    "y",
+    "déjala",
+    "en la mesa."
+   ],
+   "zh": "把蛋糕从烤箱里拿出来，放在桌上。",
+   "e": "第二个命令用 la 指阴性单数 tarta。肯定命令把 la 贴在 deja 后，并在 dé 上标原来的重音。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "La tienda no va a cobrar los gastos de envío a los clientes. → No va a ___.",
+   "o": [
+    "cobrárselos",
+    "cobrárnoslos",
+    "cobrárselas"
+   ],
+   "e": "运费是阳性复数 los，向顾客收用 les，连写时变成 se。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "—¿Qué le vas a comprar a tu hermana para su cumpleaños? —He visto un bolso de oferta en la web. ___ voy a comprar.",
+   "o": [
+    "Se la",
+    "Se lo",
+    "Te lo"
+   ],
+   "e": "买给姐姐用 le，接表示 bolso 的 lo 时变 se。te 指你。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "En la web, el abrigo costaba cuarenta euros y ahora cuesta treinta. El ___ es de diez euros.",
+   "o": [
+    "carrito",
+    "descuento",
+    "repartidor"
+   ],
+   "e": "少付的十欧元是折扣，另外两项指配送员和购物车。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "—¿El repartidor te ha pedido el número del pedido? —Sí, ___ por teléfono.",
+   "o": [
+    "me lo ha pedido",
+    "me la ha pedido",
+    "te lo ha pedido"
+   ],
+   "e": "向我索取用 me，号码用 lo。两个代词都要放在 ha 前。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "La tienda ha ofrecido un descuento a mis padres. → La tienda ___ ha ofrecido.",
+   "o": [
+    "se lo",
+    "nos lo",
+    "se la"
+   ],
+   "e": "给父母的 les 遇到折扣的 lo 变 se，两个都放在 ha 前。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Hice dos pedidos el lunes y ___ pagué con tarjeta ese mismo día.",
+   "o": [
+    "lo",
+    "los",
+    "las"
+   ],
+   "e": "两个订单用阳性复数 los，放在过去时 pagué 前。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "He comprado una chaqueta para Clara y quiero ___. (mostrar, a Clara, la chaqueta)",
+   "a": [
+    "mostrársela"
+   ],
+   "e": "给 Clara 看用 le，外套用 la。le 紧接 la 时变成 se，两个代词一起接在 mostrar 后，重音落在 á 上。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "—¿Has puesto el número del pedido en el mensaje? —Sí, ya ___ puesto. (pronombre + haber)",
+   "a": [
+    "lo he"
+   ],
+   "e": "答话者说自己已经写上了，用 he。号码是阳性单数，用 lo，放在 he 前；不能把 lo 塞到 he 和 puesto 之间。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "店家已经给我们退款了，但还没回复我们的投诉。",
+   "a": [
+    "La tienda ya nos ha hecho el reembolso, pero todavía no ha respondido a nuestra reclamación.",
+    "Ya nos han hecho el reembolso, pero todavía no han respondido a nuestra reclamación."
+   ],
+   "e": "退款给我们用 nos，放在 ha 或 han 前。把 tienda 当单数主语用 ha，省略主语泛指店里的人则可以用 han。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "那条消息，昨天我发给了你姐姐。",
+   "a": [
+    "Ese mensaje se lo envié ayer a tu hermana mayor.",
+    "Ayer le mandé ese mensaje a tu hermana mayor."
+   ],
+   "e": "昨天的动作可用简单过去时。保留 mensaje 作宾语时只需 le 指你姐姐；也用代词指消息时，必须用 se lo。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "Pídesela a la tienda por teléfono.",
+   "p": [
+    "Pídesela",
+    "a la tienda",
+    "por teléfono."
+   ],
+   "zh": "打电话跟店家要那张发票。",
+   "e": "发票用 la，店家是索要的对象，用 le，接 la 时改成 se。肯定命令把 se la 都贴在 pide 后，写成 pídesela。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "Todavía no nos han cobrado los gastos de envío.",
+   "p": [
+    "Todavía no",
+    "nos",
+    "han",
+    "cobrado",
+    "los gastos de envío."
+   ],
+   "zh": "他们还没有收我们的运费。",
+   "e": "向我们收费用 nos。现在完成时把 nos 放在 han 前，不能插在 han 和 cobrado 之间。"
+  }
+ ]
 }

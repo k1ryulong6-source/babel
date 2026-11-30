@@ -1931,5 +1931,692 @@
     ]
    }
   ]
- }
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Mis amigos viajan juntos. A ellos ___ dormir en el centro.",
+   "o": [
+    "les gustaría",
+    "nos gustaría",
+    "los gustaría"
+   ],
+   "e": "A ellos 对应用 les，nos 指我们，los 是宾格。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "No me gusta este hotel. Me gustaría ___ otro cerca de la estación.",
+   "o": [
+    "busqué",
+    "buscar",
+    "busco"
+   ],
+   "e": "Me gustaría 后直接接原形 buscar，另两项已变位。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Somos cuatro. Me ___ dos habitaciones dobles, por favor.",
+   "o": [
+    "gustaría",
+    "gustarías",
+    "gustarían"
+   ],
+   "e": "两间房是复数主语，用 gustarían，me 不决定词尾。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Perdone, ¿___ usted escribir la dirección en este papel?",
+   "o": [
+    "podrías",
+    "podríamos",
+    "podría"
+   ],
+   "e": "礼貌地问 usted 用 podría，另两项对应你和我们。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "¿___ posible ir al aeropuerto en autobús desde el hotel?",
+   "o": [
+    "Seríamos",
+    "Serías",
+    "Sería"
+   ],
+   "e": "询问是否可行用单数 sería，另两项错误地按人称变位。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "En esta habitación solo puede dormir una persona. Es una ___.",
+   "o": [
+    "recepción",
+    "habitación individual",
+    "habitación doble"
+   ],
+   "e": "一人入住的是单人间，doble 供两人，recepción 是前台。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Me ___ (gustar, condicional) salir el domingo después del desayuno.",
+   "a": [
+    "gustaría"
+   ],
+   "e": "用 me gustaría 礼貌表达自己的意愿。主语是 salir 开头的动作，用第三人称单数，不能写 gustarías。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "¿Podría ___ la factura por correo? (enviar + me)",
+   "a": [
+    "enviarme"
+   ],
+   "e": "Podría 后接原形。空在 podría 后，me 应贴在 enviar 后面，拆成 me enviar 会把代词夹在两个动词中间。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我想先看菜单，再点菜。",
+   "a": [
+    "Me gustaría ver el menú antes de pedir.",
+    "Quería ver el menú antes de pedir.",
+    "Antes de pedir, me gustaría ver el menú."
+   ],
+   "e": "Me gustaría 和 quería 都能礼貌地表达意愿。antes de pedir 表示点菜前，gustaría 和 ver 中间不用 de。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "你能帮我找护照吗？（对朋友说）",
+   "a": [
+    "¿Podrías ayudarme a buscar el pasaporte?",
+    "¿Me podrías ayudar a buscar el pasaporte?"
+   ],
+   "e": "对朋友用 tú 的 podrías。me 可放在 podrías 前或贴在 ayudar 后，ayudar 后再用 a 引出 buscar。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Nos gustaría pagar las dos noches en efectivo.",
+   "p": [
+    "Nos gustaría",
+    "pagar",
+    "las dos noches",
+    "en efectivo."
+   ],
+   "zh": "我们想用现金付这两晚的房费。",
+   "e": "Nos gustaría 后直接接 pagar，en efectivo 说明付款方式。两晚是 pagar 的宾语，不能让 gustaría 跟着变成复数。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "¿Sería posible dejar las maletas en recepción hasta las seis?",
+   "p": [
+    "¿Sería posible",
+    "dejar las maletas",
+    "en recepción",
+    "hasta las seis?"
+   ],
+   "zh": "可以把行李放在前台到六点吗？",
+   "e": "Sería posible 后直接接 dejar。en recepción 说明行李放在哪儿，hasta las seis 表示放到六点，换成 a 就只表示六点钟。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "No puedo encender la lámpara. Los dos enchufes de la habitación ___.",
+   "o": [
+    "no funcionamos",
+    "no funcionan",
+    "no funciona"
+   ],
+   "e": "两个插座用第三人称复数 funcionan，不能用单数或我们式。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Perdone, en esta habitación no ___ una silla para cada persona.",
+   "o": [
+    "hay",
+    "están",
+    "es"
+   ],
+   "e": "说椅子不够用用 no hay，ser 和 estar 不表有无。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "No podemos entrar. La llave está ___.",
+   "o": [
+    "rota",
+    "rotas",
+    "roto"
+   ],
+   "e": "llave 是阴性单数，坏了用 rota，另两项性或数不符。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Al recepcionista: «Señor, ___ usted por llamar tan tarde. Hay mucho ruido en la calle».",
+   "o": [
+    "perdona",
+    "perdonad",
+    "perdone"
+   ],
+   "e": "对 usted 用 perdone，另两项对应你或你们。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Perdone, hace mucho calor aquí. ¿Podría ___ cómo funciona el aire acondicionado?",
+   "o": [
+    "me explicar",
+    "explicarme",
+    "yo explico"
+   ],
+   "e": "Podría 后用原形 explicarme，me 不能夹在两动词间。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Perdone, la puerta del baño no cierra. ___, el espejo está sucio.",
+   "o": [
+    "Es que",
+    "Además",
+    "Por si acaso"
+   ],
+   "e": "Además 补充第二个问题，另两项表解释或以防万一。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Perdone, el suelo del baño ___ (estar, presente) sucio.",
+   "a": [
+    "está"
+   ],
+   "e": "地板脏是当前状态，用 estar。主语 el suelo 是单数，所以写带重音符号的 está。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "¿Sería posible ___ las sábanas antes de las ocho? (cambiar + nos)",
+   "a": [
+    "cambiarnos"
+   ],
+   "e": "Sería posible 后直接接原形 cambiar，表示给我们换时把 nos 贴在词尾，不能把 nos 单放在原形前。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "不好意思，我们打不开浴室的门。您能来看看吗？",
+   "a": [
+    "Perdone, no podemos abrir la puerta del baño. ¿Podría venir a verla?",
+    "Perdone, es que no podemos abrir la puerta del baño. ¿Podría venir a mirar la puerta?"
+   ],
+   "e": "用 Perdone 客气开口，es que 可以缓和对问题的描述。请对方过来看用 podría 接 venir，别用对熟人的 podrías。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "房间里没有镜子，浴室里也没有。",
+   "a": [
+    "No hay espejo en la habitación. En el baño tampoco.",
+    "En la habitación no hay espejo y en el baño tampoco."
+   ],
+   "e": "缺少镜子用 no hay。第二处也没有，用 tampoco 承接前面的否定，不能用表示肯定的 también。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "Perdone, es que no podemos dormir con tanto ruido.",
+   "p": [
+    "Perdone,",
+    "es que",
+    "no podemos dormir",
+    "con tanto ruido."
+   ],
+   "zh": "不好意思，太吵了，我们睡不着。",
+   "e": "先用 Perdone 引起注意，再用 es que 引出睡不着的问题。no 放在变位动词 podemos 前，不能放在 dormir 前来表达睡不着。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "No hay enchufes cerca de la mesa.",
+   "p": [
+    "No hay",
+    "enchufes",
+    "cerca de",
+    "la mesa."
+   ],
+   "zh": "桌子附近没有插座。",
+   "e": "no hay 表示某处没有东西，enchufes 即使是复数也不改变 hay。表示靠近桌子用 cerca de 加地点。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Según el itinerario, vosotros ___ en el camping después de comer.",
+   "o": [
+    "descansarán",
+    "descansarás",
+    "descansaréis"
+   ],
+   "e": "vosotros 用原形加 -éis，-án 和 -ás 对应别的人称。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Te lo prometo: yo ___ hasta el final de la ruta.",
+   "o": [
+    "caminaré",
+    "caminará",
+    "caminarás"
+   ],
+   "e": "承诺可用将来时，yo 加 -é，另两项人称不符。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "El lunes mis padres ___ el coche en el aeropuerto antes de ir al albergue.",
+   "o": [
+    "devolverán",
+    "devolverá",
+    "devolvarán"
+   ],
+   "e": "保留原形 devolver，复数主语加 -án，不能用 -á。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Ana y yo ya tenemos el mapa. Ahora ___ a buscar el alojamiento.",
+   "o": [
+    "vamos",
+    "van",
+    "voy"
+   ],
+   "e": "马上要做可用 ir a，Ana y yo 是我们，用 vamos。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Tengo el móvil aquí. Voy a ___ a recepción ahora mismo.",
+   "o": [
+    "llamo",
+    "llamaré",
+    "llamar"
+   ],
+   "e": "马上的计划用 ir a，后接原形 llamar，另两项已变位。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "No llevamos tienda de campaña. Vamos a dormir en un ___ con camas.",
+   "o": [
+    "albergue",
+    "saco de dormir",
+    "itinerario"
+   ],
+   "e": "有床的住宿是旅舍，行程单和睡袋本身都不提供床位。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Según el itinerario, el último día ___ (comer, nosotros, futuro) en el puerto.",
+   "a": [
+    "comeremos"
+   ],
+   "e": "书面行程可用简单将来时。保留原形 comer 再加第一人称复数词尾 -emos，词尾不写重音符号。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Mi hermana ya está en la parada. ___ (ir a, ella) coger el autobús de las seis.",
+   "a": [
+    "Va a"
+   ],
+   "e": "她已经在车站等车，可用 ir a 表示接下来的计划。ella 对应 va，后面的 a 必须保留，coger 用原形。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "旅行结束后，你们会更了解这座城市。（用简单将来时，称呼用 vosotros）",
+   "a": [
+    "Después del viaje conoceréis mejor la ciudad.",
+    "Conoceréis mejor la ciudad después del viaje.",
+    "Después del viaje conoceréis mejor esta ciudad."
+   ],
+   "e": "描述旅行后的预期可用简单将来时。原形 conocer 加 vosotros 的 -éis，不能用 -án，也不能漏掉重音符号。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我们打算在车站买一张地图。",
+   "a": [
+    "Vamos a comprar un mapa en la estación.",
+    "En la estación vamos a comprar un mapa."
+   ],
+   "e": "用 vamos a 加原形 comprar 表达已经想好的安排。a 不能省，表示买地图的地点用 en la estación。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "La segunda etapa empezará después del desayuno.",
+   "p": [
+    "La segunda etapa",
+    "empezará",
+    "después del",
+    "desayuno."
+   ],
+   "zh": "第二段行程将在早餐后开始。",
+   "e": "主语 la segunda etapa 是单数，用原形 empezar 加 -á。después del desayuno 说明开始时间，del 是 de 和 el 的合写。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Vamos a preparar la comida antes de salir hacia el camping.",
+   "p": [
+    "Vamos a",
+    "preparar",
+    "la comida",
+    "antes de salir",
+    "hacia el camping."
+   ],
+   "zh": "我们打算在出发去露营地之前准备好吃的。",
+   "e": "Vamos a preparar 表示计划。antes de salir 说明是在出发前准备，antes 后要保留 de。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "La guía nos ___ mañana el nombre del albergue.",
+   "o": [
+    "decirá",
+    "dirán",
+    "dirá"
+   ],
+   "e": "decir 的将来词干是 dir-，单数 la guía 加 -á。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "En los próximos días, los pueblos de la costa ___ temperaturas bajo cero.",
+   "o": [
+    "tendrán",
+    "tenerán",
+    "tendrá"
+   ],
+   "e": "tener 的将来词干是 tendr-，复数 pueblos 加 -án。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "El sábado no hay autobuses. ¿Cómo ___ tú llegar al albergue?",
+   "o": [
+    "podrás",
+    "podrá",
+    "poderás"
+   ],
+   "e": "poder 的将来词干是 podr-，tú 用 -ás，不能用 -á。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Yo en tu lugar, ___ la calefacción por la noche.",
+   "o": [
+    "pondrías",
+    "pondría",
+    "ponería"
+   ],
+   "e": "替对方设想时主语是 yo，poner 用 pondr- 加 -ía。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Con otro coche, nosotros ___ llevar todas las maletas.",
+   "o": [
+    "podríamos",
+    "podría",
+    "poderíamos"
+   ],
+   "e": "假设用条件式，nosotros 在 podr- 后加 -íamos。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "La temperatura es de menos cinco grados. Estamos ___.",
+   "o": [
+    "bajo cero",
+    "a cero grados",
+    "a cinco grados"
+   ],
+   "e": "负五度低于零度，另两项分别是零度和五度。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "A las ocho mis amigos ___ (venir, futuro) a buscarme para ir al aeropuerto.",
+   "a": [
+    "vendrán"
+   ],
+   "e": "venir 的将来时用 vendr-，mis amigos 要用第三人称复数词尾 -án。不能直接给原形加词尾。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Con menos calor, tú ___ (querer, condicional) caminar más.",
+   "a": [
+    "querrías"
+   ],
+   "e": "天气没那么热是假设，用条件式。querer 的词干是有双 r 的 querr-，tú 要加 -ías。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我们会把帐篷放在车里。（用简单将来时）",
+   "a": [
+    "Pondremos la tienda de campaña en el coche.",
+    "En el coche pondremos la tienda de campaña."
+   ],
+   "e": "poner 的将来时用 pondr-，我们加 -emos。en el coche 表示放在车里，词尾不要加重音符号。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我要是你，就跟接待员说浴室太冷。",
+   "a": [
+    "Yo que tú, le diría al recepcionista que hace demasiado frío en el baño.",
+    "Yo en tu lugar, le diría a la recepcionista que en el baño hace demasiado frío."
+   ],
+   "e": "Yo que tú 和 Yo en tu lugar 都引出建议。decir 在条件式中用 dir-，假设是我去说，用 diría，不能用 tú 的 dirías。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "No sabremos el precio hasta el viernes.",
+   "p": [
+    "No",
+    "sabremos",
+    "el precio",
+    "hasta el",
+    "viernes."
+   ],
+   "zh": "我们要到星期五才会知道价格。",
+   "e": "saber 用将来词干 sabr- 加 -emos。no 放在 sabremos 前，和 hasta el viernes 一起表示要到星期五才知道。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Con otra noche en la isla, veríamos más pueblos.",
+   "p": [
+    "Con otra noche",
+    "en la isla,",
+    "veríamos",
+    "más pueblos."
+   ],
+   "zh": "假如在岛上多住一晚，我们就会看到更多小镇。",
+   "e": "Con otra noche 提出假设，结果用条件式 veríamos，-íamos 对应我们。veremos 表示预期会发生的事，少了这层假设语气。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "He ___ dos veces al mismo albergue. Me gusta mucho.",
+   "o": [
+    "vuelto",
+    "volvido",
+    "volver"
+   ],
+   "e": "he 后接不规则分词 vuelto，不能用规则拼法或原形。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "¿Os han ___ alguna vez la historia de estas ruinas?",
+   "o": [
+    "contar",
+    "contado",
+    "contada"
+   ],
+   "e": "han 后用分词 contado，分词不随宾语变性，也不用原形。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "En 2018, mi hermana y yo ___ un mes en casa de unos amigos en México.",
+   "o": [
+    "pasamos",
+    "pasaremos",
+    "pasaron"
+   ],
+   "e": "2018 年的经历用简单过去时，主语是我们，用 pasamos。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Entre todos estos alojamientos, el del puerto es ___ barato.",
+   "o": [
+    "los más",
+    "el más",
+    "el muy"
+   ],
+   "e": "el más 构成最高级，单数用 el，muy 只表示很。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "De todos los castillos que hemos visitado, estos son los más ___.",
+   "o": [
+    "antiguos",
+    "antiguo",
+    "antigua"
+   ],
+   "e": "与阳性复数 castillos 一致，用 antiguos。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Los tomates de aquí están ___. (rico + -ísimo)",
+   "o": [
+    "riquísima",
+    "ricísimos",
+    "riquísimos"
+   ],
+   "e": "rico 加后缀时改用 qu，tomates 要用阳性复数。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Todavía no hemos ___ (escribir) al hotel para cancelar la reserva.",
+   "a": [
+    "escrito"
+   ],
+   "e": "Todavía no hemos 表示到现在还没做，hemos 后必须接 escribir 的不规则分词 escrito，不能按规则写成 escribido。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "De todo el viaje, el castillo fue el lugar ___ (interesante, superlativo con más) para los niños.",
+   "a": [
+    "más interesante"
+   ],
+   "e": "从整趟旅行的地点中选出孩子们最感兴趣的地方，用 el lugar más interesante。muy interesante 只表示很有趣。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我还没在冬天露营过。",
+   "a": [
+    "Todavía no he hecho camping en invierno.",
+    "Todavía no he ido de camping en invierno."
+   ],
+   "e": "说的是到现在还没有的经历，用 todavía no he。hacer camping 和 ir de camping 都表示去露营，hacer 的分词是 hecho，不能写 hacido。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "这是我们走过的最美的路线。",
+   "a": [
+    "Esta es la ruta más bonita que hemos recorrido.",
+    "Es la ruta más bonita que hemos recorrido.",
+    "De las rutas que hemos recorrido, esta es la más bonita."
+   ],
+   "e": "在走过的路线中比较，用 la más bonita。que hemos recorrido 交代比较范围，bonita 随阴性名词 ruta，不能写 bonito。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "Mi hermana ha subido dos veces a la torre.",
+   "p": [
+    "Mi hermana",
+    "ha",
+    "subido dos veces",
+    "a la torre."
+   ],
+   "zh": "我姐姐上过这座塔两次。",
+   "e": "只说到目前为止上过几次，用 ha subido。主语是 mi hermana，所以助动词用 ha，subido 也不随主语改成 subida。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "El alojamiento era baratísimo, pero estaba lejos del centro.",
+   "p": [
+    "El alojamiento",
+    "era baratísimo,",
+    "pero estaba",
+    "lejos del centro."
+   ],
+   "zh": "住处特别便宜，但离市中心很远。",
+   "e": "baratísimo 已表示特别便宜，前面不加 muy。住处的价格用 era 描述，位置用 estaba 加 lejos del centro。"
+  }
+ ]
 }
