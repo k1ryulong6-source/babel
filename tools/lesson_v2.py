@@ -71,6 +71,17 @@ def check_item(s, where, errs):
                 errs.append(f"{where}: {k} 每条要有 re 和 label/hint")
             else:
                 _regex_ok(n["re"], where, errs)
+    # 范例和可接受答案必须满足 need、不能触发 errs
+    refs = [s["model"]] if s.get("model") else []
+    if t in ("tr", "rw", "f"):
+        refs += s["a"] if isinstance(s.get("a"), list) else [s["a"]] if s.get("a") else []
+    for r in refs:
+        for n in s.get("need", []):
+            if isinstance(n, dict) and "re" in n and t != "f" and not re.search(n["re"], r):
+                errs.append(f"{where}: 范例/答案「{r}」不满足 need {n['re']!r}")
+        for n in s.get("errs", []):
+            if isinstance(n, dict) and "re" in n and re.search(n["re"], r):
+                errs.append(f"{where}: 范例/答案「{r}」触发了 errs {n['re']!r}")
     if t in PRODUCE and t not in ("revise",) and not (s.get("e") or s.get("model")):
         errs.append(f"{where}: 产出题要写解析 e")
 
