@@ -7,6 +7,8 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lesson_v2  # noqa: E402
 
 
 def lexicon(lang):
@@ -155,6 +157,17 @@ def main():
                         errs.append(f"{u['file']}: 第 {i} 课 id 应为 {lid}，实为 {l.get('id')}")
                     if not l.get("title"):
                         errs.append(f"{lid}: 缺标题")
+                    if l.get("v") == 2:
+                        e2, w2, info = lesson_v2.check_lesson(l, lid, lex)
+                        errs += e2
+                        warns += w2
+                        for w in l.get("core", []):
+                            if w.lower() in word_owner and word_owner[w.lower()] != lid:
+                                warns.append(f"{lid}: 「{w}」已在 {word_owner[w.lower()]} 出现")
+                            word_owner.setdefault(w.lower(), lid)
+                        n_words += len(l.get("core", []))
+                        n_ex += info.get("screens", 0)
+                        continue
                     if "steps" in l:
                         n_w, n_x = check_steps(l, lid, lex, word_owner, errs, warns)
                         n_words += n_w
