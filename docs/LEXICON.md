@@ -117,3 +117,11 @@ git commit -m "…"
 - 录音那一步可以留给有 Google TTS 密钥的人做（例如下一个 Claude 会话）；没录音的例句在应用里会退回浏览器朗读，不影响使用。
 - 在单独的分支上提交，用户说“合并”才合并到 `main`。
 - 不要改 `curriculum/`、`audio/` 里已有的包、`index.html`（第 1 节第 5 条除外）；不要删除或改动已有的词和例句，只做增加。
+
+## 6. 2026-12 西语词库扩到词典量级（GPT 起草）
+
+**A. 补例句**：`lexicon_drafts/es_ex/in/001–010.json`，995 个只有 1 句例句的词，每条 `{"w": 词, "e": 现有词条}`。每批写 `lexicon_drafts/es_ex/out/NNN.json`：`{"lang":"es","add_examples":{"词":[["例句","中文"],["例句","中文"]]}}`，每词补 2 句，和已有例句展示不同的义项或场景。
+
+**B. 新词**：`lexicon_drafts/es_new/in/001–065.json`，按词频排好的 6,500 个西语常用词（学习词库里还没有），每条 `{"w": 词, "dict": 查词词典里的 [性别, 义项]}` 作参考。给每个词判定级别 A1 / A2 / B1 / B2 / C1，按级别写成几个文件：`lexicon_drafts/es_new/out/NNN_a1.json`、`NNN_b1.json` 等，格式 `{"lang":"es","book":"b1","new_words":{"词":词条}}`，词条格式见第 2 节（第 4 个字段级别大写，和 book 一致），例句要求见第 3 节：每词 2–4 个义项、正好 3 句例句。看不出常用意义、只是变位形或专有名词的词跳过不写。
+
+校验：`python3 tools/lexicon_merge.py lexicon_drafts/es_new/out/NNN_*.json`（不加 --apply，合并由 Claude 做）。
