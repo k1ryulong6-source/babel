@@ -6,17 +6,17 @@
 
 | 单元 | 课 | 句型 B | 句型 C |
 |---|---|---|---|
-| 3.1 将来时与条件式 | 1 | 简单将来时（规则） | ir a + 不定式 对比 |
-| | 2 | 将来时不规则（tendré, haré, podré） | 将来时表推测（Serán las diez.） |
-| | 3 | 简单条件式（规则） | 礼貌请求（¿Podrías…? Me gustaría…） |
-| | 4 | 条件式不规则 | 建议（Yo que tú…, Deberías…） |
-| | 5 | si + 现在时，将来时 | cuando + 现在时（习惯）对比 |
+| 3.1 将来时与条件式 | 1 | 将来进行（estaré + 副动词） | 将来完成时（habré + 分词，para + 时间） |
+| | 2 | 将来时表推测（Estará en casa.） | 将来完成时表推测（Habrá salido.） |
+| | 3 | ¿Te／Le importaría + 不定式? | Me encantaría, pero…／Preferiría… |
+| | 4 | 条件式表过去推测（Serían las tres.） | deber de + 不定式（推测）对比 deber |
+| | 5 | pensaba／creía que + 条件式（过去的将来） | iba a + 不定式（没实现的计划） |
 | | 6 | 阅读：Mi vida dentro de diez años | |
-| 3.2 命令式 | 1 | tú 肯定命令（规则） | tú 肯定命令（不规则 ven, pon, haz, di） |
-| | 2 | usted／ustedes 命令 | nosotros 命令（Vamos, Hagamos） |
-| | 3 | tú 否定命令（no hables） | usted 否定命令 |
-| | 4 | 肯定命令＋代词（Dímelo） | 否定命令＋代词（No me lo digas） |
-| | 5 | 无人称 se 的说明（Se corta…） | 告示（Prohibido + 不定式，No + 不定式） |
+| 3.2 命令式 | 1 | vosotros 肯定命令（recoged, poned） | vosotros 否定命令（no dejéis） |
+| | 2 | nosotros 命令（hagamos, vamos） | 自反命令去 -s／-d（sentémonos, sentaos） |
+| | 3 | 命令式 + y + 将来时（承诺） | 命令式 + o + 将来时（警告） |
+| | 4 | 书面指令用不定式（Marcar con una X） | ¡A + 不定式／名词!（¡A comer!） |
+| | 5 | 说明里的 se（Se cortan las patatas.） | 告示（Prohibido + 不定式，Se prohíbe…） |
 | | 6 | 阅读：Receta de la abuela | |
 | 3.3 虚拟式现在时 · 愿望 | 1 | 虚拟式现在时（规则） | querer que + 虚拟式 |
 | | 2 | 虚拟式不规则（tenga, haga, vaya, sea） | esperar que + 虚拟式 |
@@ -36,23 +36,27 @@
 | | 4 | 先行词不确定＋虚拟式（Busco a alguien que hable…） | 先行词确定＋陈述式 对比 |
 | | 5 | el／la／los que 名词化 | lo + 形容词（Lo bueno es que…） |
 | | 6 | 阅读：El barrio donde crecí | |
-| 3.6 观点与论证 | 1 | en mi opinión／para mí | estar de acuerdo con |
+| 3.6 观点与论证 | 1 | a favor de／en contra de | desde mi punto de vista／a mi juicio |
 | | 2 | aunque + 陈述式／虚拟式 | sin embargo／en cambio |
-| | 3 | por un lado… por otro | además／incluso |
-| | 4 | por eso／así que | ya que／como（原因） |
+| | 3 | no solo… sino (también) | tanto… como |
+| | 4 | puesto que／dado que | 句首 Como（原因） |
 | | 5 | es verdad／obvio que + 陈述式 | no es verdad que + 虚拟式 |
-| | 6 | 阅读：¿Teletrabajo o oficina? | |
-| 3.7 工作与学习 | 1 | 现在完成时（he trabajado） | ya／todavía no |
-| | 2 | 过去完成时（había terminado） | cuando llegué, ya había… |
-| | 3 | llevar + 副动词 | desde hace／hace … que |
+| | 6 | 阅读：¿Coches fuera del centro? | |
+| 3.7 工作与学习 | 1 | 过去完成时（había + 分词） | cuando…, ya había… |
+| | 2 | 将来完成时（habré + 分词） | habrá + 分词（推测） |
+| | 3 | seguir + 副动词 | ir + 副动词 |
 | | 4 | 间接引语（dice que） | 间接引语过去（dijo que + 未完成） |
 | | 5 | 间接问句（me preguntó si／qué） | 转述命令（dice que vayas） |
 | | 6 | 阅读：Mi primera entrevista de trabajo | |
 | 3.8 B1 综合 | 1 | acabar de + 不定式 | volver a + 不定式 |
 | | 2 | dejar de + 不定式 | ponerse a + 不定式 |
-| | 3 | ser／estar + 形容词（ser listo／estar listo） | estar + 过去分词（状态） |
+| | 3 | estar + 过去分词（状态） | 分词作形容词 |
 | | 4 | por | para |
-| | 5 | 类 gustar 动词（encantar, doler, parecer） | quedar bien／mal |
-| | 6 | 阅读：Un año en Madrid（兼学期复习） | |
+| | 5 | quedarse + 形容词／sin | volverse／llegar a ser |
+| | 6 | 阅读：El último día del semestre（兼学期复习） | |
 
 写课前先查 es.1–es.2 已教过的内容，撞了就换成未覆盖的 B1 句型，并在这里改表。
+
+> 3.1／3.2 改表说明：es.2.6 已教规则／不规则将来时、ir a 对比、条件式（礼貌、Yo que tú）、me gustaría、¿Podría…?；es.2.7 已教 tú／usted／ustedes 命令、否定命令、命令式＋代词；es.2.8 已教 si＋现在时＋将来时／命令式。上表换成了 es.1–2 没教过的 B1 句型。
+
+写作中因与 es.2 已教内容撞车而换掉的句型已在上表更新（将来时、条件式、命令式基础在 es.2.6／2.7；en mi opinión、por eso、ya que 在 es.2.8；ponerse／hacerse 在 es.2.4.3）。
