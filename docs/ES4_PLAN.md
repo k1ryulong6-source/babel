@@ -18,8 +18,8 @@
 | | 4 | a menos que／a no ser que | salvo que／excepto si |
 | | 5 | por si (acaso) | sin que + 虚拟式 |
 | | 6 | 阅读：¿Y si hubiera nacido en otro país? | |
-| 4.3 被动与无人称 | 1 | ser + 分词（被动） | estar + 分词 对比 |
-| | 2 | 被动 se（Se venden pisos） | 无人称 se（Se vive bien aquí） |
+| 4.3 被动与无人称 | 1 | ser + 分词（被动） | quedar＋过去分词（结果的形成） |
+| | 2 | 带与格代词的被动 se | 带人称 a 的及物无人称 se |
 | | 3 | 第三人称复数无人称（Dicen que…） | uno／una + 动词 |
 | | 4 | 新闻里的被动（fue detenido） | 名词化（la construcción de…） |
 | | 5 | 意外 se（Se me olvidó） | 意外 se 与人称代词搭配 |
@@ -56,3 +56,7 @@
 | | 6 | 阅读：Un ensayo de opinión（兼学期复习） | |
 
 写课前先查 es.1–es.3 已教过的内容，撞了就换成未覆盖的 B2 句型，并在这里改表。
+
+## 句型调整说明
+- es.4.3.1：es.3.8.3 已将 estar＋过去分词作为新句型教授，本课改教 quedar＋过去分词，并用 estar 复习既有状态的表达。
+- es.4.3.2：es.3.2.5 已把被动 se 和无人称 se 作为说明与告示中的新用法合讲，本课分别进阶到带 le／les 的被动结构和带人称 a 的及物无人称结构。
