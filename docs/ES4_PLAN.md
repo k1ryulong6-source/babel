@@ -1,0 +1,58 @@
+# 西语第四学期「B2」课纲草案
+
+按 `docs/LESSON_V2.md` 的 v2 课时格式新写 es.4（目录里原有 8 个单元标题不变）。每单元 6 课（第 6 课是单元阅读），每课 36 屏，两个句型（B、C）和 6 个核心词（阅读课 3 个）。核心词和 gloss 必须在 `es/words.json` 里，缺的补进 `b2` 册（条目格式见 `docs/LEXICON.md`）。
+
+学习者已学完 es.3（B1：虚拟式现在时、关系从句、过去完成时、将来完成时、间接引语等）。讲解用中文；课文是新闻、评论、邮件、访谈、文学片段，用 B2 程度西语；errs 抓中国学习者的常见错误（时态一致、虚拟式过去时变位、条件句搭配、se 的用法）。
+
+| 单元 | 课 | 句型 B | 句型 C |
+|---|---|---|---|
+| 4.1 虚拟式过去时 | 1 | 虚拟式过去时 -ra（规则） | 不规则（tuviera, fuera, hiciera, dijera） |
+| | 2 | querer／esperar que + 虚拟过去（时态一致） | me gustaría que + 虚拟过去 |
+| | 3 | era necesario／importante que | le pidió／aconsejó que + 虚拟过去 |
+| | 4 | como si + 虚拟过去 | ojalá + 虚拟过去（不太可能的愿望） |
+| | 5 | 虚拟式现在完成时（haya hecho） | -se 形式（书面） |
+| | 6 | 阅读：Cartas de un abuelo emigrante | |
+| 4.2 条件句三类 | 1 | si + 虚拟过去，条件式（与现在相反） | de + 不定式（De ser tú…） |
+| | 2 | si + 虚拟过去完成，条件完成（与过去相反） | 混合条件句 |
+| | 3 | en caso de que | siempre que／con tal de que（条件） |
+| | 4 | a menos que／a no ser que | salvo que／excepto si |
+| | 5 | por si (acaso) | sin que + 虚拟式 |
+| | 6 | 阅读：¿Y si hubiera nacido en otro país? | |
+| 4.3 被动与无人称 | 1 | ser + 分词（被动） | estar + 分词 对比 |
+| | 2 | 被动 se（Se venden pisos） | 无人称 se（Se vive bien aquí） |
+| | 3 | 第三人称复数无人称（Dicen que…） | uno／una + 动词 |
+| | 4 | 新闻里的被动（fue detenido） | 名词化（la construcción de…） |
+| | 5 | 意外 se（Se me olvidó） | 意外 se 与人称代词搭配 |
+| | 6 | 阅读：Una noticia de sucesos | |
+| 4.4 连接词进阶 | 1 | no obstante | a pesar de (que) |
+| | 2 | de modo／manera que | por lo tanto／por consiguiente |
+| | 3 | siempre y cuando | mientras + 虚拟式（条件） |
+| | 4 | en cuanto a | respecto a／en lo que se refiere a |
+| | 5 | es decir／o sea | en otras palabras／dicho de otro modo |
+| | 6 | 阅读：Una carta al director | |
+| 4.5 新闻西语 | 1 | 标题里的现在时 | 标题里的不定式和省略 |
+| | 2 | según | de acuerdo con／conforme a |
+| | 3 | 新闻条件式（habría muerto） | supuestamente／presuntamente |
+| | 4 | 表示说话的动词（afirmar, declarar, negar, asegurar） | 新闻里的间接引语 |
+| | 5 | 数字与百分比 | 倍数比较（el doble, la mitad, tres veces más） |
+| | 6 | 阅读：Una crónica económica | |
+| 4.6 拉美变体 | 1 | ustedes 代替 vosotros | voseo（vos tenés, vos sos） |
+| | 2 | seseo、yeísmo 等发音差异 | 常用词汇差异（coche／carro, ordenador／computadora） |
+| | 3 | 简单过去时 vs 现在完成时的用法差异 | 指小词（ahorita, cerquita） |
+| | 4 | 墨西哥常用说法 | 阿根廷常用说法 |
+| | 5 | 加勒比地区常用说法 | 安第斯地区常用说法 |
+| | 6 | 阅读：Un viaje por América Latina | |
+| 4.7 习语 | 1 | 身体部位习语（tomar el pelo） | 动物习语（ser un gallina） |
+| | 2 | 食物习语（ser pan comido） | 颜色习语（ponerse rojo, estar en blanco） |
+| | 3 | 常用动词短语（dar igual, echar una mano） | 口语应答（vale, venga, qué va） |
+| | 4 | 谚语 | 谚语的灵活用法 |
+| | 5 | 西班牙口语词（guay, chulo, currar） | 委婉说法 |
+| | 6 | 阅读：Una conversación entre amigos | |
+| 4.8 B2 综合 | 1 | 时态一致（主句过去 → 从句） | 虚拟式时态一致小结 |
+| | 2 | ser／estar + 同一形容词的意义差别 | estar + 副动词 vs 简单时态 |
+| | 3 | 义务与推测的迂说法（tener que, haber de, deber (de)） | soler + 不定式 |
+| | 4 | 强调结构（Lo que me molesta es…） | Es + 名词 + quien／el que |
+| | 5 | 议论文结构 | 正式信件与邮件 |
+| | 6 | 阅读：Un ensayo de opinión（兼学期复习） | |
+
+写课前先查 es.1–es.3 已教过的内容，撞了就换成未覆盖的 B2 句型，并在这里改表。
