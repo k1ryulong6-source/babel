@@ -1,0 +1,7070 @@
+{
+ "id": "es.3.1",
+ "title": "将来时与条件式",
+ "goal": "在 es.2.6 基础上：将来进行／完成、将来时和条件式表推测、礼貌请求与婉拒、iba a 等未实现的计划。",
+ "lessons": [
+  {
+   "id": "es.3.1.1",
+   "title": "A estas horas estaré paseando por Lisboa",
+   "goal": "读一段一家人谈爷爷退休计划的对话，掌握将来进行（estaré paseando）和将来完成时（habré terminado），能说清“到时候正在做”和“到时候已经做完”；用对 futuro・planear・jubilación・previsto・soñar・irse。",
+   "pre": [
+    "es.2.6：简单将来时（规则与不规则）",
+    "es.2.8：现在完成时、dentro de + 时间"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；简单将来时在 es.2.6 已学，这里不再讲变位。要点 B：将来进行＝estar 的将来时＋副动词（estaré durmiendo），常和 a estas horas、a las ocho、dentro de un año 连用。要点 C：将来完成时＝haber 的将来时（habré, habrás, habrá, habremos, habréis, habrán）＋过去分词，表示到将来某时已完成，常和 para＋时间、antes de 连用；表推测的用法下一课学。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 futuro・planear・jubilación・previsto・soñar・irse"
+    },
+    {
+     "id": "B",
+     "can": "用 estaré + 副动词说将来某时正在做的事"
+    },
+    {
+     "id": "C",
+     "can": "用将来完成时说到将来某时已经完成的事"
+    }
+   ],
+   "core": [
+    "futuro",
+    "planear",
+    "jubilación",
+    "previsto",
+    "soñar",
+    "irse"
+   ],
+   "gloss": [
+    "pensión",
+    "costa",
+    "discurso"
+   ],
+   "points": [
+    "词：futuro（en el futuro）・planear（planear un viaje, planear los gastos）・jubilación（la fiesta de jubilación）・previsto（el plan previsto）・soñar（soñar con algo）・irse（irse a vivir a…, irse a casa）。",
+    "将来进行：estaré, estarás, estará, estaremos, estaréis, estarán＋副动词：A las nueve estaré durmiendo。",
+    "将来完成时：habré, habrás, habrá, habremos, habréis, habrán＋过去分词：Para septiembre habremos vendido el coche。不规则分词：hecho, dicho, visto, puesto, vuelto, escrito, abierto。",
+    "对比：a las ocho estaré hablando（正在）↔ a las diez habré terminado（已完成）↔ mañana hablaré（单纯将来）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "El año que viene mis abuelos ___ (viajar) a Portugal.（es.2.6 将来时）",
+     "a": [
+      "viajarán"
+     ],
+     "e": "viajar → viajarán。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Esta tarde Ramón ___ trabajando en la oficina.（es.1 现在进行时）",
+     "o": [
+      "está",
+      "es",
+      "hay"
+     ],
+     "a": 0,
+     "why": [
+      "对：estar + 副动词。",
+      "进行时用 estar。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Ya ___ terminado el informe.（es.2 现在完成时）",
+     "o": [
+      "he",
+      "estoy",
+      "soy"
+     ],
+     "a": 0,
+     "why": [
+      "对：haber + 分词。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Mi abuelo Ramón se jubila el mes que viene. Ayer cenamos juntos y le pregunté por sus planes.",
+       "我爷爷拉蒙下个月退休。昨天我们一起吃晚饭，我问了他的打算。"
+      ],
+      [
+       "—El primer lunes de mi jubilación, a las nueve, no estaré trabajando: ¡estaré durmiendo! —dijo riéndose.",
+       "“退休后第一个星期一早上九点，我不会在上班：我会在睡觉！”他笑着说。"
+      ],
+      [
+       "«Estaré durmiendo» es estar en futuro + gerundio: una acción que estará en curso en un momento del futuro.",
+       "estaré durmiendo＝estar 的将来时＋副动词：将来某个时刻正在进行的动作。"
+      ]
+     ],
+     "q": "¿Qué hará Ramón el primer lunes a las nueve?",
+     "o": [
+      "Estará durmiendo",
+      "Estará trabajando",
+      "Estará en Lisboa"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "他说不会在上班。",
+      "那是九月。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "—Y en septiembre, a estas horas, tu abuela y yo estaremos paseando por Lisboa. Llevo años soñando con ese viaje.",
+       "“到九月的这个时候，我和你奶奶会正在里斯本散步。我梦想这趟旅行好多年了。”"
+      ],
+      [
+       "Mi abuela es más práctica: —Para septiembre habremos vendido el coche viejo y habremos planeado bien los gastos.",
+       "奶奶更实际：“到九月，我们会已经卖掉旧车，也会已经把开销计划好了。”"
+      ],
+      [
+       "«Habremos vendido» es el futuro perfecto: habré, habrás, habrá… + participio. Algo estará terminado antes de un momento futuro.",
+       "habremos vendido 是将来完成时：habré, habrás, habrá…＋过去分词，表示到将来某个时刻某事已经完成。"
+      ]
+     ],
+     "q": "¿Qué habrán hecho los abuelos para septiembre?",
+     "o": [
+      "Habrán vendido el coche viejo",
+      "Habrán comprado una casa",
+      "Habrán vuelto de Lisboa"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "九月他们正在里斯本。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Con el futuro perfecto usamos a menudo «para + fecha» o «antes de + fecha»: para septiembre, antes del verano.",
+       "将来完成时常和 para＋时间、antes de＋时间连用：para septiembre，antes del verano。"
+      ],
+      [
+       "—¿Os iréis a vivir a la costa? —le pregunto. —Quizás. Para Navidad ya lo habremos decidido.",
+       "“你们会搬去海边住吗？”我问。“也许吧。到圣诞节我们就已经决定好了。”"
+      ],
+      [
+       "Según el plan previsto, la fiesta de jubilación será el viernes. —A las ocho estaré dando un discurso y a las diez ya me habré ido a casa —bromea.",
+       "按原定计划，退休派对在周五。“八点我会正在致辞，十点我就已经回家了。”他开玩笑说。"
+      ]
+     ],
+     "q": "¿Qué estará haciendo Ramón a las ocho del viernes?",
+     "o": [
+      "Dando un discurso",
+      "Durmiendo en casa",
+      "Paseando por Lisboa"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "十点才回家。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Compara: a las ocho estaré hablando (la acción está en curso); a las diez habré terminado (la acción ya está acabada).",
+       "对比：八点 estaré hablando（动作正在进行）；十点 habré terminado（动作已经结束）。"
+      ],
+      [
+       "—¿Y dentro de un año? —Dentro de un año, a estas horas, estaremos tomando un café delante del mar.",
+       "“那一年以后呢？”“一年以后的这个时候，我们会正在海边喝咖啡。”"
+      ],
+      [
+       "Él sonríe: —El futuro empieza el viernes. Y para entonces ya habré vaciado mi mesa de la oficina.",
+       "他笑了：“未来从周五开始。到那时我已经把办公桌清空了。”"
+      ]
+     ],
+     "q": "¿Qué habrá hecho Ramón para el viernes?",
+     "o": [
+      "Habrá vaciado su mesa",
+      "Habrá vendido la casa",
+      "Habrá ido a la costa"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "还没决定。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "—Y en septiembre, a estas horas, tu abuela y yo estaremos paseando por Lisboa. Llevo años soñando con ese viaje.",
+       "“到九月的这个时候，我和你奶奶会正在里斯本散步。我梦想这趟旅行好多年了。”"
+      ]
+     ],
+     "q": "«estaremos paseando» 说的是什么？",
+     "o": [
+      "九月某个时刻正在进行的动作",
+      "九月以前已经完成的动作",
+      "现在正在做的事"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "那是将来完成时。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Mi abuela es más práctica: —Para septiembre habremos vendido el coche viejo y habremos planeado bien los gastos.",
+       "奶奶更实际：“到九月，我们会已经卖掉旧车，也会已经把开销计划好了。”"
+      ]
+     ],
+     "q": "«habremos vendido» 表示什么？",
+     "o": [
+      "到九月时卖车这件事已经完成",
+      "九月正在卖车",
+      "九月以后才卖车"
+     ],
+     "a": 0,
+     "why": [
+      "对：para septiembre＝到九月为止。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "将来进行：estaré + 副动词",
+     "ask": {
+      "t": "c",
+      "q": "Mañana a las diez ___ en el tren.",
+      "o": [
+       "estaré viajando",
+       "seré viajando",
+       "estaré viajar"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "进行用 estar。",
+       "estaré 后接副动词。"
+      ]
+     },
+     "body": [
+      "<b>estaré, estarás, estará, estaremos, estaréis, estarán＋副动词</b>：将来某个时刻<b>正在进行</b>的动作。",
+      "常和具体时刻连用：<b>a estas horas</b>, a las ocho, mañana por la tarde, dentro de un año。",
+      "副动词复习：-ar → <b>-ando</b>（paseando），-er／-ir → <b>-iendo</b>（comiendo, durmiendo）。"
+     ],
+     "ex": [
+      [
+       "A las nueve estaré durmiendo.",
+       "九点我会正在睡觉。"
+      ],
+      [
+       "Dentro de un año estaremos viviendo en la costa.",
+       "一年后我们会正住在海边。"
+      ]
+     ],
+     "err": [
+      [
+       "Seré trabajando a las ocho.",
+       "Estaré trabajando a las ocho.",
+       "进行时用 estar"
+      ],
+      [
+       "Estaré cenar a las nueve.",
+       "Estaré cenando a las nueve.",
+       "estaré + 副动词"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "将来完成时：habré + 分词",
+     "ask": {
+      "t": "c",
+      "q": "Para el viernes ya ___ la mesa de la oficina.",
+      "o": [
+       "habré vaciado",
+       "estaré vaciado",
+       "habré vaciar"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "完成用 haber。",
+       "haber 后接分词。"
+      ]
+     },
+     "body": [
+      "<b>habré, habrás, habrá, habremos, habréis, habrán＋过去分词</b>：到将来某个时刻，某事<b>已经完成</b>。",
+      "常和 <b>para＋时间</b>（到……为止）、<b>antes de</b>、<b>ya</b> 连用：Para Navidad ya lo habremos decidido。",
+      "对比：a las ocho <b>estaré hablando</b>（正在）↔ a las diez <b>habré terminado</b>（已完成）。"
+     ],
+     "ex": [
+      [
+       "Para septiembre habremos vendido el coche.",
+       "到九月我们会已经卖掉车了。"
+      ],
+      [
+       "A las diez ya me habré ido a casa.",
+       "十点我就已经回家了。"
+      ]
+     ],
+     "err": [
+      [
+       "Para junio habré terminar.",
+       "Para junio habré terminado.",
+       "haber + 分词"
+      ],
+      [
+       "Habré hacido la maleta.",
+       "Habré hecho la maleta.",
+       "hacer → hecho"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Mi abuelo ___ con vivir cerca del mar.",
+      "o": [
+       "sueña",
+       "planea de",
+       "se va con"
+      ],
+      "a": 0,
+      "why": [
+       "对：soñar con。",
+       "planear 直接接名词或不定式。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>futuro</b>（未来：en el futuro）・<b>planear</b>（计划：planear un viaje）・<b>jubilación</b>（退休：la fiesta de jubilación）。",
+      "<b>previsto</b>（预定的：el plan previsto, está previsto para…）・<b>soñar con</b>（梦想）・<b>irse</b>（离开、走：irse a vivir a…, irse a casa）。",
+      "读懂：pensión・costa・discurso。"
+     ],
+     "ex": [
+      [
+       "Llevo años soñando con ese viaje.",
+       "我梦想这趟旅行好多年了。"
+      ],
+      [
+       "La reunión está prevista para el lunes.",
+       "会议定在星期一。"
+      ]
+     ],
+     "err": [
+      [
+       "Sueño de viajar.",
+       "Sueño con viajar.",
+       "soñar con"
+      ],
+      [
+       "Me voy vivir a la costa.",
+       "Me voy a vivir a la costa.",
+       "irse a + 不定式"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "La fiesta de ___ de Ramón será el viernes.",
+     "o": [
+      "jubilación",
+      "futuro",
+      "previsto"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Antes del verano ya ___ la casa.（到夏天前已完成）",
+     "o": [
+      "habremos pintado",
+      "estaremos pintando",
+      "pintábamos"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "那是正在。",
+      "过去。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Mañana a estas horas ___ ___ (estar, volar) a Lisboa.（两个词）",
+     "a": [
+      "estaré volando"
+     ],
+     "e": "estaré + volando。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Para las seis ya ___ ___ (nosotros, terminar).（两个词）",
+     "a": [
+      "habremos terminado"
+     ],
+     "e": "habremos + terminado。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "A las ocho Ramón da un discurso.",
+     "ins": "改成：明天八点他会正在致辞",
+     "a": [
+      "Mañana a las ocho Ramón estará dando un discurso.",
+      "A las ocho Ramón estará dando un discurso."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      }
+     ],
+     "e": "estará dando。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Para Navidad decidiremos dónde vivir.",
+     "ins": "改成将来完成时：到圣诞节就已经决定好了",
+     "a": [
+      "Para Navidad habremos decidido dónde vivir.",
+      "Para Navidad ya habremos decidido dónde vivir."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "将来完成时（habré + 分词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|planear|vaciar|limpiar|comprar|acabar|llegar|salir|ver|escribir|volver)\\b",
+       "hint": "habré 后面接过去分词：habré terminado，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido|morido|vuelvido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "e": "habremos decidido。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Para septiembre habremos vendido el coche viejo.",
+     "zh": "到九月，我们会已经卖掉旧车了。",
+     "e": "habremos vendido：将来完成时。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "明天这个时候我会正在海边吃饭。",
+     "a": [
+      "Mañana a estas horas estaré comiendo en la playa.",
+      "Mañana a estas horas estaré comiendo junto al mar."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      }
+     ],
+     "e": "estaré comiendo。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "周末计划",
+     "q": "写一句：说周六晚上八点你会正在做什么。用 estaré + 副动词。",
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      }
+     ],
+     "model": "El sábado a las ocho estaré cenando con mis amigos.",
+     "e": "estaré cenando。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Para el lunes ya ___ ___ (yo, hacer) la maleta.（两个词）",
+     "a": [
+      "habré hecho"
+     ],
+     "e": "hacer → hecho。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "—¿Puedo llamarte a las diez? —No, a las diez ___ en la reunión.",
+     "o": [
+      "estaré hablando",
+      "habré hablado",
+      "hablaba"
+     ],
+     "a": 0,
+     "why": [
+      "对：那时正在开会。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "工作计划",
+     "q": "写一句：说到下个月你会已经完成某件事。用 para + 时间 + 将来完成时。",
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "将来完成时（habré + 分词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|planear|vaciar|limpiar|comprar|acabar|llegar|salir|ver|escribir|volver)\\b",
+       "hint": "habré 后面接过去分词：habré terminado，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido|morido|vuelvido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "model": "Para el mes que viene habré terminado el proyecto.",
+     "e": "habré terminado。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们在计划下一次旅行。",
+     "a": [
+      "Estamos planeando el próximo viaje.",
+      "Planeamos el próximo viaje."
+     ],
+     "need": [
+      {
+       "re": "(?i)plane",
+       "label": "planear"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)soñ\\w* (de|en) ",
+       "hint": "soñar con：梦想……"
+      },
+      {
+       "re": "(?i)\\bjubilación de (mi|tu|su) ",
+       "hint": "一般说 su jubilación，或 la jubilación de + 人名"
+      }
+     ],
+     "e": "planear。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Mañana a las nueve seré trabajando.",
+     "ins": "改正这句话",
+     "a": [
+      "Mañana a las nueve estaré trabajando."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      }
+     ],
+     "e": "进行时用 estar。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "一年以后拉蒙夫妇会在做什么？",
+     "o": [
+      "在海边喝咖啡",
+      "在办公室工作",
+      "在卖车"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "他退休了。",
+      "九月前就卖了。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "El tren sale a las siete. A las siete y cuarto ya ___.",
+     "o": [
+      "habrá salido",
+      "estará saliendo",
+      "salía"
+     ],
+     "a": 0,
+     "why": [
+      "对：已经开走了。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给朋友的短信：说你下周的安排",
+     "n": 3,
+     "prompt": "写三句：① 用 estaré + 副动词说某个时刻你正在做什么 ② 用将来完成时说到某时你已做完什么 ③ 用本课一个核心词（futuro・planear・jubilación・previsto・soñar・irse）。",
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      },
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "将来完成时（habré + 分词）"
+      },
+      {
+       "re": "(?i)futuro|plane|jubila|previst|soñ|sueñ|\\b(me|te|se|nos|os) (ir|iré|irá|va|fu)|irse|irme|irte",
+       "label": "用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|planear|vaciar|limpiar|comprar|acabar|llegar|salir|ver|escribir|volver)\\b",
+       "hint": "habré 后面接过去分词：habré terminado，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido|morido|vuelvido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)soñ\\w* (de|en) ",
+       "hint": "soñar con：梦想……"
+      },
+      {
+       "re": "(?i)\\bjubilación de (mi|tu|su) ",
+       "hint": "一般说 su jubilación，或 la jubilación de + 人名"
+      }
+     ],
+     "model": "① El martes a las diez estaré haciendo un examen. ② Para el jueves habré terminado todos los exámenes. ③ El viaje a la playa está previsto para el viernes.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "将来进行：estaré + 副动词（-ando／-iendo）",
+      "将来完成时：habré + 分词（-ado／-ido）",
+      "不规则分词：hecho, dicho, visto, puesto, vuelto",
+      "para + 时间 表示“到……为止”"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "退休的邻居",
+     "q": "迁移：写一句：说十年后你会正在做什么。用 dentro de diez años + estaré + 副动词。",
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      }
+     ],
+     "model": "Dentro de diez años estaré trabajando en otro país.",
+     "e": "estaré trabajando。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Ramón se ___ a vivir a la costa.",
+     "o": [
+      "irá",
+      "soñará",
+      "planeará"
+     ],
+     "a": 0,
+     "why": [
+      "对：irse a vivir。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "Antes de las doce ya ___ todo el trabajo.",
+     "o": [
+      "habré hecho",
+      "estaré haciendo",
+      "habré hacer"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "正在。",
+      "haber + 分词。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "假期",
+     "q": "写一句：说下周一早上你会正在做什么。用 estaré + 副动词。",
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "将来进行（estaré + 副动词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+      },
+      {
+       "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+       "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+      }
+     ],
+     "model": "El lunes por la mañana estaré esquiando en los Pirineos.",
+     "e": "estaré esquiando。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "搬家",
+     "q": "写一句：说到月底你们已经搬完家。用将来完成时。",
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "将来完成时（habré + 分词）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|planear|vaciar|limpiar|comprar|acabar|llegar|salir|ver|escribir|volver)\\b",
+       "hint": "habré 后面接过去分词：habré terminado，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido|morido|vuelvido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "model": "Para finales de mes ya nos habremos mudado.",
+     "e": "habremos mudado。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "梦想",
+     "q": "写一句：说你梦想做什么。用 soñar con。",
+     "need": [
+      {
+       "re": "(?i)(soñ|sueñ)\\w* con\\b",
+       "label": "soñar con"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)soñ\\w* (de|en) ",
+       "hint": "soñar con：梦想……"
+      },
+      {
+       "re": "(?i)\\bjubilación de (mi|tu|su) ",
+       "hint": "一般说 su jubilación，或 la jubilación de + 人名"
+      }
+     ],
+     "model": "Sueño con abrir un pequeño restaurante.",
+     "e": "soñar con。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：公司（原文是家庭）",
+      "q": "La reunión está ___ para el lunes.",
+      "o": [
+       "prevista",
+       "futura",
+       "soñada"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：考试周",
+      "q": "写一句：说明天上午十点你会正在考试。",
+      "need": [
+       {
+        "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+        "label": "将来进行（estaré + 副动词）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+        "hint": "“将来正在做”用 estar：estaré trabajando，不用 ser"
+       },
+       {
+        "re": "(?i)\\bestar(é|ás|á|emos|éis|án) (trabajar|dormir|viajar|pasear|comer|hablar|tomar|dar|leer|hacer|ver|esperar|preparar|cenar)\\b",
+        "hint": "estaré 后面接副动词：estaré trabajando，不接不定式"
+       }
+      ],
+      "model": "Mañana a las diez estaré haciendo el examen.",
+      "e": "estaré haciendo。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：读书",
+      "q": "写一句：说到周日你已经读完这本书。",
+      "need": [
+       {
+        "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+        "label": "将来完成时（habré + 分词）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|planear|vaciar|limpiar|comprar|acabar|llegar|salir|ver|escribir|volver)\\b",
+        "hint": "habré 后面接过去分词：habré terminado，不接不定式"
+       },
+       {
+        "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido|morido|vuelvido)\\b",
+        "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+       }
+      ],
+      "model": "Para el domingo habré leído el libro.",
+      "e": "habré leído。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：旅行",
+      "q": "Estamos ___ un viaje a Japón.",
+      "o": [
+       "planeando",
+       "soñando de",
+       "jubilando"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "soñar con。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：电话",
+      "q": "No me llames a las nueve: ___ la cena.",
+      "o": [
+       "estaré preparando",
+       "habré preparado",
+       "seré preparando"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "那就能接电话了。",
+       "用 estar。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：说明",
+      "q": "用一句话说明 estaré terminando 和 habré terminado 的区别。",
+      "need": [
+       {
+        "re": "(?i)正在|进行|完成|已经",
+        "label": "说明"
+       }
+      ],
+      "model": "estaré terminando 表示到时正在做，habré terminado 表示到时已经做完。",
+      "e": "正在 vs 已完成。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.3.1.2",
+   "title": "¿Dónde estará Marta?",
+   "goal": "读一段朋友们在餐厅等人的对话，会用简单将来时猜测现在（¿Dónde estará?），用将来完成时猜测刚发生的事（Habrá perdido el autobús）；用对 suponer・probablemente・imaginar・aproximadamente・calcular・posiblemente。",
+   "pre": [
+    "es.2.6：简单将来时（规则与不规则）",
+    "es.3.1.1：将来完成时",
+    "es.1.5：ser 与 estar"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；不规则将来时在 es.2.6 已学，这里直接用。要点 B：简单将来时表示对现在的推测（¿Dónde estará? = 不知道她现在在哪儿；Serán las nueve），猜钟点用 ser，猜位置用 estar。要点 C：将来完成时表示对刚才／已发生的事的推测（Habrá salido tarde ＝ 我猜她下班晚了），对应现在完成时和简单过去时；条件式表推测（Serían las diez）第 4 课学。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 suponer・probablemente・imaginar・aproximadamente・calcular・posiblemente"
+    },
+    {
+     "id": "B",
+     "can": "用简单将来时猜测现在的情况"
+    },
+    {
+     "id": "C",
+     "can": "用将来完成时猜测刚发生过的事"
+    }
+   ],
+   "core": [
+    "suponer",
+    "probablemente",
+    "imaginar",
+    "aproximadamente",
+    "calcular",
+    "posiblemente"
+   ],
+   "gloss": [
+    "adivinar",
+    "cobertura",
+    "sospechar"
+   ],
+   "points": [
+    "词：suponer（suponer que…, supongo）・probablemente／posiblemente（大概／可能）・imaginar（imagino que…）・aproximadamente（大约：aproximadamente veinte minutos）・calcular（估计：calculo que…）。",
+    "推测现在：简单将来时：¿Dónde estará? Estará en el metro. Tendrá problemas. Serán las nueve（钟点用 ser）。",
+    "推测刚才：将来完成时：habrá salido tarde, se habrá olvidado, habrá perdido el autobús。",
+    "对比：Está en casa（肯定）→ Estará en casa（猜）；Ha salido（肯定）→ Habrá salido（猜）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Mañana ___ (tener, yo) más tiempo.（es.2.6 不规则将来时）",
+     "a": [
+      "tendré"
+     ],
+     "e": "tener → tendré。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Para el viernes ya ___ el proyecto.（第 1 课）",
+     "o": [
+      "habré terminado",
+      "estaré terminado",
+      "habré terminar"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "haber + 分词。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Marta ___ en casa ahora mismo.（es.1.5）",
+     "o": [
+      "está",
+      "es",
+      "hay"
+     ],
+     "a": 0,
+     "why": [
+      "对：位置用 estar。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Son las nueve y Marta no ha llegado a la cena. Todos la esperamos en el restaurante.",
+       "九点了，玛尔塔还没到吃晚饭的地方。我们都在餐厅等她。"
+      ],
+      [
+       "—¿Dónde estará? —pregunta Luis—. Supongo que habrá mucho tráfico a esta hora.",
+       "“她会在哪儿呢？”路易斯问，“我猜这个点路上很堵吧。”"
+      ],
+      [
+       "«¿Dónde estará?» no habla del futuro: es una suposición sobre el presente. Con el futuro simple adivinamos lo que pasa ahora.",
+       "«¿Dónde estará?» 不是说将来，而是对现在的猜测。用简单将来时可以猜“现在大概怎样”。"
+      ]
+     ],
+     "q": "¿Qué supone Luis?",
+     "o": [
+      "Que hay mucho tráfico",
+      "Que Marta está enferma",
+      "Que Marta no viene"
+     ],
+     "a": 0,
+     "why": [
+      "对：habrá mucho tráfico。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "—Estará en el metro, sin cobertura —dice Ana—. O tendrá algún problema con el coche.",
+       "“她大概在地铁里，没信号，”安娜说，“要不就是车出了点问题。”"
+      ],
+      [
+       "Luis no está de acuerdo: —No sé… Probablemente habrá salido tarde del trabajo, como siempre.",
+       "路易斯不同意：“不好说……她大概又像往常一样下班晚了。”"
+      ],
+      [
+       "«Habrá salido» tampoco habla del futuro: es una suposición sobre algo que ya ha pasado.",
+       "habrá salido 也不是说将来，而是对已经发生的事的猜测。"
+      ]
+     ],
+     "q": "Según Luis, ¿qué ha pasado probablemente?",
+     "o": [
+      "Marta ha salido tarde del trabajo",
+      "Marta está en el metro",
+      "Marta ha tenido un accidente"
+     ],
+     "a": 0,
+     "why": [
+      "对：habrá salido tarde。",
+      "那是安娜的猜测。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Compara: ¿Dónde está? → ¿Dónde estará? (ahora); ¿Qué ha pasado? → ¿Qué habrá pasado? (hace un rato).",
+       "对比：¿Dónde está? → ¿Dónde estará?（猜现在）；¿Qué ha pasado? → ¿Qué habrá pasado?（猜刚才）。"
+      ],
+      [
+       "—¿Y si se ha olvidado de la cena? —Imagino que no se habrá olvidado. Lo hablamos ayer.",
+       "“她会不会把晚饭给忘了？”“我想她不会忘的。我们昨天还说过。”"
+      ],
+      [
+       "Luis mira el reloj: —Calculo que llegará en aproximadamente veinte minutos. Ya serán casi las nueve y media.",
+       "路易斯看了看表：“我估计她大约二十分钟后到。现在大概都快九点半了。”"
+      ]
+     ],
+     "q": "¿Cuánto tiempo calcula Luis?",
+     "o": [
+      "Unos veinte minutos",
+      "Una hora",
+      "Diez minutos"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Por fin llega un mensaje: «¡Perdón! Llego tarde. Os lo explico después.» —Posiblemente habrá perdido el autobús —dice Ana.",
+       "终于来了一条消息：“抱歉！我要晚到。之后跟你们解释。”“可能是没赶上公交车，”安娜说。"
+      ],
+      [
+       "A las diez menos cuarto, Marta entra con una tarta: —¡Sorpresa! Hoy es el cumpleaños de Luis.",
+       "九点四十五，玛尔塔拿着蛋糕进来：“惊喜！今天是路易斯的生日。”"
+      ],
+      [
+       "Luis se ríe: —¡No lo sabía! Lo habréis preparado hace semanas, ¿verdad?",
+       "路易斯笑了：“我都不知道！你们大概几个星期前就在准备了吧？”"
+      ]
+     ],
+     "q": "¿Por qué llega tarde Marta en realidad?",
+     "o": [
+      "Trae una tarta sorpresa",
+      "Ha perdido el autobús",
+      "Se ha olvidado"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "那只是安娜的猜测。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "—Estará en el metro, sin cobertura —dice Ana—. O tendrá algún problema con el coche.",
+       "“她大概在地铁里，没信号，”安娜说，“要不就是车出了点问题。”"
+      ]
+     ],
+     "q": "«Estará en el metro» 是什么意思？",
+     "o": [
+      "她现在大概在地铁里",
+      "她将来会在地铁里",
+      "她刚才在地铁里"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜现在。",
+      "不是说将来。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Por fin llega un mensaje: «¡Perdón! Llego tarde. Os lo explico después.» —Posiblemente habrá perdido el autobús —dice Ana.",
+       "终于来了一条消息：“抱歉！我要晚到。之后跟你们解释。”“可能是没赶上公交车，”安娜说。"
+      ]
+     ],
+     "q": "«Habrá perdido el autobús» 是什么意思？",
+     "o": [
+      "她大概没赶上公交车",
+      "她将来会错过公交车",
+      "她肯定没赶上公交车"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜已经发生的事。",
+      "不是说将来。",
+      "是猜，不是肯定。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "简单将来时：猜现在",
+     "ask": {
+      "t": "c",
+      "q": "No contesta el teléfono. ___ en una reunión.",
+      "o": [
+       "Estará",
+       "Será",
+       "Estuvo"
+      ],
+      "a": 0,
+      "why": [
+       "对：猜她现在在开会。",
+       "位置用 estar。",
+       "过去。"
+      ]
+     },
+     "body": [
+      "简单将来时除了说将来，还可以表示<b>对现在的推测</b>：¿Dónde estará?（她现在会在哪？）Estará en el metro。",
+      "中文的“大概、应该、会不会”常对应这种将来时：Tendrá problemas con el coche（大概车出问题了）。",
+      "猜钟点用 <b>ser</b>：Serán las nueve；猜位置用 <b>estar</b>：Estará en casa。"
+     ],
+     "ex": [
+      [
+       "¿Qué hora es? —Serán las diez.",
+       "几点了？——大概十点吧。"
+      ],
+      [
+       "Tendrá unos cuarenta años.",
+       "他大概四十岁左右。"
+      ]
+     ],
+     "err": [
+      [
+       "Estarán las nueve.",
+       "Serán las nueve.",
+       "钟点用 ser"
+      ],
+      [
+       "Será en casa.",
+       "Estará en casa.",
+       "位置用 estar"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "将来完成时：猜刚才",
+     "ask": {
+      "t": "c",
+      "q": "Luis tiene los ojos rojos. ___ mal esta noche.",
+      "o": [
+       "Habrá dormido",
+       "Dormirá",
+       "Habrá dormir"
+      ],
+      "a": 0,
+      "why": [
+       "对：猜昨晚的事。",
+       "那是猜现在或将来。",
+       "haber + 分词。"
+      ]
+     },
+     "body": [
+      "<b>habré, habrás, habrá…＋分词</b>也可以表示<b>对已发生的事的推测</b>：Habrá salido tarde（她大概是下班晚了）。",
+      "对应关系：<b>Ha salido</b>（肯定）→ <b>Habrá salido</b>（猜）；也可对应简单过去时：Salió tarde → Habrá salido tarde。",
+      "问句表示“到底……了呢？”：¿Qué habrá pasado?（到底出什么事了？）"
+     ],
+     "ex": [
+      [
+       "Se habrá olvidado de la cena.",
+       "她大概把晚饭给忘了。"
+      ],
+      [
+       "¿Qué habrá pasado?",
+       "到底出了什么事？"
+      ]
+     ],
+     "err": [
+      [
+       "Habrá perder el autobús.",
+       "Habrá perdido el autobús.",
+       "haber + 分词"
+      ],
+      [
+       "Habrá salió tarde.",
+       "Habrá salido tarde.",
+       "不用简单过去时"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "___ que llegará en veinte minutos.",
+      "o": [
+       "Calculo",
+       "Aproximadamente",
+       "Posiblemente de"
+      ],
+      "a": 0,
+      "why": [
+       "对：calcular que…",
+       "副词不能接 que 从句。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>suponer</b>（猜想：supongo que…）・<b>imaginar</b>（想象；猜：imagino que…）・<b>calcular</b>（估计：calculo que…）。",
+      "<b>probablemente</b>（很可能）・<b>posiblemente</b>（可能）・<b>aproximadamente</b>（大约：aproximadamente veinte minutos）。",
+      "读懂：adivinar・cobertura・sospechar。"
+     ],
+     "ex": [
+      [
+       "Supongo que habrá mucho tráfico.",
+       "我猜路上很堵。"
+      ],
+      [
+       "Llegará en aproximadamente media hora.",
+       "她大约半小时后到。"
+      ]
+     ],
+     "err": [
+      [
+       "Supongo de que viene.",
+       "Supongo que viene.",
+       "suponer que，不加 de"
+      ],
+      [
+       "aproximadamente de veinte",
+       "aproximadamente veinte",
+       "直接接数量"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "El viaje dura ___ tres horas.",
+     "o": [
+      "aproximadamente",
+      "probablemente",
+      "supongo"
+     ],
+     "a": 0,
+     "why": [
+      "对：大约。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Ana no ha venido a clase. ___ enferma.",
+     "o": [
+      "Estará",
+      "Será",
+      "Habrá estar"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜现在。",
+      "状态用 estar。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "—¿Qué hora es? —No sé, ___ (ser) las once.",
+     "a": [
+      "serán"
+     ],
+     "e": "猜钟点：serán。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Las luces están apagadas. Se ___ ___ (ir) a dormir.（两个词）",
+     "a": [
+      "habrán ido",
+      "habrá ido"
+     ],
+     "e": "猜已发生：se habrán ido。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Creo que Pedro está en el gimnasio.",
+     "ins": "不用 creo que，改用将来时表推测",
+     "a": [
+      "Pedro estará en el gimnasio."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b",
+       "label": "用简单将来时猜现在（estará, tendrá…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      }
+     ],
+     "e": "estará。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Probablemente Marta ha perdido el autobús.",
+     "ins": "不用 probablemente，改用将来完成时表推测",
+     "a": [
+      "Marta habrá perdido el autobús."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "用将来完成时猜刚才（habrá salido…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bhabr(á|án|ás|é|emos|éis) (salir|perder|olvidar|llegar|pasar|ir|hacer|tener|ver|dejar|comer|volver|preparar|dormir)\\b",
+       "hint": "habrá 后面接过去分词：habrá salido，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?\\w+(ó|ió|aron|ieron)\\b",
+       "hint": "habrá 后面接过去分词：habrá perdido，不接简单过去时"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "e": "habrá perdido。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Supongo que habrá mucho tráfico a esta hora.",
+     "zh": "我猜这个点路上很堵吧。",
+     "e": "habrá：猜现在。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "他大概有三十岁吧。",
+     "a": [
+      "Tendrá unos treinta años.",
+      "Tendrá treinta años."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b",
+       "label": "用简单将来时猜现在（estará, tendrá…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      }
+     ],
+     "e": "年龄猜测用 tendrá。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "朋友没回消息",
+     "q": "写一句：猜猜朋友现在在做什么（为什么不回消息）。用简单将来时表推测。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b",
+       "label": "用简单将来时猜现在（estará, tendrá…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      }
+     ],
+     "model": "Estará en el cine con el móvil apagado.",
+     "e": "estará。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Juan no ha llamado. Se le ___ ___ (olvidar).（两个词）",
+     "a": [
+      "habrá olvidado"
+     ],
+     "e": "猜：se le habrá olvidado。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "El suelo está mojado. ___ esta noche.",
+     "o": [
+      "Habrá llovido",
+      "Lloverá",
+      "Llueve mañana"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜昨晚。",
+      "将来。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "同事今天没来上班",
+     "q": "写一句：猜猜同事昨天或今天早上发生了什么。用将来完成时。",
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "用将来完成时猜刚才（habrá salido…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bhabr(á|án|ás|é|emos|éis) (salir|perder|olvidar|llegar|pasar|ir|hacer|tener|ver|dejar|comer|volver|preparar|dormir)\\b",
+       "hint": "habrá 后面接过去分词：habrá salido，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?\\w+(ó|ió|aron|ieron)\\b",
+       "hint": "habrá 后面接过去分词：habrá perdido，不接简单过去时"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "model": "Se habrá puesto enfermo.",
+     "e": "se habrá puesto。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我估计我们一点到。",
+     "a": [
+      "Calculo que llegaremos a la una."
+     ],
+     "need": [
+      {
+       "re": "(?i)calcul",
+       "label": "calcular"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bsupon(go|emos|es|e) de que",
+       "hint": "suponer que，不加 de"
+      },
+      {
+       "re": "(?i)aproximadamente de",
+       "hint": "aproximadamente 直接接数量：aproximadamente veinte minutos"
+      }
+     ],
+     "e": "calcular que。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Estarán las ocho.",
+     "ins": "改正这句话",
+     "a": [
+      "Serán las ocho."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bser(á|a)n las\\b",
+       "label": "serán las"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      }
+     ],
+     "e": "钟点用 ser。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "路易斯怎么猜蛋糕的事？",
+     "o": [
+      "大概早就准备好了",
+      "刚刚才买的",
+      "是玛尔塔做的"
+     ],
+     "a": 0,
+     "why": [
+      "对：Lo habréis preparado hace semanas。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "El restaurante está cerrado hoy. ___ de vacaciones.",
+     "o": [
+      "Se habrán ido",
+      "Se irán ayer",
+      "Se van a ido"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "室友的门开着，人不在，家里很乱",
+     "n": 3,
+     "prompt": "写三句猜测：① 用简单将来时猜室友现在在哪或在做什么 ② 用将来完成时猜刚才发生了什么 ③ 用本课一个核心词（suponer・probablemente・imaginar・aproximadamente・calcular・posiblemente）。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b",
+       "label": "用简单将来时猜现在（estará, tendrá…）"
+      },
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "用将来完成时猜刚才（habrá salido…）"
+      },
+      {
+       "re": "(?i)supon|probablemente|imagin|aproximadamente|calcul|posiblemente",
+       "label": "用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      },
+      {
+       "re": "(?i)\\bhabr(á|án|ás|é|emos|éis) (salir|perder|olvidar|llegar|pasar|ir|hacer|tener|ver|dejar|comer|volver|preparar|dormir)\\b",
+       "hint": "habrá 后面接过去分词：habrá salido，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?\\w+(ó|ió|aron|ieron)\\b",
+       "hint": "habrá 后面接过去分词：habrá perdido，不接简单过去时"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bsupon(go|emos|es|e) de que",
+       "hint": "suponer que，不加 de"
+      },
+      {
+       "re": "(?i)aproximadamente de",
+       "hint": "aproximadamente 直接接数量：aproximadamente veinte minutos"
+      }
+     ],
+     "model": "① Estará en el supermercado. ② Habrá salido con mucha prisa. ③ Supongo que volverá pronto.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "猜现在：简单将来时（estará, tendrá）",
+      "猜刚才：habrá + 分词（habrá salido）",
+      "钟点用 ser（serán las…），位置用 estar",
+      "suponer／imaginar／calcular que…，不加 de"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "快递还没到",
+     "q": "迁移：写一句：猜猜快递为什么还没到。用将来完成时或简单将来时。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b|\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "将来时表推测"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      },
+      {
+       "re": "(?i)\\bhabr(á|án|ás|é|emos|éis) (salir|perder|olvidar|llegar|pasar|ir|hacer|tener|ver|dejar|comer|volver|preparar|dormir)\\b",
+       "hint": "habrá 后面接过去分词：habrá salido，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?\\w+(ó|ió|aron|ieron)\\b",
+       "hint": "habrá 后面接过去分词：habrá perdido，不接简单过去时"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "model": "Habrá mucho trabajo en Navidad; se habrá retrasado.",
+     "e": "将来时表推测。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "___ que Marta vendrá más tarde.",
+     "o": [
+      "Imagino",
+      "Probablemente",
+      "Aproximadamente"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "副词不能接 que 从句。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "Pablo no está en casa. ___ al gimnasio.",
+     "o": [
+      "Habrá ido",
+      "Irá ayer",
+      "Habrá ir"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "老师迟到",
+     "q": "写一句：猜猜老师现在在哪。用简单将来时。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b",
+       "label": "用简单将来时猜现在（estará, tendrá…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán las diez."
+      },
+      {
+       "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+       "hint": "猜在哪里用 estar：Estará en casa."
+      }
+     ],
+     "model": "Estará en un atasco.",
+     "e": "estará。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "钥匙不见了",
+     "q": "写一句：猜猜钥匙丢在哪了。用将来完成时。",
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "用将来完成时猜刚才（habrá salido…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bhabr(á|án|ás|é|emos|éis) (salir|perder|olvidar|llegar|pasar|ir|hacer|tener|ver|dejar|comer|volver|preparar|dormir)\\b",
+       "hint": "habrá 后面接过去分词：habrá salido，不接不定式"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?\\w+(ó|ió|aron|ieron)\\b",
+       "hint": "habrá 后面接过去分词：habrá perdido，不接简单过去时"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      }
+     ],
+     "model": "Las habré dejado en la oficina.",
+     "e": "habré dejado。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "估计",
+     "q": "写一句：估计从家到学校要多久。用 aproximadamente。",
+     "need": [
+      {
+       "re": "(?i)aproximadamente",
+       "label": "aproximadamente"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bsupon(go|emos|es|e) de que",
+       "hint": "suponer que，不加 de"
+      },
+      {
+       "re": "(?i)aproximadamente de",
+       "hint": "aproximadamente 直接接数量：aproximadamente veinte minutos"
+      }
+     ],
+     "model": "Tardo aproximadamente veinte minutos.",
+     "e": "aproximadamente + 数量。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：机场（原文是餐厅）",
+      "q": "El vuelo llegará ___ a las seis.",
+      "o": [
+       "aproximadamente",
+       "supongo",
+       "imagino"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：邻居家",
+      "q": "写一句：邻居家的灯亮着，猜猜他们在做什么。",
+      "need": [
+       {
+        "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)|(estar|ser|tendr|habr)(a|an|as))\\b",
+        "label": "用简单将来时猜现在（estará, tendrá…）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bestar(á|án|a|an) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+        "hint": "猜钟点用 ser：Serán las diez."
+       },
+       {
+        "re": "(?i)\\bser(á|án) en (casa|la oficina|el trabajo|el metro|clase|el tren|el atasco|la biblioteca)",
+        "hint": "猜在哪里用 estar：Estará en casa."
+       }
+      ],
+      "model": "Estarán viendo una película.",
+      "e": "estarán。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：草地湿了",
+      "q": "写一句：猜猜昨晚发生了什么。用将来完成时。",
+      "need": [
+       {
+        "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+        "label": "用将来完成时猜刚才（habrá salido…）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bhabr(á|án|ás|é|emos|éis) (salir|perder|olvidar|llegar|pasar|ir|hacer|tener|ver|dejar|comer|volver|preparar|dormir)\\b",
+        "hint": "habrá 后面接过去分词：habrá salido，不接不定式"
+       },
+       {
+        "re": "(?i)\\bhabr\\w* (ya )?\\w+(ó|ió|aron|ieron)\\b",
+        "hint": "habrá 后面接过去分词：habrá perdido，不接简单过去时"
+       },
+       {
+        "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+        "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+       }
+      ],
+      "model": "Habrá llovido esta noche.",
+      "e": "habrá llovido。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：价格",
+      "q": "___ que costará unos cien euros.",
+      "o": [
+       "Calculo",
+       "Posiblemente",
+       "Aproximadamente"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：电话",
+      "q": "No contesta. ___ ocupado.",
+      "o": [
+       "Estará",
+       "Será",
+       "Habrá"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "状态用 estar。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：说明",
+      "q": "用一句话说明 Habrá salido 和 Saldrá 的区别。",
+      "need": [
+       {
+        "re": "(?i)猜|推测|将来|已经|过去",
+        "label": "说明"
+       }
+      ],
+      "model": "Habrá salido 是猜已经发生的事，Saldrá 是说将来或猜现在。",
+      "e": "猜已发生 vs 将来。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.3.1.3",
+   "title": "¿Le importaría ayudarme?",
+   "goal": "读一段新搬家的留学生请邻居和前台帮忙的场景，会用 ¿Te／Le importaría + 不定式? 客气地请人帮忙，用 Me encantaría, pero… 和 Preferiría… 委婉地接受、拒绝或表达偏好；用对 favor・molestar・molestia・ayudar・permiso・petición。",
+   "pre": [
+    "es.2.6：条件式；me gustaría、¿Podría…?",
+    "es.2.5：le／te 等与格代词"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；条件式变位和 ¿Podría…?／Me gustaría 在 es.2.6 已学。要点 B：¿Te／Le importaría + 不定式?（比 ¿Podrías…? 更客气），importar 像 gustar 一样用第三人称，前面是与格代词；回答 No, claro que no／Para nada（＝不介意）。要点 C：Me encantaría, pero + 理由（委婉拒绝）；Preferiría (no) + 不定式（委婉偏好／拒绝）。importar que + 虚拟式 es.3.3 以后再学。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 favor・molestar・molestia・ayudar・permiso・petición"
+    },
+    {
+     "id": "B",
+     "can": "用 ¿Te／Le importaría + 不定式? 请人帮忙"
+    },
+    {
+     "id": "C",
+     "can": "用 Me encantaría, pero… ／ Preferiría… 委婉地回答"
+    }
+   ],
+   "core": [
+    "favor",
+    "molestar",
+    "molestia",
+    "ayudar",
+    "permiso",
+    "petición"
+   ],
+   "gloss": [
+    "amable",
+    "sujetar",
+    "encantar"
+   ],
+   "points": [
+    "词：favor（hacer un favor, pedir un favor）・molestar（¿Te molesta…?）・molestia（perdone la molestia; no es ninguna molestia）・ayudar（ayudar a alguien a + 不定式）・permiso（dar permiso, con permiso）・petición（hacer una petición）。",
+    "¿Le／Te importaría + 不定式?：¿Le importaría ayudarme? ¿Te importaría esperar? 回答“不介意”：No, claro que no／Para nada／En absoluto。",
+    "Me encantaría, pero + 理由：Me encantaría, pero el sábado trabajo。",
+    "Preferiría (no) + 不定式：Preferiría no dejarlas en la entrada；问对方：¿Preferirías comer o cenar?"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "¿___ abrir la ventana, por favor?（es.2.6）",
+     "o": [
+      "Podrías",
+      "Podrás ayer",
+      "Pudiste"
+     ],
+     "a": 0,
+     "why": [
+      "对：礼貌请求。",
+      "不对。",
+      "过去。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Me ___ (gustar) reservar una mesa para dos.（es.2.6）",
+     "a": [
+      "gustaría"
+     ],
+     "e": "gustar → gustaría。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Marta no contesta. ___ en el metro.（第 2 课）",
+     "o": [
+      "Estará",
+      "Será",
+      "Estuvo mañana"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜现在。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Wei se mudó ayer a un piso nuevo en Valencia. El sofá no cabe por la puerta y él solo no puede moverlo.",
+       "伟昨天搬进了瓦伦西亚的新公寓。沙发进不了门，他一个人搬不动。"
+      ],
+      [
+       "Llama a la puerta de la vecina: —Perdone la molestia. ¿Le importaría ayudarme un momento?",
+       "他敲了邻居的门：“打扰您了。您介意帮我一下吗？”"
+      ],
+      [
+       "«¿Le importaría + infinitivo?» es una forma muy educada de pedir un favor. Funciona como «gustar»: me, te, le importaría.",
+       "«¿Le importaría＋不定式?» 是很礼貌的请人帮忙的说法。用法跟 gustar 一样：me, te, le importaría。"
+      ]
+     ],
+     "q": "¿Qué problema tiene Wei?",
+     "o": [
+      "El sofá no cabe por la puerta",
+      "No encuentra el piso",
+      "Ha perdido la llave"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "La vecina contesta: —Me encantaría, pero ahora mismo tengo que salir. ¿Te importaría esperar media hora?",
+       "邻居回答：“我很乐意，可我现在得出门。你介意等半个小时吗？”"
+      ],
+      [
+       "«Me encantaría, pero…» sirve para decir que no de forma amable. Después damos una razón: tengo que salir, no puedo.",
+       "«Me encantaría, pero…» 用来客气地拒绝，后面接理由：tengo que salir, no puedo。"
+      ],
+      [
+       "Media hora después, ella vuelve: —Ya estoy aquí. No es ninguna molestia. Tú empuja y yo sujeto la puerta.",
+       "半小时后她回来了：“我回来了。一点也不麻烦。你推，我扶着门。”"
+      ]
+     ],
+     "q": "¿Por qué no puede ayudar la vecina al principio?",
+     "o": [
+      "Tiene que salir",
+      "No quiere",
+      "Está enferma"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "她说 me encantaría。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Después, Wei baja a la recepción del edificio con una petición: —¿Le importaría guardar unas cajas aquí hasta mañana?",
+       "之后，伟下楼到大楼前台，有个请求：“您介意让我把几个箱子在这儿放到明天吗？”"
+      ],
+      [
+       "El recepcionista duda: —Preferiría no dejarlas en la entrada. Pero le doy permiso para usar el cuarto de las bicis.",
+       "前台犹豫了一下：“我不太想让箱子放在门口。不过可以让您用自行车间。”"
+      ],
+      [
+       "«Preferiría + infinitivo» expresa una preferencia de forma suave; «preferiría no…» es un «no» muy educado.",
+       "«Preferiría＋不定式» 委婉地表达偏好；«preferiría no…» 是很客气的“不”。"
+      ]
+     ],
+     "q": "¿Dónde puede dejar Wei las cajas?",
+     "o": [
+      "En el cuarto de las bicis",
+      "En la entrada",
+      "En casa de la vecina"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "前台不太想。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Por la noche, Wei escribe a la vecina: «Gracias por tu ayuda. ¿Te gustaría cenar en mi casa el sábado?»",
+       "晚上伟给邻居发消息：“谢谢你的帮助。周六想来我家吃饭吗？”"
+      ],
+      [
+       "Ella contesta: «¡Me encantaría! Pero el sábado trabajo. ¿Te importaría cambiarlo al domingo?»",
+       "她回复：“太好了！可我周六上班。你介意改到周日吗？”"
+      ],
+      [
+       "Wei responde: «Claro. ¿Preferirías comer o cenar?» —«Preferiría cenar. ¡Y yo llevo el postre!»",
+       "伟回复：“当然。你想吃午饭还是晚饭？”“晚饭吧。甜点我来带！”"
+      ]
+     ],
+     "q": "¿Cuándo cenarán juntos?",
+     "o": [
+      "El domingo",
+      "El sábado",
+      "El viernes"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "她周六上班。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Llama a la puerta de la vecina: —Perdone la molestia. ¿Le importaría ayudarme un momento?",
+       "他敲了邻居的门：“打扰您了。您介意帮我一下吗？”"
+      ]
+     ],
+     "q": "«¿Le importaría ayudarme?» 里，le 指谁？",
+     "o": [
+      "邻居（您）",
+      "伟自己",
+      "沙发"
+     ],
+     "a": 0,
+     "why": [
+      "对：像 gustar，le＝对您来说。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "La vecina contesta: —Me encantaría, pero ahora mismo tengo que salir. ¿Te importaría esperar media hora?",
+       "邻居回答：“我很乐意，可我现在得出门。你介意等半个小时吗？”"
+      ]
+     ],
+     "q": "«Me encantaría, pero…» 这里是什么意思？",
+     "o": [
+      "很乐意，但现在不行",
+      "非常喜欢沙发",
+      "马上就帮"
+     ],
+     "a": 0,
+     "why": [
+      "对：委婉拒绝＋理由。",
+      "不对。",
+      "她要先出门。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "¿Te／Le importaría + 不定式?",
+     "ask": {
+      "t": "c",
+      "q": "Señora, ¿___ cerrar la ventana?",
+      "o": [
+       "le importaría",
+       "usted importaría",
+       "le importaría de"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "importar 像 gustar，不用 usted 作主语。",
+       "不加 de。"
+      ]
+     },
+     "body": [
+      "<b>¿Te／Le importaría＋不定式?</b>＝你／您介意……吗？比 ¿Podrías…? 更客气。",
+      "importar 像 <b>gustar</b>：动词用第三人称，前面放与格代词：<b>me, te, le, nos, os, les</b> importaría。",
+      "回答“不介意”：<b>No, claro que no／Para nada</b>；比较随便时也说 <b>¿Te importa + 不定式?</b>"
+     ],
+     "ex": [
+      [
+       "¿Le importaría ayudarme un momento?",
+       "您介意帮我一下吗？"
+      ],
+      [
+       "¿Te importaría esperar media hora?",
+       "你介意等半个小时吗？"
+      ]
+     ],
+     "err": [
+      [
+       "¿Usted importaría abrir la puerta?",
+       "¿Le importaría abrir la puerta?",
+       "像 gustar 一样用 le"
+      ],
+      [
+       "¿Te importaría de esperar?",
+       "¿Te importaría esperar?",
+       "不加 de"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "Me encantaría, pero… ／ Preferiría…",
+     "ask": {
+      "t": "c",
+      "q": "—¿Vienes al cine? —___, pero tengo que estudiar.",
+      "o": [
+       "Me encantaría",
+       "Yo encantaría",
+       "Me preferiría"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "encantar 像 gustar。",
+       "preferir 不加 me。"
+      ]
+     },
+     "body": [
+      "<b>Me encantaría, pero＋理由</b>：客气地拒绝邀请或请求：Me encantaría, pero el sábado trabajo。",
+      "<b>Preferiría (no)＋不定式</b>：委婉地说偏好，<b>preferiría no…</b> 是很客气的“不”。",
+      "问对方的偏好：<b>¿Preferirías A o B?</b>"
+     ],
+     "ex": [
+      [
+       "Me encantaría, pero ahora tengo que salir.",
+       "我很乐意，可我现在得出门。"
+      ],
+      [
+       "Preferiría no dejarlas en la entrada.",
+       "我不太想把它们放在门口。"
+      ]
+     ],
+     "err": [
+      [
+       "Yo encantaría ir.",
+       "Me encantaría ir.",
+       "me encantaría"
+      ],
+      [
+       "Preferiría de cenar.",
+       "Preferiría cenar.",
+       "不加 de"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Perdone la ___. ¿Tiene un minuto?",
+      "o": [
+       "molestia",
+       "permiso de",
+       "petición de"
+      ],
+      "a": 0,
+      "why": [
+       "对：打扰了。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>favor</b>（hacer un favor 帮忙；pedir un favor 请人帮忙）・<b>ayudar</b>（ayudar a alguien a + 不定式）・<b>petición</b>（请求）。",
+      "<b>molestar</b>（打扰：¿Te molesto?）・<b>molestia</b>（Perdone la molestia；No es ninguna molestia）・<b>permiso</b>（dar permiso；Con permiso 借过）。",
+      "读懂：amable・sujetar・encantar。"
+     ],
+     "ex": [
+      [
+       "¿Me haces un favor?",
+       "你能帮我个忙吗？"
+      ],
+      [
+       "No es ninguna molestia.",
+       "一点也不麻烦。"
+      ]
+     ],
+     "err": [
+      [
+       "¿Me das un favor?",
+       "¿Me haces un favor?",
+       "hacer un favor"
+      ],
+      [
+       "¿Molesto a ti?",
+       "¿Te molesto?",
+       "代词放前"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "¿Me das ___ para salir antes hoy?",
+     "o": [
+      "permiso",
+      "molestia",
+      "favor de"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "—¿Te importaría bajar la música? —___",
+     "o": [
+      "No, claro que no.",
+      "Sí, claro, ahora la bajo.",
+      "Me importaría bajar."
+     ],
+     "a": 0,
+     "why": [
+      "对：“不介意”。",
+      "说 sí＝介意，意思反了。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Señor, ¿le ___ (importar) hablar más despacio?",
+     "a": [
+      "importaría"
+     ],
+     "e": "le importaría。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "—¿Quieres un café? —Gracias, pero ___ (preferir) un té.",
+     "a": [
+      "preferiría"
+     ],
+     "e": "preferiría。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "¿Puedes cerrar la puerta?",
+     "ins": "改成更客气的 ¿Te importaría…?",
+     "a": [
+      "¿Te importaría cerrar la puerta?"
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      }
+     ],
+     "e": "¿Te importaría + 不定式?"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "No, no voy a tu fiesta. Trabajo.",
+     "ins": "改成客气的拒绝：用 Me encantaría, pero…",
+     "a": [
+      "Me encantaría, pero trabajo.",
+      "Me encantaría ir a tu fiesta, pero trabajo."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(me|nos) encantar(í|i)a\\b[^.?!]*\\bpero\\b",
+       "label": "Me encantaría, pero…"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bencantar(ías|íamos|íais)\\b",
+       "hint": "encantar 跟 gustar 一样：me encantaría, te encantaría"
+      },
+      {
+       "re": "(?i)\\bpreferir\\w* de \\w+(ar|er|ir)\\b|\\bme preferir\\w*",
+       "hint": "preferiría + 不定式，不加 de，也不加 me"
+      }
+     ],
+     "e": "Me encantaría, pero + 理由。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Perdone la molestia. ¿Le importaría ayudarme un momento?",
+     "zh": "打扰您了。您介意帮我一下吗？",
+     "e": "¿Le importaría + 不定式?"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "（对陌生人）您介意帮我拍张照吗？",
+     "a": [
+      "¿Le importaría hacerme una foto?",
+      "¿Le importaría sacarme una foto?"
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      },
+      {
+       "re": "(?i)\\bd(ar|oy|as|a|ame|e|eme) un favor",
+       "hint": "说 hacer un favor（帮忙）或 pedir un favor（请人帮忙）"
+      },
+      {
+       "re": "(?i)molest(o|a|amos|an) (a )?(ti|usted)\\b",
+       "hint": "说 te molesto／le molesto"
+      }
+     ],
+     "e": "¿Le importaría + 不定式?"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "图书馆里",
+     "q": "写一句：客气地请旁边的人把手机调成静音。用 ¿Te／Le importaría…?",
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      }
+     ],
+     "model": "¿Le importaría poner el móvil en silencio?",
+     "e": "¿Le importaría + 不定式?"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Gracias, pero ___ (preferir, yo) no salir esta noche.",
+     "a": [
+      "preferiría"
+     ],
+     "e": "preferiría no + 不定式。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "—¿Cenamos en casa o fuera? —___ cenar en casa.",
+     "o": [
+      "Preferiría",
+      "Me preferiría",
+      "Preferiría de"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不加 me。",
+      "不加 de。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "朋友请你周日帮忙搬家",
+     "q": "写一句：客气地拒绝，说明理由。用 Me encantaría, pero…",
+     "need": [
+      {
+       "re": "(?i)\\b(me|nos) encantar(í|i)a\\b[^.?!]*\\bpero\\b",
+       "label": "Me encantaría, pero…"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bencantar(ías|íamos|íais)\\b",
+       "hint": "encantar 跟 gustar 一样：me encantaría, te encantaría"
+      },
+      {
+       "re": "(?i)\\bpreferir\\w* de \\w+(ar|er|ir)\\b|\\bme preferir\\w*",
+       "hint": "preferiría + 不定式，不加 de，也不加 me"
+      }
+     ],
+     "model": "Me encantaría, pero el domingo tengo que visitar a mis abuelos.",
+     "e": "Me encantaría, pero + 理由。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "你能帮我个忙吗？",
+     "a": [
+      "¿Me haces un favor?",
+      "¿Me podrías hacer un favor?",
+      "¿Podrías hacerme un favor?"
+     ],
+     "need": [
+      {
+       "re": "(?i)favor",
+       "label": "favor"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bd(ar|oy|as|a|ame|e|eme) un favor",
+       "hint": "说 hacer un favor（帮忙）或 pedir un favor（请人帮忙）"
+      },
+      {
+       "re": "(?i)molest(o|a|amos|an) (a )?(ti|usted)\\b",
+       "hint": "说 te molesto／le molesto"
+      }
+     ],
+     "e": "hacer un favor。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "¿Usted importaría esperar aquí?",
+     "ins": "改正这句话",
+     "a": [
+      "¿Le importaría esperar aquí?"
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      }
+     ],
+     "e": "像 gustar：le importaría。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "最后邻居想吃什么？",
+     "o": [
+      "晚饭",
+      "午饭",
+      "只吃甜点"
+     ],
+     "a": 0,
+     "why": [
+      "对：Preferiría cenar。",
+      "不对。",
+      "她带甜点。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "（对老师）___ repetir la pregunta?",
+     "o": [
+      "¿Le importaría",
+      "¿Te importarías",
+      "¿Usted importaría"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不用 -ías。",
+      "不用 usted 作主语。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给新同事的消息",
+     "n": 3,
+     "prompt": "写三句：① 用 ¿Te importaría + 不定式? 请同事帮个忙 ② 同事请你周五一起吃饭，用 Me encantaría, pero… 或 Preferiría… 委婉回答 ③ 用本课一个核心词（favor・molestar・molestia・ayudar・permiso・petición）。",
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      },
+      {
+       "re": "(?i)\\b(me|nos) encantar(í|i)a\\b[^.?!]*\\bpero\\b|\\bpreferir(í|i)a(s|mos|n)? (no )?\\w*(ar|er|ir)(me|te|se|lo|la|nos)?\\b",
+       "label": "Me encantaría, pero… ／ preferiría + 不定式"
+      },
+      {
+       "re": "(?i)favor|molest|ayud|permiso|petici",
+       "label": "用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bencantar(ías|íamos|íais)\\b",
+       "hint": "encantar 跟 gustar 一样：me encantaría, te encantaría"
+      },
+      {
+       "re": "(?i)\\bpreferir\\w* de \\w+(ar|er|ir)\\b|\\bme preferir\\w*",
+       "hint": "preferiría + 不定式，不加 de，也不加 me"
+      },
+      {
+       "re": "(?i)\\bd(ar|oy|as|a|ame|e|eme) un favor",
+       "hint": "说 hacer un favor（帮忙）或 pedir un favor（请人帮忙）"
+      },
+      {
+       "re": "(?i)molest(o|a|amos|an) (a )?(ti|usted)\\b",
+       "hint": "说 te molesto／le molesto"
+      }
+     ],
+     "model": "① ¿Te importaría enviarme el informe antes de las tres? ② Me encantaría, pero el viernes ceno con mi familia. ③ Gracias por tu ayuda, y perdona la molestia.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "¿Te／Le importaría + 不定式?（不加 de，不用 usted 作主语）",
+      "Me encantaría, pero + 理由",
+      "preferiría (no) + 不定式",
+      "hacer un favor，不是 dar un favor"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "酒店前台",
+     "q": "迁移：写一句：客气地问前台能不能让你晚一点退房。用 ¿Le importaría…?",
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      }
+     ],
+     "model": "¿Le importaría dejarme salir de la habitación a las doce?",
+     "e": "¿Le importaría + 不定式?"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Tengo una ___: ¿podemos cambiar la fecha?",
+     "o": [
+      "petición",
+      "molestia de",
+      "permiso"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "—¿Vamos a la playa? —___, pero hoy no puedo.",
+     "o": [
+      "Me encantaría",
+      "Me encantarías",
+      "Yo encantaría"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "火车上",
+     "q": "写一句：客气地请旁边的乘客帮你放行李。用 ¿Le importaría…?",
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+       "hint": "¿Le importaría + 不定式?，不加 de"
+      },
+      {
+       "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+       "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+      },
+      {
+       "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+       "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+      }
+     ],
+     "model": "¿Le importaría ayudarme con la maleta?",
+     "e": "¿Le importaría + 不定式?"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "朋友问你想去哪家餐厅",
+     "q": "写一句：委婉地说你更想去另一家。用 preferiría + 不定式。",
+     "need": [
+      {
+       "re": "(?i)\\bpreferir(í|i)a(s|mos|n)? (no )?\\w*(ar|er|ir)(me|te|se|lo|la|nos)?\\b",
+       "label": "preferiría + 不定式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bencantar(ías|íamos|íais)\\b",
+       "hint": "encantar 跟 gustar 一样：me encantaría, te encantaría"
+      },
+      {
+       "re": "(?i)\\bpreferir\\w* de \\w+(ar|er|ir)\\b|\\bme preferir\\w*",
+       "hint": "preferiría + 不定式，不加 de，也不加 me"
+      }
+     ],
+     "model": "Preferiría ir al restaurante italiano.",
+     "e": "preferiría + 不定式。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "帮忙",
+     "q": "写一句：说你很乐意帮朋友搬家。用 ayudar。",
+     "need": [
+      {
+       "re": "(?i)ayud",
+       "label": "ayudar"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bd(ar|oy|as|a|ame|e|eme) un favor",
+       "hint": "说 hacer un favor（帮忙）或 pedir un favor（请人帮忙）"
+      },
+      {
+       "re": "(?i)molest(o|a|amos|an) (a )?(ti|usted)\\b",
+       "hint": "说 te molesto／le molesto"
+      }
+     ],
+     "model": "Te ayudo a hacer la mudanza el sábado.",
+     "e": "ayudar a + 不定式。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：办公室（原文是搬家）",
+      "q": "¿Te ___ si pongo la radio?",
+      "o": [
+       "molesta",
+       "molestia",
+       "permiso"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "名词。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：餐厅",
+      "q": "写一句：客气地请服务员换一张桌子。",
+      "need": [
+       {
+        "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+        "label": "¿Te／Le importaría + 不定式?"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b",
+        "hint": "¿Le importaría + 不定式?，不加 de"
+       },
+       {
+        "re": "(?i)\\b(usted|tú|tu|yo) importar\\w*",
+        "hint": "importar 和 gustar 一样：¿Le importaría…? ¿Te importaría…?，不用 usted／tú 作主语"
+       },
+       {
+        "re": "(?i)\\bimportar(ías|íamos|íais)\\b",
+        "hint": "importaría 跟 gustaría 一样用第三人称：¿Te importaría…?"
+       }
+      ],
+      "model": "¿Le importaría cambiarnos de mesa?",
+      "e": "¿Le importaría + 不定式?"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：生日派对",
+      "q": "写一句：委婉拒绝朋友的派对邀请。",
+      "need": [
+       {
+        "re": "(?i)\\b(me|nos) encantar(í|i)a\\b[^.?!]*\\bpero\\b|\\bpreferir(í|i)a(s|mos|n)? (no )?\\w*(ar|er|ir)(me|te|se|lo|la|nos)?\\b",
+        "label": "Me encantaría, pero… ／ preferiría + 不定式"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bencantar(ías|íamos|íais)\\b",
+        "hint": "encantar 跟 gustar 一样：me encantaría, te encantaría"
+       },
+       {
+        "re": "(?i)\\bpreferir\\w* de \\w+(ar|er|ir)\\b|\\bme preferir\\w*",
+        "hint": "preferiría + 不定式，不加 de，也不加 me"
+       }
+      ],
+      "model": "Me encantaría, pero ese día estoy de viaje.",
+      "e": "Me encantaría, pero…"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：公交",
+      "q": "Con ___, ¿puedo pasar?",
+      "o": [
+       "permiso",
+       "favor",
+       "molestia"
+      ],
+      "a": 0,
+      "why": [
+       "对：借过。",
+       "por favor 才对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：邻居",
+      "q": "¿___ bajar un poco la música?",
+      "o": [
+       "Le importaría",
+       "Usted importaría",
+       "Le importaría de"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不加 de。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：说明",
+      "q": "用一句话说明怎样客气地拒绝邀请。",
+      "need": [
+       {
+        "re": "(?i)encantar|preferir|pero|理由",
+        "label": "说明"
+       }
+      ],
+      "model": "先说 Me encantaría，再用 pero 说理由，比如 Me encantaría, pero tengo que trabajar。",
+      "e": "Me encantaría, pero + 理由。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.3.1.4",
+   "title": "Serían las tres de la madrugada",
+   "goal": "读一段一家人追查“消失的蛋糕”的小故事，会用条件式猜测过去（Serían las tres），用 deber de + 不定式表示推测并和 deber + 不定式（义务）区分；用对 huella・misterio・pista・medianoche・madrugada・faltar。",
+   "pre": [
+    "es.2.6：条件式变位",
+    "es.3.1.2：将来时表推测",
+    "es.2.7.4：deber／debería 表建议"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；条件式变位在 es.2.6 已学。要点 B：条件式表示对过去的推测：Eran las tres → Serían las tres；Tenía hambre → Tendría hambre，和将来时猜现在成对。要点 C：deber de + 不定式＝推测（Debe de ser alguien de casa），deber + 不定式＝义务、建议（Debes comer menos）；口语里两者常混，但写作要分清。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 huella・misterio・pista・medianoche・madrugada・faltar"
+    },
+    {
+     "id": "B",
+     "can": "用条件式猜测过去的情况"
+    },
+    {
+     "id": "C",
+     "can": "用 deber de + 不定式表示推测，并和 deber + 不定式区分"
+    }
+   ],
+   "core": [
+    "huella",
+    "misterio",
+    "pista",
+    "medianoche",
+    "madrugada",
+    "faltar"
+   ],
+   "gloss": [
+    "desaparecer",
+    "ruido",
+    "nevera"
+   ],
+   "points": [
+    "词：huella（脚印、痕迹：huellas de chocolate）・misterio（谜：¡Qué misterio!）・pista（线索：buscar pistas）・medianoche（半夜十二点：después de medianoche）・madrugada（凌晨：las tres de la madrugada）・faltar（缺少：falta un vaso；像 gustar：me falta tiempo）。",
+    "猜过去：条件式：Serían las tres（大概是三点）；Tendría hambre（当时大概饿了）；Sería el perro（大概是狗）。",
+    "猜测体系：现在 → 将来时（Serán las tres）；刚才 → 将来完成时（Habrá salido）；过去 → 条件式（Serían las tres）。",
+    "deber de + 不定式＝推测：Debe de estar dormido；deber + 不定式＝义务：Debes dormir más。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "—¿Qué hora es? —No sé, ___ (ser) las diez.（第 2 课）",
+     "a": [
+      "serán"
+     ],
+     "e": "猜现在：serán。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Hay agua en el suelo. ___ alguien la ducha.（第 2 课）",
+     "o": [
+      "Habrá usado",
+      "Usará mañana",
+      "Habrá usar"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜刚才。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Anoche ___ las doce cuando llegué.（es.2.3 未完成过去时）",
+     "o": [
+      "eran",
+      "fueron",
+      "estaban"
+     ],
+     "a": 0,
+     "why": [
+      "对：过去的钟点用 eran。",
+      "不对。",
+      "钟点用 ser。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "El sábado celebramos el cumpleaños de mi madre. Por la noche quedó media tarta de chocolate en la nevera.",
+       "星期六我们给妈妈过生日。晚上冰箱里还剩半个巧克力蛋糕。"
+      ],
+      [
+       "El domingo por la mañana, la tarta ya no estaba. Faltaba también un vaso de leche. ¡Qué misterio!",
+       "星期天早上，蛋糕不见了。还少了一杯牛奶。真是个谜！"
+      ],
+      [
+       "Mi padre hace de detective: —Alguien bajó a la cocina por la noche. Serían las tres de la madrugada.",
+       "爸爸当起了侦探：“有人夜里下楼到厨房来了。大概是凌晨三点吧。”"
+      ]
+     ],
+     "q": "¿Qué falta en la nevera?",
+     "o": [
+      "La tarta y un vaso de leche",
+      "Todo el chocolate",
+      "La comida del perro"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "«Serían las tres» es el condicional, pero no es una petición: es una suposición sobre el pasado.",
+       "«Serían las tres» 是条件式，但不是请求，而是对过去的猜测。"
+      ],
+      [
+       "Compara: Son las tres → Serán las tres (ahora, no estoy seguro); Eran las tres → Serían las tres (antes, no estoy seguro).",
+       "对比：Son las tres → Serán las tres（猜现在）；Eran las tres → Serían las tres（猜过去）。"
+      ],
+      [
+       "—Yo oí un ruido después de medianoche —dice mi hermana—. El ladrón tendría mucha hambre.",
+       "“我半夜十二点以后听到了动静，”姐姐说，“那个小偷当时大概饿坏了。”"
+      ]
+     ],
+     "q": "¿Qué oyó la hermana?",
+     "o": [
+      "Un ruido después de medianoche",
+      "Al perro",
+      "La nevera"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Mi padre busca pistas. En el suelo hay huellas pequeñas de chocolate. —Debe de ser alguien de esta casa…",
+       "爸爸找线索。地上有小小的巧克力脚印。“应该是这个家里的人……”"
+      ],
+      [
+       "«Deber de + infinitivo» también es una suposición: «debe de ser» = probablemente es. En cambio, «deber + infinitivo» expresa obligación.",
+       "deber de＋不定式也表示推测：debe de ser＝大概是。而 deber＋不定式表示义务。"
+      ],
+      [
+       "Compara: Debes comer menos dulce (obligación, consejo); Debe de tener hambre (suposición).",
+       "对比：Debes comer menos dulce（义务、建议）；Debe de tener hambre（推测）。"
+      ]
+     ],
+     "q": "¿Qué pistas encuentra el padre?",
+     "o": [
+      "Huellas de chocolate",
+      "Un vaso roto",
+      "La puerta abierta"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Las huellas llegan hasta la habitación de mi hermano pequeño, Leo. La puerta está cerrada. —Debe de estar dormido todavía.",
+       "脚印一直到弟弟莱奥的房间。门关着。“他应该还在睡吧。”"
+      ],
+      [
+       "Por fin, Leo sale con la cara llena de chocolate: —¡No fui yo! Sería el perro.",
+       "终于，莱奥满脸巧克力地走出来：“不是我！大概是狗干的。”"
+      ],
+      [
+       "Todos nos reímos. El perro no come tarta, y además no sabe abrir la nevera. Misterio resuelto.",
+       "大家都笑了。狗不吃蛋糕，而且也不会开冰箱。谜团解开了。"
+      ]
+     ],
+     "q": "¿Quién se comió la tarta, probablemente?",
+     "o": [
+      "Leo",
+      "El perro",
+      "La hermana"
+     ],
+     "a": 0,
+     "why": [
+      "对：满脸巧克力。",
+      "狗不吃蛋糕。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Mi padre hace de detective: —Alguien bajó a la cocina por la noche. Serían las tres de la madrugada.",
+       "爸爸当起了侦探：“有人夜里下楼到厨房来了。大概是凌晨三点吧。”"
+      ]
+     ],
+     "q": "«Serían las tres» 是什么意思？",
+     "o": [
+      "（当时）大概是三点",
+      "将来会是三点",
+      "请问是三点吗"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜过去。",
+      "不对。",
+      "不是请求。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Mi padre busca pistas. En el suelo hay huellas pequeñas de chocolate. —Debe de ser alguien de esta casa…",
+       "爸爸找线索。地上有小小的巧克力脚印。“应该是这个家里的人……”"
+      ]
+     ],
+     "q": "«Debe de ser alguien de esta casa» 是什么意思？",
+     "o": [
+      "大概是家里的人",
+      "家里的人必须……",
+      "应该让家里人来"
+     ],
+     "a": 0,
+     "why": [
+      "对：deber de＝推测。",
+      "那是 deber＋不定式。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "条件式：猜过去",
+     "ask": {
+      "t": "c",
+      "q": "Cuando llegó Leo, ___ las once de la noche.",
+      "o": [
+       "serían",
+       "serán",
+       "estarían"
+      ],
+      "a": 0,
+      "why": [
+       "对：猜过去的钟点。",
+       "那是猜现在。",
+       "钟点用 ser。"
+      ]
+     },
+     "body": [
+      "条件式除了表示礼貌、建议，还可以<b>猜测过去</b>：Eran las tres（肯定）→ <b>Serían las tres</b>（大概是）。",
+      "一套猜测体系：<b>现在</b> → 将来时（Serán las tres）；<b>刚才</b> → 将来完成时（Habrá salido）；<b>过去</b> → 条件式（Serían las tres）。",
+      "常见：Tendría hambre（当时大概饿了）、Estaría cansado、Sería el perro。"
+     ],
+     "ex": [
+      [
+       "Serían las tres de la madrugada.",
+       "大概是凌晨三点。"
+      ],
+      [
+       "Tendría unos veinte años cuando se fue.",
+       "他走的时候大概二十岁。"
+      ]
+     ],
+     "err": [
+      [
+       "Anoche serán las tres.",
+       "Anoche serían las tres.",
+       "猜过去用条件式"
+      ],
+      [
+       "Estarían las dos.",
+       "Serían las dos.",
+       "钟点用 ser"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "deber de（推测）↔ deber（义务）",
+     "ask": {
+      "t": "c",
+      "q": "Hay luz en su casa. ___ estar en casa.",
+      "o": [
+       "Debe de",
+       "Debe que",
+       "Debe de está"
+      ],
+      "a": 0,
+      "why": [
+       "对：推测。",
+       "不对。",
+       "de 后接不定式。"
+      ]
+     },
+     "body": [
+      "<b>deber de＋不定式</b>＝推测（大概、应该是）：Debe de estar dormido。",
+      "<b>deber＋不定式</b>＝义务、建议（应该做）：Debes comer menos dulce。",
+      "口语里常不分，但写作要分清。<b>不能说</b> debe que；义务也可以说 tener que。"
+     ],
+     "ex": [
+      [
+       "Debe de tener hambre.",
+       "他大概饿了。"
+      ],
+      [
+       "Debes dormir más.",
+       "你应该多睡点。"
+      ]
+     ],
+     "err": [
+      [
+       "Debe de está dormido.",
+       "Debe de estar dormido.",
+       "de 后接不定式"
+      ],
+      [
+       "Debes que estudiar.",
+       "Debes estudiar.／Tienes que estudiar.",
+       "不说 deber que"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Volvió a casa a las cuatro de la ___.",
+      "o": [
+       "madrugada",
+       "medianoche",
+       "noche de"
+      ],
+      "a": 0,
+      "why": [
+       "对：凌晨。",
+       "medianoche 是十二点。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>huella</b>（脚印、痕迹）・<b>pista</b>（线索：buscar pistas）・<b>misterio</b>（谜：¡Qué misterio!）。",
+      "<b>medianoche</b>（半夜十二点：a medianoche）・<b>madrugada</b>（凌晨：las tres de la madrugada）・<b>faltar</b>（缺少：falta un vaso；像 gustar：me falta tiempo）。",
+      "读懂：desaparecer・ruido・nevera。"
+     ],
+     "ex": [
+      [
+       "Faltaba un vaso de leche.",
+       "还少了一杯牛奶。"
+      ],
+      [
+       "El policía busca pistas.",
+       "警察在找线索。"
+      ]
+     ],
+     "err": [
+      [
+       "las tres de la noche",
+       "las tres de la madrugada",
+       "凌晨用 madrugada"
+      ],
+      [
+       "Yo falto dinero.",
+       "Me falta dinero.",
+       "faltar 像 gustar"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "En la nieve se ven las ___ de un gato.",
+     "o": [
+      "huellas",
+      "pistas de",
+      "madrugadas"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Ayer Ana no vino a la fiesta. ___ cansada.",
+     "o": [
+      "Estaría",
+      "Estará",
+      "Sería"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜过去的状态。",
+      "那是猜现在。",
+      "状态用 estar。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Cuando llamaron a la puerta, ___ (ser) las doce.",
+     "a": [
+      "serían"
+     ],
+     "e": "猜过去：serían。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Leo tiene chocolate en la cara. Debe ___ ser el culpable.",
+     "a": [
+      "de"
+     ],
+     "e": "推测：deber de。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Probablemente eran las dos cuando volvió.",
+     "ins": "不用 probablemente，改用条件式表推测",
+     "a": [
+      "Serían las dos cuando volvió."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      }
+     ],
+     "e": "eran → serían。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Probablemente está enfermo.",
+     "ins": "改用 deber de + 不定式",
+     "a": [
+      "Debe de estar enfermo."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bdeb(e|en|es|o|emos|ía|ían|ia|ian) de \\w*(ar|er|ir)(se)?\\b",
+       "label": "deber de + 不定式（推测）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|era|fue|estaba|tenía)\\b",
+       "hint": "deber de 后面接不定式：debe de ser, debe de estar"
+      },
+      {
+       "re": "(?i)\\bdeb(e|o|es|en|emos) que\\b",
+       "hint": "义务说 deber + 不定式 或 tener que；推测说 deber de + 不定式"
+      }
+     ],
+     "e": "debe de estar。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Alguien bajó a la cocina. Serían las tres de la madrugada.",
+     "zh": "有人下楼到厨房来了。大概是凌晨三点。",
+     "e": "serían：猜过去。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "（当时）她大概有二十岁。",
+     "a": [
+      "Tendría unos veinte años.",
+      "Tendría veinte años."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      }
+     ],
+     "e": "tendría。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "昨天朋友没接电话",
+     "q": "写一句：猜猜朋友昨天为什么没接电话。用条件式表推测。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      }
+     ],
+     "model": "Estaría en el cine con el móvil apagado.",
+     "e": "estaría。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Hay muchas huellas aquí. Debe de ___ (haber) un gato.",
+     "a": [
+      "haber"
+     ],
+     "e": "Debe de haber un gato。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "（医生对病人）Usted ___ dormir ocho horas.",
+     "o": [
+      "debe",
+      "debe de",
+      "debería de"
+     ],
+     "a": 0,
+     "why": [
+      "对：义务、建议。",
+      "那是推测。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "邻居家的狗一直叫",
+     "q": "写一句：猜猜原因。用 deber de + 不定式。",
+     "need": [
+      {
+       "re": "(?i)\\bdeb(e|en|es|o|emos|ía|ían|ia|ian) de \\w*(ar|er|ir)(se)?\\b",
+       "label": "deber de + 不定式（推测）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|era|fue|estaba|tenía)\\b",
+       "hint": "deber de 后面接不定式：debe de ser, debe de estar"
+      },
+      {
+       "re": "(?i)\\bdeb(e|o|es|en|emos) que\\b",
+       "hint": "义务说 deber + 不定式 或 tener que；推测说 deber de + 不定式"
+      }
+     ],
+     "model": "Debe de tener hambre.",
+     "e": "debe de tener。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我半夜十二点睡的。",
+     "a": [
+      "Me acosté a medianoche.",
+      "Me dormí a medianoche."
+     ],
+     "need": [
+      {
+       "re": "(?i)medianoche",
+       "label": "medianoche"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(una|dos|tres|cuatro|cinco) de la noche\\b",
+       "hint": "凌晨几点说 de la madrugada：las tres de la madrugada"
+      },
+      {
+       "re": "(?i)\\b(yo|tú) falt(o|as) (dinero|tiempo|leche)",
+       "hint": "faltar 像 gustar：me falta dinero"
+      }
+     ],
+     "e": "a medianoche。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Anoche serán las dos cuando terminé.",
+     "ins": "改正这句话",
+     "a": [
+      "Anoche serían las dos cuando terminé."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      }
+     ],
+     "e": "猜过去：serían。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "为什么大家知道不是狗？",
+     "o": [
+      "狗不吃蛋糕，也不会开冰箱",
+      "狗在外面",
+      "狗很小"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "No había nadie en la oficina. Todos ___ comiendo.",
+     "o": [
+      "estarían",
+      "estarán",
+      "serían"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜过去。",
+      "猜现在。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "早上发现家门口的花盆倒了，地上有脚印",
+     "n": 3,
+     "prompt": "写三句猜测：① 用条件式猜昨晚的情况（几点、是谁） ② 用 deber de + 不定式猜一种可能 ③ 用本课一个核心词（huella・misterio・pista・medianoche・madrugada・faltar）。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      },
+      {
+       "re": "(?i)\\bdeb(e|en|es|o|emos|ía|ían|ia|ian) de \\w*(ar|er|ir)(se)?\\b",
+       "label": "deber de + 不定式（推测）"
+      },
+      {
+       "re": "(?i)huell|misterio|pista|medianoche|madrugada|falt",
+       "label": "用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|era|fue|estaba|tenía)\\b",
+       "hint": "deber de 后面接不定式：debe de ser, debe de estar"
+      },
+      {
+       "re": "(?i)\\bdeb(e|o|es|en|emos) que\\b",
+       "hint": "义务说 deber + 不定式 或 tener que；推测说 deber de + 不定式"
+      },
+      {
+       "re": "(?i)\\b(una|dos|tres|cuatro|cinco) de la noche\\b",
+       "hint": "凌晨几点说 de la madrugada：las tres de la madrugada"
+      },
+      {
+       "re": "(?i)\\b(yo|tú) falt(o|as) (dinero|tiempo|leche)",
+       "hint": "faltar 像 gustar：me falta dinero"
+      }
+     ],
+     "model": "① Serían las dos de la madrugada. ② Debe de ser el gato de los vecinos. ③ En el suelo hay huellas pequeñas.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "猜过去：条件式（serían, tendría, estaría）",
+      "钟点用 ser，位置和状态用 estar",
+      "deber de + 不定式（推测）",
+      "凌晨：de la madrugada"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "同事今天很累",
+     "q": "迁移：写一句：猜猜同事昨晚几点睡的。用条件式。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      },
+      {
+       "re": "(?i)\\b(una|dos|tres|cuatro|cinco) de la noche\\b",
+       "hint": "凌晨几点说 de la madrugada：las tres de la madrugada"
+      },
+      {
+       "re": "(?i)\\b(yo|tú) falt(o|as) (dinero|tiempo|leche)",
+       "hint": "faltar 像 gustar：me falta dinero"
+      }
+     ],
+     "model": "Se acostaría a las tres de la madrugada.",
+     "e": "se acostaría。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Me ___ diez euros para comprar el billete.",
+     "o": [
+      "faltan",
+      "falto",
+      "faltas"
+     ],
+     "a": 0,
+     "why": [
+      "对：像 gustar。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "No contesta nadie. ___ de estar de vacaciones.",
+     "o": [
+      "Deben",
+      "Deben que",
+      "Tienen"
+     ],
+     "a": 0,
+     "why": [
+      "对：deben de estar。",
+      "不对。",
+      "tener de 不对。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "照片",
+     "q": "写一句：看一张老照片，猜猜当时奶奶多大。用条件式。",
+     "need": [
+      {
+       "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+       "label": "用条件式猜过去（serían, tendría…）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serían las tres."
+      },
+      {
+       "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+       "hint": "猜在哪里用 estar：Estaría en casa."
+      },
+      {
+       "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+       "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+      }
+     ],
+     "model": "Mi abuela tendría unos quince años.",
+     "e": "tendría。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "办公室里有咖啡香",
+     "q": "写一句：猜猜谁来了。用 deber de + 不定式。",
+     "need": [
+      {
+       "re": "(?i)\\bdeb(e|en|es|o|emos|ía|ían|ia|ian) de \\w*(ar|er|ir)(se)?\\b",
+       "label": "deber de + 不定式（推测）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|era|fue|estaba|tenía)\\b",
+       "hint": "deber de 后面接不定式：debe de ser, debe de estar"
+      },
+      {
+       "re": "(?i)\\bdeb(e|o|es|en|emos) que\\b",
+       "hint": "义务说 deber + 不定式 或 tener que；推测说 deber de + 不定式"
+      }
+     ],
+     "model": "Debe de haber llegado Marta; siempre trae café.",
+     "e": "debe de + 不定式。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "侦探",
+     "q": "写一句：说警察在找线索。用 pista。",
+     "need": [
+      {
+       "re": "(?i)pistas?\\b",
+       "label": "pista"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(una|dos|tres|cuatro|cinco) de la noche\\b",
+       "hint": "凌晨几点说 de la madrugada：las tres de la madrugada"
+      },
+      {
+       "re": "(?i)\\b(yo|tú) falt(o|as) (dinero|tiempo|leche)",
+       "hint": "faltar 像 gustar：me falta dinero"
+      }
+     ],
+     "model": "La policía busca pistas en la casa.",
+     "e": "buscar pistas。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：小说（原文是家里）",
+      "q": "La novela empieza con un ___: nadie sabe dónde está el anillo.",
+      "o": [
+       "misterio",
+       "madrugada",
+       "huella"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：昨天的火车",
+      "q": "写一句：猜猜昨天火车为什么晚点。用条件式。",
+      "need": [
+       {
+        "re": "(?i)\\b(\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|ían)|(seria|serian|estaria|estarian|tendria|tendrian|habria|habrian))\\b",
+        "label": "用条件式猜过去（serían, tendría…）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bestar(í|i)an? (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+        "hint": "猜钟点用 ser：Serían las tres."
+       },
+       {
+        "re": "(?i)\\bser(í|i)an? en (la|el|casa|su)\\b",
+        "hint": "猜在哪里用 estar：Estaría en casa."
+       },
+       {
+        "re": "(?i)\\b(ayer|anoche)\\b[^.?!]*\\bser(á|án) las\\b|\\bser(á|án) las\\b[^.?!]*\\b(ayer|anoche)\\b",
+        "hint": "猜过去的钟点用条件式：Serían las tres（不是 serán）"
+       }
+      ],
+      "model": "Habría algún problema en la vía.",
+      "e": "habría。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：餐厅排长队",
+      "q": "写一句：猜猜这家餐厅怎么样。用 deber de + 不定式。",
+      "need": [
+       {
+        "re": "(?i)\\bdeb(e|en|es|o|emos|ía|ían|ia|ian) de \\w*(ar|er|ir)(se)?\\b",
+        "label": "deber de + 不定式（推测）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|era|fue|estaba|tenía)\\b",
+        "hint": "deber de 后面接不定式：debe de ser, debe de estar"
+       },
+       {
+        "re": "(?i)\\bdeb(e|o|es|en|emos) que\\b",
+        "hint": "义务说 deber + 不定式 或 tener que；推测说 deber de + 不定式"
+       }
+      ],
+      "model": "Debe de ser muy buena.",
+      "e": "debe de ser。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：机场",
+      "q": "Mi vuelo sale a las cinco de la ___.",
+      "o": [
+       "madrugada",
+       "medianoche",
+       "noche de"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：昨天",
+      "q": "Ayer no comió nada. No ___ hambre.",
+      "o": [
+       "tendría",
+       "tendrá",
+       "tenía de"
+      ],
+      "a": 0,
+      "why": [
+       "对：猜过去。",
+       "猜现在。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：说明",
+      "q": "用一句话说明 debe estudiar 和 debe de estudiar 的区别。",
+      "need": [
+       {
+        "re": "(?i)义务|推测|应该|大概",
+        "label": "说明"
+       }
+      ],
+      "model": "debe estudiar 是义务（应该学习），debe de estudiar 是推测（大概在学习）。",
+      "e": "义务 vs 推测。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.3.1.5",
+   "title": "Íbamos a salir, pero llovió",
+   "goal": "读一段同事之间讲远足因天气改计划的对话，会用条件式说“当时以为会……”（Pensaba que haría buen tiempo），用 iba a + 不定式说没实现的计划（Íbamos a salir, pero…）；用对 llover・retrasar・cancelación・meteorológico・aclarar・temporal。",
+   "pre": [
+    "es.2.6：条件式变位",
+    "es.1.7：ir a + 不定式；天气",
+    "es.2.3：未完成过去时"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；si＋现在时＋将来时在 es.2.8 已学，这里不再讲。要点 B：条件式表示“过去的将来”：Pienso que hará → Pensaba que haría；常用于 pensaba／creía／imaginaba que…（当时的预期，常和后来的事实对比）。要点 C：iba a + 不定式＝过去打算做、最后没做（Íbamos a salir, pero…），和 fui a（真的去了）区分。转述别人的话（dijo que…）es.3.7 再系统学。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 llover・retrasar・cancelación・meteorológico・aclarar・temporal"
+    },
+    {
+     "id": "B",
+     "can": "用 pensaba／creía que + 条件式说当时的预期"
+    },
+    {
+     "id": "C",
+     "can": "用 iba a + 不定式说没实现的计划"
+    }
+   ],
+   "core": [
+    "llover",
+    "retrasar",
+    "cancelación",
+    "meteorológico",
+    "aclarar",
+    "temporal"
+   ],
+   "gloss": [
+    "guía",
+    "excursión",
+    "anunciar"
+   ],
+   "points": [
+    "词：llover（llueve, llovió, lloverá）・retrasar（retrasar la salida al domingo）・cancelación（la cancelación de la excursión）・meteorológico（el parte meteorológico）・aclarar（天放晴：aclara por la tarde）・temporal（暴风雨：hay temporal）。",
+    "过去的将来：pensaba／creía／imaginaba que + 条件式：Pensaba que haría mejor tiempo。对比：Creo que aclarará ↔ Creía que aclararía。",
+    "iba a + 不定式：过去的计划，常接 pero 说没实现：Íbamos a salir el sábado, pero…",
+    "对比：Fuimos a la montaña（真的去了）↔ Íbamos a ir a la montaña（打算去，没去成）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Si mañana ___ (llover), nos quedaremos en casa.（es.2.8）",
+     "a": [
+      "llueve"
+     ],
+     "e": "si 后用现在时：llueve。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Yo que tú, ___ un paraguas.（es.2.6 条件式）",
+     "o": [
+      "llevaría",
+      "llevaré",
+      "llevaba"
+     ],
+     "a": 0,
+     "why": [
+      "对：建议用条件式。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Anoche no vino nadie. ___ las once.（第 4 课）",
+     "o": [
+      "Serían",
+      "Serán",
+      "Estarían"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜过去。",
+      "猜现在。",
+      "钟点用 ser。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "El lunes, Jorge cuenta a una compañera de trabajo cómo fue la excursión del club de montaña.",
+       "星期一，豪尔赫跟一位同事讲登山俱乐部的远足怎么样。"
+      ],
+      [
+       "—Íbamos a salir el sábado a las ocho, pero el viernes el parte meteorológico anunció un temporal.",
+       "“我们本来打算周六八点出发，可周五天气预报说有暴风雨。”"
+      ],
+      [
+       "«Íbamos a salir» es «ir a + infinitivo» en imperfecto: un plan del pasado que al final no se hizo.",
+       "«Íbamos a salir» 是未完成过去时的 ir a＋不定式：过去的计划，最后没有实现。"
+      ]
+     ],
+     "q": "¿Salieron el sábado?",
+     "o": [
+      "No, por el temporal",
+      "Sí, a las ocho",
+      "Sí, por la tarde"
+     ],
+     "a": 0,
+     "why": [
+      "对：íbamos a salir, pero…",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "—Elena, la guía, pensaba que el domingo haría mejor tiempo, así que retrasó la salida un día.",
+       "“领队埃莱娜觉得周日天气会好一些，所以把出发推迟了一天。”"
+      ],
+      [
+       "«Pensaba que haría»: el condicional es también el futuro visto desde el pasado. Pienso que hará → Pensaba que haría.",
+       "«Pensaba que haría»：条件式也是“站在过去看将来”。Pienso que hará → Pensaba que haría。"
+      ],
+      [
+       "—¿Y qué tal el domingo? —Pues yo creía que aclararía pronto, pero llovió toda la mañana.",
+       "“那周日怎么样？”“我原以为天很快会放晴，结果下了一上午雨。”"
+      ]
+     ],
+     "q": "¿Qué pensaba Elena?",
+     "o": [
+      "Que el domingo haría mejor tiempo",
+      "Que llovería el domingo",
+      "Que no habría excursión"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Compara: Creo que aclarará (ahora miro hacia el futuro); Creía que aclararía (antes miraba hacia el futuro).",
+       "对比：Creo que aclarará（现在看将来）；Creía que aclararía（当时看将来）。"
+      ],
+      [
+       "—Al final íbamos a cancelar la excursión, pero a las once dejó de llover.",
+       "“最后我们都打算取消远足了，可十一点雨停了。”"
+      ],
+      [
+       "—Salimos a la una. Nadie imaginaba que el camino estaría tan bonito después de la lluvia.",
+       "“我们一点出发。谁也没想到雨后的山路会那么美。”"
+      ]
+     ],
+     "q": "¿A qué hora salieron por fin?",
+     "o": [
+      "A la una",
+      "A las ocho",
+      "A las once"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "那是原计划。",
+      "十一点雨才停。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "—¿Y el temporal? —El parte decía que duraría dos días, pero se fue el sábado por la noche.",
+       "“那暴风雨呢？”“预报说会持续两天，可周六晚上就过去了。”"
+      ],
+      [
+       "Su compañera se ríe: —O sea, que ibais a quedaros en casa y al final fue un día perfecto.",
+       "同事笑了：“也就是说，你们本来要待在家里，结果却是完美的一天。”"
+      ],
+      [
+       "—Exacto. Y Elena dice que la próxima cancelación la decidirá el mismo día.",
+       "“没错。埃莱娜说下次要不要取消，当天再决定。”"
+      ]
+     ],
+     "q": "¿Cuánto duró el temporal en realidad?",
+     "o": [
+      "Menos de lo previsto",
+      "Dos días",
+      "Una semana"
+     ],
+     "a": 0,
+     "why": [
+      "对：周六晚上就过去了。",
+      "那是预报说的。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "—Íbamos a salir el sábado a las ocho, pero el viernes el parte meteorológico anunció un temporal.",
+       "“我们本来打算周六八点出发，可周五天气预报说有暴风雨。”"
+      ]
+     ],
+     "q": "«Íbamos a salir el sábado» 表示什么？",
+     "o": [
+      "本来打算周六出发（没成）",
+      "周六真的出发了",
+      "周六经常出发"
+     ],
+     "a": 0,
+     "why": [
+      "对：iba a＝没实现的计划。",
+      "那是 salimos。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "—¿Y qué tal el domingo? —Pues yo creía que aclararía pronto, pero llovió toda la mañana.",
+       "“那周日怎么样？”“我原以为天很快会放晴，结果下了一上午雨。”"
+      ]
+     ],
+     "q": "«creía que aclararía» 里的 aclararía 是从什么时候看将来？",
+     "o": [
+      "从过去（当时）",
+      "从现在",
+      "从将来"
+     ],
+     "a": 0,
+     "why": [
+      "对：条件式＝过去的将来。",
+      "那是 aclarará。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "pensaba／creía que + 条件式",
+     "ask": {
+      "t": "c",
+      "q": "Creía que el examen ___ fácil, pero no lo fue.",
+      "o": [
+       "sería",
+       "será",
+       "es"
+      ],
+      "a": 0,
+      "why": [
+       "对：当时的预期。",
+       "站在过去看将来用条件式。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "条件式也是<b>“站在过去看将来”</b>：Pienso que <b>hará</b> buen tiempo → Pensaba que <b>haría</b> buen tiempo。",
+      "常用于 <b>pensaba／creía／imaginaba／esperaba que…</b>，说当时的预期，后面常接 pero 说事实。",
+      "对比：Creo que aclarará（现在的预测）↔ Creía que aclararía（当时的预测）。"
+     ],
+     "ex": [
+      [
+       "Pensaba que haría mejor tiempo.",
+       "我原以为天气会好一些。"
+      ],
+      [
+       "Nadie imaginaba que estaría tan bonito.",
+       "谁也没想到会那么美。"
+      ]
+     ],
+     "err": [
+      [
+       "Pensaba que hará sol.",
+       "Pensaba que haría sol.",
+       "过去看将来用条件式"
+      ],
+      [
+       "Creía que llovía mañana.",
+       "Creía que llovería al día siguiente.",
+       "预期用条件式"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "iba a + 不定式：没实现的计划",
+     "ask": {
+      "t": "c",
+      "q": "___ llamarte, pero me quedé sin batería.",
+      "o": [
+       "Iba a",
+       "Fui a",
+       "Iba"
+      ],
+      "a": 0,
+      "why": [
+       "对：打算打，没打成。",
+       "fui a 表示真的去了。",
+       "a 不能漏。"
+      ]
+     },
+     "body": [
+      "<b>iba, ibas, iba, íbamos, ibais, iban＋a＋不定式</b>：过去打算做的事，常常最后<b>没做成</b>。",
+      "后面常接 <b>pero</b>：Íbamos a salir el sábado, pero llovió。",
+      "对比：<b>Fuimos</b> a la montaña（真的去了）↔ <b>Íbamos a ir</b> a la montaña（打算去，没去成）。"
+     ],
+     "ex": [
+      [
+       "Íbamos a cancelar la excursión.",
+       "我们本来要取消远足。"
+      ],
+      [
+       "Iba a decírtelo, pero se me olvidó.",
+       "我本来要告诉你的，可忘了。"
+      ]
+     ],
+     "err": [
+      [
+       "Fuimos a salir, pero llovió.",
+       "Íbamos a salir, pero llovió.",
+       "没实现用 iba a"
+      ],
+      [
+       "Iba salir a las ocho.",
+       "Iba a salir a las ocho.",
+       "a 不能漏"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "El parte ___ dice que mañana lloverá.",
+      "o": [
+       "meteorológico",
+       "temporal",
+       "de cancelación"
+      ],
+      "a": 0,
+      "why": [
+       "对：天气预报。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>llover</b>（下雨）・<b>aclarar</b>（天放晴：aclara por la tarde）・<b>temporal</b>（暴风雨：hay temporal）。",
+      "<b>meteorológico</b>（气象的：el parte meteorológico）・<b>retrasar</b>（推迟：retrasar la salida al domingo）・<b>cancelación</b>（取消）。",
+      "读懂：guía・excursión・chubasquero。"
+     ],
+     "ex": [
+      [
+       "Retrasó la salida un día.",
+       "她把出发推迟了一天。"
+      ],
+      [
+       "Por la tarde aclaró.",
+       "下午天晴了。"
+      ]
+     ],
+     "err": [
+      [
+       "retrasar para el domingo",
+       "retrasar al domingo",
+       "推迟到某天用 a"
+      ],
+      [
+       "Hace lluvia.",
+       "Llueve.",
+       "下雨用 llover"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Por el temporal hubo ___ de varios vuelos.",
+     "o": [
+      "cancelación",
+      "aclarado",
+      "meteorológico"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "___ a comprar las entradas, pero ya no quedaban.",
+     "o": [
+      "Íbamos",
+      "Fuimos",
+      "Iríamos"
+     ],
+     "a": 0,
+     "why": [
+      "对：打算买，没买成。",
+      "fuimos 也许可以，但这里强调没成。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Pensaba que el tren ___ (llegar) a tiempo.",
+     "a": [
+      "llegaría"
+     ],
+     "e": "过去看将来：llegaría。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Elena ___ a cancelar la excursión, pero aclaró.（ir）",
+     "a": [
+      "iba"
+     ],
+     "e": "iba a cancelar。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Creo que lloverá.",
+     "ins": "改成过去：“我当时以为会下雨”",
+     "a": [
+      "Creía que llovería.",
+      "Pensaba que llovería."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      }
+     ],
+     "e": "lloverá → llovería。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Fuimos a salir a las ocho, pero había temporal.",
+     "ins": "改正这句话（计划没实现）",
+     "a": [
+      "Íbamos a salir a las ocho, pero había temporal."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+       "label": "iba a + 不定式（没实现的计划）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(fui|fuimos|fue|fueron|fuiste) a (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar)\\w*\\b[^.?!]*\\bpero\\b",
+       "hint": "没实现的计划用 iba a + 不定式：Íbamos a salir, pero…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar|estudiar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "e": "没实现用 iba a。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Íbamos a salir el sábado, pero el parte anunció un temporal.",
+     "zh": "我们本来打算周六出发，可预报说有暴风雨。",
+     "e": "íbamos a salir。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我原以为你会晚到。",
+     "a": [
+      "Pensaba que llegarías tarde.",
+      "Creía que llegarías tarde."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      }
+     ],
+     "e": "llegarías。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "旅行",
+     "q": "写一句：说你当时以为那个城市会怎么样，但事实不同。用 pensaba／creía que + 条件式。",
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      }
+     ],
+     "model": "Pensaba que Bilbao sería gris, pero es muy bonita.",
+     "e": "sería。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Nadie imaginaba que ___ (hacer) tanto calor en octubre.",
+     "a": [
+      "haría"
+     ],
+     "e": "haría。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "—¿Fuiste a la fiesta? —No, ___ a ir, pero me puse enfermo.",
+     "o": [
+      "iba",
+      "fui",
+      "iré"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "你没去。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "周末",
+     "q": "写一句：说上周末你本来打算做什么，但没做成，说明原因。用 iba a + 不定式。",
+     "need": [
+      {
+       "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+       "label": "iba a + 不定式（没实现的计划）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(fui|fuimos|fue|fueron|fuiste) a (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar)\\w*\\b[^.?!]*\\bpero\\b",
+       "hint": "没实现的计划用 iba a + 不定式：Íbamos a salir, pero…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar|estudiar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Iba a ir a la playa, pero hizo mucho viento.",
+     "e": "iba a ir。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "下午天晴了。",
+     "a": [
+      "Por la tarde aclaró.",
+      "Aclaró por la tarde."
+     ],
+     "need": [
+      {
+       "re": "(?i)aclar",
+       "label": "aclarar"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)retras\\w* (\\w+ )?para el (lunes|martes|miércoles|jueves|viernes|sábado|domingo)",
+       "hint": "推迟到某天：retrasar … al domingo"
+      },
+      {
+       "re": "(?i)\\bhac(e|ía|ía) (lluvia|temporal)",
+       "hint": "说 llueve／hay temporal"
+      }
+     ],
+     "e": "aclarar。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Pensaba que la película terminará a las diez.",
+     "ins": "改正这句话",
+     "a": [
+      "Pensaba que la película terminaría a las diez."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      }
+     ],
+     "e": "terminará → terminaría。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "埃莱娜下次怎么决定要不要取消？",
+     "o": [
+      "当天再决定",
+      "提前一周",
+      "看预报"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "Me dijeron que el museo ___ abierto, pero estaba cerrado.",
+     "o": [
+      "estaría",
+      "estará",
+      "estaba de"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "站在过去看用条件式。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "跟朋友讲一次没按计划进行的周末",
+     "n": 3,
+     "prompt": "写三句：① 用 iba a + 不定式说原来的计划 ② 用 pensaba／creía que + 条件式说你当时的预期 ③ 用本课一个核心词（llover・retrasar・cancelación・meteorológico・aclarar・temporal）。",
+     "need": [
+      {
+       "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+       "label": "iba a + 不定式（没实现的计划）"
+      },
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      },
+      {
+       "re": "(?i)llov|lluev|retras|cancelaci|meteorol|aclar|temporal",
+       "label": "用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      },
+      {
+       "re": "(?i)\\b(fui|fuimos|fue|fueron|fuiste) a (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar)\\w*\\b[^.?!]*\\bpero\\b",
+       "hint": "没实现的计划用 iba a + 不定式：Íbamos a salir, pero…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar|estudiar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      },
+      {
+       "re": "(?i)retras\\w* (\\w+ )?para el (lunes|martes|miércoles|jueves|viernes|sábado|domingo)",
+       "hint": "推迟到某天：retrasar … al domingo"
+      },
+      {
+       "re": "(?i)\\bhac(e|ía|ía) (lluvia|temporal)",
+       "hint": "说 llueve／hay temporal"
+      }
+     ],
+     "model": "① Íbamos a hacer una barbacoa el domingo. ② Creía que haría sol todo el día. ③ Pero empezó a llover a las doce.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "没实现的计划：iba a + 不定式（a 不能漏）",
+      "当时的预期：pensaba／creía que + 条件式（不是将来时）",
+      "推迟到某天：retrasar … al domingo",
+      "下雨用 llover，不说 hace lluvia"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "新工作",
+     "q": "迁移：写一句：说你以前以为这份工作会怎么样。用 creía／pensaba que + 条件式。",
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      }
+     ],
+     "model": "Creía que el trabajo sería más aburrido.",
+     "e": "sería。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Por la lluvia, ___ el partido al domingo.",
+     "o": [
+      "retrasaron",
+      "aclararon",
+      "llovieron"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "___ a estudiar toda la tarde, pero vinieron unos amigos.",
+     "o": [
+      "Iba",
+      "Fui",
+      "Iré"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "考试",
+     "q": "写一句：说你原以为考试会很难。用 pensaba／creía que + 条件式。",
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "过去的预期：pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+      }
+     ],
+     "model": "Pensaba que el examen sería muy difícil.",
+     "e": "sería。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "电话",
+     "q": "写一句：说你本来要给妈妈打电话，可是忘了。用 iba a + 不定式。",
+     "need": [
+      {
+       "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+       "label": "iba a + 不定式（没实现的计划）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\b(fui|fuimos|fue|fueron|fuiste) a (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar)\\w*\\b[^.?!]*\\bpero\\b",
+       "hint": "没实现的计划用 iba a + 不定式：Íbamos a salir, pero…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar|estudiar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Iba a llamar a mi madre, pero se me olvidó.",
+     "e": "iba a llamar。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "天气",
+     "q": "写一句：说天气预报说明天有暴风雨。用 temporal 或 meteorológico。",
+     "need": [
+      {
+       "re": "(?i)temporal|meteorol",
+       "label": "temporal／meteorológico"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)retras\\w* (\\w+ )?para el (lunes|martes|miércoles|jueves|viernes|sábado|domingo)",
+       "hint": "推迟到某天：retrasar … al domingo"
+      },
+      {
+       "re": "(?i)\\bhac(e|ía|ía) (lluvia|temporal)",
+       "hint": "说 llueve／hay temporal"
+      }
+     ],
+     "model": "El parte meteorológico dice que mañana habrá temporal.",
+     "e": "parte meteorológico, temporal。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：机场（原文是远足）",
+      "q": "Por la niebla, han ___ el vuelo dos horas.",
+      "o": [
+       "retrasado",
+       "aclarado",
+       "llovido"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：新同学",
+      "q": "写一句：说你原以为新同学会很害羞。",
+      "need": [
+       {
+        "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+        "label": "过去的预期：pensaba／creía que + 条件式"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\b(pensaba|creía|creia|pensábamos|creíamos|imaginaba|esperaba|nadie imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+        "hint": "站在过去看将来用条件式：Pensaba que haría buen tiempo（不是 hará）"
+       }
+      ],
+      "model": "Creía que sería muy tímido, pero habla mucho.",
+      "e": "sería。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：做饭",
+      "q": "写一句：说你本来要做西班牙海鲜饭，但没买到虾。",
+      "need": [
+       {
+        "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+        "label": "iba a + 不定式（没实现的计划）"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\b(fui|fuimos|fue|fueron|fuiste) a (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar)\\w*\\b[^.?!]*\\bpero\\b",
+        "hint": "没实现的计划用 iba a + 不定式：Íbamos a salir, pero…"
+       },
+       {
+        "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|cancelar|ir|viajar|llamar|hacer|comprar|ver|cenar|quedar|estudiar)\\b",
+        "hint": "iba a + 不定式，a 不能漏"
+       }
+      ],
+      "model": "Iba a hacer paella, pero no encontré gambas.",
+      "e": "iba a hacer。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：天气",
+      "q": "Ha llovido toda la mañana, pero ahora está ___.",
+      "o": [
+       "aclarando",
+       "retrasando",
+       "cancelación"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：旅行",
+      "q": "No sabía que el viaje ___ tan largo.",
+      "o": [
+       "sería",
+       "será",
+       "es de"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：说明",
+      "q": "用一句话说明 Fui a la playa 和 Iba a ir a la playa 的区别。",
+      "need": [
+       {
+        "re": "(?i)去了|没去|打算|计划|实现",
+        "label": "说明"
+       }
+      ],
+      "model": "Fui a la playa 是真的去了；Iba a ir a la playa 是打算去，但没去成。",
+      "e": "去了 vs 没去成。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.3.1.6",
+   "title": "单元阅读：Mi vida dentro de diez años",
+   "goal": "读一封写给十年后自己的信，运用本单元的将来进行、将来完成时、三种推测、礼貌请求与委婉回答、过去的将来和没实现的计划，说出作者的打算、家人的态度和她的请求，并能写一段给未来自己的话。",
+   "pre": [
+    "本单元第 1–5 课",
+    "es.2.6：将来时与条件式"
+   ],
+   "scope": "不新增句型；visión・intención・organizado 是新词；jubilado・ánimo・planeta 只要求读懂。本文为本课而写，复习本单元十个表达：estaré + 副动词、habré + 分词、将来时猜现在、将来完成时猜刚才、¿Te importaría…?、Me encantaría, pero…／Preferiría…、条件式猜过去、deber de + 不定式、pensaba que + 条件式、iba a + 不定式；也顺带复习 es.2 的 Yo que tú、si＋现在时。",
+   "read": {
+    "title": "Mi vida dentro de diez años",
+    "lines": [
+     [
+      "Querida Lucía del futuro: dentro de diez años tendrás treinta y dos. Tengo una visión bastante clara de tu vida.",
+      "亲爱的未来的露西娅：十年后你就三十二岁了。我心里对你的生活有个相当清楚的样子。"
+     ],
+     [
+      "Un martes cualquiera, a estas horas, estarás trabajando desde casa en una ciudad pequeña cerca del mar.",
+      "随便哪个星期二的这个时候，你会正在海边一座小城的家里办公。"
+     ],
+     [
+      "Para entonces ya habrás terminado el máster y habrás vivido unos años en Barcelona. Lo tengo todo organizado.",
+      "到那时你应该已经读完硕士，也在巴塞罗那住过几年了。一切我都安排好了。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Mi intención era empezar el máster este año. Iba a hacerlo en septiembre, pero la beca llegó tarde. Pensaba que todo sería más fácil.",
+      "我原本打算今年开始读硕士。本来九月就要开始，可是奖学金来晚了。我原以为一切会更容易。"
+     ],
+     [
+      "Mis padres ya están jubilados. Ahora mismo estarán en el jardín, como todas las tardes. Papá se habrá dormido en el sofá.",
+      "我父母已经退休了。现在他们大概在花园里，像每天下午一样。爸爸大概已经在沙发上睡着了。"
+     ],
+     [
+      "Cuando les conté mis planes, mi madre dijo: «Preferiría tenerte más cerca». Debe de pensar que Barcelona está en otro planeta.",
+      "我跟他们说我的计划时，妈妈说：“我更希望你离家近一点。”她大概觉得巴塞罗那在另一个星球上。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Mi padre fue más práctico: «Yo que tú, ahorraría desde ahora». Y añadió: «¿Te importaría arreglarme el ordenador antes de irte?»",
+      "爸爸更实际：“我要是你，就从现在开始存钱。”他还加了一句：“你走之前能帮我修一下电脑吗？”"
+     ],
+     [
+      "Esta tarde unos amigos me han invitado al cine. Les he dicho: «Me encantaría, pero tengo que escribir una carta muy importante».",
+      "今天下午几个朋友约我看电影。我跟他们说：“我很想去，可我得写一封很重要的信。”"
+     ],
+     [
+      "A veces me falta ánimo. Anoche serían las dos cuando apagué la luz, pensando en todo esto.",
+      "有时候我会没劲。昨晚想着这些事，关灯时大概已经两点了。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Pero sé que habrá problemas y también soluciones. El futuro no está escrito.",
+      "但我知道会有问题，也会有办法。未来还没有写好。"
+     ],
+     [
+      "Por eso tengo una petición para ti: ¿te importaría leer esta carta en tu cumpleaños, dentro de diez años?",
+      "所以我想请你帮个忙：十年后你过生日那天，能读一读这封信吗？"
+     ],
+     [
+      "Y si un día te olvidas de tus sueños, recuerda esta tarde de abril y vuelve a empezar.",
+      "如果有一天你忘了自己的梦想，就想想这个四月的下午，重新开始吧。"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "说出作者十年后的样子、计划的变化、家人的态度和她的请求"
+    },
+    {
+     "id": "B",
+     "can": "判断本单元的将来时、条件式和推测表达用得是否正确"
+    },
+    {
+     "id": "C",
+     "can": "用本单元的表达写给未来自己的话"
+    }
+   ],
+   "core": [
+    "visión",
+    "intención",
+    "organizado"
+   ],
+   "gloss": [
+    "jubilado",
+    "ánimo",
+    "planeta"
+   ],
+   "points": [
+    "内容：十年后三十二岁 → 那时正在海边小城在家办公 → 已读完硕士、在巴塞罗那住过 → 原打算今年读，奖学金晚了，原以为更容易 → 父母退休：此刻大概在花园、爸爸大概睡着了 → 妈妈希望她近一点，爸爸劝她存钱、请她修电脑 → 婉拒朋友看电影 → 昨晚大概两点才睡 → 请未来的自己读信。",
+    "将来：estarás trabajando（那时正在）／habrás terminado（那时已完成）。",
+    "推测：estarán en el jardín（猜现在）／se habrá dormido（猜刚才）／serían las dos（猜过去）／debe de pensar（deber de）。",
+    "礼貌与过去的将来：¿Te importaría…?／Me encantaría, pero…／Preferiría…；Pensaba que sería…／Iba a hacerlo, pero…"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Para junio ya ___ el curso.（第 1 课）",
+     "o": [
+      "habré terminado",
+      "estaré terminado",
+      "terminaba"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Creía que la película ___ (ser) más larga.（第 5 课）",
+     "a": [
+      "sería"
+     ],
+     "e": "过去看将来：sería。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Hay luz en la cocina. Mamá ___ cocinando.（第 2 课）",
+     "o": [
+      "estará",
+      "será",
+      "estaría mañana"
+     ],
+     "a": 0,
+     "why": [
+      "对：猜现在。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Querida Lucía del futuro: dentro de diez años tendrás treinta y dos. Tengo una visión bastante clara de tu vida.",
+       "亲爱的未来的露西娅：十年后你就三十二岁了。我心里对你的生活有个相当清楚的样子。"
+      ],
+      [
+       "Un martes cualquiera, a estas horas, estarás trabajando desde casa en una ciudad pequeña cerca del mar.",
+       "随便哪个星期二的这个时候，你会正在海边一座小城的家里办公。"
+      ],
+      [
+       "Para entonces ya habrás terminado el máster y habrás vivido unos años en Barcelona. Lo tengo todo organizado.",
+       "到那时你应该已经读完硕士，也在巴塞罗那住过几年了。一切我都安排好了。"
+      ]
+     ],
+     "q": "¿Qué estará haciendo Lucía un martes dentro de diez años?",
+     "o": [
+      "Trabajando desde casa",
+      "Estudiando un máster",
+      "Viviendo en Barcelona"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "那时已读完。",
+      "她在那里住过。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Mi intención era empezar el máster este año. Iba a hacerlo en septiembre, pero la beca llegó tarde. Pensaba que todo sería más fácil.",
+       "我原本打算今年开始读硕士。本来九月就要开始，可是奖学金来晚了。我原以为一切会更容易。"
+      ],
+      [
+       "Mis padres ya están jubilados. Ahora mismo estarán en el jardín, como todas las tardes. Papá se habrá dormido en el sofá.",
+       "我父母已经退休了。现在他们大概在花园里，像每天下午一样。爸爸大概已经在沙发上睡着了。"
+      ],
+      [
+       "Cuando les conté mis planes, mi madre dijo: «Preferiría tenerte más cerca». Debe de pensar que Barcelona está en otro planeta.",
+       "我跟他们说我的计划时，妈妈说：“我更希望你离家近一点。”她大概觉得巴塞罗那在另一个星球上。"
+      ]
+     ],
+     "q": "¿Por qué no empezó el máster en septiembre?",
+     "o": [
+      "La beca llegó tarde",
+      "Sus padres no quisieron",
+      "Prefería trabajar"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Mi padre fue más práctico: «Yo que tú, ahorraría desde ahora». Y añadió: «¿Te importaría arreglarme el ordenador antes de irte?»",
+       "爸爸更实际：“我要是你，就从现在开始存钱。”他还加了一句：“你走之前能帮我修一下电脑吗？”"
+      ],
+      [
+       "Esta tarde unos amigos me han invitado al cine. Les he dicho: «Me encantaría, pero tengo que escribir una carta muy importante».",
+       "今天下午几个朋友约我看电影。我跟他们说：“我很想去，可我得写一封很重要的信。”"
+      ],
+      [
+       "A veces me falta ánimo. Anoche serían las dos cuando apagué la luz, pensando en todo esto.",
+       "有时候我会没劲。昨晚想着这些事，关灯时大概已经两点了。"
+      ]
+     ],
+     "q": "¿Por qué no va Lucía al cine?",
+     "o": [
+      "Tiene que escribir la carta",
+      "No le gusta el cine",
+      "Está enferma"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "她说 me encantaría。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "lines": [
+      [
+       "Pero sé que habrá problemas y también soluciones. El futuro no está escrito.",
+       "但我知道会有问题，也会有办法。未来还没有写好。"
+      ],
+      [
+       "Por eso tengo una petición para ti: ¿te importaría leer esta carta en tu cumpleaños, dentro de diez años?",
+       "所以我想请你帮个忙：十年后你过生日那天，能读一读这封信吗？"
+      ],
+      [
+       "Y si un día te olvidas de tus sueños, recuerda esta tarde de abril y vuelve a empezar.",
+       "如果有一天你忘了自己的梦想，就想想这个四月的下午，重新开始吧。"
+      ]
+     ],
+     "q": "¿Qué le pide Lucía a la Lucía del futuro?",
+     "o": [
+      "Leer la carta en su cumpleaños",
+      "Llamar a sus padres",
+      "Volver a Barcelona"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Mis padres ya están jubilados. Ahora mismo estarán en el jardín, como todas las tardes. Papá se habrá dormido en el sofá.",
+       "我父母已经退休了。现在他们大概在花园里，像每天下午一样。爸爸大概已经在沙发上睡着了。"
+      ]
+     ],
+     "q": "«Papá se habrá dormido en el sofá» 表示？",
+     "o": [
+      "猜爸爸刚才已经睡着了",
+      "爸爸将来会睡着",
+      "爸爸一定睡着了"
+     ],
+     "a": 0,
+     "why": [
+      "对：将来完成时猜刚才。",
+      "不是将来。",
+      "是猜。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "lines": [
+      [
+       "Mi intención era empezar el máster este año. Iba a hacerlo en septiembre, pero la beca llegó tarde. Pensaba que todo sería más fácil.",
+       "我原本打算今年开始读硕士。本来九月就要开始，可是奖学金来晚了。我原以为一切会更容易。"
+      ]
+     ],
+     "q": "«Iba a hacerlo en septiembre» 说明什么？",
+     "o": [
+      "九月的计划没实现",
+      "九月已经开始了",
+      "九月以后会开始"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "将来与推测（复习）",
+     "ask": {
+      "t": "c",
+      "q": "Anoche no contestó. ___ dormida.",
+      "o": [
+       "Estaría",
+       "Estará",
+       "Estaré"
+      ],
+      "a": 0,
+      "why": [
+       "对：猜过去用条件式。",
+       "那是猜现在。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>将来某时</b>：estarás trabajando（正在）↔ habrás terminado（已完成）。",
+      "<b>推测</b>：现在 → estarán en el jardín；刚才 → se habrá dormido；过去 → serían las dos。",
+      "<b>deber de＋不定式</b>也是推测：Debe de pensar que…"
+     ],
+     "ex": [
+      [
+       "Ahora mismo estarán en el jardín.",
+       "现在他们大概在花园里。"
+      ],
+      [
+       "Anoche serían las dos cuando apagué la luz.",
+       "昨晚关灯时大概两点了。"
+      ]
+     ],
+     "err": [
+      [
+       "Estarían las dos.",
+       "Serían las dos.",
+       "钟点用 ser"
+      ],
+      [
+       "Habré terminar el máster.",
+       "Habré terminado el máster.",
+       "haber + 分词"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "礼貌、偏好、过去的将来（复习）",
+     "ask": {
+      "t": "c",
+      "q": "—¿Vienes? —___, pero tengo que trabajar.",
+      "o": [
+       "Me encantaría",
+       "Yo encantaría",
+       "Me preferiría"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     "body": [
+      "<b>请求</b>：¿Te importaría arreglarme el ordenador?／<b>婉拒</b>：Me encantaría, pero…／<b>偏好</b>：Preferiría tenerte más cerca。",
+      "<b>当时的预期</b>：Pensaba que todo sería más fácil（条件式）。",
+      "<b>没实现的计划</b>：Iba a hacerlo en septiembre, pero…"
+     ],
+     "ex": [
+      [
+       "¿Te importaría leer esta carta?",
+       "你能读一读这封信吗？"
+      ],
+      [
+       "Pensaba que todo sería más fácil.",
+       "我原以为一切会更容易。"
+      ]
+     ],
+     "err": [
+      [
+       "Pensaba que será fácil.",
+       "Pensaba que sería fácil.",
+       "过去看将来用条件式"
+      ],
+      [
+       "¿Usted importaría ayudarme?",
+       "¿Le importaría ayudarme?",
+       "像 gustar"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Mi ___ es terminar la carrera este año.",
+      "o": [
+       "intención",
+       "visión de",
+       "organizado"
+      ],
+      "a": 0,
+      "why": [
+       "对：mi intención es + 不定式。",
+       "不对。",
+       "形容词。"
+      ]
+     },
+     "body": [
+      "<b>visión</b>（tener una visión clara de…）・<b>intención</b>（mi intención es + 不定式；tener la intención de…）・<b>organizado</b>（tenerlo todo organizado；una persona organizada）。",
+      "读懂：jubilado（退休的）・ánimo（干劲；me falta ánimo）・planeta（星球）。"
+     ],
+     "ex": [
+      [
+       "Tengo una visión bastante clara.",
+       "我心里有个相当清楚的样子。"
+      ],
+      [
+       "Lo tengo todo organizado.",
+       "一切我都安排好了。"
+      ]
+     ],
+     "err": [
+      [
+       "Mi intención es de vivir…",
+       "Mi intención es vivir…",
+       "不加 de"
+      ],
+      [
+       "Soy muy organizada mi piso.",
+       "Tengo mi piso muy organizado.",
+       "修饰事物用 tener … organizado"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Laura es muy ___: siempre lo planea todo con tiempo.",
+     "o": [
+      "organizada",
+      "intención",
+      "visión"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "名词。",
+      "名词。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "下面哪一句有错？",
+     "o": [
+      "Pensaba que el viaje será corto.",
+      "Iba a llamarte, pero no tuve tiempo.",
+      "¿Te importaría cerrar la puerta?"
+     ],
+     "a": 0,
+     "why": [
+      "对：应为 sería。",
+      "正确。",
+      "正确。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Dentro de diez años, a estas horas, ___ ___ (estar, trabajar).（两个词，tú）",
+     "a": [
+      "estarás trabajando"
+     ],
+     "e": "estarás trabajando。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Para entonces ya ___ ___ (tú, vivir) en Barcelona.（两个词）",
+     "a": [
+      "habrás vivido"
+     ],
+     "e": "habrás vivido。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Probablemente mi padre se ha dormido.",
+     "ins": "改用将来完成时表推测",
+     "a": [
+      "Mi padre se habrá dormido."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "habré + 分词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "e": "se habrá dormido。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Pensaba que todo será más fácil.",
+     "ins": "改正这句话",
+     "a": [
+      "Pensaba que todo sería más fácil."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "e": "será → sería。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Mi intención era empezar el máster este año.",
+     "zh": "我原本打算今年开始读硕士。",
+     "e": "intención 的重音符号。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我打算明年学开车。",
+     "a": [
+      "Mi intención es aprender a conducir el año que viene.",
+      "Tengo la intención de aprender a conducir el año que viene."
+     ],
+     "need": [
+      {
+       "re": "(?i)intención",
+       "label": "intención"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "e": "mi intención es + 不定式。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "十年后",
+     "q": "写一句：十年后的这个时候你会正在做什么？用 estaré + 副动词。",
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "estaré + 副动词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Dentro de diez años, a estas horas, estaré dando clases en una universidad.",
+     "e": "estaré dando。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Anoche ___ (ser) las dos cuando apagué la luz.（第 4 课）",
+     "a": [
+      "serían"
+     ],
+     "e": "猜过去：serían。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Mamá dice «Preferiría tenerte cerca». ___ de echarme de menos.",
+     "o": [
+      "Debe",
+      "Debe que",
+      "Habrá"
+     ],
+     "a": 0,
+     "why": [
+      "对：debe de＝推测。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "请家人帮忙",
+     "q": "写一句：客气地请家人帮你一个忙。用 ¿Te importaría…?",
+     "need": [
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b",
+       "label": "¿Te／Le importaría + 不定式?"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "¿Te importaría recogerme en la estación?",
+     "e": "¿Te importaría + 不定式?"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "一切都安排好了。",
+     "a": [
+      "Todo está organizado.",
+      "Lo tengo todo organizado.",
+      "Ya está todo organizado."
+     ],
+     "need": [
+      {
+       "re": "(?i)organizad",
+       "label": "organizado"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "e": "organizado。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Iba empezar en septiembre, pero la beca llegó tarde.",
+     "ins": "改正这句话",
+     "a": [
+      "Iba a empezar en septiembre, pero la beca llegó tarde."
+     ],
+     "need": [
+      {
+       "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+       "label": "iba a + 不定式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "e": "iba a + 不定式。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "作者觉得未来怎么样？",
+     "o": [
+      "会有问题，也会有办法",
+      "一定很顺利",
+      "完全没希望"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不对。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "下面哪一句是委婉的拒绝？",
+     "o": [
+      "Me encantaría, pero no puedo.",
+      "Iré, te lo prometo.",
+      "Debe de estar en casa."
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "答应。",
+      "推测。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "写给十年后的自己",
+     "n": 3,
+     "prompt": "给十年后的自己写三句话：① 用 estarás／estaré + 副动词说那时你正在做什么 ② 用将来完成时说到那时你已经做完的事 ③ 用 ¿Te importaría…? 向未来的自己提一个请求，或用 Me encantaría／Preferiría 说一个愿望。",
+     "need": [
+      {
+       "re": "(?i)\\bestar(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ando|iendo|yendo)(me|te|se|lo|la|nos)?\\b",
+       "label": "estaré + 副动词"
+      },
+      {
+       "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+       "label": "habré + 分词"
+      },
+      {
+       "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b|(?i:\\b(me|nos) encantar(í|i)a\\b[^.?!]*\\bpero\\b|\\bpreferir(í|i)a(s|mos|n)? (no )?\\w*(ar|er|ir))",
+       "label": "¿Te importaría…? ／ Me encantaría, pero… ／ Preferiría…"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "① Un domingo por la mañana estarás desayunando en tu terraza. ② Para entonces ya habrás aprendido a tocar el piano. ③ ¿Te importaría escribirme una respuesta?",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "estaré + 副动词（正在）",
+      "habré + 分词（已完成；hecho, visto, vuelto…）",
+      "¿Te importaría + 不定式?（不加 de）",
+      "Me encantaría, pero…／Preferiría + 不定式"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "一年前的自己",
+     "q": "迁移：写一句：一年前你以为现在的生活会怎么样？用 pensaba／creía que + 条件式。",
+     "need": [
+      {
+       "re": "(?i)\\bque\\b[^.?!]*?\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(ía|ías|íamos|íais|ían)\\b",
+       "label": "pensaba／creía que + 条件式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Hace un año pensaba que ahora viviría en Madrid.",
+     "e": "viviría。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Según la carta, ¿qué piensa la madre de Lucía?",
+     "o": [
+      "Preferiría tenerla más cerca",
+      "Le aconseja ahorrar",
+      "Quiere ir a Barcelona"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "那是爸爸。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "下面哪一句正确？",
+     "o": [
+      "A las nueve estaré trabajando.",
+      "A las nueve seré trabajando.",
+      "A las nueve habré trabajar."
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "用 estar。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "计划变了",
+     "q": "写一句：说你本来打算做什么，但没做成。用 iba a + 不定式。",
+     "need": [
+      {
+       "re": "(?i)\\b(iba|ibas|íbamos|ibamos|ibais|iban) a \\w*(ar|er|ir)(me|te|se|nos|os|lo|la)?\\b",
+       "label": "iba a + 不定式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Iba a estudiar en Francia, pero al final me quedé en España.",
+     "e": "iba a estudiar。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "猜猜朋友",
+     "q": "写一句：猜猜你最好的朋友现在在做什么。用将来时表推测。",
+     "need": [
+      {
+       "re": "(?i)\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "label": "将来时表推测"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Mi mejor amiga estará en clase ahora.",
+     "e": "estará。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "复述",
+     "q": "用一句话说说作者的父母对她的计划有什么反应。",
+     "need": [
+      {
+       "re": "(?i)cerca|ahorr|ordenador|近|存钱|电脑",
+       "label": "说出反应"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+       "hint": "将来进行用 estar：estaré trabajando"
+      },
+      {
+       "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+       "hint": "habré 后面接过去分词：habré terminado"
+      },
+      {
+       "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+       "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+      },
+      {
+       "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+       "hint": "猜钟点用 ser：Serán／Serían las dos"
+      },
+      {
+       "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+       "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+      },
+      {
+       "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+       "hint": "me encantaría；preferiría + 不定式"
+      },
+      {
+       "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+       "hint": "deber de + 不定式：debe de pensar"
+      },
+      {
+       "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+       "hint": "当时的预期用条件式：Pensaba que sería…"
+      },
+      {
+       "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+       "hint": "iba a + 不定式，a 不能漏"
+      }
+     ],
+     "model": "Su madre preferiría tenerla más cerca y su padre le aconseja ahorrar.",
+     "e": "复述。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：回忆（问细节）",
+      "q": "¿Qué estarán haciendo los padres de Lucía ahora mismo?",
+      "o": [
+       "Estarán en el jardín",
+       "Estarán trabajando",
+       "Estarán en Barcelona"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "他们退休了。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "下面哪一句有错？",
+      "o": [
+       "Para mayo habré hacido el examen.",
+       "Se habrá olvidado de la cita.",
+       "Serían las diez cuando llegó."
+      ],
+      "a": 0,
+      "why": [
+       "对：应为 hecho。",
+       "正确。",
+       "正确。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：邀请",
+      "q": "写一句：委婉拒绝同事周六的邀请。",
+      "need": [
+       {
+        "re": "(?i)\\b(te|le|os|les) importa(r[ií]a)? (no )?\\w*(ar|er|ir)(me|te|le|lo|la|nos|les|los|las|se)?\\b|(?i:\\b(me|nos) encantar(í|i)a\\b[^.?!]*\\bpero\\b|\\bpreferir(í|i)a(s|mos|n)? (no )?\\w*(ar|er|ir))",
+        "label": "¿Te importaría…? ／ Me encantaría, pero… ／ Preferiría…"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+        "hint": "将来进行用 estar：estaré trabajando"
+       },
+       {
+        "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+        "hint": "habré 后面接过去分词：habré terminado"
+       },
+       {
+        "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+        "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+       },
+       {
+        "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+        "hint": "猜钟点用 ser：Serán／Serían las dos"
+       },
+       {
+        "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+        "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+       },
+       {
+        "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+        "hint": "me encantaría；preferiría + 不定式"
+       },
+       {
+        "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+        "hint": "deber de + 不定式：debe de pensar"
+       },
+       {
+        "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+        "hint": "当时的预期用条件式：Pensaba que sería…"
+       },
+       {
+        "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+        "hint": "iba a + 不定式，a 不能漏"
+       }
+      ],
+      "model": "Me encantaría, pero el sábado voy a casa de mis padres.",
+      "e": "Me encantaría, pero…"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：概括",
+      "q": "La carta habla sobre todo de…",
+      "o": [
+       "los planes de Lucía y su familia",
+       "un viaje que ya hizo",
+       "la vida de sus abuelos"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "新语境：推测",
+      "q": "Son las once. Mis padres ya ___ acostado.",
+      "o": [
+       "se habrán",
+       "se habrían ayer",
+       "se han de"
+      ],
+      "a": 0,
+      "why": [
+       "对：猜刚才。",
+       "不对。",
+       "不对。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：五年后",
+      "q": "写一句：说五年后你已经完成了什么。用将来完成时。",
+      "need": [
+       {
+        "re": "(?i)\\bhabr(é|e|ás|as|á|a|emos|éis|eis|án|an) (ya )?\\w+(ado|ido|ído|to|cho)\\b",
+        "label": "habré + 分词"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(?i)\\bser(é|ás|á|emos|éis|án) \\w+(ando|iendo)\\b",
+        "hint": "将来进行用 estar：estaré trabajando"
+       },
+       {
+        "re": "(?i)\\bhabr(é|ás|á|emos|éis|án) (terminar|vender|decidir|hacer|ir|vivir|salir|dormir|olvidar|perder|llegar)\\b",
+        "hint": "habré 后面接过去分词：habré terminado"
+       },
+       {
+        "re": "(?i)\\bhabr\\w* (ya )?(hacido|decido|escribido|ponido|volvido|abrido|rompido|vido)\\b",
+        "hint": "不规则分词：hecho, dicho, escrito, puesto, vuelto, abierto, roto, visto"
+       },
+       {
+        "re": "(?i)\\bestar(á|án|ía|ían) (las|la) (una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\\b",
+        "hint": "猜钟点用 ser：Serán／Serían las dos"
+       },
+       {
+        "re": "(?i)importar(ía|ia)s? de \\w+(ar|er|ir)\\b|\\b(usted|tú|tu) importar\\w*",
+        "hint": "¿Le／Te importaría + 不定式?：像 gustar，不加 de"
+       },
+       {
+        "re": "(?i)\\b(yo|tú|tu) encantar\\w*|\\bpreferir\\w* de \\w+(ar|er|ir)\\b",
+        "hint": "me encantaría；preferiría + 不定式"
+       },
+       {
+        "re": "(?i)\\bdeb\\w* de (es|está|tiene|son|están|tienen|piensa)\\b",
+        "hint": "deber de + 不定式：debe de pensar"
+       },
+       {
+        "re": "(?i)\\b(pensaba|creía|creia|imaginaba)\\b[^.?!]*\\bque\\b[^.?!]*\\b\\w*(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir)(é|ás|á|emos|éis|án)\\b",
+        "hint": "当时的预期用条件式：Pensaba que sería…"
+       },
+       {
+        "re": "(?i)\\b(iba|íbamos|iban|ibas) (salir|empezar|ir|hacer|estudiar|viajar|llamar)\\b",
+        "hint": "iba a + 不定式，a 不能漏"
+       }
+      ],
+      "model": "Dentro de cinco años habré terminado la carrera.",
+      "e": "habré terminado。"
+     }
+    ]
+   }
+  }
+ ]
+}
