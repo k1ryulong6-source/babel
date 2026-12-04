@@ -20,7 +20,7 @@
 | | 2 | 按「再一个」「未特指的其他多个」「两者中剩下的一个」分别选择 another＋单数名词、other＋复数名词、the other＋单数名词 | 用 that of／those of 替代重复名词，使比较双方指向同类对象 |
 | | 3 | 根据不定式所修饰的名词是动作执行者还是承受者，选择 a technician assigned to inspect …／a lift scheduled to be inspected … 一类结构 | 改写句首分词短语的悬垂修饰，使其逻辑主语与主句主语一致 |
 | | 4 | 根据先行词指人或指物及从句内的介词搭配，选择 in which／to whom 等结构 | 用逗号后的 which 指代前面整件事，并在从句中补充其结果或影响 |
-| | 5 | require／recommend 表达要求或建议时，在 that 从句中选择动词原形或 should＋动词原形 | 根据句意和空格位置补全 prevent＋宾语＋from doing／enable＋宾语＋to do |
+| | 5 | require／recommend 表达要求或建议时，在 that 从句中选择动词原形或 should＋动词原形 | Only after／Not until 引导的时间从句置于句首时，选择主句中「助动词＋主语＋动词原形」的语序，例如 Only after the audit ended ____ the team release the report? 去掉问号。 |
 | | 6 | 阅读：Supplier Approval and Inspection Policy | |
 | 3.4 Part 5 词汇题 | 1 | 根据规定是必须执行还是由授权人酌情决定，区分 mandatory／discretionary | 根据语境是在比较同类对象，还是要求两种设备或系统能够配合使用，区分 comparable／compatible |
 | | 2 | 根据实际值与目标值的差额，选择 meet the target exactly／exceed the target by …／fall short of the target by … | 按许可证首次签发、到期续办或被撤销的阶段，选择 issue／renew／revoke a permit |
@@ -43,15 +43,15 @@
 | 3.7 商务主题词汇一 | 1 | 用 request for quotation／purchase order 区分询价与正式下单 | 从报价单提取 minimum order quantity，筛除不符合订购量的报价，再查对应数量档的 unit price |
 | | 2 | 在采购报价和维修工单中，用 lead time／turnaround time 分别识别下单至交付的预计时长和收件至修毕的处理时长 | 用 on back order／discontinued 区分暂时缺货待补和停产停售 |
 | | 3 | 根据物流记录显示货件已发出还是已送达，选择 dispatch／deliver | 根据多个订单是合批发运还是同一订单被分批发运，选择 consolidated shipment／split shipment |
-| | 4 | 根据签收记录和箱内货品清单，辨别 proof of delivery／packing slip 的用途 | 对照应收件数、实收件数和货物状况，用 short shipment／damaged shipment 填写异常记录 |
-| | 5 | 根据客服记录是批准原货退回还是安排替换件寄出，选择 return authorization／replacement shipment | 根据账务说明是另开单据冲减原发票金额还是用新版本替换原发票，选择 credit note／revised invoice |
-| | 6 | 阅读：Tracing a Missing Pallet | |
-| 3.8 商务主题词汇二 | 1 | 用 internal transfer／external hire 区分内部调岗和外部招聘 | 用 probationary period／notice period 区分试用期和离职通知期 |
-| | 2 | 根据账户开通、物品归还等手续，区分 onboarding／offboarding | 根据文件是在评估绩效还是规定整改措施，区分 performance appraisal／corrective action plan |
-| | 3 | 根据支出用于购置长期资产还是维持日常运营，区分 capital expenditure／operating expense | 根据成本是否随业务量变动，区分 fixed cost／variable cost |
-| | 4 | 在对账情境中按款项流向区分 accounts receivable／accounts payable | 在发票与银行账户摘要中分别定位尚未结清的 outstanding balance 和当前可动用的 available balance |
-| | 5 | 在只涉及经营收支的简化月报中，分别用实际收付款和当期确认的收入、费用算出 net cash flow 和 net profit | 根据简化损益表中的收入等于还是低于总成本，判断企业达到 break-even 还是在 operate at a loss |
-| | 6 | 阅读：Staffing and Cash Flow at a New Branch | |
+| | 4 | 在对账情境中按款项流向区分 accounts receivable／accounts payable | 根据账务说明是另开单据冲减原发票金额还是用新版本替换原发票，选择 credit note／revised invoice |
+| | 5 | 用 internal transfer／external hire 区分内部调岗和外部招聘 | 用 probationary period／notice period 区分试用期和离职通知期 |
+| | 6 | 阅读：Orders, Deliveries, Invoices, and Staffing for a New Warehouse | |
+| 3.8 商务主题词汇二 | 1 | 根据营销简报是在划分客户群，还是指定某次广告活动要触达的人群，区分 market segment／target audience | 从广告报告中用 impressions 找出广告展示次数，用 click-through rate 找出展示中产生点击的比例 |
+| | 2 | 根据合同条款确定合同何时开始生效、何时到期，区分 effective date／expiration date | 根据条款规定的是如何延长合同期限，还是如何提前结束合同，区分 renewal clause／termination clause |
+| | 3 | 根据生产报表记录的是同一时段内最多可生产的数量，还是实际完成的数量，区分 production capacity／actual output | 根据质检报告描述的是返工修复，还是将无法修复的制品报废，选择 rework／scrap |
+| | 4 | 根据 IT 工单是需要开通系统使用权限，还是为已有账户重设密码，选择 grant access／reset a password | 根据 IT 通知是否列有预先安排的维护时段，区分 scheduled maintenance／unplanned outage |
+| | 5 | 对照工厂软件的合同附件和试运行报告，用 acceptance criteria 找出验收要求，用 test results 核对实测结果 | 根据 IT 工单是要求生成数据副本，还是用已有副本恢复数据，选择 back up data／restore data from a backup |
+| | 6 | 阅读：Launching a Factory Monitoring System | |
 | 3.9 限时训练 | 1 | 逐题记录 Part 5 首次作答时间和正误，区分超过 20 秒后答对与超过 20 秒仍答错的题 | 20 秒到点时，根据已有的句法或搭配证据暂选答案并转入下一题，在练习记录中留出待复核题号 |
 | | 2 | 限时完成 Part 6 指代题时，先检查空格前一句，找不到唯一先行项时再向前扩大查找范围，到达单题预算时暂选并继续 | 根据第一篇的实际用时和剩余预算，重设第二篇的完成时间 |
 | | 3 | 在 Part 7 双篇和三篇题组中分别计时，从读完题干到圈定首处证据，以及从圈定证据到选定答案 | 回看多篇题组时，先处理已圈定相关材料、只需再核对一处日期或金额的题，再处理需要重新查找的题 |
@@ -80,3 +80,8 @@
 - **3.8** 第 4 课为两种余额指定对应单据。第 5 课将现金流收紧为可计算的 net cash flow，并以收入和总成本的关系判断盈亏平衡或亏损。
 - **3.9** 在 en.2.8 已教的阅读时间分配基础上，第 1–3 课增加 20 秒到点处理、指代题查找范围和多篇题组的回看依据。第 4 课用具体检查点和实测配速判断是否超时。第 5 课结合足时错因和限时正确率决定后续训练重点。
 - **3.10** 第 1–2 课分层抽测词义，并用跨卷错题率和首次作答把握度筛选复盘对象，推进 en.2.8 的错因分类。第 3–5 课增加阅读改答的证据条件、每道复核题的净收益、后程失分定位和按题型比较错题率。第 6 课改用交接清单与跟进邮件，供冲刺阶段进行跨文核对。
+
+### 第二轮（按审稿修改）
+
+- **3.7 与 3.8** 按单元目标重新分配商务词汇。3.7 第 1–3 课保留采购和物流，第 4 课加入应收、应付及发票处理，第 5 课加入调岗、招聘、试用期和离职通知期，阅读改为新仓库筹备。3.8 第 1–4 课依次改为市场营销、合同、制造和 IT，第 5 课练习软件验收与数据备份恢复，阅读改为工厂监控系统的推出。
+- **3.3** 第 5 课保留 require／recommend 的虚拟语气要点，将 prevent／enable 补语练习替换为 Only after／Not until 前置引起的主句倒装，并加入可用于 Part 5 的填空句框。第 5 课仍为两个要点。
