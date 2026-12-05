@@ -1,0 +1,2910 @@
+{
+ "id": "en.1.2",
+ "title": "辅音与拼读",
+ "goal": "辅音、辅音组合、重音、连读与弱读；见词能读",
+ "lessons": [
+  {
+   "id": "en.1.2.1",
+   "title": "清辅音与浊辅音",
+   "steps": [
+    {
+     "t": "f",
+     "sec": "retrieve",
+     "q": "Thank you ___ your help.",
+     "a": [
+      "for"
+     ],
+     "e": "thank you for 后接感谢的原因，介词用 for（上一课）。"
+    },
+    {
+     "t": "dict",
+     "a": "I'm looking for a good book."
+    },
+    {
+     "t": "f",
+     "q": "Please be here ___ time.",
+     "a": [
+      "on"
+     ],
+     "e": "on time 是准时。in time 指及时、来得及（3 课前）。"
+    },
+    {
+     "t": "tr",
+     "zh": "我们回家吧。",
+     "a": [
+      "Let's go home."
+     ],
+     "e": "go home 里的 home 是副词，前面不加 to（3 课前）。"
+    },
+    {
+     "t": "f",
+     "q": "How do you ___ your name? — M-I-A.",
+     "a": [
+      "spell"
+     ],
+     "e": "问拼写用 spell，回答时按字母名一个个念（上一单元）。"
+    },
+    {
+     "t": "o",
+     "a": "What does this word mean?",
+     "zh": "这个词是什么意思？"
+    },
+    {
+     "t": "intro",
+     "sec": "input",
+     "title": "The Bag in the Van",
+     "lines": [
+      [
+       "",
+       "Mia is a young woman. She works at a small shop that sells bags.",
+       "米娅是个年轻女子，在一家卖包的小店工作。"
+      ],
+      [
+       "",
+       "After work, she drives a white van through the city.",
+       "下班后，她开着一辆白色面包车穿过城市。"
+      ],
+      [
+       "",
+       "One day, a child calls the shop. His name is Sam.",
+       "一天，一个孩子给店里打电话。他叫萨姆。"
+      ],
+      [
+       "Sam",
+       "Hello? I left my bag on the bus. Is it at your shop?",
+       "喂？我把包落在公交车上了。在你们店里吗？"
+      ],
+      [
+       "Mia",
+       "A bag or a backpack? We have a lot of bags here.",
+       "是手提包还是双肩包？我们这里包可多了。"
+      ],
+      [
+       "Sam",
+       "A blue bag. My books and my cards are in it.",
+       "一个蓝色的包。我的书和卡片都在里面。"
+      ],
+      [
+       "Mia",
+       "I see two blue bags. One has three books, two pens and some keys.",
+       "我看到两个蓝色的包。一个里面有三本书、两支笔和几把钥匙。"
+      ],
+      [
+       "Sam",
+       "No keys. Mine has books, cards and a picture of my dog.",
+       "没有钥匙。我的包里有书、卡片和一张我家狗的照片。"
+      ],
+      [
+       "Mia",
+       "Wait. I'm going down to the van. There may be one more bag in the back.",
+       "等一下。我下去看看车里。后面可能还有一个包。"
+      ],
+      [
+       "",
+       "She comes back five minutes later.",
+       "五分钟后她回来了。"
+      ],
+      [
+       "Mia",
+       "Good news! It's in the van, with your books, your cards and the dog picture.",
+       "好消息！在车里，你的书、卡片和小狗照片都在。"
+      ],
+      [
+       "Sam",
+       "Oh, thank you! I almost gave up.",
+       "啊，谢谢你！我都快放弃了。"
+      ],
+      [
+       "Mia",
+       "Of course. You should come and get it after school.",
+       "不客气。你放学后应该过来取。"
+      ],
+      [
+       "Sam",
+       "I'll come over at four. My mom watches my sister, so I can come by myself.",
+       "我四点过去。妈妈在照看妹妹，所以我可以自己来。"
+      ],
+      [
+       "",
+       "At four, Sam comes in. He picks up his bag and smiles.",
+       "四点，萨姆进门了。他拿起包，笑了。"
+      ],
+      [
+       "Sam",
+       "This is the best bag in the world!",
+       "这是世界上最好的包！"
+      ],
+      [
+       "Mia",
+       "Life is better with your own bag, right?",
+       "有自己的包，生活就是好一点，对吧？"
+      ]
+     ],
+     "note": "先关掉译文听一遍。听的时候留意两件事：bag 和 back 怎么区分；books、cards、watches 结尾的 s 读得一样吗？"
+    },
+    {
+     "t": "c",
+     "q": "Why does Sam call the shop?",
+     "o": [
+      "He left his bag on the bus.",
+      "He wants to buy a new bag.",
+      "He wants a job at the shop.",
+      "He lost his dog."
+     ],
+     "a": 0,
+     "e": "Sam 一开口就说把包落在公交车上了。他没要买包或找工作，狗只在照片里出现。"
+    },
+    {
+     "t": "c",
+     "q": "Where is Sam's bag?",
+     "o": [
+      "In the back of the van",
+      "On the bus",
+      "On a shelf in the shop",
+      "At Sam's school"
+     ],
+     "a": 0,
+     "e": "Mia 去车里找，说 It's in the van。车后面 in the back 正是她说可能还有包的地方。店里那个蓝包有钥匙，不是他的。"
+    },
+    {
+     "t": "c",
+     "q": "How does Mia know the bag is Sam's?",
+     "o": [
+      "It has a picture of a dog.",
+      "It has some keys in it.",
+      "It is a backpack.",
+      "Sam's name is on it."
+     ],
+     "a": 0,
+     "e": "Sam 说他的包里有小狗照片而且没有钥匙。有钥匙的是另一个包，原文没提名字或双肩包。"
+    },
+    {
+     "t": "c",
+     "sec": "discover",
+     "q": "Mia 问：A bag or a backpack? 你听到的 bag 和 back，区别主要在哪里？",
+     "o": [
+      "结尾的 g 声带振动，前面的 a 也更长",
+      "bag 的元音和 back 完全不同",
+      "bag 重音在后面",
+      "没有区别，只是拼写不同"
+     ],
+     "a": 0,
+     "say": "bag, back. bag, back.",
+     "e": "两个词口型一样，只差结尾：g 振动声带，k 不振动；而且 g 前面的 /æ/ 拉得更长。元音本身相同，单音节词也谈不上重音位置。"
+    },
+    {
+     "t": "c",
+     "q": "短文里的 books、cards、watches，结尾的 s 读音一样吗？",
+     "o": [
+      "不一样：books /s/，cards /z/，watches /ɪz/",
+      "都读 /s/",
+      "都读 /z/",
+      "都不发音"
+     ],
+     "a": 0,
+     "say": "books, cards, watches",
+     "e": "k 是清辅音，后面读 /s/；d 是浊辅音，后面读 /z/；ch 后面加不进 s，中间多一个 /ɪ/。下面两屏讲为什么。"
+    },
+    {
+     "t": "word",
+     "w": "woman"
+    },
+    {
+     "t": "word",
+     "w": "work"
+    },
+    {
+     "t": "word",
+     "w": "through"
+    },
+    {
+     "t": "key",
+     "title": "清辅音和浊辅音：bag 不是 back",
+     "what": [
+      "英语辅音大多<b>成对</b>：口型完全一样，区别在<b>声带振不振动</b>。",
+      "清（不振动）/p/ /t/ /k/ /f/ /s/ ↔ 浊（振动）/b/ /d/ /ɡ/ /v/ /z/",
+      "摸着喉咙读 /s/ 和 /z/：/z/ 能感到“嗡嗡”的振动。"
+     ],
+     "why": [
+      "很多单词只靠这一点区分：back / bag，coat / goat，fan / van，ice / eyes。",
+      "还有一个听得出来的线索：<b>浊辅音前的元音更长</b>。bag 的 /æ/ 比 back 拉得长 —— 母语者往往靠这个来分辨。"
+     ],
+     "zh": [
+      "普通话的 b/d/g 其实是<b>不送气的清音</b>，并不振动声带。所以中国学生读 bag 时，结尾的 g 常常没有振动，听起来就成了 back。"
+     ],
+     "ex": [
+      [
+       "back — bag",
+       "后面 — 包"
+      ],
+      [
+       "fan — van",
+       "风扇 — 面包车"
+      ],
+      [
+       "need — neat",
+       "需要 — 整洁"
+      ],
+      [
+       "Put the bag in the van.",
+       "把包放进面包车。"
+      ]
+     ],
+     "err": [
+      [
+       "bag 读成 back",
+       "bag：元音拉长，g 要振动",
+       "词尾浊辅音"
+      ],
+      [
+       "very 读成 fery",
+       "very：上齿咬下唇并振动",
+       "/v/ 是浊音"
+      ]
+     ],
+     "sum": "清浊口型一样，<b>浊音声带振动、前面元音更长</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "back",
+        "bag"
+       ],
+       "a": 1,
+       "say": "bag",
+       "e": "bag 的元音更长，g 振动。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "fan",
+        "van"
+       ],
+       "a": 1,
+       "say": "van",
+       "e": "听到的是浊音 /v/，声带振动：van。fan 的 /f/ 是清音，只有气流，声带不振动。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "need",
+        "neat"
+       ],
+       "a": 0,
+       "say": "need",
+       "e": "听到的结尾是浊音 /d/：need。neat 结尾的 /t/ 是清音，而且前面的元音读得更短。"
+      },
+      {
+       "t": "c",
+       "q": "下列哪一对是清浊辅音配对？",
+       "o": [
+        "/p/–/b/",
+        "/m/–/n/",
+        "/l/–/r/",
+        "/h/–/w/"
+       ],
+       "a": 0,
+       "e": "/p/ 和 /b/ 口型完全一样，只差声带振不振动，是一对清浊辅音。/m/–/n/、/l/–/r/、/h/–/w/ 都是不同的音。"
+      }
+     ],
+     "sec": "teach"
+    },
+    {
+     "t": "word",
+     "w": "child"
+    },
+    {
+     "t": "word",
+     "w": "call"
+    },
+    {
+     "t": "word",
+     "w": "down"
+    },
+    {
+     "t": "c",
+     "q": "听音，选出听到的词。",
+     "o": [
+      "coat",
+      "goat"
+     ],
+     "a": 1,
+     "say": "goat",
+     "e": "听到浊音 /g/，声带振动：goat 山羊。coat 外套的 /k/ 只有气流。"
+    },
+    {
+     "t": "word",
+     "w": "may"
+    },
+    {
+     "t": "word",
+     "w": "after"
+    },
+    {
+     "t": "key",
+     "title": "复数和三单的 -s：/s/、/z/、/ɪz/ 三种读法",
+     "what": [
+      "前面是<b>清辅音</b>（p t k f）→ 读 /s/：books, cups, likes, stops",
+      "前面是<b>浊辅音或元音</b> → 读 /z/：dogs, bags, sees, plays",
+      "前面是 <b>s, z, sh, ch, x, ge</b> → 读 /ɪz/：buses, watches, boxes, pages"
+     ],
+     "why": [
+      "这是“省力原则”：/s/ 跟着清音，/z/ 跟着浊音，声带不用来回切换；s/sh/ch 后面直接加 s 读不出来，所以中间加一个 /ɪ/。"
+     ],
+     "zh": [
+      "中国学生常把所有 -s 都读成清楚的“丝”，或者干脆吞掉。复数、三单是语法信息，吞掉了对方会以为你说错了。"
+     ],
+     "ex": [
+      [
+       "books /s/ · dogs /z/ · buses /ɪz/",
+       "三种读法"
+      ],
+      [
+       "He likes dogs and watches cats.",
+       "他喜欢狗，还看猫。"
+      ]
+     ],
+     "err": [
+      [
+       "dogs 读成 /dɒɡs/",
+       "dogs /dɒɡz/",
+       "浊音后读 /z/"
+      ],
+      [
+       "watches 读成 /wɒtʃs/",
+       "watches /ˈwɒtʃɪz/",
+       "ch 后加 /ɪz/"
+      ]
+     ],
+     "sum": "清后 /s/，浊后 /z/，咝音后 /ɪz/。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "books 结尾的 s 读？",
+       "o": [
+        "/s/",
+        "/z/",
+        "/ɪz/",
+        "不读"
+       ],
+       "a": 0,
+       "e": "books 的 k 是清辅音，后面的 s 也读清音 /s/。"
+      },
+      {
+       "t": "c",
+       "q": "dogs 结尾的 s 读？",
+       "o": [
+        "/s/",
+        "/z/",
+        "/ɪz/",
+        "不读"
+       ],
+       "a": 1,
+       "e": "dogs 的 g 是浊辅音，后面的 s 读浊音 /z/。"
+      },
+      {
+       "t": "c",
+       "q": "watches 结尾的 es 读？",
+       "o": [
+        "/s/",
+        "/z/",
+        "/ɪz/",
+        "/es/"
+       ],
+       "a": 2,
+       "e": "ch、sh、s、x 结尾的词加 es，读 /ɪz/：watches /ˈwɒtʃɪz/。"
+      },
+      {
+       "t": "c",
+       "q": "哪个词的 -s 读 /ɪz/？",
+       "o": [
+        "cups",
+        "boxes",
+        "plays",
+        "hats"
+       ],
+       "a": 1,
+       "e": "box 以 /ks/ 结尾，加 es 读 /ɪz/。cups、hats 是清辅音结尾读 /s/，plays 元音结尾读 /z/。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "should"
+    },
+    {
+     "t": "word",
+     "w": "world"
+    },
+    {
+     "t": "word",
+     "w": "over"
+    },
+    {
+     "t": "word",
+     "w": "life"
+    },
+    {
+     "t": "c",
+     "sec": "practice",
+     "q": "Sam 说 My mom watches my sister。watches 结尾读什么？",
+     "o": [
+      "/ɪz/",
+      "/s/",
+      "/z/",
+      "不读"
+     ],
+     "a": 0,
+     "e": "watch 以 ch 结尾，加 es 读 /ɪz/，多一个音节。/s/ 是清辅音后的读法，/z/ 是浊辅音或元音后的读法。"
+    },
+    {
+     "t": "c",
+     "q": "哪个词结尾的 s 和 cards 一样读 /z/？",
+     "o": [
+      "keys",
+      "books",
+      "minutes",
+      "watches"
+     ],
+     "a": 0,
+     "e": "key 以元音结尾，s 读 /z/，和 cards 一样。books、minutes 是清辅音后读 /s/，watches 读 /ɪz/。"
+    },
+    {
+     "t": "word",
+     "w": "of course",
+     "s": [
+      [
+       "",
+       "当然"
+      ]
+     ],
+     "x": [
+      "Of course you can come.",
+      "你当然可以来。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "f",
+     "q": "There may be one more bag in the ___ of the van.",
+     "a": [
+      "back"
+     ],
+     "e": "in the back 是在后部。写成 bag 就是把清音 /k/ 读成了浊音 /g/。"
+    },
+    {
+     "t": "f",
+     "q": "My mom ___ my sister after school. (watch)",
+     "a": [
+      "watches"
+     ],
+     "e": "主语 my mom 是三单，watch 以 ch 结尾加 es，读 /ɪz/。"
+    },
+    {
+     "t": "word",
+     "w": "come back",
+     "s": [
+      [
+       "",
+       "回来"
+      ]
+     ],
+     "x": [
+      "Come back soon!",
+      "早点回来！"
+     ],
+     "tt": "短语动词",
+     "sp": true
+    },
+    {
+     "t": "o",
+     "a": "She comes back five minutes later.",
+     "zh": "五分钟后她回来了。"
+    },
+    {
+     "t": "speak",
+     "text": "Put the bag in the back of the van.",
+     "zh": "把包放到面包车后面。",
+     "focus": "bag 的 g 振动、元音拉长；back 短促收住；van 的 /v/ 咬唇振动"
+    },
+    {
+     "t": "word",
+     "w": "give up",
+     "s": [
+      [
+       "",
+       "放弃"
+      ]
+     ],
+     "x": [
+      "Don't give up.",
+      "别放弃。"
+     ],
+     "tt": "短语动词",
+     "sp": true
+    },
+    {
+     "t": "dict",
+     "a": "He picks up his bag and smiles."
+    },
+    {
+     "t": "tr",
+     "zh": "一个孩子给店里打了电话。",
+     "a": [
+      "A child called the shop.",
+      "A child calls the shop."
+     ],
+     "e": "call 直接接打电话的对象，不加 to。child 的 /tʃ/ 和 /d/ 都要读出来。"
+    },
+    {
+     "t": "tr",
+     "zh": "下班后，她开车穿过城市。",
+     "a": [
+      "After work, she drives through the city.",
+      "She drives through the city after work."
+     ],
+     "e": "after work 是下班后，work 前不加冠词。through 是穿过，drives 结尾读 /z/。"
+    },
+    {
+     "t": "write",
+     "sec": "output",
+     "prompt": "用英语写 3–4 句话，说说你的包里有什么。至少用 3 个复数词，并在旁边标出 -s 读 /s/、/z/ 还是 /ɪz/。",
+     "hint": "写完大声读一遍：books、cups 读 /s/，pens、keys 读 /z/，boxes、watches 读 /ɪz/。",
+     "focus": "plural -s: /s/ /z/ /ɪz/; voiced vs voiceless endings",
+     "model": "My bag is black. There are two books (/s/), three pens (/z/) and my keys (/z/) in it. I also have two small boxes (/ɪz/) of tea. Of course, my phone is in it too."
+    },
+    {
+     "t": "dict",
+     "sec": "exit",
+     "a": "Put the bag in the back of the van."
+    },
+    {
+     "t": "tr",
+     "zh": "别放弃！",
+     "a": [
+      "Don't give up!",
+      "Do not give up!"
+     ]
+    },
+    {
+     "t": "f",
+     "q": "He ___ TV after work. (watch)",
+     "a": [
+      "watches"
+     ],
+     "e": "三单 watch 加 es，读 /ɪz/。"
+    },
+    {
+     "t": "o",
+     "a": "Of course you can come back.",
+     "zh": "你当然可以回来。"
+    },
+    {
+     "t": "tr",
+     "zh": "她的包里有三本书和几张卡片。",
+     "a": [
+      "There are three books and some cards in her bag.",
+      "Her bag has three books and some cards in it.",
+      "She has three books and some cards in her bag."
+     ],
+     "e": "books 读 /s/，cards 读 /z/。几张用 some，复数名词都要加 s。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：清浊辅音口型一样，浊音声带振动、前面元音更长 —— bag ≠ back。",
+      "<b>重点</b>：-s 三种读法：清后 /s/（books）、浊后 /z/（dogs）、咝音后 /ɪz/（watches）。",
+      "of course 当然；come back 回来；give up 放弃。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.2.2",
+   "title": "中国学生的难点辅音",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "想一想这次旅行",
+     "lines": [
+      [
+       "A",
+       "What are you thinking about?",
+       "你在想什么？"
+      ],
+      [
+       "B",
+       "I'm thinking about my trip to the west.",
+       "我在想去西部的旅行。"
+      ],
+      [
+       "A",
+       "All right. Thank you very much!",
+       "好的，非常感谢！"
+      ]
+     ],
+     "note": "think、thank、three 的 th，very 的 v，west 的 w，right 的 r —— 这一课专门对付中国学生最难的几个辅音。"
+    },
+    {
+     "t": "teach",
+     "title": "n 和 ŋ，词尾的“暗 l”",
+     "body": [
+      "<b>n</b>（sin）舌尖顶上齿龈；<b>ŋ</b>（sing）舌根抬起堵住，ng 结尾<b>不要</b>再加 /ɡ/。",
+      "词尾的 l（ball, school, feel）是“暗 l”：舌尖仍要抬起，听起来带一点“哦”。"
+     ],
+     "ex": [
+      [
+       "sin — sing",
+       "罪 — 唱"
+      ],
+      [
+       "I feel cool at school.",
+       "我在学校感觉很酷。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "听音，选出听到的词。",
+      "o": [
+       "sin",
+       "sing"
+      ],
+      "a": 1,
+      "say": "sing"
+     }
+    },
+    {
+     "t": "word",
+     "w": "school"
+    },
+    {
+     "t": "word",
+     "w": "still"
+    },
+    {
+     "t": "word",
+     "w": "try"
+    },
+    {
+     "t": "word",
+     "w": "last"
+    },
+    {
+     "t": "word",
+     "w": "ask"
+    },
+    {
+     "t": "word",
+     "w": "need"
+    },
+    {
+     "t": "key",
+     "title": "th 要伸舌头：think 不是 sink",
+     "what": [
+      "<b>/θ/</b>（清）think, three, thank：舌尖<b>轻轻放在上下齿之间</b>，往外吹气，不振动。",
+      "<b>/ð/</b>（浊）this, that, the, mother：同样的口型，声带振动。"
+     ],
+     "why": [
+      "th 是英语的高频音：the、this、that、they、think……几乎每句话都有。读错不至于听不懂，但口音会非常明显，有时还会变成别的词：think → sink，three → free / tree。"
+     ],
+     "zh": [
+      "中文没有齿间音，常见替代有三种：/s/（sink）、/f/（free）、/z/ 或 /d/（zis, dis）。要点只有一个：<b>舌尖一定要伸到牙齿之间</b>，照镜子能看到舌尖。"
+     ],
+     "ex": [
+      [
+       "think — sink",
+       "想 — 水槽"
+      ],
+      [
+       "three — free — tree",
+       "三 — 免费 — 树"
+      ],
+      [
+       "Thank you for this.",
+       "谢谢你做这个。"
+      ],
+      [
+       "My mother and father are there.",
+       "我爸妈在那儿。"
+      ]
+     ],
+     "err": [
+      [
+       "think 读成 sink",
+       "think /θɪŋk/",
+       "舌尖伸到齿间"
+      ],
+      [
+       "this 读成“贼斯”",
+       "this /ðɪs/",
+       "浊音 /ð/，舌尖同样在齿间"
+      ]
+     ],
+     "sum": "<b>th：舌尖放在上下齿之间</b>，清 /θ/ 吹气，浊 /ð/ 振动。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "three",
+        "free",
+        "tree"
+       ],
+       "a": 0,
+       "say": "three",
+       "e": "听到的 th 是舌尖放在上下齿间的 /θ/：three。free 是 /f/（咬唇），tree 是 /t/。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "think",
+        "sink"
+       ],
+       "a": 0,
+       "say": "think",
+       "e": "听到的是 /θ/（舌尖在齿间）：think。sink 的 /s/ 舌头在齿后，中国学生最常把 th 读成 s。"
+      },
+      {
+       "t": "c",
+       "q": "this 中 th 读？",
+       "o": [
+        "/θ/",
+        "/ð/",
+        "/d/",
+        "/z/"
+       ],
+       "a": 1,
+       "e": "this、that、the 这类虚词里的 th 读浊音 /ð/，声带振动；think、three 里读清音 /θ/。"
+      },
+      {
+       "t": "tr",
+       "zh": "非常感谢！",
+       "a": [
+        "Thank you very much!",
+        "Thanks a lot!",
+        "Thank you so much!"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "too"
+    },
+    {
+     "t": "word",
+     "w": "feel"
+    },
+    {
+     "t": "word",
+     "w": "state"
+    },
+    {
+     "t": "word",
+     "w": "never"
+    },
+    {
+     "t": "word",
+     "w": "become"
+    },
+    {
+     "t": "word",
+     "w": "between"
+    },
+    {
+     "t": "key",
+     "title": "v 和 w、l 和 r",
+     "what": [
+      "<b>v</b>：上齿<b>轻咬下唇</b>，振动 —— very, van, vest",
+      "<b>w</b>：双唇收圆向前，<b>不碰牙齿</b> —— west, way, we",
+      "<b>l</b>：舌尖<b>顶住上齿龈</b> —— light, long, play",
+      "<b>r</b>：舌尖往后卷，<b>不碰</b>任何地方，嘴唇略圆 —— right, wrong, red"
+     ],
+     "why": [
+      "这两对都是“一个碰、一个不碰”：v 牙碰唇，w 不碰；l 舌尖碰，r 不碰。抓住“碰不碰”，就不会混。"
+     ],
+     "zh": [
+      "中文 w 和 v 不区分（“我”可以读成 wo 或 vo），所以 very / wery、vest / west 容易混；南方方言 l / n 不分，加上中文没有卷舌的 r，light / right 也容易混。"
+     ],
+     "ex": [
+      [
+       "vest — west",
+       "背心 — 西边"
+      ],
+      [
+       "light — right",
+       "光 — 对的"
+      ],
+      [
+       "long — wrong",
+       "长 — 错的"
+      ],
+      [
+       "Turn right at the red light.",
+       "在红灯那里右转。"
+      ]
+     ],
+     "err": [
+      [
+       "very 读成 wery",
+       "very：上齿咬下唇",
+       ""
+      ],
+      [
+       "right 读成 light",
+       "right：舌尖卷起，不碰上颚",
+       ""
+      ]
+     ],
+     "sum": "v 牙碰唇，w 不碰；l 舌尖碰，r 不碰。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "light",
+        "right"
+       ],
+       "a": 1,
+       "say": "right",
+       "e": "听到的是 /r/：right。/r/ 舌尖卷起不碰上颚，/l/ 舌尖顶住上齿龈。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "vest",
+        "west"
+       ],
+       "a": 0,
+       "say": "vest",
+       "e": "听到的是 /v/（上齿轻咬下唇）：vest。west 的 /w/ 是双唇收圆，不碰牙齿。"
+      },
+      {
+       "t": "c",
+       "q": "读 v 时，正确的口型是？",
+       "o": [
+        "双唇收圆",
+        "上齿轻咬下唇",
+        "舌尖在齿间",
+        "舌尖卷起"
+       ],
+       "a": 1,
+       "e": "读 v 时上齿轻咬下唇，再让声带振动。双唇收圆是 w，舌尖在齿间是 th。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "think about",
+     "s": [
+      [
+       "",
+       "考虑；想着"
+      ]
+     ],
+     "x": [
+      "I'm thinking about my future.",
+      "我在考虑我的未来。"
+     ],
+     "tt": "短语动词",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "all right",
+     "s": [
+      [
+       "",
+       "好的；没问题"
+      ]
+     ],
+     "x": [
+      "All right, let's go.",
+      "好，我们走。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "thank you very much",
+     "s": [
+      [
+       "",
+       "非常感谢"
+      ]
+     ],
+     "x": [
+      "Thank you very much!",
+      "非常感谢！"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Thank you very much. Turn right at the red light.",
+     "zh": "非常感谢。在红灯那里右转。",
+     "focus": "th、v、r、l 一个一个对口型"
+    },
+    {
+     "t": "c",
+     "q": "听音，选出听到的词。",
+     "o": [
+      "sin",
+      "sing"
+     ],
+     "a": 1,
+     "say": "sing",
+     "e": "ng 是舌根音 /ŋ/。"
+    },
+    {
+     "t": "f",
+     "q": "I'm thinking ___ my trip.",
+     "a": [
+      "about"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "All right, I think this is the way.",
+     "zh": "好吧，我想就是这条路。"
+    },
+    {
+     "t": "dict",
+     "a": "Turn right at the red light."
+    },
+    {
+     "t": "tr",
+     "zh": "我在想我的旅行。",
+     "a": [
+      "I'm thinking about my trip.",
+      "I am thinking about my trip."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：th 舌尖放在上下齿之间（think ≠ sink，three ≠ free）。",
+      "<b>重点</b>：v 牙碰唇、w 不碰；l 舌尖碰、r 卷起不碰。",
+      "sing 的 ng 是舌根音，末尾不加 g；词尾 l 是“暗 l”。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.2.3",
+   "title": "辅音组合与不发音字母",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "记下来",
+     "lines": [
+      [
+       "A",
+       "Please write down your phone number.",
+       "请写下你的电话号码。"
+      ],
+      [
+       "B",
+       "Sure. Do you know how to spell my name?",
+       "好的。你知道我名字怎么拼吗？"
+      ],
+      [
+       "A",
+       "Not really. Something like K-N-I-G-H-T?",
+       "不太清楚。像是 K-N-I-G-H-T？"
+      ]
+     ],
+     "note": "phone 的 ph、write 的 w、know 和 knight 的 k、night 的 gh —— 英语有一批“写了不读”或“两个字母读一个音”的拼写。"
+    },
+    {
+     "t": "teach",
+     "title": "两个字母读一个音",
+     "body": [
+      "sh → /ʃ/ she, wish　ch / tch → /tʃ/ much, watch　ph → /f/ phone　ck → /k/ back　ng → /ŋ/ long",
+      "wh → /w/ what, where（who 例外读 /h/）　qu → /kw/ question",
+      "c 在 e, i, y 前读 /s/（city, center），其他读 /k/（car, come）；g 在 e, i, y 前常读 /dʒ/（page, large），其他读 /ɡ/。",
+      "不发音的字母：kn 的 k（know, knife）、wr 的 w（write, wrong）、mb 的 b（climb）、igh 的 gh（high, night）、hour 的 h。",
+      "辅音连缀不要加元音：street 不是“死去瑞特”，desk 末尾不加“克”。"
+     ],
+     "ex": [
+      [
+       "Who wrote this question?",
+       "谁写的这个问题？"
+      ],
+      [
+       "I know a nice place in the city.",
+       "我知道城里有个好地方。"
+      ]
+     ]
+    },
+    {
+     "t": "word",
+     "w": "high"
+    },
+    {
+     "t": "word",
+     "w": "something"
+    },
+    {
+     "t": "word",
+     "w": "really"
+    },
+    {
+     "t": "word",
+     "w": "most"
+    },
+    {
+     "t": "word",
+     "w": "another"
+    },
+    {
+     "t": "word",
+     "w": "much"
+    },
+    {
+     "t": "key",
+     "title": "不发音的字母：kn、wr、mb、igh",
+     "what": [
+      "<b>kn</b> 的 k 不读：know, knife, knee",
+      "<b>wr</b> 的 w 不读：write, wrong, wrist",
+      "<b>mb</b> 的 b 不读：climb, comb, lamb",
+      "<b>igh</b> 的 gh 不读：high, night, light",
+      "还有：listen 的 t、hour / honest 的 h、half 的 l"
+     ],
+     "why": [
+      "这些字母几百年前是读的，后来发音简化了，拼写没跟着改。记住这几组，看到 knight、wreck、thumb 这种新词也能读对。"
+     ],
+     "zh": [
+      "中国学生容易“见字母就读”：know 读成“克诺”、listen 读出 t。听力里也会因此认不出熟词。"
+     ],
+     "ex": [
+      [
+       "know, knife, knee",
+       "k 不读"
+      ],
+      [
+       "write, wrong",
+       "w 不读"
+      ],
+      [
+       "climb, comb",
+       "b 不读"
+      ],
+      [
+       "I listen to music every night.",
+       "我每晚听音乐。"
+      ]
+     ],
+     "err": [
+      [
+       "know 读成 /knəʊ/",
+       "know /nəʊ/",
+       "k 不读"
+      ],
+      [
+       "listen 读成 /ˈlɪstən/",
+       "listen /ˈlɪsn/",
+       "t 不读"
+      ]
+     ],
+     "sum": "kn-、wr-、-mb、-igh、listen、hour：<b>写了不读</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "know 中不发音的字母是？",
+       "o": [
+        "n",
+        "k",
+        "w",
+        "o"
+       ],
+       "a": 1,
+       "e": "kn 开头时 k 不发音：know /nəʊ/，knife、knee 也一样。"
+      },
+      {
+       "t": "c",
+       "q": "listen 中不发音的字母是？",
+       "o": [
+        "l",
+        "s",
+        "t",
+        "n"
+       ],
+       "a": 2,
+       "e": "listen 的 t 不发音：/ˈlɪsn/。often 的 t 很多人也不读。"
+      },
+      {
+       "t": "c",
+       "q": "哪个词里有不发音的 b？",
+       "o": [
+        "bed",
+        "climb",
+        "table",
+        "about"
+       ],
+       "a": 1,
+       "e": "mb 结尾时 b 不发音：climb /klaɪm/，comb、thumb 也一样。bed、table、about 的 b 都读。"
+      },
+      {
+       "t": "f",
+       "q": "Please write ___ your email address.",
+       "a": [
+        "down"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "family"
+    },
+    {
+     "t": "word",
+     "w": "own"
+    },
+    {
+     "t": "word",
+     "w": "leave"
+    },
+    {
+     "t": "word",
+     "w": "put"
+    },
+    {
+     "t": "word",
+     "w": "old"
+    },
+    {
+     "t": "word",
+     "w": "while"
+    },
+    {
+     "t": "key",
+     "title": "辅音连缀和词尾辅音：不要加元音",
+     "what": [
+      "英语常有几个辅音连在一起：<b>str</b>eet, <b>spr</b>ing, de<b>sk</b>, te<b>xt</b>。中间<b>不要</b>插元音。",
+      "词尾的 p / t / k 是“收住”的：嘴形做到位就停，<b>不要</b>在后面加“呃”：ship 不是“希普”，desk 不是“戴斯克”。"
+     ],
+     "why": [
+      "英语一个音节可以有很多辅音（strengths 一个音节！）。插进元音，就多出音节，节奏全乱，还会变词：sport → support。"
+     ],
+     "zh": [
+      "中文每个字都是“辅音 + 元音”，所以中国学生习惯在辅音后补一个元音：street 读成“斯去瑞特”，ship 读成“希普”。练法：读 ship 时嘴唇闭上就停，不要再张开出声。"
+     ],
+     "ex": [
+      [
+       "street, spring, desk",
+       "连缀不加元音"
+      ],
+      [
+       "ship, stop, help, keep",
+       "词尾 p 闭唇即止"
+      ],
+      [
+       "Stop at the desk and help me.",
+       "在桌子那儿停一下，帮帮我。"
+      ]
+     ],
+     "err": [
+      [
+       "ship 读成 /ʃɪpə/",
+       "ship /ʃɪp/，双唇闭上就停",
+       "词尾 p 不加元音"
+      ],
+      [
+       "street 读成“斯去瑞特”",
+       "street /striːt/",
+       "str 连在一起"
+      ]
+     ],
+     "sum": "<b>辅音之间、辅音之后都不加元音</b>；词尾 p/t/k 做好口型就停。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "street 有几个音节？",
+       "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "a": 0,
+       "e": "str-ee-t 只有一个元音，一个音节。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "ship",
+        "chip"
+       ],
+       "a": 1,
+       "say": "chip",
+       "e": "听到的是 /tʃ/（嘴唇略突，带一点爆破）：chip。ship 的 /ʃ/ 是持续的摩擦音。"
+      },
+      {
+       "t": "c",
+       "q": "desk 正确的读法接近？",
+       "o": [
+        "/desk/",
+        "/desɪkə/",
+        "/deskə/"
+       ],
+       "a": 0,
+       "e": "desk 只有一个音节，结尾的 s、k 都是轻轻的辅音，不能加元音。中国学生常把辅音结尾读成 deskə。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "each other",
+     "s": [
+      [
+       "",
+       "互相"
+      ]
+     ],
+     "x": [
+      "They help each other.",
+      "他们互相帮助。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "write down",
+     "s": [
+      [
+       "",
+       "写下"
+      ]
+     ],
+     "x": [
+      "Write down the phone number.",
+      "把电话号码写下来。"
+     ],
+     "tt": "短语动词",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "such as",
+     "s": [
+      [
+       "",
+       "例如"
+      ]
+     ],
+     "x": [
+      "big cities such as Tokyo",
+      "像东京这样的大城市"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Stop at the desk and help me.",
+     "zh": "在桌子那儿停一下，帮帮我。",
+     "focus": "stop、desk、help 的结尾都“收住”，不加元音"
+    },
+    {
+     "t": "c",
+     "q": "phone 中 ph 读？",
+     "o": [
+      "/p/",
+      "/f/",
+      "/h/",
+      "/v/"
+     ],
+     "a": 1,
+     "e": "ph 读 /f/：phone、photo、graph。"
+    },
+    {
+     "t": "c",
+     "q": "city 中 c 读？",
+     "o": [
+      "/k/",
+      "/s/",
+      "/tʃ/",
+      "/ʃ/"
+     ],
+     "a": 1,
+     "e": "c 在 i 前读 /s/。"
+    },
+    {
+     "t": "c",
+     "q": "哪个单词的 ch 读 /tʃ/？",
+     "o": [
+      "much",
+      "school",
+      "machine",
+      "chef"
+     ],
+     "a": 0,
+     "e": "school 的 ch 读 /k/，machine/chef 读 /ʃ/，是外来词例外。"
+    },
+    {
+     "t": "c",
+     "q": "who 中 wh 读？",
+     "o": [
+      "/w/",
+      "/h/",
+      "/hw/",
+      "/wh/"
+     ],
+     "a": 1,
+     "e": "who, whose, whole 读 /h/。"
+    },
+    {
+     "t": "o",
+     "a": "They help each other.",
+     "zh": "他们互相帮助。"
+    },
+    {
+     "t": "dict",
+     "a": "Please write down your phone number."
+    },
+    {
+     "t": "tr",
+     "zh": "他们互相帮助。",
+     "a": [
+      "They help each other."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "sh /ʃ/、ch /tʃ/、ph /f/、ck /k/、ng /ŋ/、wh /w/（who 读 /h/）、qu /kw/；c、g 在 e/i/y 前读 /s/、/dʒ/。",
+      "<b>重点</b>：kn-、wr-、-mb、-igh、listen 的 t —— 写了不读。",
+      "<b>重点</b>：辅音连缀、词尾辅音不加元音；ship 的 p 闭唇就停。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.2.4",
+   "title": "音节与单词重音",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "事实上，不难",
+     "lines": [
+      [
+       "A",
+       "Is the test hard?",
+       "考试难吗？"
+      ],
+      [
+       "B",
+       "In fact, it's not hard at all.",
+       "事实上一点也不难。"
+      ],
+      [
+       "A",
+       "Great! I'll pick you up after school.",
+       "太好了！放学后我来接你。"
+      ]
+     ],
+     "note": "把 hard、test、school 读对还不够：多音节词读错重音，母语者常常根本听不出是哪个词。"
+    },
+    {
+     "t": "word",
+     "w": "mean"
+    },
+    {
+     "t": "word",
+     "w": "keep"
+    },
+    {
+     "t": "word",
+     "w": "student"
+    },
+    {
+     "t": "word",
+     "w": "why"
+    },
+    {
+     "t": "word",
+     "w": "let"
+    },
+    {
+     "t": "word",
+     "w": "great"
+    },
+    {
+     "t": "key",
+     "title": "单词重音：读错重音比读错元音更难懂",
+     "what": [
+      "多音节词有一个<b>重读音节</b>：更响、更长、音调更高。其余音节轻、短，元音常弱化成 /ə/。",
+      "规律（不是绝对）：双音节<b>名词、形容词多重前</b>：STU·dent, TA·ble, HAP·py；双音节<b>动词多重后</b>：be·GIN, de·CIDE。",
+      "<b>-tion / -sion / -ic</b> 结尾：重音在它<b>前一个</b>音节：in·for·MA·tion, e·co·NOM·ic。",
+      "同一个词名动不同：a <b>PRE</b>·sent 礼物 / to pre·<b>SENT</b> 展示；a <b>RE</b>·cord / to re·<b>CORD</b>。"
+     ],
+     "why": [
+      "英语母语者识别单词，先听重音的“形状”，再听具体的音。重音放错（com·PU·ter 读成 COM·pu·ter），对方常常反应不过来是哪个词。"
+     ],
+     "zh": [
+      "中文每个字都一样重（声调另算），中国学生容易把每个音节读得一样响：com-pu-ter 三拍平均。英语要 com·<b>PU</b>·ter：中间又响又长，两边轻轻带过。"
+     ],
+     "ex": [
+      [
+       "STU-dent, TA-ble, HAP-py",
+       "名词、形容词多重前"
+      ],
+      [
+       "be-GIN, de-CIDE, for-GET",
+       "动词多重后"
+      ],
+      [
+       "in-for-MA-tion, e-co-NOM-ic",
+       "-tion、-ic 前一个音节重"
+      ],
+      [
+       "Here's a PRE-sent for you. I'll pre-SENT it now.",
+       "这是给你的礼物。我现在展示一下。"
+      ]
+     ],
+     "err": [
+      [
+       "com-PU-ter 读成 COM-pu-ter",
+       "com·PU·ter",
+       ""
+      ],
+      [
+       "in-for-ma-TION",
+       "in·for·MA·tion",
+       "-tion 本身不重读"
+      ]
+     ],
+     "sum": "重读音节<b>又响又长</b>；其余音节轻读成 /ə/。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "student 的重音在？",
+       "o": [
+        "STU",
+        "dent",
+        "两个一样重"
+       ],
+       "a": 0,
+       "e": "两个音节的名词大多重音在前：STU-dent。"
+      },
+      {
+       "t": "c",
+       "q": "begin 的重音在？",
+       "o": [
+        "BE",
+        "GIN",
+        "两个一样重"
+       ],
+       "a": 1,
+       "e": "两个音节的动词常把重音放在后面：be-GIN。"
+      },
+      {
+       "t": "c",
+       "q": "information 的重音在？",
+       "o": [
+        "IN",
+        "for",
+        "MA",
+        "tion"
+       ],
+       "a": 2,
+       "e": "-tion 前面的那个音节重读：in-for-MA-tion，同理 e-du-CA-tion。"
+      },
+      {
+       "t": "c",
+       "q": "“我要展示一下”里的 present 重音在？",
+       "o": [
+        "PRE",
+        "SENT"
+       ],
+       "a": 1,
+       "e": "动词重后。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "same"
+    },
+    {
+     "t": "word",
+     "w": "big"
+    },
+    {
+     "t": "word",
+     "w": "group"
+    },
+    {
+     "t": "word",
+     "w": "begin"
+    },
+    {
+     "t": "word",
+     "w": "seem"
+    },
+    {
+     "t": "word",
+     "w": "country"
+    },
+    {
+     "t": "word",
+     "w": "at least",
+     "s": [
+      [
+       "",
+       "至少"
+      ]
+     ],
+     "x": [
+      "Sleep at least seven hours.",
+      "至少睡七个小时。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "in fact",
+     "s": [
+      [
+       "",
+       "事实上"
+      ]
+     ],
+     "x": [
+      "In fact, I agree.",
+      "事实上，我同意。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "pick up",
+     "s": [
+      [
+       "",
+       "捡起；接（人）"
+      ]
+     ],
+     "x": [
+      "I'll pick you up at six.",
+      "我六点去接你。"
+     ],
+     "tt": "短语动词",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "In fact, the test is not hard.",
+     "zh": "事实上，考试不难。",
+     "focus": "FACT、TEST、HARD 重读，in、the、is 轻读"
+    },
+    {
+     "t": "c",
+     "q": "computer 有几个音节？",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "e": "com-pu-ter。"
+    },
+    {
+     "t": "c",
+     "q": "听音，选出重音位置正确的描述。",
+     "o": [
+      "重音在第一个音节",
+      "重音在第二个音节"
+     ],
+     "a": 1,
+     "say": "begin",
+     "e": "be-GIN。"
+    },
+    {
+     "t": "f",
+     "q": "You need ___ least eight hours of sleep.",
+     "a": [
+      "at"
+     ]
+    },
+    {
+     "t": "f",
+     "q": "I'll pick you ___ at the station.",
+     "a": [
+      "up"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "In fact, the test is not hard.",
+     "zh": "事实上，考试不难。"
+    },
+    {
+     "t": "dict",
+     "a": "In fact, the test is not hard."
+    },
+    {
+     "t": "tr",
+     "zh": "放学后我来接你。",
+     "a": [
+      "I'll pick you up after school.",
+      "I will pick you up after school."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "一个元音音 = 一个音节：make 1、ta·ble 2、com·pu·ter 3。",
+      "<b>重点</b>：重读音节又响又长；双音节名词形容词多重前、动词多重后；-tion/-ic 前一音节重。",
+      "名词 / 动词重音不同：PRE·sent / pre·SENT。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.2.5",
+   "title": "连读、弱读与节奏",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "出去走走",
+     "lines": [
+      [
+       "A",
+       "Do you want to go out for a walk?",
+       "想出去走走吗？"
+      ],
+      [
+       "B",
+       "Sure. Give me a little time.",
+       "好啊。给我一点时间。"
+      ],
+      [
+       "A",
+       "Pick it up — your phone's on the floor.",
+       "捡起来——你手机在地上。"
+      ]
+     ],
+     "note": "注意 want to 读成 “wanna”、pick it up 连成一串。听不懂英语对话，很多时候是因为只认识“一个一个念”的词。"
+    },
+    {
+     "t": "word",
+     "w": "help"
+    },
+    {
+     "t": "word",
+     "w": "talk"
+    },
+    {
+     "t": "word",
+     "w": "where"
+    },
+    {
+     "t": "word",
+     "w": "turn"
+    },
+    {
+     "t": "word",
+     "w": "problem"
+    },
+    {
+     "t": "word",
+     "w": "every"
+    },
+    {
+     "t": "key",
+     "title": "连读和弱读：英语是“一串一串”说的",
+     "what": [
+      "<b>连读</b>：辅音结尾 + 元音开头的词连在一起：pick it up → /pɪkɪtʌp/，an apple → /ənæpl/，turn off → /tɜːnɒf/。",
+      "<b>弱读</b>：不重读的功能词变轻、变短：to → /tə/，and → /ən/，can → /kən/，of → /əv/，for → /fə/。",
+      "口语常见合音：want to → wanna，going to → gonna，got to → gotta（听得懂即可，写作不用）。"
+     ],
+     "why": [
+      "英语是“重音计时”的语言：重读音节之间的时间差不多相等，中间的轻音节被压缩、连读、弱化。这就是英语的节奏。"
+     ],
+     "zh": [
+      "中文是一字一拍，所以中国学生说英语像在“念单词”，听英语时又因为弱读连读认不出熟词。听力练习时，先学会认出 /tə/、/ən/、/kən/ 这些“缩水”的形式。"
+     ],
+     "ex": [
+      [
+       "pick it up",
+       "/pɪkɪtʌp/"
+      ],
+      [
+       "a cup of tea",
+       "/əkʌpəvtiː/"
+      ],
+      [
+       "I want to go out.",
+       "常读成 I wanna go out."
+      ],
+      [
+       "bread and butter",
+       "/bredənbʌtə/"
+      ]
+     ],
+     "err": [
+      [
+       "I want to go 每个词一样重",
+       "I WANT to GO —— to 轻读 /tə/",
+       ""
+      ],
+      [
+       "pick / it / up 分开读",
+       "/pɪkɪtʌp/ 连成一串",
+       ""
+      ]
+     ],
+     "sum": "实词重读，功能词轻读；辅音 + 元音就连起来。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "pick it up 连读后最接近？",
+       "o": [
+        "pick / it / up 分开读",
+        "/pɪkɪtʌp/",
+        "/pɪk ɪ tʌp/"
+       ],
+       "a": 1,
+       "e": "词尾辅音和下一个词开头的元音连读：pick it up 读成一个整体 /pɪkɪtʌp/。"
+      },
+      {
+       "t": "c",
+       "q": "I can swim. 中的 can 通常读？",
+       "o": [
+        "/kæn/ 重读",
+        "/kən/ 弱读",
+        "/kɑːnt/",
+        "不读"
+       ],
+       "a": 1,
+       "e": "句子里的 can 一般弱读成 /kən/；只有在句末或强调时才读 /kæn/。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的句子。",
+       "o": [
+        "I want to go.",
+        "I want a go."
+       ],
+       "a": 0,
+       "say": "I want to go.",
+       "e": "听到的 to 弱读成 /tə/，和 want 连在一起。I want a go 不是正常的英语句子。"
+      },
+      {
+       "t": "dict",
+       "a": "I want to go out for a walk."
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "start"
+    },
+    {
+     "t": "word",
+     "w": "hand"
+    },
+    {
+     "t": "word",
+     "w": "might"
+    },
+    {
+     "t": "word",
+     "w": "show"
+    },
+    {
+     "t": "word",
+     "w": "part"
+    },
+    {
+     "t": "word",
+     "w": "against"
+    },
+    {
+     "t": "key",
+     "title": "can 和 can't：靠重音分辨",
+     "what": [
+      "<b>can</b> 在句中通常<b>弱读</b> /kən/，重音落在后面的动词上：I can <b>GO</b>.",
+      "<b>can't</b> 永远<b>重读</b>，元音饱满（美式 /kænt/，英式 /kɑːnt/），结尾的 t 常听不清：I <b>CAN'T</b> go."
+     ],
+     "why": [
+      "因为 can't 的 t 经常吞掉，光听 t 分不出来。真正的线索是<b>重音和元音</b>：轻而含糊的是 can，响而饱满的是 can't。"
+     ],
+     "zh": [
+      "中国学生常常把 can 读得很重，结果听起来像 can't，意思正好反了。"
+     ],
+     "ex": [
+      [
+       "I can swim. /aɪ kən SWIM/",
+       "我会游泳。"
+      ],
+      [
+       "I can't swim. /aɪ KÆNT swɪm/",
+       "我不会游泳。"
+      ],
+      [
+       "You can come, but I can't.",
+       "你能来，但我不能。"
+      ]
+     ],
+     "err": [
+      [
+       "I CAN go（重读 can）",
+       "I can GO（can 轻读）",
+       "否则听起来像 can't"
+      ]
+     ],
+     "sum": "<b>can 轻、can't 重</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "听音，判断说的是 can 还是 can't。",
+       "o": [
+        "I can go.",
+        "I can't go."
+       ],
+       "a": 1,
+       "say": "I can't go.",
+       "e": "can't 的元音重读、读得长而饱满 /kɑːnt/，结尾的 t 常常听不到，要靠元音判断。"
+      },
+      {
+       "t": "c",
+       "q": "听音，判断说的是 can 还是 can't。",
+       "o": [
+        "I can come.",
+        "I can't come."
+       ],
+       "a": 0,
+       "say": "I can come.",
+       "e": "弱读的 can /kən/ 很轻很短，动词 come 才是重读的部分；can't 的元音会重读。"
+      },
+      {
+       "t": "tr",
+       "zh": "我会说一点西班牙语。",
+       "a": [
+        "I can speak a little Spanish.",
+        "I speak a little Spanish."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "want to",
+     "s": [
+      [
+       "",
+       "想要做……（口语常读 wanna）"
+      ]
+     ],
+     "x": [
+      "I want to learn English.",
+      "我想学英语。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "go out",
+     "s": [
+      [
+       "",
+       "出门；外出"
+      ]
+     ],
+     "x": [
+      "Let's go out tonight.",
+      "今晚出去玩吧。"
+     ],
+     "tt": "短语动词",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "a little",
+     "s": [
+      [
+       "",
+       "一点儿"
+      ]
+     ],
+     "x": [
+      "I speak a little English.",
+      "我会说一点英语。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "I want to go out for a walk.",
+     "zh": "我想出去散散步。",
+     "focus": "WANT、GO OUT、WALK 重读；go out 连读"
+    },
+    {
+     "t": "c",
+     "q": "句子中通常重读的是？",
+     "o": [
+      "the",
+      "and",
+      "名词和动词",
+      "to"
+     ],
+     "a": 2,
+     "e": "名词、动词、形容词这些实词带信息，通常重读；the、and、to 这类虚词一般弱读。"
+    },
+    {
+     "t": "c",
+     "q": "I am 的缩略形式是？",
+     "o": [
+      "I'm",
+      "Im'",
+      "I'am",
+      "Iam"
+     ],
+     "a": 0,
+     "e": "I am 缩略成 I'm，撇号代替省掉的 a。"
+    },
+    {
+     "t": "f",
+     "q": "Let's go ___ for dinner tonight.",
+     "a": [
+      "out"
+     ]
+    },
+    {
+     "t": "f",
+     "q": "I speak ___ little Spanish.",
+     "a": [
+      "a"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "I want to go out for a walk.",
+     "zh": "我想出去散散步。"
+    },
+    {
+     "t": "tr",
+     "zh": "我们今晚出去吃饭吧。",
+     "a": [
+      "Let's go out for dinner tonight.",
+      "Let's go out to eat tonight.",
+      "Let's go out for dinner this evening."
+     ]
+    },
+    {
+     "t": "write",
+     "prompt": "写 3–4 句话：周末你想做什么、不能做什么（用上 want to、can、can't）。写完大声读，注意连读和 can/can't 的重音。",
+     "focus": "want to, can / can't, linking, weak forms",
+     "model": "I want to go out for a walk this weekend. I can meet my friends in the park. I can't stay out late, because I have to work on Monday."
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：连读（辅音 + 元音连起来）、弱读（to /tə/、and /ən/、can /kən/）—— 实词重读、功能词轻读。",
+      "<b>重点</b>：can 轻读、can't 重读；分辨靠重音和元音，不靠 t。",
+      "常见缩略：I'm, it's, don't, I'll；口语合音 wanna、gonna 听得懂就行。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.2.6",
+   "title": "单元阅读：Thursdays with Grandma",
+   "story": true,
+   "steps": [
+    {
+     "t": "read",
+     "title": "Thursdays with Grandma",
+     "note": "先关掉译文读一遍，只用学过的词和本单元的重点。读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "lines": [
+      [
+       "Lily is a student. She lives with her family in a small town.",
+       "莉莉是个学生，她和家人住在一个小镇上。"
+      ],
+      [
+       "Her mother is a doctor, and her father works at a school.",
+       "她妈妈是医生，爸爸在一所学校工作。"
+      ],
+      [
+       "Every Thursday, Lily helps her grandmother after class.",
+       "每周四，莉莉放学后去帮奶奶。"
+      ],
+      [
+       "Her grandmother is an old woman with three cats.",
+       "她奶奶是一位养着三只猫的老太太。"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "This week, Lily has a problem with her homework.",
+       "这周，莉莉的作业遇到了一个难题。"
+      ],
+      [
+       "She thinks and thinks, but she can't find the answer.",
+       "她想了又想，还是找不到答案。"
+      ],
+      [
+       "\"Let's talk about it,\" says her grandmother.",
+       "“我们来聊聊吧，”奶奶说。"
+      ],
+      [
+       "They start with the first question and work through it together.",
+       "她们从第一题开始，一起一步一步做完。"
+      ],
+      [
+       "In the end, Lily says, \"Thank you very much! You're a great teacher.\"",
+       "最后，莉莉说：“太谢谢您了！您是个很棒的老师。”"
+      ],
+      [
+       "Her grandmother smiles. \"I was a teacher for thirty years,\" she says.",
+       "奶奶笑了：“我当了三十年老师呢。”"
+      ]
+     ]
+    },
+    {
+     "t": "c",
+     "q": "莉莉每周四做什么？",
+     "o": [
+      "去学校上课",
+      "放学后去帮奶奶",
+      "陪妈妈上班"
+     ],
+     "a": 1,
+     "e": "Every Thursday, Lily helps her grandmother after class：每周四放学后去帮奶奶。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "奶奶养了几只猫？",
+     "o": [
+      "三只",
+      "两只",
+      "四只"
+     ],
+     "a": 0,
+     "e": "Her grandmother is an old woman with three cats：三只猫。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "莉莉遇到了什么问题？",
+     "o": [
+      "作业不会做",
+      "找不到学校",
+      "猫丢了"
+     ],
+     "a": 0,
+     "e": "Lily has a problem with her homework：作业不会做。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "为什么奶奶能帮莉莉？",
+     "o": [
+      "她是医生",
+      "她当了三十年老师",
+      "她和莉莉在同一所学校"
+     ],
+     "a": 1,
+     "e": "最后一句：I was a teacher for thirty years，她当了三十年老师。",
+     "rdq": true
+    },
+    {
+     "t": "tr",
+     "zh": "我们来聊聊吧。",
+     "a": [
+      "Let's talk about it.",
+      "Let's talk about it!",
+      "Let us talk about it."
+     ],
+     "rdq": true
+    },
+    {
+     "t": "sum",
+     "points": [
+      "th 要伸舌头：Thursday、three、think、thank、thirty。",
+      "<b>重点</b>：-s 的三种读法 —— helps /s/、lives /z/、cats /s/、classes /ɪz/。",
+      "can't 要读重：she can't find —— 和 can 靠重音分辨。"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": {
+  "n": 20,
+  "extra": [
+   {
+    "t": "c",
+    "q": "dogs 的 s 读？",
+    "o": [
+     "/s/",
+     "/z/",
+     "/ɪz/"
+    ],
+    "a": 1,
+    "e": "dogs 的 g 是浊辅音，后面的 s 读浊音 /z/。"
+   },
+   {
+    "t": "c",
+    "q": "this 的 th 读？",
+    "o": [
+     "/θ/",
+     "/ð/",
+     "/s/",
+     "/d/"
+    ],
+    "a": 1,
+    "e": "this 的 th 读浊音 /ð/，声带振动；读成 /d/、/s/ 是常见错误。"
+   },
+   {
+    "t": "c",
+    "q": "write 中不发音的字母是？",
+    "o": [
+     "r",
+     "w",
+     "t",
+     "e"
+    ],
+    "a": 1,
+    "e": "wr 开头时 w 不发音：write /raɪt/，wrong、wrist 也一样。"
+   },
+   {
+    "t": "c",
+    "q": "听音，选出听到的词。",
+    "o": [
+     "wrong",
+     "long"
+    ],
+    "a": 0,
+    "say": "wrong",
+    "e": "听到的是 /r/ 开头：wrong（wr 的 w 不发音）。long 的 /l/ 舌尖顶住上齿龈。"
+   },
+   {
+    "t": "c",
+    "q": "听音，选出听到的词。",
+    "o": [
+     "think",
+     "sink"
+    ],
+    "a": 0,
+    "say": "think",
+    "e": "听到的是 /θ/（舌尖在齿间）：think。sink 的 /s/ 舌头在齿后，中国学生最常把 th 读成 s。"
+   },
+   {
+    "t": "c",
+    "q": "decide 的重音在？",
+    "o": [
+     "DE",
+     "CIDE"
+    ],
+    "a": 1,
+    "e": "两个音节的动词常把重音放在后面：de-CIDE。"
+   },
+   {
+    "t": "c",
+    "q": "center 中 c 读？",
+    "o": [
+     "/k/",
+     "/s/",
+     "/tʃ/"
+    ],
+    "a": 1,
+    "e": "c 在 e、i、y 前读 /s/：center、city；在 a、o、u 前读 /k/。"
+   },
+   {
+    "t": "c",
+    "q": "I'll 是哪两个词的缩略？",
+    "o": [
+     "I will",
+     "I all",
+     "I would",
+     "I am"
+    ],
+    "a": 0,
+    "e": "I'll = I will。I would 缩略成 I'd，I am 缩略成 I'm。"
+   },
+   {
+    "t": "f",
+    "q": "Don't give ___!",
+    "a": [
+     "up"
+    ]
+   },
+   {
+    "t": "o",
+    "a": "Thank you very much.",
+    "zh": "非常感谢。"
+   }
+  ]
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "I work after five. 单独比较 work 和 five 的词尾辅音，___。",
+   "o": [
+    "只有 work 的词尾是浊音",
+    "两个词尾都是浊音",
+    "只有 five 的词尾是浊音",
+    "两个词尾都是清音"
+   ],
+   "e": "five 末尾 /v/ 振动声带。work 末尾 /k/ 是清音。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "用同样的语速单独读 ice 和 eyes 时，eyes 的元音通常 ___。",
+   "o": [
+    "和 ice 的元音一样长",
+    "比 ice 多分出一个音节",
+    "比 ice 的元音长",
+    "比 ice 的元音短"
+   ],
+   "e": "两词都有一个 /aɪ/。eyes 末尾是浊音 /z/，前面的元音通常更长。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Call me after work. 如果把 after 的 /f/ 读成了 /v/，要纠正的是 ___。",
+   "o": [
+    "保持声带振动，同时把双唇闭紧",
+    "保持上齿接触下唇，同时停止声带振动",
+    "保持上齿接触下唇，同时加强声带振动",
+    "停止声带振动，同时把舌尖顶住上齿龈"
+   ],
+   "e": "/f/ 和 /v/ 都用上齿接触下唇。读 /f/ 时声带不振动。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "She calls me after work. She looks at the map. calls 和 looks 的三单后缀依次读 ___。",
+   "o": [
+    "/z/、/z/",
+    "/s/、/s/",
+    "/s/、/z/",
+    "/z/、/s/"
+   ],
+   "e": "call 的 /l/ 是浊音，接 /z/。look 的清音 /k/ 接 /s/。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "She sees the bus. 把这一句改成 She sees three buses. 后，sees 和 buses 的后缀依次读 ___。",
+   "o": [
+    "/z/、/ɪz/",
+    "/z/、/z/",
+    "/ɪz/、/s/",
+    "/s/、/ɪz/"
+   ],
+   "e": "see 的元音后读 /z/。bus 的 /s/ 后加 /ɪz/，多一个音节。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The child ___ to go home.",
+   "o": [
+    "wants",
+    "to want",
+    "wanting",
+    "want"
+   ],
+   "e": "child 是第三人称单数，谓语用 wants。/t/ 后的 s 读 /s/。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "把 give 的词尾辅音换成发音部位相同的清辅音。请写出换成的音 ___。",
+   "a": [
+    "/f/",
+    "f"
+   ],
+   "e": "give 末尾的 /v/ 用上齿轻触下唇。保持接触和气流，让声带停止振动，就读出了 /f/。如果还在振动，读出来仍是 /v/。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "I have a pen. 把 pen 改成复数后，原来的词尾辅音和复数后缀连起来读 ___（写出两个音的音标）。",
+   "a": [
+    "/nz/",
+    "nz"
+   ],
+   "e": "pen 末尾的 /n/ 是浊音，复数后缀接 /z/，合起来读 /nz/。照着字母 s 读成 /ns/ 就把后缀读成清音了。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "你可以下班后给我打电话。",
+   "a": [
+    "You can call me after work.",
+    "You may call me after work."
+   ],
+   "e": "can 和 may 后都直接接动词原形。call me 已经说明打给谁，中间不用加 to。after work 表示下班后，work 末尾的清音 /k/ 要保留。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "他也在这里工作。",
+   "a": [
+    "He also works here.",
+    "He works here, too."
+   ],
+   "e": "also 放在 works 前，too 放在句尾，都表示“也”。he 作主语，一般现在时要写 works。词干结尾是清音 /k/，所以 s 读 /s/，漏掉它就听不出三单词尾。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "When should I call you?",
+   "zh": "我应该什么时候给你打电话？",
+   "e": "When 放句首，后面按 should、主语 I、动词原形 call 的顺序排。you 是 call 的宾语。把 I 放在 should 前会排成陈述句语序。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "She likes her new bag.",
+   "e": "she 后面的 likes 要写出 s，/k/ 后的这个音读 /s/。bag 末尾是浊辅音 /ɡ/，前面的元音比 back 长，别把词尾写成 ck。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Thank you for that. 句首 Thank 和句末 that 的 th 依次读 ___。",
+   "o": [
+    "/θ/、/ð/",
+    "/θ/、/θ/",
+    "/ð/、/ð/",
+    "/ð/、/θ/"
+   ],
+   "e": "两处舌尖都在齿间。Thank 的声带不振动，that 的声带振动。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "My mother is at work. 有人把 mother 中间的 th 读成了 /d/。应调整为 ___。",
+   "o": [
+    "舌尖轻放在齿间，气流持续，声带不振动",
+    "舌尖轻放在齿间，气流持续，声带振动",
+    "上齿轻触下唇，气流持续，声带振动",
+    "舌尖顶住上齿龈，先堵住气流再放开"
+   ],
+   "e": "mother 用 /ð/，齿间留缝且声带振动。读 /d/ 时气流会先被堵住。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We go through the city. 把 through 的词首误读成 /f/ 时，应把发音动作改为 ___。",
+   "o": [
+    "上齿轻触下唇吹气，声带振动",
+    "舌尖放在齿间吹气，声带不振动",
+    "舌尖放在齿间吹气，声带振动",
+    "上齿轻触下唇吹气，声带不振动"
+   ],
+   "e": "through 开头是清齿间音 /θ/。上齿碰下唇就会读成 /f/ 或 /v/。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We have a van. We 和 van 的词首辅音依次是 ___。",
+   "o": [
+    "/w/、/w/",
+    "/v/、/w/",
+    "/v/、/v/",
+    "/w/、/v/"
+   ],
+   "e": "We 的 /w/ 要圆唇，牙齿不碰嘴唇。van 的 /v/ 要上齿碰下唇。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The child can play. 与 play 中的 /l/ 发音动作相同的是 ___。",
+   "o": [
+    "long 的词首",
+    "right 的词首",
+    "van 的词首",
+    "think 的词首"
+   ],
+   "e": "两处 /l/ 都要舌尖顶上齿龈。right 的 /r/ 舌尖不接触。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We still ___ more time.",
+   "o": [
+    "to need",
+    "needing",
+    "needs",
+    "need"
+   ],
+   "e": "we 后用 need 作谓语。needs 是三单，另外两项不能单独作谓语。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "___ you for the book.（用本课句型表示感谢，填一个以 /θ/ 开头的词。）",
+   "a": [
+    "Thank"
+   ],
+   "e": "Thank you for 后面接感谢的原因，这里是 the book。Thank 开头让舌尖在齿间轻轻出气。舌尖缩回齿后容易误读成 /s/。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "I don't feel ___ today.（填一个以 /w/ 开头、以 /l/ 结尾，表示身体好的词。）",
+   "a": [
+    "well"
+   ],
+   "e": "feel well 表示身体感觉好。well 开头双唇收圆，别用上齿碰下唇发成 /v/。结尾的 /l/ 仍要抬舌尖。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "你能拿上这些书吗？",
+   "a": [
+    "Can you take these books?",
+    "Could you take these books?"
+   ],
+   "e": "Can you 或 Could you 后接原形 take，都能用来请求别人拿上书。these 修饰复数 books，开头的 th 要在齿间振动声带，别念成 /d/。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我们现在需要更多时间。",
+   "a": [
+    "We need more time now.",
+    "Now we need more time."
+   ],
+   "e": "now 放在开头或末尾都可以。need more time 表示需要更多时间，need 后面可以直接接这个名词短语。We 开头要用双唇收圆的 /w/，别咬下唇。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "That light is red.",
+   "zh": "那盏灯是红色的。",
+   "e": "That light 是主语，接 is 和表示颜色的 red。朗读时，light 开头舌尖顶住上齿龈，red 开头舌尖不能顶住，否则容易把 red 的词首也读成 /l/。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "We still have three books.",
+   "e": "We 的 /w/ 用双唇收圆，have 的 /v/ 要上齿轻触下唇。three 开头的 /θ/ 要伸舌尖，误听成 /f/ 就会写成 free。three 后的 books 要加复数 s。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I can see a light. 读 light 时，中间的 igh 应 ___。",
+   "o": [
+    "读 /aɪ/，在 /t/ 前补 /h/",
+    "读 /aɪ/，在 /t/ 前补 /ɡ/",
+    "读 /aɪ/，然后直接接 /t/",
+    "读 /aɪ/，在 /t/ 前补 /f/"
+   ],
+   "e": "igh 整体读 /aɪ/，紧跟 /t/。把 gh 念出来会多加辅音。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I know the word. I can write it now. know 和 write 的词首依次是 ___。",
+   "o": [
+    "/n/、/r/",
+    "/kn/、/wr/",
+    "/n/、/wr/",
+    "/kn/、/r/"
+   ],
+   "e": "kn 的 k 和 wr 的 w 都不出声，分别直接读 /n/、/r/。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I'll be back in an hour. hour 前用 an，是因为 hour ___。",
+   "o": [
+    "第一个音是 /w/",
+    "第一个音是 /h/",
+    "第一个音是元音",
+    "第一个音是 /r/"
+   ],
+   "e": "hour 的 h 不出声，从双元音 /aʊ/ 起读。选 a 或 an 要听词首。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Go up to the top. 单独练习 top 的词尾收音时，应该 ___。",
+   "o": [
+    "双唇闭合做出 /p/，接着补一个 /ə/",
+    "双唇闭合做出 /p/，接着补一个 /ɪ/",
+    "嘴唇一直张开，省掉 /p/",
+    "双唇闭合做出 /p/，不再加元音"
+   ],
+   "e": "top 用闭唇的 /p/ 收尾。加元音会多一拍，省掉 /p/ 也不对。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I'll take the book to school. 读 school 开头的 /sk/ 时，正确的做法是 ___。",
+   "o": [
+    "只读 /s/，省去 /k/",
+    "只读 /k/，省去 /s/",
+    "从 /s/ 直接转到 /k/",
+    "读成 /sək/，在中间补一拍"
+   ],
+   "e": "/s/ 和 /k/ 要在同一音节里相连。插入 /ə/ 会多出一个音节。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I like this text. 单独读 text 时，元音后的辅音依次是 ___。",
+   "o": [
+    "/kət/",
+    "/kst/",
+    "/ks/",
+    "/st/"
+   ],
+   "e": "x 读 /ks/，再紧接 /t/。只读 /ks/ 会漏掉 /t/。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Is this your ___?（指着一把梳子询问失主，填一个以 mb 结尾的词。）",
+   "a": [
+    "comb"
+   ],
+   "e": "comb 表示梳子。词尾 mb 只读 /m/，拼写仍需保留 b。漏写 b 或把 b 也读出来都不对。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "The child is five years ___.（填一个以 /ld/ 收尾的词。）",
+   "a": [
+    "old"
+   ],
+   "e": "five years old 表示五岁。old 前面要有表示年龄的词组，词尾的 /l/ 紧接 /d/，中间加元音会多出一个音节。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "别把书放在这里。",
+   "a": [
+    "Don't put the book here.",
+    "Please don't put the book here."
+   ],
+   "e": "用 Don't 加动词原形来表示禁止，句首加 Please 能让语气更客气。put 后先接 the book，再用 here 说明放在哪儿。put 的 /t/ 要收住，后面别补元音。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我能看见那把刀。",
+   "a": [
+    "I can see that knife.",
+    "I can see the knife."
+   ],
+   "e": "can 后接动词原形 see。that 可以指明是哪一把，双方都清楚时也可用 the。knife 的 kn 从 /n/ 起读，写的时候不能漏掉 k。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Do you have another book?",
+   "zh": "你还有另一本书吗？",
+   "e": "Do 放句首构成问句，后接 you 和 have。another 直接修饰单数 book，中间不能再加 a。book 到 /k/ 就收住，别补元音。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "Please leave the book on the desk.",
+   "e": "leave the book on the desk 表示把书留在桌上。desk 的词尾 /s/ 和 /k/ 紧接着读，中间或后面加元音都会让它听成多一个音节。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "We are in the same group. same 和 group 的音节数依次是 ___。",
+   "o": [
+    "2、1",
+    "1、1",
+    "2、2",
+    "1、2"
+   ],
+   "e": "两词各有一个元音 /eɪ/、/uː/。按读音数拍，别按字母数。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "I live in this country. 朗读 country 时，它有 ___。",
+   "o": [
+    "两个音节，首音节主重读",
+    "三个音节，首音节主重读",
+    "两个音节，末音节主重读",
+    "一个音节，整个词只有一拍"
+   ],
+   "e": "country 分两拍，COUN·try。ou 合读一个元音，别拆成两拍。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Keep a record. We can record this. 两处 record 的重音位置依次是 ___。",
+   "o": [
+    "第二个音节、第一个音节",
+    "第二个音节、第二个音节",
+    "第一个音节、第一个音节",
+    "第一个音节、第二个音节"
+   ],
+   "e": "a 后这里是名词 RE·cord，can 后是动词 re·CORD。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "按课上的分法读 in-for-ma-tion 和 e-co-nom-ic，这两个词的主重音都落在 ___。",
+   "o": [
+    "倒数第二个音节",
+    "最后一个音节",
+    "第一个音节",
+    "倒数第三个音节"
+   ],
+   "e": "两词分别重读 MA 和 NOM。重音在词尾 -tion、-ic 的前一拍。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "I'm happy. 有人把 happy 的两拍读得一样响、一样长。要读出单词重音，应 ___。",
+   "o": [
+    "把两拍都缩短，响度保持相同",
+    "让第二拍更突出，第一拍短而轻",
+    "让第一拍更突出，第二拍短而轻",
+    "把两拍都拉长，响度保持相同"
+   ],
+   "e": "happy 的主重音在第一拍 HAP，两拍读得一样会丢掉重音。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "We can ___ now.",
+   "o": [
+    "begins",
+    "begin",
+    "beginning",
+    "to begin"
+   ],
+   "e": "can 后接原形 begin，不能加 to 或词尾，朗读时重音在 GIN。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "This way. way 的 /eɪ/ 从 /e/ 滑到 /ɪ/，请用阿拉伯数字写出 way 的音节数 ___。",
+   "a": [
+    "1"
+   ],
+   "e": "从 /e/ 滑到 /ɪ/ 的过程都在同一拍里，/eɪ/ 只算一个元音。把滑动的起点和终点分成两拍，会多算一个音节。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "I know that man. ___, we work at the same school.（填本课表示“事实上”的短语。）",
+   "a": [
+    "In fact"
+   ],
+   "e": "In fact 放在句首，接着补充两个人在同一所学校工作这个事实。短语里的介词固定用 in，把它换成 at 就不成这个搭配了。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "这三个学生在同一组。",
+   "a": [
+    "These three students are in the same group.",
+    "The three students are in the same group."
+   ],
+   "e": "these three 指眼前的三个人，双方都知道是哪三个人时也可用 the three。students 是复数，后面用 are。students 有两拍，重音在 STU，末尾连在一起的辅音不另算一拍。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我们至少需要五个小时。",
+   "a": [
+    "We need at least five hours.",
+    "We need five hours at least."
+   ],
+   "e": "at least 说明时间的下限，可以放在 five hours 前面，也可以放在句尾。别漏掉 at，也别把 hours 写成单数。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Why do we need a new group?",
+   "zh": "我们为什么需要一个新的小组？",
+   "e": "Why 后用 do 引出问句，再放主语 we 和原形 need。new 放在 group 前修饰它。group 只有 /uː/ 一个元音，开头的 /ɡr/ 不另起一拍。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "This is a great country.",
+   "e": "great 里的 ea 读 /eɪ/，整词只有一拍。country 有两拍，首音节重读，第二拍虽轻也要写全单词。单数 country 前别漏了 a。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Look at the map. 按本课的辅音接元音规则，符合连读条件的相邻词是 ___。",
+   "o": [
+    "the 和 map",
+    "at 和 the",
+    "Look 和 at",
+    "以上三处都符合"
+   ],
+   "e": "Look 末尾 /k/ 接 at 开头的元音。the 和 map 都以辅音起头。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "We need to talk. 语气平常，没有特别强调 to 时，to 最接近 ___。",
+   "o": [
+    "/tɑː/",
+    "/tʊ/",
+    "/tuː/",
+    "/tə/"
+   ],
+   "e": "这里的 to 轻读为 /tə/，元音短。/tuː/ 是它的强读形式。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "把口语说法 I wanna see it. 改成标准书面写法。I ___ see it.",
+   "o": [
+    "wanna",
+    "wants to",
+    "want",
+    "want to"
+   ],
+   "e": "wanna 是口语合音。主语 I 后写 want to，别漏写 to。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Can you show me the way? 对方回答 Of course I can. 答句末尾的 can 应用 ___。",
+   "o": [
+    "肯定式弱读 /kən/",
+    "完全不发音",
+    "否定式强读 /kænt/",
+    "肯定式强读 /kæn/"
+   ],
+   "e": "句末 can 后没有动词，读强式 /kæn/。听到重音也不能直接判成否定。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "平常语气下，I can show you. 和 I can't show you. 中的情态动词应分别 ___。",
+   "o": [
+    "重读 can，轻读 can't",
+    "轻读 can，重读 can't",
+    "两处都读成肯定式 /kæn/",
+    "两处都读成弱式 /kən/"
+   ],
+   "e": "肯定式 can 通常弱读 /kən/。否定式 can't 的元音更饱满。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "分辨 We can start. 和 We can't start. 时，如果情态动词结尾的 /t/ 听不清，应优先听 ___。",
+   "o": [
+    "情态动词的轻重和元音",
+    "we 的元音有没有变短",
+    "start 的词首有没有 /s/",
+    "start 的词尾有没有 /t/"
+   ],
+   "e": "两句的 start 一样。/t/ 听不清时，靠情态动词的元音和重音。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "We ___ start now.（填入弱读为 /kən/ 的词，写出标准拼写。）",
+   "a": [
+    "can"
+   ],
+   "e": "轻短的 /kən/ 是肯定式 can 的弱读，后面跟原形 start。can't 的元音通常更饱满，不能因为只听清后面的动词就写成否定。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Could you turn ___ the light?（填一个以元音开头的词，构成表示关灯的短语。）",
+   "a": [
+    "off"
+   ],
+   "e": "turn off the light 表示关灯。off 开头是元音，前面的 /n/ 可以紧接上去。填 on 会把动作变成开灯。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我现在不能跟你说话。",
+   "a": [
+    "I can't talk to you now.",
+    "I can't talk with you now."
+   ],
+   "e": "用 can't 加动词原形 talk 表示不能，talk to 和 talk with 都能表示跟某人说话。朗读时 can't 要读清楚，误读成轻短的 /kən/ 会让人听成能说话。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "你想先看这部分吗？",
+   "a": [
+    "Do you want to see this part first?",
+    "Do you want to look at this part first?"
+   ],
+   "e": "Do you want to 后接 see 或 look at，first 放在句尾说明先看。to 在口语里常读得很轻，书写时要保留。用 look 表示看这部分时，还要写出 at。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "Where can I put my bag?",
+   "zh": "我可以把包放在哪儿？",
+   "e": "Where 放在句首，后面按 can、I、put、my bag 排列。can 后的 put 用原形，别加 to。语气平常时 can 可以轻读，后面的 put 仍要读清楚。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "Put it on the desk and show me.",
+   "e": "put 和 it、it 和 on 可以连读，拼写仍是分开的词。and 可能弱读成 /ən/，听得轻也要写出来，它连接前后两个动作。"
+  }
+ ]
+}

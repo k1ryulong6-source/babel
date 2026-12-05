@@ -1,0 +1,2915 @@
+{
+ "id": "en.1.3",
+ "title": "句子的骨架",
+ "goal": "词性、句子成分、五种基本句型、be 动词：能分析并写出正确的简单句",
+ "lessons": [
+  {
+   "id": "en.1.3.1",
+   "title": "词性：单词的八种身份",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "一张公司的便条",
+     "lines": [
+      [
+       "",
+       "Our company has a new system.",
+       "我们公司有了一套新系统。"
+      ],
+      [
+       "",
+       "Each team will try it this week.",
+       "每个团队这周都要试用。"
+      ],
+      [
+       "",
+       "If you hear a problem, write it down.",
+       "如果听到什么问题，记下来。"
+      ],
+      [
+       "",
+       "We can fix it quickly.",
+       "我们可以很快修好。"
+      ]
+     ],
+     "note": "先读一遍，不用每个词都懂。这一课要学会：看到一个词，知道它在句子里是「什么身份」——这决定了它能放在哪里、要不要变形。"
+    },
+    {
+     "t": "key",
+     "title": "词性决定位置：名、动、形、副",
+     "what": [
+      "英语的每个词都有<b>词性</b>（身份）。最常用的四种：",
+      "<b>名词</b> n.：人、物、地方、概念 —— company, week, system",
+      "<b>动词</b> v.：动作或状态 —— hear, write, fix",
+      "<b>形容词</b> adj.：修饰<b>名词</b> —— new, right, small",
+      "<b>副词</b> adv.：修饰<b>动词</b>、形容词或整句 —— quickly, again, always"
+     ],
+     "why": [
+      "英语句子靠<b>位置</b>和<b>词形</b>表达关系：名词前面放形容词（a <u>new</u> system），动词后面放副词（fix it <u>quickly</u>）。",
+      "所以同一个意思常有几种词形：quick（形）/ quickly（副）/ quickness（名）。用错词性，句子就错。"
+     ],
+     "zh": [
+      "中文的词不变形：“快速的回答”“快速地回答”，只差一个“的/地”。英语要换成不同的词：<i>a <b>quick</b> answer</i> / <i>answer <b>quickly</b></i>。",
+      "中文“的”≈ 形容词，“地”≈ 副词 —— 这是判断时最好用的线索。"
+     ],
+     "ex": [
+      [
+       "Our company has a <u>new</u> system.",
+       "new 是形容词，修饰名词 system"
+      ],
+      [
+       "We can fix it <u>quickly</u>.",
+       "quickly 是副词，修饰动词 fix"
+      ],
+      [
+       "Each team will try it <u>again</u> next week.",
+       "again 是副词，修饰 try"
+      ],
+      [
+       "The <u>quick</u> answer was right, and she answered <u>quickly</u>.",
+       "同一句里 quick 和 quickly 各就各位"
+      ]
+     ],
+     "err": [
+      [
+       "She speaks very quick.",
+       "She speaks very quickly.",
+       "修饰动词 speaks 要用副词"
+      ],
+      [
+       "This is a usefully book.",
+       "This is a useful book.",
+       "修饰名词 book 要用形容词"
+      ],
+      [
+       "I very like it.",
+       "I like it very much.",
+       "very 不能直接修饰动词 like"
+      ]
+     ],
+     "sum": "形容词贴名词，副词贴动词；中文“的”→ 形容词，“地”→ 副词。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "She answered ___. (很快地)",
+       "o": [
+        "quick",
+        "quickly",
+        "quickness",
+        "quicker"
+       ],
+       "a": 1,
+       "e": "修饰动词 answered，用副词。"
+      },
+      {
+       "t": "c",
+       "q": "This is a ___ book. (有用的)",
+       "o": [
+        "use",
+        "useful",
+        "usefully",
+        "user"
+       ],
+       "a": 1,
+       "e": "修饰名词 book，用形容词。"
+      },
+      {
+       "t": "c",
+       "q": "Each team will try it again. 中 again 是？",
+       "o": [
+        "名词",
+        "动词",
+        "形容词",
+        "副词"
+       ],
+       "a": 3,
+       "e": "again 修饰动词 try。"
+      },
+      {
+       "t": "tr",
+       "zh": "我们可以很快修好它。",
+       "a": [
+        "We can fix it quickly.",
+        "We can quickly fix it."
+       ],
+       "e": "quickly 修饰 fix，放句末最自然。"
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "另外四种：代、介、连、冠",
+     "body": [
+      "<b>代词</b>：代替名词 —— I, you, it, each",
+      "<b>介词</b>：放在名词前表示关系 —— in, on, at, during",
+      "<b>连词</b>：连接词或句子 —— and, but, if",
+      "<b>冠词</b>：a / an / the（下一单元细讲）"
+     ],
+     "ex": [
+      [
+       "If you hear a problem, write it down.",
+       "if 连词；you、it 代词；a 冠词"
+      ]
+     ],
+     "tip": "中文常省略代词：“看到了，记下来。”英语要补出主语和宾语：<i>I saw <b>it</b>. Write <b>it</b> down.</i>",
+     "check": {
+      "t": "c",
+      "q": "If you hear a problem, write it down. 中 if 是？",
+      "o": [
+       "介词",
+       "连词",
+       "代词",
+       "冠词"
+      ],
+      "a": 1,
+      "e": "if（如果）连接两个句子，是连词。"
+     }
+    },
+    {
+     "t": "key",
+     "title": "看词尾猜词性",
+     "what": [
+      "很多词的结尾就是“身份证”：",
+      "名词：<b>-tion / -ment / -ness / -er / -ity</b> —— information, government, happiness, teacher, city",
+      "形容词：<b>-ful / -al / -ous / -ive / -able</b> —— useful, national, famous, active, comfortable",
+      "副词：<b>-ly</b> —— quickly, really, finally"
+     ],
+     "why": [
+      "英语大量词是“词根 + 后缀”拼出来的：后缀决定词性，词根决定意思。认识后缀，一个词根能带出一串词：act → active → actively → action。"
+     ],
+     "zh": [
+      "中文靠“性、度、化、地”等字有类似作用（积极<b>性</b>、速<b>度</b>），但远没有英语规律。"
+     ],
+     "ex": [
+      [
+       "This program is very <u>useful</u>.",
+       "useful：use + -ful → 形容词"
+      ],
+      [
+       "The <u>government</u> made a new <u>decision</u>.",
+       "-ment、-sion → 名词"
+      ],
+      [
+       "She <u>finally</u> found a <u>comfortable</u> chair.",
+       "-ly → 副词；-able → 形容词"
+      ]
+     ],
+     "err": [
+      [
+       "friendly 是副词",
+       "friendly 是形容词",
+       "-ly 的例外：friendly, lovely, lonely, likely 都是形容词"
+      ],
+      [
+       "He works hardly.",
+       "He works hard.",
+       "hard 本身就能作副词；hardly 是“几乎不”"
+      ]
+     ],
+     "sum": "-tion/-ment/-ness 名词，-ful/-al/-ous/-ive 形容词，-ly 多是副词（friendly 等例外）。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "government 是什么词性？",
+       "o": [
+        "名词",
+        "动词",
+        "形容词",
+        "副词"
+       ],
+       "a": 0,
+       "e": "-ment 结尾，名词。"
+      },
+      {
+       "t": "c",
+       "q": "famous 是什么词性？",
+       "o": [
+        "名词",
+        "动词",
+        "形容词",
+        "副词"
+       ],
+       "a": 2,
+       "e": "-ous 结尾，形容词。"
+      },
+      {
+       "t": "c",
+       "q": "哪个词不是副词？",
+       "o": [
+        "quickly",
+        "really",
+        "friendly",
+        "finally"
+       ],
+       "a": 2,
+       "e": "friendly 是形容词：a friendly person。"
+      },
+      {
+       "t": "f",
+       "q": "I have a lot of ___ to do today. (工作，名词)",
+       "a": [
+        "work"
+       ],
+       "e": "work 作“工作”讲是不可数名词，不加 s。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "company",
+     "hint": "com（共同）+ pany（面包）：一起吃面包的人 → 伙伴 → 公司"
+    },
+    {
+     "t": "word",
+     "w": "system",
+     "hint": "联想中文“系统”的读音 /ˈsɪstəm/"
+    },
+    {
+     "t": "word",
+     "w": "program",
+     "hint": "pro（向前）+ gram（写）：事先写好的东西 → 计划、节目、程序"
+    },
+    {
+     "t": "word",
+     "w": "week",
+     "hint": "和 weak（弱的）同音，靠拼写区分"
+    },
+    {
+     "t": "word",
+     "w": "each",
+     "hint": "each 后面接单数：each team, each person"
+    },
+    {
+     "t": "word",
+     "w": "hear",
+     "hint": "hear 是“听见”（结果），listen 是“听”（动作）：I listened but didn't hear anything."
+    },
+    {
+     "t": "word",
+     "w": "again",
+     "hint": "a + gain：再得到一次 → 再一次"
+    },
+    {
+     "t": "word",
+     "w": "right",
+     "hint": "right 有“正确的”和“右边的”两个意思"
+    },
+    {
+     "t": "word",
+     "w": "place",
+     "hint": "a place to live 住的地方"
+    },
+    {
+     "t": "word",
+     "w": "case",
+     "hint": "in this case 在这种情况下"
+    },
+    {
+     "t": "word",
+     "w": "work hard",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "努力工作/学习"
+      ]
+     ],
+     "x": [
+      "You need to work hard.",
+      "你需要努力。"
+     ],
+     "tt": "固定搭配",
+     "hint": "hard 在这里是副词，不要说 work hardly（hardly 是“几乎不”）"
+    },
+    {
+     "t": "word",
+     "w": "for example",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "例如"
+      ]
+     ],
+     "x": [
+      "Some words, for example \"run\", have many meanings.",
+      "有些词，比如 run，有很多意思。"
+     ],
+     "tt": "固定搭配"
+    },
+    {
+     "t": "speak",
+     "text": "Our company has a new system.",
+     "zh": "我们公司有了一套新系统。",
+     "focus": "company 和 system 的重音都在第一个音节"
+    },
+    {
+     "t": "dict",
+     "a": "We can fix it quickly."
+    },
+    {
+     "t": "c",
+     "q": "happiness 是什么词性？",
+     "o": [
+      "名词",
+      "动词",
+      "形容词",
+      "副词"
+     ],
+     "a": 0,
+     "e": "-ness 是名词后缀。"
+    },
+    {
+     "t": "c",
+     "q": "She speaks ___. (她说得很快)",
+     "o": [
+      "quick",
+      "quickly",
+      "quickness",
+      "quicker"
+     ],
+     "a": 1,
+     "e": "修饰动词 speaks，用副词 quickly。"
+    },
+    {
+     "t": "tr",
+     "zh": "这是一个很有用的系统。",
+     "a": [
+      "This is a very useful system.",
+      "It is a very useful system.",
+      "It's a very useful system."
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Each team will try the new system.",
+     "zh": "每个团队都要试用新系统。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "英语的词有身份（词性），身份决定它放在句子哪里、长什么样。",
+      "<b>重点</b>：形容词修饰名词，副词修饰动词；中文“的”→ 形容词，“地”→ 副词。",
+      "<b>重点</b>：看词尾猜词性 —— -tion/-ment/-ness 名词，-ful/-al/-ous 形容词，-ly 副词（friendly 例外）。",
+      "背新词时连词性一起记。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.3.2",
+   "title": "句子成分：主语、谓语、宾语",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "晚上的对话",
+     "lines": [
+      [
+       "A",
+       "What do you always do at night?",
+       "你晚上总是做什么？"
+      ],
+      [
+       "B",
+       "I run in the park.",
+       "我在公园跑步。"
+      ],
+      [
+       "A",
+       "Do you play games?",
+       "你玩游戏吗？"
+      ],
+      [
+       "B",
+       "Not during the week. I live a busy life!",
+       "工作日不玩。我生活很忙！"
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "title": "英语句子必须有谓语动词",
+     "what": [
+      "一个完整的英语句子至少要有两样东西：<b>主语</b>（谁）+ <b>谓语动词</b>（做什么 / 是什么）。",
+      "<i>I run.</i> 只有两个词，但已经是完整的句子。"
+     ],
+     "why": [
+      "英语的动词是句子的“发动机”：时态（现在 / 过去）、人称（I / she）都靠动词表达。没有动词，句子就没法表达时间和人称。"
+     ],
+     "zh": [
+      "中文可以没有动词：“我很忙”“他二十岁”“今天星期一”。英语必须补上动词，最常补的是 <b>be</b>（am / is / are）：",
+      "我很忙 → I <b>am</b> busy.　今天星期一 → Today <b>is</b> Monday.",
+      "他二十岁 → He <b>is</b> twenty (years old)."
+     ],
+     "ex": [
+      [
+       "Birds fly.",
+       "鸟会飞。（主 + 谓）"
+      ],
+      [
+       "I am busy.",
+       "我很忙。（中文没有动词，英语要补 am）"
+      ],
+      [
+       "My brother is twenty years old.",
+       "我弟弟二十岁。"
+      ],
+      [
+       "The meeting room is very small today.",
+       "会议室今天很小。"
+      ]
+     ],
+     "err": [
+      [
+       "I busy.",
+       "I am busy.",
+       "缺谓语动词"
+      ],
+      [
+       "He very tall.",
+       "He is very tall.",
+       "形容词前要有 be"
+      ],
+      [
+       "Today Monday.",
+       "Today is Monday.",
+       "名词前也要有 be"
+      ]
+     ],
+     "sum": "<b>没有动词，不成句子。</b>中文里“很忙、二十岁、星期一”前面，英语都要补 be。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "“我很累”正确的英语是？",
+       "o": [
+        "I tired.",
+        "I am tired.",
+        "I very tired.",
+        "Me tired."
+       ],
+       "a": 1,
+       "e": "必须有谓语动词，这里用 be 动词 am。"
+      },
+      {
+       "t": "c",
+       "q": "哪个句子缺谓语动词？",
+       "o": [
+        "She is happy.",
+        "He likes tea.",
+        "They at home.",
+        "We run."
+       ],
+       "a": 2,
+       "e": "They are at home."
+      },
+      {
+       "t": "tr",
+       "zh": "我妈妈很忙。",
+       "a": [
+        "My mother is busy.",
+        "My mother is very busy.",
+        "My mom is busy.",
+        "My mom is very busy."
+       ],
+       "e": "中文“很”不一定要翻成 very，但 is 一定要有。"
+      },
+      {
+       "t": "tr",
+       "zh": "今天星期五。",
+       "a": [
+        "Today is Friday.",
+        "It is Friday today.",
+        "It's Friday today.",
+        "It's Friday."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "宾语：动作的对象",
+     "body": [
+      "动词后面常跟一个名词，表示动作作用在谁 / 什么上，这就是<b>宾语</b>。",
+      "主语 + 谓语 + 宾语 = 谁 + 做 + 什么。"
+     ],
+     "ex": [
+      [
+       "She plays the piano.",
+       "她弹钢琴。（the piano 是宾语）"
+      ],
+      [
+       "We move the table.",
+       "我们搬桌子。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "The old man reads a newspaper. 的宾语是？",
+      "o": [
+       "The old man",
+       "reads",
+       "a newspaper",
+       "old"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "key",
+     "title": "先找主干，时间地点放句末",
+     "what": [
+      "长句子先把修饰的部分拿掉，找出「主语 + 谓语 + 宾语」这个主干。",
+      "时间（every night, yesterday）、地点（in the park）这类“状语”，英语一般放在<b>句子最后</b>，顺序通常是 <b>地点在前、时间在后</b>。"
+     ],
+     "why": [
+      "英语先把“谁做了什么”说完，再补充在哪里、什么时候。主干先出来，听的人马上抓住重点。"
+     ],
+     "zh": [
+      "中文习惯把时间、地点放在动词前：“我<b>每天晚上在公园</b>跑步”。英语正好反过来：I run <b>in the park every night</b>."
+     ],
+     "ex": [
+      [
+       "I run in the park.",
+       "我在公园跑步。"
+      ],
+      [
+       "I run in the park every night.",
+       "我每天晚上在公园跑步。"
+      ],
+      [
+       "My little brother plays games at home on Sundays.",
+       "我弟弟周日在家玩游戏。"
+      ],
+      [
+       "We met our new teacher at the station yesterday.",
+       "我们昨天在车站见到了新老师。"
+      ]
+     ],
+     "err": [
+      [
+       "I every night run in the park.",
+       "I run in the park every night.",
+       "时间别插在主语和动词中间"
+      ],
+      [
+       "I run every night in the park.",
+       "I run in the park every night.",
+       "一般地点在前、时间在后（这句不算大错，但不自然）"
+      ]
+     ],
+     "sum": "先说“谁 + 做 + 什么”，再说“在哪 + 什么时候”。",
+     "drill": [
+      {
+       "t": "o",
+       "a": "I run in the park every night.",
+       "zh": "我每天晚上在公园跑步。"
+      },
+      {
+       "t": "c",
+       "q": "正确的语序是？",
+       "o": [
+        "I at home every day study.",
+        "I study at home every day.",
+        "Every day I at home study."
+       ],
+       "a": 1,
+       "e": "英语的基本语序是 主语 + 动词 + 宾语 + 地点 + 时间：I study at home every day。地点和时间不能插在主语和动词之间。"
+      },
+      {
+       "t": "tr",
+       "zh": "我们周日在家玩游戏。",
+       "a": [
+        "We play games at home on Sundays.",
+        "On Sundays we play games at home.",
+        "We play games at home on Sunday."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "run",
+     "hint": "run 的过去式是 ran"
+    },
+    {
+     "t": "word",
+     "w": "play",
+     "hint": "play + 球类/游戏（play games）；play the + 乐器（play the piano）"
+    },
+    {
+     "t": "word",
+     "w": "live",
+     "hint": "作动词读 /lɪv/（居住）；作形容词读 /laɪv/（现场的）"
+    },
+    {
+     "t": "word",
+     "w": "move",
+     "hint": "move house 搬家；move 也可以表示“感动”"
+    },
+    {
+     "t": "word",
+     "w": "always",
+     "hint": "频率副词：always 总是 > usually > often > sometimes > never；放在实义动词前：I always run."
+    },
+    {
+     "t": "word",
+     "w": "night",
+     "hint": "at night 在晚上；tonight 今晚"
+    },
+    {
+     "t": "word",
+     "w": "question",
+     "hint": "ask a question 提问"
+    },
+    {
+     "t": "word",
+     "w": "during",
+     "hint": "during + 名词：during the week 在工作日期间"
+    },
+    {
+     "t": "word",
+     "w": "small",
+     "hint": "反义词 large / big"
+    },
+    {
+     "t": "word",
+     "w": "number",
+     "hint": "phone number 电话号码"
+    },
+    {
+     "t": "word",
+     "w": "every day",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "每天（两个词，作状语）"
+      ]
+     ],
+     "x": [
+      "I study English every day.",
+      "我每天学英语。"
+     ],
+     "tt": "固定搭配",
+     "hint": "合写 everyday 是形容词“日常的”：everyday life"
+    },
+    {
+     "t": "word",
+     "w": "get up",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "起床"
+      ]
+     ],
+     "x": [
+      "I get up at six.",
+      "我六点起床。"
+     ],
+     "tt": "短语动词"
+    },
+    {
+     "t": "speak",
+     "text": "I run in the park every night.",
+     "zh": "我每天晚上在公园跑步。",
+     "focus": "run 和 park 读重，in the 轻轻带过"
+    },
+    {
+     "t": "dict",
+     "a": "I run in the park every night."
+    },
+    {
+     "t": "c",
+     "q": "My sister ___ the piano.",
+     "o": [
+      "play",
+      "plays",
+      "playing",
+      "to play"
+     ],
+     "a": 1,
+     "e": "主语是第三人称单数，谓语加 -s。"
+    },
+    {
+     "t": "f",
+     "q": "I ___ up at seven every day. (起床)",
+     "a": [
+      "get"
+     ]
+    },
+    {
+     "t": "tr",
+     "zh": "我每天早上六点起床。",
+     "a": [
+      "I get up at six every morning.",
+      "I get up at six o'clock every morning.",
+      "Every morning I get up at six."
+     ]
+    },
+    {
+     "t": "o",
+     "a": "She lives in a small town.",
+     "zh": "她住在一个小镇上。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：英语句子 = 主语 + 谓语动词，缺一不可；“我很忙”要说 I am busy。",
+      "宾语跟在动词后，是动作的对象。",
+      "<b>重点</b>：先说“谁 + 做 + 什么”，再说“在哪 + 什么时候”。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.3.3",
+   "title": "五种基本句型",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "今天的消息",
+     "lines": [
+      [
+       "A",
+       "Today something good happened.",
+       "今天发生了一件好事。"
+      ],
+      [
+       "A",
+       "My boss gave me a bonus!",
+       "老板给了我奖金！"
+      ],
+      [
+       "B",
+       "That sounds great.",
+       "听起来太棒了。"
+      ],
+      [
+       "B",
+       "It makes me happy too.",
+       "我也替你高兴。"
+      ]
+     ],
+     "note": "这四句正好用到了五种句型里的四种。英语所有句子都是这五种骨架加上修饰。"
+    },
+    {
+     "t": "teach",
+     "title": "句型 ① 主 + 谓 和 ③ 主 + 谓 + 宾",
+     "body": [
+      "① 动词自己就能表达完整意思：<i>Something happened.</i>",
+      "③ 最常见：谁 + 做 + 什么：<i>I believe you.</i>"
+     ],
+     "ex": [
+      [
+       "The baby is sleeping.",
+       "宝宝在睡觉。（主谓）"
+      ],
+      [
+       "Please bring your book.",
+       "请带上你的书。（主谓宾）"
+      ]
+     ],
+     "tip": "happen、arrive、sleep 这类动词后面不能直接接宾语：<s>The accident happened me.</s> → <i>The accident happened <b>to</b> me.</i>",
+     "check": {
+      "t": "c",
+      "q": "Something good happened. 是哪种句型？",
+      "o": [
+       "主 + 谓",
+       "主 + 谓 + 宾",
+       "主 + 系 + 表"
+      ],
+      "a": 0,
+      "e": "happen 后面不接宾语。"
+     }
+    },
+    {
+     "t": "key",
+     "title": "系动词后面接形容词（主 + 系 + 表）",
+     "what": [
+      "<b>系动词</b>把主语和它的状态连起来，后面接<b>形容词</b>或名词（叫“表语”）。",
+      "最常见的系动词：<b>be</b>；感官类 <b>look, sound, feel, taste, smell</b>；变化类 <b>become, get, turn</b>。"
+     ],
+     "why": [
+      "系动词说的不是“动作”，而是主语“是什么样”。所以后面要的是描述主语的形容词，而不是描述动作的副词。",
+      "比较：<i>She looks <b>happy</b>.</i>（她看起来很开心——描述她）/ <i>She looks <b>carefully</b> at the map.</i>（她仔细地看地图——这里 look 是“看”这个动作）"
+     ],
+     "zh": [
+      "中文“听起来不错”“看起来很累”，“不错”“累”在中文里不用分词性；英语要选形容词：sounds <b>good</b>、looks <b>tired</b>，不能用副词 well / tiredly。"
+     ],
+     "ex": [
+      [
+       "That sounds great.",
+       "听起来太棒了。"
+      ],
+      [
+       "You look tired.",
+       "你看起来很累。"
+      ],
+      [
+       "The soup tastes good.",
+       "汤很好喝。"
+      ],
+      [
+       "The weather got cold last night.",
+       "昨晚天气变冷了。"
+      ]
+     ],
+     "err": [
+      [
+       "That sounds well.",
+       "That sounds good.",
+       "sound 是系动词，接形容词"
+      ],
+      [
+       "The cake smells nicely.",
+       "The cake smells nice.",
+       "smell 是系动词"
+      ],
+      [
+       "I feel very badly.",
+       "I feel very bad.",
+       "feel 是系动词"
+      ]
+     ],
+     "sum": "look / sound / feel / taste / smell / become / get + <b>形容词</b>，不接 -ly。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "The soup tastes ___.",
+       "o": [
+        "greatly",
+        "great",
+        "to great",
+        "greatness"
+       ],
+       "a": 1,
+       "e": "taste 是系动词，后接形容词。"
+      },
+      {
+       "t": "c",
+       "q": "You look ___. Is everything OK?",
+       "o": [
+        "worriedly",
+        "worried",
+        "worry",
+        "to worry"
+       ],
+       "a": 1,
+       "e": "look 是系动词，后接形容词。"
+      },
+      {
+       "t": "c",
+       "q": "哪一句是正确的？",
+       "o": [
+        "Your idea sounds well.",
+        "Your idea sounds good.",
+        "Your idea sounds goodly."
+       ],
+       "a": 1,
+       "e": "sound（听起来）是系动词，后面接形容词 good，不接副词 well。goodly 不是这个意思。"
+      },
+      {
+       "t": "tr",
+       "zh": "你看起来很累。",
+       "a": [
+        "You look tired.",
+        "You look very tired.",
+        "You look so tired."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "key",
+     "title": "给某人某物：主 + 谓 + 人 + 物",
+     "what": [
+      "<b>give, send, show, tell, bring, buy, make</b> 这类动词可以带两个宾语：先<b>人</b>后<b>物</b>。",
+      "也可以把“物”放前面，再用介词引出“人”：",
+      "<b>to</b>：give, send, show, tell, bring, lend —— 东西“到”对方手里",
+      "<b>for</b>：buy, make, cook, get —— “为”对方做"
+     ],
+     "why": [
+      "to 表示方向（东西从我这儿到你那儿），for 表示受益（我为你做了一件事）。想想动作有没有“递过去”的方向，就知道用哪个。"
+     ],
+     "zh": [
+      "中文“给”一个字包打天下：“给他发邮件”“给他买礼物”。英语要分：<i>send an email <b>to</b> him</i> / <i>buy a gift <b>for</b> him</i>。"
+     ],
+     "ex": [
+      [
+       "My boss gave me a bonus.",
+       "老板给了我奖金。（人在前）"
+      ],
+      [
+       "My boss gave a bonus to me.",
+       "（同义：物在前，用 to）"
+      ],
+      [
+       "She bought her mother a gift.",
+       "她给妈妈买了礼物。"
+      ],
+      [
+       "She bought a gift for her mother.",
+       "（同义：buy 用 for）"
+      ]
+     ],
+     "err": [
+      [
+       "He gave a book me.",
+       "He gave me a book. / He gave a book to me.",
+       "物在前时，人前面要加 to"
+      ],
+      [
+       "I bought a gift to her.",
+       "I bought a gift for her.",
+       "buy 用 for"
+      ],
+      [
+       "Please send to me the file.",
+       "Please send me the file.",
+       "人在前时不加 to"
+      ]
+     ],
+     "sum": "人在前直接放；物在前，give/send 类加 to，buy/make 类加 for。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "He gave ___ a book.",
+       "o": [
+        "I",
+        "me",
+        "my",
+        "mine"
+       ],
+       "a": 1,
+       "e": "动词后的“人”用宾格 me。"
+      },
+      {
+       "t": "f",
+       "q": "She bought a gift ___ her mother.",
+       "a": [
+        "for"
+       ],
+       "e": "buy sth for sb。"
+      },
+      {
+       "t": "f",
+       "q": "Please send the report ___ Tom.",
+       "a": [
+        "to"
+       ],
+       "e": "send sth to sb。"
+      },
+      {
+       "t": "tr",
+       "zh": "我妈妈给我买了一个新包。",
+       "a": [
+        "My mother bought me a new bag.",
+        "My mother bought a new bag for me.",
+        "My mom bought me a new bag.",
+        "My mom bought a new bag for me."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "句型 ⑤ 主 + 谓 + 宾 + 补",
+     "body": [
+      "宾语后面再补一个词，说明宾语“变成什么样 / 叫什么”。"
+     ],
+     "ex": [
+      [
+       "It makes me happy.",
+       "它让我开心。（happy 补充说明 me）"
+      ],
+      [
+       "We call him Max.",
+       "我们叫他 Max。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "Music makes me ___.",
+      "o": [
+       "happily",
+       "happy",
+       "happiness",
+       "to happy"
+      ],
+      "a": 1,
+      "e": "补语说明 me 的状态，用形容词。"
+     }
+    },
+    {
+     "t": "word",
+     "w": "happen",
+     "hint": "happen 是不及物动词：没有被动，不说 was happened"
+    },
+    {
+     "t": "word",
+     "w": "believe",
+     "hint": "believe sb 相信某人说的话；believe in 信任、信仰"
+    },
+    {
+     "t": "word",
+     "w": "bring",
+     "hint": "bring 拿来（朝说话人）；take 拿走（离开说话人）"
+    },
+    {
+     "t": "word",
+     "w": "hold",
+     "hint": "hold a meeting 开会"
+    },
+    {
+     "t": "word",
+     "w": "today",
+     "hint": "today 前面不加介词：I'm busy today."
+    },
+    {
+     "t": "word",
+     "w": "next",
+     "hint": "next week 下周（前面不加 in）"
+    },
+    {
+     "t": "word",
+     "w": "before",
+     "hint": "before + 时间/动作：before dinner, before you go"
+    },
+    {
+     "t": "word",
+     "w": "without",
+     "hint": "without + 名词/doing：without saying a word"
+    },
+    {
+     "t": "word",
+     "w": "large",
+     "hint": "large 多指尺寸、数量大：a large company"
+    },
+    {
+     "t": "word",
+     "w": "home",
+     "hint": "go home 不加 to；at home 在家"
+    },
+    {
+     "t": "word",
+     "w": "look like",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "看起来像"
+      ]
+     ],
+     "x": [
+      "You look like your father.",
+      "你长得像你爸爸。"
+     ],
+     "tt": "短语动词",
+     "hint": "look + 形容词（看起来……）；look like + 名词（看起来像……）"
+    },
+    {
+     "t": "word",
+     "w": "make sb happy",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "让某人开心"
+      ]
+     ],
+     "x": [
+      "Music makes me happy.",
+      "音乐让我开心。"
+     ],
+     "tt": "句型"
+    },
+    {
+     "t": "speak",
+     "text": "That sounds great!",
+     "zh": "听起来太棒了！",
+     "focus": "sounds 和 great 重读，语调下降"
+    },
+    {
+     "t": "dict",
+     "a": "My boss gave me a bonus."
+    },
+    {
+     "t": "c",
+     "q": "“我们叫他 Max”属于哪种句型？",
+     "o": [
+      "主 + 谓 + 宾",
+      "主 + 谓 + 人 + 物",
+      "主 + 谓 + 宾 + 补"
+     ],
+     "a": 2,
+     "e": "call him Max：him 是宾语，Max 补充说明 him 是什么，所以是 主 + 谓 + 宾 + 补。"
+    },
+    {
+     "t": "f",
+     "q": "Please bring your book ___ class. (带到课上)",
+     "a": [
+      "to"
+     ]
+    },
+    {
+     "t": "tr",
+     "zh": "这首歌让我很开心。",
+     "a": [
+      "This song makes me happy.",
+      "This song makes me very happy.",
+      "The song makes me happy.",
+      "The song makes me very happy."
+     ]
+    },
+    {
+     "t": "o",
+     "a": "My boss gave me a bonus.",
+     "zh": "老板给了我奖金。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "① 主谓：Something happened.　③ 主谓宾：I believe you.",
+      "<b>重点</b> ② 主系表：That sounds great. —— 系动词后接<b>形容词</b>。",
+      "<b>重点</b> ④ 主谓人物：He gave me a book. = He gave a book <b>to</b> me；buy / make 用 <b>for</b>。",
+      "⑤ 主谓宾补：It makes me happy."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.3.4",
+   "title": "be 动词",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "在妈妈的房间里",
+     "lines": [
+      [
+       "A",
+       "Where is your mother?",
+       "你妈妈在哪儿？"
+      ],
+      [
+       "B",
+       "She is in her room. She is busy.",
+       "她在房间里。她很忙。"
+      ],
+      [
+       "A",
+       "Are you busy too?",
+       "你也忙吗？"
+      ],
+      [
+       "B",
+       "No, I'm not. I'm free this month.",
+       "不，我不忙。我这个月有空。"
+      ]
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "am / is / are 怎么选",
+     "body": [
+      "I → <b>am</b>；he / she / it / 单数名词 → <b>is</b>；you / we / they / 复数名词 → <b>are</b>。",
+      "口语里常缩写：I'm, she's, it's, you're, they're。"
+     ],
+     "ex": [
+      [
+       "She is in her room.",
+       "她在房间里。"
+      ],
+      [
+       "We are free.",
+       "我们有空。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "My parents ___ teachers.",
+      "o": [
+       "am",
+       "is",
+       "are",
+       "be"
+      ],
+      "a": 2,
+      "e": "parents 是复数。"
+     }
+    },
+    {
+     "t": "teach",
+     "title": "be 后面接什么",
+     "body": [
+      "be 后面可以接三类：",
+      "名词（身份）：<i>She is a nurse.</i>",
+      "形容词（状态）：<i>She is busy.</i>",
+      "地点：<i>She is in her room.</i>"
+     ],
+     "ex": [
+      [
+       "The water is cold.",
+       "水很凉。"
+      ],
+      [
+       "My mother is a doctor.",
+       "我妈妈是医生。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "The keys ___ on the table.",
+      "o": [
+       "am",
+       "is",
+       "are",
+       "be"
+      ],
+      "a": 2,
+      "e": "keys 复数。"
+     }
+    },
+    {
+     "t": "key",
+     "title": "有了实义动词，就不要再加 be",
+     "what": [
+      "一个简单句通常只有<b>一个</b>谓语：要么是 be（am / is / are），要么是实义动词（like, agree, work…），不能两个一起用。",
+      "<i>I agree.</i> ✓　<i>I am agree.</i> ✗",
+      "<i>She likes coffee.</i> ✓　<i>She is like coffee.</i> ✗"
+     ],
+     "why": [
+      "be 本身就是谓语动词，意思是“是 / 在 / 处于某种状态”。agree、like 已经是谓语了，再加 be 就等于一句话里有两个谓语。",
+      "be 只在两种情况下和其他动词连用：进行时 <i>I am working</i>（be + -ing）和被动语态 <i>It is made in China</i>（be + 过去分词），这两种后面会学。"
+     ],
+     "zh": [
+      "中文“我是同意的”“她是喜欢咖啡的”可以加“是”来强调，于是很多人写出 I am agree。英语没有这种“是……的”结构。"
+     ],
+     "ex": [
+      [
+       "I agree with you.",
+       "我同意你的看法。"
+      ],
+      [
+       "She likes coffee.",
+       "她喜欢咖啡。"
+      ],
+      [
+       "He works in a bank.",
+       "他在银行工作。"
+      ],
+      [
+       "We live near the station.",
+       "我们住在车站附近。"
+      ]
+     ],
+     "err": [
+      [
+       "I am agree with you.",
+       "I agree with you.",
+       "agree 已是谓语"
+      ],
+      [
+       "She is like coffee.",
+       "She likes coffee.",
+       "like 是谓语，三单加 -s"
+      ],
+      [
+       "We are live in Beijing.",
+       "We live in Beijing.",
+       "live 是谓语"
+      ]
+     ],
+     "sum": "be 和实义动词二选一（进行时、被动除外）。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "哪个句子是正确的？",
+       "o": [
+        "I am agree.",
+        "I agree.",
+        "I am agree with you.",
+        "I agreeing."
+       ],
+       "a": 1,
+       "e": "agree 本身就是动词，不能再加 am：I agree（with you）。中文“我是同意的”最容易带出这个错。"
+      },
+      {
+       "t": "c",
+       "q": "He ___ in a bank.",
+       "o": [
+        "is work",
+        "works",
+        "is works",
+        "working"
+       ],
+       "a": 1,
+       "e": "work 是谓语，三单加 -s，不加 be。"
+      },
+      {
+       "t": "tr",
+       "zh": "我们住在车站附近。",
+       "a": [
+        "We live near the station.",
+        "We live close to the station."
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "她喜欢咖啡。",
+       "a": [
+        "She likes coffee."
+       ],
+       "e": "不能说 She is like coffee（那是“她像咖啡”）。"
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "否定和疑问",
+     "body": [
+      "否定：be 后面加 not —— <i>I'm not busy. She isn't here.</i>",
+      "疑问：把 be 提到主语前 —— <i>Are you busy? Is she here?</i>",
+      "简短回答：<i>Yes, I am. / No, I'm not.</i>（肯定的简短回答不缩写：不说 Yes, I'm.）"
+     ],
+     "ex": [
+      [
+       "Are you busy too? — No, I'm not.",
+       "你也忙吗？——不忙。"
+      ]
+     ],
+     "check": {
+      "t": "f",
+      "q": "She ___ (not be) at home now.",
+      "a": [
+       "isn't",
+       "is not"
+      ]
+     }
+    },
+    {
+     "t": "word",
+     "w": "mother",
+     "hint": "mother 中的 th 读 /ð/，舌尖放在齿间"
+    },
+    {
+     "t": "word",
+     "w": "room",
+     "hint": "living room 客厅；meeting room 会议室"
+    },
+    {
+     "t": "word",
+     "w": "water",
+     "hint": "美式 water 中间的 t 读得像轻快的 d：/ˈwɔːdər/"
+    },
+    {
+     "t": "word",
+     "w": "money",
+     "hint": "money 不可数：much money，不说 moneys"
+    },
+    {
+     "t": "word",
+     "w": "month",
+     "hint": "this month 这个月；th 结尾"
+    },
+    {
+     "t": "word",
+     "w": "young",
+     "hint": "young 年轻的，反义词 old"
+    },
+    {
+     "t": "word",
+     "w": "story",
+     "hint": "a true story 真实的故事"
+    },
+    {
+     "t": "word",
+     "w": "under",
+     "hint": "under the table 在桌子下面"
+    },
+    {
+     "t": "word",
+     "w": "fact",
+     "hint": "in fact 事实上"
+    },
+    {
+     "t": "word",
+     "w": "area",
+     "hint": "a quiet area 安静的地区"
+    },
+    {
+     "t": "word",
+     "w": "be from",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "来自"
+      ]
+     ],
+     "x": [
+      "I'm from China.",
+      "我来自中国。"
+     ],
+     "tt": "固定搭配"
+    },
+    {
+     "t": "word",
+     "w": "be late for",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "……迟到"
+      ]
+     ],
+     "x": [
+      "Don't be late for work.",
+      "上班别迟到。"
+     ],
+     "tt": "固定搭配"
+    },
+    {
+     "t": "speak",
+     "text": "Are you busy? No, I'm not.",
+     "zh": "你忙吗？不忙。",
+     "focus": "问句句末上扬，回答句末下降"
+    },
+    {
+     "t": "dict",
+     "a": "My mother is in her room."
+    },
+    {
+     "t": "c",
+     "q": "___ he your brother?",
+     "o": [
+      "Am",
+      "Is",
+      "Are",
+      "Do"
+     ],
+     "a": 1,
+     "e": "he 是第三人称单数，be 动词用 is：Is he your brother?"
+    },
+    {
+     "t": "c",
+     "q": "They ___ from Korea.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "a": 1,
+     "e": "they 是复数，用 are：They are from Korea."
+    },
+    {
+     "t": "f",
+     "q": "___ you late for work? (是否)",
+     "a": [
+      "Are"
+     ]
+    },
+    {
+     "t": "tr",
+     "zh": "你这个月忙吗？",
+     "a": [
+      "Are you busy this month?"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "My mother is in her room.",
+     "zh": "我妈妈在她房间里。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "I am / he·she·it is / you·we·they are；be 后接名词、形容词或地点。",
+      "<b>重点</b>：be 和实义动词二选一 —— I agree，不说 I am agree。",
+      "否定：be + not；疑问：be 提前；Yes, I am（不缩写）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.3.5",
+   "title": "写对一个句子",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "一封简短的邮件",
+     "lines": [
+      [
+       "",
+       "Dear Tom,",
+       "汤姆："
+      ],
+      [
+       "",
+       "I study English every day.",
+       "我每天学英语。"
+      ],
+      [
+       "",
+       "My job is different now.",
+       "我现在的工作不一样了。"
+      ],
+      [
+       "",
+       "I met my teacher at the office yesterday.",
+       "我昨天在办公室见了我的老师。"
+      ]
+     ],
+     "note": "这一课把前面学的串起来：写出一个“挑不出错”的句子。最后你要自己写一小段。"
+    },
+    {
+     "t": "teach",
+     "title": "开头大写，结尾标点",
+     "body": [
+      "句首字母大写；句末用句号、问号或感叹号。",
+      "专有名词（人名、地名、星期、月份、语言）和代词 I 永远大写。"
+     ],
+     "ex": [
+      [
+       "I study English on Monday.",
+       "我周一学英语。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "哪个句子的大写是正确的？",
+      "o": [
+       "i like english.",
+       "I like English.",
+       "I Like english.",
+       "i like English."
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "key",
+     "title": "动词连着用：want to do / enjoy doing",
+     "what": [
+      "一个简单句只有一个谓语动词。第二个动词不能直接跟在后面，要变成 <b>to do</b> 或 <b>doing</b>：",
+      "<b>to do</b>：want, need, plan, hope, decide, would like —— <i>I want <b>to</b> study.</i>",
+      "<b>doing</b>：enjoy, finish, mind, keep, practice —— <i>I enjoy <b>reading</b>.</i>",
+      "<b>两种都行</b>：like, love, start, begin —— <i>I like to swim / swimming.</i>"
+     ],
+     "why": [
+      "to do 带着“将要去做”的意思，所以想要、计划、希望这类“还没做”的动词后面用 to；doing 像一个名词（“读书这件事”），所以喜欢、完成、坚持这类针对“事情本身”的动词后面用 doing。"
+     ],
+     "zh": [
+      "中文动词可以直接连：“我想去”“我喜欢看书”“他开始学”。英语不行：<s>I want go.</s> <s>I enjoy read.</s>"
+     ],
+     "ex": [
+      [
+       "I want to go home.",
+       "我想回家。"
+      ],
+      [
+       "I enjoy reading in the evening.",
+       "我喜欢晚上看书。"
+      ],
+      [
+       "She decided to change her job.",
+       "她决定换工作。"
+      ],
+      [
+       "He finished writing the report before lunch.",
+       "他午饭前写完了报告。"
+      ]
+     ],
+     "err": [
+      [
+       "I want go home.",
+       "I want to go home.",
+       "want 后接 to do"
+      ],
+      [
+       "I enjoy to read.",
+       "I enjoy reading.",
+       "enjoy 后接 doing"
+      ],
+      [
+       "She finished to write it.",
+       "She finished writing it.",
+       "finish 后接 doing"
+      ]
+     ],
+     "sum": "想要、计划、希望 + <b>to do</b>；喜欢、完成、坚持 + <b>doing</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "哪个句子是正确的？",
+       "o": [
+        "I want go home.",
+        "I want to go home.",
+        "I want going home.",
+        "I wanting go home."
+       ],
+       "a": 1,
+       "e": "want 后面接 to + 动词原形：I want to go home。"
+      },
+      {
+       "t": "c",
+       "q": "I enjoy ___ English songs.",
+       "o": [
+        "sing",
+        "to sing",
+        "singing",
+        "sings"
+       ],
+       "a": 2,
+       "e": "enjoy + doing。"
+      },
+      {
+       "t": "f",
+       "q": "We plan ___ visit London next year.",
+       "a": [
+        "to"
+       ],
+       "e": "plan + to do。"
+      },
+      {
+       "t": "tr",
+       "zh": "我决定每天学英语。",
+       "a": [
+        "I decided to study English every day.",
+        "I've decided to study English every day.",
+        "I decided to learn English every day."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "key",
+     "title": "三单：主语是他/她/它，动词加 -s",
+     "what": [
+      "一般现在时（经常、习惯、事实），主语是<b>第三人称单数</b>（he, she, it, Tom, my friend, the company）时，动词要加 <b>-s / -es</b>：",
+      "work → works；go → goes；watch → watches；study → studies（辅音 + y 变 ies）；have → <b>has</b>",
+      "主语是 I / you / we / they 或复数名词，动词用原形。"
+     ],
+     "why": [
+      "这是英语古老变位系统留下的“尾巴”：现在只剩第三人称单数还要变。规则简单，但最容易忘，因为说话时注意力都在意思上。"
+     ],
+     "zh": [
+      "中文动词永远不变：“我工作 / 他工作”。英语 I work / he <b>works</b>。考试和写作里，这是中国学生被扣分最多的错误之一。"
+     ],
+     "ex": [
+      [
+       "She works in an office.",
+       "她在办公室工作。"
+      ],
+      [
+       "My friend studies business.",
+       "我朋友学商科。"
+      ],
+      [
+       "The shop opens at nine.",
+       "那家店九点开门。"
+      ],
+      [
+       "He has two children.",
+       "他有两个孩子。"
+      ]
+     ],
+     "err": [
+      [
+       "He work every day.",
+       "He works every day.",
+       "三单加 -s"
+      ],
+      [
+       "She haves a car.",
+       "She has a car.",
+       "have 的三单是 has"
+      ],
+      [
+       "My parents works here.",
+       "My parents work here.",
+       "复数主语不加 -s"
+      ]
+     ],
+     "sum": "他 / 她 / 它 / 一个人或物 + 动词 <b>-s</b>（have → has）。",
+     "drill": [
+      {
+       "t": "f",
+       "q": "He ___ (study) every day.",
+       "a": [
+        "studies"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "She ___ coffee every morning.",
+       "o": [
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+       ],
+       "a": 1,
+       "e": "主语 she 是第三人称单数，一般现在时动词加 s：drinks。"
+      },
+      {
+       "t": "c",
+       "q": "My parents ___ in Shanghai.",
+       "o": [
+        "lives",
+        "live",
+        "living",
+        "is live"
+       ],
+       "a": 1,
+       "e": "parents 复数，用原形。"
+      },
+      {
+       "t": "tr",
+       "zh": "这家公司有很多员工。",
+       "a": [
+        "This company has a lot of staff.",
+        "This company has many employees.",
+        "The company has a lot of employees.",
+        "The company has many employees.",
+        "This company has a lot of employees."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "key",
+     "title": "两个句子不能只用逗号连",
+     "what": [
+      "两个完整的句子（各有主语和谓语）之间，不能只用逗号，要用：",
+      "句号：<i>It's late. I'm tired.</i>",
+      "连词 <b>and / but / so</b>：<i>It's late, <b>and</b> I'm tired.</i>",
+      "或者让其中一句变成从句：<i><b>Because</b> it's late, I'm tired.</i>"
+     ],
+     "why": [
+      "英语里逗号只能分隔句子内部的成分，不能“粘”两个独立句子。这种错误在英语里有专门的名字叫 comma splice（逗号粘连），老师和考官一眼就能看出来。"
+     ],
+     "zh": [
+      "中文一逗到底很正常：“天晚了，我很累，想回家。”直译成英语就全是逗号粘连。"
+     ],
+     "ex": [
+      [
+       "It's late. I'm tired.",
+       "天晚了。我很累。"
+      ],
+      [
+       "It's late, and I'm tired.",
+       "天晚了，我也累了。"
+      ],
+      [
+       "I like my job, but it's far from home.",
+       "我喜欢我的工作，但离家很远。"
+      ],
+      [
+       "It was raining, so we stayed at home.",
+       "下雨了，所以我们待在家里。"
+      ]
+     ],
+     "err": [
+      [
+       "It's late, I'm tired.",
+       "It's late, and I'm tired.",
+       "两个句子之间要连词或句号"
+      ],
+      [
+       "I like tea, she likes coffee.",
+       "I like tea, but she likes coffee.",
+       "用 but 表转折"
+      ]
+     ],
+     "sum": "两个完整句子：句号，或者 逗号 + and / but / so。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "哪个句子标点正确？",
+       "o": [
+        "It's late, I'm tired.",
+        "It's late. I'm tired.",
+        "it's late. I'm tired",
+        "It's late I'm tired."
+       ],
+       "a": 1,
+       "e": "两个完整的句子要用句号隔开（或用 and 连接），只用逗号是英语里常见的错误。句首要大写，句末要有标点。"
+      },
+      {
+       "t": "c",
+       "q": "I like my job, ___ it's far from home.",
+       "o": [
+        "and",
+        "but",
+        "so",
+        "because"
+       ],
+       "a": 1,
+       "e": "前后意思相反，用 but。"
+      },
+      {
+       "t": "tr",
+       "zh": "下雨了，所以我们待在家里。",
+       "a": [
+        "It was raining, so we stayed at home.",
+        "It rained, so we stayed at home.",
+        "It was raining, so we stayed home.",
+        "It rained, so we stayed home."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "study",
+     "hint": "study 的三单：studies（辅音 + y 变 ies）"
+    },
+    {
+     "t": "word",
+     "w": "different",
+     "hint": "be different from 和……不同"
+    },
+    {
+     "t": "word",
+     "w": "job",
+     "hint": "job 可数：a good job；work 不可数"
+    },
+    {
+     "t": "word",
+     "w": "word",
+     "hint": "in other words 换句话说"
+    },
+    {
+     "t": "word",
+     "w": "book",
+     "hint": "作动词是“预订”：book a table"
+    },
+    {
+     "t": "word",
+     "w": "business",
+     "hint": "business 中间的 i 不发音：/ˈbɪznəs/"
+    },
+    {
+     "t": "word",
+     "w": "kind",
+     "hint": "kind 种类（a kind of）；也是形容词“和善的”"
+    },
+    {
+     "t": "word",
+     "w": "eye",
+     "hint": "eye 和字母 I 同音"
+    },
+    {
+     "t": "word",
+     "w": "head",
+     "hint": "head 头；作动词“前往”：head home"
+    },
+    {
+     "t": "word",
+     "w": "side",
+     "hint": "on the left side 在左边"
+    },
+    {
+     "t": "word",
+     "w": "last week",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "上周（前面不加 in）"
+      ]
+     ],
+     "x": [
+      "I saw him last week.",
+      "我上周见到他了。"
+     ],
+     "tt": "固定搭配"
+    },
+    {
+     "t": "word",
+     "w": "want to do",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "想做某事"
+      ]
+     ],
+     "x": [
+      "I want to learn more.",
+      "我想学更多。"
+     ],
+     "tt": "句型"
+    },
+    {
+     "t": "speak",
+     "text": "I study English every day.",
+     "zh": "我每天学英语。",
+     "focus": "study 和 English、every day 的节奏"
+    },
+    {
+     "t": "dict",
+     "a": "My friend studies business in London."
+    },
+    {
+     "t": "c",
+     "q": "正确的语序是？",
+     "o": [
+      "I yesterday at the station met him.",
+      "I met him at the station yesterday.",
+      "Yesterday at the station him I met."
+     ],
+     "a": 1,
+     "e": "英语语序：主语 + 动词 + 宾语 + 地点 + 时间：I met him at the station yesterday。"
+    },
+    {
+     "t": "f",
+     "q": "I saw her ___ week.",
+     "a": [
+      "last"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "My friend studies business in London.",
+     "zh": "我朋友在伦敦学商科。"
+    },
+    {
+     "t": "write",
+     "prompt": "给朋友写一封 4–5 句的简短邮件，介绍你现在的生活：每天做什么、喜欢什么、最近想做什么。",
+     "hint": "检查清单：每句都有谓语动词吗？三单加 -s 了吗？want 后面有 to 吗？两个句子之间有没有只用逗号？",
+     "focus": "be 动词与实义动词、三单 -s、want to do / enjoy doing、逗号粘连、时间地点放句末",
+     "model": "Dear Anna,\nI work in an office in Shanghai now. I get up at seven every day and take the bus to work. My job is busy, but I like it. I enjoy reading in the evening. I want to learn English this year, so I study for an hour every day.\nBest,\nLi Ming"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "句首大写，句末加标点；I、人名地名、星期、语言大写。",
+      "<b>重点</b>：want / plan / decide + to do；enjoy / finish + doing。",
+      "<b>重点</b>：三单主语，动词加 -s（have → has）。",
+      "<b>重点</b>：两个完整句子不能只用逗号连 —— 用句号或 and / but / so。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.3.6",
+   "title": "单元阅读：Mr. Chen's Day",
+   "story": true,
+   "steps": [
+    {
+     "t": "read",
+     "title": "Mr. Chen's Day",
+     "note": "先关掉译文读一遍，只用学过的词和本单元的重点。读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "lines": [
+      [
+       "Mr. Chen works for a small company in the city.",
+       "陈先生在城里一家小公司工作。"
+      ],
+      [
+       "He gets up at six every day.",
+       "他每天六点起床。"
+      ],
+      [
+       "He reads the news and drinks a cup of coffee.",
+       "他看新闻，喝一杯咖啡。"
+      ],
+      [
+       "The coffee is hot, but the news is not always good.",
+       "咖啡很热，新闻却不总是好消息。"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "At the office, he works hard.",
+       "在办公室，他工作很努力。"
+      ],
+      [
+       "His boss gives him a lot of work, and he never says no.",
+       "老板给他很多工作，他从不说不。"
+      ],
+      [
+       "His job is not easy, but he likes it.",
+       "他的工作不轻松，但他喜欢。"
+      ],
+      [
+       "At lunch, he sends his wife a message: \"See you tonight!\"",
+       "午饭时，他给妻子发了条消息：“晚上见！”"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "In the evening, Mr. Chen goes home by bus.",
+       "晚上，陈先生坐公交车回家。"
+      ],
+      [
+       "His daughter shows him her new book.",
+       "女儿给他看她的新书。"
+      ],
+      [
+       "It is a story about a cat in a big city.",
+       "那是一个关于大城市里一只猫的故事。"
+      ],
+      [
+       "He reads it to her before bed. She looks very happy.",
+       "睡前他读给她听。她看起来很开心。"
+      ]
+     ]
+    },
+    {
+     "t": "c",
+     "q": "What does Mr. Chen do every morning?",
+     "o": [
+      "He reads the news and drinks coffee.",
+      "He goes to the gym.",
+      "He reads a story to his daughter."
+     ],
+     "a": 0,
+     "e": "He reads the news and drinks a cup of coffee：看新闻、喝咖啡。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "What is true about his job?",
+     "o": [
+      "It is easy and boring.",
+      "He wants a new job.",
+      "It is not easy, but he likes it."
+     ],
+     "a": 2,
+     "e": "His job is not easy, but he likes it：工作不轻松，但他喜欢。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "In \"His boss gives him a lot of work\", which word is the verb?",
+     "o": [
+      "gives",
+      "boss",
+      "work"
+     ],
+     "a": 0,
+     "e": "谓语动词是 gives —— 主 + 谓 + 人 + 物。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "How does his daughter feel at the end?",
+     "o": [
+      "happy",
+      "tired",
+      "angry"
+     ],
+     "a": 0,
+     "e": "She looks very happy. —— 系动词 look + 形容词。",
+     "rdq": true
+    },
+    {
+     "t": "tr",
+     "zh": "他的老板给他很多工作。",
+     "a": [
+      "His boss gives him a lot of work.",
+      "His boss gives him lots of work.",
+      "His boss gives a lot of work to him."
+     ],
+     "rdq": true
+    },
+    {
+     "t": "sum",
+     "points": [
+      "主谓宾：He reads the news. / 主系表：The coffee is hot. She looks very happy.",
+      "<b>重点</b>：主谓人物 —— His boss gives him a lot of work. / His daughter shows him her new book.",
+      "三单：works、gets、reads、goes —— 主语是 he / she，动词加 -s。"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": {
+  "n": 20,
+  "extra": [
+   {
+    "t": "c",
+    "q": "famous 是什么词性？",
+    "o": [
+     "名词",
+     "动词",
+     "形容词",
+     "副词"
+    ],
+    "a": 2,
+    "e": "famous（有名的）是形容词，常见的形容词词尾有 -ous、-ful、-able。"
+   },
+   {
+    "t": "c",
+    "q": "“他很忙”的正确英语是？",
+    "o": [
+     "He busy.",
+     "He is busy.",
+     "He very busy.",
+     "He busys."
+    ],
+    "a": 1,
+    "e": "形容词不能直接当谓语，前面要有 be 动词：He is busy。中文“他很忙”没有“是”，最容易漏掉 is。"
+   },
+   {
+    "t": "c",
+    "q": "The cake smells ___.",
+    "o": [
+     "nicely",
+     "nice",
+     "nicer than",
+     "to nice"
+    ],
+    "a": 1,
+    "e": "smell（闻起来）是系动词，后面接形容词 nice，不接副词 nicely。"
+   },
+   {
+    "t": "c",
+    "q": "They ___ in the office now.",
+    "o": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "a": 1,
+    "e": "they 是复数，用 are。"
+   },
+   {
+    "t": "c",
+    "q": "Tom ___ to work by bus.",
+    "o": [
+     "go",
+     "goes",
+     "going",
+     "is go"
+    ],
+    "a": 1,
+    "e": "Tom 是第三人称单数，一般现在时 go 要变成 goes。"
+   },
+   {
+    "t": "c",
+    "q": "He bought a gift ___ his wife.",
+    "o": [
+     "to",
+     "for",
+     "with",
+     "at"
+    ],
+    "a": 1,
+    "e": "给某人买东西用 buy something for someone：a gift for his wife。to 用于 give、send 这类“交给”的动词。"
+   },
+   {
+    "t": "c",
+    "q": "哪个句子是正确的？",
+    "o": [
+     "I am agree with you.",
+     "I agree with you.",
+     "I agreeing with you.",
+     "I am agrees with you."
+    ],
+    "a": 1,
+    "e": "agree 本身就是动词，不能加 am：I agree with you。"
+   },
+   {
+    "t": "f",
+    "q": "I want ___ learn English.",
+    "a": [
+     "to"
+    ]
+   },
+   {
+    "t": "f",
+    "q": "___ you from Korea? — No, I'm from China.",
+    "a": [
+     "Are"
+    ]
+   },
+   {
+    "t": "tr",
+    "zh": "我们每天晚上在家看书。",
+    "a": [
+     "We read at home every evening.",
+     "We read at home every night.",
+     "Every evening we read at home."
+    ]
+   },
+   {
+    "t": "tr",
+    "zh": "她喜欢在公园跑步。",
+    "a": [
+     "She likes running in the park.",
+     "She likes to run in the park.",
+     "She enjoys running in the park."
+    ]
+   },
+   {
+    "t": "o",
+    "a": "My mother bought me a new bag.",
+    "zh": "妈妈给我买了个新包。"
+   },
+   {
+    "t": "o",
+    "a": "I get up at six every day.",
+    "zh": "我每天六点起床。"
+   }
+  ]
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "I can ___ the teacher, but I can't see her.",
+   "o": [
+    "hear",
+    "hears",
+    "hearing",
+    "to hear"
+   ],
+   "e": "这里说能听见老师，can 后接动词原形，不加 s、ing 或 to。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "For ___, we can use this program at school.",
+   "o": [
+    "for example",
+    "example",
+    "examples of",
+    "an examples"
+   ],
+   "e": "for example 整体引出例子，空前已有 for，无须再写。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "For more ___ about this program, call our company.",
+   "o": [
+    "quickly",
+    "really",
+    "useful",
+    "information"
+   ],
+   "e": "这里要说更多资料。information 以 -tion 结尾，是名词。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "It's a ___ place to work.",
+   "o": [
+    "quickly",
+    "comfortable",
+    "finally",
+    "really"
+   ],
+   "e": "place 前要用形容词。这里选带 -able 的词，副词放不进去。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "I ___ found the right place.",
+   "o": [
+    "finally",
+    "quickness",
+    "useful",
+    "active"
+   ],
+   "e": "finally 表示终于，修饰 found。形容词不能修饰这个动作。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Our team is really ___ this week.",
+   "o": [
+    "actively",
+    "act",
+    "active",
+    "action"
+   ],
+   "e": "active 以 -ive 结尾，是形容词。actively 是副词。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Can I hear your answer ___? (Use one word for 'one more time'.)",
+   "a": [
+    "again"
+   ],
+   "e": "again 放在宾语 your answer 后面，修饰 hear，表示再听一次。不要把它插在动词和宾语之间。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "I ___ like this place. (Use one word for 'very much' that ends in -ly.)",
+   "a": [
+    "really"
+   ],
+   "e": "really 是副词，可以放在 like 前表示确实很喜欢。very 不能直接放在 like 前。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我们在这家公司工作很努力。",
+   "a": [
+    "We work hard at this company.",
+    "At this company, we work hard."
+   ],
+   "e": "hard 本身就能作副词，放在 work 后表示努力。hardly 表示几乎不，意思差得很远。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "这位老师很友好。",
+   "a": [
+    "This teacher is friendly.",
+    "This teacher is very friendly.",
+    "This is a friendly teacher."
+   ],
+   "e": "friendly 虽然以 -ly 结尾，却是形容词。它可以跟在 is 后描述老师，也可以直接修饰 teacher。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Please find the right place.",
+   "zh": "请找到合适的地方。",
+   "e": "find 后接要找的事物。right 在这里是形容词，要放在名词 place 前。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "In this case, we can use the old system.",
+   "e": "in this case 表示在这种情况下，句首别漏掉 this。old 是形容词，放在 system 前，整块 the old system 作 use 的宾语。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "My first class ___ at nine.",
+   "o": [
+    "are",
+    "be",
+    "is",
+    "being"
+   ],
+   "e": "class 是单数，用 is 作谓语。being 不能独立作谓语。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I ___ always on time.",
+   "o": [
+    "am",
+    "be",
+    "do",
+    "is"
+   ],
+   "e": "on time 说明状态，需要 be 作谓语。主语是 I，所以用 am。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "At night, ___ goes to work.",
+   "o": [
+    "my brother",
+    "with my brother",
+    "my parents",
+    "him"
+   ],
+   "e": "goes 要配单数主语。him 是宾格，不能独立作主语。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We move ___ in the office every day.",
+   "o": [
+    "the table",
+    "he",
+    "the table is",
+    "put it"
+   ],
+   "e": "move 后直接接宾语 the table。he 是主格，不能作宾语。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The students ___ at school during the week.",
+   "o": [
+    "use it the system",
+    "are use the system",
+    "the system use",
+    "use the system"
+   ],
+   "e": "use 后直接接宾语 the system，再交代地点和时间。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We talk at school ___.",
+   "o": [
+    "in every day",
+    "every day",
+    "at every day",
+    "every days"
+   ],
+   "e": "every day 表示每天，直接放在地点后，day 用单数，不加介词。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "The students ___ very happy at school. (Use 'be' in the present.)",
+   "a": [
+    "are"
+   ],
+   "e": "very happy 描述学生的状态，句子要补 be 作谓语。students 是复数，因此用 are。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "I play the piano at home ___. (Put 'night at' in the right order.)",
+   "a": [
+    "at night"
+   ],
+   "e": "at night 是固定搭配，放在地点 at home 后面。night at 把介词和名词的顺序颠倒了。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我每天都在学校看那本书。",
+   "a": [
+    "I read that book at school every day.",
+    "Every day, I read that book at school."
+   ],
+   "e": "先说 I read that book，再补地点和时间。要突出每天，也可以把 every day 放在整句开头。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我们的老师在办公室。",
+   "a": [
+    "Our teacher is in the office.",
+    "Our teacher's in the office."
+   ],
+   "e": "in the office 只交代地点，句子还需要 is 作谓语。第二种写法里的 's 是 is 的缩写。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "We ask questions in class every day.",
+   "zh": "我们每天都在课堂上提问。",
+   "e": "We ask questions 是主干。排好主语、动词和宾语，再接地点 in class 和时间 every day。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "I always get up at the same time.",
+   "e": "always 表示总是，放在实义动词 get 前。get up 是起床，at the same time 交代时间，别漏掉 at 或 the。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I feel very ___ now. I need to sit down.",
+   "o": [
+    "to tired",
+    "tired",
+    "tiredly",
+    "quickness"
+   ],
+   "e": "feel 在这里是系动词，tired 描述人的状态，tiredly 是副词。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "It gets very ___ at night.",
+   "o": [
+    "finally",
+    "to cold",
+    "quickly",
+    "cold"
+   ],
+   "e": "gets 表示变得，后接形容词 cold。副词不能表示变成的状态。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Is that a bag? It looks ___ a book.",
+   "o": [
+    "quickly",
+    "nice",
+    "like",
+    "very"
+   ],
+   "e": "像某物用 look like 加名词。nice 后不能直接接名词。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Please show ___ before the meeting.",
+   "o": [
+    "us the report",
+    "the report us",
+    "we the report",
+    "our the report"
+   ],
+   "e": "show 后先放人 us，再放物 the report。we 是主格。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "We can make ___.",
+   "o": [
+    "a cake for her",
+    "she a cake",
+    "a cake to her",
+    "a cake she"
+   ],
+   "e": "make 的物在前，受益人用 for 引出。人放前面则要用宾格 her。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "What ___ at the meeting?",
+   "o": [
+    "happened",
+    "was happened",
+    "happened it",
+    "did happened"
+   ],
+   "e": "What 是主语，happen 不接宾语，也不用被动形式。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "I get ___ before a test. (Use the -ed form of 'worry'.)",
+   "a": [
+    "worried"
+   ],
+   "e": "get 在这里表示变得，后面用形容词 worried 描述主语。worry 加 -ed 时，先把 y 改成 i。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "She can lend the book ___ me. (Use one word to show who will get the book.)",
+   "a": [
+    "to"
+   ],
+   "e": "lend 后先说借出的东西 the book，再用 to 引出收到书的人。for 表示为某人做事，不能代替这里的 to。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "请把地图拿给我。",
+   "a": [
+    "Please bring me the map.",
+    "Please bring the map to me."
+   ],
+   "e": "bring 可以直接接 me 和 the map。先说地图，就要在 me 前加 to，不能把两个宾语直接倒过来。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我们下周开会。",
+   "a": [
+    "We'll hold a meeting next week.",
+    "We will hold a meeting next week.",
+    "Next week, we'll hold a meeting."
+   ],
+   "e": "hold a meeting 表示召开会议，hold 是谓语动词的一部分，a meeting 是宾语。next week 前不用加 in。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Please get me a cup of tea.",
+   "zh": "请给我拿杯茶。",
+   "e": "get 后先交代给谁，再交代拿什么。先说 a cup of tea 时，要用 for me 引出受益人。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "I can't believe it.",
+   "e": "can't 表示不能，漏写 n't 就变成肯定句。believe 后直接接宾语 it，无须加 in。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "My mother ___ young, and she works at a school.",
+   "o": [
+    "does",
+    "has",
+    "is",
+    "be"
+   ],
+   "e": "young 描述状态，前面用 is。后半句的 works 已能作谓语。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "I ___ money at home.",
+   "o": [
+    "am keep",
+    "keep",
+    "keeping",
+    "am keeps"
+   ],
+   "e": "keep 直接作谓语。主语是 I，用原形，前面不加 am。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The children ___ this story.",
+   "o": [
+    "is know",
+    "knowing",
+    "know",
+    "are know"
+   ],
+   "e": "children 是复数，know 用原形直接作谓语，前面不加 are。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "___ the money under the table or in the bag?",
+   "o": [
+    "Do",
+    "Is",
+    "Are",
+    "Am"
+   ],
+   "e": "money 不可数，配 is。问钱在哪里，要把 is 提到主语前。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Are you from this area? Yes, ___.",
+   "o": [
+    "I'm",
+    "am I",
+    "I am",
+    "I be"
+   ],
+   "e": "回答时用 I am。肯定简答的 am 不能缩写，也不用疑问语序。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "This is ___ about a young doctor.",
+   "o": [
+    "a true story",
+    "true a story",
+    "a true stories",
+    "a story is true"
+   ],
+   "e": "is 后用名词短语说明这是什么。a 后接单数，true 修饰 story。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "In fact, I ___ late for class. (Use 'be' and 'not'.)",
+   "a": [
+    "am not"
+   ],
+   "e": "be late for class 表示上课迟到。主语是 I，要用 am，否定词 not 放在 am 后。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Our teacher ___ us after class. (Use 'help' in the present.)",
+   "a": [
+    "helps"
+   ],
+   "e": "our teacher 是单数，help 要加 s。helps 已经是谓语，前面再加 is 就错了。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我们工作日总是帮她。",
+   "a": [
+    "We always help her during the week.",
+    "During the week, we always help her."
+   ],
+   "e": "help 已经表达动作，可以直接作谓语，不加 are。always 放在 help 前，表示每次都这样。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "她和我来自同一个小镇。",
+   "a": [
+    "She and I are from the same small town.",
+    "She and I come from the same small town."
+   ],
+   "e": "she and I 指两个人，用 are from。也可以用 come from，come 已作谓语，别再加 are。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "This area is very quiet at night.",
+   "zh": "这一带晚上很安静。",
+   "e": "this area 是单数主语，is 作谓语，very quiet 描述这一带。直接把 quiet 接在主语后会漏掉谓语。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "My mother tells us a story every night.",
+   "e": "my mother 是单数，听写时别漏掉 tells 的 s。tells 已经是谓语，前面不加 is。后面先说听故事的人，再说故事。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "We need ___ the report before lunch.",
+   "o": [
+    "to reading",
+    "to read",
+    "reading",
+    "read"
+   ],
+   "e": "说我们需要做某事，用 need 加 to 和动词原形。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "They practice ___ English at work.",
+   "o": [
+    "to speak",
+    "speak",
+    "speaks",
+    "speaking"
+   ],
+   "e": "practice 后接动词的 -ing 形式，表示练习某项活动。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Our first meeting ___ at nine every Monday.",
+   "o": [
+    "starts",
+    "start",
+    "is start",
+    "starting"
+   ],
+   "e": "meeting 是单数，经常发生的事用一般现在时，写 starts。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "She ___ a different book for each class.",
+   "o": [
+    "has",
+    "having",
+    "haves",
+    "have"
+   ],
+   "e": "she 是第三人称单数，have 的三单形式是 has，不能直接加 s。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The office is far from home, ___.",
+   "o": [
+    "so I take the bus",
+    "I take the bus",
+    "so I the bus take",
+    "so take I the bus"
+   ],
+   "e": "so 接出结果。两边都有主谓，只用逗号会把两个完整句子粘在一起。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "___ We have no meetings today.",
+   "o": [
+    "The office is quiet",
+    "The office is quiet,",
+    "The office quiet.",
+    "The office is quiet."
+   ],
+   "e": "第一句缺 is 就没有谓语。两句都完整时，可以用句号分开。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "We want ___ a table for dinner. (Use 'book'.)",
+   "a": [
+    "to book"
+   ],
+   "e": "book 在这里是预订。want 后接 to 加动词原形，不能直接把 book 放在 want 后。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "He ___ his children in the park every day. (Use 'watch'.)",
+   "a": [
+    "watches"
+   ],
+   "e": "every day 表示日常习惯。主语 he 是三单，watch 以 ch 结尾，要加 -es。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我喜欢在家写作。",
+   "a": [
+    "I enjoy writing at home.",
+    "I like writing at home.",
+    "I like to write at home."
+   ],
+   "e": "enjoy 后接 writing，不能接 to write。like 后两种形式都可以。at home 说明写作的地点。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "她有一份新工作，所以她今天很忙。",
+   "a": [
+    "She has a new job, so she's busy today.",
+    "She has a new job, so she is busy today."
+   ],
+   "e": "she 后的 have 要变成 has。前后各有主语和谓语，用逗号加 so 连接，说明后一句是结果。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "This company sends us a report every week.",
+   "zh": "这家公司每周都给我们发一份报告。",
+   "e": "this company 是单数主语，send 要加 s。动词后依次放收件人 us 和报告 a report，时间放句末。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "The room is small, but we can use it.",
+   "e": "两边都有主语和谓语。听清表示转折的 but，写在逗号后，不能让逗号单独连接两个句子。"
+  }
+ ]
+}

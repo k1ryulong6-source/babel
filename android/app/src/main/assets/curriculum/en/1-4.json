@@ -1,0 +1,2572 @@
+{
+ "id": "en.1.4",
+ "title": "名词、冠词、代词",
+ "goal": "单复数、可数不可数、a/an/the、人称代词与物主代词",
+ "lessons": [
+  {
+   "id": "en.1.4.1",
+   "title": "名词的单复数",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "我的朋友们",
+     "lines": [
+      [
+       "",
+       "My friend Tom lives in a big house.",
+       "我朋友汤姆住在一栋大房子里。"
+      ],
+      [
+       "",
+       "He has two children and lots of books.",
+       "他有两个孩子和很多书。"
+      ],
+      [
+       "",
+       "He is one of my best friends.",
+       "他是我最好的朋友之一。"
+      ]
+     ],
+     "note": "two children、lots of books、one of my best friends —— 英语名词要标出“一个还是多个”，这在中文里是不用管的。"
+    },
+    {
+     "t": "word",
+     "w": "far"
+    },
+    {
+     "t": "word",
+     "w": "black"
+    },
+    {
+     "t": "word",
+     "w": "long"
+    },
+    {
+     "t": "word",
+     "w": "both"
+    },
+    {
+     "t": "word",
+     "w": "little"
+    },
+    {
+     "t": "word",
+     "w": "house"
+    },
+    {
+     "t": "key",
+     "title": "名词变复数：规则和例外",
+     "what": [
+      "一般加 <b>-s</b>：book → books，friend → friends",
+      "以 <b>s, x, sh, ch</b> 结尾加 <b>-es</b>：bus → buses，box → boxes，watch → watches",
+      "<b>辅音 + y</b> 变 <b>ies</b>：city → cities，family → families（元音 + y 直接加 s：day → days, boy → boys）",
+      "<b>f / fe</b> 多变 <b>ves</b>：knife → knives，life → lives，leaf → leaves",
+      "<b>不规则</b>：man → men，woman → women，child → children，person → people，foot → feet，tooth → teeth，mouse → mice"
+     ],
+     "why": [
+      "大部分规则都是为了“好读”：box 直接加 s 读不出来，就加 -es；不规则复数是古英语留下的，数量不多，背下来就行。"
+     ],
+     "zh": [
+      "中文名词不变：“一本书、两本书”，靠数量词和量词表示。英语名词本身要变：a book、two book<b>s</b>。",
+      "中文的量词（本、个、只）英语一般不需要：两本书 → two books（不说 two pieces of book）。"
+     ],
+     "ex": [
+      [
+       "one book → two books",
+       ""
+      ],
+      [
+       "one child → three children",
+       "不规则"
+      ],
+      [
+       "Their families live in different cities.",
+       "他们的家人住在不同的城市。"
+      ],
+      [
+       "Some people are waiting for the bus.",
+       "有些人在等公交。"
+      ]
+     ],
+     "err": [
+      [
+       "two book",
+       "two books",
+       "数量大于一要用复数"
+      ],
+      [
+       "childs / childrens",
+       "children",
+       "不规则复数"
+      ],
+      [
+       "peoples（“人们”）",
+       "people",
+       "people 本身就是复数"
+      ]
+     ],
+     "sum": "数量 &gt; 1 一定变复数；child → children、person → people 这类不规则成组记。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "child 的复数是？",
+       "o": [
+        "childs",
+        "childes",
+        "children",
+        "childrens"
+       ],
+       "a": 2,
+       "e": "child 的复数是不规则的 children，本身已经是复数，不能再加 s。"
+      },
+      {
+       "t": "c",
+       "q": "city 的复数是？",
+       "o": [
+        "citys",
+        "cities",
+        "cityes",
+        "city"
+       ],
+       "a": 1,
+       "e": "辅音 + y 结尾，把 y 变 i 再加 es：cities。"
+      },
+      {
+       "t": "c",
+       "q": "knife 的复数是？",
+       "o": [
+        "knifes",
+        "knives",
+        "knifs",
+        "knive"
+       ],
+       "a": 1,
+       "e": "f / fe 结尾的名词多数变 ves：knife → knives，leaf → leaves。"
+      },
+      {
+       "t": "tr",
+       "zh": "他有两个孩子。",
+       "a": [
+        "He has two children.",
+        "He has two kids."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "since"
+    },
+    {
+     "t": "word",
+     "w": "provide"
+    },
+    {
+     "t": "word",
+     "w": "service"
+    },
+    {
+     "t": "word",
+     "w": "around"
+    },
+    {
+     "t": "word",
+     "w": "friend"
+    },
+    {
+     "t": "word",
+     "w": "important"
+    },
+    {
+     "t": "key",
+     "title": "one of + 复数：“……之一”",
+     "what": [
+      "<b>one of the / my + 复数名词</b>：从一群里挑一个 —— one of my <b>friends</b>，one of the best <b>books</b>",
+      "谓语跟着 <b>one</b>，用单数：One of my friends <b>is</b> a doctor."
+     ],
+     "why": [
+      "“之一”的前提是“一群”，所以 of 后面必须是复数；但真正做主语的是 one，所以动词用单数。"
+     ],
+     "zh": [
+      "中文“我最好的朋友之一”里“朋友”不变形，于是很多人写成 one of my best friend（漏了 s）。"
+     ],
+     "ex": [
+      [
+       "He is one of my best friends.",
+       "他是我最好的朋友之一。"
+      ],
+      [
+       "One of the students is from Japan.",
+       "学生中有一个来自日本。"
+      ],
+      [
+       "This is one of the most important rules.",
+       "这是最重要的规则之一。"
+      ]
+     ],
+     "err": [
+      [
+       "one of my friend",
+       "one of my friends",
+       "of 后面复数"
+      ],
+      [
+       "One of the books are mine.",
+       "One of the books is mine.",
+       "主语是 one，用单数"
+      ]
+     ],
+     "sum": "<b>one of + 复数名词 + 单数动词</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "He is one of my best ___.",
+       "o": [
+        "friend",
+        "friends",
+        "friend's",
+        "a friend"
+       ],
+       "a": 1,
+       "e": "one of + 复数名词：one of my best friends。“其中之一”一定是从多个里选。"
+      },
+      {
+       "t": "c",
+       "q": "One of the students ___ from Japan.",
+       "o": [
+        "is",
+        "are",
+        "be",
+        "am"
+       ],
+       "a": 0,
+       "e": "one of the students 的主语是 one，所以动词用单数 is，不受 students 影响。"
+      },
+      {
+       "t": "tr",
+       "zh": "这是最重要的问题之一。",
+       "a": [
+        "This is one of the most important questions.",
+        "This is one of the most important problems.",
+        "It's one of the most important questions.",
+        "It is one of the most important questions."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "a pair of",
+     "s": [
+      [
+       "",
+       "一双；一副"
+      ]
+     ],
+     "x": [
+      "a pair of shoes",
+      "一双鞋"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "one of the …",
+     "s": [
+      [
+       "",
+       "……之一（后接复数）"
+      ]
+     ],
+     "x": [
+      "one of my friends",
+      "我的朋友之一"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "lots of",
+     "s": [
+      [
+       "",
+       "很多"
+      ]
+     ],
+     "x": [
+      "lots of people",
+      "很多人"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "He is one of my best friends.",
+     "zh": "他是我最好的朋友之一。",
+     "focus": "friends 结尾的 /z/ 要读出来"
+    },
+    {
+     "t": "f",
+     "q": "I need a new pair of ___ (shoe).",
+     "a": [
+      "shoes"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "There are lots of people here.",
+     "zh": "这里有很多人。"
+    },
+    {
+     "t": "dict",
+     "a": "There are lots of people here."
+    },
+    {
+     "t": "tr",
+     "zh": "我需要一双新鞋。",
+     "a": [
+      "I need a new pair of shoes.",
+      "I need new shoes.",
+      "I need a pair of new shoes."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：复数 -s / -es / -ies / -ves，不规则 men, children, people, feet, teeth。",
+      "<b>重点</b>：one of + 复数名词，动词用单数。",
+      "a pair of 一双；lots of 很多。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.4.2",
+   "title": "可数与不可数",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "买东西",
+     "lines": [
+      [
+       "A",
+       "How much is this bag?",
+       "这个包多少钱？"
+      ],
+      [
+       "B",
+       "It's fifty dollars.",
+       "五十美元。"
+      ],
+      [
+       "A",
+       "And how many bags do you have in black?",
+       "黑色的你们有几个？"
+      ],
+      [
+       "B",
+       "Let me check. Can I give you some advice? This one is better.",
+       "我看一下。给你个建议？这个更好。"
+      ]
+     ],
+     "note": "how much 和 how many，some advice 不是 some advices —— 这一课讲“能不能数”。"
+    },
+    {
+     "t": "word",
+     "w": "father"
+    },
+    {
+     "t": "word",
+     "w": "sit"
+    },
+    {
+     "t": "word",
+     "w": "away"
+    },
+    {
+     "t": "word",
+     "w": "until"
+    },
+    {
+     "t": "word",
+     "w": "power"
+    },
+    {
+     "t": "word",
+     "w": "hour"
+    },
+    {
+     "t": "key",
+     "title": "不可数名词：information、advice、news 不加 s、不加 a",
+     "what": [
+      "<b>不可数名词</b>没有复数，前面不能直接加 a 或数字：water, money, information, advice, news, homework, furniture, music, work, luggage",
+      "要数它，加“单位”：a glass of water，<b>a piece of advice</b>，two pieces of information"
+     ],
+     "why": [
+      "英语把“一团没有明确边界的东西”看作不可数：水、钱（总量）、信息、建议、家具（一类东西的总称）。可数的是能一个一个分开的东西。"
+     ],
+     "zh": [
+      "很多词中文能数、英语不能数：“一条信息”“一个建议”“很多作业”“一件家具”。这正是中国学生最常错的地方：<s>an advice</s>、<s>informations</s>、<s>homeworks</s>。",
+      "注意 news 虽然以 s 结尾，却是不可数单数：The news <b>is</b> good."
+     ],
+     "ex": [
+      [
+       "Can you give me some advice?",
+       "能给我一些建议吗？"
+      ],
+      [
+       "I have a lot of homework today.",
+       "我今天作业很多。"
+      ],
+      [
+       "Here's a piece of good news.",
+       "有一个好消息。"
+      ],
+      [
+       "We need more information.",
+       "我们需要更多信息。"
+      ]
+     ],
+     "err": [
+      [
+       "an advice",
+       "a piece of advice / some advice",
+       ""
+      ],
+      [
+       "informations",
+       "information",
+       ""
+      ],
+      [
+       "The news are good.",
+       "The news is good.",
+       "news 是单数"
+      ]
+     ],
+     "sum": "information / advice / news / homework / furniture / money：<b>不加 s，不加 a</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "哪个是不可数名词？",
+       "o": [
+        "book",
+        "chair",
+        "information",
+        "student"
+       ],
+       "a": 2,
+       "e": "information（信息）不可数，不能加 s、不能用 an。book、chair、student 都可数。"
+      },
+      {
+       "t": "c",
+       "q": "Can you give me some ___?",
+       "o": [
+        "advice",
+        "advices",
+        "an advice",
+        "advise"
+       ],
+       "a": 0,
+       "e": "advice（建议）不可数：some advice。advise 是动词。要说一条建议用 a piece of advice。"
+      },
+      {
+       "t": "c",
+       "q": "The news ___ really good.",
+       "o": [
+        "is",
+        "are",
+        "were",
+        "be"
+       ],
+       "a": 0,
+       "e": "news 虽然以 s 结尾，却是不可数名词，动词用单数 is。"
+      },
+      {
+       "t": "tr",
+       "zh": "我今天有很多作业。",
+       "a": [
+        "I have a lot of homework today.",
+        "I have lots of homework today.",
+        "I've got a lot of homework today."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "game"
+    },
+    {
+     "t": "word",
+     "w": "often"
+    },
+    {
+     "t": "word",
+     "w": "yet"
+    },
+    {
+     "t": "word",
+     "w": "line"
+    },
+    {
+     "t": "word",
+     "w": "political"
+    },
+    {
+     "t": "word",
+     "w": "end"
+    },
+    {
+     "t": "key",
+     "title": "many / much 与 some / any",
+     "what": [
+      "<b>many</b> + 可数复数：many books；<b>much</b> + 不可数：much money",
+      "<b>a lot of / lots of</b> 两者都行，口语最常用",
+      "<b>some</b>：肯定句，以及<b>请对方要东西</b>的问句（Would you like some tea?）",
+      "<b>any</b>：否定句和一般疑问句（I don't have any money. Do you have any questions?）"
+     ],
+     "why": [
+      "much 在肯定句里显得生硬，口语肯定句多用 a lot of；much 主要用在否定和疑问：I don't have much time. How much is it?"
+     ],
+     "zh": [
+      "中文“很多”“一些”不分可数不可数；英语要先判断名词能不能数，再选词。"
+     ],
+     "ex": [
+      [
+       "How many students are there?",
+       "有多少学生？"
+      ],
+      [
+       "How much time do we have?",
+       "我们有多少时间？"
+      ],
+      [
+       "Would you like some coffee?",
+       "要来点咖啡吗？"
+      ],
+      [
+       "I don't have any questions.",
+       "我没有问题。"
+      ]
+     ],
+     "err": [
+      [
+       "much books",
+       "many books",
+       ""
+      ],
+      [
+       "How many money",
+       "How much money",
+       ""
+      ],
+      [
+       "Do you have some questions?（一般询问）",
+       "Do you have any questions?",
+       ""
+      ]
+     ],
+     "sum": "可数 many、不可数 much；肯定 some、否定疑问 any（请人吃喝用 some）。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "I don't have ___ money.",
+       "o": [
+        "many",
+        "much",
+        "a",
+        "few"
+       ],
+       "a": 1,
+       "e": "money 不可数，用 much 修饰。many 和 few 修饰可数名词复数。"
+      },
+      {
+       "t": "c",
+       "q": "How ___ students are in your class?",
+       "o": [
+        "much",
+        "many",
+        "lot",
+        "any"
+       ],
+       "a": 1,
+       "e": "students 可数复数，问数量用 How many。How much 问不可数名词的量或价格。"
+      },
+      {
+       "t": "c",
+       "q": "Do you have ___ questions?",
+       "o": [
+        "some",
+        "any",
+        "much",
+        "a"
+       ],
+       "a": 1,
+       "e": "否定句和疑问句里一般用 any：Do you have any questions? some 多用于肯定句或请人吃东西时。"
+      },
+      {
+       "t": "f",
+       "q": "Would you like ___ tea? (肯定的邀请)",
+       "a": [
+        "some"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "a piece of",
+     "s": [
+      [
+       "",
+       "一条/一块（修饰不可数名词）"
+      ]
+     ],
+     "x": [
+      "a piece of advice",
+      "一条建议"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "How much …?",
+     "s": [
+      [
+       "",
+       "多少（不可数）/多少钱"
+      ]
+     ],
+     "x": [
+      "How much is it?",
+      "多少钱？"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "How many …?",
+     "s": [
+      [
+       "",
+       "多少（可数）"
+      ]
+     ],
+     "x": [
+      "How many people are coming?",
+      "来几个人？"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Can I give you some advice?",
+     "zh": "给你一点建议？",
+     "focus": "advice 重音在后：ad-VICE"
+    },
+    {
+     "t": "o",
+     "a": "How much is this bag?",
+     "zh": "这个包多少钱？"
+    },
+    {
+     "t": "dict",
+     "a": "How much is this bag?"
+    },
+    {
+     "t": "tr",
+     "zh": "这里有多少人？",
+     "a": [
+      "How many people are there here?",
+      "How many people are here?",
+      "How many people are there?"
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：不可数名词（information, advice, news, homework, money）不加 s、不加 a；要数用 a piece of。",
+      "<b>重点</b>：many + 可数，much + 不可数；some 肯定 / 请人，any 否定 / 疑问。",
+      "How much 问价格和不可数量；How many 问可数数量。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.4.3",
+   "title": "冠词 a / an / the",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "早饭和公交",
+     "lines": [
+      [
+       "",
+       "I have breakfast at seven.",
+       "我七点吃早饭。"
+      ],
+      [
+       "",
+       "Then I go to work by bus.",
+       "然后坐公交上班。"
+      ],
+      [
+       "",
+       "I waited for an hour at the station.",
+       "我在车站等了一个小时。"
+      ],
+      [
+       "",
+       "The bus was late again!",
+       "公交又晚点了！"
+      ]
+     ],
+     "note": "have breakfast 和 by bus 前面都没有冠词；an hour 用 an —— 这一课把冠词的几个难点讲透。"
+    },
+    {
+     "t": "word",
+     "w": "among"
+    },
+    {
+     "t": "word",
+     "w": "ever"
+    },
+    {
+     "t": "word",
+     "w": "stand"
+    },
+    {
+     "t": "word",
+     "w": "bad"
+    },
+    {
+     "t": "word",
+     "w": "lose"
+    },
+    {
+     "t": "word",
+     "w": "however"
+    },
+    {
+     "t": "key",
+     "title": "a 还是 an：看发音，不看字母",
+     "what": [
+      "<b>an</b> 用在<b>元音音素</b>前：an apple, an hour（h 不发音）, an honest man, an MBA（字母 M 读 /em/）",
+      "<b>a</b> 用在<b>辅音音素</b>前：a book, <b>a university</b>（u 读 /juː/）, <b>a European</b>, a one-way ticket（/w/）"
+     ],
+     "why": [
+      "an 的 n 是为了避免两个元音挨着读不顺（a apple → an apple）。所以判断标准是<b>读出来</b>是不是元音开头。"
+     ],
+     "zh": [
+      "按字母判断就会错：hour 字母 h 开头却用 an，university 字母 u 开头却用 a。"
+     ],
+     "ex": [
+      [
+       "an hour, an honest person",
+       "h 不发音"
+      ],
+      [
+       "a university, a uniform, a European city",
+       "读 /j/ 开头"
+      ],
+      [
+       "He is an engineer at a university.",
+       "他是一所大学的工程师。"
+      ]
+     ],
+     "err": [
+      [
+       "a hour",
+       "an hour",
+       "h 不发音"
+      ],
+      [
+       "an university",
+       "a university",
+       "u 读 /juː/"
+      ]
+     ],
+     "sum": "<b>听开头的音</b>：元音音用 an，辅音音用 a。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "He waited for ___ hour.",
+       "o": [
+        "a",
+        "an",
+        "the",
+        "/"
+       ],
+       "a": 1,
+       "e": "hour 的 h 不发音，开头是元音音素，用 an：an hour。看读音，不看字母。"
+      },
+      {
+       "t": "c",
+       "q": "She studies at ___ university in Tokyo.",
+       "o": [
+        "a",
+        "an",
+        "the",
+        "/"
+       ],
+       "a": 0,
+       "e": "university 读 /juː-/，开头是辅音音素 /j/，用 a：a university。"
+      },
+      {
+       "t": "c",
+       "q": "It's ___ honest answer.",
+       "o": [
+        "a",
+        "an",
+        "the",
+        "/"
+       ],
+       "a": 1,
+       "e": "honest 的 h 不发音，读音以元音开头，用 an。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "member"
+    },
+    {
+     "t": "word",
+     "w": "pay"
+    },
+    {
+     "t": "word",
+     "w": "law"
+    },
+    {
+     "t": "word",
+     "w": "meet"
+    },
+    {
+     "t": "word",
+     "w": "car"
+    },
+    {
+     "t": "word",
+     "w": "city"
+    },
+    {
+     "t": "key",
+     "title": "不加冠词的场合：三餐、球类、by bus、go to school",
+     "what": [
+      "<b>三餐</b>：have breakfast / lunch / dinner",
+      "<b>球类和棋类</b>：play tennis / football / chess（乐器要加 the：play the piano）",
+      "<b>by + 交通工具</b>：by bus, by train, by car（但 in my car, on the bus 要冠词）",
+      "<b>go to school / work / bed</b>（去做那件事本身）；at home, at night",
+      "<b>语言、学科</b>：study English, like math"
+     ],
+     "why": [
+      "这些名词在这里表示的是“活动”本身（吃早饭这件事、上学这件事），不是某个具体的东西，所以不用冠词。一旦说具体的那顿饭、那辆车，就要加：The breakfast at this hotel is great."
+     ],
+     "zh": [
+      "中文本来不用冠词，按理说不容易错，但学了冠词后常常“矫枉过正”：<s>have a breakfast</s>、<s>play the tennis</s>、<s>by the bus</s>。"
+     ],
+     "ex": [
+      [
+       "I have breakfast at seven.",
+       "我七点吃早饭。"
+      ],
+      [
+       "I go to work by bus.",
+       "我坐公交上班。"
+      ],
+      [
+       "She plays tennis and plays the piano.",
+       "她打网球，也弹钢琴。"
+      ],
+      [
+       "The sun rises in the east.",
+       "太阳从东方升起。（独一无二的东西用 the）"
+      ]
+     ],
+     "err": [
+      [
+       "have a breakfast",
+       "have breakfast",
+       ""
+      ],
+      [
+       "play the football",
+       "play football",
+       "球类不加"
+      ],
+      [
+       "by the bus",
+       "by bus",
+       ""
+      ]
+     ],
+     "sum": "三餐、球类、by + 交通、go to school / bed：<b>不加冠词</b>；乐器、独一无二的东西：加 the。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "I play ___ tennis on weekends.",
+       "o": [
+        "a",
+        "an",
+        "the",
+        "/"
+       ],
+       "a": 3,
+       "e": "球类运动前不加冠词：play tennis。乐器前才加 the（play the piano）。"
+      },
+      {
+       "t": "c",
+       "q": "___ sun rises in the east.",
+       "o": [
+        "A",
+        "An",
+        "The",
+        "/"
+       ],
+       "a": 2,
+       "e": "世界上独一无二的东西用 the：the sun、the moon、the earth。"
+      },
+      {
+       "t": "f",
+       "q": "I go to work ___ bus.",
+       "a": [
+        "by"
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "她每天坐火车上班。",
+       "a": [
+        "She goes to work by train every day.",
+        "She takes the train to work every day.",
+        "Every day she goes to work by train."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "by bus",
+     "s": [
+      [
+       "",
+       "坐公交（by 后不加冠词）"
+      ]
+     ],
+     "x": [
+      "I go to work by bus.",
+      "我坐公交上班。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "have breakfast",
+     "s": [
+      [
+       "",
+       "吃早饭"
+      ]
+     ],
+     "x": [
+      "I have breakfast at seven.",
+      "我七点吃早饭。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "go to bed",
+     "s": [
+      [
+       "",
+       "上床睡觉"
+      ]
+     ],
+     "x": [
+      "I go to bed at eleven.",
+      "我十一点睡觉。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "I have breakfast at seven and go to work by bus.",
+     "zh": "我七点吃早饭，坐公交上班。",
+     "focus": "breakfast 重音在前：BREAK-fast"
+    },
+    {
+     "t": "o",
+     "a": "I have breakfast at seven.",
+     "zh": "我七点吃早饭。"
+    },
+    {
+     "t": "dict",
+     "a": "I waited for an hour at the station."
+    },
+    {
+     "t": "tr",
+     "zh": "我十一点睡觉。",
+     "a": [
+      "I go to bed at eleven.",
+      "I go to bed at 11.",
+      "I go to bed at eleven o'clock."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "a / an：第一次提到；the：双方都知道是哪个、独一无二的东西。",
+      "<b>重点</b>：a / an 看<b>发音</b>：an hour、a university。",
+      "<b>重点</b>：三餐、球类、by bus、go to school / work / bed 不加冠词；乐器加 the。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.4.4",
+   "title": "人称代词与物主代词",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "自己来",
+     "lines": [
+      [
+       "A",
+       "Is this pen yours?",
+       "这支笔是你的吗？"
+      ],
+      [
+       "B",
+       "No, it's not mine. I think it's his.",
+       "不是我的。我想是他的。"
+      ],
+      [
+       "A",
+       "Help yourself to some cake!",
+       "随便吃点蛋糕！"
+      ],
+      [
+       "B",
+       "Thanks. Please give me a small piece.",
+       "谢谢。请给我一小块。"
+      ]
+     ],
+     "note": "yours、mine、his、yourself、me —— 一个“我”在英语里有五种形式。"
+    },
+    {
+     "t": "word",
+     "w": "almost"
+    },
+    {
+     "t": "word",
+     "w": "include"
+    },
+    {
+     "t": "word",
+     "w": "continue"
+    },
+    {
+     "t": "word",
+     "w": "set"
+    },
+    {
+     "t": "word",
+     "w": "later"
+    },
+    {
+     "t": "word",
+     "w": "community"
+    },
+    {
+     "t": "key",
+     "title": "主格还是宾格：动词和介词后面用宾格",
+     "what": [
+      "<b>主格</b>（做主语）：I, you, he, she, it, we, they",
+      "<b>宾格</b>（放在<b>动词或介词后面</b>）：me, you, him, her, it, us, them",
+      "<i>She</i> likes <i>him</i>. <i>He</i> likes <i>her</i>."
+     ],
+     "why": [
+      "英语靠形式区分“谁做、对谁做”。主格在动词前，宾格在动词或介词后 —— 位置一换，形式就换。"
+     ],
+     "zh": [
+      "中文“我”“他”不变形：“我喜欢他 / 他喜欢我”。所以中国学生会说 <s>give I the book</s>、<s>between you and I</s>。"
+     ],
+     "ex": [
+      [
+       "Please give me the book.",
+       "请把书给我。"
+      ],
+      [
+       "He called us last night.",
+       "他昨晚给我们打电话了。"
+      ],
+      [
+       "This is for her, not for him.",
+       "这是给她的，不是给他的。"
+      ],
+      [
+       "Between you and me, it's not good.",
+       "咱俩私下说，这不太好。"
+      ]
+     ],
+     "err": [
+      [
+       "Give I the book.",
+       "Give me the book.",
+       "动词后用宾格"
+      ],
+      [
+       "Me and Tom went home.",
+       "Tom and I went home.",
+       "主语用主格；礼貌上把 I 放后面"
+      ]
+     ],
+     "sum": "<b>动词后、介词后：me / him / her / us / them</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "Please give ___ the book.",
+       "o": [
+        "I",
+        "me",
+        "my",
+        "mine"
+       ],
+       "a": 1,
+       "e": "动词 give 后面的人用宾格：give me。I 是主格，my、mine 是所有格。"
+      },
+      {
+       "t": "c",
+       "q": "This gift is for ___.",
+       "o": [
+        "she",
+        "her",
+        "hers",
+        "herself"
+       ],
+       "a": 1,
+       "e": "介词 for 后面用宾格：for her。she 是主格，hers 是“她的东西”。"
+      },
+      {
+       "t": "tr",
+       "zh": "他昨晚给我们打了电话。",
+       "a": [
+        "He called us last night.",
+        "He phoned us last night.",
+        "He gave us a call last night."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "name"
+    },
+    {
+     "t": "word",
+     "w": "once"
+    },
+    {
+     "t": "word",
+     "w": "white"
+    },
+    {
+     "t": "word",
+     "w": "least"
+    },
+    {
+     "t": "word",
+     "w": "president"
+    },
+    {
+     "t": "word",
+     "w": "learn"
+    },
+    {
+     "t": "key",
+     "title": "my 还是 mine；its 还是 it's",
+     "what": [
+      "<b>my / your / his / her / its / our / their</b> + 名词：my pen",
+      "<b>mine / yours / his / hers / ours / theirs</b> 单独用，后面<b>不接</b>名词：The pen is mine.",
+      "<b>its</b> = 它的（没有撇号）；<b>it's</b> = it is / it has",
+      "<b>a friend of mine</b> = 我的一个朋友"
+     ],
+     "why": [
+      "mine 这一组本身就包含了名词（mine = my pen），所以后面不能再接名词。its / it's 是英美人自己也常写错的：撇号代表省略了字母，it's 省略的是 is。"
+     ],
+     "zh": [
+      "中文“我的”既能说“我的笔”，也能说“笔是我的”；英语分成两个词。"
+     ],
+     "ex": [
+      [
+       "Is this pen yours? — Yes, it's mine.",
+       "这笔是你的吗？——是我的。"
+      ],
+      [
+       "The dog hurt its leg.",
+       "狗伤了它的腿。"
+      ],
+      [
+       "It's a friend of mine.",
+       "那是我的一个朋友。"
+      ]
+     ],
+     "err": [
+      [
+       "This is mine pen.",
+       "This is my pen.",
+       ""
+      ],
+      [
+       "The pen is my.",
+       "The pen is mine.",
+       ""
+      ],
+      [
+       "The dog hurt it's leg.",
+       "The dog hurt its leg.",
+       "its 没有撇号"
+      ]
+     ],
+     "sum": "<b>my + 名词；mine 单独用</b>；its 它的，it's 它是。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "Is this pen ___?",
+       "o": [
+        "your",
+        "yours",
+        "you",
+        "yourself"
+       ],
+       "a": 1,
+       "e": "放在句末、后面没有名词时用名词性物主代词：yours = your pen。your 后面必须接名词。"
+      },
+      {
+       "t": "c",
+       "q": "The dog hurt ___ leg.",
+       "o": [
+        "it's",
+        "its",
+        "it",
+        "itself"
+       ],
+       "a": 1,
+       "e": "its（它的）没有撇号；it's 是 it is 的缩写。"
+      },
+      {
+       "t": "f",
+       "q": "She is a friend of ___ (I).",
+       "a": [
+        "mine"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "They did it by ___.",
+       "o": [
+        "them",
+        "their",
+        "themselves",
+        "theirs"
+       ],
+       "a": 2,
+       "e": "by + 反身代词 = 独自、靠自己：by themselves。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "by myself",
+     "s": [
+      [
+       "",
+       "独自"
+      ]
+     ],
+     "x": [
+      "I live by myself.",
+      "我一个人住。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "help yourself",
+     "s": [
+      [
+       "",
+       "（请）随便吃/用"
+      ]
+     ],
+     "x": [
+      "Help yourself to some cake.",
+      "请随便吃蛋糕。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "a friend of mine",
+     "s": [
+      [
+       "",
+       "我的一个朋友"
+      ]
+     ],
+     "x": [
+      "He's a friend of mine.",
+      "他是我的一个朋友。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Is this pen yours? No, it's not mine.",
+     "zh": "这笔是你的吗？不是我的。",
+     "focus": "yours 和 mine 重读"
+    },
+    {
+     "t": "o",
+     "a": "Help yourself to some cake.",
+     "zh": "请随便吃蛋糕。"
+    },
+    {
+     "t": "dict",
+     "a": "Help yourself to some cake."
+    },
+    {
+     "t": "tr",
+     "zh": "这本书是她的，不是我的。",
+     "a": [
+      "This book is hers, not mine.",
+      "The book is hers, not mine.",
+      "This book is hers. It's not mine."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "主格 I he she we they；宾格 me him her us them；物主 my / mine；反身 myself。",
+      "<b>重点</b>：动词、介词后用宾格：give me, for her。",
+      "<b>重点</b>：my + 名词，mine 单独用；its = 它的，it's = it is。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.4.5",
+   "title": "this / that 与所有格 's",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "姐姐的鞋",
+     "lines": [
+      [
+       "A",
+       "Are these your shoes?",
+       "这些是你的鞋吗？"
+      ],
+      [
+       "B",
+       "No, these are my sister's shoes.",
+       "不是，这是我姐姐的鞋。"
+      ],
+      [
+       "A",
+       "And those?",
+       "那些呢？"
+      ],
+      [
+       "B",
+       "Those are my parents' shoes.",
+       "那些是我爸妈的鞋。"
+      ]
+     ],
+     "note": "sister's、parents'：所有格的撇号放哪里，听起来一样，写起来不一样。"
+    },
+    {
+     "t": "teach",
+     "title": "this / these、that / those",
+     "body": [
+      "<b>this</b>（这个）/ <b>these</b>（这些）指近处；<b>that</b>（那个）/ <b>those</b>（那些）指远处。",
+      "单复数要和名词一致：this book, these books, that car, those cars。",
+      "打电话介绍自己用 this：<i>Hello, this is Mike.</i>（不说 I am Mike）"
+     ],
+     "ex": [
+      [
+       "These shoes are too small.",
+       "这双鞋太小了。"
+      ],
+      [
+       "Hello, this is Anna speaking.",
+       "你好，我是安娜。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "___ shoes are too small. (那些)",
+      "o": [
+       "That",
+       "Those",
+       "This",
+       "These"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "word",
+     "w": "real"
+    },
+    {
+     "t": "word",
+     "w": "change"
+    },
+    {
+     "t": "word",
+     "w": "team"
+    },
+    {
+     "t": "word",
+     "w": "minute"
+    },
+    {
+     "t": "word",
+     "w": "several"
+    },
+    {
+     "t": "word",
+     "w": "idea"
+    },
+    {
+     "t": "key",
+     "title": "所有格：'s、s'、of",
+     "what": [
+      "人和动物：单数加 <b>'s</b>：Tom's car，my sister's shoes",
+      "以 s 结尾的复数只加 <b>'</b>：my parents' house，the students' books",
+      "不以 s 结尾的复数加 <b>'s</b>：children's books，women's clothes",
+      "<b>物</b>多用 <b>of</b>：the name of the street，the end of the month"
+     ],
+     "why": [
+      "撇号位置告诉读者“几个人”：my sister's room（一个姐姐的房间）/ my sisters' room（几个姐姐共用的房间）。口语里两者读音一样，只有写的时候能区分。"
+     ],
+     "zh": [
+      "中文“的”什么都能接：“汤姆的车”“街的名字”。英语人用 's，物多用 of —— 说 <s>the street's name</s> 不算错，但 the name of the street 更自然。"
+     ],
+     "ex": [
+      [
+       "This is Tom's car.",
+       "这是汤姆的车。"
+      ],
+      [
+       "My parents' house is near here.",
+       "我父母的房子就在附近。"
+      ],
+      [
+       "The children's toys are everywhere.",
+       "孩子们的玩具到处都是。"
+      ],
+      [
+       "What's the name of this street?",
+       "这条街叫什么名字？"
+      ]
+     ],
+     "err": [
+      [
+       "my parents's house",
+       "my parents' house",
+       "以 s 结尾的复数只加撇号"
+      ],
+      [
+       "childrens' books",
+       "children's books",
+       "children 不以 s 结尾"
+      ]
+     ],
+     "sum": "单数 's；s 结尾的复数只加 '；其他复数 's；物多用 of。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "This is my ___ room.（父母的）",
+       "o": [
+        "parent's",
+        "parents'",
+        "parents's",
+        "parents"
+       ],
+       "a": 1,
+       "e": "以 s 结尾的复数名词，所有格只加撇号：parents' room。parent's 是一个家长的。"
+      },
+      {
+       "t": "c",
+       "q": "Where are the ___ toys?",
+       "o": [
+        "childrens'",
+        "children's",
+        "childs'",
+        "children"
+       ],
+       "a": 1,
+       "e": "不以 s 结尾的复数（children）照常加 's：children's toys。"
+      },
+      {
+       "t": "f",
+       "q": "We meet at the end ___ the month.",
+       "a": [
+        "of"
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "这是我姐姐的车。",
+       "a": [
+        "This is my sister's car.",
+        "It's my sister's car.",
+        "That's my sister's car.",
+        "This is my older sister's car."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "kid"
+    },
+    {
+     "t": "word",
+     "w": "body"
+    },
+    {
+     "t": "word",
+     "w": "information"
+    },
+    {
+     "t": "word",
+     "w": "nothing"
+    },
+    {
+     "t": "word",
+     "w": "ago"
+    },
+    {
+     "t": "word",
+     "w": "lead"
+    },
+    {
+     "t": "word",
+     "w": "this is …",
+     "s": [
+      [
+       "",
+       "（介绍/电话）我是……；这位是……"
+      ]
+     ],
+     "x": [
+      "Hello, this is Anna.",
+      "你好，我是安娜。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "the end of",
+     "s": [
+      [
+       "",
+       "……的结尾"
+      ]
+     ],
+     "x": [
+      "at the end of the month",
+      "在月底"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "in front of",
+     "s": [
+      [
+       "",
+       "在……前面"
+      ]
+     ],
+     "x": [
+      "in front of the house",
+      "在房子前面"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "These are my sister's shoes.",
+     "zh": "这些是我姐姐的鞋。",
+     "focus": "sister's 结尾 /z/"
+    },
+    {
+     "t": "c",
+     "q": "打电话时说“我是安娜”：",
+     "o": [
+      "I am Anna.",
+      "This is Anna.",
+      "Here is Anna.",
+      "It's me Anna."
+     ],
+     "a": 1,
+     "e": "打电话报自己的名字说 This is Anna。I am Anna 用于当面自我介绍。"
+    },
+    {
+     "t": "o",
+     "a": "These are my sister's shoes.",
+     "zh": "这些是我姐姐的鞋。"
+    },
+    {
+     "t": "dict",
+     "a": "These are my sister's shoes."
+    },
+    {
+     "t": "tr",
+     "zh": "咖啡馆在银行前面。",
+     "a": [
+      "The café is in front of the bank.",
+      "The cafe is in front of the bank."
+     ]
+    },
+    {
+     "t": "write",
+     "prompt": "用英语写 4–5 句话介绍你的家：家里有几个人、你们各有什么东西（用上 my / mine、's、复数）。",
+     "hint": "检查清单：复数加 s 了吗？所有格撇号位置对吗？my 和 mine 用对了吗？",
+     "focus": "plural nouns, possessives 's / s', my vs mine, countable vs uncountable",
+     "model": "There are four people in my family. My father has a car, and my mother has a lot of books. My brother's room is small, but mine is big. We have two cats. Their names are Mimi and Coco."
+    },
+    {
+     "t": "sum",
+     "points": [
+      "this / these 近，that / those 远；打电话说 This is …。",
+      "<b>重点</b>：所有格 —— Tom's，parents'，children's；物多用 of。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.4.6",
+   "title": "单元阅读：A House with a Garden",
+   "story": true,
+   "steps": [
+    {
+     "t": "read",
+     "title": "A House with a Garden",
+     "note": "先关掉译文读一遍，只用学过的词和本单元的重点。读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "lines": [
+      [
+       "Anna and her husband have two kids, a boy and a girl.",
+       "安娜和丈夫有两个孩子，一男一女。"
+      ],
+      [
+       "The family has a new house near the city.",
+       "这家人在城市附近有了一栋新房子。"
+      ],
+      [
+       "The house is old, but it has a big garden.",
+       "房子很旧，但有一个大花园。"
+      ],
+      [
+       "The garden is the kids' favorite place.",
+       "花园是孩子们最喜欢的地方。"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "Anna needs some information about schools, so she asks a neighbor for advice.",
+       "安娜需要一些关于学校的信息，于是向一位邻居请教。"
+      ],
+      [
+       "The neighbor, Mrs. Green, is very kind.",
+       "邻居格林太太人很好。"
+      ],
+      [
+       "She gives Anna a piece of paper with the names of three schools.",
+       "她给了安娜一张纸，上面写着三所学校的名字。"
+      ],
+      [
+       "\"The school on this street is the best one,\" she says. \"My son goes there by bus.\"",
+       "“这条街上的学校最好，”她说，“我儿子坐公交车去那儿上学。”"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "In the evening, the family has dinner in the garden.",
+       "晚上，一家人在花园里吃晚饭。"
+      ],
+      [
+       "The boy loses one of his shoes, and the girl finds it under a tree.",
+       "男孩丢了一只鞋，女孩在一棵树下找到了。"
+      ],
+      [
+       "\"Is this yours?\" she asks. \"Yes, it's mine!\" he says.",
+       "“这是你的吗？”她问。“是，是我的！”他说。"
+      ],
+      [
+       "It's the end of a long day, and everyone goes to bed early.",
+       "漫长的一天结束了，大家都早早上床睡觉。"
+      ]
+     ]
+    },
+    {
+     "t": "c",
+     "q": "What does the new house have?",
+     "o": [
+      "a swimming pool",
+      "a big garden",
+      "a new kitchen"
+     ],
+     "a": 1,
+     "e": "The house is old, but it has a big garden：有一个大花园。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "Why does Anna talk to Mrs. Green?",
+     "o": [
+      "She needs a piece of cake.",
+      "She needs information about schools.",
+      "She wants to buy her house."
+     ],
+     "a": 1,
+     "e": "Anna needs some information about schools：她想了解学校的信息。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "How does Mrs. Green's son go to school?",
+     "o": [
+      "by bus",
+      "by car",
+      "on foot"
+     ],
+     "a": 0,
+     "e": "My son goes there by bus：坐公交车上学。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "Where does the girl find the shoe?",
+     "o": [
+      "at school",
+      "under a tree",
+      "in the house"
+     ],
+     "a": 1,
+     "e": "The girl finds it under a tree：在一棵树下找到的。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She needs some information.",
+      "She needs some informations.",
+      "She needs an information."
+     ],
+     "a": 0,
+     "e": "information 不可数：不加 a，不加 s。",
+     "rdq": true
+    },
+    {
+     "t": "tr",
+     "zh": "她给了安娜一张纸。",
+     "a": [
+      "She gives Anna a piece of paper.",
+      "She gives a piece of paper to Anna."
+     ],
+     "rdq": true
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：不可数名词 information、advice、paper（纸）—— 用 some / a piece of。",
+      "冠词：a big garden（第一次提到）→ The garden（再提到）；by bus、go to bed 不加冠词。",
+      "代词：yours / mine 后面不加名词；the kids' favorite place（复数所有格 s'）。"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": {
+  "n": 20,
+  "extra": [
+   {
+    "t": "c",
+    "q": "woman 的复数是？",
+    "o": [
+     "womans",
+     "women",
+     "womens",
+     "woman"
+    ],
+    "a": 1,
+    "e": "woman 的复数是 women（只改元音），不能再加 s。"
+   },
+   {
+    "t": "c",
+    "q": "I need some ___.",
+    "o": [
+     "informations",
+     "information",
+     "an information",
+     "information's"
+    ],
+    "a": 1,
+    "e": "information 不可数，不能加 s、不能用 an。"
+   },
+   {
+    "t": "c",
+    "q": "How ___ water do you drink?",
+    "o": [
+     "many",
+     "much",
+     "lot",
+     "few"
+    ],
+    "a": 1,
+    "e": "water 不可数，用 How much。"
+   },
+   {
+    "t": "c",
+    "q": "She is ___ honest person.",
+    "o": [
+     "a",
+     "an",
+     "the",
+     "/"
+    ],
+    "a": 1,
+    "e": "honest 的 h 不发音，读音以元音开头，用 an。"
+   },
+   {
+    "t": "c",
+    "q": "We go to school by ___ bus.",
+    "o": [
+     "a",
+     "the",
+     "/",
+     "an"
+    ],
+    "a": 2,
+    "e": "by + 交通工具时不加冠词：by bus、by car、by train。"
+   },
+   {
+    "t": "c",
+    "q": "This bag is ___.",
+    "o": [
+     "her",
+     "hers",
+     "she",
+     "herself"
+    ],
+    "a": 1,
+    "e": "放在句末、后面没有名词时用名词性物主代词 hers。her 后面必须接名词。"
+   },
+   {
+    "t": "c",
+    "q": "Look at ___ birds in the sky.",
+    "o": [
+     "this",
+     "that",
+     "those",
+     "it"
+    ],
+    "a": 2,
+    "e": "birds 是复数，指示词也要复数：those（那些）。this / that 是单数，it 不能当限定词。"
+   },
+   {
+    "t": "f",
+    "q": "Tom ___ (Tom 的) car is red.",
+    "a": [
+     "Tom's"
+    ]
+   },
+   {
+    "t": "o",
+    "a": "He is a friend of mine.",
+    "zh": "他是我的一个朋友。"
+   },
+   {
+    "t": "o",
+    "a": "How many people are coming?",
+    "zh": "来几个人？"
+   }
+  ]
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Please put both ___ under the table.",
+   "o": [
+    "box",
+    "boxies",
+    "boxes",
+    "boxs"
+   ],
+   "e": "both 指两个，box 以 x 结尾，复数加 es，不能只加 s。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Two ___ work here at night.",
+   "o": [
+    "man",
+    "mens",
+    "mans",
+    "men"
+   ],
+   "e": "two 后要用复数。man 变 men，不能在两种词形后加 s。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "We have one long day and two short ___ this week.",
+   "o": [
+    "dayes",
+    "daies",
+    "day",
+    "days"
+   ],
+   "e": "day 的 y 前是元音字母 a，复数保留 y，只加 s。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "We need both buses today. One ___ is for the students.",
+   "o": [
+    "the buses",
+    "of the bus",
+    "of buses",
+    "of the buses"
+   ],
+   "e": "从已提到的两辆车里选一辆，用 of the buses，bus 是单数。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "One of my friends ___ the night bus every day.",
+   "o": [
+    "take",
+    "taking",
+    "takes",
+    "to take"
+   ],
+   "e": "主语中心是 one，习惯动作用 takes。friends 不决定谓语形式。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "This little tree has only three ___.",
+   "o": [
+    "leaves",
+    "leafs",
+    "leafes",
+    "leaf"
+   ],
+   "e": "three 后用复数。把 leaf 末尾的 f 改成 ves，不能直接加 s。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "This program is for two ___ (family).",
+   "a": [
+    "families"
+   ],
+   "e": "two 后要用复数。family 的 y 前是辅音字母 l，要把 y 改成 i 再加 es，不能直接加 s。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "I can see three ___ (mouse) in the photo.",
+   "a": [
+    "mice"
+   ],
+   "e": "three 后要用复数。mouse 的复数是 mice，不能按一般规则写成 mouses。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "这两栋房子里，有一栋离学校很远。",
+   "a": [
+    "One of these two houses is far from the school.",
+    "One of the two houses is far from the school."
+   ],
+   "e": "用 one of 从两栋房子中选一栋。two 后写 houses，谓语跟着 one，写 is。far from 表示离某处远。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "两辆公交车都晚点了。",
+   "a": [
+    "Both buses are late.",
+    "The two buses are both late."
+   ],
+   "e": "bus 以 s 结尾，复数加 es。both 可以放在 buses 前，也可以放在 are 后，谓语仍用 are。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "I want to read one of your books.",
+   "zh": "我想读你的一本书。",
+   "e": "先排出 want to read，再把 one of your books 放在 read 后作宾语。of 后是作为一组的书，所以 books 要用复数。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "We provide services for lots of people.",
+   "e": "services 指提供的多种服务，要写复数。lots of 表示许多，people 已是复数，别再加 s。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We need ___ for the new house.",
+   "o": [
+    "furniture",
+    "furnitures",
+    "two furniture",
+    "a furniture"
+   ],
+   "e": "furniture 是不可数名词，不能加 s，也不能直接用 a 或数字。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We need two ___ of information: the time and the place.",
+   "o": [
+    "pieces'",
+    "piece's",
+    "piece",
+    "pieces"
+   ],
+   "e": "information 不可数，two 数的是 pieces，复数不用撇号。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We can play a game after we do ___.",
+   "o": [
+    "a homework",
+    "two homework",
+    "our homeworks",
+    "our homework"
+   ],
+   "e": "homework 不可数，可以加 our，不能加 s、a 或直接加数字。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "How ___ games can we play before lunch?",
+   "o": [
+    "some",
+    "much",
+    "any",
+    "many"
+   ],
+   "e": "games 是可数复数，问数量用 How many。much 问不可数量。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "There isn't ___ water in this glass.",
+   "o": [
+    "few",
+    "several",
+    "many",
+    "much"
+   ],
+   "e": "否定句可用 much 修饰不可数的 water，其余选项修饰可数复数。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I have ___ news for you.",
+   "o": [
+    "any",
+    "a",
+    "some",
+    "many"
+   ],
+   "e": "肯定句用 some 表示有些，any 常用于否定句。news 不可数。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Please bring me two ___ (glass) of water.",
+   "a": [
+    "glasses"
+   ],
+   "e": "water 不可数，这里数的是杯子。glass 以 s 结尾，复数加 es，别把复数加在 water 上。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "There aren't ___ books in this box at all. (Use 'some' or 'any'.)",
+   "a": [
+    "any"
+   ],
+   "e": "aren't 和 at all 表示一本书也没有，用 any。some 通常用在肯定句里表示有一些。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我父亲能给你两条建议。",
+   "a": [
+    "My father can give you two pieces of advice.",
+    "My father can give two pieces of advice to you."
+   ],
+   "e": "advice 不可数，给建议计数时用 two pieces of advice。you 可以紧跟 give，或放在句末用 to 引出。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "你每天工作多少小时？",
+   "a": [
+    "How many hours do you work every day?",
+    "How many hours a day do you work?"
+   ],
+   "e": "这里问的是几个小时。hour 可数，要用 How many hours，不能用 How much hours。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "How much money do you need for the bus?",
+   "zh": "你坐公交车需要多少钱？",
+   "e": "money 不可数，把 How much money 整体放在句首，再接 do you need。别把 money 拆到 need 后面。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "I often listen to music at night.",
+   "e": "写出 listen to 里的 to。music 在这里指音乐，不可数，不能写成 musics。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Can I have ___ before I go to work?",
+   "o": [
+    "an apple and an glass of water",
+    "an apple and a glass of water",
+    "a apple and a glass of water",
+    "a apple and an glass of water"
+   ],
+   "e": "apple 以元音音素开头，用 an。glass 以 /ɡ/ 开头，用 a。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "You don't need to come back, so buy ___.",
+   "o": [
+    "one-way ticket",
+    "an one-way ticket",
+    "a one-way ticket",
+    "a one-way tickets"
+   ],
+   "e": "one-way 以 /w/ 开头，用 a。单数 ticket 需要限定词。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "You need ___ for this job.",
+   "o": [
+    "an MBAs",
+    "a MBA",
+    "a MBAs",
+    "an MBA"
+   ],
+   "e": "MBA 的 M 读 /em/，开头是元音。an 后用单数 MBA。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The city is far from here, but we can get there ___ in an hour.",
+   "o": [
+    "by the car",
+    "by an car",
+    "by a car",
+    "by car"
+   ],
+   "e": "表示交通方式时用 by car，car 前不加冠词。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Can you ___? We have time for one game.",
+   "o": [
+    "play a chess",
+    "play an chess",
+    "play chess",
+    "play the chess"
+   ],
+   "e": "chess 在这里指棋类活动。play chess 中不加冠词。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I can't sleep well ___.",
+   "o": [
+    "at the night",
+    "at a night",
+    "at an night",
+    "at night"
+   ],
+   "e": "at night 是固定搭配，表示在夜里，night 前不加冠词。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "I need ___ uniform for my new job. (Use 'a' or 'an'.)",
+   "a": [
+    "a"
+   ],
+   "e": "uniform 的首字母是 u，开头读的却是辅音 /j/，因此用 a。按首字母写 an 会出错。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Do you often have ___ at home or at school? (Use 'lunch', 'a lunch' or 'the lunch'.)",
+   "a": [
+    "lunch"
+   ],
+   "e": "这里问平时在哪里吃午饭，直接说 have lunch。说某一顿特定的午饭时才需要用 the lunch。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "午饭后我们有一个小时。",
+   "a": [
+    "We have an hour after lunch.",
+    "We have one hour after lunch.",
+    "After lunch, we have an hour."
+   ],
+   "e": "hour 的 h 不发音，因此说 an hour。也可用 one 表示数量。after lunch 说的是用餐时间，lunch 前不加冠词。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我父亲在家学英语。",
+   "a": [
+    "My father studies English at home.",
+    "At home, my father studies English."
+   ],
+   "e": "English 是语言名，前面不加 the。at home 表示在家，home 前也不加冠词。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "We can meet after dinner.",
+   "zh": "我们可以晚饭后见面。",
+   "e": "can 后接动词原形 meet，时间放在后面。after dinner 指吃完晚饭以后，dinner 前不用加冠词。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "I meet a friend for lunch every week.",
+   "e": "friend 的开头是辅音 /f/，前面有 a。for lunch 里的 lunch 是餐名，直接写。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "My father is at the station now. We can meet ___ there.",
+   "o": [
+    "he",
+    "him",
+    "his",
+    "he's"
+   ],
+   "e": "见面对象作 meet 的宾语，用 him。he 是主格，his 表所属。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Can our teacher come with you and ___?",
+   "o": [
+    "my",
+    "I",
+    "I'm",
+    "me"
+   ],
+   "e": "you 和 me 都跟在介词 with 后。这里用宾格 me，不能用主格 I。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "___ want to learn more about this city.",
+   "o": [
+    "We",
+    "Us",
+    "We're",
+    "Our"
+   ],
+   "e": "want 前缺主语，用 We。Us 是宾格，We're 会多出一个 are。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "I know where my books are. Do you know where ___ are?",
+   "o": [
+    "you're",
+    "yourself",
+    "your",
+    "yours"
+   ],
+   "e": "yours 指你的书。your 要接名词，you're 已含 are。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "This company provides a good service, but I don't know ___ name.",
+   "o": [
+    "it's",
+    "itself",
+    "its",
+    "it"
+   ],
+   "e": "its name 指这家公司的名字。it's 含有动词，不能用来修饰名词。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "We can meet in ___ room. It is big.",
+   "o": [
+    "we",
+    "us",
+    "our",
+    "ours"
+   ],
+   "e": "room 前需要 our 表所属。ours 单独用，we 和 us 不表所属。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "We need help. Can you show ___ (we) the way?",
+   "a": [
+    "us"
+   ],
+   "e": "show 后面先接接受帮助的人，再接 the way。这里的人是动作的对象，所以 we 要变成 us。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "The big room is our room. The small room is ___ (they).",
+   "a": [
+    "theirs"
+   ],
+   "e": "空后没有名词，用 theirs 代替 their room。their 后要接名词，them 只作宾格。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "她可以和我一起去学校。",
+   "a": [
+    "She can go to school with me.",
+    "She can go with me to school."
+   ],
+   "e": "句首的她是主语，用 She。跟在介词 with 后的我要用宾格 me，不能写 with I。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我的一个朋友在这家公司工作。",
+   "a": [
+    "A friend of mine works at this company.",
+    "One of my friends works for this company."
+   ],
+   "e": "a friend of 后用 mine，不能用 my。也可说 one of my friends，这时 my 后接复数名词。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Do you know their names?",
+   "zh": "你知道他们的名字吗？",
+   "e": "一般疑问句先用 Do you know，再接宾语 their names。their 修饰 names，不能把两词倒过来。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "I can do the work by myself.",
+   "e": "by myself 表示独自完成，和主语 I 对应。不要写成 by me，也别把 myself 拆开。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "I have two maps here. Can we use ___ maps to find the city?",
+   "o": [
+    "this",
+    "those",
+    "that",
+    "these"
+   ],
+   "e": "here 指身边，maps 是复数，选 these。those 指较远处。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Can you see ___ car over there?",
+   "o": [
+    "those",
+    "that",
+    "this",
+    "these"
+   ],
+   "e": "over there 指远处，car 是单数，用 that。this 指近处。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "We have one dog. ___ name is Max.",
+   "o": [
+    "Our dogs'",
+    "Our dog's",
+    "Our dogs's",
+    "Our dog"
+   ],
+   "e": "只有一只狗，dog 后加 's。dogs' 是复数所有格。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "All four ___ books are on this table.",
+   "o": [
+    "students",
+    "student's",
+    "students'",
+    "students's"
+   ],
+   "e": "four 对应复数 students。词尾已有 s，表示所属时只加撇号。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Two women are here for their bags. Please put both ___ bags in the car.",
+   "o": [
+    "women's",
+    "women'",
+    "woman's",
+    "womens'"
+   ],
+   "e": "两位女士用 women。词尾没有 s，所有格加 's。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "I need the books over there. Can you bring ___ to me?",
+   "o": [
+    "these",
+    "that",
+    "this",
+    "those"
+   ],
+   "e": "远处的几本书用 those 指代。these 指近处，that 是单数。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Look at ___ photo in my hand. (Use 'this', 'that', 'these' or 'those'.)",
+   "a": [
+    "this"
+   ],
+   "e": "照片在说话人手里，而且只有一张，用近处单数 this。these 指多张，that 指较远处。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "The front ___ the car is black, but the back is white.",
+   "a": [
+    "of"
+   ],
+   "e": "the front of the car 表示汽车的前部。把部位放在 of 前，整体放在 of 后。from 表示来源，放在这里不能表达所属。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "你想用这支笔吗？",
+   "a": [
+    "Do you want to use this pen?",
+    "Would you like to use this pen?"
+   ],
+   "e": "用 this 指近处的一支笔。those 指远处的多个物品，these 也得和复数名词搭配。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "那些书是孩子们的。",
+   "a": [
+    "Those books are the children's.",
+    "Those are the children's books."
+   ],
+   "e": "those 指远处的多本书。children 已是复数，词尾没有 s，所有格要加 's，不能写成 childrens'。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "I like the end of this story.",
+   "zh": "我喜欢这个故事的结尾。",
+   "e": "先排 I like，再接喜欢的事物 the end of this story。the end 在 of 前，this story 在 of 后，顺序不能颠倒。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "Both teams' names are on the board.",
+   "e": "both 指两支队，teams 是复数。撇号放在 s 后面，teams' names 表示两支队各自的名字。"
+  }
+ ]
+}

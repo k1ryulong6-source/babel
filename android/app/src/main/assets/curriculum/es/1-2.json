@@ -1,0 +1,2746 @@
+{
+ "id": "es.1.2",
+ "title": "你好，我是……",
+ "goal": "问候、ser、主语代词、名词的性、冠词、数字 0–10：能做简单的自我介绍",
+ "lessons": [
+  {
+   "id": "es.1.2.1",
+   "title": "自我介绍：llamarse",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "开学第一天",
+     "lines": [
+      [
+       "A",
+       "Hola, me llamo Ana. ¿Cómo te llamas?",
+       "你好，我叫安娜。你叫什么名字？"
+      ],
+      [
+       "B",
+       "Me llamo Wang Lei. Soy estudiante.",
+       "我叫王磊。我是学生。"
+      ],
+      [
+       "A",
+       "Encantada. Yo soy profesora.",
+       "很高兴认识你。我是老师。"
+      ],
+      [
+       "B",
+       "Mucho gusto.",
+       "很高兴认识您。"
+      ]
+     ],
+     "note": "先听一遍。这一课学会：说自己叫什么、问别人叫什么，以及什么时候用「你」、什么时候用「您」。"
+    },
+    {
+     "t": "key",
+     "title": "“我叫……”：me llamo / te llamas / se llama",
+     "what": [
+      "西语不说“我的名字是”，而是说 <b>Me llamo</b> + 名字。",
+      "<b>me llamo</b> 我叫 · <b>te llamas</b> 你叫 · <b>se llama</b> 他 / 她 / 您叫",
+      "问名字：<i>¿Cómo te llamas?</i>（对熟人）/ <i>¿Cómo se llama usted?</i>（对长辈、陌生人）"
+     ],
+     "why": [
+      "llamar 是“叫、称呼”，llamarse 字面是“把<b>自己</b>叫作”。前面的 me / te / se 就是“自己”：我把自己叫作 → me llamo。",
+      "所以问名字用 <b>cómo</b>（怎样称呼你自己），而不是 qué（什么）。"
+     ],
+     "zh": [
+      "中文“我叫王磊”的“叫”后面直接是名字；西语多了一个“自己”（me / te / se），而且它放在动词<b>前面</b>。"
+     ],
+     "ex": [
+      [
+       "Me llamo Lucía.",
+       "我叫露西娅。"
+      ],
+      [
+       "¿Cómo te llamas?",
+       "你叫什么名字？"
+      ],
+      [
+       "Él se llama Pablo.",
+       "他叫巴勃罗。"
+      ],
+      [
+       "¿Cómo se llama tu profesora?",
+       "你的老师（女）叫什么？"
+      ]
+     ],
+     "err": [
+      [
+       "¿Qué te llamas?",
+       "¿Cómo te llamas?",
+       "问名字用 cómo"
+      ],
+      [
+       "Yo llamo Ana.",
+       "Me llamo Ana.",
+       "少了 me（自己）"
+      ],
+      [
+       "Me llama Ana.",
+       "Me llamo Ana.",
+       "我 → llamo，词尾 -o"
+      ]
+     ],
+     "sum": "<b>Me llamo</b> + 名字；问名字用 <b>¿Cómo te llamas?</b>",
+     "drill": [
+      {
+       "t": "c",
+       "q": "对同学说“你叫什么名字？”",
+       "o": [
+        "¿Cómo te llamas?",
+        "¿Qué te llamas?",
+        "¿Cómo llamas?",
+        "¿Cómo me llamo?"
+       ],
+       "a": 0,
+       "e": "问名字用 cómo；对同学用 te llamas。"
+      },
+      {
+       "t": "c",
+       "q": "—¿Cómo te llamas? —___ Pedro.",
+       "o": [
+        "Me llamo",
+        "Te llamas",
+        "Se llama",
+        "Llamo"
+       ],
+       "a": 0,
+       "e": "说自己的名字用 me llamo（我叫）。te llamas 是“你叫”，se llama 是“他 / 您叫”；只说 llamo 少了 me，意思变成“我打电话”。"
+      },
+      {
+       "t": "f",
+       "q": "Ella se ___ Carmen.",
+       "a": [
+        "llama"
+       ],
+       "e": "她 → se llama。"
+      },
+      {
+       "t": "tr",
+       "zh": "我叫王丽。",
+       "a": [
+        "Me llamo Wang Li.",
+        "Soy Wang Li."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "key",
+     "title": "“你”和“您”：tú 与 usted",
+     "what": [
+      "西语的“你”分两种：",
+      "<b>tú</b>：朋友、同学、家人、小孩 —— 动词用“你”的形式：<i>te llamas, eres</i>",
+      "<b>usted</b>：长辈、陌生人、顾客、上司 —— 动词用<b>第三人称</b>，和“他 / 她”一样：<i>se llama, es</i>"
+     ],
+     "why": [
+      "usted 来自古老的 vuestra merced（“阁下”），本来就是第三人称的称呼，所以动词至今按“他”变。",
+      "书面常缩写成 Ud.。"
+     ],
+     "zh": [
+      "中文“你 / 您”只换一个字，动词不变；西语换成 usted 后，<b>动词也要跟着变</b>成第三人称。",
+      "西班牙年轻人之间几乎都用 tú；拿不准时先用 usted，对方说 <i>Puedes tutearme</i>（可以用 tú 称呼我）再换。"
+     ],
+     "ex": [
+      [
+       "¿Cómo te llamas?",
+       "你叫什么？（对同学）"
+      ],
+      [
+       "¿Cómo se llama usted?",
+       "您贵姓？（对老师、长辈）"
+      ],
+      [
+       "¿Usted es el señor García?",
+       "您是加西亚先生吗？"
+      ]
+     ],
+     "err": [
+      [
+       "¿Cómo te llama usted?",
+       "¿Cómo se llama usted?",
+       "usted 配第三人称 se llama"
+      ],
+      [
+       "Usted eres profesor.",
+       "Usted es profesor.",
+       "usted 配 es"
+      ]
+     ],
+     "sum": "<b>usted = 您</b>，动词和“他 / 她”一样。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "在酒店前台问一位老先生的名字：",
+       "o": [
+        "¿Cómo te llamas?",
+        "¿Cómo se llama usted?",
+        "¿Cómo te llama usted?",
+        "¿Cómo llamas tú?"
+       ],
+       "a": 1,
+       "e": "对陌生的长辈用 usted：¿Cómo se llama usted?。te llamas 对熟人用；te 和 usted 不能混在一起，¿Cómo llamas tú? 少了 te。"
+      },
+      {
+       "t": "c",
+       "q": "Usted ___ de México, ¿verdad?",
+       "o": [
+        "eres",
+        "es",
+        "soy",
+        "son"
+       ],
+       "a": 1,
+       "e": "usted 配第三人称 es。"
+      },
+      {
+       "t": "tr",
+       "zh": "您叫什么名字？",
+       "a": [
+        "¿Cómo se llama usted?",
+        "¿Cómo se llama?",
+        "¿Cuál es su nombre?"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "几句离不开的礼貌话",
+     "body": [
+      "请求时句末加 <b>por favor</b>（请）。",
+      "别人说 <i>Gracias</i>，回答 <b>De nada</b>（不客气）。",
+      "<b>Vale</b> 是西班牙口语的“好的、行”，拉美多说 <i>Está bien</i>。"
+     ],
+     "ex": [
+      [
+       "Un café, por favor.",
+       "请来一杯咖啡。"
+      ],
+      [
+       "—Gracias. —De nada.",
+       "“谢谢。”“不客气。”"
+      ],
+      [
+       "—¿Vamos? —Vale.",
+       "“走吗？”“好。”"
+      ]
+     ],
+     "check": {
+      "t": "f",
+      "q": "—Gracias. —De ___.",
+      "a": [
+       "nada"
+      ],
+      "e": "de nada：不客气。"
+     }
+    },
+    {
+     "t": "word",
+     "w": "nombre",
+     "hint": "和英语 name 同源。nombre 是“名”，姓是 apellido"
+    },
+    {
+     "t": "word",
+     "w": "señor"
+    },
+    {
+     "t": "word",
+     "w": "amigo"
+    },
+    {
+     "t": "word",
+     "w": "estudiante",
+     "hint": "estudi（学习）+ ante（……的人）；男女同形：el / la estudiante"
+    },
+    {
+     "t": "word",
+     "w": "profesor",
+     "hint": "女老师是 profesora；重音在最后：pro-fe-SOR"
+    },
+    {
+     "t": "word",
+     "w": "compañero",
+     "hint": "com（一起）+ pañ（面包）：一起吃面包的人 → 同伴，和英语 company 同源；ñ 读 ny"
+    },
+    {
+     "t": "word",
+     "w": "de nada",
+     "hint": "字面“为了没什么” → 不客气"
+    },
+    {
+     "t": "word",
+     "w": "por favor",
+     "hint": "字面“作为恩惠” → 请"
+    },
+    {
+     "t": "word",
+     "w": "vale",
+     "hint": "西班牙口语“好的、行”；拉美更常说 está bien"
+    },
+    {
+     "t": "word",
+     "w": "¿Cómo te llamas?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "你叫什么名字？"
+      ]
+     ],
+     "x": [
+      "—¿Cómo te llamas? —Me llamo Pablo.",
+      "“你叫什么？”“我叫巴勃罗。”"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "Me llamo …",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "我叫……"
+      ]
+     ],
+     "x": [
+      "Me llamo Wang Lei, mucho gusto.",
+      "我叫王磊，很高兴认识你。"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "¿Y usted?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "您呢？"
+      ]
+     ],
+     "x": [
+      "Estoy bien, gracias. ¿Y usted?",
+      "我很好，谢谢。您呢？"
+     ],
+     "tt": "常用表达",
+     "hint": "对朋友说 ¿Y tú?"
+    },
+    {
+     "t": "speak",
+     "text": "Hola, me llamo Ana. Encantada.",
+     "zh": "你好，我叫安娜。很高兴认识你。",
+     "focus": "llamo 的 ll 读得像“呀”的开头；重音在 LLA"
+    },
+    {
+     "t": "dict",
+     "a": "Hola, me llamo Ana."
+    },
+    {
+     "t": "f",
+     "q": "Un café, por ___.",
+     "a": [
+      "favor"
+     ]
+    },
+    {
+     "t": "c",
+     "q": "女生说“很高兴认识你”：",
+     "o": [
+      "Encantado.",
+      "Encantada.",
+      "Encantados.",
+      "Encanta."
+     ],
+     "a": 1,
+     "e": "encantado 随说话人自己的性别变化，女生说 encantada。"
+    },
+    {
+     "t": "tr",
+     "zh": "你好，我叫安娜。你叫什么名字？",
+     "a": [
+      "Hola, me llamo Ana. ¿Cómo te llamas?",
+      "Hola, soy Ana. ¿Cómo te llamas?"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Me llamo Ana y soy estudiante.",
+     "zh": "我叫安娜，我是学生。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：说名字 <i>Me llamo …</i>；问名字 <i>¿Cómo te llamas?</i>（用 cómo，不用 qué）。",
+      "<b>重点</b>：tú 对熟人，usted 对长辈和陌生人；usted 的动词和“他 / 她”同形：<i>se llama, es</i>。",
+      "por favor 请 · gracias 谢谢 · de nada 不客气 · vale 好的。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.2.2",
+   "title": "主语代词与 ser",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "你是哪里人？",
+     "lines": [
+      [
+       "A",
+       "¿De dónde eres?",
+       "你是哪里人？"
+      ],
+      [
+       "B",
+       "Soy de China, de Shanghái. ¿Y tú?",
+       "我是中国人，上海的。你呢？"
+      ],
+      [
+       "A",
+       "Yo soy de Madrid. Ella es Yuki, es japonesa.",
+       "我是马德里人。她是由纪，日本人。"
+      ],
+      [
+       "C",
+       "Hola. Somos compañeros de clase.",
+       "你好。我们是同班同学。"
+      ]
+     ],
+     "note": "这一课学会：我、你、他……这些代词，以及最重要的动词 ser（是）。"
+    },
+    {
+     "t": "teach",
+     "title": "主语代词",
+     "body": [
+      "单数：<b>yo</b> 我 · <b>tú</b> 你 · <b>él</b> 他 · <b>ella</b> 她 · <b>usted</b> 您",
+      "复数：<b>nosotros</b> 我们 · <b>vosotros</b> 你们（西班牙）· <b>ellos</b> 他们 · <b>ellas</b> 她们 · <b>ustedes</b> 诸位",
+      "一群人里只要有一位男性就用阳性 nosotros / ellos；全是女性才用 nosotras / ellas。"
+     ],
+     "ex": [
+      [
+       "Ellos son Juan y María.",
+       "他们是胡安和玛丽亚。"
+      ],
+      [
+       "Ellas son Ana y Lucía.",
+       "她们是安娜和露西娅。"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "“胡安和玛丽亚”用哪个代词？",
+      "o": [
+       "ellos",
+       "ellas",
+       "nosotros",
+       "él"
+      ],
+      "a": 0,
+      "e": "有男有女用阳性 ellos。"
+     }
+    },
+    {
+     "t": "key",
+     "title": "ser（是）的变位 —— 必须背熟",
+     "what": [
+      "ser 是西语最常用、也最不规则的动词，六个形式要整个背下来：",
+      "yo <b>soy</b> · tú <b>eres</b> · él / ella / usted <b>es</b>",
+      "nosotros <b>somos</b> · vosotros <b>sois</b> · ellos / ellas / ustedes <b>son</b>"
+     ],
+     "why": [
+      "西语动词的词尾会随“谁”变化：一个动词有六个人称形式。听到 <i>somos</i> 就知道是“我们”，所以主语代词常常<b>省略</b>：",
+      "<i>Soy de China.</i> 比 <i>Yo soy de China.</i> 更自然；强调或对比时才说 yo：<i>Yo soy de Madrid, ¿y tú?</i>"
+     ],
+     "zh": [
+      "中文“是”永远是“是”；西语的“是”有六张脸。好消息：学会 ser 的这套“人称词尾”的感觉，以后所有动词都按同样的人称分六格。"
+     ],
+     "ex": [
+      [
+       "Soy estudiante.",
+       "我是学生。"
+      ],
+      [
+       "¿Eres de Pekín?",
+       "你是北京人吗？"
+      ],
+      [
+       "Somos amigos.",
+       "我们是朋友。"
+      ],
+      [
+       "Ellas son profesoras de inglés.",
+       "她们是英语老师。"
+      ]
+     ],
+     "err": [
+      [
+       "Yo es estudiante.",
+       "Yo soy estudiante.",
+       "yo → soy"
+      ],
+      [
+       "Nosotros son amigos.",
+       "Nosotros somos amigos.",
+       "nosotros → somos"
+      ],
+      [
+       "Ellos es de México.",
+       "Ellos son de México.",
+       "ellos → son"
+      ]
+     ],
+     "sum": "<b>soy, eres, es, somos, sois, son</b> —— 每天念三遍。",
+     "drill": [
+      {
+       "t": "f",
+       "q": "Nosotros ___ amigos. (ser)",
+       "a": [
+        "somos"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Tú ___ estudiante, ¿verdad?",
+       "o": [
+        "eres",
+        "es",
+        "soy",
+        "sois"
+       ],
+       "a": 0,
+       "e": "ser 的变位：tú → eres。es 对应 él / ella / usted，soy 是 yo，sois 是 vosotros。"
+      },
+      {
+       "t": "c",
+       "q": "Ellos ___ de México.",
+       "o": [
+        "es",
+        "son",
+        "somos",
+        "eres"
+       ],
+       "a": 1,
+       "e": "ellos（他们）→ son。es 是单数第三人称，somos 是“我们”，eres 是“你”。"
+      },
+      {
+       "t": "f",
+       "q": "María ___ española. (ser)",
+       "a": [
+        "es"
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "我们是同班同学。",
+       "a": [
+        "Somos compañeros de clase.",
+        "Nosotros somos compañeros de clase."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "key",
+     "title": "用 ser 说身份：职业不加冠词，国籍跟着性别变",
+     "what": [
+      "<b>ser de</b> + 地方 = 来自……：<i>Es de Pekín.</i>",
+      "ser + 职业：职业前<b>不加冠词</b>：<i>Soy profesor.</i>（不说 <s>Soy un profesor</s>）",
+      "国籍是形容词，要和人的<b>性别、单复数</b>一致，而且<b>小写</b>：chino / china / chinos / chinas；japonés / japonesa；español / española"
+     ],
+     "why": [
+      "职业、国籍在这里是在说“属于哪一类人”，西语把它当成形容词一样用，所以不加 un / una。只有加了修饰语才加冠词：<i>Es <b>un</b> profesor muy bueno.</i>（他是个很好的老师）"
+     ],
+     "zh": [
+      "中文“我是中国人”需要“人”；西语直接用形容词：<i>Soy chino / china.</i> 中文国籍不分男女，西语要分：男生 chino，女生 china。"
+     ],
+     "ex": [
+      [
+       "Ella es china. Es médica.",
+       "她是中国人，是医生。"
+      ],
+      [
+       "Él es español.",
+       "他是西班牙人。"
+      ],
+      [
+       "Somos de Shanghái.",
+       "我们是上海人。"
+      ],
+      [
+       "Es un profesor muy bueno.",
+       "他是一位很好的老师。（有修饰语才加 un）"
+      ]
+     ],
+     "err": [
+      [
+       "Soy un estudiante.",
+       "Soy estudiante.",
+       "职业前不加冠词"
+      ],
+      [
+       "Ella es chino.",
+       "Ella es china.",
+       "女性用 china"
+      ],
+      [
+       "Soy China.",
+       "Soy china / chino.",
+       "国籍形容词小写；China 是国家"
+      ]
+     ],
+     "sum": "职业不加冠词；国籍小写、跟着人变阴阳单复。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "“我是老师”最自然的说法：",
+       "o": [
+        "Soy un profesor.",
+        "Soy profesor.",
+        "Es profesor.",
+        "Yo es profesor."
+       ],
+       "a": 1,
+       "e": "说职业时不加冠词：Soy profesor。加 un 是在强调“一位（怎样的）老师”，Es / Yo es 主语和动词都对不上。"
+      },
+      {
+       "t": "c",
+       "q": "Yuki es ___.（日本人，女）",
+       "o": [
+        "japonés",
+        "japonesa",
+        "japoneses",
+        "Japón"
+       ],
+       "a": 1,
+       "e": "阴性 japonesa；去掉重音符号。"
+      },
+      {
+       "t": "tr",
+       "zh": "她是西班牙人，是医生。",
+       "a": [
+        "Es española y es médica.",
+        "Ella es española y es médica.",
+        "Es española. Es médica.",
+        "Ella es española. Es médica."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "yo"
+    },
+    {
+     "t": "word",
+     "w": "tú",
+     "hint": "带重音的 tú 是“你”；不带重音的 tu 是“你的”"
+    },
+    {
+     "t": "word",
+     "w": "él",
+     "hint": "带重音的 él 是“他”；不带重音的 el 是冠词"
+    },
+    {
+     "t": "word",
+     "w": "ella",
+     "hint": "ll 读 y 音：E-ya"
+    },
+    {
+     "t": "word",
+     "w": "usted",
+     "hint": "书面缩写 Ud.；动词用第三人称：usted es"
+    },
+    {
+     "t": "word",
+     "w": "nosotros",
+     "hint": "全是女性时用 nosotras"
+    },
+    {
+     "t": "word",
+     "w": "ellos",
+     "hint": "全是女性时用 ellas"
+    },
+    {
+     "t": "word",
+     "w": "español",
+     "hint": "也是“西班牙语”；阴性 española"
+    },
+    {
+     "t": "word",
+     "w": "chino"
+    },
+    {
+     "t": "word",
+     "w": "japonés"
+    },
+    {
+     "t": "word",
+     "w": "¿De dónde eres?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "你是哪里人？"
+      ]
+     ],
+     "x": [
+      "—¿De dónde eres? —Soy de China.",
+      "“你是哪里人？”“我是中国人。”"
+     ],
+     "tt": "常用表达",
+     "hint": "对长辈说 ¿De dónde es usted?"
+    },
+    {
+     "t": "word",
+     "w": "Soy de …",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "我来自……"
+      ]
+     ],
+     "x": [
+      "Soy de Cantón, en el sur de China.",
+      "我来自广州，在中国南方。"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "¿A qué te dedicas?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "你是做什么工作的？"
+      ]
+     ],
+     "x": [
+      "—¿A qué te dedicas? —Soy ingeniero.",
+      "“你做什么工作？”“我是工程师。”"
+     ],
+     "tt": "常用表达",
+     "hint": "比 ¿Cuál es tu profesión? 更口语"
+    },
+    {
+     "t": "speak",
+     "text": "Soy de China. ¿Y tú?",
+     "zh": "我是中国人。你呢？",
+     "focus": "¿Y tú? 句末语调上扬"
+    },
+    {
+     "t": "dict",
+     "a": "Somos compañeros de clase."
+    },
+    {
+     "t": "c",
+     "q": "Usted ___ profesora, ¿no?",
+     "o": [
+      "eres",
+      "es",
+      "soy",
+      "son"
+     ],
+     "a": 1,
+     "e": "usted 虽然意思是“您”，动词却用第三人称单数：Usted es。eres 是 tú 的形式。"
+    },
+    {
+     "t": "tr",
+     "zh": "你是哪里人？",
+     "a": [
+      "¿De dónde eres?",
+      "¿De dónde eres tú?"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Nosotros somos de China.",
+     "zh": "我们来自中国。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "主语代词：yo, tú, él, ella, usted / nosotros, vosotros, ellos, ellas, ustedes。",
+      "<b>重点</b>：ser —— soy, eres, es, somos, sois, son；主语常省略。",
+      "<b>重点</b>：职业前不加冠词；国籍小写并随性别、单复数变化。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.2.3",
+   "title": "名词的性与数",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "这是什么？",
+     "lines": [
+      [
+       "A",
+       "¿Qué es esto?",
+       "这是什么？"
+      ],
+      [
+       "B",
+       "Es un libro de español.",
+       "是一本西语书。"
+      ],
+      [
+       "A",
+       "¿Y esto?",
+       "这个呢？"
+      ],
+      [
+       "B",
+       "Es una foto de mi ciudad. Hay mucha gente.",
+       "是我家乡的照片。人很多。"
+      ]
+     ],
+     "note": "注意 un libro 和 una foto：为什么一个用 un、一个用 una？这一课就讲这个。"
+    },
+    {
+     "t": "key",
+     "title": "每个名词都有“性别”",
+     "what": [
+      "西语名词分<b>阳性</b>和<b>阴性</b>，和真实性别无关：libro（书）是阳性，mesa（桌子）是阴性。",
+      "规律：<b>-o</b> 结尾多为阳性；<b>-a</b> 结尾多为阴性；<b>-ción / -sión / -dad / -tad</b> 结尾一定是阴性；<b>-or</b> 多为阳性。",
+      "常见例外单独记：<b>el día, el mapa, el problema, el idioma</b>（-a 却是阳性）；<b>la mano, la foto, la moto, la radio</b>（-o 却是阴性）。"
+     ],
+     "why": [
+      "名词的性决定了跟它搭配的冠词、形容词、代词都要变：<i><b>el</b> libro nuev<b>o</b></i> / <i><b>la</b> mesa nuev<b>a</b></i>。一个名词的性记错，整句话就跟着错。",
+      "所以背名词时<b>连冠词一起背</b>：不背 libro，背 el libro。"
+     ],
+     "zh": [
+      "中文名词没有性别，“新书”“新桌子”的“新”不变；西语的“新”要跟着名词变：libro nuevo，mesa nueva。"
+     ],
+     "ex": [
+      [
+       "el libro · la mesa",
+       "书（阳）· 桌子（阴）"
+      ],
+      [
+       "la ciudad · la universidad · la canción",
+       "城市 · 大学 · 歌（都是阴性）"
+      ],
+      [
+       "el día · el problema · la mano",
+       "天 · 问题 · 手（例外）"
+      ],
+      [
+       "La ciudad es muy bonita.",
+       "这座城市很漂亮。（形容词跟着变 -a）"
+      ]
+     ],
+     "err": [
+      [
+       "el ciudad",
+       "la ciudad",
+       "-dad 一定是阴性"
+      ],
+      [
+       "la problema",
+       "el problema",
+       "-ma 结尾的希腊来源词多为阳性"
+      ],
+      [
+       "el mano",
+       "la mano",
+       "-o 结尾的例外"
+      ]
+     ],
+     "sum": "背名词连冠词：<b>el</b> día，<b>la</b> mano，<b>la</b> ciudad。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "ciudad 是阳性还是阴性？",
+       "o": [
+        "阳性",
+        "阴性"
+       ],
+       "a": 1,
+       "e": "-dad 结尾都是阴性：la ciudad。"
+      },
+      {
+       "t": "c",
+       "q": "哪个是阳性名词？",
+       "o": [
+        "mano",
+        "foto",
+        "día",
+        "ciudad"
+       ],
+       "a": 2,
+       "e": "día 以 -a 结尾却是阳性。"
+      },
+      {
+       "t": "c",
+       "q": "___ mesa",
+       "o": [
+        "el",
+        "la",
+        "los",
+        "un"
+       ],
+       "a": 1,
+       "e": "mesa 以 -a 结尾，是阴性单数，冠词用 la。el 配阳性，los 是阳性复数，un 是不定冠词而且是阳性。"
+      },
+      {
+       "t": "c",
+       "q": "___ problema",
+       "o": [
+        "el",
+        "la",
+        "una",
+        "las"
+       ],
+       "a": 0,
+       "e": "el problema 是例外。"
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "人的阴阳性",
+     "body": [
+      "表示人的名词，<b>-o 换成 -a</b> 就是女性：niño → niña，chico → chica，amigo → amiga。",
+      "辅音结尾的<b>加 -a</b>：profesor → profesora，español → española。",
+      "<b>-e / -ista</b> 结尾通常男女同形，靠冠词区分：el estudiante / la estudiante。"
+     ],
+     "ex": [
+      [
+       "Mi amiga es profesora.",
+       "我的朋友（女）是老师。"
+      ]
+     ],
+     "check": {
+      "t": "f",
+      "q": "un niño → una ___",
+      "a": [
+       "niña"
+      ]
+     }
+    },
+    {
+     "t": "key",
+     "title": "变复数；gente 是单数",
+     "what": [
+      "元音结尾 <b>+ s</b>：libro → libros，mesa → mesas。",
+      "辅音结尾 <b>+ es</b>：ciudad → ciudades，profesor → profesores。",
+      "-z 结尾变 <b>-ces</b>：lápiz → lápices。",
+      "冠词、形容词也一起变复数：<i>los chicos altos, las casas nuevas</i>。"
+     ],
+     "why": [
+      "西语里名词一变复数，跟它有关的词全都要变，这叫“性数一致”，是西语语法的地基。"
+     ],
+     "zh": [
+      "中文靠“们”“一些”表示复数，而且常常不标：“我有书”。西语必须标：<i>Tengo libros.</i>",
+      "但<b>gente</b>（人们）正相反：中文感觉是很多人，西语却是<b>阴性单数</b>：<i>La gente <b>es</b> simpática.</i> <b>persona</b> 也永远是阴性，哪怕说的是男人：<i>Él es una buena persona.</i>"
+     ],
+     "ex": [
+      [
+       "dos libros, tres mesas",
+       "两本书，三张桌子"
+      ],
+      [
+       "Las ciudades grandes son caras.",
+       "大城市（东西）贵。"
+      ],
+      [
+       "La gente es muy amable aquí.",
+       "这里的人很友善。"
+      ],
+      [
+       "Juan es una persona muy simpática.",
+       "胡安是个很好相处的人。"
+      ]
+     ],
+     "err": [
+      [
+       "La gente son amables.",
+       "La gente es amable.",
+       "gente 是单数"
+      ],
+      [
+       "dos ciudads",
+       "dos ciudades",
+       "辅音结尾加 -es"
+      ],
+      [
+       "Muchas gentes",
+       "Mucha gente",
+       "一般不用复数"
+      ]
+     ],
+     "sum": "元音 +s，辅音 +es，-z 变 -ces；<b>gente 单数、persona 阴性</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "ciudad 的复数是？",
+       "o": [
+        "ciudads",
+        "ciudades",
+        "ciudadas",
+        "ciudad"
+       ],
+       "a": 1,
+       "e": "以辅音结尾的名词复数加 -es：ciudad → ciudades。直接加 -s 只用于元音结尾的词。"
+      },
+      {
+       "t": "f",
+       "q": "un profesor → dos ___",
+       "a": [
+        "profesores"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "La gente ___ muy amable.",
+       "o": [
+        "es",
+        "son",
+        "eres",
+        "somos"
+       ],
+       "a": 0,
+       "e": "gente 是单数。"
+      },
+      {
+       "t": "c",
+       "q": "“很多女孩”：",
+       "o": [
+        "muchos chicas",
+        "muchas chicas",
+        "mucha chicas",
+        "muchas chicos"
+       ],
+       "a": 1,
+       "e": "形容词跟着名词变成阴性复数。"
+      },
+      {
+       "t": "tr",
+       "zh": "这里的人很友善。",
+       "a": [
+        "La gente es muy amable aquí.",
+        "Aquí la gente es muy amable.",
+        "La gente aquí es muy amable.",
+        "La gente es amable aquí.",
+        "Aquí la gente es amable."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "hombre",
+     "hint": "h 不发音：OM-bre"
+    },
+    {
+     "t": "word",
+     "w": "mujer"
+    },
+    {
+     "t": "word",
+     "w": "niño",
+     "hint": "ñ 读 ny：NI-nyo；女孩 niña"
+    },
+    {
+     "t": "word",
+     "w": "chico",
+     "hint": "chica 是姑娘；比 niño 年龄大一些"
+    },
+    {
+     "t": "word",
+     "w": "persona",
+     "hint": "永远阴性：Juan es una buena persona."
+    },
+    {
+     "t": "word",
+     "w": "libro",
+     "hint": "librería 是书店，图书馆是 biblioteca"
+    },
+    {
+     "t": "word",
+     "w": "mesa"
+    },
+    {
+     "t": "word",
+     "w": "coche"
+    },
+    {
+     "t": "word",
+     "w": "ciudad",
+     "hint": "-dad 结尾阴性；复数 ciudades"
+    },
+    {
+     "t": "word",
+     "w": "gente",
+     "hint": "单数阴性：la gente es …"
+    },
+    {
+     "t": "word",
+     "w": "¿Qué es esto?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "这是什么？"
+      ]
+     ],
+     "x": [
+      "—¿Qué es esto? —Es un regalo.",
+      "“这是什么？”“是一份礼物。”"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "Es un/una …",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "这是一个……"
+      ]
+     ],
+     "x": [
+      "Es un libro. Es una mesa.",
+      "这是一本书。这是一张桌子。"
+     ],
+     "tt": "常用表达",
+     "hint": "阳性名词用 un，阴性用 una"
+    },
+    {
+     "t": "word",
+     "w": "Mucha gente",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "很多人"
+      ]
+     ],
+     "x": [
+      "Hay mucha gente en la calle.",
+      "街上有很多人。"
+     ],
+     "tt": "常用表达",
+     "hint": "gente 是单数，所以用 mucha，不用 muchas"
+    },
+    {
+     "t": "speak",
+     "text": "Hay mucha gente en la ciudad.",
+     "zh": "城里有很多人。",
+     "focus": "gente 的 g 在 e 前读喉音（像用力哈气的“赫”）"
+    },
+    {
+     "t": "dict",
+     "a": "Hay mucha gente en la ciudad."
+    },
+    {
+     "t": "tr",
+     "zh": "这是我朋友的书。",
+     "a": [
+      "Es el libro de mi amigo.",
+      "Es el libro de mi amiga.",
+      "Este es el libro de mi amigo.",
+      "Este es el libro de mi amiga.",
+      "Es un libro de mi amigo."
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Es un libro de mi amigo.",
+     "zh": "这是我朋友的书。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：名词有阴阳性 —— -o 多阳、-a 多阴，-ción / -dad 一定阴；例外 el día、la mano 单独记。背名词连冠词。",
+      "人：-o 变 -a，辅音加 -a；-e / -ista 男女同形。",
+      "<b>重点</b>：复数 元音 +s，辅音 +es，-z 变 -ces；gente 是单数，persona 永远阴性。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.2.4",
+   "title": "冠词",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "问路",
+     "lines": [
+      [
+       "A",
+       "Perdón, ¿dónde está la calle Mayor?",
+       "打扰一下，马约尔街在哪儿？"
+      ],
+      [
+       "B",
+       "Está allí, al lado del banco.",
+       "在那边，银行旁边。"
+      ],
+      [
+       "A",
+       "Una cosa más: ¿hay un hotel cerca?",
+       "还有一件事：附近有酒店吗？"
+      ],
+      [
+       "B",
+       "Sí, hay un hotel en la calle Mayor.",
+       "有，马约尔街上就有一家。"
+      ]
+     ],
+     "note": "西语名词前几乎总带冠词。注意 la calle、un hotel、al lado del banco。"
+    },
+    {
+     "t": "key",
+     "title": "el / la 还是 un / una？",
+     "what": [
+      "<b>定冠词</b> el / la / los / las：说<b>双方都知道是哪个</b>的东西，相当于“这个、那个”。",
+      "<b>不定冠词</b> un / una / unos / unas：<b>第一次提到</b>、对方不知道是哪个，相当于“一个、一些”。",
+      "冠词和名词<b>同性同数</b>。"
+     ],
+     "why": [
+      "冠词告诉听话人：“这个东西你认识吗？”认识用 el / la，不认识用 un / una。所以同一样东西，第一次说 un，再说就换 el：<i>Hay <b>un</b> hotel. <b>El</b> hotel es nuevo.</i>"
+     ],
+     "zh": [
+      "中文几乎不用冠词，“我有车”“车在外面”都不加。西语名词前几乎都要有冠词或其他限定词。",
+      "另一个大区别：说<b>一类事物的总称</b>，中文不加词，西语加<b>定冠词</b>：“我喜欢猫” → <i>Me gustan <b>los</b> gatos.</i>　“咖啡很贵” → <i><b>El</b> café es caro.</i>"
+     ],
+     "ex": [
+      [
+       "Tengo un coche. El coche es rojo.",
+       "我有一辆车。车是红色的。"
+      ],
+      [
+       "¿Dónde está la estación?",
+       "车站在哪儿？（大家都知道的那个车站）"
+      ],
+      [
+       "Hay una tienda aquí.",
+       "这儿有一家店。"
+      ],
+      [
+       "Me gusta el café.",
+       "我喜欢咖啡。（泛指一类）"
+      ]
+     ],
+     "err": [
+      [
+       "Me gusta café.",
+       "Me gusta el café.",
+       "泛指一类要加定冠词"
+      ],
+      [
+       "Hay el hotel aquí.",
+       "Hay un hotel aquí.",
+       "hay（有）后面用不定冠词"
+      ],
+      [
+       "la problema",
+       "el problema",
+       "冠词跟名词的性"
+      ]
+     ],
+     "sum": "认识的用 el / la，第一次说用 un / una；<b>泛指一类也用 el / la</b>；hay 后面用 un / una。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "___ ciudades",
+       "o": [
+        "el",
+        "la",
+        "los",
+        "las"
+       ],
+       "a": 3,
+       "e": "ciudad 阴性，复数用 las。"
+      },
+      {
+       "t": "c",
+       "q": "这条街上有一家酒店（第一次提到）：Hay ___ hotel en la calle.",
+       "o": [
+        "el",
+        "un",
+        "una",
+        "la"
+       ],
+       "a": 1,
+       "e": "第一次提到、对方不知道是哪一家，用不定冠词；hotel 是阳性 → un。el / la 用于已知的、特指的东西。"
+      },
+      {
+       "t": "c",
+       "q": "“我喜欢咖啡”：Me gusta ___ café.",
+       "o": [
+        "un",
+        "el",
+        "la",
+        "（不加）"
+       ],
+       "a": 1,
+       "e": "泛指一类用定冠词。"
+      },
+      {
+       "t": "tr",
+       "zh": "我有一辆车，车是红色的。",
+       "a": [
+        "Tengo un coche y el coche es rojo.",
+        "Tengo un coche. El coche es rojo.",
+        "Tengo un coche rojo."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "key",
+     "title": "缩合：a + el = al，de + el = del",
+     "what": [
+      "<b>a + el → al</b>：<i>Voy al banco.</i>（不说 <s>a el banco</s>）",
+      "<b>de + el → del</b>：<i>Es el coche del profesor.</i>",
+      "只有 el 会缩合；<b>a la、de la、a los、de las</b> 都不变。",
+      "专有名词里的 El 不缩合：<i>Voy a El Salvador.</i>"
+     ],
+     "why": [
+      "两个元音挨着读起来别扭（a el），西语就把它们合成一个词。这是强制的，不缩合就是错。"
+     ],
+     "zh": [
+      "中文“去银行”“老师的车”，“去”和“的”永远不变。西语里 a（去）、de（的）碰到 el 就要变形。"
+     ],
+     "ex": [
+      [
+       "Voy al museo.",
+       "我去博物馆。"
+      ],
+      [
+       "Es la casa de la profesora.",
+       "这是老师（女）的家。（de la 不缩合）"
+      ],
+      [
+       "Vengo del trabajo.",
+       "我下班回来。"
+      ],
+      [
+       "Vamos a los parques.",
+       "我们去公园。（a los 不缩合）"
+      ]
+     ],
+     "err": [
+      [
+       "Voy a el banco.",
+       "Voy al banco.",
+       "a + el 必须缩合"
+      ],
+      [
+       "el libro de el profesor",
+       "el libro del profesor",
+       "de + el 必须缩合"
+      ],
+      [
+       "Voy al tienda.",
+       "Voy a la tienda.",
+       "只有 el 缩合"
+      ]
+     ],
+     "sum": "a / de 碰到 <b>el</b> 才合并：al、del。",
+     "drill": [
+      {
+       "t": "f",
+       "q": "Voy ___ museo. (a + el)",
+       "a": [
+        "al"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Voy ___ tienda.",
+       "o": [
+        "al",
+        "a la",
+        "a el",
+        "del"
+       ],
+       "a": 1,
+       "e": "tienda 阴性，a la 不缩合。"
+      },
+      {
+       "t": "c",
+       "q": "Es el libro ___ profesor.",
+       "o": [
+        "de el",
+        "del",
+        "de la",
+        "al"
+       ],
+       "a": 1,
+       "e": "de + el 必须缩合成 del：el libro del profesor。de la 用于阴性名词，al 是 a + el。"
+      },
+      {
+       "t": "tr",
+       "zh": "我去银行，然后去博物馆。",
+       "a": [
+        "Voy al banco y después al museo.",
+        "Voy al banco y luego al museo.",
+        "Voy al banco y después voy al museo.",
+        "Voy al banco y luego voy al museo."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "el"
+    },
+    {
+     "t": "word",
+     "w": "la",
+     "hint": "阴性单数定冠词；也作宾语代词“她、它”"
+    },
+    {
+     "t": "word",
+     "w": "los"
+    },
+    {
+     "t": "word",
+     "w": "las"
+    },
+    {
+     "t": "word",
+     "w": "un"
+    },
+    {
+     "t": "word",
+     "w": "una"
+    },
+    {
+     "t": "word",
+     "w": "cosa",
+     "hint": "una cosa 一件事；otra cosa 另一件事"
+    },
+    {
+     "t": "word",
+     "w": "país",
+     "hint": "两个音节 pa-ÍS；复数 países"
+    },
+    {
+     "t": "word",
+     "w": "calle",
+     "hint": "ll 在西班牙读 y 音：CA-ye"
+    },
+    {
+     "t": "word",
+     "w": "Voy al …",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "我去……"
+      ]
+     ],
+     "x": [
+      "Voy al banco y después al museo.",
+      "我去银行，然后去博物馆。"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "Es del …",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "是……的"
+      ]
+     ],
+     "x": [
+      "Este coche es del señor García.",
+      "这辆车是加西亚先生的。"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "Una cosa más.",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "还有一件事。"
+      ]
+     ],
+     "x": [
+      "Una cosa más: mañana no hay clase.",
+      "还有一件事：明天没课。"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "speak",
+     "text": "Voy al banco y a la tienda.",
+     "zh": "我去银行和商店。",
+     "focus": "al 和 a la 都要读清楚"
+    },
+    {
+     "t": "dict",
+     "a": "Está allí, al lado del banco."
+    },
+    {
+     "t": "f",
+     "q": "___ países（定冠词）",
+     "a": [
+      "los"
+     ]
+    },
+    {
+     "t": "c",
+     "q": "Tengo ___ amiga en Madrid.",
+     "o": [
+      "un",
+      "una",
+      "el",
+      "unos"
+     ],
+     "a": 1,
+     "e": "amiga 是阴性单数，第一次提到用不定冠词 una。un 配阳性，el 是特指，unos 是复数。"
+    },
+    {
+     "t": "o",
+     "a": "La calle es muy bonita.",
+     "zh": "这条街很漂亮。"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：认识的用 el / la / los / las，第一次说用 un / una；泛指一类也用定冠词；hay 后用 un / una。",
+      "<b>重点</b>：a + el = al，de + el = del；只有 el 缩合。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.2.5",
+   "title": "数字 0–10",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "在幼儿园门口",
+     "lines": [
+      [
+       "A",
+       "¿Cuántos años tiene tu hijo?",
+       "你儿子几岁了？"
+      ],
+      [
+       "B",
+       "Tiene seis años. Y mi hija tiene tres.",
+       "六岁。我女儿三岁。"
+      ],
+      [
+       "A",
+       "¿Cuál es tu número de teléfono?",
+       "你电话号码是多少？"
+      ],
+      [
+       "B",
+       "Seis, uno, ocho, cuatro, cero, dos, nueve, siete, cinco.",
+       "618 402 975。"
+      ]
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "0 到 10",
+     "body": [
+      "cero · uno · dos · tres · cuatro · cinco",
+      "seis · siete · ocho · nueve · diez",
+      "uno 在名词前要变：阳性 <b>un</b> libro，阴性 <b>una</b> mesa。"
+     ],
+     "ex": [
+      [
+       "uno, dos, tres, cuatro, cinco",
+       "1、2、3、4、5"
+      ],
+      [
+       "seis, siete, ocho, nueve, diez",
+       "6、7、8、9、10"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "una casa，___ coche（一辆车）",
+      "o": [
+       "uno",
+       "un",
+       "una",
+       "unos"
+      ],
+      "a": 1,
+      "e": "uno 在阳性名词前变 un。"
+     }
+    },
+    {
+     "t": "key",
+     "title": "说年龄用 tener（有），不用 ser",
+     "what": [
+      "西语说年龄：<b>tener</b> + 数字 + <b>años</b>：<i>Tengo diez años</i> = “我有十年” = 我十岁。",
+      "tener 的变位：tengo · tienes · tiene · tenemos · tenéis · tienen",
+      "问年龄：<i>¿Cuántos años tienes?</i>（你几岁？）/ <i>¿Cuántos años tiene usted?</i>"
+     ],
+     "why": [
+      "西语把年龄看成“拥有的岁月”，所以用“有”。同样的思路还有 <i>tener hambre</i>（饿，“有饿”）、<i>tener frío</i>（冷）、<i>tener razón</i>（有道理），以后会大量遇到。"
+     ],
+     "zh": [
+      "中文“我十岁”没有动词，按中文思路很多人说成 <s>Soy diez años</s>（我是十岁）。西语一定用 tener。"
+     ],
+     "ex": [
+      [
+       "Tengo diez años.",
+       "我十岁。"
+      ],
+      [
+       "Mi hijo tiene seis años.",
+       "我儿子六岁。"
+      ],
+      [
+       "¿Cuántos años tiene tu madre?",
+       "你妈妈多大年纪？"
+      ],
+      [
+       "Tenemos hambre.",
+       "我们饿了。（同样用 tener）"
+      ]
+     ],
+     "err": [
+      [
+       "Soy diez años.",
+       "Tengo diez años.",
+       "年龄用 tener"
+      ],
+      [
+       "Tengo diez.",
+       "Tengo diez años.",
+       "完整说法带 años"
+      ],
+      [
+       "¿Cuántos años eres?",
+       "¿Cuántos años tienes?",
+       "问年龄也用 tener"
+      ]
+     ],
+     "sum": "年龄、饿、冷、有道理 —— 都用 <b>tener</b>。",
+     "drill": [
+      {
+       "t": "f",
+       "q": "Mi hermano ___ ocho años. (tener)",
+       "a": [
+        "tiene"
+       ]
+      },
+      {
+       "t": "f",
+       "q": "Yo ___ siete años. (tener)",
+       "a": [
+        "tengo"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "“你几岁？”",
+       "o": [
+        "¿Cuántos años eres?",
+        "¿Cuántos años tienes?",
+        "¿Qué años tienes?",
+        "¿Cuánto años tienes?"
+       ],
+       "a": 1,
+       "e": "问年龄用 tener：¿Cuántos años tienes?。不能用 ser（eres）；años 是阳性复数，所以是 cuántos，不是 cuánto 或 qué。"
+      },
+      {
+       "t": "tr",
+       "zh": "我儿子四岁。",
+       "a": [
+        "Mi hijo tiene cuatro años."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "读电话号码",
+     "body": [
+      "电话号码可以一位一位读，也可以两位两位读；西班牙手机号常以 6 开头。",
+      "问号码用 <b>cuál</b>，不用 qué：<i>¿Cuál es tu número?</i>"
+     ],
+     "ex": [
+      [
+       "Mi número es el seis, dos, cinco…",
+       "我的号码是 625……"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "问电话号码：",
+      "o": [
+       "¿Qué es tu número?",
+       "¿Cuál es tu número?",
+       "¿Cómo es tu número?",
+       "¿Dónde es tu número?"
+      ],
+      "a": 1,
+      "e": "问“哪一个”用 cuál。"
+     }
+    },
+    {
+     "t": "word",
+     "w": "uno",
+     "hint": "在阳性名词前变 un，阴性前变 una"
+    },
+    {
+     "t": "word",
+     "w": "dos",
+     "hint": "后接复数：dos libros"
+    },
+    {
+     "t": "word",
+     "w": "tres",
+     "hint": "r 在 t 后轻弹一下舌尖"
+    },
+    {
+     "t": "word",
+     "w": "cuatro",
+     "hint": "cua 读 kwa，像“夸”"
+    },
+    {
+     "t": "word",
+     "w": "cinco",
+     "hint": "西班牙 c 在 i 前读咬舌音，像英语 think 的 th；拉美读 s"
+    },
+    {
+     "t": "word",
+     "w": "seis",
+     "hint": "读音像英语 says"
+    },
+    {
+     "t": "word",
+     "w": "siete",
+     "hint": "三个音节：si-E-te"
+    },
+    {
+     "t": "word",
+     "w": "ocho",
+     "hint": "ch 读“吃”的声母"
+    },
+    {
+     "t": "word",
+     "w": "nueve",
+     "hint": "nu-E-ve；v 和 b 读音一样"
+    },
+    {
+     "t": "word",
+     "w": "diez",
+     "hint": "西班牙 z 读咬舌音"
+    },
+    {
+     "t": "word",
+     "w": "¿Cuántos años tienes?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "你多大了？"
+      ]
+     ],
+     "x": [
+      "—¿Cuántos años tienes? —Tengo nueve años.",
+      "“你几岁？”“我九岁。”"
+     ],
+     "tt": "常用表达",
+     "hint": "cuántos 和 años 一致：阳性复数"
+    },
+    {
+     "t": "word",
+     "w": "Tengo … años.",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "我……岁。"
+      ]
+     ],
+     "x": [
+      "Mi hija tiene siete años.",
+      "我女儿七岁。"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "word",
+     "w": "¿Cuál es tu número de teléfono?",
+     "sp": true,
+     "s": [
+      [
+       "",
+       "你的电话号码是多少？"
+      ]
+     ],
+     "x": [
+      "—¿Cuál es tu número de teléfono? —Es el seis, cero, dos…",
+      "“你电话多少？”“602……”"
+     ],
+     "tt": "常用表达"
+    },
+    {
+     "t": "speak",
+     "text": "Siete, ocho, nueve, diez.",
+     "zh": "七、八、九、十。",
+     "focus": "每个词的重音：SIE-te, O-cho, NUE-ve, DIEZ"
+    },
+    {
+     "t": "dict",
+     "a": "Mi hija tiene tres años."
+    },
+    {
+     "t": "c",
+     "q": "cinco + tres = ___",
+     "o": [
+      "seis",
+      "siete",
+      "ocho",
+      "nueve"
+     ],
+     "a": 2,
+     "e": "cinco（5）+ tres（3）= ocho（8）。seis 6，siete 7，nueve 9。"
+    },
+    {
+     "t": "c",
+     "q": "nueve − cuatro = ___",
+     "o": [
+      "cinco",
+      "cuatro",
+      "seis",
+      "tres"
+     ],
+     "a": 0,
+     "e": "nueve（9）− cuatro（4）= cinco（5）。"
+    },
+    {
+     "t": "c",
+     "q": "听到的数字是？",
+     "o": [
+      "seis",
+      "siete",
+      "diez",
+      "dos"
+     ],
+     "a": 1,
+     "say": "siete",
+     "e": "siete（七）。"
+    },
+    {
+     "t": "o",
+     "a": "Mi hijo tiene cuatro años.",
+     "zh": "我儿子四岁。"
+    },
+    {
+     "t": "write",
+     "prompt": "用西语写一段 4–5 句的自我介绍：名字、哪里人、做什么工作、几岁（或家人几岁）。",
+     "hint": "检查清单：me llamo / soy；职业前不加 un；国籍跟着性别变；年龄用 tener。",
+     "focus": "llamarse, ser 变位, 职业不加冠词, 国籍性数一致, tener años",
+     "model": "Hola, me llamo Wang Lei. Soy chino, de Shanghái. Soy ingeniero. Tengo treinta años. Tengo una hija; tiene cinco años."
+    },
+    {
+     "t": "sum",
+     "points": [
+      "0–10：cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez；uno 在名词前变 un / una。",
+      "<b>重点</b>：说年龄用 tener —— <i>Tengo … años</i>，不说 soy … años。",
+      "问电话用 <i>¿Cuál es tu número?</i>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.2.6",
+   "title": "单元阅读：Mi clase de español",
+   "story": true,
+   "steps": [
+    {
+     "t": "read",
+     "title": "Mi clase de español",
+     "note": "先关掉译文读一遍。短文只用学过的词和本单元的重点；读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "lines": [
+      [
+       "¡Hola! Me llamo Lei. Soy chino y soy estudiante.",
+       "你好！我叫雷，是中国人，是学生。"
+      ],
+      [
+       "Mi profesora se llama Carmen. Es española, de Madrid.",
+       "我的老师叫卡门，是西班牙人，来自马德里。"
+      ],
+      [
+       "Mi compañero se llama Kenji. Él es japonés.",
+       "我的同学叫健司，他是日本人。"
+      ],
+      [
+       "La clase es pequeña: somos ocho personas.",
+       "班很小：我们一共八个人。"
+      ],
+      [
+       "Kenji y yo somos amigos.",
+       "健司和我是朋友。"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "La profesora es muy buena y la clase es fácil.",
+       "老师很好，课也不难。"
+      ],
+      [
+       "Después de clase, Kenji y yo vamos al café de la calle Mayor.",
+       "下课后，健司和我去马约尔街的咖啡馆。"
+      ],
+      [
+       "Allí hablamos en español con la gente.",
+       "我们在那里和人们用西班牙语聊天。"
+      ],
+      [
+       "«¡Hasta mañana, chicos!», dice la profesora.",
+       "“明天见，同学们！”老师说。"
+      ]
+     ]
+    },
+    {
+     "t": "c",
+     "q": "雷是哪国人？",
+     "o": [
+      "中国人",
+      "西班牙人",
+      "日本人"
+     ],
+     "a": 0,
+     "e": "第一句：Me llamo Lei. Soy chino（我是中国人）。日本人是他的同学 Kenji，西班牙人是老师。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "卡门是谁？",
+     "o": [
+      "同学",
+      "服务员",
+      "老师"
+     ],
+     "a": 2,
+     "e": "Mi profesora se llama Carmen：卡门是老师，从马德里来。同学是 Kenji。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "班上一共几个人？",
+     "o": [
+      "六个",
+      "十个",
+      "八个"
+     ],
+     "a": 2,
+     "e": "La clase es pequeña: somos ocho personas，班上一共八个人。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "下课后他们去哪儿？",
+     "o": [
+      "车站",
+      "图书馆",
+      "马约尔街的咖啡馆"
+     ],
+     "a": 2,
+     "e": "Después de clase, Kenji y yo vamos al café de la calle Mayor：下课后去马约尔街的咖啡馆。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "“卡门是西班牙人”怎么说？",
+     "o": [
+      "Carmen está española.",
+      "Carmen es español.",
+      "Carmen es española."
+     ],
+     "a": 2,
+     "e": "国籍用 ser，跟着性别变：española。",
+     "rdq": true
+    },
+    {
+     "t": "tr",
+     "zh": "我叫雷，是学生。",
+     "a": [
+      "Me llamo Lei y soy estudiante.",
+      "Me llamo Lei. Soy estudiante."
+     ],
+     "rdq": true
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：ser —— soy chino / es española / somos amigos（身份、国籍用 ser）。",
+      "<b>重点</b>：国籍跟性别变：español → española；职业不加冠词：soy estudiante。",
+      "me llamo / se llama；缩合：vamos al café（a + el = al）。"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": {
+  "n": 20,
+  "extra": [
+   {
+    "t": "c",
+    "q": "Yo ___ estudiante.",
+    "o": [
+     "es",
+     "soy",
+     "eres",
+     "estoy"
+    ],
+    "a": 1,
+    "e": "yo → soy。es 是第三人称，eres 是 tú；estoy 是 estar，说身份、职业要用 ser。"
+   },
+   {
+    "t": "c",
+    "q": "¿Cómo ___ llama usted?",
+    "o": [
+     "te",
+     "se",
+     "me",
+     "le"
+    ],
+    "a": 1,
+    "e": "usted 用第三人称的代词 se：¿Cómo se llama usted?。te 对应 tú，me 对应 yo。"
+   },
+   {
+    "t": "c",
+    "q": "___ problema es difícil.",
+    "o": [
+     "La",
+     "El",
+     "Una",
+     "Las"
+    ],
+    "a": 1,
+    "e": "problema 是阳性。"
+   },
+   {
+    "t": "c",
+    "q": "Vamos ___ cine.",
+    "o": [
+     "a el",
+     "al",
+     "en el",
+     "del"
+    ],
+    "a": 1,
+    "e": "a + el 必须缩合成 al：Vamos al cine。“去”某地用 a，不用 en；del 是 de + el。"
+   },
+   {
+    "t": "c",
+    "q": "Mi amiga es ___.",
+    "o": [
+     "japonés",
+     "japonesa",
+     "japoneses",
+     "japonesas"
+    ],
+    "a": 1,
+    "e": "amiga 是阴性单数，形容词也要阴性单数：japonesa。japonés 是阳性，后两个是复数。"
+   },
+   {
+    "t": "c",
+    "q": "noche 的复数是？",
+    "o": [
+     "noches",
+     "nochees",
+     "noche",
+     "nochs"
+    ],
+    "a": 0,
+    "e": "以元音结尾的名词复数直接加 -s：noche → noches。"
+   },
+   {
+    "t": "c",
+    "q": "5 是？",
+    "o": [
+     "cuatro",
+     "cinco",
+     "seis",
+     "siete"
+    ],
+    "a": 1,
+    "e": "5 是 cinco。cuatro 4，seis 6，siete 7。"
+   },
+   {
+    "t": "f",
+    "q": "¿De dónde ___ ustedes? — Somos de Perú.",
+    "a": [
+     "son"
+    ]
+   },
+   {
+    "t": "f",
+    "q": "Tengo veinte ___. (岁)",
+    "a": [
+     "años"
+    ]
+   },
+   {
+    "t": "o",
+    "a": "Me llamo Luis, ¿y tú?",
+    "p": [
+     "Me llamo",
+     "Luis,",
+     "¿y tú?"
+    ],
+    "zh": "我叫路易斯，你呢？"
+   },
+   {
+    "t": "tr",
+    "zh": "我叫王丽，我是学生。",
+    "a": [
+     "Me llamo Wang Li y soy estudiante.",
+     "Me llamo Wang Li. Soy estudiante.",
+     "Soy Wang Li y soy estudiante."
+    ]
+   },
+   {
+    "t": "tr",
+    "zh": "他们是中国人。",
+    "a": [
+     "Son chinos.",
+     "Ellos son chinos."
+    ]
+   },
+   {
+    "t": "tr",
+    "zh": "我有一辆车和两本书。",
+    "a": [
+     "Tengo un coche y dos libros."
+    ]
+   }
+  ]
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Mi compañero se llama Pablo y yo ___ Luis.",
+   "o": [
+    "me llamo",
+    "llamo",
+    "me llama"
+   ],
+   "e": "yo 配 me llamo。llama 人称错，只写 llamo 少 me。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "—Soy Ana. ¿Tú ___ Lucía? —Sí.",
+   "o": [
+    "te llamas",
+    "se llamas",
+    "te llama"
+   ],
+   "e": "tú 配 te llamas。llama 是第三人称，se 也配第三人称。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Perdón, señor Ruiz, ¿usted ___ Pablo?",
+   "o": [
+    "se llama",
+    "se llamo",
+    "te llamas"
+   ],
+   "e": "usted 配 se llama。te 配 tú，llamo 配 yo。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Hola, Luis. ¿___ eres el compañero de Ana?",
+   "o": [
+    "Él",
+    "Tú",
+    "Usted"
+   ],
+   "e": "eres 只配 tú。usted 和 él 都配 es。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Ana es la ___ de Luis y Luis es su estudiante.",
+   "o": [
+    "profesoras",
+    "profesor",
+    "profesora"
+   ],
+   "e": "Ana 是一位女老师。profesor 是男性，profesoras 是复数。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "—¿Ana Ruiz? —No. Me ___ Lucía Ruiz. (llamarse)",
+   "a": [
+    "llamo"
+   ],
+   "e": "说话人在纠正自己的名字，me 后用第一人称 llamo。写成 llama 就把动词变成了第三人称。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Buenos días, señor Ruiz. ¿___ usted mi profesor? (ser)",
+   "a": [
+    "Es"
+   ],
+   "e": "这里用 usted 称呼对方，动词按第三人称单数写 es。eres 对应熟人称呼 tú。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "—Buenos días, señor Ruiz. —Buenos ___, Ana.",
+   "a": [
+    "días"
+   ],
+   "e": "早上打招呼用固定搭配 buenos días。días 用复数，重音符号写在 í 上。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我的女老师叫露西娅。她是我的朋友。",
+   "a": [
+    "Mi profesora se llama Lucía. Es mi amiga.",
+    "Mi profesora se llama Lucía. Ella es mi amiga."
+   ],
+   "e": "老师是第三人称，用 se llama。第二句的 ella 可以省略。露西娅是女性，所以用 amiga，写 amigo 会把性别写错。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "我是老师（男）。您呢？",
+   "a": [
+    "Soy profesor. ¿Y usted?",
+    "Yo soy profesor. ¿Y usted?"
+   ],
+   "e": "soy 已经表明是第一人称，yo 可省。问『您呢』用 ¿Y usted?，换成 ¿Y tú? 就成了熟人之间的称呼。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Tu amigo se llama Luis, ¿no?",
+   "zh": "你的朋友叫路易斯，对吧？",
+   "e": "整句的主语是 tu amigo，所以用第三人称 se llama。tu 只是『你的』，用 te llamas 会错把朋友当成听话人。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Buenas tardes, señor Ruiz.",
+   "zh": "下午好，鲁伊斯先生。",
+   "e": "下午问候用 buenas tardes，tardes 是阴性复数，写成 buenos 就配错了。称呼 señor Ruiz 前用逗号。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Ana y yo ___ de Pekín.",
+   "o": [
+    "sois",
+    "somos",
+    "son"
+   ],
+   "e": "主语是『我们』，用 somos。son 和 sois 都配其他人称。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Vosotros ___ de Madrid y yo soy de Pekín.",
+   "o": [
+    "somos",
+    "son",
+    "sois"
+   ],
+   "e": "sois 对应『你们』。son 对应『他们』，somos 对应『我们』。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "—¿De dónde es Lucía? —Lucía es ___ Shanghái.",
+   "o": [
+    "a",
+    "en",
+    "de"
+   ],
+   "e": "ser de 表示来自某地。a 表去向，en 表所在，都不能接在这里。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "Ana y Lucía son ___.",
+   "o": [
+    "chinas",
+    "chinos",
+    "china"
+   ],
+   "e": "两人都是女性，用阴性复数 chinas。chinos 阳性，china 单数。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "___ se llama María y es profesora de español.",
+   "o": [
+    "Nosotros",
+    "Ellas",
+    "Ella"
+   ],
+   "e": "se llama 和 es 都是第三人称单数，两个复数主语都搭不上。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "¿Ustedes ___ médicos? (ser)",
+   "a": [
+    "son"
+   ],
+   "e": "ustedes 虽然是对听话人说的，动词按第三人称复数变，用 son。sois 要配 vosotros。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Luis es profesor y Ana es ___. (profesor)",
+   "a": [
+    "profesora"
+   ],
+   "e": "Ana 是女性，把 profesor 变为 profesora。这里只直接说职业，用 es profesora，不必在前面加冠词。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Pablo y Luis son ___. (japonés)",
+   "a": [
+    "japoneses"
+   ],
+   "e": "两位男性用阳性复数 japoneses，词尾加 -es。复数按正常重音规则读，去掉单数 japonés 里的重音符号。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "你是西班牙人吗？（对女性朋友说）",
+   "a": [
+    "¿Eres española?",
+    "¿Tú eres española?"
+   ],
+   "e": "对朋友用 tú 对应的 eres，tú 本身可以省略。对方是女性，所以国籍写小写的 española，不能用阳性 español。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "你是医生，我是学生。（对女性朋友说）",
+   "a": [
+    "Tú eres médica y yo soy estudiante.",
+    "Eres médica y yo soy estudiante.",
+    "Tú eres médica. Yo soy estudiante."
+   ],
+   "e": "『你是』用 eres，『我是』用 soy。女医生用 médica，estudiante 男女同形。这里只说明身份，两个词前都直接接 ser。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "¿Sois de Madrid o de Pekín?",
+   "zh": "你们是马德里人还是北京人？（用 vosotros 的变位）",
+   "e": "sois 表明主语是 vosotros，可以省略代词。两个地名都用 de 引出，改用 son 就成了第三人称复数的变位。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "No somos estudiantes de español.",
+   "zh": "我们不是学西班牙语的学生。",
+   "e": "否定词 no 放在 somos 前，somos 对应『我们』。estudiantes 用复数，写成 estudiante 就和『我们』的人数对不上。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "¿Es ___ difícil?",
+   "o": [
+    "los idioma",
+    "el idioma",
+    "la idioma"
+   ],
+   "e": "idioma 是阳性单数，用 el。la 是阴性，los 是复数。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Perdón, ¿es ___ de Ana?",
+   "o": [
+    "el moto",
+    "las moto",
+    "la moto"
+   ],
+   "e": "moto 是阴性单数。el 是阳性，las 要配阴性复数。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Aquí hay muchas mesas y ___.",
+   "o": [
+    "mucho gente",
+    "mucha gente",
+    "muchas gente"
+   ],
+   "e": "gente 表示很多人，语法上是阴性单数。muchas 数错，mucho 性错。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Los ___ son nuevos. (lápiz)",
+   "o": [
+    "lápizes",
+    "lápices",
+    "lápizs"
+   ],
+   "e": "los 提示复数。lápiz 的 -z 要换成 -ces，不能保留 z。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "Las ___ son profesoras. (mujer)",
+   "o": [
+    "mujer",
+    "mujers",
+    "mujeres"
+   ],
+   "e": "las 和 son 都提示复数。mujer 以辅音结尾，要加 -es。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "El libro es nuevo. Las mesas son ___. (nuevo)",
+   "a": [
+    "nuevas"
+   ],
+   "e": "mesas 是阴性复数，形容词跟着用 -as。nueva 少了复数标记，nuevos 又配成了阳性。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Las ___ de la profesora son bonitas. (canción)",
+   "a": [
+    "canciones"
+   ],
+   "e": "canción 以辅音 n 结尾，复数加 -es。重音仍落在原来的音节，复数按规则写 canciones，无须加重音符号。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Mi ___ es española. (amigo)",
+   "a": [
+    "amiga"
+   ],
+   "e": "española 是阴性，说明这里说的是女性朋友。amigo 的词尾 -o 要换成 -a，写成 amiga。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我朋友（男）的两辆车都是新的。",
+   "a": [
+    "Los dos coches de mi amigo son nuevos.",
+    "Son nuevos los dos coches de mi amigo."
+   ],
+   "e": "dos 后的 coche 变成 coches，描述这两辆车用阳性复数 nuevos，动词用 son。写成 nuevo 或 es 都会把复数写成单数。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "大学里有很多桌子。",
+   "a": [
+    "Hay muchas mesas en la universidad.",
+    "En la universidad hay muchas mesas."
+   ],
+   "e": "桌子不止一张，mesa 加 -s，前面用阴性复数 muchas。universidad 是阴性，所以校内地点写 en la universidad。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "Los libros de Ana son nuevos.",
+   "zh": "安娜的书都是新的。",
+   "e": "libros 是阳性复数，前面用 los，动词用 son。nuevos 描述这些书，写成 nuevo 就少了复数标记。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "El mapa de la ciudad es nuevo.",
+   "zh": "这张城市地图是新的。",
+   "e": "mapa 是阳性单数的例外，用 el mapa 和 nuevo。ciudad 虽是阴性，但『新的』描述的是地图，写 nueva 就配错了词。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "—¿Hay una estación cerca? —Sí, ___ estación está allí.",
+   "o": [
+    "las",
+    "la",
+    "el"
+   ],
+   "e": "再提同一座车站用 la。el 是阳性，las 是复数。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "En la tienda hay ___ mesas nuevas.",
+   "o": [
+    "unos",
+    "unas",
+    "una"
+   ],
+   "e": "hay 引出一些新桌子，用 unas。una 是单数，unos 是阳性。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Me gustan ___ películas.",
+   "o": [
+    "las",
+    "los",
+    "la"
+   ],
+   "e": "泛指电影这一类用定冠词。películas 阴性复数，la 和 los 不合。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "El museo está al lado ___ hotel.",
+   "o": [
+    "de el",
+    "de la",
+    "del"
+   ],
+   "e": "hotel 是阳性，de el 必须合成 del。de la 配阴性。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "—¿Vamos a la biblioteca? —No, ___ parque.",
+   "o": [
+    "al",
+    "a la",
+    "a el"
+   ],
+   "e": "回答省了 vamos。a el 必须合成 al，a la 配阴性。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Vengo ___ hotel y voy a la estación. (de + el)",
+   "a": [
+    "del"
+   ],
+   "e": "出发点用 de，这里接 el hotel，所以写 del。de el 漏了缩合，al 则表示去往某地。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "El profesor ___ niños es el señor Ruiz. (de + los)",
+   "a": [
+    "de los"
+   ],
+   "e": "niños 是阳性复数，定冠词是 los，跟在 de 后仍写 de los。del 只能由 de 和单数 el 合成。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "___ español es un idioma fácil. (el / la / los / las)",
+   "a": [
+    "El"
+   ],
+   "e": "这里说的是西班牙语这种语言，用阳性单数定冠词 el。los 是阳性复数，写上 los 就配错了数。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "银行旁边有一家书店。",
+   "a": [
+    "Hay una librería al lado del banco.",
+    "Al lado del banco hay una librería."
+   ],
+   "e": "句子引出一家书店，librería 是阴性单数，用 una。『银行旁边』是 al lado del banco，de 和 el 不能分写。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我来自中国。中国是个很大的国家。",
+   "a": [
+    "Soy de China. China es un país muy grande.",
+    "Yo soy de China. China es un país muy grande."
+   ],
+   "e": "来源用 ser de。这里把中国归为『一个国家』，用阳性单数 un país。用 el país 会变成指某个已确定的国家。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "El museo de la ciudad está cerca.",
+   "zh": "那座城市的博物馆就在附近。",
+   "e": "句子指的是城里的那座博物馆，用 el museo。所属关系用 de la ciudad，ciudad 是阴性，写成 del 就配错了冠词。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "¿La moto roja es del señor Ruiz?",
+   "zh": "那辆红色摩托车是鲁伊斯先生的吗？",
+   "e": "特指那辆摩托车用阴性单数 la，roja 也要用阴性。表示归属时 de 和 el 合成 del，不能写成 de el señor Ruiz。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Ana y Lucía ___ diez años.",
+   "o": [
+    "son",
+    "tiene",
+    "tienen"
+   ],
+   "e": "说年龄用 tener。主语有两人，用 tienen。tiene 是单数。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "—¿Cuántos años ___ vosotros? —Nueve.",
+   "o": [
+    "tenéis",
+    "sois",
+    "tienen"
+   ],
+   "e": "问年龄用 tener。『你们』配 tenéis，tienen 配『他们』。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "¿___ años tienen tus hijos?",
+   "o": [
+    "Cuántos",
+    "Cuánto",
+    "Cuántas"
+   ],
+   "e": "疑问词要配阳性复数 años。cuánto 是单数，cuántas 是阴性。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Tengo ___ año.",
+   "o": [
+    "un",
+    "uno",
+    "una"
+   ],
+   "e": "表示一岁时用单数 año。它是阳性，前面的 uno 要变成 un。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "704 (7, 0, 4) → ___",
+   "o": [
+    "siete, cero, cuatro",
+    "seis, cero, cuatro",
+    "siete, cuatro, cero"
+   ],
+   "e": "逐位读是七、零、四。cero 在中间，seis 表示六。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "—¿Tiene ocho años tu hija? —No, mi hija ___ nueve. (tener)",
+   "a": [
+    "tiene"
+   ],
+   "e": "mi hija 是第三人称单数，年龄用 tiene。前一句已经说了 años，回答可以省掉重复的 años。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "—¿Cuántos años tenéis Ana y tú? —Ana tiene cinco y yo ___ seis. (tener)",
+   "a": [
+    "tengo"
+   ],
+   "e": "空格这一分句的主语是 yo，要用 tengo。前面的 tiene 只配 Ana，问句里的 tenéis 则是问两个人。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Tengo dos libros y ___ mesa. (1)",
+   "a": [
+    "una"
+   ],
+   "e": "mesa 是阴性单数，数字 uno 放在它前面要变成 una。裸用 uno 或写成阳性的 un 都不行。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我们九岁了。",
+   "a": [
+    "Tenemos nueve años.",
+    "Nosotros tenemos nueve años.",
+    "Nosotras tenemos nueve años."
+   ],
+   "e": "『我们九岁』要用 tenemos nueve años。somos 是 ser，不能用来说年龄。nosotras 只用于说话的一群人全是女性时。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "我的电话号码里有两个零。",
+   "a": [
+    "Mi número de teléfono tiene dos ceros.",
+    "Tengo dos ceros en mi número de teléfono."
+   ],
+   "e": "cero 在这里指一个零，dos 后要写复数 ceros。把号码当主语用 tiene，把自己当主语用 tengo。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "No tengo ocho años. Tengo nueve.",
+   "zh": "我不是八岁，我九岁。",
+   "e": "否定年龄时把 no 放在 tengo 前。第二句接着说同一个人的年龄，可省去已经出现的 años，不能把 tengo 换成 soy。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "Hay una foto de los dos chicos.",
+   "zh": "有一张照片，拍的是那两个男孩。",
+   "e": "一张照片用 una foto，foto 是阴性。两个男孩用 dos chicos，dos 后若写 chico 就漏了复数。"
+  }
+ ]
+}

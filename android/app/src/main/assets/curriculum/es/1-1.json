@@ -1,0 +1,2394 @@
+{
+ "id": "es.1.1",
+ "title": "发音与拼读复习",
+ "goal": "元音、音节、重音规则、r/rr、c/z/g/j/ll/ñ、连读与语调",
+ "lessons": [
+  {
+   "id": "es.1.1.1",
+   "title": "五个元音与音节",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "打招呼",
+     "lines": [
+      [
+       "A",
+       "¡Hola! ¿Qué tal?",
+       "你好！怎么样？"
+      ],
+      [
+       "B",
+       "Muy bien, gracias. ¿Y tú?",
+       "很好，谢谢。你呢？"
+      ],
+      [
+       "A",
+       "Bien. ¡Adiós, hasta mañana!",
+       "还好。再见，明天见！"
+      ]
+     ],
+     "note": "西语是“写什么读什么”的语言，只要五个元音读准，大部分单词看到就能读。"
+    },
+    {
+     "t": "teach",
+     "title": "元音短而清楚，写什么读什么",
+     "body": [
+      "西语只有 5 个元音：a e i o u，永远读同一个音，<b>短促、不拖长、不变成双元音</b>。a 像“啊”，e 像“诶”（不滑），i 像“衣”，o 像“喔”（不读成“欧”），u 像“乌”。",
+      "强元音 a e o，弱元音 i u。弱 + 强 / 强 + 弱 / 弱 + 弱 在同一个音节里构成<b>二重元音</b>：a-gua, gra-cias, bien, ciu-dad。",
+      "两个强元音分开成两个音节：le-er, pa-se-o；带重音符号的弱元音也独立：dí-a, rí-o。",
+      "音节一般以元音结尾：ca-sa, no-che, a-mi-go；两个辅音之间分开：tar-de, li-bro（bl, br, pl, pr, tr, cl, cr 等不拆）。"
+     ],
+     "ex": [
+      [
+       "Hola, ¿qué tal?",
+       "你好，怎么样？"
+      ],
+      [
+       "Buenas noches.",
+       "晚安。"
+      ]
+     ]
+    },
+    {
+     "t": "word",
+     "w": "hola"
+    },
+    {
+     "t": "word",
+     "w": "adiós"
+    },
+    {
+     "t": "word",
+     "w": "gracias"
+    },
+    {
+     "t": "word",
+     "w": "sí"
+    },
+    {
+     "t": "word",
+     "w": "no"
+    },
+    {
+     "t": "word",
+     "w": "casa"
+    },
+    {
+     "t": "key",
+     "title": "五个元音：短、纯、不滑动",
+     "what": [
+      "西语只有 5 个元音 <b>a e i o u</b>，在任何位置都读同一个音：",
+      "a ≈ “啊”　e ≈ “诶”（嘴形不动）　i ≈ “衣”　o ≈ “喔”（嘴形不动）　u ≈ “乌”",
+      "每个元音<b>短促、清楚、口型从头到尾不变</b>；不重读的元音也照样读清楚，不弱化。"
+     ],
+     "why": [
+      "这和英语正好相反：英语的 o 常读成滑动的 /əʊ/（no → “闹”），不重读的元音变成含糊的 /ə/；西语里 no 就是干脆的“喏”，casa 的两个 a 一样清楚。",
+      "元音读准了，西语听起来就“干净”；元音一滑，就是“英语口音的西语”。"
+     ],
+     "zh": [
+      "中文“欧”“诶”在口语里常带滑动（“欧”其实是 ou）。读西语的 o 和 e 时，<b>口型摆好就别动</b>。"
+     ],
+     "ex": [
+      [
+       "casa — cosa",
+       "房子 — 东西"
+      ],
+      [
+       "no, noche, hola",
+       "o 不滑成“欧”"
+      ],
+      [
+       "¿Qué tal? — Muy bien.",
+       "怎么样？——很好。"
+      ],
+      [
+       "El agua está buena.",
+       "水很好。"
+      ]
+     ],
+     "err": [
+      [
+       "no 读成 /nəʊ/（像英语 know）",
+       "no：干脆的 /no/",
+       "o 不滑"
+      ],
+      [
+       "noche 的 e 读成含糊的 /ə/",
+       "noche：e 读清楚",
+       "不弱化"
+      ]
+     ],
+     "sum": "<b>五个元音短、纯、不滑</b>，不重读也读清楚。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "casa",
+        "cosa"
+       ],
+       "a": 0,
+       "say": "casa",
+       "e": "听到的元音是 a（张大嘴）：casa 房子。cosa（东西）是圆唇的 o，只差一个元音，意思完全不同。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "sí",
+        "se"
+       ],
+       "a": 0,
+       "say": "sí",
+       "e": "听到的是 i（“衣”，嘴角往两边拉）：sí 是的。se 的 e 是“诶”，嘴张得更开。"
+      },
+      {
+       "t": "c",
+       "q": "noche 的 o 应该读成？",
+       "o": [
+        "欧（滑音）",
+        "短促的“喔”",
+        "乌",
+        "啊"
+       ],
+       "a": 1,
+       "e": "西语 o 是短促、不滑动的“喔”。读成英语 go 那样的滑音“欧”是中国学生最常见的错；乌是 u，啊是 a。"
+      },
+      {
+       "t": "c",
+       "q": "西语有几个元音？",
+       "o": [
+        "5",
+        "7",
+        "10",
+        "12"
+       ],
+       "a": 0,
+       "e": "只有 a、e、i、o、u 五个元音，每个永远只读一种音，不像英语一个字母有好几种读法。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "agua"
+    },
+    {
+     "t": "word",
+     "w": "día"
+    },
+    {
+     "t": "word",
+     "w": "noche"
+    },
+    {
+     "t": "word",
+     "w": "¡Hola!",
+     "s": [
+      [
+       "",
+       "你好！"
+      ]
+     ],
+     "x": [
+      "¡Hola, Ana!",
+      "你好，安娜！"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Muchas gracias.",
+     "s": [
+      [
+       "",
+       "非常感谢。"
+      ]
+     ],
+     "x": [
+      "Muchas gracias por todo.",
+      "谢谢你做的一切。"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Adiós.",
+     "s": [
+      [
+       "",
+       "再见。"
+      ]
+     ],
+     "x": [
+      "Adiós, hasta mañana.",
+      "再见，明天见。"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Hola, ¿qué tal? Muy bien, gracias.",
+     "zh": "你好，怎么样？很好，谢谢。",
+     "focus": "每个元音都短而清楚"
+    },
+    {
+     "t": "c",
+     "q": "agua 分成几个音节？",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 1,
+     "e": "a-gua，gua 是二重元音。"
+    },
+    {
+     "t": "c",
+     "q": "día 分成几个音节？",
+     "o": [
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 1,
+     "e": "dí-a，带重音的 í 独立成音节。"
+    },
+    {
+     "t": "c",
+     "q": "leer 怎么分音节？",
+     "o": [
+      "leer",
+      "le-er",
+      "l-eer",
+      "lee-r"
+     ],
+     "a": 1,
+     "e": "两个强元音 e-e 分开。"
+    },
+    {
+     "t": "f",
+     "q": "Muchas ___. (谢谢)",
+     "a": [
+      "gracias"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Hola, ¿qué tal?",
+     "zh": "你好，怎么样？"
+    },
+    {
+     "t": "dict",
+     "a": "Hola, ¿qué tal?"
+    },
+    {
+     "t": "tr",
+     "zh": "非常感谢。",
+     "a": [
+      "Muchas gracias."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：a e i o u 永远读同一个音，短、纯、不滑动，不重读也读清楚。",
+      "强元音 a e o，弱元音 i u；弱 + 强组成二重元音（a-gua），两个强元音分开（le-er）。",
+      "¡Hola! · Muchas gracias. · Adiós."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.1.2",
+   "title": "重音规则与重音符号",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "请再说一遍",
+     "lines": [
+      [
+       "A",
+       "¿Cómo se dice \"phone\" en español?",
+       "“phone”用西语怎么说？"
+      ],
+      [
+       "B",
+       "Teléfono.",
+       "teléfono。"
+      ],
+      [
+       "A",
+       "Otra vez, por favor.",
+       "请再说一遍。"
+      ],
+      [
+       "B",
+       "Te-lé-fo-no.",
+       "te-lé-fo-no。"
+      ]
+     ],
+     "note": "西语重音有规则：看拼写就知道重音在哪；不符合规则的，就写重音符号。"
+    },
+    {
+     "t": "word",
+     "w": "café"
+    },
+    {
+     "t": "word",
+     "w": "teléfono"
+    },
+    {
+     "t": "word",
+     "w": "árbol"
+    },
+    {
+     "t": "word",
+     "w": "médico"
+    },
+    {
+     "t": "word",
+     "w": "música"
+    },
+    {
+     "t": "word",
+     "w": "película"
+    },
+    {
+     "t": "key",
+     "title": "重音规则：两条规则 + 重音符号",
+     "what": [
+      "<b>规则 1</b>：以<b>元音、n、s</b> 结尾 → 重音在<b>倒数第二个</b>音节：CA-sa，HA-blan，LU-nes",
+      "<b>规则 2</b>：以 n、s 以外的<b>辅音</b>结尾 → 重音在<b>最后一个</b>音节：ha-BLAR，ciu-DAD，es-pa-ÑOL",
+      "<b>不符合规则</b>的词，必须写<b>重音符号</b>：ca-FÉ，ÁR-bol，te-LÉ-fo-no，MÚ-si-ca"
+     ],
+     "why": [
+      "重音符号就是“例外标记”：看到它就重读那个音节；看不到就按两条规则。所以西语单词的重音一看就知道，不用像英语那样一个个记。",
+      "重音位置能改变意思：papa（土豆）/ papá（爸爸）；hablo（我说）/ habló（他说了）。"
+     ],
+     "zh": [
+      "中文靠声调区分字，西语靠重音位置区分词。中国学生常把重音平均分配，或把每个词都重读在第一个音节。"
+     ],
+     "ex": [
+      [
+       "CA-sa · ha-BLAR · ca-FÉ",
+       "规则 1 · 规则 2 · 例外"
+      ],
+      [
+       "papa — papá",
+       "土豆 — 爸爸"
+      ],
+      [
+       "La música es fácil.",
+       "音乐很简单。"
+      ],
+      [
+       "Mi número de teléfono.",
+       "我的电话号码。"
+      ]
+     ],
+     "err": [
+      [
+       "TE-le-fo-no",
+       "te-LÉ-fo-no",
+       "看重音符号"
+      ],
+      [
+       "ha-BLAN",
+       "HA-blan",
+       "n 结尾，倒数第二音节"
+      ]
+     ],
+     "sum": "<b>元音 / n / s 结尾 → 倒数第二；其他辅音结尾 → 最后；有符号 → 听符号的</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "hablan 的重音在？",
+       "o": [
+        "HA-blan",
+        "ha-BLAN"
+       ],
+       "a": 0,
+       "e": "以元音、n、s 结尾的词，重音在倒数第二个音节：HA-blan。结尾的 n 不会把重音拉到最后。"
+      },
+      {
+       "t": "c",
+       "q": "ciudad 的重音在？",
+       "o": [
+        "CIU-dad",
+        "ciu-DAD"
+       ],
+       "a": 1,
+       "e": "以 n、s 以外的辅音（这里是 d）结尾，重音在最后一个音节：ciu-DAD，所以不用写重音符号。"
+      },
+      {
+       "t": "c",
+       "q": "哪个词的重音符号是必需的？",
+       "o": [
+        "casa",
+        "café",
+        "comer",
+        "lunes"
+       ],
+       "a": 1,
+       "e": "café 以元音结尾，按规则应读 CA-fe，实际重音在最后，违反规则才要写重音符号。casa、comer、lunes 都符合规则，不用写。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "papa",
+        "papá"
+       ],
+       "a": 1,
+       "say": "papá",
+       "e": "听到的重音在最后：pa-PÁ 爸爸。papa 重音在前，意思是土豆。重音符号能区分意思。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出重音正确的读法。",
+       "o": [
+        "TE-le-fo-no",
+        "te-LÉ-fo-no"
+       ],
+       "a": 1,
+       "say": "teléfono",
+       "e": "听到的是 te-LÉ-fo-no，重音在倒数第三个音节，不符合规则，所以要写重音符号。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "fácil"
+    },
+    {
+     "t": "word",
+     "w": "difícil"
+    },
+    {
+     "t": "word",
+     "w": "número"
+    },
+    {
+     "t": "key",
+     "title": "重音符号区分同形词",
+     "what": [
+      "有些词只靠重音符号区分意思：",
+      "<b>sí</b> 是 / <b>si</b> 如果　<b>tú</b> 你 / <b>tu</b> 你的　<b>él</b> 他 / <b>el</b> 定冠词",
+      "<b>qué, cómo, dónde, cuándo</b>（疑问词）/ que, como, donde, cuando（连词）"
+     ],
+     "why": [
+      "写的时候漏掉重音符号，意思就变了：Tu hablas 是错的，Tú hablas 才是“你说”。"
+     ],
+     "zh": [
+      "中文没有这种标记，中国学生最常漏写，尤其是疑问词：<s>¿Como estás?</s>"
+     ],
+     "ex": [
+      [
+       "Sí, si quieres.",
+       "好啊，如果你想的话。"
+      ],
+      [
+       "Tú y tu hermano.",
+       "你和你的兄弟。"
+      ],
+      [
+       "¿Qué es esto?",
+       "这是什么？"
+      ]
+     ],
+     "err": [
+      [
+       "¿Como estas?",
+       "¿Cómo estás?",
+       "疑问词和 estás 都要符号"
+      ]
+     ],
+     "sum": "<b>疑问词一律带符号</b>；sí / si、tú / tu、él / el 靠符号区分。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "tu 和 tú 的区别？",
+       "o": [
+        "没有区别",
+        "tu 你的 / tú 你",
+        "tu 你 / tú 你的"
+       ],
+       "a": 1,
+       "e": "带重音符号的 tú 是代词“你”（Tú eres Ana），不带的 tu 是“你的”（tu casa）。"
+      },
+      {
+       "t": "f",
+       "q": "¿Cómo se ___ \"book\" en español? — Libro.",
+       "a": [
+        "dice"
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "用西语怎么说？",
+       "a": [
+        "¿Cómo se dice en español?"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "¿Cómo se dice … en español?",
+     "s": [
+      [
+       "",
+       "……用西语怎么说？"
+      ]
+     ],
+     "x": [
+      "¿Cómo se dice \"手机\" en español?",
+      "“手机”用西语怎么说？"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "¿Qué significa …?",
+     "s": [
+      [
+       "",
+       "……是什么意思？"
+      ]
+     ],
+     "x": [
+      "¿Qué significa \"árbol\"?",
+      "árbol 是什么意思？"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Otra vez, por favor.",
+     "s": [
+      [
+       "",
+       "请再说一遍。"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "¿Cómo se dice teléfono en español?",
+     "zh": "teléfono 用西语怎么说？",
+     "focus": "te-LÉ-fo-no，es-pa-ÑOL"
+    },
+    {
+     "t": "o",
+     "a": "Otra vez, por favor.",
+     "zh": "请再说一遍。"
+    },
+    {
+     "t": "dict",
+     "a": "Otra vez, por favor."
+    },
+    {
+     "t": "tr",
+     "zh": "这是什么意思？",
+     "a": [
+      "¿Qué significa esto?",
+      "¿Qué quiere decir esto?"
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：元音 / n / s 结尾重读倒数第二音节；其他辅音结尾重读最后；不合规则写重音符号。",
+      "<b>重点</b>：sí / si、tú / tu、él / el；疑问词一律带重音符号。",
+      "¿Cómo se dice …? · ¿Qué significa …? · Otra vez, por favor."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.1.3",
+   "title": "r 与 rr",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "狗吃米饭",
+     "lines": [
+      [
+       "",
+       "El perro come arroz.",
+       "狗吃米饭。"
+      ],
+      [
+       "",
+       "Pero el gato no.",
+       "但猫不吃。"
+      ],
+      [
+       "",
+       "¡Qué rico!",
+       "真好吃！"
+      ]
+     ],
+     "note": "perro 和 pero、arroz 和 caro：r 和 rr 是两个不同的音，读错就是另一个词。"
+    },
+    {
+     "t": "teach",
+     "title": "l 和 r 也要分清",
+     "body": [
+      "<b>l</b>：舌尖<b>顶住</b>上齿龈不动，气从两边出 —— lago, pelo。",
+      "<b>r</b>：舌尖<b>弹一下就离开</b> —— raro, pero。",
+      "pelo（头发）≠ pero（但是）。"
+     ],
+     "ex": [
+      [
+       "pelo — pero",
+       "头发 — 但是"
+      ]
+     ],
+     "check": {
+      "t": "c",
+      "q": "听音，选出听到的词。",
+      "o": [
+       "pelo",
+       "pero"
+      ],
+      "a": 0,
+      "say": "pelo"
+     }
+    },
+    {
+     "t": "word",
+     "w": "arroz"
+    },
+    {
+     "t": "word",
+     "w": "perro"
+    },
+    {
+     "t": "word",
+     "w": "pero"
+    },
+    {
+     "t": "word",
+     "w": "río"
+    },
+    {
+     "t": "word",
+     "w": "rojo"
+    },
+    {
+     "t": "word",
+     "w": "correr"
+    },
+    {
+     "t": "key",
+     "title": "r（单击）和 rr（颤音）：pero 不是 perro",
+     "what": [
+      "<b>单击 r</b>（两个元音之间、辅音后的单个 r）：舌尖向上<b>轻弹一下</b>上齿龈，只碰一次 —— pe<b>r</b>o，ca<b>r</b>a，pa<b>r</b>a。",
+      "<b>颤音 rr</b>（写成 rr、<b>词首</b>的 r、<b>n / l / s 后</b>的 r）：舌尖放松，被气流吹得<b>连续颤动</b> 3–5 次 —— pe<b>rr</b>o，<b>r</b>ojo，<b>r</b>ío，hon<b>r</b>a。",
+      "两者区别<b>就在颤几下</b>：一下 vs 好几下。"
+     ],
+     "why": [
+      "西语里大量词只靠这一点区分：pero 但是 / perro 狗，caro 贵 / carro 车，coro 合唱 / corro 我跑。",
+      "单击 r 其实很容易：美式英语 butter、water 中间那个轻快的 t（“巴的”的“的”）就是它。颤音才需要专门练。"
+     ],
+     "zh": [
+      "中文和英语都没有颤音，所以中国学生常把 rr 读成单击 r，或者读成英语卷舌的 r（舌头往后卷），两种都不对。",
+      "<b>练颤音</b>：① 舌尖放在上齿龈后，很放松；② 快速说“得了得了得了”，越来越快；③ 或者先发“t-r”“d-r”（tres, dra）借力；④ 每天练几分钟，一般两三周能颤起来。颤不出来时，先用清楚的单击 r 代替，<b>不要</b>用英语的卷舌 r。"
+     ],
+     "ex": [
+      [
+       "pero — perro",
+       "但是 — 狗"
+      ],
+      [
+       "caro — carro",
+       "贵 — 车"
+      ],
+      [
+       "El perro corre por la calle.",
+       "狗在街上跑。"
+      ],
+      [
+       "Roberto come arroz rojo.",
+       "罗伯托吃红米饭。（词首 r 也颤）"
+      ]
+     ],
+     "err": [
+      [
+       "perro 读成 pero",
+       "perro：舌尖连续颤",
+       "意思变成“但是”"
+      ],
+      [
+       "rojo 用英语卷舌 r",
+       "rojo：词首 r 颤音",
+       "舌头不要往后卷"
+      ],
+      [
+       "pero 读成颤音",
+       "pero：只弹一下",
+       ""
+      ]
+     ],
+     "sum": "<b>r 弹一下，rr 和词首 r 颤好几下</b>；颤不出来先用清楚的单击音，别卷舌。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "pero",
+        "perro"
+       ],
+       "a": 1,
+       "say": "perro",
+       "e": "rr 要颤音。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "pero",
+        "perro"
+       ],
+       "a": 0,
+       "say": "pero",
+       "e": "单击，只弹一下。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "caro",
+        "carro"
+       ],
+       "a": 0,
+       "say": "caro",
+       "e": "听到的 r 只轻弹一下：caro 贵的。carro（车）的 rr 要连续颤动。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "caro",
+        "carro"
+       ],
+       "a": 1,
+       "say": "carro",
+       "e": "听到的是连续颤动的 rr：carro 车。caro（贵的）的 r 只轻弹一下。"
+      },
+      {
+       "t": "c",
+       "q": "rojo 开头的 r 读？",
+       "o": [
+        "单击",
+        "颤音"
+       ],
+       "a": 1,
+       "e": "词首的 r 读颤音。"
+      },
+      {
+       "t": "c",
+       "q": "哪个词里的 r 读颤音？",
+       "o": [
+        "cara",
+        "pero",
+        "río",
+        "para"
+       ],
+       "a": 2,
+       "e": "词首的 r 也读颤音，和 rr 一样：río。cara、pero、para 里元音之间的单个 r 只轻弹一下。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "ropa"
+    },
+    {
+     "t": "word",
+     "w": "carta"
+    },
+    {
+     "t": "word",
+     "w": "tren"
+    },
+    {
+     "t": "word",
+     "w": "¡Qué rico!",
+     "s": [
+      [
+       "",
+       "真好吃！"
+      ]
+     ],
+     "x": [
+      "Este arroz está muy rico. ¡Qué rico!",
+      "这米饭很好吃。真好吃！"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Un momento.",
+     "s": [
+      [
+       "",
+       "稍等一下。"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "No pasa nada.",
+     "s": [
+      [
+       "",
+       "没关系。"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "El perro de Roberto corre rápido.",
+     "zh": "罗伯托的狗跑得很快。",
+     "focus": "perro、Roberto、corre、rápido 全是颤音"
+    },
+    {
+     "t": "c",
+     "q": "pero 的意思是？",
+     "o": [
+      "狗",
+      "但是",
+      "贵",
+      "车"
+     ],
+     "a": 1,
+     "e": "pero = 但是（单个 r 轻弹）。狗是 perro（rr 颤音），贵是 caro，车是 carro。"
+    },
+    {
+     "t": "f",
+     "q": "No pasa ___. (没关系)",
+     "a": [
+      "nada"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "El perro come arroz.",
+     "zh": "狗吃米饭。"
+    },
+    {
+     "t": "dict",
+     "a": "El perro come arroz."
+    },
+    {
+     "t": "tr",
+     "zh": "没关系。",
+     "a": [
+      "No pasa nada.",
+      "No importa."
+     ]
+    },
+    {
+     "t": "tr",
+     "zh": "这辆车很贵。",
+     "a": [
+      "El coche es caro.",
+      "El carro es caro.",
+      "Este coche es caro.",
+      "Este carro es caro."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：单个 r 弹一下（pero），rr、词首 r、n/l/s 后的 r 连续颤（perro, rojo, honra）。",
+      "pero 但是 ≠ perro 狗；caro 贵 ≠ carro 车。",
+      "颤音练不出来先用清楚的单击音，不要用英语的卷舌 r。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.1.4",
+   "title": "c/z、g/j、h、ll/y、ñ、qu/gu",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "明天见",
+     "lines": [
+      [
+       "A",
+       "¿Qué hora es?",
+       "几点了？"
+      ],
+      [
+       "B",
+       "Son las diez. Hasta mañana.",
+       "十点了。明天见。"
+      ],
+      [
+       "A",
+       "¡Qué bien! Mañana hay jamón y queso.",
+       "太好了！明天有火腿和奶酪。"
+      ]
+     ],
+     "note": "jamón、mañana、queso、cerveza、llave：几个字母的读法和英语、拼音都不一样。"
+    },
+    {
+     "t": "word",
+     "w": "zumo"
+    },
+    {
+     "t": "word",
+     "w": "jamón"
+    },
+    {
+     "t": "word",
+     "w": "llave"
+    },
+    {
+     "t": "word",
+     "w": "mañana"
+    },
+    {
+     "t": "word",
+     "w": "queso"
+    },
+    {
+     "t": "word",
+     "w": "cerveza"
+    },
+    {
+     "t": "key",
+     "title": "c / z、g / j、qu / gu：看后面的元音",
+     "what": [
+      "<b>c</b>：在 a o u 前读 /k/（casa, como）；在 <b>e i</b> 前读咬舌的 /θ/（西班牙）或 /s/（拉美）：cena, cine",
+      "<b>z</b> 永远读 /θ/ 或 /s/：zumo, cerveza",
+      "<b>g</b>：在 a o u 前读 /g/（gato）；在 <b>e i</b> 前读喉音 /x/，和 j 一样：gente, girar",
+      "<b>j</b> 永远读 /x/：jamón, ojo —— 像用力哈气的“赫”",
+      "要在 e i 前读 /k/、/g/，就写 <b>que, qui, gue, gui</b>（u 不读）：queso, guitarra"
+     ],
+     "why": [
+      "西语拼写是一套“自动规则”：同一个字母在 e、i 前面会变软。记住“e、i 前变”，c 和 g 就都会读了。"
+     ],
+     "zh": [
+      "中国学生容易按拼音读：j 读成“几”、z 读成“兹”、qu 读成“去”。西语 j 是喉音（hijo 像“伊和”），z 是咬舌音（西班牙），qu 就是 /k/。"
+     ],
+     "ex": [
+      [
+       "casa, cena, cine",
+       "/k/ · /θ/ · /θ/"
+      ],
+      [
+       "gato, gente, jamón",
+       "/g/ · /x/ · /x/"
+      ],
+      [
+       "queso, guitarra",
+       "u 不读"
+      ],
+      [
+       "Una cerveza y un zumo, por favor.",
+       "一杯啤酒和一杯果汁，谢谢。"
+      ]
+     ],
+     "err": [
+      [
+       "jamón 读成“佳萌”",
+       "jamón：j 是喉音“哈”",
+       ""
+      ],
+      [
+       "queso 读成“去索”",
+       "queso /ˈkeso/",
+       "u 不读"
+      ],
+      [
+       "gente 读成 /ˈgente/",
+       "gente /ˈxente/",
+       "g 在 e 前读喉音"
+      ]
+     ],
+     "sum": "<b>c、g 在 e、i 前变软</b>；j 永远喉音；que / qui / gue / gui 的 u 不读。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "gente 的 g 读？",
+       "o": [
+        "/g/",
+        "/x/（同 j）",
+        "不读",
+        "/dʒ/"
+       ],
+       "a": 1,
+       "e": "g 在 e、i 前读 /x/，和 j 一样（gente、girar）；在 a、o、u 前才读 /g/。"
+      },
+      {
+       "t": "c",
+       "q": "queso 的 u 读不读？",
+       "o": [
+        "读",
+        "不读"
+       ],
+       "a": 1,
+       "e": "que、qui 里的 u 不发音，只是让 q 读 /k/：queso 读 KE-so。"
+      },
+      {
+       "t": "c",
+       "q": "cine 的 c 在西班牙读？",
+       "o": [
+        "/k/",
+        "/θ/（咬舌）",
+        "/tʃ/",
+        "/ʃ/"
+       ],
+       "a": 1,
+       "e": "c 在 e、i 前，西班牙读咬舌的 /θ/，拉美读 /s/；在 a、o、u 前才读 /k/。"
+      },
+      {
+       "t": "c",
+       "q": "哪个词的 g 读 /g/？",
+       "o": [
+        "gente",
+        "girar",
+        "guitarra",
+        "general"
+       ],
+       "a": 2,
+       "e": "gui、gue 里的 u 不读，作用是让 g 保持 /g/：gi-TA-rra。gente、girar、general 的 g 在 e、i 前读 /x/。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "ojo"
+    },
+    {
+     "t": "word",
+     "w": "cuchara"
+    },
+    {
+     "t": "word",
+     "w": "cuchillo"
+    },
+    {
+     "t": "key",
+     "title": "h 不读；ll / y；ñ",
+     "what": [
+      "<b>h</b> 永远不发音：hola, hijo, hora",
+      "<b>ll</b> 和 <b>y</b>（在元音前）多数地区读同一个音，像“呀”的开头 /ʝ/：llave, calle, yo；阿根廷读得像“沙”",
+      "<b>ñ</b> 像“妞”的声母 /ɲ/：mañana, España, niño"
+     ],
+     "why": [
+      "h 在古西语里就已经不读了，只在拼写里留下来。ll 和 y 的合并（yeísmo）是现代西语的主流读法。"
+     ],
+     "zh": [
+      "中国学生常把 hola 读成“齁拉”、把 ll 读成两个 l。"
+     ],
+     "ex": [
+      [
+       "hola, hijo, hora",
+       "h 不读"
+      ],
+      [
+       "llave, calle, yo",
+       "ll / y"
+      ],
+      [
+       "mañana, España",
+       "ñ"
+      ]
+     ],
+     "err": [
+      [
+       "hola 读成 /ˈhola/",
+       "hola /ˈola/",
+       "h 不读"
+      ],
+      [
+       "calle 读成“卡勒”",
+       "calle /ˈkaʝe/",
+       "ll 读 /ʝ/"
+      ]
+     ],
+     "sum": "<b>h 不读，ll ≈ y，ñ ≈ 妞</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "hijo 的 h 读不读？",
+       "o": [
+        "读“喝”",
+        "不读",
+        "读“衣”"
+       ],
+       "a": 1,
+       "e": "西语的 h 永远不发音：hijo 读 I-jo。“喝”的音是 j 的读法，别安到 h 上。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "cama",
+        "caña"
+       ],
+       "a": 1,
+       "say": "caña",
+       "e": "ñ 像“扭”的声母。"
+      },
+      {
+       "t": "c",
+       "q": "听音，选出听到的词。",
+       "o": [
+        "jamón",
+        "llamón"
+       ],
+       "a": 0,
+       "say": "jamón",
+       "e": "听到的是喉咙里的 /x/（像“喝”）：jamón 火腿。ll 读得接近“耶”。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "¿Qué hora es?",
+     "s": [
+      [
+       "",
+       "几点了？"
+      ]
+     ],
+     "x": [
+      "¿Qué hora es? — Son las tres.",
+      "几点了？——三点。"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Hasta mañana.",
+     "s": [
+      [
+       "",
+       "明天见。"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "¡Qué bien!",
+     "s": [
+      [
+       "",
+       "太好了！"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Hasta mañana. Una cerveza y un zumo.",
+     "zh": "明天见。一杯啤酒和一杯果汁。",
+     "focus": "h 不读，ñ、z 读准"
+    },
+    {
+     "t": "f",
+     "q": "¿Qué ___ es? — Son las dos.",
+     "a": [
+      "hora"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Hasta mañana.",
+     "zh": "明天见。"
+    },
+    {
+     "t": "dict",
+     "a": "Hasta mañana."
+    },
+    {
+     "t": "tr",
+     "zh": "几点了？",
+     "a": [
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：c、g 在 e / i 前变软（cena /θ/、gente /x/）；j 永远喉音；que / qui / gue / gui 的 u 不读。",
+      "<b>重点</b>：h 不读；ll 和 y 读法相同；ñ 像“妞”。",
+      "¿Qué hora es? · Hasta mañana. · ¡Qué bien!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.1.5",
+   "title": "连读与语调",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "认识新朋友",
+     "lines": [
+      [
+       "A",
+       "Buenos días. ¿Cómo estás?",
+       "早上好。你好吗？"
+      ],
+      [
+       "B",
+       "Muy bien, gracias. ¿Y tú?",
+       "很好，谢谢。你呢？"
+      ],
+      [
+       "A",
+       "Bien. Te presento a mis amigos.",
+       "还好。给你介绍我的朋友们。"
+      ],
+      [
+       "B",
+       "Encantada. Bienvenidos.",
+       "很高兴认识你们。欢迎。"
+      ]
+     ],
+     "note": "mis amigos 读成 mi-sa-mi-gos：西语句子是一串一串连起来说的。"
+    },
+    {
+     "t": "word",
+     "w": "¿qué tal?"
+    },
+    {
+     "t": "word",
+     "w": "buenos días"
+    },
+    {
+     "t": "word",
+     "w": "buenas tardes"
+    },
+    {
+     "t": "word",
+     "w": "buenas noches"
+    },
+    {
+     "t": "word",
+     "w": "hasta luego"
+    },
+    {
+     "t": "word",
+     "w": "mucho gusto"
+    },
+    {
+     "t": "key",
+     "title": "连读：词和词之间不断开",
+     "what": [
+      "前一词的<b>辅音</b> + 后一词的<b>元音</b> → 连在一起：los_amigos → lo-sa-mi-gos，mis_hijos → mi-si-jos（h 不读）",
+      "前一词的<b>元音</b> + 后一词的<b>元音</b> → 合成一个音节：la_amiga → la-mi-ga，¿qué_es? → quees",
+      "整个意群（一口气说的一串词）像一个长单词。"
+     ],
+     "why": [
+      "西语是“音节等长”的语言：每个音节差不多一样长，词和词之间不停顿。连读让音节保持“辅音 + 元音”的整齐节奏。"
+     ],
+     "zh": [
+      "中国学生一个词一个词地读（mis / amigos），听起来像在念单词表；听力里也会因为连读认不出熟词：¿Qué es eso? 听起来是 quesés-so。"
+     ],
+     "ex": [
+      [
+       "los amigos → lo-sa-mi-gos",
+       ""
+      ],
+      [
+       "¿Qué es esto?",
+       "这是什么？（qué es 连读）"
+      ],
+      [
+       "Te presento a mis amigos.",
+       "给你介绍我的朋友们。"
+      ]
+     ],
+     "err": [
+      [
+       "los / amigos 分开读",
+       "lo-sa-mi-gos",
+       ""
+      ]
+     ],
+     "sum": "<b>辅音 + 元音、元音 + 元音：一律连起来</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "los amigos 连读后最接近？",
+       "o": [
+        "los / amigos 分开",
+        "lo-sa-mi-gos",
+        "los-sa-mi-gos"
+       ],
+       "a": 1,
+       "e": "词尾辅音和下一个词开头的元音连读：s 移到后面，读 lo-sa-mi-gos；不会多出一个 s，也不停顿。"
+      },
+      {
+       "t": "c",
+       "q": "mis hijos 连读后最接近？",
+       "o": [
+        "mis / hi-jos",
+        "mi-si-jos",
+        "mis-hi-jos"
+       ],
+       "a": 1,
+       "e": "h 不读，s 连到元音上。"
+      },
+      {
+       "t": "dict",
+       "a": "Te presento a mis amigos."
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "encantado"
+    },
+    {
+     "t": "word",
+     "w": "bienvenido"
+    },
+    {
+     "t": "word",
+     "w": "perdón"
+    },
+    {
+     "t": "word",
+     "w": "lo siento"
+    },
+    {
+     "t": "key",
+     "title": "语调和倒写的问号、叹号",
+     "what": [
+      "陈述句：句末<b>下降</b>。",
+      "一般疑问句（回答是 / 否）：句末<b>上扬</b> —— ¿Tienes hambre? ↗",
+      "特殊疑问句（有疑问词）：句末一般<b>下降</b> —— ¿Dónde vives? ↘",
+      "书写：问句和感叹句<b>开头也要写</b>倒置的符号：¿…?　¡…!"
+     ],
+     "why": [
+      "西语一般疑问句常常和陈述句词序完全一样（Tienes hambre. / ¿Tienes hambre?），只靠语调区分。所以开头的 ¿ 提前告诉读者“这是问句”，好用上扬的语调读。"
+     ],
+     "zh": [
+      "中文问句加“吗”，语调不一定上扬；西语一般疑问句必须上扬，否则听起来就是陈述。"
+     ],
+     "ex": [
+      [
+       "Tienes hambre. ↘ / ¿Tienes hambre? ↗",
+       "你饿了。/ 你饿吗？"
+      ],
+      [
+       "¿Dónde vives? ↘",
+       "你住哪儿？"
+      ],
+      [
+       "¡Qué bien!",
+       "太好了！"
+      ]
+     ],
+     "err": [
+      [
+       "Tienes hambre?（只写一个问号）",
+       "¿Tienes hambre?",
+       "开头要写 ¿"
+      ]
+     ],
+     "sum": "<b>是非问句上扬，疑问词问句下降；开头写 ¿ ¡</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "一般疑问句句末语调？",
+       "o": [
+        "下降",
+        "上扬",
+        "平"
+       ],
+       "a": 1,
+       "e": "一般疑问句（用 sí / no 回答）句末上扬；陈述句和带 qué、dónde 的特殊疑问句一般下降。"
+      },
+      {
+       "t": "c",
+       "q": "问句开头要写？",
+       "o": [
+        "?",
+        "¿",
+        "¡",
+        "不写"
+       ],
+       "a": 1,
+       "e": "西语问句开头写倒问号 ¿，结尾写 ?；¡ 是感叹句的开头。"
+      },
+      {
+       "t": "c",
+       "q": "听音，这是陈述还是一般疑问？",
+       "o": [
+        "陈述句",
+        "一般疑问句"
+       ],
+       "a": 1,
+       "say": "¿Tienes hambre?",
+       "e": "句末语调上扬，是一般疑问句“你饿吗？”；同样的词句末下降就是陈述句“你饿了”。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "¿Y tú?",
+     "s": [
+      [
+       "",
+       "你呢？"
+      ]
+     ],
+     "x": [
+      "Estoy bien, ¿y tú?",
+      "我很好，你呢？"
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Muy bien.",
+     "s": [
+      [
+       "",
+       "很好。"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Encantado / Encantada.",
+     "s": [
+      [
+       "",
+       "很高兴认识你（男/女说话人）。"
+      ]
+     ],
+     "tt": "常用表达",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Buenos días. ¿Cómo estás?",
+     "zh": "早上好，你好吗？",
+     "focus": "buenos días 连读，¿Cómo estás? 句末下降"
+    },
+    {
+     "t": "c",
+     "q": "女性说“很高兴认识你”用？",
+     "o": [
+      "Encantado",
+      "Encantada"
+     ],
+     "a": 1,
+     "e": "encantado 要和说话人的性别一致：女性说 Encantada，男性说 Encantado。"
+    },
+    {
+     "t": "c",
+     "q": "早上见面打招呼用？",
+     "o": [
+      "Buenas noches",
+      "Buenos días",
+      "Buenas tardes",
+      "Hasta luego"
+     ],
+     "a": 1,
+     "e": "Buenos días 用到中午；Buenas tardes 是下午，Buenas noches 是晚上或道晚安，Hasta luego 是告别。"
+    },
+    {
+     "t": "f",
+     "q": "Estoy bien, ¿y ___?",
+     "a": [
+      "tú",
+      "tu"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "Muy bien, gracias.",
+     "zh": "很好，谢谢。"
+    },
+    {
+     "t": "tr",
+     "zh": "早上好，你好吗？",
+     "a": [
+      "Buenos días, ¿cómo estás?",
+      "Buenos días. ¿Cómo estás?",
+      "Buenos días, ¿qué tal?"
+     ]
+    },
+    {
+     "t": "tr",
+     "zh": "对不起。",
+     "a": [
+      "Lo siento.",
+      "Perdón."
+     ]
+    },
+    {
+     "t": "write",
+     "prompt": "用西语写 3–4 句话的问候和自我介绍（打招呼、问对方好、说名字、说再见）。写完大声读，注意元音、r / rr 和连读。",
+     "focus": "greetings, vowels, linking, intonation",
+     "model": "¡Hola! Buenos días. Me llamo Lin. ¿Cómo estás? Encantada. ¡Hasta luego!"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：连读 —— 辅音 + 元音、元音 + 元音连起来：lo-sa-mi-gos。",
+      "<b>重点</b>：是非问句句末上扬，疑问词问句下降；问句、感叹句开头写 ¿ ¡。",
+      "Buenos días / buenas tardes / buenas noches；hasta luego；mucho gusto；lo siento。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.1.1.6",
+   "title": "单元阅读：En el café",
+   "story": true,
+   "steps": [
+    {
+     "t": "read",
+     "title": "En el café",
+     "note": "先关掉译文读一遍。短文只用学过的词和本单元的重点；读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "lines": [
+      [
+       "¡Buenos días! Soy Ana y estoy en un café.",
+       "早上好！我是安娜，我在一家咖啡馆。"
+      ],
+      [
+       "Tomo un café con leche y un poco de pan con jamón.",
+       "我喝一杯牛奶咖啡，吃一点火腿面包。"
+      ],
+      [
+       "El camarero dice: «¿Qué tal? ¿Todo bien?»",
+       "服务员说：“怎么样？一切都好吗？”"
+      ],
+      [
+       "«¡Qué rico! Muchas gracias», digo yo.",
+       "“真好吃！非常感谢。”我说。"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "Un perro pasa por la calle con un señor.",
+       "一只狗跟着一位先生从街上走过。"
+      ],
+      [
+       "El perro es pequeño, pero corre muy rápido.",
+       "狗很小，但跑得很快。"
+      ],
+      [
+       "¿Qué hora es? Son las nueve. ¡Uy, el tren!",
+       "几点了？九点了。哎呀，火车！"
+      ],
+      [
+       "Pago, digo «¡Hasta luego!» y corro a la estación.",
+       "我付了钱，说了声“回头见！”，就跑向车站。"
+      ]
+     ]
+    },
+    {
+     "t": "c",
+     "q": "安娜在哪里？",
+     "o": [
+      "家里",
+      "火车站",
+      "咖啡馆"
+     ],
+     "a": 2,
+     "e": "第一句：Soy Ana y estoy en un café。火车站是她最后才跑去的地方。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "安娜吃了什么？",
+     "o": [
+      "火腿面包和牛奶咖啡",
+      "奶酪和果汁",
+      "米饭和汤"
+     ],
+     "a": 0,
+     "e": "Tomo un café con leche y un poco de pan con jamón：牛奶咖啡 + 火腿面包。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "那只小狗怎么样？",
+     "o": [
+      "很大，很懒",
+      "是安娜的狗",
+      "很小，但跑得很快"
+     ],
+     "a": 2,
+     "e": "El perro es pequeño, pero corre muy rápido：小，但跑得很快；它跟着一位先生，不是安娜的。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "安娜最后为什么跑起来？",
+     "o": [
+      "小狗跑了",
+      "要赶火车",
+      "下雨了"
+     ],
+     "a": 1,
+     "e": "Son las nueve. ¡Uy, el tren! 她看了时间想起要赶火车，于是 corro a la estación。",
+     "rdq": true
+    },
+    {
+     "t": "tr",
+     "zh": "真好吃！",
+     "a": [
+      "¡Qué rico!",
+      "¡Qué rico está!"
+     ],
+     "rdq": true
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：r 和 rr —— pero（但是）/ perro（狗）、corre；词首的 r（rico、rápido）也要颤。",
+      "重音：café、está 有重音符号；jamón、estación 以 -ón 结尾，带重音符号。",
+      "h 不读：hasta；ll：calle；j：jamón；倒写的问号、叹号：¿Qué hora es? ¡Uy!"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": {
+  "n": 20,
+  "extra": [
+   {
+    "t": "c",
+    "q": "听音，选出听到的词。",
+    "o": [
+     "pero",
+     "perro"
+    ],
+    "a": 0,
+    "say": "pero",
+    "e": "听到的 r 只轻弹一下：pero 但是。perro（狗）的 rr 要连续颤动。"
+   },
+   {
+    "t": "c",
+    "q": "hola 的 h？",
+    "o": [
+     "读",
+     "不读"
+    ],
+    "a": 1,
+    "e": "西语的 h 永远不发音：hola 读 O-la。"
+   },
+   {
+    "t": "c",
+    "q": "lunes 的重音在？",
+    "o": [
+     "LU-nes",
+     "lu-NES"
+    ],
+    "a": 0,
+    "e": "以 s 结尾，重音在倒数第二个音节：LU-nes，所以不写重音符号。"
+   },
+   {
+    "t": "c",
+    "q": "español 的重音在？",
+    "o": [
+     "ES-pa-ñol",
+     "es-PA-ñol",
+     "es-pa-ÑOL"
+    ],
+    "a": 2,
+    "e": "以 l 结尾（n、s 以外的辅音），重音在最后：es-pa-ÑOL。"
+   },
+   {
+    "t": "c",
+    "q": "gato 的 g 读？",
+    "o": [
+     "/g/",
+     "/x/"
+    ],
+    "a": 0,
+    "e": "g 在 a、o、u 前读 /g/；只有在 e、i 前才读 /x/。"
+   },
+   {
+    "t": "c",
+    "q": "cena 的 c 在拉美读？",
+    "o": [
+     "/k/",
+     "/s/"
+    ],
+    "a": 1,
+    "e": "c 在 e、i 前，拉美读 /s/，西班牙读咬舌的 /θ/；在 a、o、u 前读 /k/。"
+   },
+   {
+    "t": "c",
+    "q": "下午见面问好用？",
+    "o": [
+     "Buenos días",
+     "Buenas tardes",
+     "Buenas noches"
+    ],
+    "a": 1,
+    "e": "下午问好用 Buenas tardes；Buenos días 用到中午，Buenas noches 用于晚上。"
+   },
+   {
+    "t": "c",
+    "q": "听音，选出听到的词。",
+    "o": [
+     "hasta luego",
+     "hasta mañana"
+    ],
+    "a": 0,
+    "say": "hasta luego",
+    "e": "听到的是 luego：hasta luego 回头见。hasta mañana 是“明天见”，后半截完全不同。"
+   },
+   {
+    "t": "f",
+    "q": "Mucho ___. (幸会)",
+    "a": [
+     "gusto"
+    ]
+   },
+   {
+    "t": "o",
+    "a": "No pasa nada.",
+    "zh": "没关系。"
+   }
+  ]
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "读 casa 时，第一个 a 很清楚，第二个 a 却读得含糊。怎样改？",
+   "o": [
+    "第二个 a 不重读，保留含糊的读法",
+    "两个 a 都用清楚、稳定的口型",
+    "把第二个 a 拉长，并滑向别的元音"
+   ],
+   "e": "两个 a 都要读清楚。吞音或拉长滑动都会改变元音的音质。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "从 sí 的 i 转到 qué 的 e，怎样调整口型？",
+   "o": [
+    "嘴再闭小一点，把 e 滑回 i",
+    "嘴唇收圆，把 e 读成 u",
+    "嘴稍张开，读到 e 时稳住口型"
+   ],
+   "e": "e 的开口比 i 略大，读稳即可。往回滑会带出 i，收圆会变音。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "哪项同时解释了 bien 的 ie 和 paseo 的 eo 怎样分音节？",
+   "o": [
+    "ie 同属一节，eo 分属两节",
+    "ie 和 eo 都分属两节",
+    "ie 分属两节，eo 同属一节"
+   ],
+   "e": "不带重音符号的 i 可和 e 同读一节。e 和 o 都是强元音，要分开。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "adiós 的 i 和 o 同属一节，día 的 i 和 a 却分开。原因是什么？",
+   "o": [
+    "相邻元音只要有一个带重音符号就必须分开",
+    "只要强元音排在后面，两个元音就必须分开",
+    "día 的弱元音 í 带重音符号，单独成节"
+   ],
+   "e": "día 的 í 自成一节。adiós 的符号在强元音 ó 上，io 仍同节。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "标记音节边界时，libro 的 br 和 tarde 的 rd 应怎样处理？",
+   "o": [
+    "br 留在同一节，rd 分到两节",
+    "br 分到两节，rd 留在同一节",
+    "br 和 rd 都留在同一节"
+   ],
+   "e": "br 能一起起头，写 li-bro。rd 拆开，写 tar-de。",
+   "a": 0
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "—¿Agua? —___, gracias.（对方问你要不要水，你婉拒。填一个词。）",
+   "a": [
+    "No"
+   ],
+   "e": "婉拒可以说 No, gracias。no 里的 o 要用稳定的圆唇口型，滑成 ou 就带出了额外的音。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "De ___ o de noche.（白天或夜里。填一个词。）",
+   "a": [
+    "día"
+   ],
+   "e": "de día 表示在白天。í 带重音符号，和 a 各占一个音节。漏掉符号会把元音组合读成一节。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "Un ___, por favor.（请给我一本书。填“书”。）",
+   "a": [
+    "libro"
+   ],
+   "e": "libro 是“书”。读成 li-bro 时，br 一起起头。把 b 拆到前一节会读错节奏。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "不用了，谢谢。再见！",
+   "a": [
+    "No, gracias. ¡Adiós!",
+    "No, muchas gracias. ¡Adiós!"
+   ],
+   "e": "No, gracias 是礼貌的婉拒，加 muchas 可以加强谢意。no 的 o 要干脆，gracias 中的 ia 要连在同一节。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "有人问水好不好喝，你回答“是的，水挺好喝的。”",
+   "a": [
+    "Sí, el agua está buena.",
+    "Sí, está buena."
+   ],
+   "e": "肯定回答先说 Sí，水已提到时可省掉 el agua。buena 里的 ue 同属一节，拆开读会多一个音节。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Gracias por el agua. ¡Adiós!",
+   "zh": "谢谢你给的水。再见！",
+   "e": "感谢的对象接在 por 后，道别另起一句。agua 读 a-gua，把 u 和 a 拆开会读多一节。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "Adiós y buenas noches.",
+   "zh": "再见，祝你晚安。",
+   "e": "用 y 连起道别和晚安祝福。adiós 的 io 同属一节，noches 最后一节的 e 即使不重读也要读清楚。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "假如漏写 fácil 的重音符号，按无符号词的默认规则会重读哪一部分？",
+   "o": [
+    "cil",
+    "fa 和 cil 都重读",
+    "fa"
+   ],
+   "e": "以 l 结尾且无符号时重读末节。写 á 才把重音标在 fa 上。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "gracias 和 hablar 都没有重音符号。按词尾规则，两词分别重读哪一节？",
+   "o": [
+    "最后一节、最后一节",
+    "倒数第二节、最后一节",
+    "倒数第二节、倒数第二节"
+   ],
+   "e": "gracias 末尾是 s，重读倒数第二节。hablar 末尾是 r，重读末节。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "给词卡按重音位置分组。哪一组的两个词都重读倒数第三节？",
+   "o": [
+    "árbol 和 fácil",
+    "música 和 película",
+    "película 和 café"
+   ],
+   "e": "mú 和 lí 都在倒三。árbol、fácil 重读倒二，café 重读末节。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "___ médico habla.（医生在说话。句首填定冠词。）",
+   "o": [
+    "Él",
+    "El",
+    "Tú"
+   ],
+   "e": "médico 前用定冠词 el。él 和 tú 是人称代词，用在这里会接错。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "¿___ está tu casa?（问对方家在哪里。）",
+   "o": [
+    "Cuándo",
+    "Donde",
+    "Dónde"
+   ],
+   "e": "问地点用带符号的 dónde。donde 漏了符号，cuándo 问的是时间。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "___ es médico.（他是医生。用一个词写出主语。）",
+   "a": [
+    "Él"
+   ],
+   "e": "Él 能单独作主语，表示“他”。漏写符号就成了定冠词 el，后面要接名词。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "¿___ tal la película?（电影怎么样？填一个词。）",
+   "a": [
+    "Qué"
+   ],
+   "e": "¿Qué tal? 用来问感受或近况。此处 qué 是疑问词，漏掉 é 上的符号会写成连词 que。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "Mi hermano es ___.（我兄弟是医生。填职业名称。）",
+   "a": [
+    "médico"
+   ],
+   "e": "médico 的重音在倒数第三节。漏写 é 上的符号，就会按元音结尾的默认规则重读 di。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "是的，这部电影很难懂。",
+   "a": [
+    "Sí, la película es difícil.",
+    "Sí, es una película difícil."
+   ],
+   "e": "确认时写带符号的 Sí，写成 si 就成了“如果”。película 重读 lí，difícil 重读 fí，改动词序也要保留符号。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "这是你的电话吗？",
+   "a": [
+    "¿Es tu teléfono?",
+    "¿Es este tu teléfono?"
+   ],
+   "e": "现场指着电话时可以省掉 este。tu 放在 teléfono 前表示“你的”，写成 tú 就成了主语代词。teléfono 的重音在 lé。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "Tú hablas con él.",
+   "zh": "你跟他说话。",
+   "e": "主语 Tú 配 hablas，con 后接 él。两个代词都要带符号，写成 tu 或 el 会误用物主词或定冠词。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "El café es para el médico.",
+   "zh": "咖啡是给医生的。",
+   "e": "用 para 引出收取咖啡的人。café 重读末节，médico 重读倒数第三节，两处符号都要保留。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "练习 corro 中的 rr 时，哪种舌尖动作最合适？",
+   "o": [
+    "放松舌尖，让气流带动它连续颤动",
+    "舌尖向后卷，再保持不动",
+    "舌尖轻碰上齿龈一次就离开"
+   ],
+   "e": "rr 靠气流带动舌尖连续颤动。轻触一次只会单击，卷舌会卡住颤动。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "tres 和 honra 都只写一个 r，为什么读法不同？",
+   "o": [
+    "只要 r 前面是辅音，就要颤动",
+    "只要写一个 r，就只弹一下",
+    "tres 的 tr 同属一节，r 轻弹。honra 的 r 在 n 后，要颤动"
+   ],
+   "e": "tr 里的 r 轻弹。honra 的 r 在 n 后，要颤动。只数 r 会误判。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "分别读 para 中的 r 和 pelo 中的 l 时，舌尖怎样动作？",
+   "o": [
+    "先轻弹一下，再保持接触",
+    "先保持接触，再轻弹一下",
+    "两次都轻弹一下"
+   ],
+   "e": "para 的 r 一弹就离开。pelo 的 l 要保持接触，轻弹会变音。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "río 和 arroz 都有颤音，为什么一个写 r，一个写 rr？",
+   "o": [
+    "词首的颤音写 rr，两个元音之间写 r",
+    "词首写 r，两个元音之间的颤音写 rr",
+    "词首和两个元音之间的颤音都写 rr"
+   ],
+   "e": "río 的词首 r 已读颤音。arroz 在元音之间若只写 r 就读单击。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "El arroz está rico, ___ el café no.（米饭好吃，可咖啡不好喝。）",
+   "o": [
+    "perro",
+    "carro",
+    "pero"
+   ],
+   "e": "用 pero 转折，中间的 r 轻弹。perro 和 carro 都是名词。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Yo ___ por la calle.（我在街上跑。用 correr 的现在时填空。）",
+   "a": [
+    "corro"
+   ],
+   "e": "主语 yo 配 corro。两个元音之间要保留 rr 的颤音，写成 coro 就变成“合唱”。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Yo corro, pero ___ no.（我跑，但他不跑。填主语代词。）",
+   "a": [
+    "él"
+   ],
+   "e": "él 指“他”，漏掉符号就成了定冠词 el。corro 的 rr 连续颤，pero 的 r 只轻弹一下。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Una ___ para el médico.（给医生的一封信。填“信”。）",
+   "a": [
+    "carta"
+   ],
+   "e": "carta 的 r 后面是 t，只写一个 r。rr 用在两个元音之间，写成 carrta 会拼错。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "这是一列红色的火车。",
+   "a": [
+    "Es un tren rojo.",
+    "Este es un tren rojo."
+   ],
+   "e": "este 在现场指认时可以省掉。tren 的 tr 中 r 轻弹，rojo 的词首 r 要颤动，两处都写单个 r。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "我的衣服挺贵的。",
+   "a": [
+    "Mi ropa es cara.",
+    "Mi ropa es muy cara."
+   ],
+   "e": "ropa 是阴性，形容词用 cara，可加 muy 加强语气。ropa 的词首 r 颤动，cara 的词中 r 只弹一下。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "El tren pasa por la ciudad.",
+   "zh": "火车经过这座城市。",
+   "e": "用 pasa por 引出经过的地方。tren 的 tr 要放在同一音节里，舌尖轻弹一下即可，卷舌会改变发音。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "La ropa roja está en casa.",
+   "zh": "红色的衣服在家里。",
+   "e": "roja 放在 ropa 后修饰衣服，词尾跟着用 a。两词的开头都只写 r，读时都要让舌尖颤动。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "在 z 和 e、i 前的 c 都读 /s/ 的地区，cerveza 和 cuchara 的词首分别读什么音？",
+   "o": [
+    "/s/、/s/",
+    "/s/、/k/",
+    "/k/、/s/"
+   ],
+   "e": "这里 c 遇 e 读 /s/，遇 u 读 /k/。把两处都读成 /s/ 会错。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "同时练读 guitarra 和 ojo 时，哪条发音笔记正确？",
+   "o": [
+    "gui 的 u 要读出来，ojo 的 j 读喉音",
+    "gui 的 u 不发音，ojo 的 j 读喉音",
+    "gui 的 u 不发音，ojo 的 j 也不发音"
+   ],
+   "e": "gui 的 u 用来保留 /g/，自身不发音。ojo 的 j 要读出喉音。",
+   "a": 1
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "mañana 的第二节、第三节分别以什么辅音开头？",
+   "o": [
+    "/ɲ/、/n/",
+    "/n/、/ɲ/",
+    "/n/、/n/"
+   ],
+   "e": "ma-ña-na 的第二节用 ñ，第三节用 n。把 ñ 读成 n 会丢掉区别。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "在 ll 和元音前的 y 同音的地区，哪一对词开头的辅音相同？",
+   "o": [
+    "llave 和 lago",
+    "llave 和 jamón",
+    "llave 和 yo"
+   ],
+   "e": "ll 和 y 在此同音。lago 以 l 起头，jamón 以喉音起头。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "hijo 和 ojo 里都能听到类似哈气的音。这个音分别由哪个字母表示？",
+   "o": [
+    "h 和 o",
+    "h 和 j",
+    "j 和 j"
+   ],
+   "e": "两词的喉音都由 j 表示。h 自身不发音，o 是元音。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Mi ___ está en casa.（我的钥匙在家。填“钥匙”。）",
+   "a": [
+    "llave"
+   ],
+   "e": "llave 表示钥匙。很多地区把 ll 读得和元音前的 y 一样，按听感写成 yave 会拼错。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Yo ___ jamón.（我吃火腿。用 comer 的现在时填空。）",
+   "a": [
+    "como"
+   ],
+   "e": "主语 yo 配 como，写成 come 就用错了人称。c 后面是 o，读 /k/。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "—¿Cerveza? —No, ___, por favor.（不要啤酒，请给我果汁。填饮料名称。）",
+   "a": [
+    "zumo"
+   ],
+   "e": "zumo 表示果汁，词首写 z。即使当地把 z 读成 /s/，写成 sumo 也会变成别的词。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "请给我一把勺子。",
+   "a": [
+    "Una cuchara, por favor.",
+    "Por favor, una cuchara."
+   ],
+   "e": "por favor 放在请求前后都可以。cuchara 是阴性，要用 una。词首 c 遇到 u 读 /k/，读成 /s/ 会用错规则。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "你明天在家吗？",
+   "a": [
+    "¿Mañana estás en casa?",
+    "¿Estás en casa mañana?"
+   ],
+   "e": "mañana 放在问句开头或末尾都自然。中间先写带波浪号的 ñ，再写 n，把两处都写成 n 会拼错。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "La llave está en el coche.",
+   "zh": "钥匙在车里。",
+   "e": "用 está en 接地点，coche 是阳性，要用 el。llave 开头的 ll 在多数地区与元音前的 y 同音，分成两个 l 会读错。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "Un cuchillo para el jamón, por favor.",
+   "zh": "请给我一把切火腿的刀。",
+   "e": "para el jamón 说明刀的用途。cuchillo 的词首 c 遇 u 读 /k/，jamón 的 j 读喉音，按汉语拼音读会变音。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "一口气读 el agua está buena 时，el 末尾的 l 和后面的哪个音连成一节？",
+   "o": [
+    "agua 里的 u",
+    "está 开头的 e",
+    "agua 开头的 a"
+   ],
+   "e": "l 接上紧邻的 a。连读不会跳过 a 去接后面的 u 或 e。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "轻快地连读 para Ana 时，词界上的两个 a 可以怎样读？",
+   "o": [
+    "在两个 a 中间停顿",
+    "把后一个 a 滑成 e",
+    "共用一个连续的 a"
+   ],
+   "e": "同一个 a 可以合读。中间停顿会切断连读，变成 e 会改音。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "读 El médico habla 时，哪一处符合元音接元音的连读条件？",
+   "o": [
+    "médico 和 habla 之间",
+    "两处都符合",
+    "El 和 médico 之间"
+   ],
+   "e": "habla 的 h 不读，o 可直接接 a。el 后面是辅音 m。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "先问 ¿El café está bueno?，再问 ¿Dónde está el café?。按本课的常见读法，两句末尾的语调分别怎样？",
+   "o": [
+    "先下降，后上扬",
+    "两句都上扬",
+    "先上扬，后下降"
+   ],
+   "e": "首句问好不好，通常上扬。次句问地点，通常下降。两句都扬会混淆问法。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "用感叹的语气欢迎一位男生回家，哪项的标点完整且匹配？",
+   "o": [
+    "Bienvenido a casa!",
+    "¡Bienvenido a casa?",
+    "¡Bienvenido a casa!"
+   ],
+   "e": "感叹句用 ¡ 开头、! 收尾。漏写开头会少一个符号，用 ? 会混用句式。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Él ___ a casa.（他跑回家。用 correr 的现在时填空。）",
+   "a": [
+    "corre"
+   ],
+   "e": "él 配 corre，写成 corro 就变成了第一人称。说 corre a casa 时，corre 末尾的 e 和 a 接起来，停顿会破坏连读。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Yo ___ español.（我说西班牙语。用 hablar 的现在时填空。）",
+   "a": [
+    "hablo"
+   ],
+   "e": "主语 yo 配 hablo，写成 habla 就用错了人称。hablo 和 español 连着说，两个词之间硬停会切断元音的衔接。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "¿___ un café?（你要喝杯咖啡吗？用 tomar 的 tú 形式填空。）",
+   "a": [
+    "Tomas"
+   ],
+   "e": "tú 配 tomas。漏掉 s 就用错了动词人称，也少了和 un 开头元音相连的辅音。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "打扰一下，你是医生吗？",
+   "a": [
+    "Perdón, ¿eres médico?",
+    "Perdón. ¿Tú eres médico?"
+   ],
+   "e": "用 Perdón 引起对方注意，eres 已经指“你”，也可明写 tú。¿ 放在实际问句的开头，句末通常上扬。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "晚上好。很高兴认识你。",
+   "a": [
+    "Buenas noches. Mucho gusto.",
+    "Buenas noches. Encantado.",
+    "Buenas noches. Encantada."
+   ],
+   "e": "晚上见面可用 Buenas noches，说成 buenas tardes 就成了下午问候。选 Encantado 或 Encantada 时，要看说话人的性别。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "¿Dónde está el tren?",
+   "zh": "火车在哪里？",
+   "e": "Dónde 放在问句开头，请对方说出地点，句末通常下降。está 和 el 连着读。开头漏掉 ¿ 会使标点不完整。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "En casa todo está bien.",
+   "zh": "家里一切都好。用地点开头。",
+   "e": "En casa 先交代地点，todo está bien 说明情况。todo 和 está 的邻接元音连着读，句末上扬容易听成在询问。"
+  }
+ ]
+}

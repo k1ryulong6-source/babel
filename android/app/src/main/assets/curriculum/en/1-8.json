@@ -1,0 +1,2489 @@
+{
+ "id": "en.1.8",
+ "title": "句子升级",
+ "goal": "被动语态、to do 与 doing、定语从句入门、宾语从句、学期总复习",
+ "lessons": [
+  {
+   "id": "en.1.8.1",
+   "title": "被动语态入门",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "会议推迟了",
+     "lines": [
+      [
+       "A",
+       "The meeting was postponed.",
+       "会议推迟了。"
+      ],
+      [
+       "B",
+       "Really? When will it be held?",
+       "真的？什么时候开？"
+      ],
+      [
+       "A",
+       "Next Monday. The new schedule has been sent to everyone.",
+       "下周一。新日程已经发给大家了。"
+      ]
+     ],
+     "note": "was postponed、will be held、has been sent：托业的通知、邮件里满是被动语态。"
+    },
+    {
+     "t": "word",
+     "w": "form"
+    },
+    {
+     "t": "word",
+     "w": "support"
+    },
+    {
+     "t": "word",
+     "w": "event"
+    },
+    {
+     "t": "word",
+     "w": "official"
+    },
+    {
+     "t": "word",
+     "w": "whose"
+    },
+    {
+     "t": "word",
+     "w": "matter"
+    },
+    {
+     "t": "key",
+     "title": "被动语态：be + 过去分词，什么时候用",
+     "what": [
+      "结构：<b>be + 过去分词</b>：English <b>is spoken</b> here.",
+      "主动 People speak English here. → 被动 English is spoken here.（宾语变主语）",
+      "什么时候用：① <b>不知道 / 不重要</b>是谁做的（My bike was stolen.）② 想<b>强调承受者</b>（The meeting was postponed.）③ 正式文体、商务通知",
+      "需要说出做事的人时用 <b>by</b>：The book was written by a young doctor."
+     ],
+     "why": [
+      "英语喜欢把“话题”放在句首。通知里大家关心的是“会议”怎么样了，而不是“谁”推迟的，所以说 The meeting was postponed。"
+     ],
+     "zh": [
+      "中文常用“被”表示不好的事（被偷、被骂），中性的事很少用“被”：“会议推迟了”“这座桥 1990 年建成”。英语这些都要用被动：The bridge <b>was built</b> in 1990.",
+      "反过来，中文“我出生在上海”没有“被”，英语却是被动：I <b>was born</b> in Shanghai."
+     ],
+     "ex": [
+      [
+       "English is spoken here.",
+       "这里说英语。"
+      ],
+      [
+       "My bike was stolen last night.",
+       "我的自行车昨晚被偷了。"
+      ],
+      [
+       "This bridge was built in 1990.",
+       "这座桥建于 1990 年。"
+      ],
+      [
+       "I was born in Shanghai.",
+       "我生在上海。"
+      ]
+     ],
+     "err": [
+      [
+       "This car made in Japan.",
+       "This car was made in Japan.",
+       "缺 be"
+      ],
+      [
+       "I born in 1995.",
+       "I was born in 1995.",
+       ""
+      ],
+      [
+       "The meeting postponed.",
+       "The meeting was postponed.",
+       "会议不能自己推迟"
+      ]
+     ],
+     "sum": "<b>被动 = be + 过去分词</b>；不知道谁做 / 强调承受者 / 正式通知时用。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "This car ___ in Japan.",
+       "o": [
+        "made",
+        "was made",
+        "is make",
+        "making"
+       ],
+       "a": 1,
+       "e": "车是在日本被制造的，用被动语态 was made。made 单用缺少 be 动词。"
+      },
+      {
+       "t": "c",
+       "q": "I ___ in Shanghai.",
+       "o": [
+        "born",
+        "was born",
+        "am born",
+        "borned"
+       ],
+       "a": 1,
+       "e": "“出生”在英语里是被动：I was born。中国学生常漏掉 was。"
+      },
+      {
+       "t": "c",
+       "q": "The letters ___ every morning.",
+       "o": [
+        "deliver",
+        "are delivered",
+        "delivered",
+        "is delivered"
+       ],
+       "a": 1,
+       "e": "信件每天早上被投递，一般现在时的被动：are delivered（letters 是复数）。"
+      },
+      {
+       "t": "tr",
+       "zh": "这座桥建于 1990 年。",
+       "a": [
+        "This bridge was built in 1990.",
+        "The bridge was built in 1990."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "everyone"
+    },
+    {
+     "t": "word",
+     "w": "couple"
+    },
+    {
+     "t": "word",
+     "w": "site"
+    },
+    {
+     "t": "word",
+     "w": "project"
+    },
+    {
+     "t": "word",
+     "w": "hit"
+    },
+    {
+     "t": "word",
+     "w": "base"
+    },
+    {
+     "t": "key",
+     "title": "被动语态的时态：be 跟着变",
+     "what": [
+      "现在：is / are + done　过去：was / were + done",
+      "将来：will be + done　完成：has / have been + done",
+      "情态：can / must / should be + done　进行：is / are being + done"
+     ],
+     "why": [
+      "被动的时态全靠 be 来表达，过去分词永远不变。先按主动句选时态，再把动词换成“be 的这个时态 + 过去分词”。"
+     ],
+     "zh": [
+      "托业第 5 部分常考：The room <b>hasn't been cleaned</b> yet. / The report <b>will be sent</b> tomorrow. 中国学生常漏掉 been 或 be。"
+     ],
+     "ex": [
+      [
+       "The report will be sent tomorrow.",
+       "报告明天发。"
+      ],
+      [
+       "The room hasn't been cleaned yet.",
+       "房间还没打扫。"
+      ],
+      [
+       "This form must be signed.",
+       "这张表必须签字。"
+      ]
+     ],
+     "err": [
+      [
+       "The room hasn't cleaned yet.",
+       "The room hasn't been cleaned yet.",
+       "缺 been"
+      ],
+      [
+       "It will sent tomorrow.",
+       "It will be sent tomorrow.",
+       "缺 be"
+      ]
+     ],
+     "sum": "<b>时态看 be，分词不变</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "The room ___ yet.",
+       "o": [
+        "hasn't cleaned",
+        "hasn't been cleaned",
+        "didn't clean",
+        "isn't clean"
+       ],
+       "a": 1,
+       "e": "yet 提示现在完成时，房间被打扫用被动：hasn't been cleaned。"
+      },
+      {
+       "t": "f",
+       "q": "The report will ___ sent tomorrow.",
+       "a": [
+        "be"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "The table is made ___ wood.",
+       "o": [
+        "of",
+        "by",
+        "from",
+        "with"
+       ],
+       "a": 0,
+       "e": "be made of = 由（材料）制成，看得出原材料：made of wood。made from 用于看不出原料的（纸 from wood）。"
+      },
+      {
+       "t": "tr",
+       "zh": "会议推迟到下周一了。",
+       "a": [
+        "The meeting has been postponed until next Monday.",
+        "The meeting was postponed until next Monday.",
+        "The meeting has been postponed to next Monday.",
+        "The meeting was postponed to next Monday."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "be made of",
+     "s": [
+      [
+       "",
+       "由……制成（看得出原料）"
+      ]
+     ],
+     "x": [
+      "The table is made of wood.",
+      "桌子是木头做的。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "be born",
+     "s": [
+      [
+       "",
+       "出生"
+      ]
+     ],
+     "x": [
+      "I was born in 1995.",
+      "我出生于 1995 年。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "be called",
+     "s": [
+      [
+       "",
+       "被叫作"
+      ]
+     ],
+     "x": [
+      "This dish is called ramen.",
+      "这道菜叫拉面。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "The new schedule has been sent to everyone.",
+     "zh": "新日程已经发给大家了。",
+     "focus": "has been 轻读，SENT 重读"
+    },
+    {
+     "t": "o",
+     "a": "This bridge was built in 1990.",
+     "zh": "这座桥建于 1990 年。"
+    },
+    {
+     "t": "dict",
+     "a": "The meeting was postponed."
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：被动 = be + 过去分词；不知道谁做、强调承受者、正式通知时用；I was born …。",
+      "<b>重点</b>：时态看 be —— is done / was done / will be done / has been done / must be done。",
+      "be made of 由……制成；be called 叫做。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.8.2",
+   "title": "to do 与 doing",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "期待你的回复",
+     "lines": [
+      [
+       "",
+       "Dear Ms. Lee,",
+       "李女士："
+      ],
+      [
+       "",
+       "Thank you for coming to our office yesterday.",
+       "感谢您昨天来我们公司。"
+      ],
+      [
+       "",
+       "We decided to accept your proposal.",
+       "我们决定接受您的提案。"
+      ],
+      [
+       "",
+       "I look forward to hearing from you.",
+       "期待您的回复。"
+      ]
+     ],
+     "note": "decided to accept、thank you for coming、look forward to hearing：一封邮件里 to do 和 doing 都出现了。"
+    },
+    {
+     "t": "word",
+     "w": "activity"
+    },
+    {
+     "t": "word",
+     "w": "star"
+    },
+    {
+     "t": "word",
+     "w": "table"
+    },
+    {
+     "t": "word",
+     "w": "court"
+    },
+    {
+     "t": "word",
+     "w": "produce"
+    },
+    {
+     "t": "word",
+     "w": "eat"
+    },
+    {
+     "t": "key",
+     "title": "意思不同的 to do / doing：stop、remember、try",
+     "what": [
+      "<b>stop doing</b> 停止正在做的事 / <b>stop to do</b> 停下来去做另一件事",
+      "<b>remember to do</b> 记得要去做（还没做）/ <b>remember doing</b> 记得做过（已做）",
+      "<b>forget to do</b> 忘了去做 / <b>forget doing</b> 忘了做过",
+      "<b>try to do</b> 努力做 / <b>try doing</b> 试着做做看"
+     ],
+     "why": [
+      "规律和上一学期学的一样：to do 指向“将来、还没做”，doing 指“已经在做 / 做过的事本身”。"
+     ],
+     "zh": [
+      "中文“停下来抽烟”和“戒烟”完全不同，英语只差 to 和 -ing：stop to smoke / stop smoking。"
+     ],
+     "ex": [
+      [
+       "He stopped smoking.",
+       "他戒烟了。"
+      ],
+      [
+       "He stopped to smoke.",
+       "他停下来抽烟。"
+      ],
+      [
+       "Remember to lock the door.",
+       "记得锁门。"
+      ],
+      [
+       "I remember locking the door.",
+       "我记得锁过门。"
+      ]
+     ],
+     "err": [
+      [
+       "Remember locking the door when you leave.",
+       "Remember to lock the door when you leave.",
+       "还没做用 to do"
+      ]
+     ],
+     "sum": "<b>to do 还没做，doing 已经在做 / 做过</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "Please remember ___ the door when you leave.",
+       "o": [
+        "lock",
+        "to lock",
+        "locking"
+       ],
+       "a": 1,
+       "e": "remember to do = 记得要去做（还没做）。remember doing 是记得做过。"
+      },
+      {
+       "t": "c",
+       "q": "He stopped ___ because he was tired.",
+       "o": [
+        "run",
+        "to run",
+        "running",
+        "ran"
+       ],
+       "a": 2,
+       "e": "stop doing = 停止正在做的事：stopped running。stop to do 是停下来去做另一件事。"
+      },
+      {
+       "t": "c",
+       "q": "I enjoy ___ to music.",
+       "o": [
+        "listen",
+        "to listen",
+        "listening",
+        "listened"
+       ],
+       "a": 2,
+       "e": "enjoy 后面只接动名词：enjoy listening。"
+      },
+      {
+       "t": "c",
+       "q": "She decided ___ a new job.",
+       "o": [
+        "find",
+        "to find",
+        "finding",
+        "found"
+       ],
+       "a": 1,
+       "e": "decide 后面接 to do：decided to find。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "teach"
+    },
+    {
+     "t": "word",
+     "w": "oil"
+    },
+    {
+     "t": "word",
+     "w": "half"
+    },
+    {
+     "t": "word",
+     "w": "situation"
+    },
+    {
+     "t": "word",
+     "w": "easy"
+    },
+    {
+     "t": "word",
+     "w": "cost"
+    },
+    {
+     "t": "key",
+     "title": "介词后面用 doing：look forward to doing",
+     "what": [
+      "介词（for, of, in, at, about, without, before, after…）后面的动词用 <b>-ing</b>：Thank you for coming. I'm good at cooking. before leaving",
+      "这几个短语里的 <b>to 是介词</b>，后面也用 -ing：<b>look forward to doing</b>、<b>be used to doing</b>、<b>object to doing</b>"
+     ],
+     "why": [
+      "介词后面要接名词，-ing 形式就是动词的“名词版”。look forward to 的 to 不是不定式标记，而是介词（look forward to <b>the party</b> 也成立），所以接 -ing。"
+     ],
+     "zh": [
+      "<s>I look forward to hear from you.</s> 是商务邮件里最常见的错误之一，托业也常考。"
+     ],
+     "ex": [
+      [
+       "Thank you for coming.",
+       "谢谢你来。"
+      ],
+      [
+       "I look forward to hearing from you.",
+       "期待你的回复。"
+      ],
+      [
+       "He left without saying goodbye.",
+       "他没说再见就走了。"
+      ],
+      [
+       "I'm used to working late.",
+       "我习惯加班。"
+      ]
+     ],
+     "err": [
+      [
+       "I look forward to hear from you.",
+       "I look forward to hearing from you.",
+       "to 是介词"
+      ],
+      [
+       "Thank you for come.",
+       "Thank you for coming.",
+       ""
+      ]
+     ],
+     "sum": "<b>介词 + -ing</b>；look forward to / be used to 的 to 是介词。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "I look forward to ___ from you.",
+       "o": [
+        "hear",
+        "hearing",
+        "heard",
+        "be heard"
+       ],
+       "a": 1,
+       "e": "look forward to 里的 to 是介词，后面接动名词：hearing。"
+      },
+      {
+       "t": "f",
+       "q": "Thank you for ___ (come).",
+       "a": [
+        "coming"
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "期待见到你。",
+       "a": [
+        "I look forward to seeing you.",
+        "I'm looking forward to seeing you.",
+        "I am looking forward to seeing you."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "look forward to doing",
+     "s": [
+      [
+       "",
+       "期待（to 是介词，接 doing）"
+      ]
+     ],
+     "x": [
+      "I look forward to seeing you.",
+      "期待见到你。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "be used to doing",
+     "s": [
+      [
+       "",
+       "习惯于"
+      ]
+     ],
+     "x": [
+      "I'm used to getting up early.",
+      "我习惯早起。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "decide to do",
+     "s": [
+      [
+       "",
+       "决定做"
+      ]
+     ],
+     "x": [
+      "We decided to stay.",
+      "我们决定留下。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "I look forward to hearing from you.",
+     "zh": "期待你的回复。",
+     "focus": "FORWARD 和 HEARING 重读"
+    },
+    {
+     "t": "o",
+     "a": "I look forward to seeing you.",
+     "zh": "期待见到你。"
+    },
+    {
+     "t": "dict",
+     "a": "I look forward to hearing from you."
+    },
+    {
+     "t": "tr",
+     "zh": "我们决定接受这个提案。",
+     "a": [
+      "We decided to accept the proposal.",
+      "We've decided to accept the proposal.",
+      "We have decided to accept the proposal."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "want / decide / plan / agree + to do；enjoy / finish / mind / avoid / keep + doing。",
+      "<b>重点</b>：stop / remember / forget / try + to do 和 doing 意思不同。",
+      "<b>重点</b>：介词后用 doing；look forward to doing、be used to doing。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.8.3",
+   "title": "定语从句入门",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "帮过我的人",
+     "lines": [
+      [
+       "A",
+       "Who is the woman who called you?",
+       "给你打电话的那位女士是谁？"
+      ],
+      [
+       "B",
+       "She's the one who helped me find this job.",
+       "她就是帮我找到这份工作的人。"
+      ],
+      [
+       "A",
+       "And the phone you bought last week?",
+       "你上周买的手机呢？"
+      ],
+      [
+       "B",
+       "It's the best phone that I've ever had.",
+       "那是我用过最好的手机。"
+      ]
+     ],
+     "note": "the woman who called you、the phone you bought：英语用一个句子来修饰名词，放在名词后面。"
+    },
+    {
+     "t": "word",
+     "w": "industry"
+    },
+    {
+     "t": "word",
+     "w": "figure"
+    },
+    {
+     "t": "word",
+     "w": "street"
+    },
+    {
+     "t": "word",
+     "w": "image"
+    },
+    {
+     "t": "word",
+     "w": "itself"
+    },
+    {
+     "t": "word",
+     "w": "phone"
+    },
+    {
+     "t": "key",
+     "title": "定语从句：中文修饰在前，英语放在后",
+     "what": [
+      "中文：<b>给你打电话的</b>那位女士 —— 修饰语在名词<b>前</b>。",
+      "英语：the woman <b>who called you</b> —— 修饰的句子放在名词<b>后</b>，用关系词连接。",
+      "翻译时先说名词，再用 who / which / that 引出“的”字部分。"
+     ],
+     "why": [
+      "英语修饰语短的放前面（a red car），长的放后面（a car that my father bought in 1990）。一整个句子做修饰语，就一定在后面。"
+     ],
+     "zh": [
+      "中文“的”字结构可以很长很长地堆在名词前面；英语不行。写作时如果想说“我上周买的那部手机”，要先把名词说出来：the phone (that) I bought last week。"
+     ],
+     "ex": [
+      [
+       "The man who lives next door is a doctor.",
+       "住在隔壁的那个人是医生。"
+      ],
+      [
+       "The bag which I bought yesterday is red.",
+       "我昨天买的包是红色的。"
+      ],
+      [
+       "This is the best movie that I've ever seen.",
+       "这是我看过最好的电影。"
+      ]
+     ],
+     "err": [
+      [
+       "The who lives next door man",
+       "The man who lives next door",
+       "从句放名词后"
+      ],
+      [
+       "I bought yesterday the bag",
+       "the bag I bought yesterday",
+       ""
+      ]
+     ],
+     "sum": "<b>名词在前，修饰的句子在后</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "The woman ___ called you is my boss.",
+       "o": [
+        "which",
+        "who",
+        "whose",
+        "where"
+       ],
+       "a": 1,
+       "e": "先行词是人（the woman），关系代词作主语用 who。"
+      },
+      {
+       "t": "c",
+       "q": "This is the phone ___ I bought last week.",
+       "o": [
+        "who",
+        "which",
+        "whose",
+        "where"
+       ],
+       "a": 1,
+       "e": "先行词是物（the phone），用 which（或 that）。"
+      },
+      {
+       "t": "tr",
+       "zh": "住在隔壁的那个人是医生。",
+       "a": [
+        "The man who lives next door is a doctor.",
+        "The man that lives next door is a doctor.",
+        "The person who lives next door is a doctor."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "either"
+    },
+    {
+     "t": "word",
+     "w": "data"
+    },
+    {
+     "t": "word",
+     "w": "cover"
+    },
+    {
+     "t": "word",
+     "w": "quite"
+    },
+    {
+     "t": "word",
+     "w": "picture"
+    },
+    {
+     "t": "word",
+     "w": "clear"
+    },
+    {
+     "t": "key",
+     "title": "who / which / that / whose，什么时候能省",
+     "what": [
+      "<b>who</b> 指人，<b>which</b> 指物，<b>that</b> 人和物都可以（口语最常用）",
+      "<b>whose</b> = ……的：the girl <b>whose</b> father is a pilot",
+      "<b>where</b> 指地点：the place where we met",
+      "关系词在从句里作<b>宾语</b>时可以省略：the movie (that) we saw；作<b>主语</b>时不能省：the man who lives here"
+     ],
+     "why": [
+      "判断能不能省：看关系词后面是不是紧跟着一个新的主语。the movie <b>we</b> saw → 有新主语 we，that 是宾语，可省；the man <b>lives</b> here → 没有新主语，who 是主语，不能省。"
+     ],
+     "zh": [
+      "中国学生容易漏写主语位置的关系词：<s>The man lives next door is a doctor.</s>（两个谓语撞在一起）"
+     ],
+     "ex": [
+      [
+       "The movie we saw was great.",
+       "我们看的电影很棒。（省略 that）"
+      ],
+      [
+       "I know a girl whose father is a pilot.",
+       "我认识一个女孩，她爸爸是飞行员。"
+      ],
+      [
+       "This is the café where we met.",
+       "这就是我们见面的咖啡馆。"
+      ]
+     ],
+     "err": [
+      [
+       "The man lives next door is a doctor.",
+       "The man who lives next door is a doctor.",
+       "作主语不能省"
+      ]
+     ],
+     "sum": "<b>后面有新主语 → 可省；没有 → 不能省</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "I know a boy ___ mother is a singer.",
+       "o": [
+        "who",
+        "which",
+        "whose",
+        "that"
+       ],
+       "a": 2,
+       "e": "后面是名词 mother，表示“他的”，用 whose。"
+      },
+      {
+       "t": "c",
+       "q": "哪个句子可以省略关系词？",
+       "o": [
+        "The man who called is here.",
+        "The movie that we saw was great."
+       ],
+       "a": 1,
+       "e": "关系代词在从句里作宾语时可以省略：the movie (that) we saw。作主语时（who called）不能省略。"
+      },
+      {
+       "t": "f",
+       "q": "This is the place ___ we met.",
+       "a": [
+        "where"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "the one who …",
+     "s": [
+      [
+       "",
+       "……的那个人"
+      ]
+     ],
+     "x": [
+      "She's the one who helped me.",
+      "她就是帮过我的那个人。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "something that …",
+     "s": [
+      [
+       "",
+       "……的东西"
+      ]
+     ],
+     "x": [
+      "It's something that everyone needs.",
+      "这是每个人都需要的东西。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "the place where …",
+     "s": [
+      [
+       "",
+       "……的地方"
+      ]
+     ],
+     "x": [
+      "This is the place where we met.",
+      "这就是我们相遇的地方。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "She's the one who helped me find this job.",
+     "zh": "她就是帮我找到这份工作的人。",
+     "focus": "ONE 和 HELPED 重读"
+    },
+    {
+     "t": "o",
+     "a": "She is the one who helped me.",
+     "zh": "她就是帮过我的那个人。"
+    },
+    {
+     "t": "dict",
+     "a": "She is the one who helped me."
+    },
+    {
+     "t": "tr",
+     "zh": "这是我读过最好的书。",
+     "a": [
+      "This is the best book I've ever read.",
+      "This is the best book that I've ever read.",
+      "This is the best book I have ever read.",
+      "This is the best book that I have ever read.",
+      "It's the best book I've ever read."
+     ]
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：中文修饰在前，英语定语从句在后：the woman who called you。",
+      "<b>重点</b>：who 人、which 物、that 都行、whose 的、where 地点；作宾语可省，作主语不能省。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.8.4",
+   "title": "宾语从句与间接疑问",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "问路要礼貌",
+     "lines": [
+      [
+       "A",
+       "Excuse me, could you tell me where the station is?",
+       "打扰一下，能告诉我车站在哪儿吗？"
+      ],
+      [
+       "B",
+       "Sure. I'm not sure if the bus is still running, though.",
+       "当然。不过我不确定公交还开不开。"
+      ],
+      [
+       "A",
+       "I don't think it will rain, so I'll walk.",
+       "我觉得不会下雨，我走过去吧。"
+      ]
+     ],
+     "note": "where the station is、if the bus is running：问句放进另一个句子里，语序就变了。"
+    },
+    {
+     "t": "word",
+     "w": "practice"
+    },
+    {
+     "t": "word",
+     "w": "piece"
+    },
+    {
+     "t": "word",
+     "w": "land"
+    },
+    {
+     "t": "word",
+     "w": "recent"
+    },
+    {
+     "t": "word",
+     "w": "describe"
+    },
+    {
+     "t": "word",
+     "w": "product"
+    },
+    {
+     "t": "key",
+     "title": "间接疑问：问句放进句子里，用陈述语序",
+     "what": [
+      "直接问：Where <b>is the station</b>?",
+      "间接问：Could you tell me where <b>the station is</b>?（主语在前，动词在后）",
+      "一般疑问变间接：Is he coming? → I don't know <b>if / whether</b> he is coming.",
+      "do / does / did 要去掉：What does he want? → I'm not sure what <b>he wants</b>."
+     ],
+     "why": [
+      "被嵌进去的问句已经不是真正的问句了（整个句子才是问句），所以恢复正常语序。用间接问句更礼貌，托业的对话和邮件里大量出现。"
+     ],
+     "zh": [
+      "中国学生常常照搬问句语序：<s>Do you know where is the station?</s>、<s>Can you tell me what time is it?</s>"
+     ],
+     "ex": [
+      [
+       "Do you know where the station is?",
+       "你知道车站在哪儿吗？"
+      ],
+      [
+       "Could you tell me what time it is?",
+       "能告诉我几点了吗？"
+      ],
+      [
+       "I wonder if she is angry.",
+       "我想知道她是不是生气了。"
+      ],
+      [
+       "I'm not sure what he wants.",
+       "我不确定他想要什么。"
+      ]
+     ],
+     "err": [
+      [
+       "Do you know where is the station?",
+       "Do you know where the station is?",
+       ""
+      ],
+      [
+       "I'm not sure what does he want.",
+       "I'm not sure what he wants.",
+       "去掉 does"
+      ]
+     ],
+     "sum": "<b>嵌入的问句：疑问词 + 主语 + 动词</b>；是否用 if / whether。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "Do you know where ___?",
+       "o": [
+        "is the station",
+        "the station is",
+        "does the station"
+       ],
+       "a": 1,
+       "e": "间接疑问句用陈述语序：where the station is。"
+      },
+      {
+       "t": "c",
+       "q": "Could you tell me what time ___?",
+       "o": [
+        "is it",
+        "it is",
+        "does it",
+        "it"
+       ],
+       "a": 1,
+       "e": "间接疑问句用陈述语序：what time it is。"
+      },
+      {
+       "t": "c",
+       "q": "I don't know ___ he will come or not.",
+       "o": [
+        "that",
+        "whether",
+        "what",
+        "which"
+       ],
+       "a": 1,
+       "e": "“是否”用 whether（或 if），常和 or not 连用。"
+      },
+      {
+       "t": "tr",
+       "zh": "你知道他住在哪儿吗？",
+       "a": [
+        "Do you know where he lives?"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "doctor"
+    },
+    {
+     "t": "word",
+     "w": "wall"
+    },
+    {
+     "t": "word",
+     "w": "patient"
+    },
+    {
+     "t": "word",
+     "w": "worker"
+    },
+    {
+     "t": "word",
+     "w": "news"
+    },
+    {
+     "t": "word",
+     "w": "test"
+    },
+    {
+     "t": "key",
+     "title": "I don't think …：否定放在前面",
+     "what": [
+      "英语说“我认为……不……”时，习惯把否定放在 think 上：",
+      "<b>I don't think</b> it will rain.（比 I think it won't rain 自然得多）",
+      "同样：I don't believe …, I don't suppose …"
+     ],
+     "why": [
+      "把否定提前，语气更委婉：先表明“我不这么认为”，再说内容。"
+     ],
+     "zh": [
+      "中文“我觉得不会下雨”否定在后面，直译成 I think it won't rain 不算错，但听起来很生硬。"
+     ],
+     "ex": [
+      [
+       "I don't think it will rain.",
+       "我觉得不会下雨。"
+      ],
+      [
+       "I don't think he's right.",
+       "我觉得他不对。"
+      ],
+      [
+       "— Is it far? — I don't think so.",
+       "——远吗？——我觉得不远。"
+      ]
+     ],
+     "err": [
+      [
+       "I think he is not right.",
+       "I don't think he's right.",
+       "更自然"
+      ]
+     ],
+     "sum": "<b>“我认为不……” → I don't think …</b>。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "更自然的表达是？",
+       "o": [
+        "I think it won't rain.",
+        "I don't think it will rain."
+       ],
+       "a": 1,
+       "e": "英语习惯把否定放在 think 上：I don't think it will rain。"
+      },
+      {
+       "t": "f",
+       "q": "I wonder ___ she is angry. (为什么)",
+       "a": [
+        "why"
+       ]
+      },
+      {
+       "t": "tr",
+       "zh": "我觉得他今天不会来。",
+       "a": [
+        "I don't think he will come today.",
+        "I don't think he'll come today.",
+        "I don't think he's coming today."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "I wonder if …",
+     "s": [
+      [
+       "",
+       "我想知道是否……（委婉询问）"
+      ]
+     ],
+     "x": [
+      "I wonder if you could help me.",
+      "不知你能否帮我。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "I'm not sure …",
+     "s": [
+      [
+       "",
+       "我不确定……"
+      ]
+     ],
+     "x": [
+      "I'm not sure what he means.",
+      "我不确定他是什么意思。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "Could you tell me …?",
+     "s": [
+      [
+       "",
+       "能告诉我……吗？"
+      ]
+     ],
+     "x": [
+      "Could you tell me how to get there?",
+      "能告诉我怎么去吗？"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "Could you tell me where the station is?",
+     "zh": "能告诉我车站在哪儿吗？",
+     "focus": "间接问句句末不上扬"
+    },
+    {
+     "t": "o",
+     "a": "Could you tell me how to get there?",
+     "zh": "能告诉我怎么去吗？"
+    },
+    {
+     "t": "dict",
+     "a": "Could you tell me how to get there?"
+    },
+    {
+     "t": "sum",
+     "points": [
+      "宾语从句：I think (that) …；是否用 if / whether。",
+      "<b>重点</b>：间接疑问用陈述语序：Do you know where the station is?",
+      "<b>重点</b>：“我认为不……” → I don't think …",
+      "Could you tell me …? / I wonder if … 更礼貌。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.8.5",
+   "title": "学期总复习",
+   "steps": [
+    {
+     "t": "intro",
+     "title": "一点点进步",
+     "lines": [
+      [
+       "",
+       "My English is getting better little by little.",
+       "我的英语一点点在进步。"
+      ],
+      [
+       "",
+       "I've finished the first semester.",
+       "我学完了第一学期。"
+      ],
+      [
+       "",
+       "Next, I'm going to prepare for the TOEIC test.",
+       "接下来，我要准备托业考试。"
+      ]
+     ],
+     "note": "这一课把整个学期串起来：遇到一个句子，你应该知道先看什么、再看什么。"
+    },
+    {
+     "t": "teach",
+     "title": "这一学期的语法地图",
+     "body": [
+      "句子 = 主语 + 谓语（+ 宾语/表语）；五种基本句型是一切句子的骨架。",
+      "名词：单复数、可数不可数；冠词 a/an/the；代词主格、宾格、物主、反身。",
+      "时态：一般现在、现在进行、一般过去、将来、现在完成；先找时间标志词。",
+      "修饰：形容词 vs 副词、比较级最高级、介词 in/on/at。",
+      "连接：and/but/so/because/although；定语从句 who/which/that；宾语从句陈述语序。",
+      "动词后接：情态动词 + 原形；被动 be + 过去分词；to do / doing 的固定搭配。",
+      "下一学期（托业 600）会把这些语法放进职场场景，练题型和速度。"
+     ],
+     "ex": [
+      [
+       "Although I started from zero, I have learned a lot this term.",
+       "虽然我从零开始，这学期学到了很多。"
+      ]
+     ]
+    },
+    {
+     "t": "word",
+     "w": "movie"
+    },
+    {
+     "t": "word",
+     "w": "certain"
+    },
+    {
+     "t": "word",
+     "w": "North"
+    },
+    {
+     "t": "word",
+     "w": "personal"
+    },
+    {
+     "t": "word",
+     "w": "simply"
+    },
+    {
+     "t": "word",
+     "w": "technology"
+    },
+    {
+     "t": "key",
+     "title": "写一个句子之前，问自己四个问题",
+     "what": [
+      "① <b>谓语动词</b>在哪？（没有动词不成句：I am busy）",
+      "② <b>时间</b>是什么时候？（选时态：every day / now / yesterday / since / tomorrow）",
+      "③ <b>主语</b>是单数还是复数？（三单 -s、is / are、was / were）",
+      "④ 主动还是<b>被动</b>？（东西不能自己做事：The email was sent）"
+     ],
+     "why": [
+      "这四个问题对应了中国学生最常见的四类错误：缺动词、时态、主谓一致、主被动。写完一句话就过一遍，错误会少一大半。"
+     ],
+     "zh": [
+      "中文不用考虑这四件事，所以写英语时它们最容易被漏掉。养成“写完检查四问”的习惯，比多背语法条目有用得多。"
+     ],
+     "ex": [
+      [
+       "My sister works in a bank.",
+       "我姐姐在银行工作。（三单）"
+      ],
+      [
+       "I have already finished my homework.",
+       "我已经做完作业了。（完成时）"
+      ],
+      [
+       "The email was sent yesterday.",
+       "邮件昨天发出了。（被动）"
+      ],
+      [
+       "There isn't much traffic today.",
+       "今天车不多。（不可数）"
+      ]
+     ],
+     "err": [
+      [
+       "My sister work in a bank.",
+       "My sister works in a bank.",
+       "③"
+      ],
+      [
+       "The email sent yesterday.",
+       "The email was sent yesterday.",
+       "④"
+      ],
+      [
+       "I finish my homework already.",
+       "I have already finished my homework.",
+       "②"
+      ]
+     ],
+     "sum": "<b>动词、时间、主语、主被动</b> —— 写完一句检查四问。",
+     "drill": [
+      {
+       "t": "c",
+       "q": "My sister ___ in a bank.",
+       "o": [
+        "work",
+        "works",
+        "working",
+        "is work"
+       ],
+       "a": 1,
+       "e": "my sister 是第三人称单数 → works。"
+      },
+      {
+       "t": "c",
+       "q": "I ___ my homework already.",
+       "o": [
+        "finish",
+        "finished",
+        "have finished",
+        "will finish"
+       ],
+       "a": 2,
+       "e": "already 提示现在完成时：have finished。"
+      },
+      {
+       "t": "c",
+       "q": "The email ___ yesterday.",
+       "o": [
+        "sent",
+        "was sent",
+        "is sent",
+        "sends"
+       ],
+       "a": 1,
+       "e": "邮件被发送，yesterday 是过去，用过去时被动 was sent。"
+      },
+      {
+       "t": "c",
+       "q": "There ___ much traffic today.",
+       "o": [
+        "isn't",
+        "aren't",
+        "don't",
+        "doesn't"
+       ],
+       "a": 0,
+       "e": "traffic 不可数，用 There isn't much traffic。"
+      },
+      {
+       "t": "c",
+       "q": "I'm not sure what ___.",
+       "o": [
+        "does he want",
+        "he wants",
+        "wants he",
+        "he does want"
+       ],
+       "a": 1,
+       "e": "间接疑问句用陈述语序：what he wants。"
+      }
+     ]
+    },
+    {
+     "t": "word",
+     "w": "catch"
+    },
+    {
+     "t": "word",
+     "w": "step"
+    },
+    {
+     "t": "word",
+     "w": "baby"
+    },
+    {
+     "t": "word",
+     "w": "computer"
+    },
+    {
+     "t": "word",
+     "w": "type"
+    },
+    {
+     "t": "word",
+     "w": "attention"
+    },
+    {
+     "t": "word",
+     "w": "keep doing",
+     "s": [
+      [
+       "",
+       "坚持做"
+      ]
+     ],
+     "x": [
+      "Keep practicing every day.",
+      "每天坚持练习。"
+     ],
+     "tt": "句型",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "step by step",
+     "s": [
+      [
+       "",
+       "一步一步"
+      ]
+     ],
+     "x": [
+      "We'll do it step by step.",
+      "我们一步一步来。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "word",
+     "w": "little by little",
+     "s": [
+      [
+       "",
+       "一点一点地"
+      ]
+     ],
+     "x": [
+      "My English is getting better little by little.",
+      "我的英语一点点在进步。"
+     ],
+     "tt": "固定搭配",
+     "sp": true
+    },
+    {
+     "t": "speak",
+     "text": "My English is getting better little by little.",
+     "zh": "我的英语一点点在进步。",
+     "focus": "little by little 连读"
+    },
+    {
+     "t": "c",
+     "q": "He is the ___ student in our class.",
+     "o": [
+      "tall",
+      "taller",
+      "tallest",
+      "most tall"
+     ],
+     "a": 2,
+     "e": "the + 最高级：the tallest。"
+    },
+    {
+     "t": "f",
+     "q": "Keep ___ (practice) every day.",
+     "a": [
+      "practicing",
+      "practising"
+     ]
+    },
+    {
+     "t": "o",
+     "a": "My English is getting better little by little.",
+     "zh": "我的英语一点点在进步。"
+    },
+    {
+     "t": "dict",
+     "a": "My English is getting better little by little."
+    },
+    {
+     "t": "write",
+     "prompt": "学期总结：用 6–8 句英语写一段“我的英语学习”。要求至少用到：现在完成时、一个被动句、一个定语从句、一个间接疑问（I'm not sure if … / I wonder …）、一个比较级。",
+     "hint": "写完逐句用“四问”检查：动词、时间、主语、主被动。",
+     "focus": "present perfect, passive, relative clauses, indirect questions, comparatives",
+     "model": "I started learning English again three months ago. I have finished the first semester, and my grammar is much better than before. The mistakes that I made most often were about tenses and articles. Now I always check four things after I write a sentence. My pronunciation was checked by a teacher last month, and it is getting better little by little. I'm not sure if I can get 800 on the TOEIC next year, but I'm going to try my best."
+    },
+    {
+     "t": "sum",
+     "points": [
+      "这一学期：句子骨架 → 名词冠词代词 → 现在、过去、将来 → 修饰连接 → 被动、非谓语、从句。",
+      "<b>重点</b>：写完一句话检查四问 —— 动词、时间、主语、主被动。",
+      "keep doing 坚持做；step by step 一步一步；little by little 一点一点。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en.1.8.6",
+   "title": "单元阅读：The Moon Bridge",
+   "story": true,
+   "steps": [
+    {
+     "t": "read",
+     "title": "The Moon Bridge",
+     "note": "先关掉译文读一遍，只用学过的词和本单元的重点。读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "lines": [
+      [
+       "In my hometown, there is an old stone bridge that was built about three hundred years ago.",
+       "我的家乡有一座古老的石桥，大约建于三百年前。"
+      ],
+      [
+       "It is called the Moon Bridge because it looks like a half moon.",
+       "它叫月亮桥，因为样子像半个月亮。"
+      ],
+      [
+       "The bridge is made of local stone, and it is still used by people every day.",
+       "桥是用本地的石头建的，至今每天还有人走。"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "Last year, the city decided to build a new road, and some people wanted to pull the old bridge down.",
+       "去年，市里决定修一条新路，有人想把老桥拆掉。"
+      ],
+      [
+       "My grandfather, who was born near the bridge, was very sad.",
+       "在桥边出生的爷爷非常难过。"
+      ],
+      [
+       "He remembered playing on it when he was a child.",
+       "他记得小时候在桥上玩。"
+      ],
+      [
+       "He wrote a letter to the newspaper and asked, \"Could you tell me why we have to lose our history?\"",
+       "他给报社写了封信，问道：“能告诉我为什么我们非要失去自己的历史吗？”"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "His letter was read by thousands of people.",
+       "他的信被成千上万的人读到了。"
+      ],
+      [
+       "Step by step, more and more people joined him, and in the end, the plan was changed.",
+       "慢慢地，越来越多的人支持他，最后计划被改了。"
+      ],
+      [
+       "Now the new road goes around the bridge, and the place where my grandfather played is a small park.",
+       "现在新路绕桥而过，爷爷小时候玩耍的地方成了一座小公园。"
+      ],
+      [
+       "I'm looking forward to walking across it with him this summer.",
+       "我很期待今年夏天和他一起走过这座桥。"
+      ]
+     ]
+    },
+    {
+     "t": "c",
+     "q": "Why is the bridge called the Moon Bridge?",
+     "o": [
+      "It looks like a half moon.",
+      "It was built at night.",
+      "It is made of moon stone."
+     ],
+     "a": 0,
+     "e": "It is called the Moon Bridge because it looks like a half moon：像半个月亮。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "What did the city want to do last year?",
+     "o": [
+      "close a park",
+      "build a new bridge",
+      "build a new road"
+     ],
+     "a": 2,
+     "e": "Last year, the city decided to build a new road：建一条新路。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "What did the grandfather do?",
+     "o": [
+      "He built a new bridge.",
+      "He wrote a letter to the newspaper.",
+      "He moved to another city."
+     ],
+     "a": 1,
+     "e": "He wrote a letter to the newspaper：给报社写了一封信。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "What happened in the end?",
+     "o": [
+      "The plan was changed.",
+      "The bridge was pulled down.",
+      "The road was not built."
+     ],
+     "a": 0,
+     "e": "in the end, the plan was changed：计划改了，桥保住了。",
+     "rdq": true
+    },
+    {
+     "t": "c",
+     "q": "\"My grandfather, ___ was born near the bridge, was very sad.\"",
+     "o": [
+      "which",
+      "who",
+      "where"
+     ],
+     "a": 1,
+     "e": "先行词是人 → who。",
+     "rdq": true
+    },
+    {
+     "t": "tr",
+     "zh": "这座桥是三百年前建的。",
+     "a": [
+      "The bridge was built three hundred years ago.",
+      "This bridge was built three hundred years ago.",
+      "The bridge was built 300 years ago."
+     ],
+     "rdq": true
+    },
+    {
+     "t": "sum",
+     "points": [
+      "<b>重点</b>：被动 —— was built / is called / is made of / is used / was read / was changed（be + 过去分词）。",
+      "<b>重点</b>：定语从句 —— a bridge that was built…、my grandfather, who was born…、the place where…。",
+      "to do / doing：decided to build、remembered playing（记得做过）、look forward to walking。",
+      "间接疑问：Could you tell me why we have to …?（问句放进句子里用陈述语序）"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": {
+  "n": 20,
+  "extra": [
+   {
+    "t": "c",
+    "q": "English ___ all over the world.",
+    "o": [
+     "speaks",
+     "is spoken",
+     "spoke",
+     "is speaking"
+    ],
+    "a": 1,
+    "e": "英语被全世界使用，用被动：is spoken。"
+   },
+   {
+    "t": "c",
+    "q": "Do you mind ___ the door?",
+    "o": [
+     "close",
+     "to close",
+     "closing",
+     "closed"
+    ],
+    "a": 2,
+    "e": "Do you mind 后面接动名词：closing。"
+   },
+   {
+    "t": "c",
+    "q": "The man ___ is talking to Mary is my uncle.",
+    "o": [
+     "which",
+     "who",
+     "whose",
+     "where"
+    ],
+    "a": 1,
+    "e": "先行词是人（the man），关系代词作主语用 who。"
+   },
+   {
+    "t": "c",
+    "q": "Can you tell me how much ___?",
+    "o": [
+     "is this",
+     "this is",
+     "does this",
+     "this"
+    ],
+    "a": 1,
+    "e": "间接疑问句用陈述语序：how much this is。"
+   },
+   {
+    "t": "c",
+    "q": "I hope ___ you again soon.",
+    "o": [
+     "see",
+     "to see",
+     "seeing",
+     "seen"
+    ],
+    "a": 1,
+    "e": "hope 后面接 to do：hope to see。"
+   },
+   {
+    "t": "c",
+    "q": "The windows ___ every week.",
+    "o": [
+     "clean",
+     "are cleaned",
+     "cleaned",
+     "cleaning"
+    ],
+    "a": 1,
+    "e": "窗户每周被擦，一般现在时的被动：are cleaned。"
+   },
+   {
+    "t": "c",
+    "q": "I don't know ___ she likes it.",
+    "o": [
+     "if",
+     "that",
+     "what",
+     "which"
+    ],
+    "a": 0,
+    "e": "“是否”用 if 或 whether。that 后面接的是确定的事实。"
+   },
+   {
+    "t": "f",
+    "q": "I'm used to ___ (get) up early.",
+    "a": [
+     "getting"
+    ]
+   },
+   {
+    "t": "o",
+    "a": "This is the place where we met.",
+    "zh": "这就是我们相遇的地方。"
+   },
+   {
+    "t": "o",
+    "a": "We decided to stay at home.",
+    "zh": "我们决定待在家里。"
+   }
+  ]
+ },
+ "bank": [
+  {
+   "l": 1,
+   "t": "c",
+   "q": "This report was ___ our project leader.",
+   "o": [
+    "write by",
+    "wrote by",
+    "written by",
+    "writing by"
+   ],
+   "e": "was 后接过去分词 written。by 引出执笔人。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "A car ___ by a bus outside our office last night.",
+   "o": [
+    "has hit",
+    "hit",
+    "was hit",
+    "was hitting"
+   ],
+   "e": "车昨晚被撞，用 was hit。hit 单用缺少被动助动词。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Your forms ___ at the office right now, so please wait here.",
+   "o": [
+    "are checking",
+    "are being checked",
+    "is being checked",
+    "have been checking"
+   ],
+   "e": "表格正在被检查，用 are being。复数不能用 is。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "The site isn't ready, so the event will ___ at the school.",
+   "o": [
+    "be holding",
+    "have held",
+    "hold",
+    "be held"
+   ],
+   "e": "活动是被举办的，will 后用 be held。hold 是主动。",
+   "a": 3
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Local shops sell these books, but the books ___ online.",
+   "o": [
+    "don't sell them",
+    "aren't sold",
+    "aren't selling them",
+    "isn't sold"
+   ],
+   "e": "书是被出售的，用被动。books 是复数，不能用 isn't。",
+   "a": 1
+  },
+  {
+   "l": 1,
+   "t": "c",
+   "q": "Three new jobs ___ since the project began.",
+   "o": [
+    "have created",
+    "has been created",
+    "have been created",
+    "have been creating"
+   ],
+   "e": "新增岗位用被动。since 提示完成时，复数用 have been。",
+   "a": 2
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "All the prices are clearly ___ (show) on our site.",
+   "a": [
+    "shown"
+   ],
+   "e": "价格是被显示的，are 后用过去分词 shown。showed 通常是过去式，这里要用分词。"
+  },
+  {
+   "l": 1,
+   "t": "f",
+   "q": "All the forms must ___ (check) before the event.",
+   "a": [
+    "be checked"
+   ],
+   "e": "表格必须接受检查，must 后用 be checked。只填 checked 会漏掉构成被动的 be。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "这些旧书是给孩子们买的。",
+   "a": [
+    "These old books were bought for the children.",
+    "These old books were bought for the kids."
+   ],
+   "e": "旧书是被买来的，复数过去时用 were bought。for 说明买给谁，by 才用来说明谁买的。"
+  },
+  {
+   "l": 1,
+   "t": "tr",
+   "zh": "从下周起，这项服务将由我们公司提供。",
+   "a": [
+    "From next week on, this service will be provided by our company.",
+    "This service will be provided by our company from next week on.",
+    "Our company will provide this service from next week on."
+   ],
+   "e": "以服务为主语时用 will be provided，提供方由 by 引出。以公司为主语时，直接用 will provide。"
+  },
+  {
+   "l": 1,
+   "t": "o",
+   "a": "The office is still being built.",
+   "zh": "这间办公室还在建。",
+   "e": "先说正在建设的对象 the office。still 放在 is 后，being built 表示正在被建造。"
+  },
+  {
+   "l": 1,
+   "t": "dict",
+   "a": "Everyone was asked to leave the building.",
+   "e": "everyone 按单数处理，用 was。asked 是过去分词，连读时 was 往往轻读，听写时别漏掉。"
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "We were driving home. When we got hungry, we stopped ___ lunch.",
+   "o": [
+    "eat",
+    "eating",
+    "ate",
+    "to eat"
+   ],
+   "e": "开车途中停下来吃饭用 to eat。eating 表示停止吃饭。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I remember ___ you the price yesterday, but I don't remember what you said.",
+   "o": [
+    "tell",
+    "to tell",
+    "telling",
+    "told"
+   ],
+   "e": "回想昨天已做的事用 telling。to tell 指记得要去做。",
+   "a": 2
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "I tried ___ the table by myself, but it didn't move at all.",
+   "o": [
+    "moved",
+    "to moving",
+    "move",
+    "to move"
+   ],
+   "e": "努力搬桌子用 tried to move，不能直接接动词原形。",
+   "a": 3
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "You can get the report without ___ for it.",
+   "o": [
+    "paying",
+    "paid",
+    "pay",
+    "to pay"
+   ],
+   "e": "without 是介词，后接 paying，不能接不定式或过去式。",
+   "a": 0
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "The teachers are used to ___ large groups, so this class is easy for them.",
+   "o": [
+    "be taught",
+    "teaching",
+    "teaches",
+    "taught"
+   ],
+   "e": "are used to 表习惯，to 后接 teaching，不能接过去式。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "c",
+   "q": "She's interested in ___ more about the cost of the new program.",
+   "o": [
+    "learn",
+    "learning",
+    "learned",
+    "learns"
+   ],
+   "e": "in 是介词，后接 learning，不能接原形或带时态的形式。",
+   "a": 1
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "I forgot ___ (bring) the form, so I went home to get it.",
+   "a": [
+    "to bring"
+   ],
+   "e": "回家去拿说明表格原本没带。forget to bring 是忘了带，forget bringing 指忘记自己带过。"
+  },
+  {
+   "l": 2,
+   "t": "f",
+   "q": "After ___ (eat) half of my lunch, I went back to work.",
+   "a": [
+    "eating"
+   ],
+   "e": "这里 after 后面直接接一个动作，要用 eating。若写 ate，前面还需要主语 I。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "老师走进来时，大家都停止了交谈。",
+   "a": [
+    "Everyone stopped talking when the teacher came in.",
+    "When the teacher came in, everyone stopped talking."
+   ],
+   "e": "大家停下的是交谈本身，所以用 stopped talking。stopped to talk 则表示停下别的事去交谈。"
+  },
+  {
+   "l": 2,
+   "t": "tr",
+   "zh": "我们期待和新团队一起工作。",
+   "a": [
+    "We look forward to working with the new team.",
+    "We're looking forward to working with the new team.",
+    "We are looking forward to working with the new team."
+   ],
+   "e": "look forward to 中的 to 是介词，后接 working。用 with the new team 说明一起工作的人。"
+  },
+  {
+   "l": 2,
+   "t": "o",
+   "a": "We talked about starting a new activity.",
+   "zh": "我们谈了开展一项新活动的事。",
+   "e": "先用 talked about 引出谈论的内容，about 后接 starting，a new activity 紧跟在 starting 后面。"
+  },
+  {
+   "l": 2,
+   "t": "dict",
+   "a": "They left the table without eating anything.",
+   "e": "without 后要听出完整的 eating，不能只写 eat。anything 放在 eating 后，指什么都没吃。"
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "___ is on the table.",
+   "o": [
+    "The phone that I use at work",
+    "The phone that I use it at work",
+    "The phone that use at work",
+    "The that I use at work phone"
+   ],
+   "e": "先说 phone，再用从句修饰。that 已作宾语，不能再加 it。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The shop ___ my father buys his books is on this street.",
+   "o": [
+    "which",
+    "whose",
+    "where",
+    "who"
+   ],
+   "e": "从句已有宾语，缺地点用 where，不能用 which。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "The family ___ house is next to our office is moving next month.",
+   "o": [
+    "which",
+    "whose",
+    "who",
+    "that"
+   ],
+   "e": "whose house 表示这家人的房子。who 不能修饰 house。",
+   "a": 1
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "We need something ___ the door open.",
+   "o": [
+    "that keeps",
+    "that it keeps",
+    "keeps",
+    "that keep"
+   ],
+   "e": "that 作主语不能省，也不能加 it。something 用单数。",
+   "a": 0
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "I can't find ___.",
+   "o": [
+    "the picture who you sent me",
+    "the picture you sent it to me",
+    "the you sent me picture",
+    "the picture you sent me"
+   ],
+   "e": "从句跟在 picture 后，宾语关系词可省，不能再加 it。",
+   "a": 3
+  },
+  {
+   "l": 3,
+   "t": "c",
+   "q": "This is the street ___ every morning to get to work.",
+   "o": [
+    "who we take",
+    "what we take",
+    "which we take",
+    "where we take"
+   ],
+   "e": "take 缺宾语，which 指这条街，where 只能表示地点。",
+   "a": 2
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "Please bring the book ___ cover you showed me yesterday.",
+   "a": [
+    "whose"
+   ],
+   "e": "封面是这本书的，用 whose 表所属。whose cover 整体作 showed 的宾语，只填 which 无法表达所属。"
+  },
+  {
+   "l": 3,
+   "t": "f",
+   "q": "The man ___ works at the market helped us find our car.",
+   "a": [
+    "who",
+    "that"
+   ],
+   "e": "先说 the man，再用从句说明是哪位。who 或 that 都能指人，在这里作 works 的主语，不能省。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "昨天给我们带来食物的那些人是我父母的朋友。",
+   "a": [
+    "The people who brought us food yesterday are my parents' friends.",
+    "The people that brought food for us yesterday are friends of my parents."
+   ],
+   "e": "先说 the people，再补充昨天带来食物的事。who 或 that 在从句里充当主语，不能省。"
+  },
+  {
+   "l": 3,
+   "t": "tr",
+   "zh": "他们用了我们发去的数据。",
+   "a": [
+    "They used the data we sent.",
+    "They used the data that we sent.",
+    "They used the data which we sent."
+   ],
+   "e": "先说用了 the data，再补充是哪份数据。we 已是从句主语，关系词作 sent 的宾语，可省略。"
+  },
+  {
+   "l": 3,
+   "t": "o",
+   "a": "They found the place where I took this photo.",
+   "zh": "他们找到了我拍这张照片的地方。",
+   "e": "先说找到了 the place，再用 where 接上拍照这件事。this photo 已经是 took 的宾语。"
+  },
+  {
+   "l": 3,
+   "t": "dict",
+   "a": "This is the first program that has worked for us.",
+   "e": "that 在从句中作主语，虽然读得轻也不能省。has worked 紧跟在 that 后，说明这个程序对我们有用。"
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Our plane is still in the air. Do you know when ___?",
+   "o": [
+    "it land will",
+    "will it land",
+    "it will land",
+    "will land it"
+   ],
+   "e": "when 后用陈述语序，先写主语 it，再写 will land。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "We have the test results, but we're not sure what ___.",
+   "o": [
+    "they means",
+    "do they mean",
+    "they mean",
+    "means they"
+   ],
+   "e": "从句不倒装，也不用 do 提问。they 后用 mean。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "It's Sunday. I'm not sure ___ today.",
+   "o": [
+    "if the office is open",
+    "if is open the office",
+    "whether is the office open",
+    "is the office open"
+   ],
+   "e": "问是否可用 if 或 whether，从句里主语要放在 is 前。",
+   "a": 0
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "Do you think that piece of news is true? — No, ___.",
+   "o": [
+    "I don't thinks it is",
+    "I don't think is it",
+    "I doesn't think it is",
+    "I don't think it is"
+   ],
+   "e": "否定放在 think 前，用 I don't。从句保持 it is。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "We ___ the workers will finish the wall by Friday. They still have a lot to do.",
+   "o": [
+    "not think",
+    "don't thinking",
+    "don't think",
+    "doesn't think"
+   ],
+   "e": "否定通常放在 think 前。主语是 we，用 don't 加原形。",
+   "a": 2
+  },
+  {
+   "l": 4,
+   "t": "c",
+   "q": "The doctor is with a patient, so ___ she can talk now.",
+   "o": [
+    "I don't supposes",
+    "I am not suppose",
+    "I not suppose",
+    "I don't suppose"
+   ],
+   "e": "suppose 的否定也放前面。用 don't 加原形，不能用 am。",
+   "a": 3
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "Could you tell me where ___ yesterday? (eat lunch / the workers)",
+   "a": [
+    "the workers ate lunch"
+   ],
+   "e": "where 后是句子里的间接提问，用陈述语序。yesterday 表过去，直接用 ate，别把 did 放到主语前。"
+  },
+  {
+   "l": 4,
+   "t": "f",
+   "q": "I ___ (not think) we can finish the work today.",
+   "a": [
+    "don't think",
+    "do not think"
+   ],
+   "e": "表达觉得今天做不完，通常在 think 前加 don't 或 do not。后面的从句保留 we can。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我想知道医生是否看过我的检查结果。",
+   "a": [
+    "I wonder whether the doctor has seen my test results.",
+    "I wonder if the doctor has seen my test results.",
+    "I wonder if the doctor has looked at my test results."
+   ],
+   "e": "if 和 whether 都能引出“是否”。从句要先写 the doctor，再写 has seen 或 has looked at。"
+  },
+  {
+   "l": 4,
+   "t": "tr",
+   "zh": "我觉得这次检查不会花太长时间。",
+   "a": [
+    "I don't think this test will take very long.",
+    "I do not think this test will take long."
+   ],
+   "e": "日常表达通常在 think 前加 don't，后面的从句用 will take。把否定只放在 will 后虽然合语法，这里用前置否定更自然。"
+  },
+  {
+   "l": 4,
+   "t": "o",
+   "a": "I am not sure why they changed the test.",
+   "zh": "我不确定他们为什么改了这项测试。",
+   "e": "先写 I am not sure，再由 why 引出原因。why 后按 they changed 的陈述语序排列。"
+  },
+  {
+   "l": 4,
+   "t": "dict",
+   "a": "I don't think the workers need any more help.",
+   "e": "don't 在 think 前，否定放在主句里。workers 是复数，因此后面听到的是 need，词尾没有 s。"
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "The new computer ___ ready to use.",
+   "o": [
+    "does",
+    "is",
+    "are",
+    "has"
+   ],
+   "e": "ready 是形容词，需要系动词。computer 是单数，用 is。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Our team leader ___ the news every morning before work.",
+   "o": [
+    "are reading",
+    "reading",
+    "is read",
+    "reads"
+   ],
+   "e": "每天的习惯用一般现在时，leader 是单数，read 要加 s。",
+   "a": 3
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "At the moment, two workers ___ the test results into the computer.",
+   "o": [
+    "types",
+    "are typing",
+    "is typing",
+    "are typed"
+   ],
+   "e": "两名工人正在输入，用主动 are typing。复数不能用 is。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "We have ___ this movie twice since Monday.",
+   "o": [
+    "saw",
+    "seeing",
+    "seen",
+    "see"
+   ],
+   "e": "since 提示完成时，have 后接 seen，不能用 saw。",
+   "a": 2
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "These old computers can still ___ for office work.",
+   "o": [
+    "been used",
+    "be used",
+    "use",
+    "have used"
+   ],
+   "e": "电脑是被使用的，can 后接 be used，不能直接接 been。",
+   "a": 1
+  },
+  {
+   "l": 5,
+   "t": "c",
+   "q": "Please ___ attention to the person at the front of the room.",
+   "o": [
+    "pay",
+    "take",
+    "spend",
+    "put"
+   ],
+   "e": "pay attention to 表示留意。spend 常搭配时间或金钱。",
+   "a": 0
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "The baby usually ___ (sleep) for an hour after lunch.",
+   "a": [
+    "sleeps"
+   ],
+   "e": "usually 说明是平时的习惯。主语 the baby 是单数，一般现在时要写 sleeps。"
+  },
+  {
+   "l": 5,
+   "t": "f",
+   "q": "Listen! Someone ___ (play) music in the next room.",
+   "a": [
+    "is playing"
+   ],
+   "e": "Listen 提醒人注意此刻正在发生的事，用现在进行时。someone 当作单数，助动词用 is。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "自从我们买了这台电脑，我就一直用它工作。",
+   "a": [
+    "I have used this computer for work since we bought it.",
+    "I've used this computer for work since we bought it.",
+    "Since we bought this computer, I have used it for work."
+   ],
+   "e": "从买来一直用到现在，主句用 have used。买电脑是一次过去的动作，since 后用 bought。"
+  },
+  {
+   "l": 5,
+   "t": "tr",
+   "zh": "这些照片是我父亲在家拍的。",
+   "a": [
+    "These photos were taken by my father at home.",
+    "My father took these photos at home."
+   ],
+   "e": "以照片为主语，用 were taken。以拍照的人为主语，用 took。photos 是复数，被动句里不能用 was。"
+  },
+  {
+   "l": 5,
+   "t": "o",
+   "a": "You can learn to use this program step by step.",
+   "zh": "你可以一步一步学会使用这个程序。",
+   "e": "can 后接原形 learn，learn to use 表示学会使用。step by step 放在句末，说明学习的方式。"
+  },
+  {
+   "l": 5,
+   "t": "dict",
+   "a": "The price of these computers has gone down little by little.",
+   "e": "主语的中心词是单数 price，后面用 has。little by little 表示一点一点地，别漏掉中间的 by。"
+  }
+ ]
+}
