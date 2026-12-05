@@ -1,0 +1,630 @@
+{
+ "unit": "es.3.1",
+ "scorer": "A",
+ "lessons": [
+  {
+   "id": "es.3.1.1",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "e1, e5",
+     "severity": "must",
+     "problem": "A 要求用对六个核心词，出口只检查 irse 和 soñar。",
+     "fix": "e1 改成 «Según lo ___, vamos a ___ el viaje este viernes.»，正确词对为 «previsto / planear»。e5 要求用 futuro、jubilación、soñar、irse 写一句退休愿望，范文用 «De cara al futuro, sueño con irme a vivir a la costa tras mi jubilación.»，四个词分别设判据。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, i3, i4",
+     "severity": "must",
+     "problem": "输入段在首道意义题前就给出将来进行的构成和含义，随后又混入将来完成时规则和形式对比。",
+     "fix": "i1–i4 的 lines 只保留家庭对话和译文。将两条构成说明分别并入 n3、n4 的答后 body，将 i3 的 para／antes de 说明和 i4 的对比放在 n4 的答后 body。",
+     "done": true
+    },
+    {
+     "step": "i2, i3, i4, m6",
+     "severity": "should",
+     "problem": "i2 问 «¿Qué habrán hecho…?»，原文有卖车和规划开销两件事。i3 的 why 把“十点已经离开”说成“十点才回家”。i4、m6 把未定的海边计划说成已确定，«delante del mar» 也不如其他写法自然。",
+     "fix": "i2 问 «¿Qué habrán hecho con el coche viejo para septiembre?»。i3 的 why 改为“八点正在致辞，十点时已经离开聚会”。i4 改成 «Dentro de un año, a estas horas, estaremos tomando un café junto al mar.»，清空桌子的句子用 «Para entonces ya habré recogido todas mis cosas del escritorio.»。m6 问“拉蒙想象一年后他们会在做什么？”。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, n1, n2, n3.ex, n4.ex, p7",
+     "severity": "should",
+     "problem": "“会正在”“会已经”“会正住”等译法把西语形式机械搬进中文。",
+     "fix": "将来进行例句用“到时我正在睡觉”“到时我们会在里斯本散步”“一年后我们会住在海边”。将来完成例句用“到九月，我们就已经卖掉旧车，也把开销规划好了”。",
+     "done": true
+    },
+    {
+     "step": "n3.body, o3.check",
+     "severity": "must",
+     "problem": "副动词词尾讲解只列 -ando／-iendo，却把有词干变化的 durmiendo 当作无说明的例子，修订清单也漏了 yendo、leyendo。",
+     "fix": "改为“规则变化是 hablar → hablando、comer → comiendo、vivir → viviendo。注意词干变化 dormir → durmiendo，以及 leer → leyendo、ir → yendo”。o3 相应写成“检查副动词形式，例如 trabajando、durmiendo、leyendo、yendo”。",
+     "done": true
+    },
+    {
+     "step": "n5.ask",
+     "severity": "must",
+     "problem": "选项 «planea de» 填入后变成 «planea de con vivir»，但 why 只解释 planear 如何接宾语。",
+     "fix": "将该选项改为 «planea»，why 改为“planear 可以说 «planea vivir cerca del mar»，题干保留了 con，这里应选 sueña”。第三项改为 «se va»，解释 «se va a vivir…» 用 a。",
+     "done": true
+    },
+    {
+     "step": "p3, e4",
+     "severity": "must",
+     "problem": "p3 未指定人称，却只收 estaré volando。e4 要对“你们”说话，范文却用第一人称复数 nos habremos mudado。",
+     "fix": "p3 括号改为 «(yo, estar, volar)»。e4 明确是在对搬家的两位朋友说话，范文改为 «Para finales de mes ya os habréis mudado.»，同时接受 «Para fin de mes ya se habrán mudado ustedes.» 和 «A finales de mes ya habréis terminado la mudanza.»。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, m4, m5",
+     "severity": "must",
+     "problem": "受控题的 a 漏收常见语序和同义表达，m4 也没说明必须用 planear。",
+     "fix": "p5 加 «Ramón estará dando un discurso mañana a las ocho.»。p6 加 «Ya habremos decidido dónde vivir para Navidad.»。p8 加 «A estas horas de mañana estaré comiendo junto al mar.» 和 «Mañana a esta hora estaré comiendo en la playa.»。m4 题干加“用 planear”，a 加 «Estamos planeando nuestro próximo viaje.»。m5 加 «Estaré trabajando mañana a las nueve.» 和 «Yo estaré trabajando mañana a las nueve.»。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2[1], o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "进行式 need 漏收 yendo、vistiéndome、poniéndoselo、leyéndolos，以及助动词后带 todavía 的写法。",
+     "fix": "将进行式形态判据替换为 `(?i)\\bestar(?:[eé]|[aá]s|[aá]|emos|[eé]is|[aá]n)(?:\\s+(?:ya|a[uú]n|todav[ií]a|probablemente|seguramente))*\\s+(?:y[eé]ndo|[a-záéíóúüñ]+(?:[aá]ndo|i[eé]ndo|y[eé]ndo))(?:me|te|se|nos|os|l[oa]s?|les?){0,2}\\b`。在开放题的答后示范同时给出 «Me estaré vistiendo.» 和 «Estaré vistiéndome.»。",
+     "done": true
+    },
+    {
+     "step": "p6, m3, o2[2], e4, review.d1[3]",
+     "severity": "must",
+     "problem": "完成时 need 漏收 «habré ido»、«habré impreso»、«me habré finalmente mudado»，却会放行 «Habrá mucho tráfico» 和 «Habrá viento»。",
+     "fix": "把助动词后的空格改为 `(?:\\s+(?:ya|a[uú]n|todav[ií]a|probablemente|seguramente|casi|finalmente))*\\s+`，分词部分改为 `(?:[a-záéíóúüñ]+(?:ado|[ií]do)|(?:[a-záéíóúüñ]*)(?:hecho|dicho|scrito|puesto|visto|vuelto|preso|abierto|cubierto|muerto|roto|frito|suelto|satisfecho)|ido)\\b`。e4 另核对第二人称复数与搬家含义，使用改后的三条范文。",
+     "done": true
+    },
+    {
+     "step": "p9, m3, o2, o4, e3, e4, review.d1[2], review.d1[3]",
+     "severity": "must",
+     "problem": "只出现结构就能过。例如 p9 的 «Estaré cenando el domingo.» 没答周六八点，o4 的 «Estaré trabajando mañana.» 没答十年后。o2 的三个条件还可能在同一句里全部命中。",
+     "fix": "分别加入题目给定时间的判据。p9 要求 `(?i)\\bs[áa]bado\\b` 和 `(?i)\\ba\\s+las\\s+(?:ocho|8)(?:\\s+de\\s+la\\s+noche)?\\b|\\b20[:.]00\\b`，o4 要求 `(?i)\\bdentro\\s+de\\s+(?:diez|10)\\s+a[ñn]os\\b`，e3 要求 lunes 和 por la mañana 等价说法，e4 要求月底与搬家。o2 的 prompt 写明“按 ①②③ 各写一句”，三条 need 分别对应指定句，o3 逐句核对时点、动作和核心词。",
+     "done": true
+    },
+    {
+     "step": "m4, o2, e5",
+     "severity": "must",
+     "problem": "词汇 errs 把 «la jubilación de mi abuelo» 判错，也把合规范的 «soñó en viajar» 一律判错。o2 词汇 need 又漏收 «Me voy el viernes» 和 «Estoy pensando en iros a buscar» 中本应保留的正常形式类别，例如 irnos、me voy。",
+     "fix": "删除 jubilación de 和 soñar en 两条拦截，教学例句用 «La fiesta de jubilación de mi abuelo será en junio.»。e5 若指定 soñar con，用 `(?i)\\b(?:soñ|sueñ)[a-záéíóúüñ]*\\b(?:\\s+(?:mucho|muchísimo|siempre|también))*\\s+con\\b`。o2 加 `(?i)\\b(?:irme|irte|irse|irnos|iros)\\b|\\b(?:me|te|se|nos|os)\\s+(?:voy|vas|va|vamos|vais|van|fui|fuiste|fue|fuimos|fuisteis|fueron|ir[eé]|ir[aá]s?|iremos|ir[eé]is|ir[aá]n)\\b`，并将 `jubila` 换成 `\\bjubilaci(?:[oó]n|ones)\\b`。[RAE：soñar](https://www.rae.es/dpd/so%C3%B1ar)",
+     "done": true
+    },
+    {
+     "step": "m2, e2, review.w1[2]",
+     "severity": "must",
+     "problem": "m2 和一周复习仅凭“不方便接电话”排除已完成动作，语境推不出这个结论。e2 的 «Antes de las doce ya estaré haciendo todo el trabajo» 本身也成立。",
+     "fix": "m2 改为 «No me llames a las diez: justo en ese momento me tocará intervenir y ___ en la reunión.»。e2 改为 «A las doce podrás enviar el informe: para entonces ya ___ todo el trabajo y no quedará nada por hacer.»。一周 B 题改为 «No me llames a las nueve: a esa hora tendré las manos ocupadas porque ___ la cena.»，第二项 why 写“habré preparado 表示饭已做好，与那时正忙着做饭不符”。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1], review.w1[3]",
+     "severity": "must",
+     "problem": "次日 A 原样复用 n5 例句。一周 C 让学生解释术语，写一个“已经”就能通过，没在新情境检索完成时。",
+     "fix": "次日 A 改为 «La reapertura del museo está ___ para el martes.»，选项用 «prevista / futuras / previsto»，a=0。周 C 改成场景选择 «La imprenta recogerá el archivo a las cinco. Para entonces ya ___ la portada y podrá imprimirla.»，选项用 «habremos revisado / estaremos revisando / habremos revisar»，a=0，分别解释截止前完成、到时还在进行及 haber 后接分词。",
+     "done": true
+    },
+    {
+     "step": "r2, r3, i1–i4, n1–n5.ask, p1, p2, m2, m6, o1, e1, e2, review.d1[1], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "这些选择存在只有“对／不对”或泛泛“正在／过去”的 why，无法逐项说明依据。",
+     "fix": "每个占位项补触发词或原文证据。r3 的三个 why 可写成“he 与 terminado 构成现在完成时”“estoy terminado 会描述说话者自身的状态，接不了这里的宾语”“soy 不能作完成时助动词”。o1 的第二项解释“estar saliendo 表示那时才在发车，与按时发车后已过十五分钟不合”，第三项解释“salía 是过去的背景时态”。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.1.2",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "e1, e5",
+     "severity": "must",
+     "problem": "出口 A 只检查 imaginar 和 aproximadamente，另外四个词没有使用证据。",
+     "fix": "e1 改为 «___ que llegará pronto, ___ en ___ veinte minutos.»，正确词组用 «Imagino / posiblemente / aproximadamente»。e5 要求用 calcular、suponer、probablemente 估计通学时间和交通影响，范文用 «Calculo que tardaré veinte minutos, aunque supongo que con tráfico probablemente tardaré más.»。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, i3",
+     "severity": "must",
+     "problem": "第一道情节理解题之前已经解释推测将来时，两个时态的揭示和对比也先于输入作答。",
+     "fix": "i1、i2 各删掉 lines 末尾的语法句，i3 删掉开头对比行。把这些句子移至 n3、n4 的 body，输入先问交通、下班和等待时间。",
+     "done": true
+    },
+    {
+     "step": "scope, points, i2, i4, n4",
+     "severity": "must",
+     "problem": "将来完成时表推测被缩窄为“刚才”，与 i4 的 hace semanas 冲突。Ha salido／Salió 被讲成“肯定”，混淆直陈陈述和说话人的确定程度。",
+     "fix": "统一写成“将来完成时可以推测相对于现在已经发生或完成的事，时间不必紧邻现在”。对比写“Ha salido／Salió 在这组例子里直接陈述离开，Habrá salido 表示推测她已经离开”。[RAE：futuro compuesto](https://www.rae.es/gtg/futuro-compuesto-de-indicativo)",
+     "done": true
+    },
+    {
+     "step": "i3, i4",
+     "severity": "must",
+     "problem": "i3 的 «¿Cuánto tiempo calcula Luis?» 缺少所估计的事件，看表后猜几点也不合对话动机。i4 只说玛尔塔带蛋糕，不能据此知道她确实因此迟到。",
+     "fix": "i3 改为 «Luis no encuentra el móvil: —Ya serán casi las nueve y media. Calculo que Marta llegará en unos veinte minutos.»，题干改为 «¿Dentro de cuánto tiempo cree Luis que llegará Marta?»。i4 让玛尔塔说 «Perdonad el retraso. He pasado a recoger la tarta de cumpleaños de Luis.»，正确选项改为 «Porque ha pasado a recoger una tarta.»，路易斯回应 «¡No me lo esperaba!»。",
+     "done": true
+    },
+    {
+     "step": "n1, n4.ask, m2, review.d1[3]",
+     "severity": "must",
+     "problem": "n1 的引文缺少当前时间线索。n4.ask、m2 的 esta noche 可指今晚，why 却直接认定昨晚，review.d1[3] 的范文也没有遵守题干的昨晚。",
+     "fix": "n1 开头补 «Marta no contesta ahora.»。n4.ask 改为 «Al despertarse esta mañana, Luis tenía los ojos rojos. ___ mal anoche.»。m2 改为 «Esta mañana, el suelo está mojado. ___ anoche.»。次日 C 范文改为 «Anoche habrá llovido.»，三题分别说明推测的是已过去的那一夜。",
+     "done": true
+    },
+    {
+     "step": "n5.ask, p1, e1",
+     "severity": "must",
+     "problem": "p1 的 aproximadamente 和 probablemente 都能填入，分别估计时长和表示不确定。n5.ask、e1 用“副词不能接 que 从句”解释，范围过大。",
+     "fix": "p1 明示“就时长本身取近似值”，改用 «El viaje dura exactamente dos horas y cincuenta y ocho minutos, es decir, ___ tres horas.»，选项用 «aproximadamente / claramente / supongo»。n5、e1 写“在本句中用 «Calculo que…» 或 «Imagino que…»；«Probablemente llegará» 可直接修饰 llegar；«aproximadamente» 修饰数量”。",
+     "done": true
+    },
+    {
+     "step": "p4, p5, p6, p8, m4, m5",
+     "severity": "must",
+     "problem": "p4 无明示主语，接受单复数却只解释复数。其余受控题的 a 漏收正常语序、显式主语和常用近义写法。",
+     "fix": "p4 题干改为 «Las luces de la casa de mis vecinos están apagadas. Los vecinos se ___ ___ (ir) a dormir.»，a 只收 «habrán ido»。p5 加 «Estará Pedro en el gimnasio.»。p6 加 «Habrá perdido el autobús Marta.»。p8 加 «Él tendrá unos treinta años.» 和 «Tendrá alrededor de treinta años.»。m4 加 «Calculo que llegaremos a la una en punto.» 在题干明示“一点整”时使用，原题加 «Yo calculo que a la una llegaremos.»。m5 加 «Ahora serán las ocho.»，解析说明改动的是钟点动词。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, o2[1], o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "简单将来 need 漏收 cabrá、valdrá 和多数去重音形式，还能让 o2 的 «Habrá salido» 同时充当简单将来推测现在的证据。",
+     "fix": "用每题的实际目标动词及其变位判定。p5 的 need 用 `(?i)\\bestar[aá]\\b`，p8 用 `(?i)\\btendr[aá]\\b` 并检查 treinta，e3 加受词语义判据“位置或所处情形”，如 «Estará en la sala de profesores.»。p9、o2、o4、次日 B 的开放判据加入词干 cabr、valdr 及所有 `(?:[eé]|[aá]s?|emos|[eé]is|[aá]n)` 形式，B 只认可现在的情况。将 «Habrá gente en su despacho» 作为 B 正例，«Habrá salido de su despacho» 作为 C 正例，逐句核对。",
+     "done": true
+    },
+    {
+     "step": "p6, m3, o2[2], o4, e4, review.d1[3]",
+     "severity": "must",
+     "problem": "完成时 need 漏收 «Habrá ido en taxi.»、«Habrá impreso el informe.» 和插入广告词式副词的自然变体 «Habrá probablemente perdido el autobús.»，误收 «Habrá mucho tráfico.»。",
+     "fix": "套用 es.3.1.1 完成时的助动词及分词判据。p6 进一步限定 perdido 和 autobús，开放题分别收 «Lo habrá hecho.»、«Se habrá ido.»、«Habrá probablemente salido.»，并用 «Habrá mucho tráfico.» 检查它只可作简单将来推测。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2, o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "两条 ser／estar errs 匹配正确的 «La reunión será en la oficina.» 和 «Estará las doce horas de guardia.»。",
+     "fix": "开放题删除这两条 errs。m5 保留针对误句的全句提示，用 `(?i)^\\s*estar[aá]n\\s+las\\s+ocho\\s*[.!]?\\s*$`。n3 将规则写为“人或物所在地点通常用 estar，活动举办地点用 ser，如 «La reunión será en la oficina.»”。",
+     "done": true
+    },
+    {
+     "step": "m4, o2, e5",
+     "severity": "must",
+     "problem": "词干 calcul、imagin、aproximadamente 等只查片段，不能确认用对目标词。errs 也会在正确的 «Se trata aproximadamente de veinte personas» 中标错 approximately 的位置。",
+     "fix": "删除 `aproximadamente de` 错误匹配。e5 增加时长和路径判据，范文用 «De casa a la escuela tardo aproximadamente veinte minutos.»，另收 «Tardo unos veinte minutos, aproximadamente, en llegar a la escuela desde casa.»。o2 第三句单列，范文换成同一现场的 «Supongo que volverá pronto a recoger sus cosas.»，核对该词确实用于猜测。",
+     "done": true
+    },
+    {
+     "step": "review.w1[3]",
+     "severity": "must",
+     "problem": "解释题只命中一个中文词就通过，裸句 Saldrá 也没有语境支持“猜现在”，Habrá salido 则并非只表推测。",
+     "fix": "改为 C 情境选择 «La bici de Julia ya no está. No me dijo adónde iba. ___ a hacer un recado.»，选项 «Habrá salido / Saldrá mañana / Habrá salir»，a=0。why 分别对应推测已经出去、明天的行动、haber 后要用分词。",
+     "done": true
+    },
+    {
+     "step": "r2, r3, i1–i4, n1, n5.ask, p1, p2, m2, m6, o1, e1, e2, review.d1[1], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "这些选择的至少一个 why 只有“对／不对”，没有逐项解析。",
+     "fix": "补语境依据或语法依据。e2 可写“habrá ido 推测他已经去健身房”“irá 表将来，不能与本句的 ayer 搭配”“haber 后要用 ido，不能用 ir”。i2 的事故选项写“路易斯说她大概下班晚，文中没有事故线索”。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.1.3",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "goal, e1, e5",
+     "severity": "must",
+     "problem": "目标写了礼貌接受，但出口 C 检查婉拒和偏好，A 则只检查 petición 和 ayudar。e5 的 «Te ayudo…» 是直接表示会帮忙，没体现题设的“很乐意”。",
+     "fix": "goal 改为“能用 Me encantaría, pero… 婉拒，用 Preferiría… 提出替代或表达偏好”。e1 用 «Con su ___, tengo una ___ y espero no causar ninguna ___.» 检查 «permiso / petición / molestia»。e5 用“用 molestar、favor、ayudar 表示乐意帮朋友搬家”，范文 «Si no te molesta, me encantaría devolverte el favor y ayudarte con la mudanza.»。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, i3, n3, n4",
+     "severity": "must",
+     "problem": "i1 首道情节题前已解释请求句式，i2、i3 也提前给出婉拒、偏好规则。",
+     "fix": "将 i1–i3 的三条元语言句分别移到 n3、n4 的答后 body。输入 lines 保留搬沙发、改时间和存放箱子的对话，三道意义题保留。",
+     "done": true
+    },
+    {
+     "step": "i3, n4.ex",
+     "severity": "must",
+     "problem": "«¿Le importaría guardar unas cajas aquí…?» 通常理解为请前台代为保管，中文却是伟自己放。«Preferiría no dejarlas…» 未明示由谁放，进一步强化了两种读法。",
+     "fix": "伟的话改为 «¿Le importaría dejarme guardar unas cajas aquí hasta mañana?»。前台改为 «Preferiría que no las dejara en la entrada. Puede usar el cuarto de las bicis.»。n4 的不定式示例另用 «Preferiría cenar el domingo.»，不必讲授前台回答里的虚拟式。",
+     "done": true
+    },
+    {
+     "step": "scope, i1, n3, o3, o1.why",
+     "severity": "must",
+     "problem": "规则把礼貌程度说成固定等级，把 usted 的限制说得过宽。«¿Le importaría a usted esperar?» 和 «¿A usted le importaría esperar?» 都成立。",
+     "fix": "改成“¿Le importaría…? 是礼貌地询问对方是否介意。不定式短语作主语，所以这里用第三人称单数 importaría。le 可与 a usted 并用”。o1 第三项 why 写“单有 usted 代替不了与格 le；可说 «¿A usted le importaría repetir la pregunta?»”。",
+     "done": true
+    },
+    {
+     "step": "p2",
+     "severity": "must",
+     "problem": "«Sí, claro, ahora la bajo» 可以自然表示答应降音量，why 一概解读为介意，导致两个可用回答。",
+     "fix": "题干加“哪一项直接回答‘我不介意’？”，第二项换成 «Sí, me importa: necesito oír la radio.»，why 写“对方明确说介意，因此没有同意把声音调低”。",
+     "done": true
+    },
+    {
+     "step": "n4, p3, p4, m1",
+     "severity": "must",
+     "problem": "三个填空未限定条件式，«¿Le importa hablar más despacio?»、«prefiero un té» 和 «prefiero no salir» 都正确。p4 的名词补语也与本课只讲不定式的写法脱节。",
+     "fix": "p3、p4、m1 都在括号明确“用简单条件式”。n4 加“preferiría 也能直接接名词，例如 «Preferiría un té.»”，说明在选项里是说话者的偏好，不用 me 标记体验者。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, m4, m5",
+     "severity": "must",
+     "problem": "a 漏收正常的人称显化、代词位置和地区词汇。m4 的中文题干没有写明要用 favor。",
+     "fix": "p5 加 «¿Te importaría cerrar la puerta, por favor?»。p8 加 «¿Le importaría tomarme una foto?»、«¿Le importaría hacerme una foto, por favor?»。m4 题干加“用 favor”，a 加 «¿Me puedes hacer un favor?»、«¿Puedes hacerme un favor?»、«¿Me harías un favor?»。m5 加 «¿A usted le importaría esperar aquí?» 和 «¿Le importaría a usted esperar aquí?»。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2[1], o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "请求 need 把现在时 importa 收进了条件式目标，又漏收插入 por favor、a usted 和带两个后置代词的正确句。",
+     "fix": "用 `(?i)\\b(?:te|le|os|les)\\s+importar[ií]a\\b(?:[\\s,]+(?:a\\s+usted(?:es)?|a\\s+ti|por\\s+favor|no))*[\\s,]+[a-záéíóúüñ]*(?:[aá]r|[eé]r|[ií]r)(?:me|te|se|nos|os|les?|l[oa]s?){0,2}\\b`。p5、o2[1] 限定 te，p8、m5、o4、e3 限定 le。需验证 «¿Le importaría, por favor, dejármela?»、«¿Te importaría dárselo?» 和 «¿Le importaría a usted esperar?»。",
+     "done": true
+    },
+    {
+     "step": "p6, m3, o2[2], e4, review.d1[3]",
+     "severity": "must",
+     "problem": "婉拒 need 漏收课文自己使用的 «¡Me encantaría! Pero…»，却能放行没有理由的 «Me encantaría, pero.»。preferiría 分支漏收 «Preferiría decírselo» 和 «Preferiría pedirles ayuda»，o2 也漏收符合原提示的 «Preferiría otro día»。",
+     "fix": "婉拒用 `(?i)\\b(?:me|nos)\\s+encantar[ií]a\\b[^.!?]*[.!?]*\\s*\\bpero\\b[\\s,]+\\w`，答后核对后半句确有理由。preferiría 的不定式采用 p5 修订式的重音词尾和双代词部分。o2 的提示另列“也可直接接偏好对象”，在该分支接受 «Preferiría otro día.»、«Preferiría el domingo.» 和 «Preferiría quedar otro día.»。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, p9, m3, m4, m5, o2, o4, e3, e4, e5, review.d1[2], review.d1[3]",
+     "severity": "must",
+     "problem": "全句 errs 会匹配不同义项的正确形式。例 «Tú importarías mucho en ese equipo»、«Si me presentara, me preferirían a mí»，也会把 «¿Le importaría devolverme el favor?» 里的 devolver 漏过而只依赖无关例句提示。",
+     "fix": "删除全句的 `\\b(usted|tú|tu|yo) importar\\w*`、`\\bimportar(ías|íamos|íais)\\b` 和 `\\bme preferir\\w*`。m5 仅提示固定错误 `(?i)^\\s*¿?\\s*usted\\s+importar[ií]a\\s+esperar\\s+aqu[ií]\\s*\\??\\s*$`。词汇题 m4 改用 `(?i)\\b(?:hacer(?:me)?|haces?|har[ií]as|pedir(?:te)?)\\b[^.!?]*\\bun\\s+favor\\b` 核查搭配，第三句保留按题意用 favor 的空间。",
+     "done": true
+    },
+    {
+     "step": "p9, o2, o4, e3, e4, e5",
+     "severity": "must",
+     "problem": "出现目标礼貌形式就能过，即使请求或回答偏离情境。o4 范文只是“十二点离开房间”，e3 只问帮忙处理行李，e4 未交代比较的是哪两家餐厅。",
+     "fix": "p9 范文用 «¿Le importaría silenciar el móvil?»；也收 «poner el móvil en modo silencioso»。o4 用 «¿Le importaría dejarme hacer el check-out una hora más tarde?»，并收 «dejarme entregar la llave una hora más tarde»。e3 用 «¿Le importaría ayudarme a subir la maleta al portaequipajes?»。e4 补“朋友提议去意餐厅，你想去街角的墨西哥餐厅”，范文用 «Preferiría ir al mexicano de la esquina.»。o2 逐句检查同事请求、对周五邀请的回答和核心词使用。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2], review.w1[3]",
+     "severity": "must",
+     "problem": "一周 B 重做 p2 的邻居音量情境。一周 C 只要写出“理由”就得分，没在新情境说出一句婉拒。",
+     "fix": "B 改为机场问路 «¿___ indicarme dónde está la puerta de embarque?»，选项 «Le importaría / Le importarías / Le importaría de»。C 改成社区活动邀请“邻居请你周日上午去集市，你那时要上班。用 encantaría 礼貌拒绝并说明原因”，model 用 «Me encantaría ir, pero el domingo por la mañana trabajo.»。",
+     "done": true
+    },
+    {
+     "step": "r1, r3, i1–i4, n1–n5.ask, p1, p2, m2, m6, o1, e1, e2, review.d1[1], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "这些选择存在“对／不对”或单纯时态标签，没有逐项解释。",
+     "fix": "每项写明语义、词性或构式。r1 可写“Podrías 在此向对方请求开窗”“Podrás 与 ayer 冲突”“Pudiste 问过去是否成功开窗，和当前请求不符”。e2 可写“Me encantaría 表示说话者很想去”“Me encantarías 把对方当成主语”“Yo encantaría 没有把说话者标为体验者，不能回应去海滩的邀请”。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.1.4",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 7,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 48,
+   "issues": [
+    {
+     "step": "scope, points, i3, n2, n4, p4, m2, review.w1[3]",
+     "severity": "must",
+     "problem": "核心规则把 deber／deber de 绝对二分，并宣称规范书面语必须严格分开。标准用法中 deber + 不定式也可表推测，deber de 表义务较少见但有规范用例。",
+     "fix": "统一改为“deber + 不定式通常表示义务或建议，也可表示推测；deber de + 不定式通常表示推测，也有较少见的义务用法。本课练习用两个典型搭配清楚表达各自意思”。p4 题干加“本题请用带 de 的推测构式”。m2 改问“选最常用的无 de 的建议写法”，选项用 «debe / tiene de / debe que»。[RAE：deber](https://www.rae.es/dpd/deber)",
+     "done": true
+    },
+    {
+     "step": "scope, points, n3, o4",
+     "severity": "must",
+     "problem": "“现在／刚才／过去”像是按经过多久机械选时态，且 o4 以推测过去的整个动作替代课内重点的过去时点。",
+     "fix": "规则改为“对现在的状态，用 «Serán las tres»；对现在看来已经发生的事情，用 «Habrá salido»；对过去参照点的状态或钟点，用 «Ayer, cuando llamaron, serían las tres»”。o4 范文改为 «Serían las tres de la madrugada cuando se acostó.»，题干写明让学生推测他上床时的钟点。[RAE：condicional simple](https://www.rae.es/gtg/condicional-simple)",
+     "done": true
+    },
+    {
+     "step": "r3, n3.ask, n3.err, p2, p3, m5, o1, review.w1[2]",
+     "severity": "must",
+     "problem": "n3.err 的 «Anoche serían las tres» 缺过去事件作为参照。p3 没写“猜”，eran 也对。p2、o1、review.w1[2] 里将来式可以另猜此刻的状态，和前一句不矛盾。",
+     "fix": "n3.err 的正误例都保留 «cuando llegó Leo»，正确句用 «Anoche, cuando llegó Leo, serían las tres.»。p3 在句前加“记不清当时的钟点，请用条件式估计”。p2 问 «¿Cómo se sentía Ana anoche? Anoche ___ cansada.»。o1 用 «Ayer a esa hora no había nadie en la oficina. En ese momento todos ___ comiendo.»。周 B 改 «Ayer dejó casi toda la cena. En ese momento no ___ mucha hambre.»，正确项仍用 tendría。r3 的 why 将 eran 解释为叙述背景，别说所有过去的钟点都只能用 eran。",
+     "done": true
+    },
+    {
+     "step": "n5.err, m4, o2, o4, e5",
+     "severity": "must",
+     "problem": "把 «las tres de la noche» 统一判成语法错，忽略地区和语境。相关 errs 甚至会命中正确句子里的引语。",
+     "fix": "删除这条 errs。n5 改成用法提示“本课练习钟表上的凌晨时间，用 «a las tres de la madrugada»”，同时保留 «a medianoche»。m4 加 «A medianoche me acosté.»、«A medianoche me dormí.» 和 «Me fui a dormir a medianoche.»。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2[1], o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "条件式 need 漏收 «Llegaria tarde»、«Cabría por la puerta»、«Comeríais fuera»，也漏掉 valdr-。",
+     "fix": "按词形改用 `(?i)\\b[a-záéíóúüñ]*(?:ar|er|ir|cabr|dir|habr|har|podr|pondr|querr|sabr|saldr|tendr|valdr|vendr)[íi]a(?:s|mos|is|n)?\\b`。p5、m5 加 `(?i)\\bser[ií]an\\s+las\\s+dos\\b` 的题目专属判据，e3 核对年龄表达，例如 «Tendría unos quince años en esa foto.»，不能只凭条件式存在。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2, o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "条件式 errs 把活动地点和时长误判为钟点或人物位置。例如 «La fiesta sería en la terraza» 和 «Estaría las dos horas enteras en el cine» 都正确。",
+     "fix": "删除全句搜索的 `sería(n) en…`、`estaría(n) las…` 和跨分句搜 ayer／anoche 的 errs。m5 保留全句定向提示 `(?i)^\\s*anoche\\s+ser[aá]n\\s+las\\s+dos\\s+cuando\\s+termin[eé]\\s*[.!]?\\s*$`。n3 讲清楚钟点、持续时间和活动地点三种读法。",
+     "done": true
+    },
+    {
+     "step": "p6, m3, o2[2], e4, review.d1[3]",
+     "severity": "must",
+     "problem": "deber de 的 need 漏收 «Debéis de estar cansados.»、«Debe de habérselo dicho.» 和 «Debe de decírselo.»。",
+     "fix": "用 `(?i)\\bdeb(?:o|es|e|emos|[eé]is|en|[ií]a(?:s|mos|is|n)?|er[eé]|er[aá]s?|eremos|er[eé]is|er[aá]n)\\s+de\\s+[a-záéíóúüñ]*(?:[aá]r|[eé]r|[ií]r)(?:me|te|se|nos|os|les?|l[oa]s?){0,2}\\b`。e4 另收 «Debe de haber sido Marta.» 和 «Marta debe de haber llegado.»，检查确实回答了谁来了。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, m5",
+     "severity": "must",
+     "problem": "a 漏收常见倒装、主语显化或数量修饰语。",
+     "fix": "p5 加 «Cuando volvió, serían las dos.»。p6 加 «Él debe de estar enfermo.»。p8 加 «Ella tendría unos veinte años.» 和 «Tendría alrededor de veinte años.»。m5 加 «Anoche, cuando terminé, serían las dos.»。",
+     "done": true
+    },
+    {
+     "step": "e1, e2, e5",
+     "severity": "must",
+     "problem": "A 只检验 faltar 和 pista，pista 的 need 还会命中 autopista。C 的选择题把 de 预填，正确答案无需判断义务和推测，且 Deben 的复数主语不清楚。",
+     "fix": "e1 用 «De ___, la policía encontró una ___ junto a la puerta y la tomó como una ___.»，正确词组 «madrugada / huella / pista»。e5 要求以 misterio、faltar、medianoche 写一句，范文 «A medianoche faltaban dos cuadros y su desaparición era un misterio.»。e2 改成一组对比，第一句给“联系不上 Ana 与 Luis，推测他们已走”，第二句给“医生向病人提建议”，正确搭配是 «Deben de estar de vacaciones / Debe descansar más»。",
+     "done": true
+    },
+    {
+     "step": "i1, i4, o2, review.d1[3]",
+     "severity": "should",
+     "problem": "i1 没交代一杯牛奶为何原本在冰箱。i4 用逗号隔开 probablemente 不够自然。o2 范文 «huellas pequeñas» 可更顺，次日用 restaurante 作主语时 «muy buena» 容易让人误判性数。",
+     "fix": "i1 写 «Por la noche dejamos media tarta y un vaso de leche en la nevera.»。i4 问 «¿Quién se comió probablemente la tarta?»。o2 写 «Hay pequeñas huellas en el suelo.»。次日 C 的范文改为 «Este restaurante debe de ser muy bueno.»。",
+     "done": true
+    },
+    {
+     "step": "review.w1[3]",
+     "severity": "must",
+     "problem": "只答“应该”即可通过，没有新语境；示范还重复错误的绝对二分，debe de estudiar 单独也不必然表示“现在正在学习”。",
+     "fix": "换成情境题 «La luz de su despacho sigue encendida y no contesta. Expresa una suposición sobre lo que está haciendo con deber de.»，model 用 «Debe de estar trabajando todavía.»，另收 «Todavía debe de estar trabajando.»。e 写明是对当前进行动作的推测。",
+     "done": true
+    },
+    {
+     "step": "r2, r3, i1–i4, n1, n2, n4.ask, n5.ask, p1, m2, m6, o1, e1, e2, review.d1[1], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "这些选择的 why 有无依据的占位项。",
+     "fix": "以原文证据或构式解释干扰项。i4 写“莱奥脸上有巧克力”“狗打不开冰箱”“姐姐只提到听见响声”。n4.ask 第三项写“填入会得到 «Debe de está estar»；de 后直接用不定式 estar”。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.1.5",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "e1, e5",
+     "severity": "must",
+     "problem": "A 只覆盖 retrasar 及 temporal 或 meteorológico，没要求用对全部核心词。",
+     "fix": "e1 改成 «Para evitar la ___, decidieron ___ el partido hasta que empezara a ___.»，正确词组用 «cancelación / retrasar / aclarar»。e5 要求用 meteorológico、temporal、llover 报告天气，范文 «El parte meteorológico anuncia un temporal y prevé que lloverá desde mañana por la mañana.»，三词分别设判据。",
+     "done": true
+    },
+    {
+     "step": "scope, points, i1, i2, i3, n1, n4, p6, o3, review.w1[3]",
+     "severity": "must",
+     "problem": "把 iba a 直接等同于计划落空，把 fui a + 不定式等同于动作已经做成。前者描述过去的意图或临近动作，后者可以只是确实去做某事，结果仍可能失败。i1 在首道意义题前就给出了这个错误的定义。",
+     "fix": "规则统一写成“iba a + 不定式交代过去的打算，后来做没做要看上下文”。答后对比用 «Iba a salir, pero al final me quedé en casa.»、«Iba a salir a las ocho y eso hice.» 和 «Fui a comprar entradas, pero se habían agotado.»。将 i1–i3 的规则和对比移至 n3、n4。p6 改为按题意改写 «Pensábamos salir a las ocho, pero al final nos quedamos en casa por el temporal.»，指定 iba a，答案 «Íbamos a salir a las ocho, pero al final nos quedamos en casa por el temporal.»。",
+     "done": true
+    },
+    {
+     "step": "i1, i4, m6",
+     "severity": "must",
+     "problem": "i1 只说有预报，问当日究竟出没出发时仍缺后续证据。i4 的 «la próxima cancelación la decidirá» 暗示下次一定取消，和 m6 的“要不要取消”不符。",
+     "fix": "i1 对话补 «Así que el sábado nos quedamos en casa.»。i4 用 «El parte decía que el temporal duraría dos días, pero remitió el sábado por la noche.» 和 «Elena dice que la próxima vez decidirá ese mismo día si cancela la excursión.»。m6 保留“下次要不要取消何时决定？”。",
+     "done": true
+    },
+    {
+     "step": "n3, m5, o1, o3, review.w1[2]",
+     "severity": "must",
+     "problem": "n3 把表希望的 esperar que 与 pensaba que 一概类推为条件式，也把可表示仍属未来的 «Pensaba que hará sol» 或预期读法的 «Creía que llovía mañana» 当成无语境语法错误。",
+     "fix": "n3 用“从一个已经过去的时点回看当时对后续的预期，常用 pensaba／creía／imaginaba que + 条件式”。删掉 esperaba，或用 «Esperaba que hiciera sol» 单独注明希望读法。把 err 改成明确过去时间轴的改写问答。m5 用 «El lunes pasado pensaba que la película de ese día terminaría a las diez.»；o1 加 «Ayer, antes de ir…»；一周 B 用 «Antes del viaje del año pasado, no sabía que el trayecto ___ tan largo.»。[RAE：condicional simple](https://www.rae.es/gtg/condicional-simple)",
+     "done": true
+    },
+    {
+     "step": "n5, m4, o2, o3, e5",
+     "severity": "must",
+     "problem": "retrasar para 被当成错误；现有 errs 实际会拦截 «Retrasaron todo para el domingo»。n5 还把读懂词 anunciar 换成不在课文的 chubasquero。",
+     "fix": "删除所有 `retras\\w* ... para el ...` 的 errs。n5 和 o3 给出并行示例 «Retrasaron la salida al domingo.»、«Retrasaron la salida para el domingo.»。n5 的读懂词恢复为 guía、excursión、anunciar。",
+     "done": true
+    },
+    {
+     "step": "n4.ask, p2, p4, m2, e2",
+     "severity": "must",
+     "problem": "p2 的 «Fuimos a comprar las entradas, pero ya no quedaban» 完全成立，why 也承认。e2 也容许确实去了某地学习、随后被打断。p4 没限定视角，不能唯一锁定 imperfecto。",
+     "fix": "p2 题干改 «Al final no salimos de casa. ___ a comprar las entradas, pero nos avisaron de que se habían agotado.»，a 保留 Íbamos。e2 改 «Nunca empecé a estudiar. ___ a hacerlo toda la tarde, pero vinieron unos amigos.»。p4 括号写 «(ir, imperfecto)»。n4 和 m2 的 why 解释“fui a 可陈述实际去了某处；本句回顾当时的打算”。",
+     "done": true
+    },
+    {
+     "step": "r1, r3, p1, p3, m1",
+     "severity": "must",
+     "problem": "r1 的“si 后用现在时”范围过宽，r3 的十一点缺参照事件。p1 «hubo cancelación de varios vuelos» 搭配生硬。p3、m1 没规定条件式，llegaba、hacía 在相应语境里可成立。",
+     "fix": "r1 改释“这里是对未来开放的条件，用 si + 现在时配 quedaremos”。r3 改 «Anoche no vino nadie. Cuando me fui, ___ las once.»。p1 改 «Por el temporal se anunció la ___ de varios vuelos.»。p3 加“用条件式表达当时对后来到站的预期”，m1 加 «Antes de aquel viaje, nadie imaginaba que ___ (hacer, condicional) tanto calor en octubre.»。[RAE：si](https://www.rae.es/dpd/si)",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2[2], o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "B need 只找 que 后某个条件式，«Dijo que sería fácil» 也能过。它漏收 «Pensaba que lloveria» 和 «Creía que no cabría»。原 errs 在 «Pensaba que sería mejor decirle que vendré mañana» 中误抓另一层从句里的正常将来时。",
+     "fix": "B need 用 `(?i)\\b(?:pensaba(?:s|n)?|pens[áa]bamos|pensabais|cre[ií]a(?:s|mos|is|n)?)\\b[^.!?]*?\\bque\\b[^.!?]*?\\b[a-záéíóúüñ]*(?:ar|er|ir|cabr|dir|habr|har|podr|pondr|querr|sabr|saldr|tendr|valdr|vendr)[íi]a(?:s|mos|is|n)?\\b`。删除全句的时态回溯 errs。m5 如需专门提示，用全句锚定原误写 `(?i)^\\s*pensaba\\s+que\\s+la\\s+pel[ií]cula\\s+terminar[aá]\\s+a\\s+las\\s+diez\\s*[.!]?\\s*$`。",
+     "done": true
+    },
+    {
+     "step": "p6, m3, o2[1], e4, review.d1[3]",
+     "severity": "must",
+     "problem": "C need 漏收 «Iba a decírselo»、«Iba a avisarles»；任何 iba a 都能过，连 «Iba a llamar y al final llamé» 也通过。fui a…pero 的 errs 则误判 p2 的正确替代句。",
+     "fix": "C 结构用 `(?i)\\b(?:iba|ibas|[ií]bamos|ibais|iban)\\s+a\\s+[a-záéíóúüñ]*(?:[aá]r|[eé]r|[ií]r)(?:me|te|se|nos|os|les?|l[oa]s?){0,2}\\b`，删除 fui a…pero 的 errs。e4 加 «llamar a mi madre／llamarla» 和 «se me olvidó／me olvidé de hacerlo» 两项。m3、o2、次日 C 另核对阻碍或取消结果，示范 «Iba a hacer paella, pero no conseguí gambas y al final hice otra cosa.»。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, p9, m4, m5, o2",
+     "severity": "must",
+     "problem": "若干 a 漏收常用语序或许可的同义表达。o2 第三条 «Pero empezó a llover a las doce» 脱离前句欠独立，且写作没要求在第一条明示计划如何落空。",
+     "fix": "p5 加 «Yo creía que iba a llover.» 若保留原义改写题干；若坚持条件式，则明示要求并只加 «Yo creía que llovería.»。p8 加 «Yo creía que ibas a llegar tarde.» 若允许同义结构，否则题干写明条件式，再加 «Yo pensaba que llegarías tarde.»。p6 按改后的题意加入 «A las ocho íbamos a salir, pero al final nos quedamos en casa por el temporal.»。m4 明示用 aclarar，并加 «El cielo aclaró por la tarde.»。m5 加 «Pensaba que a las diez terminaría la película.»。p9 范文改 «Pensaba que la ciudad de Bilbao sería gris, pero resultó ser muy bonita.»。o2 范文三句用 «Íbamos a hacer una barbacoa, pero al final la cancelamos.»、«Creía que haría sol todo el día.»、«El temporal empezó a mediodía.»。",
+     "done": true
+    },
+    {
+     "step": "review.w1[3]",
+     "severity": "must",
+     "problem": "解释题只搜“打算／去了”等单词，没有新语境，还把 Iba a ir 本身解释成必然没去成。",
+     "fix": "改成新情境选择 «La impresora se estropeó y no saqué ninguna copia. ___ a imprimir el contrato cuando apareció el error.»，选项 «Iba / Iré / Estaba»，a=0。why 写明是印刷计划，机器故障和未出纸明确说明了结果。",
+     "done": true
+    },
+    {
+     "step": "r2, i1–i4, n1, n2, n3.ask, n5.ask, p1, p2, m2, m6, o1, e1, e2, review.d1[1], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "这些选择的 why 存在“对／不对”占位，无法知道另一项因何不成立。",
+     "fix": "用原文或选项本身的差异解释。i3 可写“«Salimos a la una» 明示实际出发时间”“八点是原计划”“十一点是雨停的时间”。e2 的各项用“还没开始时的打算”“已去某处做某事”“从现在看将来”解释。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.1.6",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 7,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 48,
+   "issues": [
+    {
+     "step": "ev, e1–e5",
+     "severity": "must",
+     "problem": "A 只问父母，漏了十年后的生活、读研计划变化和读信请求，也没检查三个核心词。B 只判将来进行，没判条件式和推测。e3、e4 并未写给未来的自己，与 C 不符。",
+     "fix": "e1 用成组选择核对 A 的四项，正确组合写“海边居家工作、奖学金迟到而推迟、母亲希望她住近一点、十年后生日读信”。e2 的正确组选 «Mañana estaré trabajando a las nueve / Ahora estarán en el jardín / Serían las dos cuando llegó»，另两组分别让人物位置误用 ser 和过去钟点误用简单将来。e3、e4 都改为给未来自己的信句，分别回顾一个落空计划和想象未来场景。e5 明示用 visión、intención、organizado 概括作者，范文 «Lucía tiene una visión clara de su futuro y lo tiene todo organizado, aunque tuvo que aplazar su intención de empezar el máster en septiembre.»。",
+     "done": true
+    },
+    {
+     "step": "read, i1, i2, i3, n1, n2, n3.ex, n5.ex, points",
+     "severity": "must",
+     "problem": "奖学金晚到本身未保证没有开学。父母都在花园与父亲在沙发上同时出现，位置含混。points 把“关灯”改成“才睡”，i1 的 why 也把“在巴塞罗那住过”当成“现在不在那里住”的充分依据。",
+     "fix": "read 写 «Iba a empezar el máster en septiembre, pero la beca llegó tarde y tuve que aplazarlo.»，以及 «Mamá estará ahora mismo en el jardín. Papá se habrá dormido en el sofá del salón.»，同步更新引用片段。points 写“昨晚关灯时大概两点”。i1 把 Barcelona 选项的 why 改为“信中设想那时住在海边小城，在巴塞罗那住过是更早的一段经历”。«Tengo una visión…» 译为“我对你以后的生活有相当清楚的设想”。",
+     "done": true
+    },
+    {
+     "step": "r2, n3.ask, n4.err, p2, p4, p6, m1",
+     "severity": "must",
+     "problem": "r2 的 «era»、m1 的 «eran» 都是正确填法。p4 未指定时态，«estarás viviendo» 可成立。n3.ask 的 «Estará dormida» 可以猜现在。n4.err、p2、p6 把未锚定时间的「pensaba que + 简单将来」当成绝对语法错误。",
+     "fix": "r2 加“用条件式”；m1 加“用条件式估计关灯时的时间”；p4 加“用将来完成时”。n3 改 «Anoche no contestó. En ese momento ___ dormida.»。p2 首项改 «Pensaba que el viaje habría ser corto.»，why 写“haber 后若构成复合时态应接 sido；本题表达过去的预期，最自然是 sería”。p6 和 n4.err 改成明确过去视角的改写，从 «Aquel lunes pensé: “El examen del martes será fácil”.» 改为 «Aquel lunes pensaba que el examen del martes sería fácil.»。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, m4, m5",
+     "severity": "must",
+     "problem": "受控题 a 漏收正常语序和近义写法。p8、m4 用中文要求翻译，却没有写明必须使用本课目标词。",
+     "fix": "p5 加 «Se habrá dormido mi padre.»。p6 加 «Yo pensaba que todo sería más fácil.»，若换成带时间的题干则加 «Pensaba aquel lunes que el examen del martes sería fácil.»。p8 指定 intención，加 «El año que viene tengo la intención de aprender a conducir.»。m4 指定 organizado，加 «Está todo organizado.» 和 «Ya lo tenemos todo organizado.»。m5 加 «En septiembre iba a empezar, pero la beca llegó tarde.»。",
+     "done": true
+    },
+    {
+     "step": "p5, o2[2], review.w1[3]",
+     "severity": "must",
+     "problem": "完成时 need 漏收 «Habré ido»、«Habré impreso»、«Habré finalmente terminado»，还能把 «Habrá viento» 当作含过去分词的句子。",
+     "fix": "复用 es.3.1.1 修订后的助动词与分词判据。p5 限定 «se habrá dormido» 并允许主语前置或后置。o2[2]、周 C 用 «Para entonces ya habré impreso mi primer libro» 和 «En cinco años habré ido a vivir a otra ciudad» 验证常见变体。",
+     "done": true
+    },
+    {
+     "step": "p9, o2[1], m3, o2[3], review.d1[3]",
+     "severity": "must",
+     "problem": "进行式 need 漏收 yendo、vistiéndome 等。请求式 need 收现在时 importa，却漏收 «¿Te importaría dárselo?» 和 «¿Te importaría, por favor, escribirme?»。o2 明许愿望 «Me encantaría aprender a nadar»，need 却强制 pero。",
+     "fix": "p9 与 o2[1] 用 es.3.1.1 修订后的进行式判据，o2[1] 按题意只认第一或第二人称单数。m3 和 o2[3] 的请求分支用 es.3.1.3 修订后的条件式请求判据，并将与格限定为 te。o2[3] 单列愿望分支 `(?i)\\b(?:me\\s+encantar[ií]a|preferir[ií]a)\\s+[a-záéíóúüñ]*(?:[aá]r|[eé]r|[ií]r)(?:me|te|se|nos|os|les?|l[oa]s?){0,2}\\b`，同步把 o3 写为“愿望可用 Me encantaría + 不定式，无需 pero”。",
+     "done": true
+    },
+    {
+     "step": "p6, o4, m5, e3",
+     "severity": "must",
+     "problem": "过去预期 need 只要有 que 和条件式就通过，漏收去重音及 cabría 等形式。iba a need 漏收 «Iba a decírselo»、«Iba a avisarles»，也无法检查后续有没有做成。",
+     "fix": "复用 es.3.1.5 修订后的 B、C 结构判据。o4 加入一年前与现在的时间要求，范文 «Hace un año creía que ahora viviría en Madrid.»。e3 加可判对照 «Iba a estudiar en Francia, pero al final me quedé en España» 合题，«Iba a estudiar en Francia y finalmente estudié allí» 不合题。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, p9, m3, m4, m5, o2, o4, e3, e4, e5, review.d1[3], review.w1[3]",
+     "severity": "must",
+     "problem": "整套通用 errs 被复制到无关题目，误拦正确的 «Estará las dos horas en línea.»、«Tú importarías mucho en ese equipo.» 和 «Pensaba que sería mejor avisarte de que vendré mañana.»。",
+     "fix": "删除全句搜索的 estar + 钟点、显式主语 + importar、pensaba…que…将来时三条。只在有关题保留对应提示，例如 m5 用 `(?i)^\\s*iba\\s+empezar\\s+en\\s+septiembre\\s*,\\s*pero\\s+la\\s+beca\\s+lleg[oó]\\s+tarde\\s*[.!]?\\s*$` 提示缺 a。p8、m4、e5 只核查各自词汇与题意。",
+     "done": true
+    },
+    {
+     "step": "p8, m4, o2, e4, e5",
+     "severity": "must",
+     "problem": "p8 need 漏收去重音的 intencion，m4 写到 organized 词干即可。e4 的范文只说朋友在哪，题目问在做什么，且任何带将来词尾的句子均可过。e5 只命中单个“近”或电脑就能过，甚至可把父母反应说反。",
+     "fix": "p8 用 `(?i)\\bintenci[oó]n\\b` 并核对 conducir、明年。m4 的词形用 `(?i)\\borganizad[oa]s?\\b`，另核对全部安排完成。e4 若保留猜测任务，model 改 «Ahora mi mejor amiga estará dando clase.»，明确要求现在的动作，接受 «Estará estudiando ahora.»；若按 ev.C 改写，则用 «Dentro de diez años, a estas horas, estarás dando clase.»。e5 按改后的 A 题独立核对三词及原文事实。o2 三句分别检查标号 ①②③ 指定的结构、时间和言语目的。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1], review.d1[3], review.w1[1], review.w1[2], review.w1[3]",
+     "severity": "must",
+     "problem": "两个窗口的 A 都只回看同一封信，次日题问动作、答案给地点。一周 B 的第三项不是与 habrán 可比较的推测形式。次日 C 的 need 甚至肯定 «¿Te importaría cambiar la fecha?»，虽未婉拒邀请。",
+     "fix": "两个 A 都给新短信片段。次日用 «Aplazamos la mudanza un mes porque la obra no ha terminado.» 问哪一项是推迟的原因；一周用 «Antes de irte, ¿te importaría regar las plantas?» 问请求内容。次日 C 明示用 «Me encantaría, pero…» 并采用 es.3.1.3 的婉拒式判据，答后核对理由。周 B 用 «No contestan al timbre. Supongo que ya ___ acostado.»，设 «se habrán / se acostarán / se habrán acostar» 时去掉题干末尾 acostado，并把正确项写成 «se habrán acostado»。周 C 改成新场景“给客户说明五年后到交接日为止会已完成什么”，model 用 «Para la fecha de entrega ya habremos renovado toda la biblioteca.»。",
+     "done": true
+    },
+    {
+     "step": "r1, r3, i1–i4, n2, n3–n5.ask, p1, p2, m2, m6, o1, e1, e2, review.d1[1], review.d1[2], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "这些选择的 why 含“对／不对／正确”占位。",
+     "fix": "用可定位的课文细节或规则补齐。i3 可写“她说必须写一封很重要的信”“她先说很愿意去，没有嫌弃电影”“没有提到生病”。次日 B 逐项解释 hacer 的分词是 hecho、se habrá olvidado 可以猜已发生的事、serían las diez 猜的是 llegó 那一刻。",
+     "done": true
+    }
+   ]
+  }
+ ],
+ "fixer": "A",
+ "self_revised": true
+}
