@@ -1,0 +1,7057 @@
+{
+ "id": "en.3.6",
+ "title": "Part 7 双篇与三篇",
+ "goal": "在双篇与三篇材料中，用订单号或场次编号跨文配对并排除同名项目，先从招募公告提取资格条件再到申请邮件核对，合读原报价、变更单与发票重建收费，按可报销范围与上限筛选支出，并用审批权限和生效时间确定最终安排。",
+ "lessons": [
+  {
+   "id": "en.3.6.1",
+   "title": "Match by the Booking Number",
+   "goal": "读预约确认邮件与场次表，用编号配对两篇材料、排除同名场次；再合读委托邮件和确认回信，确定谁发出委托、谁接办；用对 regarding・inform・attach・formal・narrow・double。",
+   "pre": [
+    "en.2.7.1：邮件结构决定答案位置，NOT 题逐项回文核对",
+    "en.2.7.3：表格题先看表头与脚注，再按行列定位",
+    "en.2.6.2：代词与指代往前找先行项"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：用订单号或场次编号在两篇材料里定位同一行，排除同名项目；要点 C：合读委托邮件和确认回信，按 From／To／Cc 和第一人称确认语确定谁委托、谁接办。不涉及三篇材料的发票核对（第 3 课）与审批权限（第 5 课）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 regarding・inform・attach・formal・narrow・double 六个核心词"
+    },
+    {
+     "id": "B",
+     "can": "用订单号或场次编号配对两篇材料，排除同名项目"
+    },
+    {
+     "id": "C",
+     "can": "合读委托邮件和确认回信，按发件人、收件人和抄送确定谁发出委托、谁确认接办"
+    }
+   ],
+   "core": [
+    "regarding",
+    "inform",
+    "attach",
+    "formal",
+    "narrow",
+    "double"
+   ],
+   "gloss": [
+    "secretary",
+    "entry",
+    "visible"
+   ],
+   "points": [
+    "词：regarding（regarding your booking，不加 to）・inform（inform sb. of sth.，不加 to）・attach（attach sth. to an email）・formal（a formal confirmation；修饰动词用 formally）・narrow（narrow the list down to two）・double（double-check 复核）。",
+    "要点 B：双篇配对先用编号定位——编号常出现在主题行、表格第一列和正文 quote this reference 一句；同一公司名、同一课程名、同一讲者的项目，必须靠编号区分。",
+    "要点 C：From 是发出委托的人，To 是要接办的人，Cc 只是知情；回信里以第一人称确认的人（I will handle…）通常就是回信的发件人，也就是接办人。",
+    "回信正文点名叫到的人先看她在哪一栏：在 Cc 说明她被要求配合（如转交饮食备注），不等于她接办整个预约。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Part 7 单篇邮件题里，答案通常按什么顺序出现？",
+     "o": [
+      "大致按邮件段落顺序，和题号顺序一致",
+      "完全随机，只 通读全文再找",
+      "只在附件里出现"
+     ],
+     "a": 0,
+     "why": [
+      "对。邮件题基本按段落顺序出题，读到哪段就做哪题。",
+      "不对。多数题组按段落推进。",
+      "不对。附件另设题，正文也有大量题目。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "NOT／true 题应该怎么做？",
+     "o": [
+      "逐个选项回原文核对，把文中出现的排除",
+      "读完一遍凭印象选最像的",
+      "只看第一段就作答"
+     ],
+     "a": 0,
+     "why": [
+      "对。一个选项一次回文核对。",
+      "不对。凭印象最容易掉进同义替换陷阱。",
+      "不对。证据可能在任何一段。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "表格题先看表头和___，再按行列定位。",
+     "a": [
+      "脚注",
+      "footnotes",
+      "footnote",
+      "the footnotes"
+     ],
+     "e": "表头定列，脚注常放例外条件（en.2.7.3）。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "HL-2188 确认的是哪一场？",
+     "o": [
+      "3 月 14 日上午在 Cedar Room 的场次",
+      "3 月 14 日下午在 Birch Room 的场次",
+      "3 月 15 日上午的场次"
+     ],
+     "a": 0,
+     "why": [
+      "对。邮件写明 14 March, 09:00–12:00, Cedar Room。",
+      "那是 HL-2214。",
+      "日期是 14 March，不是 15 日。"
+     ],
+     "lines": [
+      [
+       "From: bookings@harborline-conference.com",
+       "发件人：harborline-conference.com 预订部"
+      ],
+      [
+       "To: r.chen@northwind-logistics.com",
+       "收件人：r.chen@northwind-logistics.com"
+      ],
+      [
+       "Subject: Booking confirmation — HL-2188",
+       "主题：预约确认 — HL-2188"
+      ],
+      [
+       "Dear Ms. Chen, we are pleased to confirm the Cedar Room for your Supplier Workshop on 14 March, 09:00–12:00. Your booking reference is HL-2188; please quote it in all correspondence.",
+       "陈女士您好：我们确认 3 月 14 日 9:00–12:00 在 Cedar Room 举办贵方的供应商研讨会。预约编号为 HL-2188，请在往来信函中引用。"
+      ],
+      [
+       "Please note that a second booking under the same company name, HL-2214, covers the afternoon session of the same workshop in the Birch Room. The two bookings are separate and should not be combined.",
+       "请注意：同一公司名下还有另一个预约 HL-2214，是同一研讨会下午在 Birch Room 的场次。两个预约彼此独立，不应合并。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按场次表，14 日下午在 Cedar Room 的是哪一场？",
+     "o": [
+      "2207",
+      "2214",
+      "2188"
+     ],
+     "a": 0,
+     "why": [
+      "对。2207 是 13:30–16:30，Cedar Room。",
+      "2214 下午在 Birch Room。",
+      "2188 是上午 09:00–12:00。"
+     ],
+     "lines": [
+      [
+       "HARBORLINE CONFERENCE CENTRE — SESSION LIST, 14 MARCH",
+       "港湾会议中心 — 3 月 14 日场次表"
+      ],
+      [
+       "Session 2188 | Cedar Room | 09:00–12:00 | L. Marsh",
+       "场次 2188 | Cedar Room | 9:00–12:00 | L. Marsh"
+      ],
+      [
+       "Session 2214 | Birch Room | 13:30–16:30 | L. Marsh",
+       "场次 2214 | Birch Room | 13:30–16:30 | L. Marsh"
+      ],
+      [
+       "Session 2207 | Cedar Room | 13:30–16:30 | P. Novak",
+       "场次 2207 | Cedar Room | 13:30–16:30 | P. Novak"
+      ],
+      [
+       "Note: presenters may run the same workshop in more than one room. Always check the session number.",
+       "注：同一讲者可能在不同房间开同一场研讨会，务必核对场次编号。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "谁被要求接手 HL-2188？",
+     "o": [
+      "收件人 James Okafor",
+      "发件人 Ana Alvarez",
+      "被抄送的 Rosa Chen"
+     ],
+     "a": 0,
+     "why": [
+      "对。To 栏是 j.okafor，正文直接请他 take over。",
+      "Ana 是发出委托的人，她下周不在。",
+      "Rosa 只在 Cc，是知情并配合的人。"
+     ],
+     "lines": [
+      [
+       "From: a.alvarez@northwind-logistics.com",
+       "发件人：a.alvarez@northwind-logistics.com"
+      ],
+      [
+       "To: j.okafor@northwind-logistics.com",
+       "收件人：j.okafor@northwind-logistics.com"
+      ],
+      [
+       "Cc: finance@northwind-logistics.com; r.chen@northwind-logistics.com",
+       "抄送：finance@northwind-logistics.com；r.chen@northwind-logistics.com"
+      ],
+      [
+       "Subject: Handover — HL-2188",
+       "主题：交接 — HL-2188"
+      ],
+      [
+       "James, I will be at the Bremen site all next week and cannot attend the Supplier Workshop. Could you take over booking HL-2188 and confirm the final headcount with the venue by Friday? I have copied Finance and Rosa so that they can follow the handover.",
+       "James：我下周整周都在 Bremen 现场，无法参加供应商研讨会。你能接手预约 HL-2188，并在周五前向场地确认最终人数吗？我已抄送财务和 Rosa，方便他们跟进这次交接。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "回信里，谁被要求在周三前转交饮食备注？",
+     "o": [
+      "被抄送的 Rosa Chen",
+      "回信的发件人 James",
+      "回信的收件人 Ana"
+     ],
+     "a": 0,
+     "why": [
+      "对。正文点名 Rosa，她在 Cc 栏。",
+      "James 负责接办并发人数，不是转备注。",
+      "Ana 下周在 Bremen，正文没有请她做事。"
+     ],
+     "lines": [
+      [
+       "From: j.okafor@northwind-logistics.com",
+       "发件人：j.okafor@northwind-logistics.com"
+      ],
+      [
+       "To: a.alvarez@northwind-logistics.com",
+       "收件人：a.alvarez@northwind-logistics.com"
+      ],
+      [
+       "Cc: finance@northwind-logistics.com; r.chen@northwind-logistics.com",
+       "抄送：finance@northwind-logistics.com；r.chen@northwind-logistics.com"
+      ],
+      [
+       "Subject: RE: Handover — HL-2188",
+       "主题：回复：交接 — HL-2188"
+      ],
+      [
+       "Ana, confirmed — I will handle HL-2188 and send the headcount to the venue on Thursday. Rosa, please forward any dietary notes you have from the client by Wednesday.",
+       "Ana：确认——我会接办 HL-2188，并在周四把人数发给场地。Rosa，请你在周三前把客户的饮食备注转过来。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "同一家公司名下有 HL-2188 和 HL-2214。哪一条是上午在 Cedar Room 的？",
+     "o": [
+      "HL-2188",
+      "HL-2214",
+      "两个都是"
+     ],
+     "a": 0,
+     "why": [
+      "对。09:00–12:00 在 Cedar。",
+      "2214 是 13:30–16:30 在 Birch。",
+      "只有一条是上午。"
+     ],
+     "lines": [
+      [
+       "Booking HL-2188 — Cedar Room — 09:00–12:00",
+       "预约 HL-2188 — Cedar Room — 9:00–12:00"
+      ],
+      [
+       "Booking HL-2214 — Birch Room — 13:30–16:30",
+       "预约 HL-2214 — Birch Room — 13:30–16:30"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "「Confirmed — I will handle HL-2188」这句话是谁说的？",
+     "o": [
+      "回信的发件人 James",
+      "回信的第一收件人 Ana",
+      "只被抄送的 Finance"
+     ],
+     "a": 0,
+     "why": [
+      "对。回信 From 是 j.okafor，正文用第一人称 I will handle。",
+      "Ana 是回信的收件人，她在委托邮件里发出委托，此刻人在 Bremen。",
+      "Finance 只在 Cc，属于知情。"
+     ],
+     "lines": [
+      [
+       "James: Ana, confirmed — I will handle HL-2188 and send the headcount to the venue on Thursday.",
+       "James：Ana，确认——我会接办 HL-2188，并在周四把人数发给场地。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 B：先找编号，再排同名",
+     "ask": {
+      "t": "c",
+      "q": "两份材料都出现 Supplier Workshop，先确定是哪一场要靠什么？",
+      "o": [
+       "场次编号",
+       "课程名称",
+       "讲者姓名"
+      ],
+      "a": 0,
+      "why": [
+       "对。名称和讲者都可能重复，编号才唯一。",
+       "不对。同一课程名有两场。",
+       "不对。两场都是 L. Marsh。"
+      ]
+     },
+     "body": [
+      "先用<b>编号</b>在两篇里找同一串字符（HL-2188、Session 2214 等），找到同一行再读其余信息。",
+      "同名项目（同一公司、同一课程名、同一讲者）不能凭名称配对；名称只说明「可能是」，编号才说明「就是」。",
+      "编号常出现在主题行、表格第一列、正文 quote this reference 一句；字母和数字要逐位核对，HL-2118 和 HL-2188 是两回事。"
+     ],
+     "ex": [
+      [
+       "Session 2214 is the afternoon workshop, so the Birch Room is the right match.",
+       "2214 是下午那场，所以对应的是 Birch Room。"
+      ],
+      [
+       "Quote booking HL-2188 in all correspondence so that the two records can be matched.",
+       "请在往来信函中引用预约编号 HL-2188，以便两份记录对应。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "句型 C：From、To、Cc 各说明什么",
+     "ask": {
+      "t": "c",
+      "q": "委托邮件里，被要求接办的人通常写在哪一栏？",
+      "o": [
+       "To（收件人）",
+       "Cc（抄送）",
+       "From（发件人）"
+      ],
+      "a": 0,
+      "why": [
+       "对。To 是要动手的人。",
+       "不对。Cc 只是知情。",
+       "不对。From 是发出委托的人。"
+      ]
+     },
+     "body": [
+      "<b>From</b> 是发出委托的人；<b>To</b> 是被委托、要接办的人；<b>Cc</b> 只是知情，被抄送不等于接办。",
+      "回信里以第一人称确认的（I will handle…／Confirmed — I will…），其主语就是接办人，通常等于回信的 From。",
+      "回信正文点名叫到的人（Rosa, please forward…）先看她在哪一栏：她在 Cc，说明她被要求配合，而不是接办整个预约。"
+     ],
+     "ex": [
+      [
+       "Ana asked James to take over HL-2188 and copied Finance for information.",
+       "Ana 请 James 接办 HL-2188，并抄送财务知情。"
+      ],
+      [
+       "James replied that he would handle the booking and send the headcount on Thursday.",
+       "James 回信说他会接办该预约，并在周四发出人数。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "We will reply ___ to the venue.",
+      "o": [
+       "formally",
+       "formal",
+       "form"
+      ],
+      "a": 0,
+      "why": [
+       "对。修饰动词 reply 用副词 formally。",
+       "formal 是形容词，不能修饰动词。",
+       "form 是名词或动词，意思不同。"
+      ]
+     },
+     "body": [
+      "<b>regarding</b>（关于：regarding your booking）・<b>inform</b>（通知：inform sb. of sth.）・<b>attach</b>（附上：attach sth. to an email）。",
+      "<b>formal</b>（正式的：a formal confirmation；修饰动词用 formally：reply formally）・<b>narrow</b>（缩小：narrow the list down to two）・<b>double</b>（双的／两倍：double-check 复核）。",
+      "读懂：secretary（秘书）・entry（条目）・visible（可见的）。"
+     ],
+     "ex": [
+      [
+       "Regarding HL-2214, the room has changed to the Birch Room.",
+       "关于 HL-2214，房间已改为 Birch Room。"
+      ],
+      [
+       "Please attach the signed confirmation to your reply and double-check the session number.",
+       "请把签好的确认函附在回复里，并复核场次编号。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Use the booking number to ___ the list down to one entry.",
+     "o": [
+      "narrow",
+      "narrowly",
+      "narrowing"
+     ],
+     "a": 0,
+     "why": [
+      "对。narrow sth. down 缩小范围。",
+      "narrowly 是副词「勉强地」。",
+      "to 后面要用动词原形。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "___ your booking HL-2188, the room has changed.",
+     "o": [
+      "Regarding",
+      "Regarding to",
+      "Regard"
+     ],
+     "a": 0,
+     "why": [
+      "对。regarding 直接跟名词。",
+      "regarding 后面不加 to。",
+      "regard 是动词，这里需要介词性短语。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Please ___ (inform) the venue of the final headcount.",
+     "a": [
+      "inform"
+     ],
+     "e": "inform sb. of sth.；Please 后面用原形。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A signed confirmation is ___ (attach) to the email.",
+     "a": [
+      "attached"
+     ],
+     "e": "被动语态：is attached to。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "She replied formal to the client.",
+     "ins": "改正这句话",
+     "a": [
+      "She replied formally to the client."
+     ],
+     "need": [
+      {
+       "re": "replied formally",
+       "label": "副词修饰动词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "replied formal\\b",
+       "hint": "修饰动词用副词 formally"
+      },
+      {
+       "re": "\\bformal to\\b",
+       "hint": "这里修饰 replied，要用 formally"
+      }
+     ],
+     "e": "形容词 formal 只能修饰名词；修饰动词用 formally。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Please inform to the client of the change.",
+     "ins": "改正这句话",
+     "a": [
+      "Please inform the client of the change."
+     ],
+     "need": [
+      {
+       "re": "inform the (client|buyer|customer)",
+       "label": "inform 直接跟人"
+      }
+     ],
+     "errs": [
+      {
+       "re": "inform to\\b",
+       "hint": "inform 后面直接跟人，不说 inform to"
+      },
+      {
+       "re": "inform (of|about) the (client|buyer|customer)",
+       "hint": "顺序是 inform sb. of sth."
+      }
+     ],
+     "e": "inform sb. of sth.。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Please double-check the booking number before you match the two documents.",
+     "zh": "配对两份材料前，请复核预约编号。",
+     "e": "照原文写；double-check 带连字符。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这封邮件通知我们，预约 HL-2188 已改到下午。",
+     "a": [
+      "This email informs us that booking HL-2188 has been moved to the afternoon.",
+      "The email informs us that booking HL-2188 has been changed to the afternoon.",
+      "This email informs us that the HL-2188 booking has been moved to the afternoon."
+     ],
+     "need": [
+      {
+       "re": "[Ii]nform\\w* (us|me|the team)",
+       "label": "用 inform"
+      },
+      {
+       "re": "(moved|changed|switched) to the afternoon",
+       "label": "已改到下午"
+      }
+     ],
+     "errs": [
+      {
+       "re": "inform to\\b",
+       "hint": "inform 后面直接跟人"
+      }
+     ],
+     "e": "inform us that + 从句；has been moved to the afternoon。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "邮件",
+     "q": "写一句：请同事在配对两篇材料前复核订单号。用 double-check。",
+     "need": [
+      {
+       "re": "[Dd]ouble-?check",
+       "label": "用 double-check"
+      },
+      {
+       "re": "(order|booking|reference) (number|code|no)",
+       "label": "订单号"
+      }
+     ],
+     "errs": [
+      {
+       "re": "double confirm",
+       "hint": "说 double-check 或 confirm，不说 double confirm"
+      },
+      {
+       "re": "check double",
+       "hint": "词序是 double-check"
+      }
+     ],
+     "model": "Please double-check the order number before you match the two documents.",
+     "e": "double-check + 宾语；order number。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The final headcount ___ (send) to the venue yesterday.",
+     "a": [
+      "was sent"
+     ],
+     "e": "一般过去时被动：was sent。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "同事只问 Supplier Workshop 在哪个房间，只凭课程名能确定吗？",
+     "o": [
+      "不能，要用场次编号区分 2188 和 2214",
+      "能，两场都在 Cedar Room",
+      "能，两场都在 Birch Room"
+     ],
+     "a": 0,
+     "why": [
+      "对。同名两场，必须靠编号区分。",
+      "不对。两场 Supplier Workshop 分别在 Cedar 和 Birch。",
+      "不对。只有 2214 在 Birch。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "交接",
+     "q": "写一句：Ana 出差期间由 James 接办这个预约。用 take over 或 handle。",
+     "need": [
+      {
+       "re": "[Tt]ake over|[Hh]andle|[Cc]over",
+       "label": "接办"
+      },
+      {
+       "re": "booking|reservation",
+       "label": "预约"
+      }
+     ],
+     "errs": [
+      {
+       "re": "handle to the booking",
+       "hint": "handle 直接跟宾语"
+      },
+      {
+       "re": "take over to the booking",
+       "hint": "take over 直接跟宾语"
+      }
+     ],
+     "model": "James will take over the booking while Ana is away.",
+     "e": "take over + 宾语。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "请把确认函附在这封邮件里。",
+     "a": [
+      "Please attach the confirmation letter to this email.",
+      "Please attach the confirmation to this email.",
+      "Attach the confirmation letter to this email."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ttach",
+       "label": "用 attach"
+      },
+      {
+       "re": "(this|the|your) email",
+       "label": "邮件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "attach (it |them )?in\\b",
+       "hint": "attach sth. to sth.，不用 in"
+      },
+      {
+       "re": "attach (it |them )?on\\b",
+       "hint": "用 to，不用 on"
+      }
+     ],
+     "e": "attach sth. to an email。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Regarding to the handover, please inform to the client.",
+     "ins": "改正这句话",
+     "a": [
+      "Regarding the handover, please inform the client."
+     ],
+     "need": [
+      {
+       "re": "[Rr]egarding the handover",
+       "label": "regarding 不加 to"
+      },
+      {
+       "re": "inform the client",
+       "label": "inform 直接跟人"
+      }
+     ],
+     "errs": [
+      {
+       "re": "regarding to",
+       "hint": "regarding 后面不加 to"
+      },
+      {
+       "re": "inform to\\b",
+       "hint": "inform 后面直接跟人"
+      }
+     ],
+     "e": "两处都去掉多余的 to。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "回信里，James 请 Rosa 做什么？",
+     "o": [
+      "转交客户的饮食备注",
+      "向场地确认人数",
+      "预订新的房间"
+     ],
+     "a": 0,
+     "why": [
+      "对。Rosa, please forward any dietary notes…",
+      "确认人数是 James 自己做。",
+      "文中没有订房。"
+     ],
+     "lines": [
+      [
+       "James: Rosa, please forward any dietary notes you have from the client by Wednesday.",
+       "James：Rosa，请你在周三前把客户的饮食备注转过来。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "委托邮件 HL-2188 里，谁发出委托？",
+     "o": [
+      "发件人 Ana Alvarez",
+      "收件人 James Okafor",
+      "被抄送的 Finance"
+     ],
+     "a": 0,
+     "why": [
+      "对。From 是 Ana，正文 Could you take over… 是她发出的委托。",
+      "James 是被委托的人，他在回信里才确认接办。",
+      "Finance 只在 Cc，是知情方。"
+     ],
+     "lines": [
+      [
+       "From: a.alvarez@northwind-logistics.com",
+       "发件人：a.alvarez@northwind-logistics.com"
+      ],
+      [
+       "To: j.okafor@northwind-logistics.com",
+       "收件人：j.okafor@northwind-logistics.com"
+      ],
+      [
+       "Cc: finance@northwind-logistics.com; r.chen@northwind-logistics.com",
+       "抄送：finance@northwind-logistics.com；r.chen@northwind-logistics.com"
+      ],
+      [
+       "Could you take over booking HL-2188 and confirm the final headcount with the venue by Friday?",
+       "你能接手预约 HL-2188，并在周五前向场地确认最终人数吗？"
+      ]
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "邮件往来",
+     "n": 3,
+     "prompt": "写三条：① 给邮件写主题行，用 regarding 和编号 HL-2188；② 一句告知同事 James 下周接办该预约；③ 一句说明已把确认函附在邮件里。",
+     "need": [
+      {
+       "re": "[Rr]egarding",
+       "label": "① 用 regarding"
+      },
+      {
+       "re": "HL-?2188",
+       "label": "① 编号 HL-2188"
+      },
+      {
+       "re": "[Tt]ake over|[Hh]andle|will cover",
+       "label": "② 接办"
+      },
+      {
+       "re": "[Aa]ttach",
+       "label": "③ 附上"
+      }
+     ],
+     "errs": [
+      {
+       "re": "regarding to",
+       "hint": "regarding 后面不加 to"
+      },
+      {
+       "re": "inform to\\b",
+       "hint": "inform 后面直接跟人"
+      },
+      {
+       "re": "attach (it |them )?in\\b",
+       "hint": "attach sth. to sth."
+      },
+      {
+       "re": "double confirm",
+       "hint": "说 double-check 或 confirm"
+      },
+      {
+       "re": "replied formal\\b",
+       "hint": "修饰动词用 formally"
+      }
+     ],
+     "model": "①Subject: Regarding Booking HL-2188. ②James will take over the booking next week. ③I have attached the confirmation letter to this email.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① regarding 直接跟名词，不加 to；编号逐位核对 HL-2188",
+      "② 接办的人是回信的发件人 James，不是只被抄送的 Rosa",
+      "③ attach sth. to an email，介词用 to",
+      "三条是否各自独立、各自说清一件事"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "供应商",
+     "q": "迁移：写一句，请供应商在回复中引用订单号 PO-4471，方便我们配对两份单据。",
+     "need": [
+      {
+       "re": "PO-?4471",
+       "label": "订单号 PO-4471"
+      },
+      {
+       "re": "(quote|mention|include|cite)",
+       "label": "引用"
+      }
+     ],
+     "errs": [
+      {
+       "re": "quote to\\b",
+       "hint": "quote 直接跟宾语"
+      },
+      {
+       "re": "inform to\\b",
+       "hint": "inform 后面直接跟人"
+      }
+     ],
+     "model": "Please quote order number PO-4471 in your reply so that we can match the two documents.",
+     "e": "quote + 宾语。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The venue will ___ us of any change to the room.",
+     "o": [
+      "inform",
+      "inform to",
+      "informing"
+     ],
+     "a": 0,
+     "why": [
+      "对。inform sb. of sth.。",
+      "inform 后面不加 to。",
+      "will 后面用原形。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两份材料都写着 Supplier Workshop。哪个编号对应下午在 Birch Room 的那一场？",
+     "o": [
+      "2214",
+      "2188",
+      "2207"
+     ],
+     "a": 0,
+     "why": [
+      "对。场次表里 2214 是 13:30–16:30，Birch Room。",
+      "2188 是上午在 Cedar Room。",
+      "2207 是下午在 Cedar Room，讲者是 P. Novak。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "交接",
+     "q": "写一句：这封回信确认 James 接办 HL-2188。",
+     "need": [
+      {
+       "re": "[Cc]onfirm",
+       "label": "用 confirm"
+      },
+      {
+       "re": "HL-?2188",
+       "label": "编号 HL-2188"
+      }
+     ],
+     "errs": [
+      {
+       "re": "confirm to\\b",
+       "hint": "confirm 后面直接跟宾语或从句"
+      }
+     ],
+     "model": "This reply confirms that James will take over HL-2188.",
+     "e": "confirms that + 从句。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Please match the two documents by the company name.",
+     "ins": "改成用编号配对",
+     "a": [
+      "Please match the two documents by the booking number.",
+      "Please match the two documents by the session number."
+     ],
+     "need": [
+      {
+       "re": "by the (booking|session|order) (number|reference|code)",
+       "label": "用编号配对"
+      }
+     ],
+     "errs": [
+      {
+       "re": "by the company name",
+       "hint": "同名项目不能凭名称配对，要用编号"
+      }
+     ],
+     "e": "by the booking number。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "合同",
+     "q": "写一句：签字前请复核合同编号。用 double-check。",
+     "need": [
+      {
+       "re": "[Dd]ouble-?check",
+       "label": "用 double-check"
+      },
+      {
+       "re": "(contract|agreement) (number|code|no)",
+       "label": "合同编号"
+      }
+     ],
+     "errs": [
+      {
+       "re": "double confirm",
+       "hint": "说 double-check 或 confirm"
+      },
+      {
+       "re": "check double",
+       "hint": "词序是 double-check"
+      }
+     ],
+     "model": "Please double-check the contract number before you sign.",
+     "e": "double-check + 宾语。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The organizer will ___ all exhibitors of the new time.",
+      "o": [
+       "inform",
+       "inform to",
+       "informing"
+      ],
+      "a": 0,
+      "why": [
+       "对。inform sb. of sth.。",
+       "inform 后面不加 to。",
+       "will 后面用原形。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：展会改期（原文是预约交接）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：两份报名表同名",
+      "q": "The two entries share the same company name; match them by the ___ number.",
+      "a": [
+       "booking",
+       "order",
+       "session",
+       "registration"
+      ],
+      "e": "同名项目要靠编号配对。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：同事交接",
+      "q": "写一句：Lena 将接办订单 PO-4471。",
+      "need": [
+       {
+        "re": "[Tt]ake over|[Hh]andle|[Cc]over",
+        "label": "接办"
+       },
+       {
+        "re": "PO-?4471",
+        "label": "订单号"
+       }
+      ],
+      "errs": [
+       {
+        "re": "handle to\\b",
+        "hint": "handle 直接跟宾语"
+       },
+       {
+        "re": "take over to\\b",
+        "hint": "take over 直接跟宾语"
+       }
+      ],
+      "model": "Lena will take over order PO-4471.",
+      "e": "take over + 宾语。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Please ___ the signed form to your reply.",
+      "o": [
+       "attach",
+       "attach in",
+       "attaching"
+      ],
+      "a": 0,
+      "why": [
+       "对。attach sth. to sth.。",
+       "介词用 to，不用 in。",
+       "Please 后面用原形。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：回信附表格"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "We matched the two sessions by the presenter's name.",
+      "ins": "改成用编号配对",
+      "a": [
+       "We matched the two sessions by the session number.",
+       "We matched the two sessions by the booking number."
+      ],
+      "need": [
+       {
+        "re": "by the (session|booking|order) (number|code|reference)",
+        "label": "用编号配对"
+       }
+      ],
+      "errs": [
+       {
+        "re": "by the presenter",
+        "hint": "两场讲者相同，不能用姓名配对"
+       }
+      ],
+      "e": "by the session number。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：客户确认",
+      "q": "写一句：这封邮件确认 Rosa 接办下午的场次。",
+      "need": [
+       {
+        "re": "[Cc]onfirm",
+        "label": "用 confirm"
+       },
+       {
+        "re": "(Rosa|she)",
+        "label": "接办人"
+       }
+      ],
+      "errs": [
+       {
+        "re": "confirm to\\b",
+        "hint": "confirm 后面直接跟宾语或从句"
+       }
+      ],
+      "model": "This email confirms that Rosa will take over the afternoon session.",
+      "e": "confirms that + 从句。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.6.2",
+   "title": "Check the Criteria, Check the Date",
+   "goal": "读招聘公告提取必备条件与加分项，再对照申请邮件核查申请人是否合格；把单据上的交易日期与政策生效日对齐，判断这笔交易适用旧版还是修订版条款。",
+   "pre": [
+    "en.3.6.1：双篇配对先用编号定位，排除同名项目",
+    "en.2.7：单篇阅读的定位与同义替换",
+    "en.2.4.1：看词尾认词性，位置决定词性"
+   ],
+   "scope": "本课只练 6 个核心词，其余词只要求读懂。要点 B：先划出 must、is required、essential 引出的必备条件，再划出 preferred、an advantage 引出的加分项，逐条到申请邮件找证据；要点 C：政策文本里的 effective／on or after 是生效日，单据里的 booking made／order placed 是交易日，交易日早于生效日就用旧版，当天或之后用修订版。本课只处理两篇材料；三篇合读留给 en.3.6.3。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 qualify・qualification・requirement・coverage・proof・certificate"
+    },
+    {
+     "id": "B",
+     "can": "先从招募公告提取必备条件与加分项，再到申请邮件逐条核对申请人是否合格"
+    },
+    {
+     "id": "C",
+     "can": "把交易日期与政策生效日对齐，判断该笔交易适用哪一版条款"
+    }
+   ],
+   "core": [
+    "qualify",
+    "qualification",
+    "requirement",
+    "coverage",
+    "proof",
+    "certificate"
+   ],
+   "gloss": [
+    "preferred",
+    "qualified",
+    "limited"
+   ],
+   "points": [
+    "词：qualify（qualify for a post）・qualification（学历、资格）・requirement（必备条件：meet the requirements）・coverage（条款覆盖范围：fall within the coverage）・proof（proof of address）・certificate（a forklift certificate）；读懂 preferred・qualified・limited。",
+    "要点 B：先划出 must、is required、essential 引出的必备条件，再划出 preferred、an advantage 引出的加分项；逐条到申请邮件找证据，缺加分项不影响资格。",
+    "要点 C：政策里的 effective 1 April、takes effect on、on or after 是生效日，单据里的 booking made、order placed 是交易日；交易日早于生效日用旧版，当天或之后用修订版。",
+    "易错：取消日、发货日、活动日都不决定版本；on or after 含当天，before 不含当天。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.2.7 的公告题：'Applicants must be at least 18' 里的 at least 表示什么？",
+     "o": [
+      "最低限度，十八岁或以上",
+      "最多十八岁",
+      "大约十八岁"
+     ],
+     "a": 0,
+     "why": [
+      "对，at least 是下限。",
+      "那是 at most。",
+      "那是 about／around。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The post is open to applicants ___ are at least 18.",
+     "a": [
+      "who"
+     ],
+     "e": "先行词是人，用 who。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪个词表示「申请人」？",
+     "o": [
+      "applicant",
+      "employer",
+      "interviewer"
+     ],
+     "a": 0,
+     "why": [
+      "对，applicant 是申请人。",
+      "那是雇主。",
+      "那是面试官。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "公告对全体申请人的硬性要求是什么？",
+     "o": [
+      "年满十八岁、持有高中文凭、周末可上班",
+      "持有叉车证",
+      "两年以上展会经验"
+     ],
+     "a": 0,
+     "why": [
+      "对，must 和 is required 标出的三项都是硬性要求。",
+      "叉车证只对仓库班次算加分项。",
+      "经验是 preferred，不是必需。"
+     ],
+     "lines": [
+      [
+       "Harborview Conference Centre is recruiting six part-time assistants for the spring fair season.",
+       "港湾会议中心现招聘六名春季展会季兼职助理。"
+      ],
+      [
+       "Applicants must be at least 18 years old and must hold a high school diploma. Weekend availability is a requirement.",
+       "申请人必须年满十八岁并持有高中文凭，周末可上班是一项必备条件。"
+      ],
+      [
+       "Previous event experience is preferred but not essential; a forklift certificate is an advantage for the warehouse shift only.",
+       "有展会经验者优先，但非必需；叉车证只在仓库班次中算加分项。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "Dana 缺少哪一项？",
+     "o": [
+      "叉车证",
+      "高中文凭",
+      "周末可上班"
+     ],
+     "a": 0,
+     "why": [
+      "对，她写明自己没有叉车证。",
+      "她 2023 年高中毕业，文凭这一项满足。",
+      "她三月到五月每个周末都有空。"
+     ],
+     "lines": [
+      [
+       "Subject: Application — Part-Time Event Assistant",
+       "主题：兼职展会助理申请"
+      ],
+      [
+       "I am 19 years old and graduated from Northgate High School in 2023. I am available every Saturday and Sunday from March to May.",
+       "我十九岁，2023 年毕业于北门高中。三月到五月我每个周六周日都有空。"
+      ],
+      [
+       "I worked at two campus concerts last year, helping with guest check-in, so my experience is limited. I do not hold a forklift certificate, and I would prefer the front-desk shift.",
+       "去年我在两场校园音乐会上负责访客签到，所以经验有限。我没有叉车证，也更希望做前台班次。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪些预订适用修订条款？",
+     "o": [
+      "4 月 1 日及以后完成的预订",
+      "4 月 1 日以后取消的预订",
+      "所有尚未取消的预订"
+     ],
+     "a": 0,
+     "why": [
+      "对，判断依据是 made on or after 1 April。",
+      "取消时间不决定适用哪一版。",
+      "未取消的预订同样按预订日期分版本。"
+     ],
+     "lines": [
+      [
+       "REVISED CANCELLATION TERMS — effective 1 April 2026",
+       "修订后的取消条款——2026 年 4 月 1 日生效"
+      ],
+      [
+       "The revised terms apply to all bookings made on or after 1 April 2026. Bookings made before that date remain subject to the terms in force at the time of booking.",
+       "修订条款适用于 2026 年 4 月 1 日及以后完成的所有预订。此前完成的预订仍适用预订时有效的条款。"
+      ],
+      [
+       "Under the earlier version, cancellations received more than 14 days before the event are refunded in full. Under the revised version, the full-refund window is 21 days.",
+       "按旧版本，活动前十四天以上收到的取消可全额退款；按修订版，全额退款窗口为二十一天。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "HV-2088 适用哪一版条款？",
+     "o": [
+      "旧版本，因为预订在 4 月 1 日前完成",
+      "修订版，因为取消申请在 4 月 1 日后提出",
+      "无法判断，因为活动在 5 月"
+     ],
+     "a": 0,
+     "why": [
+      "对，3 月 26 日早于 4 月 1 日，用旧版。",
+      "取消日期只用来套用旧版的退款窗口。",
+      "两篇材料已经把两个日期都给出了。"
+     ],
+     "lines": [
+      [
+       "Booking reference: HV-2088",
+       "预订编号：HV-2088"
+      ],
+      [
+       "Booking made: 26 March 2026 / Event date: 18 May 2026",
+       "预订日期：2026 年 3 月 26 日／活动日期：2026 年 5 月 18 日"
+      ],
+      [
+       "Cancellation request received: 2 May 2026",
+       "收到取消申请：2026 年 5 月 2 日"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "HV-2088 用哪一版条款，取决于哪个日期？",
+     "o": [
+      "预订日期 2026-03-26",
+      "取消申请日期 2026-05-02",
+      "活动日期 2026-05-18"
+     ],
+     "a": 0,
+     "why": [
+      "对，条款按完成预订的日期锁定版本。",
+      "取消日期只用来套用选中版本的规则。",
+      "活动日期不决定版本。"
+     ],
+     "lines": [
+      [
+       "Bookings made before that date remain subject to the terms in force at the time of booking.",
+       "此前完成的预订仍适用预订时有效的条款。"
+      ],
+      [
+       "Booking made: 26 March 2026 / Cancellation request received: 2 May 2026",
+       "预订日期：2026 年 3 月 26 日／收到取消申请：2026 年 5 月 2 日"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "公告里哪一项只是加分项，不是必备条件？",
+     "o": [
+      "Previous event experience",
+      "A high school diploma",
+      "Weekend availability"
+     ],
+     "a": 0,
+     "why": [
+      "对，is preferred but not essential。",
+      "must hold，是必备条件。",
+      "is a requirement，是必备条件。"
+     ],
+     "lines": [
+      [
+       "Applicants must be at least 18 years old and must hold a high school diploma. Weekend availability is a requirement.",
+       "申请人必须年满十八岁并持有高中文凭，周末可上班是一项必备条件。"
+      ],
+      [
+       "Previous event experience is preferred but not essential; a forklift certificate is an advantage for the warehouse shift only.",
+       "有展会经验者优先，但非必需；叉车证只在仓库班次中算加分项。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 B：先把必备条件列成清单，再逐条核对申请人",
+     "ask": {
+      "t": "c",
+      "q": "公告写 'Weekend availability is a requirement'，Dana 写 'I am available every Saturday and Sunday.' 这说明什么？",
+      "o": [
+       "她满足这项必备条件",
+       "她不满足这项条件",
+       "公告并不要求周末上班"
+      ],
+      "a": 0,
+      "why": [
+       "对，这是必备条件，她明确说每个周末都有空。",
+       "她明确说周六周日都有空。",
+       "公告写的是 is a requirement，确实要求周末上班。"
+      ]
+     },
+     "body": [
+      "先划出 must、is required、essential 引出的必备条件，再划出 preferred、an advantage 引出的加分项；两类不能混在一起判断。",
+      "把必备条件列成清单（年龄、文凭、可上班时间），再到申请邮件里逐条找证据；找不到证据和找到相反证据要分开处理。",
+      "缺加分项不影响资格；只有两位申请人必备条件都满足时，才用加分项排序。"
+     ],
+     "ex": [
+      [
+       "Applicants must be at least 18 and must hold a high school diploma.",
+       "申请人必须年满十八岁并持有高中文凭。"
+      ],
+      [
+       "Previous event experience is preferred but not essential.",
+       "有展会经验者优先，但非必需。"
+      ]
+     ],
+     "err": [
+      [
+       "must to hold",
+       "must hold",
+       "情态动词后不加 to"
+      ],
+      [
+       "applicants who has a diploma",
+       "applicants who have a diploma",
+       "定语从句主语是复数，用 have"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "句型 C：交易日对生效日，判断适用哪版条款",
+     "ask": {
+      "t": "c",
+      "q": "条款 4 月 1 日生效，预订在 3 月 26 日完成。该预订适用？",
+      "o": [
+       "预订时有效的旧条款",
+       "4 月 1 日起生效的修订条款",
+       "两版都适用"
+      ],
+      "a": 0,
+      "why": [
+       "对，交易日早于生效日。",
+       "生效日在预订之后，不适用。",
+       "条款按交易日只锁定一版。"
+      ]
+     },
+     "body": [
+      "政策文本里找生效日：effective 1 April、takes effect on、applies to … on or after；单据里找交易日：booking made、order placed、purchase date。",
+      "交易日早于生效日，用旧版；在生效日当天或之后，用修订版。on or after 含当天，before 不含当天。",
+      "取消日、发货日、活动日都不决定版本；选定版本之后，才用这些日期去套该版本的期限。"
+     ],
+     "ex": [
+      [
+       "Bookings made before 1 April remain subject to the earlier version.",
+       "4 月 1 日之前完成的预订仍适用旧版本。"
+      ],
+      [
+       "The revised terms apply to bookings made on or after 1 April.",
+       "修订条款适用于 4 月 1 日及以后完成的预订。"
+      ]
+     ],
+     "err": [
+      [
+       "bookings making before 1 April",
+       "bookings made before 1 April",
+       "预订是被完成的，用过去分词"
+      ],
+      [
+       "in 1 April",
+       "on 1 April",
+       "具体日期用 on"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词：资格、条件与条款范围",
+     "ask": {
+      "t": "c",
+      "q": "Only applicants who meet every ___ will be shortlisted.",
+      "o": [
+       "requirement",
+       "coverage",
+       "certificate"
+      ],
+      "a": 0,
+      "why": [
+       "对，meet a requirement 指满足一项条件。",
+       "coverage 是覆盖范围。",
+       "certificate 是证书。"
+      ]
+     },
+     "body": [
+      "qualify（符合资格：qualify for a post）・qualification（学历、资格）・requirement（必备条件：meet the requirements）。",
+      "coverage（条款覆盖范围：fall within the coverage）・proof（证明：proof of address）・certificate（证书：a forklift certificate）。",
+      "读懂：preferred（优先的）・qualified（合格的）・limited（有限的）。"
+     ],
+     "ex": [
+      [
+       "A teaching qualification is required for this post.",
+       "这个职位要求具备教师资格。"
+      ],
+      [
+       "Please bring proof of address and your forklift certificate.",
+       "请带上住址证明和你的叉车证。"
+      ]
+     ],
+     "err": [
+      [
+       "qualify to a post",
+       "qualify for a post",
+       "用 for"
+      ],
+      [
+       "proofs of address",
+       "proof of address",
+       "表示「证明」时 proof 不可数"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Dana ___ for the front-desk shift because she meets every requirement.",
+     "o": [
+      "qualifies",
+      "qualify",
+      "qualification"
+     ],
+     "a": 0,
+     "why": [
+      "对，主语 Dana 是第三人称单数。",
+      "主语单数，不能用原形。",
+      "这是名词，句子缺谓语。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确？",
+     "o": [
+      "Weekend availability is a requirement for this post.",
+      "Weekend availability is a requirements for this post.",
+      "Weekend availability is requirement for this post."
+     ],
+     "a": 0,
+     "why": [
+      "对，a requirement 单数可数。",
+      "a 后面不能接复数。",
+      "可数名词单数前要加 a。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "Only bookings ___ (make) on or after 1 April fall under the revised terms.",
+     "a": [
+      "made"
+     ],
+     "e": "bookings made…：过去分词短语作后置定语。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The new rules cover bookings from 1 April onward.",
+     "ins": "用 on or after 改写，意思不变",
+     "a": [
+      "The new rules cover bookings made on or after 1 April."
+     ],
+     "need": [
+      {
+       "re": "on or after (1 April|April 1)",
+       "label": "on or after"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bookings? (is )?making",
+       "hint": "bookings 与 make 是被动关系，用 made"
+      }
+     ],
+     "e": "bookings made on or after 1 April：过去分词短语作后置定语。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Bookings making before 1 April remain subject to Version 2.",
+     "ins": "改正这句话",
+     "a": [
+      "Bookings made before 1 April remain subject to Version 2."
+     ],
+     "need": [
+      {
+       "re": "[Bb]ookings made before",
+       "label": "过去分词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Bb]ookings making",
+       "hint": "预订是被完成的，用 made"
+      }
+     ],
+     "e": "bookings made before…：过去分词短语作后置定语。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "HV-2088 is governed by Version 3.",
+     "ins": "根据生效日和预订日期改正版本",
+     "a": [
+      "HV-2088 is governed by Version 2."
+     ],
+     "need": [
+      {
+       "re": "Version 2",
+       "label": "改用 Version 2"
+      }
+     ],
+     "e": "预订在 3 月 26 日完成，早于 4 月 1 日的生效日，所以用旧版。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "所有申请人都必须年满十八岁，并持有高中文凭。",
+     "a": [
+      "All applicants must be at least 18 years old and hold a high school diploma.",
+      "All applicants must be at least 18 and hold a high school diploma."
+     ],
+     "need": [
+      {
+       "re": "at least 18",
+       "label": "年满十八岁"
+      },
+      {
+       "re": "diploma",
+       "label": "高中文凭"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bmust to (be|hold)\\b",
+       "hint": "情态动词后不加 to"
+      },
+      {
+       "re": "\\b18 year old\\b",
+       "hint": "用 18 years old"
+      }
+     ],
+     "e": "at least 18 years old；hold a diploma。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "招聘",
+     "q": "写一句：申请人必须周末有空，才符合这个职位的资格。用 qualify。",
+     "need": [
+      {
+       "re": "[Ww]eekend",
+       "label": "周末可上班"
+      },
+      {
+       "re": "qualif",
+       "label": "用 qualify"
+      }
+     ],
+     "errs": [
+      {
+       "re": "qualif\\w* to",
+       "hint": "说 qualify for a post"
+      },
+      {
+       "re": "\\bmust to\\b",
+       "hint": "情态动词后不加 to"
+      }
+     ],
+     "model": "Applicants must be available on weekends to qualify for the position.",
+     "e": "qualify for + 职位。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "该预订在修订条款生效之前完成，因此适用旧版本。",
+     "a": [
+      "The booking was made before the revised terms took effect, so the earlier version applies.",
+      "The booking was made before the revised terms took effect; therefore, the earlier version applies."
+     ],
+     "need": [
+      {
+       "re": "before the revised terms",
+       "label": "比较日期"
+      },
+      {
+       "re": "version",
+       "label": "说明版本"
+      }
+     ],
+     "errs": [
+      {
+       "re": "before the revised terms takes effect",
+       "hint": "生效是已发生的动作，用 took effect"
+      }
+     ],
+     "e": "before the revised terms took effect。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Please check whether your booking falls within the ___ of the revised policy.",
+     "o": [
+      "coverage",
+      "requirement",
+      "proof"
+     ],
+     "a": 0,
+     "why": [
+      "对，fall within the coverage of… 指在条款覆盖范围内。",
+      "requirement 指必备条件。",
+      "proof 指证明。"
+     ]
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Booking HV-2101 was made on 3 April 2026; the event is on 30 May and the cancellation arrived on 15 May. Which terms apply?",
+     "o": [
+      "The revised terms",
+      "The earlier terms",
+      "Neither version"
+     ],
+     "a": 0,
+     "why": [
+      "对，4 月 3 日在 4 月 1 日之后，用修订版。",
+      "旧版只适用于 4 月 1 日之前的预订。",
+      "两版必有一版适用。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Lifting 20 kilograms is a ___ for the warehouse shift.",
+     "a": [
+      "requirement"
+     ],
+     "e": "requirement 指必备条件。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Applicants which hold a high school diploma may apply for the post.",
+     "ins": "改正这句话",
+     "a": [
+      "Applicants who hold a high school diploma may apply for the post."
+     ],
+     "need": [
+      {
+       "re": "[Aa]pplicants who hold",
+       "label": "用 who"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]pplicants which",
+       "hint": "先行词是人，用 who"
+      }
+     ],
+     "e": "先行词是人，定语从句用 who。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "招聘评估",
+     "q": "写一句：这位申请人满足所有必备条件，因此符合资格。",
+     "need": [
+      {
+       "re": "[Rr]equirement",
+       "label": "用 requirement"
+      },
+      {
+       "re": "qualif",
+       "label": "用 qualify 或 qualified"
+      }
+     ],
+     "errs": [
+      {
+       "re": "qualif\\w* to",
+       "hint": "说 qualify for a post"
+      },
+      {
+       "re": "\\brequirements? (is|was)\\b",
+       "hint": "主语与谓语的单复数要一致"
+      }
+     ],
+     "model": "The applicant meets all the requirements, so she qualifies for the post.",
+     "e": "meet the requirements；qualify for the post。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "修订条款只适用于四月一日及以后完成的预订。",
+     "a": [
+      "The revised terms apply only to bookings made on or after 1 April.",
+      "Only bookings made on or after 1 April are subject to the revised terms."
+     ],
+     "need": [
+      {
+       "re": "on or after (1 April|April 1)",
+       "label": "on or after"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bookings making",
+       "hint": "用 made"
+      }
+     ],
+     "e": "bookings made on or after 1 April。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "Dana 没有叉车证，但她申请的是前台班次。她符合资格吗？",
+     "o": [
+      "符合：叉车证只是仓库班次的加分项",
+      "不符合：所有申请人都必须有叉车证",
+      "无法判断：公告没有说明"
+     ],
+     "a": 0,
+     "why": [
+      "对，必备条件她都满足，缺的只是仓库班次的加分项。",
+      "公告没有把叉车证列为全体申请人的必备条件。",
+      "公告和邮件的信息足够判断。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "申请核对",
+     "n": 3,
+     "prompt": "根据公告和 Dana 的申请邮件写三句：① 写出公告中一项必备条件；② 说明 Dana 是否满足这项条件；③ 说明 HV-2088 适用哪一版条款及理由。",
+     "need": [
+      {
+       "re": "(at least 18|18 years old|high school diploma|[Dd]iploma|[Ww]eekend)",
+       "label": "① 必备条件"
+      },
+      {
+       "re": "(Dana|[Ss]he)\\b[^.]{0,80}\\b(meets|has|holds|is|graduated|satisfies|does)",
+       "label": "② 核对 Dana"
+      },
+      {
+       "re": "[Vv]ersion 2",
+       "label": "③ 适用 Version 2"
+      },
+      {
+       "re": "\\b(because|since|as|made before|booked before)\\b",
+       "label": "③ 给出理由"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bookings? making",
+       "hint": "用 made"
+      },
+      {
+       "re": "\\bmust to\\b",
+       "hint": "情态动词后不加 to"
+      },
+      {
+       "re": "qualif\\w* to",
+       "hint": "用 qualify for"
+      }
+     ],
+     "model": "① Applicants must hold a high school diploma. ② Dana graduated from high school in 2023, so she meets this requirement. ③ HV-2088 is governed by Version 2 because it was booked on 26 March, before the revised terms took effect.",
+     "e": "三处分别判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 写的是 must／required 引出的必备条件，不是 preferred",
+      "② 核对句有明确依据（年龄、文凭或周末时间）",
+      "③ 版本判断同时点出预订日期 3 月 26 日和生效日 4 月 1 日",
+      "三句各自完整，句子之间有连接词"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "退货政策",
+     "q": "订单在 4 月 28 日下单，5 月 20 日申请退货。写一句：该订单在 5 月 1 日前下单，因此适用三十天退货期。",
+     "need": [
+      {
+       "re": "[Bb]efore (1 May|May 1|[Mm]ay 1st)|[Pp]rior to (1 May|May 1)",
+       "label": "比较日期"
+      },
+      {
+       "re": "30-day|thirty-day",
+       "label": "三十天"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b30 days (return|refund)",
+       "hint": "作定语用 30-day：the 30-day return window"
+      }
+     ],
+     "model": "The order was placed on 28 April, before 1 May, so the 30-day return window applies.",
+     "e": "the 30-day return window 作主语。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Please bring ___ of address when you come to the interview.",
+     "o": [
+      "proof",
+      "coverage",
+      "requirement"
+     ],
+     "a": 0,
+     "why": [
+      "对，proof of address 是住址证明。",
+      "coverage 指条款覆盖范围。",
+      "requirement 指必备条件。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "公告写 'Applicants must hold a high school diploma'；Dana 写 'I graduated from Northgate High School in 2023.' 结论是？",
+     "o": [
+      "她满足这项必备条件",
+      "她不满足这项条件",
+      "公告没有这项要求"
+     ],
+     "a": 0,
+     "why": [
+      "对，高中毕业即满足文凭要求。",
+      "她 2023 年已高中毕业。",
+      "公告明确要求高中文凭。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "改",
+     "t": "rw",
+     "q": "HV-2088 is governed by Version 3 because it was booked on 26 March.",
+     "ins": "改正版本判断",
+     "a": [
+      "HV-2088 is governed by Version 2 because it was booked on 26 March."
+     ],
+     "need": [
+      {
+       "re": "Version 2",
+       "label": "Version 2"
+      }
+     ],
+     "e": "预订早于生效日，用旧版。",
+     "ev": "C"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "申请人满足所有必备条件，因此符合这个职位的资格。",
+     "a": [
+      "The applicant meets all the requirements, so she qualifies for the position.",
+      "The applicant meets all the requirements and therefore qualifies for the position."
+     ],
+     "need": [
+      {
+       "re": "[Rr]equirement",
+       "label": "条件"
+      },
+      {
+       "re": "qualif",
+       "label": "用 qualify"
+      }
+     ],
+     "errs": [
+      {
+       "re": "qualif\\w* to (the )?(position|post)",
+       "hint": "说 qualify for"
+      }
+     ],
+     "e": "meet the requirements；qualify for the position。",
+     "ev": "B"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "条款适用",
+     "q": "写一句：这项取消在修订条款的覆盖范围内。",
+     "need": [
+      {
+       "re": "[Cc]overage|[Cc]overed by",
+       "label": "用 coverage 或 covered by"
+      }
+     ],
+     "errs": [
+      {
+       "re": "coverages",
+       "hint": "coverage 不可数"
+      }
+     ],
+     "model": "This cancellation falls within the coverage of the revised terms.",
+     "e": "fall within the coverage of…",
+     "ev": "A"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The main ___ for the housing subsidy is a monthly income below 2,000 dollars.",
+      "o": [
+       "requirement",
+       "coverage",
+       "proof"
+      ],
+      "a": 0,
+      "why": [
+       "对，requirement 指必备条件。",
+       "coverage 是覆盖范围。",
+       "proof 是证明。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：补贴申请（原文是招聘）"
+     },
+     {
+      "t": "c",
+      "q": "这位申请人符合条件吗？",
+      "o": [
+       "不符合：负重条件不满足",
+       "符合：周末时间满足",
+       "无法判断：公告没写负重要求"
+      ],
+      "a": 0,
+      "why": [
+       "对，must be able to lift 20 kilograms 是必备条件，她只能负重十公斤。",
+       "周末时间只是其中一项，负重不满足就不合格。",
+       "公告写明了负重要求。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：志愿者招募",
+      "lines": [
+       [
+        "Volunteers must be able to lift 20 kilograms and must work at least two weekend shifts a month.",
+        "志愿者必须能搬动二十公斤，并且每月至少值两个周末班。"
+       ],
+       [
+        "I can work any weekend, but my doctor has advised me not to lift more than 10 kilograms.",
+        "我任何周末都能上班，但医生建议我负重不要超过十公斤。"
+       ]
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：保修条款（原文是取消条款）",
+      "q": "产品在 3 月 20 日购买，新的保修条款 4 月 1 日生效。写一句说明适用哪一版。",
+      "need": [
+       {
+        "re": "[Bb]efore (1 April|April 1)|[Pp]rior to (1 April|April 1)",
+        "label": "比较日期"
+       },
+       {
+        "re": "(earlier|previous|original)",
+        "label": "旧版"
+       }
+      ],
+      "model": "The product was bought on 20 March, before 1 April, so the earlier warranty terms apply.",
+      "e": "bought before 1 April → earlier terms。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The policy provides ___ for cancellations made at least 48 hours in advance.",
+      "o": [
+       "coverage",
+       "requirement",
+       "proof"
+      ],
+      "a": 0,
+      "why": [
+       "对，provides coverage for…。",
+       "requirement 指必备条件。",
+       "proof 指证明。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：保险条款"
+     },
+     {
+      "t": "c",
+      "q": "这位申请人符合条件吗？",
+      "o": [
+       "符合：驾照是必备条件，大车经验只是加分项",
+       "不符合：没有大车经验",
+       "无法判断：公告没说驾照要求"
+      ],
+      "a": 0,
+      "why": [
+       "对，A full driving licence is required，大车经验是 preferred。",
+       "加分项缺失不影响资格。",
+       "公告第一句就写了驾照要求。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：司机招聘",
+      "lines": [
+       [
+        "A full driving licence is required for this post. Experience with large vehicles is preferred.",
+        "这个职位要求持有正式驾照；有大车经验者优先。"
+       ],
+       [
+        "I have held a full licence since 2019, though I have never driven anything larger than a van.",
+        "我 2019 年就拿到了正式驾照，不过我只开过厢式货车。"
+       ]
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：租金调整",
+      "q": "租约在 5 月 1 日续签，新的租金标准 6 月 1 日生效。写一句说明适用哪个标准。",
+      "need": [
+       {
+        "re": "[Bb]efore (1 June|June 1)|[Pp]rior to (1 June|June 1)",
+        "label": "比较日期"
+       },
+       {
+        "re": "(earlier|previous|old|original)",
+        "label": "旧标准"
+       }
+      ],
+      "model": "The lease was renewed on 1 May, before 1 June, so the earlier rent applies.",
+      "e": "renewed before 1 June → earlier rent。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.6.3",
+   "title": "Rebuild the Order, Then Check the Invoice",
+   "goal": "读原报价、变更单和发票三份材料，重建变更后仍然有效的项目和价格，再逐行核对发票，找出漏列与多列的收费项目；用对 description・alter・reply・bill・entry・total。",
+   "pre": [
+    "en.2.7.3：表格题先看表头和脚注，再按行列定位",
+    "en.3.6.1：双篇材料先靠编号配对",
+    "en.3.6.2：先从条款取条件，再拿单据逐项对照"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：以原报价为底稿，按变更单的取消、替换、新增和新数量重建订单，变更单未提及的项目沿用原报价；要点 C：把发票逐行对照重建后的订单，发票有、订单没有为多列，订单有、发票没有为漏列，最后才比总额。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 description・alter・reply・bill・entry・total"
+    },
+    {
+     "id": "B",
+     "can": "合读原报价与变更单，重建变更后仍有效的项目和价格"
+    },
+    {
+     "id": "C",
+     "can": "把发票逐行与变更后的订单核对，找出漏列和多列的收费项目"
+    }
+   ],
+   "core": [
+    "description",
+    "alter",
+    "reply",
+    "bill",
+    "entry",
+    "total"
+   ],
+   "gloss": [
+    "symbol",
+    "sum",
+    "limited"
+   ],
+   "points": [
+    "词：description（the description of each item）・alter（alter the order，直接接宾语，不加 to）・reply（reply to an email；a reply to our question）・bill（bill sb for sth，不加 to）・entry（an entry on the invoice，复数 entries）・total（the invoice total）。",
+    "重建：以原报价为底稿，只改变更单点名的项目；写 cancelled 的不再收费，写 replaced 的换成新项目，写 added 的加上；没提到的继续按报价生效，提到新价格的用新价格覆盖旧价格。",
+    "核对：发票有、订单没有 → 多列；订单有、发票没有 → 漏列；数量或单价不同 → 计价错误。",
+    "净差会骗人：两处多列共 126 美元与一处漏列 90 美元相抵，净差只有 36 美元，所以必须先逐行核对，再看总额。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Part 7 表格题：打开表格先看哪里？",
+     "o": [
+      "表头和脚注，再按行列定位",
+      "正文第一句",
+      "选项的长短"
+     ],
+     "a": 0,
+     "why": [
+      "对，表头定栏目，脚注定例外。",
+      "表格题的信息在表里，不在正文首句。",
+      "选项长短与定位无关。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Keep the ___ in case you need to return the item.（收据）",
+     "a": [
+      "receipt"
+     ],
+     "e": "receipt 是收据；invoice 是供应商寄来要你付款的发票。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "“at no extra charge” 最接近的意思是？",
+     "o": [
+      "free of charge",
+      "at a higher price",
+      "only on request"
+     ],
+     "a": 0,
+     "why": [
+      "对，不另收费。",
+      "意思相反。",
+      "与是否收费无关。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "原报价里四项设备的小计合计多少？",
+     "o": [
+      "813 美元",
+      "933 美元",
+      "120 美元"
+     ],
+     "a": 0,
+     "why": [
+      "对，480＋168＋70＋95＝813。",
+      "933 是把 120 美元送货费也算进去了。",
+      "120 只是送货与安装费。"
+     ],
+     "lines": [
+      [
+       "QUOTE Q-4471 — Westfield Event Rentals, prepared for Larkin Design Studio. Stacking chair 40 × $12.00 = $480.00; folding table 6 × $28.00 = $168.00; flip chart 2 × $35.00 = $70.00; wireless microphone set 1 × $95.00 = $95.00.",
+       "报价 Q-4471——Westfield 活动设备公司为 Larkin 设计工作室编制。叠放椅 40 把 × 12.00 美元 = 480.00 美元；折叠桌 6 张 × 28.00 美元 = 168.00 美元；翻转图表 2 块 × 35.00 美元 = 70.00 美元；无线麦克风套装 1 套 × 95.00 美元 = 95.00 美元。"
+      ],
+      [
+       "Delivery and setup, one trip: $120.00. Total: $933.00. This quote is valid for 30 days.",
+       "送货与安装（单趟）：120.00 美元。总额：933.00 美元。本报价 30 天内有效。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "变更单把椅子从 40 把加到 55 把，椅子的小计变成多少？",
+     "o": [
+      "660 美元",
+      "480 美元",
+      "55 美元"
+     ],
+     "a": 0,
+     "why": [
+      "对，55 × 12＝660。",
+      "480 是原报价 40 把的小计。",
+      "55 是数量，不是金额。"
+     ],
+     "lines": [
+      [
+       "CHANGE ORDER CO-4471-A (2 May). Chairs: 40 → 55. 55 × $12.00 = $660.00. Tables: 6 → 4. 4 × $28.00 = $112.00.",
+       "变更单 CO-4471-A（5 月 2 日）。椅子：40 把 → 55 把。55 × 12.00 美元 = 660.00 美元。桌子：6 张 → 4 张。4 × 28.00 美元 = 112.00 美元。"
+      ],
+      [
+       "Flip charts: cancelled. Replaced by two whiteboards at $40.00 each. Technician support: add 2 hours at $45.00 per hour.",
+       "翻转图表：取消，改为两块白板，每块 40.00 美元。技术员支持：增加 2 小时，每小时 45.00 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "发票上的哪一项在变更单里已经取消？",
+     "o": [
+      "2 块翻转图表，70 美元",
+      "2 块白板，80 美元",
+      "1 套无线麦克风，95 美元"
+     ],
+     "a": 0,
+     "why": [
+      "对，变更单写的是 cancelled。",
+      "白板是变更单新增的项目。",
+      "麦克风是变更单明确保留的项目。"
+     ],
+     "lines": [
+      [
+       "INVOICE 8820. 55 stacking chairs $660.00; 6 folding tables $168.00; 2 flip charts $70.00; 1 wireless microphone set $95.00; 2 whiteboards $80.00; delivery and setup $150.00.",
+       "发票 8820。55 把叠放椅 660.00 美元；6 张折叠桌 168.00 美元；2 块翻转图表 70.00 美元；1 套无线麦克风 95.00 美元；2 块白板 80.00 美元；送货与安装 150.00 美元。"
+      ],
+      [
+       "CO-4471-A keeps the microphone unchanged and lists no flip charts.",
+       "变更单 CO-4471-A 保留麦克风不变，并且不再列翻转图表。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "发票总额比变更单修订总额高多少？",
+     "o": [
+      "36 美元",
+      "126 美元",
+      "90 美元"
+     ],
+     "a": 0,
+     "why": [
+      "对，1,223－1,187＝36。",
+      "126 是两处多列的合计，不是净差。",
+      "90 是漏列的技术员支持费。"
+     ],
+     "lines": [
+      [
+       "Revised total on CO-4471-A: $1,187.00.",
+       "变更单 CO-4471-A 的修订总额：1,187.00 美元。"
+      ],
+      [
+       "Total due on Invoice 8820: $1,223.00.",
+       "发票 8820 的应付总额：1,223.00 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "发票上的这一行属于哪种错误？",
+     "o": [
+      "多列：项目已取消，发票仍在收费",
+      "漏列：变更单有，发票没有",
+      "计价错误：数量对，单价错"
+     ],
+     "a": 0,
+     "why": [
+      "对，翻转图表已取消，这一行应删除。",
+      "漏列是订单有、发票没有。",
+      "单价 35 美元与原报价一致，问题在项目本身已取消。"
+     ],
+     "lines": [
+      [
+       "Invoice 8820: 2 flip charts ... $70.00.",
+       "发票 8820：2 块翻转图表……70.00 美元。"
+      ],
+      [
+       "CO-4471-A: Flip charts: cancelled.",
+       "变更单 CO-4471-A：翻转图表：取消。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "净差只有 36 美元，这个数字能说明发票基本正确吗？",
+     "o": [
+      "不能：发票多列了 2 张桌子和 2 块翻转图表（＋126 美元），又漏列了 90 美元的技术员支持",
+      "能：36 美元不到总额的 5%，可以忽略",
+      "能：只要总额接近，逐行差异不必追究"
+     ],
+     "a": 0,
+     "why": [
+      "对，多列与漏列相互抵消，净差掩盖了逐行错误。",
+      "比例小不代表项目对，收费项目本身是错的。",
+      "核对的对象是项目和价格，不是总额的接近程度。"
+     ],
+     "lines": [
+      [
+       "Invoice 8820 bills 6 tables and 2 flip charts; CO-4471-A lists 4 tables and no flip charts.",
+       "发票 8820 按 6 张桌子和 2 块翻转图表收费；变更单 CO-4471-A 列的是 4 张桌子、没有翻转图表。"
+      ],
+      [
+       "Revised total: $1,187.00. Invoice total: $1,223.00.",
+       "修订总额：1,187.00 美元。发票总额：1,223.00 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "重建变更后的订单：三步",
+     "ask": {
+      "t": "c",
+      "q": "变更单把送货与安装改成 150 美元，重建订单时这一项取哪个数？",
+      "o": [
+       "150 美元",
+       "120 美元",
+       "270 美元"
+      ],
+      "a": 0,
+      "why": [
+       "对，变更单的新价格覆盖原报价。",
+       "120 美元是被覆盖的旧价格。",
+       "两个价格不能相加。"
+      ]
+     },
+     "body": [
+      "以原报价为底稿：把每一行的项目、数量、单价先抄下来。",
+      "只改变更单点名的项目：椅子 40→55、桌子 6→4、翻转图表取消、新增白板 2 块、新增技术员支持 2 小时、送货费 120→150。",
+      "变更单没提到的项目继续有效（无线麦克风 1 套 95 美元）；写了新价格的用新价格覆盖；写 cancelled 的不再收费。",
+      "逐行算「数量 × 单价」再相加：660＋112＋80＋95＋90＋150＝1,187 美元。"
+     ],
+     "ex": [
+      [
+       "All other terms of Quote Q-4471 remain unchanged.",
+       "报价 Q-4471 的其他条款均保持不变。"
+      ],
+      [
+       "The change order cancels the flip charts and adds two whiteboards.",
+       "变更单取消翻转图表，并新增两块白板。"
+      ]
+     ],
+     "err": [
+      [
+       "takes 120 dollars for delivery, because the quote says so",
+       "takes 150 dollars, because the change order says so",
+       "变更单的新价格覆盖旧价格"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "核对顺序：先改、再留、后核",
+     "ask": {
+      "t": "c",
+      "q": "决定「应收哪些项目、每项收多少」的是哪一份材料？",
+      "o": [
+       "原报价与变更单合并后的订单",
+       "供应商开出的发票",
+       "变更单的最后一行"
+      ],
+      "a": 0,
+      "why": [
+       "对，发票只是被核对的对象。",
+       "发票本身可能有漏列和多列。",
+       "最后一行只是总额，不决定项目。"
+      ]
+     },
+     "body": [
+      "第一步读变更单，圈出 cancelled（取消）、replaced（替换）、added（新增）和新数量、新单价。",
+      "第二步回原报价，把变更单没提的项目原样保留，合成一份当前有效的订单。",
+      "第三步逐行读发票：发票有、订单没有 → 多列；订单有、发票没有 → 漏列；数量或单价不同 → 计价错误。",
+      "最后才比总额：多列和漏列会互相抵消，净差小不等于发票正确。"
+     ],
+     "ex": [
+      [
+       "The invoice bills us for two flip charts that the change order had already cancelled.",
+       "发票把变更单早已取消的两块翻转图表仍然计费。"
+      ],
+      [
+       "The $90.00 technician charge is missing from the invoice.",
+       "发票漏列了 90.00 美元的技术员支持费。"
+      ]
+     ],
+     "err": [
+      [
+       "The invoice is wrong because the total is different.",
+       "The invoice lists two cancelled items and omits one charge.",
+       "先逐行核对，再比总额"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The invoice ___ us for six tables, but we received four.",
+      "o": [
+       "bills",
+       "bills to",
+       "bills with"
+      ],
+      "a": 0,
+      "why": [
+       "对，bill sb for sth。",
+       "bill 后面不加 to。",
+       "不用 with。"
+      ]
+     },
+     "body": [
+      "description（说明、货品描述）：the description of each item；发票每一行的说明要与订单一致。",
+      "alter（更改）：alter the order / alter the quantity，直接接宾语；reply（回复）：reply to an email，名词 a reply to our question。",
+      "bill（向……收费）：bill sb for sth；entry（条目）：an entry on the invoice，复数 entries。",
+      "total（总额）：the invoice total；in total 总共。"
+     ],
+     "ex": [
+      [
+       "A short description of each item appears on every invoice line.",
+       "发票每一行都有各项物品的简短说明。"
+      ],
+      [
+       "The supplier replied to our email the same day.",
+       "供应商当天就回复了我们的邮件。"
+      ]
+     ],
+     "err": [
+      [
+       "reply the email",
+       "reply to the email",
+       "reply 后面要加 to"
+      ],
+      [
+       "bill to us",
+       "bill us",
+       "bill 直接接人"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "发票第 2 行写的是 6 folding tables, $168.00。按变更单，这一行应该是？",
+     "o": [
+      "4 × $28.00 = $112.00",
+      "6 × $28.00 = $168.00",
+      "4 × $40.00 = $160.00"
+     ],
+     "a": 0,
+     "why": [
+      "对，变更单把桌子减到 4 张，单价不变。",
+      "这正是发票上的错误。",
+      "40 美元是白板的单价。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "变更单写着 “All other terms remain unchanged.”。重建订单时这句话的作用是？",
+     "o": [
+      "变更单没提到的项目继续按原报价生效",
+      "原报价整体作废",
+      "只有总额沿用原报价"
+     ],
+     "a": 0,
+     "why": [
+      "对，未提及的项目沿用报价。",
+      "作废的只是被更改的行，不是整份报价。",
+      "沿用的是项目和价格，不只是总额。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The change order ___ the delivery fee from $120 to $150.（更改）",
+     "a": [
+      "alters"
+     ],
+     "e": "alter the delivery fee，直接接宾语。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Each invoice ___ should match a line on the change order.（条目）",
+     "a": [
+      "entry"
+     ],
+     "e": "entry 是条目，复数是 entries。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The invoice bills to us for six tables.",
+     "ins": "改正这句话",
+     "a": [
+      "The invoice bills us for six tables."
+     ],
+     "need": [
+      {
+       "re": "bills us",
+       "label": "bill sb for sth"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bills to (us|me|the client|our company)",
+       "hint": "bill 直接接人：bill sb for sth，不加 to"
+      }
+     ],
+     "e": "去掉 to。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Please reply the supplier's email by Friday.",
+     "ins": "改正这句话",
+     "a": [
+      "Please reply to the supplier's email by Friday."
+     ],
+     "need": [
+      {
+       "re": "repl(y|ies|ied) to",
+       "label": "reply to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "repl(y|ies|ied) (the|our|their|his|her) ",
+       "hint": "reply 后要加 to：reply to an email"
+      }
+     ],
+     "e": "reply to an email。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Each entry on the invoice should match a line on the change order.",
+     "zh": "发票上的每一条目都应与变更单上的一行相符。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "变更单把椅子的数量从四十把提高到五十五把。",
+     "a": [
+      "The change order alters the chair quantity from 40 to 55.",
+      "The change order alters the number of chairs from 40 to 55.",
+      "The change order alters the chair quantity from forty to fifty-five.",
+      "The change order altered the chair quantity from 40 to 55."
+     ],
+     "need": [
+      {
+       "re": "[Aa]lter(s|ed)?",
+       "label": "用 alter"
+      },
+      {
+       "re": "(40|forty)",
+       "label": "原数量 40"
+      },
+      {
+       "re": "(55|fifty-five)",
+       "label": "新数量 55"
+      }
+     ],
+     "errs": [
+      {
+       "re": "alter(s|ed)? to (the|a) ",
+       "hint": "alter 直接接宾语，不加 to"
+      }
+     ],
+     "e": "alter the quantity。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "供应商发票",
+     "q": "写一句：说明发票按六张桌子收费，但变更单上只有四张。用 bill。",
+     "need": [
+      {
+       "re": "[Bb]ill",
+       "label": "用 bill"
+      },
+      {
+       "re": "(six|Six|6)",
+       "label": "发票按六张收费"
+      },
+      {
+       "re": "(four|Four|4)",
+       "label": "订单只有四张"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bill(s|ed)? to (us|me|the client|our company)",
+       "hint": "bill 直接接人，不加 to"
+      }
+     ],
+     "model": "The invoice bills us for six tables, but the change order lists only four.",
+     "e": "bill sb for sth。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The revised quote ___ (send) to the client yesterday.",
+     "a": [
+      "was sent"
+     ],
+     "e": "过去被动：was sent。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "发票总额小于变更单的修订总额，最可能是什么原因？",
+     "o": [
+      "有一项应收费用没有列入发票",
+      "所有项目的单价都算高了",
+      "变更单被作废了"
+     ],
+     "a": 0,
+     "why": [
+      "对，漏列会让总额偏低。",
+      "单价算高会让总额偏高。",
+      "变更单作废就不会有修订总额。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "发票核对",
+     "q": "写一句：指出发票上没有列出两小时的技术员支持。",
+     "need": [
+      {
+       "re": "(technician|technical)",
+       "label": "技术员支持"
+      },
+      {
+       "re": "(missing|not listed|not included|not charged|not shown|does not (list|include|charge|show)|do not (list|include|charge|show)|omits|omitted|no charge for)",
+       "label": "漏列"
+      }
+     ],
+     "errs": [
+      {
+       "re": "include to (the|a) ",
+       "hint": "include 直接接宾语，不加 to"
+      }
+     ],
+     "model": "The invoice does not include the two hours of technician support.",
+     "e": "does not include。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "发票总额只比变更单的金额高三十六美元。",
+     "a": [
+      "The invoice total is only $36 higher than the change order total.",
+      "The total on the invoice is only $36 higher than the total on the change order.",
+      "The invoice total is only thirty-six dollars higher than the change order total."
+     ],
+     "need": [
+      {
+       "re": "[Tt]otal",
+       "label": "用 total"
+      },
+      {
+       "re": "(36|[Tt]hirty-six)",
+       "label": "36"
+      },
+      {
+       "re": "higher|more",
+       "label": "比较"
+      }
+     ],
+     "errs": [
+      {
+       "re": "more higher",
+       "hint": "higher 前不加 more"
+      },
+      {
+       "re": "higher (that|of) the",
+       "hint": "比较用 than"
+      }
+     ],
+     "e": "higher than。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Each entry on the invoice have a matching line on the change order.",
+     "ins": "改正这句话",
+     "a": [
+      "Each entry on the invoice has a matching line on the change order."
+     ],
+     "need": [
+      {
+       "re": "entry on the invoice has",
+       "label": "each + 单数"
+      }
+     ],
+     "errs": [
+      {
+       "re": "entry on the invoice have",
+       "hint": "each entry 是单数，用 has"
+      }
+     ],
+     "e": "have → has。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "核对发票金额时，应以哪一份材料作为应收项目和价格的依据？",
+     "o": [
+      "原报价与变更单合并后的订单",
+      "供应商发来的发票总额",
+      "最初的报价单"
+     ],
+     "a": 0,
+     "why": [
+      "对，合并后的订单才是当前有效的安排。",
+      "发票正是被核对的对象。",
+      "最初的报价已被变更单改动。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "逐行核对后，发票上哪一行应当删除？",
+     "o": [
+      "2 flip charts, $70.00",
+      "2 whiteboards, $80.00",
+      "55 stacking chairs, $660.00"
+     ],
+     "a": 0,
+     "why": [
+      "对，变更单已取消翻转图表。",
+      "白板是变更单新增的项目，应保留。",
+      "椅子数量与变更单一致。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给供应商的邮件",
+     "n": 3,
+     "prompt": "给供应商写三句短讯：① 指出发票多列了两块已取消的翻转图表；② 指出发票漏列了两小时的技术员支持；③ 用 total 说明净差额是三十六美元。三句各自独立判分。",
+     "need": [
+      {
+       "re": "[Ff]lip chart",
+       "label": "① 翻转图表"
+      },
+      {
+       "re": "[Tt]echnician",
+       "label": "② 技术员支持"
+      },
+      {
+       "re": "[Tt]otal",
+       "label": "③ total"
+      },
+      {
+       "re": "(36|[Tt]hirty-six)",
+       "label": "③ 36 美元"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bill(s|ed)? to (us|me)",
+       "hint": "bill 不加 to"
+      },
+      {
+       "re": "repl(y|ies) (the|our) email",
+       "hint": "reply 后面加 to"
+      },
+      {
+       "re": "higher (that|of)",
+       "hint": "比较用 than"
+      },
+      {
+       "re": "includes to (the|a) ",
+       "hint": "include 不加 to"
+      }
+     ],
+     "model": "① The invoice lists two flip charts, but the change order cancelled them. ② It does not include the two hours of technician support. ③ The invoice total is $36 higher than the revised order total.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 多列：项目已取消，说清是哪一项、多少钱",
+      "② 漏列：订单有、发票没有，用 does not include / is missing from",
+      "③ total 后用 higher than，不用 higher that / more higher",
+      "核心词搭配：bill sb for sth、reply to、an entry on"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "餐厅账单",
+     "q": "换一个场景：餐厅账单上多列了一道你没有点的甜点。用 bill 写一句。",
+     "need": [
+      {
+       "re": "[Bb]ill",
+       "label": "用 bill"
+      },
+      {
+       "re": "dessert",
+       "label": "甜点"
+      },
+      {
+       "re": "(did not|didn't|never) (order|ask for)",
+       "label": "没有点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "bill(s)? to (us|me)",
+       "hint": "bill 直接接人"
+      },
+      {
+       "re": "did not ordered",
+       "hint": "did 后面用动词原形"
+      }
+     ],
+     "model": "The bill lists a dessert that we did not order.",
+     "e": "多列：账单有、订单没有。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Please ___ to our email by Thursday.",
+     "o": [
+      "reply",
+      "reply to",
+      "replies"
+     ],
+     "a": 0,
+     "why": [
+      "对，空后已有 to。",
+      "to 重复。",
+      "主语是 you，不用 -s。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "变更单取消翻转图表、把桌子减为四张，但没有提到无线麦克风。重建后的订单里，麦克风应如何处理？",
+     "o": [
+      "沿用原报价：1 套，95 美元",
+      "视为取消，不再收费",
+      "按两块白板的价格收费"
+     ],
+     "a": 0,
+     "why": [
+      "对，变更单没提就沿用报价。",
+      "取消要有 cancelled 一类的明确改动。",
+      "白板是新增项目，与麦克风无关。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "发票核对",
+     "q": "写一句：发票上没有列出两小时的技术员支持。",
+     "need": [
+      {
+       "re": "[Tt]echnician",
+       "label": "技术员支持"
+      },
+      {
+       "re": "(missing|not listed|not included|not charged|does not (list|include|charge|show)|omits|omitted|no charge for)",
+       "label": "漏列"
+      }
+     ],
+     "errs": [
+      {
+       "re": "list(s|ed)? to (the|a) ",
+       "hint": "list 直接接宾语，不加 to"
+      }
+     ],
+     "model": "The invoice does not list the two hours of technician support.",
+     "e": "漏列用 does not list。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The change order alter the number of tables from six to four.",
+     "ins": "改正这句话",
+     "a": [
+      "The change order alters the number of tables from six to four."
+     ],
+     "need": [
+      {
+       "re": "order alters the number",
+       "label": "主谓一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "order alter the",
+       "hint": "the change order 是单数，动词加 -s"
+      }
+     ],
+     "e": "alter → alters。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "核对说明",
+     "q": "写一句：发票每一行的说明都应与变更单一致。用 description。",
+     "need": [
+      {
+       "re": "[Dd]escription",
+       "label": "用 description"
+      },
+      {
+       "re": "(match|agree|correspond|same|consistent)",
+       "label": "一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "description of .* are",
+       "hint": "description 是单数，用 is"
+      },
+      {
+       "re": "match to the",
+       "hint": "match 直接接宾语，不加 to"
+      }
+     ],
+     "model": "The description on each invoice line should match the change order.",
+     "e": "the description of each item。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Each line needs a short ___ of the item before we can compare it with the order.",
+      "o": [
+       "description",
+       "total",
+       "reply"
+      ],
+      "a": 0,
+      "why": [
+       "对，description 指货物说明。",
+       "总额不能说明单项。",
+       "reply 是回复。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：仓库核对办公用品订单"
+     },
+     {
+      "t": "f",
+      "q": "The quote lists 40 chairs. The change order adds 15, so the revised order has ___ chairs.",
+      "a": [
+       "55",
+       "fifty-five"
+      ],
+      "e": "40＋15＝55；变更后的数量以变更单为准。",
+      "ev": "B",
+      "ctx": "新语境：另一份设备报价"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：收据与订单不符",
+      "q": "写一句：收据上的总额和订单不一致。",
+      "need": [
+       {
+        "re": "[Rr]eceipt",
+        "label": "用 receipt"
+       },
+       {
+        "re": "(does not match|doesn't match|differs from|is different from|is wrong|does not agree|doesn't agree)",
+        "label": "不一致"
+       }
+      ],
+      "errs": [
+       {
+        "re": "match to the order",
+        "hint": "match 直接接宾语"
+       },
+       {
+        "re": "different than",
+        "hint": "用 different from"
+       }
+      ],
+      "model": "The total on the receipt does not match the order."
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "We are still waiting for a written ___ to our question about the delivery fee.",
+      "o": [
+       "reply",
+       "entry",
+       "total"
+      ],
+      "a": 0,
+      "why": [
+       "对，a reply to a question。",
+       "entry 是条目。",
+       "total 是总额。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：等供应商答复"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The change order alters to the delivery fee.",
+      "ins": "改正这句话",
+      "a": [
+       "The change order alters the delivery fee."
+      ],
+      "need": [
+       {
+        "re": "alters the delivery fee",
+        "label": "alter 后不加 to"
+       }
+      ],
+      "errs": [
+       {
+        "re": "alters to the",
+        "hint": "alter 直接接宾语"
+       }
+      ],
+      "e": "去掉 to。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：再次核对发票",
+      "q": "写一句：发票把已经取消的翻转图表又列了一次。",
+      "need": [
+       {
+        "re": "[Ff]lip chart",
+        "label": "翻转图表"
+       },
+       {
+        "re": "(still|again|although|even though|but)",
+        "label": "仍然/转折"
+       }
+      ],
+      "errs": [
+       {
+        "re": "cancel to",
+        "hint": "cancel 直接接宾语，不加 to"
+       }
+      ],
+      "model": "The invoice still lists the two flip charts that the change order cancelled."
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.6.4",
+   "title": "Three Documents, One Claim",
+   "goal": "读资助细则、活动确认函和收据三份材料，按可报销项目、日期范围和金额上限判断哪笔支出能够申报；把复合选项拆成两项断言逐条跨文核对；用对 payment、maximum、award、exclude、restrict、deposit。",
+   "pre": [
+    "en.3.6.2：按必备条件和日期核对申请人是否符合资格",
+    "en.3.6.3：以原报价和变更单重建订单，再用发票逐行核对收费",
+    "en.2.7.3：表格题先看表头和脚注，再按行列定位"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：三份材料分工——细则定可报销项目，确认函定资助生效日和活动日期，收据提供每笔的日期与金额，三条都满足才算符合；要点 C：复合选项按 and／but／because 拆成两项断言，分别回文核对，排除只成立一半的选项。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 payment、maximum、award、exclude、restrict、deposit"
+    },
+    {
+     "id": "B",
+     "can": "合读资助细则、确认函和收据，按可报销项目、日期范围和金额上限判断哪笔支出符合条件"
+    },
+    {
+     "id": "C",
+     "can": "把复合选项拆成两项断言，分别跨文核对，排除只成立一半的选项"
+    }
+   ],
+   "core": [
+    "payment",
+    "maximum",
+    "award",
+    "exclude",
+    "restrict",
+    "deposit"
+   ],
+   "gloss": [
+    "sum",
+    "exhibit",
+    "anniversary"
+   ],
+   "points": [
+    "词：payment（a payment of $300；make a payment）・maximum（a maximum of $1,500；the maximum award）・award（an award of $1,500；receive an award）・deposit（pay a deposit；a deposit of $300）・exclude（exclude sth from the list）・restrict（restrict sth to …；be restricted to）。",
+    "三份材料分工：细则给可报销项目，确认函给资助生效日和活动日期，收据给每笔的日期与金额。",
+    "一笔支出要同时满足三条才算符合：项目在可报销清单内、日期在申报期内且不早于生效日、金额不超过上限。",
+    "复合选项先按 and／but／because 拆成两句，分别回文核对；只有一项成立的选项要排除。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.6.3：『发票总额』用哪个词？",
+     "o": [
+      "the invoice total",
+      "the invoice entry",
+      "the invoice bill"
+     ],
+     "a": 0,
+     "why": [
+      "对，total 指总额。",
+      "entry 指发票上的一行。",
+      "bill 是账单或开账单。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "en.3.6.3：『改动订单』说 ___ the order.（alter / reply）",
+     "a": [
+      "alter"
+     ],
+     "e": "alter 直接接宾语：alter the order。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.6.2：政策里的 effective 1 April 是什么意思？",
+     "o": [
+      "4 月 1 日起生效",
+      "4 月 1 日到期",
+      "只在 4 月 1 日当天有效"
+     ],
+     "a": 0,
+     "why": [
+      "对，effective 指生效日。",
+      "到期用 expire。",
+      "effective 指从这天起生效，不是只在当天。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据资助细则，下列哪项属于可报销费用？",
+     "o": [
+      "Venue hire",
+      "Refreshments",
+      "Travel"
+     ],
+     "a": 0,
+     "why": [
+      "对：细则把 venue hire、printing、equipment rental 列入可报销项目。",
+      "不对：细则写明 refreshments 不在报销范围内。",
+      "不对：travel 也被排除。"
+     ],
+     "lines": [
+      [
+       "Riverside Arts Council — Community Exhibition Grant",
+       "河畔艺术委员会——社区展览资助"
+      ],
+      [
+       "Grants of up to $1,500 are available to community arts groups. The award may be used for venue hire, printing of promotional materials, and equipment rental.",
+       "社区艺术团体可申请最高 1,500 美元的资助。资助金可用于场地租金、宣传材料印刷和设备租赁。"
+      ],
+      [
+       "Refreshments, travel, and staff wages are not covered.",
+       "茶点、差旅和员工工资不在报销范围内。"
+      ],
+      [
+       "Only costs incurred between 1 May and 30 June 2026 may be claimed. Claims must be submitted within 30 days of the event, with receipts attached.",
+       "只有 2026 年 5 月 1 日至 6 月 30 日之间发生的费用可以申报。申报须在活动结束后 30 天内提交，并附上收据。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "确认函规定资助金从哪一天起生效？",
+     "o": [
+      "15 May 2026",
+      "1 May 2026",
+      "20 June 2026"
+     ],
+     "a": 0,
+     "why": [
+      "对：takes effect on 15 May 2026。",
+      "1 May 是细则里申报期的开始，不是生效日。",
+      "20 June 是活动开始日。"
+     ],
+     "lines": [
+      [
+       "Dear Ms. Alvarez,",
+       "尊敬的阿尔瓦雷斯女士："
+      ],
+      [
+       "We are pleased to confirm that your application for the Summer Print Exhibition has been approved. The award of $1,500 takes effect on 15 May 2026; costs incurred before that date cannot be claimed.",
+       "我们很高兴确认，您为“夏日版画展”提交的申请已获批准。1,500 美元的资助金自 2026 年 5 月 15 日起生效；此前发生的费用不能申报。"
+      ],
+      [
+       "The gallery will exhibit forty prints during its tenth anniversary weekend, 20–22 June 2026, at Mill Lane Gallery.",
+       "画廊将在其十周年周末（2026 年 6 月 20 日至 22 日）于米尔巷画廊展出四十幅版画。"
+      ],
+      [
+       "Please keep all receipts and enter the total sum claimed on the form provided.",
+       "请保留所有收据，并在提供的表格上填写申报总额。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪一张收据的日期早于资助生效日？",
+     "o": [
+      "The venue deposit",
+      "The printing",
+      "The equipment rental"
+     ],
+     "a": 0,
+     "why": [
+      "对：定金 12 May，早于 15 May。",
+      "不对：印刷是 28 June。",
+      "不对：设备是 15 June，不早于生效日。"
+     ],
+     "lines": [
+      [
+       "Receipts",
+       "收据"
+      ],
+      [
+       "Mill Lane Gallery — venue deposit — $300 — 12 May 2026",
+       "米尔巷画廊——场地定金——300 美元——2026 年 5 月 12 日"
+      ],
+      [
+       "Fast Print Co. — 200 exhibition posters — $180 — 28 June 2026",
+       "快印公司——200 张展览海报——180 美元——2026 年 6 月 28 日"
+      ],
+      [
+       "Green Table Catering — refreshments, opening night — $250 — 21 June 2026",
+       "绿桌餐饮——开幕之夜茶点——250 美元——2026 年 6 月 21 日"
+      ],
+      [
+       "Sound & Light Rentals — audio equipment — $1,600 — 15 June 2026",
+       "声光租赁——音响设备——1,600 美元——2026 年 6 月 15 日"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "设备租赁为什么不能申报？",
+     "o": [
+      "It exceeds the maximum award.",
+      "It was paid before 15 May.",
+      "It is not a covered cost."
+     ],
+     "a": 0,
+     "why": [
+      "对：1,600 美元超过 1,500 美元上限。",
+      "不对：15 June 在生效日之后。",
+      "不对：设备租赁属于可报销项目。"
+     ],
+     "lines": [
+      [
+       "Sound & Light Rentals — audio equipment — $1,600 — 15 June 2026",
+       "声光租赁——音响设备——1,600 美元——2026 年 6 月 15 日"
+      ],
+      [
+       "Grants of up to $1,500 are available to community arts groups.",
+       "社区艺术团体可申请最高 1,500 美元的资助。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "某选项写：『The venue deposit can be claimed because venue hire is a covered cost.』这个选项的问题是什么？",
+     "o": [
+      "项目对，但日期不符合：定金 12 May 支付，早于 15 May 生效日",
+      "项目不对：场地租金不在可报销清单里",
+      "没有问题，三项条件都满足"
+     ],
+     "a": 0,
+     "why": [
+      "对：venue hire 可报，但 12 May 早于 15 May 生效日。",
+      "不对：venue hire 在可报销清单里。",
+      "不对：日期条件不满足。"
+     ],
+     "lines": [
+      [
+       "Mill Lane Gallery — venue deposit — $300 — 12 May 2026",
+       "米尔巷画廊——场地定金——300 美元——2026 年 5 月 12 日"
+      ],
+      [
+       "The award of $1,500 takes effect on 15 May 2026; costs incurred before that date cannot be claimed.",
+       "1,500 美元的资助金自 2026 年 5 月 15 日起生效；此前发生的费用不能申报。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "某选项写：『The catering receipt can be claimed because it was paid in June.』问题在哪里？",
+     "o": [
+      "日期对，但茶点被排除在报销范围之外",
+      "日期不对：6 月不在申报期内",
+      "金额超过上限"
+     ],
+     "a": 0,
+     "why": [
+      "对：refreshments 被排除，日期不是问题。",
+      "不对：21 June 在申报期内。",
+      "不对：250 美元没有超过上限。"
+     ],
+     "lines": [
+      [
+       "Green Table Catering — refreshments, opening night — $250 — 21 June 2026",
+       "绿桌餐饮——开幕之夜茶点——250 美元——2026 年 6 月 21 日"
+      ],
+      [
+       "Refreshments, travel, and staff wages are not covered.",
+       "茶点、差旅和员工工资不在报销范围内。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "三份材料各管一条",
+     "ask": {
+      "t": "c",
+      "q": "哪份材料给出『费用从哪一天起才能申报』？",
+      "o": [
+       "The confirmation letter",
+       "The guidelines",
+       "The receipts"
+      ],
+      "a": 0,
+      "why": [
+       "对：生效日写在确认函里（takes effect on 15 May 2026）。",
+       "细则给的是申报期 1 May–30 June，不是生效日。",
+       "收据只有每笔的日期，不定规则。"
+      ]
+     },
+     "body": [
+      "细则管<b>项目</b>：venue hire、printing、equipment rental 可报，refreshments、travel、wages 不报。",
+      "确认函管<b>生效日和活动信息</b>：award takes effect on 15 May 2026，活动在 20–22 June。",
+      "收据管<b>每笔的日期和金额</b>：日期要落在 1 May–30 June 且不早于 15 May，金额不超过 $1,500。",
+      "三条都满足才符合；缺一条就排除。"
+     ],
+     "ex": [
+      [
+       "The award takes effect on 15 May 2026.",
+       "资助金自 2026 年 5 月 15 日起生效。"
+      ],
+      [
+       "Only costs incurred between 1 May and 30 June 2026 may be claimed.",
+       "只有 2026 年 5 月 1 日至 6 月 30 日之间发生的费用可以申报。"
+      ]
+     ],
+     "err": [
+      [
+       "costs incurred before 15 May can be claimed",
+       "costs incurred before 15 May cannot be claimed",
+       "生效日之前的费用不能申报"
+      ],
+      [
+       "the guidelines take effect on 15 May",
+       "the award takes effect on 15 May",
+       "生效日写在确认函里，主语是 award"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "复合选项拆成两项断言",
+     "ask": {
+      "t": "c",
+      "q": "选项『The equipment rental is a covered cost and falls within the maximum award.』哪一项不成立？",
+      "o": [
+       "falls within the maximum award",
+       "is a covered cost",
+       "两项都成立"
+      ],
+      "a": 0,
+      "why": [
+       "对：1,600 美元超过 1,500 美元上限。",
+       "不对：设备租赁在可报销清单里。",
+       "不对：只有第一项成立。"
+      ]
+     },
+     "body": [
+      "先把 and／but 两边拆成两句：① The equipment rental is a covered cost. ② It falls within the maximum award.",
+      "逐句回文：①在细则里成立；②收据 $1,600 大于 $1,500，不成立。",
+      "只成立一项的选项要排除，两项都成立才选。",
+      "选项常用 and、but、because 连接两个断言，拆开逐条核对最稳。"
+     ],
+     "ex": [
+      [
+       "The printing cost is covered and was incurred within the eligible period.",
+       "印刷费用属于可报销项目，且在申报期内发生。"
+      ],
+      [
+       "The venue deposit is covered, but it was paid before the award took effect.",
+       "场地定金属于可报销项目，但支付时间早于资助生效日。"
+      ]
+     ],
+     "err": [
+      [
+       "The equipment rental is covered and falls within the maximum award.",
+       "The equipment rental is covered, but it exceeds the maximum award.",
+       "拆开后第二项不成立，要用 but 写出相反事实"
+      ],
+      [
+       "Both parts are true.",
+       "Only the first part is true.",
+       "复合选项要逐项核对"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The guidelines ___ refreshments from the list of covered costs.",
+      "o": [
+       "exclude",
+       "restrict",
+       "deposit"
+      ],
+      "a": 0,
+      "why": [
+       "对：exclude sth from sth。",
+       "restrict 是限制，搭配 restrict sth to sth。",
+       "deposit 是存放或定金。"
+      ]
+     },
+     "body": [
+      "payment（款项：a payment of $300；make a payment）・maximum（上限：a maximum of $1,500；the maximum award）。",
+      "award（资助金或奖项：an award of $1,500；receive an award）・deposit（定金：pay a deposit；a deposit of $300）。",
+      "exclude（排除：exclude sth from the list）・restrict（限于：restrict sth to …；be restricted to）。",
+      "读懂：sum（总额）・exhibit（展出）・anniversary（周年）。"
+     ],
+     "ex": [
+      [
+       "The guidelines exclude travel from the covered costs.",
+       "细则把差旅排除在可报销费用之外。"
+      ],
+      [
+       "Funding is restricted to venue hire and printing.",
+       "资助只限于场地租金和印刷。"
+      ]
+     ],
+     "err": [
+      [
+       "exclude refreshments in the list",
+       "exclude refreshments from the list",
+       "用 from"
+      ],
+      [
+       "restrict funding for venue hire",
+       "restrict funding to venue hire",
+       "用 to"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The grant provides a ___ of $1,500 per event.",
+     "o": [
+      "maximum",
+      "deposit",
+      "payment"
+     ],
+     "a": 0,
+     "why": [
+      "对：a maximum of $1,500 表示最高额。",
+      "deposit 是定金。",
+      "payment 是付款，不能表示上限。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Refreshments are ___ from the grant.",
+     "o": [
+      "excluded",
+      "restricted",
+      "deposited"
+     ],
+     "a": 0,
+     "why": [
+      "对：be excluded from。",
+      "restricted 后接 to。",
+      "deposited 是存入。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Funding is ___ (restrict) to venue hire and printing.",
+     "a": [
+      "restricted"
+     ],
+     "e": "be restricted to …。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A ___ (pay) of $300 was made on 12 May.",
+     "a": [
+      "payment"
+     ],
+     "e": "a payment of $300。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The guidelines exclude refreshments in the list of covered costs.",
+     "ins": "改正介词",
+     "a": [
+      "The guidelines exclude refreshments from the list of covered costs."
+     ],
+     "need": [
+      {
+       "re": "exclude refreshments from",
+       "label": "exclude … from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclude refreshments (in|on|of|to) (the )?list",
+       "hint": "说 exclude sth from the list"
+      }
+     ],
+     "e": "exclude sth from sth。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The equipment rental exceed the maximum award.",
+     "ins": "改正主谓一致",
+     "a": [
+      "The equipment rental exceeds the maximum award."
+     ],
+     "need": [
+      {
+       "re": "rental exceeds",
+       "label": "单数主语加 -s"
+      }
+     ],
+     "errs": [
+      {
+       "re": "rental exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "maximum award are\\b",
+       "hint": "单数主语用 is"
+      }
+     ],
+     "e": "the equipment rental 是单数，用 exceeds。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The maximum award is $1,500 per event.",
+     "zh": "每场活动的最高资助额是 1,500 美元。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "资助只限于场地租金和印刷费用。",
+     "a": [
+      "Funding is restricted to venue hire and printing.",
+      "The grant is restricted to venue hire and printing.",
+      "The funding is restricted to venue hire and printing costs."
+     ],
+     "need": [
+      {
+       "re": "restrict",
+       "label": "用 restrict"
+      },
+      {
+       "re": "to venue|to the venue",
+       "label": "restrict … to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "restrict\\w* (for|in|on)\\b",
+       "hint": "说 restrict sth to sth"
+      }
+     ],
+     "e": "restrict sth to sth。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "核对申报",
+     "q": "写一句：这笔印刷费用符合条件，因为收据日期在 6 月。",
+     "need": [
+      {
+       "re": "[Pp]rinting|[Pp]osters",
+       "label": "点出印刷费用"
+      },
+      {
+       "re": "because|since|as",
+       "label": "说明原因"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+       "hint": "说 exclude sth from sth"
+      },
+      {
+       "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "model": "The printing cost qualifies because the receipt is dated in June.",
+     "e": "because 引出理由。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Only after the receipts were collected ___ the group submit the claim.（en.3.3.5 倒装）",
+     "a": [
+      "did"
+     ],
+     "e": "Only after 置句首，主句用「助动词 + 主语 + 动词原形」：did the group submit。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "关于场地定金，哪一句正确？",
+     "o": [
+      "It is a covered cost, but it was paid before the award took effect.",
+      "It is not a covered cost.",
+      "It exceeds the maximum award."
+     ],
+     "a": 0,
+     "why": [
+      "对：项目可报，但日期早于生效日。",
+      "不对：场地租金可报。",
+      "不对：300 美元没有超过上限。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "申报核对",
+     "q": "写一句：音响设备的费用超过了 1,500 美元的上限。",
+     "need": [
+      {
+       "re": "[Ee]quipment|[Rr]ental|[Aa]udio",
+       "label": "点出设备"
+      },
+      {
+       "re": "[Ee]xceed",
+       "label": "用 exceed"
+      },
+      {
+       "re": "maximum",
+       "label": "点出上限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+       "hint": "说 exclude sth from sth"
+      },
+      {
+       "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "model": "The audio equipment cost exceeds the $1,500 maximum.",
+     "e": "exceed 直接接宾语。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "资助金自 5 月 15 日起生效。",
+     "a": [
+      "The award takes effect on 15 May.",
+      "The award takes effect on 15 May 2026.",
+      "The award is effective from 15 May."
+     ],
+     "need": [
+      {
+       "re": "award",
+       "label": "用 award"
+      },
+      {
+       "re": "effect|effective",
+       "label": "表示生效"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\baward take effect\\b",
+       "hint": "单数主语用 takes"
+      },
+      {
+       "re": "\\baward (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "e": "take effect on + 日期。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The confirmation letter confirm that the event will take place in June.",
+     "ins": "改正主谓一致",
+     "a": [
+      "The confirmation letter confirms that the event will take place in June."
+     ],
+     "need": [
+      {
+       "re": "letter confirms",
+       "label": "单数主语加 -s"
+      }
+     ],
+     "errs": [
+      {
+       "re": "letter confirm\\b",
+       "hint": "单数主语用 confirms"
+      }
+     ],
+     "e": "letter 是单数，用 confirms。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "确认函的主要作用是什么？",
+     "o": [
+      "说明资助生效日和活动安排",
+      "列出所有收据",
+      "说明哪些费用被排除"
+     ],
+     "a": 0,
+     "why": [
+      "对：确认函给出 effective date 和活动日期。",
+      "不对：收据在第三份材料里。",
+      "不对：排除项写在细则里。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一笔支出三项条件都满足，可以申报？",
+     "o": [
+      "The printing of the posters",
+      "The venue deposit",
+      "The equipment rental"
+     ],
+     "a": 0,
+     "why": [
+      "对：印刷可报，28 June 在生效日之后、申报期内，180 美元不超上限。",
+      "不对：定金可报，但 12 May 早于 15 May 生效日。",
+      "不对：设备可报、日期也在范围内，但 1,600 美元超过 1,500 美元上限。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "申报核对",
+     "n": 3,
+     "prompt": "你在核对“夏日版画展”的申报。写三句：① 指出哪一张收据可以申报，并用 because 说明理由；② 说明场地定金为什么不能申报；③ 用 exclude 或 restrict 写一句细则的规定。",
+     "need": [
+      {
+       "re": "[Pp]rinting|[Pp]osters",
+       "label": "① 点出可申报的收据"
+      },
+      {
+       "re": "because|since|as",
+       "label": "① 说明理由"
+      },
+      {
+       "re": "deposit",
+       "label": "② 点出场地定金"
+      },
+      {
+       "re": "exclud|restrict",
+       "label": "③ 用 exclude 或 restrict"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+       "hint": "说 exclude sth from sth"
+      },
+      {
+       "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "model": "①The printing receipt can be claimed because it is dated 28 June. ②The venue deposit cannot be claimed because it was paid before 15 May. ③The guidelines exclude refreshments from the covered costs.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 是否点出 printing，并用 because 给出日期理由",
+      "② 场地定金是否说明早于 15 May",
+      "③ exclude 是否接 from，restrict 是否接 to",
+      "三条条件（项目、日期、金额）是否写清"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "迁移",
+     "q": "写一句：设备租赁不符合条件，因为它超过了最高资助额。",
+     "need": [
+      {
+       "re": "[Ee]quipment|[Rr]ental",
+       "label": "点出设备租赁"
+      },
+      {
+       "re": "[Ee]xceed",
+       "label": "用 exceed"
+      },
+      {
+       "re": "maximum",
+       "label": "点出上限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+       "hint": "说 exclude sth from sth"
+      },
+      {
+       "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "model": "The equipment rental does not qualify because it exceeds the maximum award of $1,500.",
+     "e": "exceeds 是第三人称单数形式。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The council will ___ up to $1,500 to each approved group.",
+     "o": [
+      "award",
+      "deposit",
+      "restrict"
+     ],
+     "a": 0,
+     "why": [
+      "对：award 作动词表示授予。",
+      "deposit 是存放或定金。",
+      "restrict 是限制，不能这样用。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "选项『The catering receipt is covered and was paid in June.』哪一项断言不成立？",
+     "o": [
+      "It is covered.",
+      "It was paid in June.",
+      "Both parts are true."
+     ],
+     "a": 0,
+     "why": [
+      "对：refreshments 被排除，项目这一项不成立。",
+      "不对：21 June 确实在申报期内。",
+      "不对：只有一项成立。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "申报核对",
+     "q": "写一句：说明印刷费用符合条件，并给出日期理由。",
+     "need": [
+      {
+       "re": "[Pp]rinting|[Pp]osters",
+       "label": "点出印刷费用"
+      },
+      {
+       "re": "[Jj]une|28",
+       "label": "给出日期"
+      },
+      {
+       "re": "because|since|as|after",
+       "label": "说明理由"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+       "hint": "说 exclude sth from sth"
+      },
+      {
+       "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "model": "The printing cost qualifies because it was paid on 28 June, after the award took effect.",
+     "e": "after 引出时间关系。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The venue deposit can be claimed because it was paid in May.",
+     "ins": "按资助生效日改正",
+     "a": [
+      "The venue deposit cannot be claimed because it was paid before 15 May.",
+      "The venue deposit cannot be claimed because it was paid on 12 May, before the award took effect."
+     ],
+     "need": [
+      {
+       "re": "cannot be claimed|can't be claimed",
+       "label": "改为不能申报"
+      },
+      {
+       "re": "before (15 May|the award)",
+       "label": "日期理由"
+      }
+     ],
+     "errs": [
+      {
+       "re": "can be claimed because it was paid in May",
+       "hint": "定金早于生效日，应改成 cannot be claimed"
+      }
+     ],
+     "e": "12 May 早于 15 May。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "细则",
+     "q": "写一句：细则把茶点排除在报销范围之外。",
+     "need": [
+      {
+       "re": "[Ee]xclud",
+       "label": "用 exclude"
+      },
+      {
+       "re": "refreshment|[Cc]atering",
+       "label": "点出茶点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+       "hint": "说 exclude sth from sth"
+      },
+      {
+       "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+       "hint": "单数主语用 exceeds"
+      },
+      {
+       "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+       "hint": "单数主语用 is 或 was"
+      }
+     ],
+     "model": "The guidelines exclude refreshments from the covered costs.",
+     "e": "exclude sth from sth。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The hotel asked for a ___ of $200 to hold the room.",
+      "o": [
+       "deposit",
+       "maximum",
+       "award"
+      ],
+      "a": 0,
+      "why": [
+       "对：定金。",
+       "maximum 是上限。",
+       "award 是资助金或奖项。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：预订会议室"
+     },
+     {
+      "t": "c",
+      "q": "按同样的规则，一张 10 May 的场地收据可以申报吗？",
+      "o": [
+       "不可以，因为早于 5 月 15 日的生效日",
+       "可以，因为 5 月在申报期内",
+       "不可以，因为场地租金不可报销"
+      ],
+      "a": 0,
+      "why": [
+       "对：10 May 早于 15 May。",
+       "不对：生效日之前仍不能报。",
+       "不对：场地租金可报。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：另一场活动，收据日期不同"
+     },
+     {
+      "t": "rw",
+      "q": "把选项拆成两句，并改正不成立的那一半：『The equipment rental is covered and is within the maximum award.』",
+      "ins": "拆成两句并改正",
+      "a": [
+       "The equipment rental is covered. It is not within the maximum award.",
+       "The equipment rental is a covered cost. It exceeds the maximum award."
+      ],
+      "need": [
+       {
+        "re": "covered",
+        "label": "第一项断言"
+       },
+       {
+        "re": "maximum",
+        "label": "第二项断言"
+       }
+      ],
+      "e": "第一项成立，第二项不成立：$1,600 超过 $1,500。",
+      "ev": "C",
+      "ctx": "新语境：拆开选项"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The insurer will ___ travel costs from the claim.",
+      "o": [
+       "exclude",
+       "deposit",
+       "restrict"
+      ],
+      "a": 0,
+      "why": [
+       "对：exclude sth from sth。",
+       "deposit 是定金。",
+       "restrict 是限制，不表示排除。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：保险理赔"
+     },
+     {
+      "t": "c",
+      "q": "想确认活动在哪几天举行，查哪份材料？",
+      "o": [
+       "The confirmation letter",
+       "The guidelines",
+       "The receipts"
+      ],
+      "a": 0,
+      "why": [
+       "对：活动日期写在确认函里。",
+       "细则只给申报期。",
+       "收据只有单笔日期。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：查活动日期"
+     },
+     {
+      "t": "rw",
+      "q": "The equipment rental can be claimed because it is a covered cost.",
+      "ins": "按金额上限改正",
+      "a": [
+       "The equipment rental cannot be claimed because it exceeds the maximum award.",
+       "The equipment rental cannot be claimed because it is over the maximum award."
+      ],
+      "need": [
+       {
+        "re": "cannot be claimed|can't be claimed|does not qualify",
+        "label": "改为不能申报"
+       },
+       {
+        "re": "maximum|exceed",
+        "label": "说明金额原因"
+       }
+      ],
+      "e": "项目可报，但 1,600 美元超过 1,500 美元上限。",
+      "ev": "B",
+      "ctx": "新语境：改错"
+     },
+     {
+      "t": "free",
+      "q": "用两句说明这个复合选项只成立一半：『The catering receipt is covered and was paid in June.』",
+      "need": [
+       {
+        "re": "[Cc]atering|[Rr]efreshment",
+        "label": "点出茶点"
+       },
+       {
+        "re": "exclud|not covered",
+        "label": "说明不成立的一半"
+       }
+      ],
+      "errs": [
+       {
+        "re": "exclud\\w* (\\w+ )?(in|on|of) (the )?(list|claim)",
+        "hint": "说 exclude sth from sth"
+       },
+       {
+        "re": "\\b(rental|deposit|payment|award|grant|receipt|cost) exceed\\b",
+        "hint": "单数主语用 exceeds"
+       },
+       {
+        "re": "\\b(maximum|award|grant|payment|deposit) (are|were)\\b",
+        "hint": "单数主语用 is 或 was"
+       }
+      ],
+      "model": "The catering receipt was paid in June, but refreshments are excluded from the grant.",
+      "e": "日期成立，项目不成立。",
+      "ev": "C",
+      "ctx": "新语境：向同事解释"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.6.5",
+   "title": "What the Chair Approved",
+   "goal": "读邀请函、往来邮件和会后纪要，写出同时含原定安排、关键变更和会后待办的摘要；在提案、变更请求和批准记录给出不同时间时，按审批权限和生效时间确定最终安排。",
+   "pre": [
+    "en.3.6.1：双篇按编号配对，分清发件人、收件人和抄送",
+    "en.3.6.2：把政策生效日与单据日期对齐",
+    "en.3.6.4：把复合选项拆成两句，分别回原文核对"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：摘要必须同时含原定事项、关键变更、会后待办三块，缺一块就不合格；要点 C：先定审批权限（only … may approve），再定生效时间（takes effect on），未经同一权限的人正式批准的请求不改变已生效的安排。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 invitation・insert・resolve・assure・initiative・outline"
+    },
+    {
+     "id": "B",
+     "can": "从邀请函、往来邮件和会后纪要中提取原定事项、关键变更和会后待办，写出完整摘要"
+    },
+    {
+     "id": "C",
+     "can": "依据审批权限和生效时间，判断几份材料给出不同安排时哪一项最终有效"
+    }
+   ],
+   "core": [
+    "invitation",
+    "insert",
+    "resolve",
+    "assure",
+    "initiative",
+    "outline"
+   ],
+   "gloss": [
+    "jointly",
+    "temporarily",
+    "convention"
+   ],
+   "points": [
+    "词：invitation（an invitation to speak；accept an invitation）・insert（insert a line in the minutes，直接接宾语）・resolve（resolve a question）・assure（assure sb that…，后面必须先接人）・initiative（a proposal/initiative；on one's own initiative）・outline（an outline of the changes；动词 outline the plan）。",
+    "三份材料分工：邀请函给原定安排（日期、时间、地点）；往来邮件给变更提议与新请求（谁提、理由、是否同意）；会后纪要给批准结果和待办（谁做什么、几号前完成）。",
+    "摘要的三块：原定事项、关键变更、会后待办。只写原定、只写变更或缺待办，都不算完整摘要。",
+    "审批权限与生效时间：先找 only … may approve 之类的权限句，再找 takes effect on 的生效句；已生效的批准只有同一权限的人再批准才能改，别人提出的请求本身不是批准。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "变更单把某项写成 replaced，重建合同时应如何处理？",
+     "o": [
+      "换成新项目，并按新项目的价格计",
+      "继续按原报价计",
+      "视为取消，不再收费"
+     ],
+     "a": 0,
+     "why": [
+      "对，replaced 表示被替换。",
+      "继续按原报价的是没被提到的项目。",
+      "不再收费的是写 cancelled 的项目。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "资助确认函写明生效日为 5 月 1 日，活动发生在 4 月 28 日，这笔支出能否报销？",
+     "o": [
+      "不能，因为早于生效日",
+      "能，只要在申报期内",
+      "只能报销一半"
+     ],
+     "a": 0,
+     "why": [
+      "对，生效日之前的支出不适用新条款。",
+      "日期必须同时满足申报期和不早于生效日。",
+      "细则里没有按比例报销的规定。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "An item that the guidelines do not list is ___ from the claim.",
+     "a": [
+      "excluded"
+     ],
+     "e": "exclude A from B 的被动：be excluded from。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "邀请函原定的安排是什么？",
+     "o": [
+      "5月14日星期五上午9:30，B厅",
+      "5月13日星期四上午11:00，B厅",
+      "5月15日星期六下午2:00，主厅"
+     ],
+     "a": 0,
+     "why": [
+      "对，邀请函写的是 Friday 14 May at 9:30 a.m. in Hall B。",
+      "这是后来邮件里提出的变更。",
+      "邀请函里没有这个安排。"
+     ],
+     "lines": [
+      [
+       "Riverside Business Association — Annual Convention, 13–15 May. The convention is jointly organised by the Association and the city chamber of commerce.",
+       "里弗赛德商业协会——年度大会，5月13日至15日。大会由协会与市商会共同主办。"
+      ],
+      [
+       "Dear Ms. Alvarez,",
+       "尊敬的阿尔瓦雷斯女士："
+      ],
+      [
+       "On behalf of the Association, I am pleased to invite you to speak at this year's annual convention. The programme committee has scheduled your session, “Cold Chain Logistics in Small Markets”, for Friday 14 May at 9:30 a.m. in Hall B. About 120 attendees are expected.",
+       "我谨代表协会，诚邀您在今年的年度大会上演讲。项目委员会已将您的场次“小市场中的冷链物流”安排在5月14日星期五上午9:30，B厅。预计约120人出席。"
+      ],
+      [
+       "Please confirm by 1 April whether you will join us.",
+       "请在4月1日前确认是否出席。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "协调人提议把场次改成什么时候？",
+     "o": [
+      "5月13日星期四上午11:00",
+      "5月14日星期五下午2:00",
+      "5月15日星期六上午9:30"
+     ],
+     "a": 0,
+     "why": [
+      "对，Thursday 13 May at 11:00 a.m.。",
+      "下午2:00是讲者后来才提的请求。",
+      "邮件里没有这个时间。"
+     ],
+     "lines": [
+      [
+       "From: Daniel Osei, Programme Coordinator    To: Ana Alvarez    Subject: A proposed change to your session",
+       "发件人：项目协调人丹尼尔·奥塞　收件人：安娜·阿尔瓦雷斯　主题：关于您场次的一项变更提议"
+      ],
+      [
+       "Thank you for accepting our invitation. Hall B is temporarily unavailable on Friday morning for repairs, so the two workshops held there would overlap. I therefore propose moving your session to Thursday 13 May at 11:00 a.m. The room and the expected attendance stay the same.",
+       "感谢您接受邀请。B厅周五上午因维修暂时不可用，因此在那里举行的两场工作坊会时间冲突。我因此提议把您的场次改到5月13日星期四上午11:00。场地和预计出席人数不变。"
+      ],
+      [
+       "If you agree, I will put the change to the Conference Chair, who is the only person authorised to approve changes to session times.",
+       "如果您同意，我会把这项变更提交大会主席——她是唯一有权批准场次时间变更的人。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "讲者在4月2日的回信里又提出什么请求？",
+     "o": [
+      "把开始时间改到下午2:00",
+      "取消她的场次",
+      "把场地换到A厅"
+     ],
+     "a": 0,
+     "why": [
+      "对，Could the session start at 2:00 p.m. instead?",
+      "她接受了调整，没有取消。",
+      "她没有提换场地。"
+     ],
+     "lines": [
+      [
+       "From: Ana Alvarez    To: Daniel Osei    Date: 2 April",
+       "发件人：安娜·阿尔瓦雷斯　收件人：丹尼尔·奥塞　日期：4月2日"
+      ],
+      [
+       "Thursday at 11:00 suits me better than Friday, so I support the move. One difficulty: my flight now lands at 12:40 on Thursday, which leaves me less than twenty minutes.",
+       "周四11点比周五更适合我，所以我支持这次调整。有一个困难：我的航班现在周四12:40才落地，留给我不到二十分钟。"
+      ],
+      [
+       "Could the session start at 2:00 p.m. instead? I realise this is a second request, and I will accept whatever the Chair approves. My slides will be ready by 8 May.",
+       "场次能否改到下午2:00开始？我知道这是第二次请求，主席批准什么我都接受。我的幻灯片会在5月8日前准备好。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "纪要第5项列出的会后待办是什么？",
+     "o": [
+      "讲者5月8日前交幻灯片，协调人5月6日前确认投影仪",
+      "讲者5月6日前交幻灯片，协调人5月8日前确认投影仪",
+      "把场次改回星期五上午9:30"
+     ],
+     "a": 0,
+     "why": [
+      "对，两位负责人和两个截止日都对应。",
+      "两个日期被对调了。",
+      "纪要没有把场次改回去。"
+     ],
+     "lines": [
+      [
+       "Riverside Business Association — Programme Committee Minutes, 3 April",
+       "里弗赛德商业协会——项目委员会会议纪要，4月3日"
+      ],
+      [
+       "Item 4. Session times. The committee reviewed the coordinator's proposal to move Ms. Alvarez's session to Thursday 13 May at 11:00 a.m. The Conference Chair approved the change as proposed. Under the events policy, her approval takes effect on the date recorded in these minutes.",
+       "第4项，场次时间。委员会审议了协调人把阿尔瓦雷斯女士的场次改到5月13日星期四上午11:00的提议。大会主席按提议批准了这项变更。根据活动政策，她的批准自本纪要所记日期起生效。"
+      ],
+      [
+       "Item 5. Follow-up. Ms. Alvarez is to send her slides by 8 May; the coordinator is to confirm the projector in Hall B before 6 May.",
+       "第5项，待办。阿尔瓦雷斯女士须在5月8日前提交幻灯片；协调人须在5月6日前确认B厅的投影仪。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句同时概括了原定事项、关键变更和会后待办？",
+     "o": [
+      "Ms. Alvarez was invited to speak on Friday 14 May at 9:30; her session was later moved to Thursday 13 May at 11:00, and she must send her slides by 8 May.",
+      "Ms. Alvarez was invited to speak at the annual convention, and she asked for a later start time.",
+      "The committee moved the session to Thursday at 11:00 and confirmed the projector in Hall B."
+     ],
+     "a": 0,
+     "why": [
+      "对，原定（14日9:30）、变更（13日11:00）、待办（8日前交幻灯片）三块齐全。",
+      "只有原定和请求，没有写变更结果，也没有待办。",
+      "缺原定事项。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "三份材料给出三个不同时间，最终有效的是哪一个？",
+     "o": [
+      "5月13日星期四上午11:00，因为这是主席在4月3日纪要中批准、并于当日生效的安排",
+      "5月13日星期四下午2:00，因为讲者在4月2日提出了这个请求",
+      "5月14日星期五上午9:30，因为邀请函是最先发出的"
+     ],
+     "a": 0,
+     "why": [
+      "对，唯一获得批准并已生效的安排。",
+      "请求本身不是批准，主席没有批准2:00。",
+      "邀请函被后来的批准取代了。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "三份材料各管一段",
+     "ask": {
+      "t": "c",
+      "q": "要说明“谁在5月8日前交幻灯片”，依据哪份材料？",
+      "o": [
+       "会后纪要",
+       "邀请函",
+       "协调人的提议邮件"
+      ],
+      "a": 0,
+      "why": [
+       "对，待办写在纪要第5项。",
+       "邀请函只写原定安排。",
+       "提议邮件只讲时间变更。"
+      ]
+     },
+     "body": [
+      "<b>邀请函</b>管“原定”：日期、时间、地点、预计人数。",
+      "<b>往来邮件</b>管“变更”：谁提议、为什么改、对方是否同意、又提出什么新请求。",
+      "<b>会后纪要</b>管“结果与待办”：谁批准、何时生效、谁在几号前做什么。",
+      "摘要不合格的典型：只写原定，或只写变更，或缺待办。"
+     ],
+     "ex": [
+      [
+       "The invitation names Friday 14 May; the minutes record the move to Thursday 13 May.",
+       "邀请函写的是5月14日星期五；纪要记录改到了5月13日星期四。"
+      ],
+      [
+       "A complete summary ends with the follow-up: the slides are due on 8 May.",
+       "完整的摘要以待办收尾：幻灯片5月8日截止。"
+      ]
+     ],
+     "err": [
+      [
+       "The summary says the session was moved.",
+       "The summary says the session was moved to Thursday 13 May at 11:00, and the slides are due on 8 May.",
+       "摘要缺变更细节和待办，不算完整"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "审批权限与生效时间",
+     "ask": {
+      "t": "c",
+      "q": "一份没有得到大会主席批准的改时间请求，会改变已经生效的安排吗？",
+      "o": [
+       "不会，除非同一权限的人正式批准",
+       "会，只要讲者同意",
+       "会，只要协调人转交"
+      ],
+      "a": 0,
+      "why": [
+       "对，权限句写的是 only the Conference Chair may approve。",
+       "讲者同意不等于批准。",
+       "转交只是提交，不是批准。"
+      ]
+     },
+     "body": [
+      "先找<b>权限句</b>：only the Conference Chair may approve changes to session times——只有这个人能改。",
+      "再找<b>生效句</b>：takes effect on the date recorded in these minutes——生效日以纪要日期为准。",
+      "已生效的批准，只有<b>同一权限的人</b>再作批准才能更改；谁提出请求都不算批准。",
+      "批准记录只批准了“按提议”的11:00，没有批准2:00，所以2:00不生效。"
+     ],
+     "ex": [
+      [
+       "Only the Conference Chair may approve changes to session times.",
+       "只有大会主席可以批准场次时间的变更。"
+      ],
+      [
+       "The approval took effect on 3 April and still stands.",
+       "这项批准自4月3日起生效，至今仍然有效。"
+      ]
+     ],
+     "err": [
+      [
+       "The speaker asked for 2:00, so the session starts at 2:00.",
+       "The request was never approved, so the session still starts at 11:00.",
+       "请求不等于批准"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "We can ___ you that the projector in Hall B will be checked.",
+      "o": [
+       "assure",
+       "ensure",
+       "insert"
+      ],
+      "a": 0,
+      "why": [
+       "对，assure 后面先接人再接 that。",
+       "ensure 后面直接接 that，不接人。",
+       "insert 是“插入”。"
+      ]
+     },
+     "body": [
+      "<b>invitation</b>（邀请函；an invitation to speak；accept an invitation）・<b>outline</b>（要点、概述：an outline of the changes；动词 outline the plan）。",
+      "<b>insert</b>（插入：insert a line in the minutes，直接接宾语，不加 to）・<b>resolve</b>（解决、消除：resolve a question / a doubt）。",
+      "<b>assure</b>（向某人保证：assure sb that…，后面必须先接人）・<b>initiative</b>（提议、举措：on one's own initiative 主动地）。",
+      "读懂：jointly（共同地）・temporarily（暂时地）・convention（大会）。"
+     ],
+     "ex": [
+      [
+       "The Chair inserted one line in the minutes and resolved the question of the start time.",
+       "主席在纪要里加了一行，解决了开始时间的问题。"
+      ],
+      [
+       "We can assure you that the change will be recorded.",
+       "我们可以向你保证这项变更会被记录下来。"
+      ]
+     ],
+     "err": [
+      [
+       "assure that the slides arrive",
+       "assure the Chair that the slides will arrive / ensure that the slides arrive",
+       "assure 后面要先接人"
+      ],
+      [
+       "insert the minutes a line",
+       "insert a line in the minutes",
+       "insert 直接接宾语，按“动词+宾语+地点”排"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The Association sent a written ___ to Ms. Alvarez in March.",
+     "o": [
+      "invitation",
+      "invite",
+      "inviting"
+     ],
+     "a": 0,
+     "why": [
+      "对，这里需要名词。",
+      "invite 是动词。",
+      "inviting 是分词或动名词，不能作 a written 的中心词。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Please ___ a short note under Item 4 of the minutes.",
+     "o": [
+      "insert",
+      "insertion",
+      "inserted"
+     ],
+     "a": 0,
+     "why": [
+      "对，Please 后面接动词原形。",
+      "insertion 是名词。",
+      "inserted 是过去式。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The Chair has ___ (resolve) the question of the start time.",
+     "a": [
+      "resolved"
+     ],
+     "e": "现在完成时：has + 过去分词。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "We can ___ (assure) you that the projector will be checked.",
+     "a": [
+      "assure"
+     ],
+     "e": "can 后用动词原形；assure sb that…。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Please assure that the slides reach us by 8 May.",
+     "ins": "改正这句话",
+     "a": [
+      "Please ensure that the slides reach us by 8 May."
+     ],
+     "need": [
+      {
+       "re": "[Ee]nsure",
+       "label": "用 ensure"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bassure that\\b",
+       "hint": "assure 后面要先接人：assure us that…；表示“确保”用 ensure"
+      }
+     ],
+     "e": "表示“确保某事发生”用 ensure that…。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Ms. Alvarez will send her slides until 8 May.",
+     "ins": "改正这句话",
+     "a": [
+      "Ms. Alvarez will send her slides by 8 May."
+     ],
+     "need": [
+      {
+       "re": "by 8 May",
+       "label": "截止用 by"
+      }
+     ],
+     "errs": [
+      {
+       "re": "until 8 May|till 8 May",
+       "hint": "截止日期用 by，until 表示持续到某时"
+      }
+     ],
+     "e": "by 8 May = 最迟5月8日。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "协调人将在纪要中插入一行，注明新的开始时间。",
+     "a": [
+      "The coordinator will insert a line in the minutes giving the new start time.",
+      "The coordinator will insert a line in the minutes to show the new start time.",
+      "The coordinator will insert a line in the minutes with the new start time."
+     ],
+     "need": [
+      {
+       "re": "insert",
+       "label": "用 insert"
+      },
+      {
+       "re": "minutes",
+       "label": "用 minutes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\binsert to\\b",
+       "hint": "insert 直接接宾语，不加 to"
+      }
+     ],
+     "e": "insert a line in the minutes。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们可以向你保证，B厅的投影仪会在会前检查。",
+     "a": [
+      "We can assure you that the projector in Hall B will be checked before the session.",
+      "We can assure you that the projector in Hall B will be checked before the meeting."
+     ],
+     "need": [
+      {
+       "re": "assure you that",
+       "label": "assure sb that"
+      },
+      {
+       "re": "projector",
+       "label": "用 projector"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bassure that\\b",
+       "hint": "assure 后面要先接人"
+      }
+     ],
+     "e": "assure you that…。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "会务",
+     "q": "用一句英文写出摘要的第一句：原定安排是什么，后来改成了什么。",
+     "need": [
+      {
+       "re": "(was|were) (\\w+ )?(invited|scheduled|planned)",
+       "label": "写原定安排"
+      },
+      {
+       "re": "(moved|changed|rescheduled|switched)",
+       "label": "写变更"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwas invite\\b",
+       "hint": "被动语态用 invited"
+      }
+     ],
+     "model": "The session was originally scheduled for Friday 14 May at 9:30 a.m. and was later moved to Thursday 13 May at 11:00 a.m.",
+     "e": "原定用 was scheduled for，变更用 was moved to。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The coordinator's ___ to move the session was approved by the Chair.",
+     "o": [
+      "initiative",
+      "initiate",
+      "initially"
+     ],
+     "a": 0,
+     "why": [
+      "对，名词，指提出的举措。",
+      "initiate 是动词。",
+      "initially 是副词。"
+     ]
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句写的是“会后待办”，而不是变更本身？",
+     "o": [
+      "Ms. Alvarez is to send her slides by 8 May.",
+      "The session has been moved to Thursday 13 May.",
+      "Ms. Alvarez was invited to speak in Hall B."
+     ],
+     "a": 0,
+     "why": [
+      "对，写明负责人和截止日。",
+      "这是变更结果。",
+      "这是原定安排。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The Chair ___ (insert) the approved time into the schedule yesterday.",
+     "a": [
+      "inserted"
+     ],
+     "e": "yesterday 用一般过去时。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The request for 2:00 p.m. was not approve by the Chair.",
+     "ins": "改正这句话",
+     "a": [
+      "The request for 2:00 p.m. was not approved by the Chair."
+     ],
+     "need": [
+      {
+       "re": "was not approved",
+       "label": "被动用 approved"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bapprove by\\b",
+       "hint": "被动语态用 approved"
+      }
+     ],
+     "e": "be + 过去分词：was not approved。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "主席4月3日批准的安排，在正式更改之前一直有效。",
+     "a": [
+      "The arrangement approved by the Chair on 3 April stands until it is formally changed.",
+      "The schedule approved by the Chair on 3 April remains in effect until it is formally changed."
+     ],
+     "need": [
+      {
+       "re": "until",
+       "label": "用 until"
+      },
+      {
+       "re": "approved",
+       "label": "用 approved"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bstand until\\b",
+       "hint": "主语是单数，用 stands"
+      }
+     ],
+     "e": "remains in effect / stands。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "审批",
+     "q": "用一句英文说明：为什么讲者要求的下午2:00没有生效？",
+     "need": [
+      {
+       "re": "(not|never) (been )?approved",
+       "label": "说明未获批准"
+      },
+      {
+       "re": "Chair",
+       "label": "点出审批权限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwas not approve\\b",
+       "hint": "被动用 approved"
+      }
+     ],
+     "model": "The 2:00 p.m. request never took effect because the Conference Chair never approved it.",
+     "e": "never approved 说明从未获批。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "三份材料对开始时间说法不同，最终以哪个为准？",
+     "o": [
+      "纪要中主席批准的11:00，因其4月3日生效且无后续批准",
+      "讲者回信中的下午2:00",
+      "邀请函中的上午9:30"
+     ],
+     "a": 0,
+     "why": [
+      "对，有批准、有生效日、无后续批准。",
+      "该请求未获主席批准。",
+      "已被批准的新安排取代。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "摘要短讯",
+     "n": 3,
+     "prompt": "给没参会的同事写三条短讯：① 原定安排（日期和时间）② 关键变更（改到哪天几点、谁批准）③ 会后待办（谁在几号前做什么）。",
+     "need": [
+      {
+       "re": "(Friday 14 May|14 May|Friday, 14 May)",
+       "label": "① 原定日期"
+      },
+      {
+       "re": "(Thursday 13 May|13 May|Thursday, 13 May)",
+       "label": "② 变更后的日期"
+      },
+      {
+       "re": "8 May",
+       "label": "③ 待办截止日"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwas invite\\b",
+       "hint": "被动语态用 invited"
+      },
+      {
+       "re": "\\bapprove by\\b",
+       "hint": "被动语态用 approved"
+      },
+      {
+       "re": "\\bassure that\\b",
+       "hint": "assure 后面要先接人；表示“确保”用 ensure"
+      },
+      {
+       "re": "\\binsert to\\b",
+       "hint": "insert 直接接宾语，不加 to"
+      }
+     ],
+     "model": "① The session was originally scheduled for Friday 14 May at 9:30 a.m. ② It was moved to Thursday 13 May at 11:00 a.m., and the Conference Chair approved the change on 3 April. ③ Ms. Alvarez must send her slides by 8 May, and the coordinator must confirm the projector before 6 May.",
+     "e": "三条各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 原定安排写了日期和时间",
+      "② 变更写了新日期、新时间，并点出谁批准",
+      "③ 待办写了负责人和截止日",
+      "被动语态用 invited / approved，assure 后面接人"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "迁移：供货",
+     "q": "供应商先把交货日改到5月18日并获采购经理批准，5月4日又要求改到5月25日、未获批准。用一句英文说明最终交货日及理由。",
+     "need": [
+      {
+       "re": "(not|never) (been )?approved",
+       "label": "说明后一次请求未获批"
+      },
+      {
+       "re": "(remains|stands|is still)",
+       "label": "说明仍按已批准的安排"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwas not approve\\b",
+       "hint": "被动用 approved"
+      },
+      {
+       "re": "\\bapprove by\\b",
+       "hint": "被动用 approved"
+      }
+     ],
+     "model": "The delivery date remains 18 May because the supplier's later request for 25 May was never approved by the purchasing manager.",
+     "e": "未获批的请求不改变已生效的安排。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Before the meeting, the coordinator will ___ the main points of the proposal in a short document.",
+     "o": [
+      "outline",
+      "insert",
+      "assure"
+     ],
+     "a": 0,
+     "why": [
+      "对，outline 作动词表示“概述”。",
+      "insert 是“插入”。",
+      "assure 要接人。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "An approved schedule stays in force until ___ .",
+     "o": [
+      "the same authority approves a change",
+      "the speaker asks for a change",
+      "the invitation is printed"
+     ],
+     "a": 0,
+     "why": [
+      "对，只有同一权限的人再批准才能改。",
+      "请求不等于批准。",
+      "印刷与批准无关。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "摘要",
+     "q": "用一句英文概括原定安排和关键变更（不写待办）。",
+     "need": [
+      {
+       "re": "([Ff]riday|14 May)",
+       "label": "原定日期"
+      },
+      {
+       "re": "([Tt]hursday|13 May|moved|changed|rescheduled)",
+       "label": "变更"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwas invite\\b",
+       "hint": "被动语态用 invited"
+      }
+     ],
+     "model": "The talk was first planned for Friday 14 May at 9:30 and later moved to Thursday 13 May at 11:00.",
+     "e": "先 planned for，再 moved to。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "ev": "C",
+     "q": "The Chair, who approve all changes to session times, was away on 5 April.",
+     "ins": "改正这句话",
+     "a": [
+      "The Chair, who approves all changes to session times, was away on 5 April."
+     ],
+     "need": [
+      {
+       "re": "who approves",
+       "label": "主谓一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwho approve\\b",
+       "hint": "定语从句主语是单数 the Chair，用 approves"
+      }
+     ],
+     "e": "关系代词 who 指 the Chair，谓语用单数。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "纪要",
+     "q": "用一句英文写出：协调人可以向你保证，所有变更都会记入纪要。",
+     "need": [
+      {
+       "re": "assure (you|us|attendees|everyone)",
+       "label": "assure sb"
+      },
+      {
+       "re": "minutes",
+       "label": "用 minutes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bassure that\\b",
+       "hint": "assure 后面要先接人：assure you that…"
+      }
+     ],
+     "model": "The coordinator can assure you that every change will be recorded in the minutes.",
+     "e": "assure you that…；record in the minutes。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The clinic sent a written ___ to Dr. Chen to join the weekly case review.",
+      "o": [
+       "invitation",
+       "initiative",
+       "outline"
+      ],
+      "a": 0,
+      "why": [
+       "对，名词“邀请函”。",
+       "initiative 指举措。",
+       "outline 指要点。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：医院病例讨论会（原文是商业协会年会）"
+     },
+     {
+      "t": "c",
+      "q": "A summary of an invitation, two emails and the minutes must include the original plan, the approved change and ___ .",
+      "o": [
+       "the tasks that follow the meeting",
+       "the writer's personal opinion",
+       "the cost of the venue"
+      ],
+      "a": 0,
+      "why": [
+       "对，第三块是会后待办。",
+       "摘要不写个人意见。",
+       "场地费用三份材料都没有。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：把摘要三块的要求用到另一组材料"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：培训室的使用日期，后来的请求未获批准",
+      "q": "写一句英文：培训室仍按已批准的安排定在6月12日，因为后来的请求没有获得批准。",
+      "need": [
+       {
+        "re": "(approv|approval)",
+        "label": "提到批准"
+       },
+       {
+        "re": "(remains|stands|stays|is still)",
+        "label": "说明仍按原安排"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bwas not approve\\b",
+        "hint": "被动用 approved"
+       }
+      ],
+      "model": "The training room is still booked for 12 June because the later request was not approved."
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Please ___ the corrected figure in the second column.",
+      "o": [
+       "insert",
+       "assure",
+       "resolve"
+      ],
+      "a": 0,
+      "why": [
+       "对，insert 直接接宾语。",
+       "assure 要接人。",
+       "resolve 是“解决”。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：表格更正的会议记录"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：向新同事说明摘要要写哪三块",
+      "q": "用一句英文说明：一份跨三份材料的摘要要写哪三块。",
+      "need": [
+       {
+        "re": "[Oo]riginal",
+        "label": "原定"
+       },
+       {
+        "re": "[Cc]hange",
+        "label": "变更"
+       },
+       {
+        "re": "[Ff]ollow",
+        "label": "待办"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bassure that\\b",
+        "hint": "assure 后面要先接人"
+       }
+      ],
+      "model": "A summary should give the original plan, the key change and the follow-up tasks."
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "新语境：把生效条款用到另一份政策",
+      "q": "Under the policy, a change takes ___ on the date recorded in the minutes.",
+      "a": [
+       "effect"
+      ],
+      "e": "take effect 生效。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.6.6",
+   "title": "单元阅读：A Catering Booking in Three Documents",
+   "goal": "读一份由预订邮件、确认函和变更邮件（附修订发票）组成的三篇材料，用编号配对、按文档分工取数，拆开复合选项核对日期和金额，并能写短信确认人数、餐食和时间。",
+   "pre": [
+    "本单元第 1–5 课",
+    "Part 7 多篇阅读的做题流程（en.2.7）"
+   ],
+   "scope": "不新增句型；caterer・guest・occasion 是新核心词；buffet・entree・gratuity 只要求读懂。本文把三份材料合编在一起，复习本单元前五课的编号配对、材料分工与逐项核对。",
+   "read": {
+    "title": "A Catering Booking in Three Documents",
+    "lines": [
+     [
+      "From: Priya Raman, Office Manager, Riverside Dental Group",
+      "发件人：普里娅·拉曼，河畔牙科集团办公室经理"
+     ],
+     [
+      "To: Marco Bellini, Bellini Catering",
+      "收件人：马尔科·贝利尼，贝利尼餐饮"
+     ],
+     [
+      "Subject: Staff anniversary dinner — booking reference BK-4821",
+      "主题：员工周年晚宴——预订编号 BK-4821"
+     ],
+     [
+      "We would like to book the Lakeside Room for a special occasion — our staff anniversary dinner on Friday, 14 November, starting at 6:30 p.m.",
+      "我们想预订湖畔厅办一个特别的场合——员工周年晚宴，时间是 11 月 14 日星期五晚上 6:30。"
+     ],
+     [
+      "We expect 60 guests, eight of whom follow a vegetarian diet.",
+      "我们预计 60 位客人，其中 8 位吃素。"
+     ],
+     [
+      "Please quote this reference in your reply and send the deposit invoice to me.",
+      "请在回复中引用这个编号，并把押金发票发给我。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "From: Marco Bellini, Bellini Catering",
+      "发件人：马尔科·贝利尼，贝利尼餐饮"
+     ],
+     [
+      "To: Priya Raman   Cc: Lena Fischer, Events Assistant",
+      "收件人：普里娅·拉曼　抄送：莉娜·菲舍尔，活动助理"
+     ],
+     [
+      "Subject: Confirmation — BK-4821",
+      "主题：确认——BK-4821"
+     ],
+     [
+      "Thank you for your booking, reference BK-4821. The Lakeside Room is held for 14 November.",
+      "感谢您的预订，编号 BK-4821。湖畔厅已为 11 月 14 日预留。"
+     ],
+     [
+      "The buffet is $38 per guest, with a choice of two entrees. An 18% service charge applies in place of a gratuity.",
+      "自助餐每位 38 美元，主菜二选一。另收 18% 服务费，代替小费。"
+     ],
+     [
+      "We need a deposit of $500 by 24 October, and the final guest count is due seven days before the event.",
+      "请在 10 月 24 日前支付 500 美元押金；最终人数须在活动前七天确认。"
+     ],
+     [
+      "Set-up begins at 5:00 p.m.",
+      "布置从下午 5:00 开始。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "From: Priya Raman",
+      "发件人：普里娅·拉曼"
+     ],
+     [
+      "To: Marco Bellini",
+      "收件人：马尔科·贝利尼"
+     ],
+     [
+      "Subject: RE: Confirmation — BK-4821",
+      "主题：回复：确认——BK-4821"
+     ],
+     [
+      "Our count has risen to 66 guests. Two of them need gluten-free meals, and the vegetarian number stays at eight.",
+      "我们的人数增加到 66 位。其中两位需要无麸质餐，素食人数仍为 8 位。"
+     ],
+     [
+      "Could you also start set-up at 4:30 instead of 5:00? Our awards presentation begins at 6:00.",
+      "另外，能否把布置时间从 5:00 提前到 4:30？我们的颁奖环节 6:00 开始。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Bellini Catering — Revised invoice BK-4821",
+      "贝利尼餐饮——修订发票 BK-4821"
+     ],
+     [
+      "Dinner buffet: 66 guests × $38 = $2,508.00",
+      "晚宴自助餐：66 位 × 38 美元 = 2,508.00 美元"
+     ],
+     [
+      "Service charge (18%): $451.44   Deposit received: $500.00   Balance due: $2,459.44",
+      "服务费（18%）：451.44 美元　已收押金：500.00 美元　应付余额：2,459.44 美元"
+     ],
+     [
+      "Set-up: 4:30 p.m.   Gluten-free meals: 2   Vegetarian meals: 8",
+      "布置时间：下午 4:30　无麸质餐：2 份　素食餐：8 份"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 caterer・guest・occasion 三个核心词"
+    },
+    {
+     "id": "B",
+     "can": "按编号把三份材料配对，并按分工找到各文档负责的信息"
+    },
+    {
+     "id": "C",
+     "can": "把复合选项拆成两项，用具体日期和金额回文核对"
+    }
+   ],
+   "core": [
+    "caterer",
+    "guest",
+    "occasion"
+   ],
+   "gloss": [
+    "buffet",
+    "entree",
+    "gratuity"
+   ],
+   "points": [
+    "内容：河畔牙科集团以编号 BK-4821 预订 11 月 14 日员工周年晚宴（60 位，8 位素食）→ 餐饮公司确认湖畔厅、每位 38 美元、18% 服务费、10 月 24 日前付 500 美元押金、活动前七天交最终人数 → 客户把人数改为 66（两份无麸质餐），并要求布置提前到 4:30 → 修订发票按 66 位计算：2,508 + 451.44 − 500 = 2,459.44。",
+    "词：caterer（a local caterer）・guest（60 guests；guest count）・occasion（a special occasion；on the occasion of）。",
+    "要点 B：三份材料先用编号配对，再按分工取数——预订单给原定安排，确认函给单价、押金和期限，变更邮件与修订发票给最终数字；数字冲突以时间最晚的材料为准。",
+    "要点 C：含 and／but／because 的选项拆成两项分别回文核对，只成立一半的排除；金额和日期要落到具体数字再判断。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "回信里写 I will handle the booking and confirm by Friday，通常说明什么？（第 1 课）",
+     "o": [
+      "回信人就是接办这件事的人",
+      "回信人是发出委托的人",
+      "被抄送的人负责这件事"
+     ],
+     "a": 0,
+     "why": [
+      "对。回信里以第一人称确认的人就是接办人。",
+      "不对，发委托的人不会说自己接手。",
+      "不对，Cc 只是知情。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The new policy takes ___ on 1 April.（第 2 课：生效）",
+     "a": [
+      "effect"
+     ],
+     "e": "take effect on 1 April，表示生效日。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "发票上有一项，订单和变更单里都没有。这属于哪一类问题？（第 3 课）",
+     "o": [
+      "多列",
+      "漏列",
+      "计价错误"
+     ],
+     "a": 0,
+     "why": [
+      "对。发票有、订单没有，是多列。",
+      "漏列是订单有、发票没有。",
+      "计价错误是数量或单价对不上。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这顿晚宴是什么场合、在哪一天？",
+     "o": [
+      "员工周年晚宴，11 月 14 日",
+      "客户答谢会，11 月 4 日",
+      "婚礼晚宴，12 月 14 日"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "日期和场合都不对。",
+      "日期和场合都不对。"
+     ],
+     "lines": [
+      [
+       "From: Priya Raman, Office Manager, Riverside Dental Group",
+       "发件人：普里娅·拉曼，河畔牙科集团办公室经理"
+      ],
+      [
+       "Subject: Staff anniversary dinner — booking reference BK-4821",
+       "主题：员工周年晚宴——预订编号 BK-4821"
+      ],
+      [
+       "We would like to book the Lakeside Room for a special occasion — our staff anniversary dinner on Friday, 14 November, starting at 6:30 p.m.",
+       "我们想预订湖畔厅办一个特别的场合——员工周年晚宴，时间是 11 月 14 日星期五晚上 6:30。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "确认函要求押金和最终人数分别在什么时候完成？",
+     "o": [
+      "押金 10 月 24 日前付；最终人数活动前七天确认",
+      "押金活动前七天付；最终人数 10 月 24 日确认",
+      "两者都在活动当天完成"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "两个期限被调换了。",
+      "都不对。"
+     ],
+     "lines": [
+      [
+       "Subject: Confirmation — BK-4821",
+       "主题：确认——BK-4821"
+      ],
+      [
+       "We need a deposit of $500 by 24 October, and the final guest count is due seven days before the event.",
+       "请在 10 月 24 日前支付 500 美元押金；最终人数须在活动前七天确认。"
+      ],
+      [
+       "Set-up begins at 5:00 p.m.",
+       "布置从下午 5:00 开始。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第三封邮件提出了哪两项改动？",
+     "o": [
+      "人数增至 66（含两份无麸质餐），布置提前到 4:30",
+      "人数减至 60，布置推迟到 5:30",
+      "只增加素食人数，时间不变"
+     ],
+     "a": 0,
+     "why": [
+      "对。人数、餐食和时间三处都写到了。",
+      "两个数字都反了。",
+      "人数变了，时间也变了。"
+     ],
+     "lines": [
+      [
+       "Subject: RE: Confirmation — BK-4821",
+       "主题：回复：确认——BK-4821"
+      ],
+      [
+       "Our count has risen to 66 guests. Two of them need gluten-free meals, and the vegetarian number stays at eight.",
+       "我们的人数增加到 66 位。其中两位需要无麸质餐，素食人数仍为 8 位。"
+      ],
+      [
+       "Could you also start set-up at 4:30 instead of 5:00? Our awards presentation begins at 6:00.",
+       "另外，能否把布置时间从 5:00 提前到 4:30？我们的颁奖环节 6:00 开始。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "修订发票的余额是多少，怎么算出来的？",
+     "o": [
+      "$2,459.44：2,508 美元餐费加 451.44 美元服务费，再减 500 美元押金",
+      "$2,508.00：只算餐费",
+      "$2,959.44：没有扣押金"
+     ],
+     "a": 0,
+     "why": [
+      "对。三项数字都在发票上。",
+      "这是小计，不是余额。",
+      "这是未扣押金的总额。"
+     ],
+     "lines": [
+      [
+       "Bellini Catering — Revised invoice BK-4821",
+       "贝利尼餐饮——修订发票 BK-4821"
+      ],
+      [
+       "Dinner buffet: 66 guests × $38 = $2,508.00",
+       "晚宴自助餐：66 位 × 38 美元 = 2,508.00 美元"
+      ],
+      [
+       "Service charge (18%): $451.44   Deposit received: $500.00   Balance due: $2,459.44",
+       "服务费（18%）：451.44 美元　已收押金：500.00 美元　应付余额：2,459.44 美元"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "预订单写 60 位，变更邮件和修订发票写 66 位。最终按哪个数字收费？",
+     "o": [
+      "66 位，因为它在时间最晚的材料里",
+      "60 位，因为预订单最先发出",
+      "两份相加，按 126 位"
+     ],
+     "a": 0,
+     "why": [
+      "对。数字冲突时以最晚的材料为准。",
+      "不对，最初的数字已被更改。",
+      "不对，这不是累加关系。"
+     ],
+     "lines": [
+      [
+       "We expect 60 guests, eight of whom follow a vegetarian diet.",
+       "我们预计 60 位客人，其中 8 位吃素。"
+      ],
+      [
+       "Our count has risen to 66 guests. Two of them need gluten-free meals, and the vegetarian number stays at eight.",
+       "我们的人数增加到 66 位。其中两位需要无麸质餐，素食人数仍为 8 位。"
+      ],
+      [
+       "Dinner buffet: 66 guests × $38 = $2,508.00",
+       "晚宴自助餐：66 位 × 38 美元 = 2,508.00 美元"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "下面哪一句同时得到两份材料的支持？",
+     "o": [
+      "The room is booked for 14 November, and set-up moved to 4:30.",
+      "The deposit is $500, and the final count is due on 24 October.",
+      "The buffet is $38 per guest, and the service charge is included."
+     ],
+     "a": 0,
+     "why": [
+      "对。日期来自确认函，4:30 来自变更邮件和发票。",
+      "不对，10 月 24 日是押金期限；人数是活动前七天。",
+      "不对，服务费另收 18%，不含在 38 美元里。"
+     ],
+     "lines": [
+      [
+       "Thank you for your booking, reference BK-4821. The Lakeside Room is held for 14 November.",
+       "感谢您的预订，编号 BK-4821。湖畔厅已为 11 月 14 日预留。"
+      ],
+      [
+       "We need a deposit of $500 by 24 October, and the final guest count is due seven days before the event.",
+       "请在 10 月 24 日前支付 500 美元押金；最终人数须在活动前七天确认。"
+      ],
+      [
+       "Could you also start set-up at 4:30 instead of 5:00? Our awards presentation begins at 6:00.",
+       "另外，能否把布置时间从 5:00 提前到 4:30？我们的颁奖环节 6:00 开始。"
+      ],
+      [
+       "Set-up: 4:30 p.m.   Gluten-free meals: 2   Vegetarian meals: 8",
+       "布置时间：下午 4:30　无麸质餐：2 份　素食餐：8 份"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "三份材料怎么配对、各取什么",
+     "ask": {
+      "t": "c",
+      "q": "三份材料都出现 BK-4821，最直接的用处是什么？",
+      "o": [
+       "确认它们属于同一笔预订",
+       "表示总价",
+       "表示桌号"
+      ],
+      "a": 0,
+      "why": [
+       "对。编号是配对的锚点。",
+       "编号不是金额。",
+       "编号不是座位号。"
+      ]
+     },
+     "body": [
+      "先认编号：主题行、正文里 quote this reference 一句、发票抬头都写 BK-4821，三份材料才属于同一单。",
+      "按分工取数：预订单给原定安排（日期、人数、房间），确认函给单价、押金和期限，变更邮件与修订发票给最终人数、餐食和时间。",
+      "数字冲突时用时间最晚的材料：60 改成 66，5:00 改成 4:30，押金仍按确认函。"
+     ],
+     "ex": [
+      [
+       "Please quote this reference in your reply.",
+       "请在回复中引用这个编号。"
+      ],
+      [
+       "The Lakeside Room is held for 14 November.",
+       "湖畔厅已为 11 月 14 日预留。"
+      ]
+     ],
+     "err": [
+      [
+       "Please quote this reference on your reply.",
+       "Please quote this reference in your reply.",
+       "quote … in your reply"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "复合选项：拆成两项再回文",
+     "ask": {
+      "t": "c",
+      "q": "餐费 2,508 美元，服务费 18%，已收押金 500 美元。应付余额是多少？",
+      "o": [
+       "$2,459.44",
+       "$2,959.44",
+       "$2,508.00"
+      ],
+      "a": 0,
+      "why": [
+       "对。2,508 + 451.44 − 500 = 2,459.44。",
+       "这是没扣押金的数。",
+       "这是只算餐费的数。"
+      ]
+     },
+     "body": [
+      "含 and／but／because 的选项先拆成两句，分别回文找证据；两句都成立才选。",
+      "只成立一半的要排除：人数写对但时间没改，或者金额对但期限写错，都算错。",
+      "金额和日期要落到具体数字：66 × $38 = $2,508；18% 是 $451.44；减掉 $500 押金才是余额。"
+     ],
+     "ex": [
+      [
+       "The count has risen to 66, and set-up now begins at 4:30.",
+       "人数增加到 66 位，布置现在从 4:30 开始。"
+      ],
+      [
+       "A deposit of $500 is due by 24 October.",
+       "500 美元押金须在 10 月 24 日前支付。"
+      ]
+     ],
+     "err": [
+      [
+       "We paid the deposit until 24 October.",
+       "We paid the deposit by 24 October.",
+       "截止时间用 by"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The company booked the room for a special ___.",
+      "o": [
+       "occasion",
+       "guest",
+       "caterer"
+      ],
+      "a": 0,
+      "why": [
+       "对。a special occasion，特殊的场合。",
+       "guest 是客人。",
+       "caterer 是承办餐饮的一方。"
+      ]
+     },
+     "body": [
+      "<b>caterer</b>（承办餐饮的公司或人：a local caterer；the caterer confirmed the booking）。",
+      "<b>guest</b>（客人：60 guests；the guest count 客人数；a guest list）。",
+      "<b>occasion</b>（场合：a special occasion；on the occasion of the anniversary）。",
+      "读懂：buffet 自助餐・entree 主菜・gratuity 小费。"
+     ],
+     "ex": [
+      [
+       "A local caterer will provide the buffet.",
+       "一家本地餐饮公司提供自助餐。"
+      ],
+      [
+       "The guest count is due seven days before the event.",
+       "客人数须在活动前七天确认。"
+      ]
+     ],
+     "err": [
+      [
+       "The caterer provide meals for 66 guest.",
+       "The caterer provides meals for 66 guests.",
+       "主谓一致；guest 用复数"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "最终布置时间 4:30 出自哪里？",
+     "o": [
+      "变更邮件和修订发票",
+      "最初的预订邮件",
+      "确认函"
+     ],
+     "a": 0,
+     "why": [
+      "对。两处都写 4:30。",
+      "预订单只写 6:30 开始。",
+      "确认函写的是 5:00。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "18% 的服务费按哪个金额计算？",
+     "o": [
+      "餐费小计 $2,508.00",
+      "应付余额 $2,459.44",
+      "押金 $500.00"
+     ],
+     "a": 0,
+     "why": [
+      "对。451.44 正是 2,508 的 18%。",
+      "余额是扣款后的结果，不作为基数。",
+      "押金不参与服务费计算。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句与材料完全一致？",
+     "o": [
+      "The final guest count is due seven days before the event.",
+      "The final guest count is due on 24 October.",
+      "The deposit is due seven days before the event."
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "10 月 24 日是押金期限。",
+      "押金是 10 月 24 日，人数才是活动前七天。"
+     ]
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Bellini Catering is the ___ for the anniversary dinner.（承办餐饮的一方）",
+     "a": [
+      "caterer"
+     ],
+     "e": "caterer。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Please quote this reference on your reply.",
+     "ins": "改正这句话",
+     "a": [
+      "Please quote this reference in your reply."
+     ],
+     "need": [
+      {
+       "re": "\\bin your reply\\b",
+       "label": "in your reply"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bon your reply\\b",
+       "hint": "quote … in your reply"
+      }
+     ],
+     "e": "介词用 in。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The number of guests have risen to 66.",
+     "ins": "改正这句话",
+     "a": [
+      "The number of guests has risen to 66.",
+      "The number of guests has increased to 66."
+     ],
+     "need": [
+      {
+       "re": "number of guests has",
+       "label": "the number of … 用单数"
+      }
+     ],
+     "errs": [
+      {
+       "re": "number of guests have",
+       "hint": "the number of + 复数名词，谓语用单数"
+      }
+     ],
+     "e": "has。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "请引用预订编号 BK-4821，并把押金发票发给我。",
+     "a": [
+      "Please quote booking reference BK-4821 and send the deposit invoice to me.",
+      "Please quote reference BK-4821 in your reply and send me the deposit invoice."
+     ],
+     "need": [
+      {
+       "re": "[Bb][Kk][ -]?4821",
+       "label": "引用编号"
+      },
+      {
+       "re": "deposit invoice",
+       "label": "押金发票"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "e": "quote … in your reply；send sth to sb。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "改人数",
+     "q": "写一句：告诉餐饮公司人数从 60 位增加到 66 位。",
+     "need": [
+      {
+       "re": "\\b(60|sixty)\\b",
+       "label": "原人数 60"
+      },
+      {
+       "re": "\\b(66|sixty-six)\\b",
+       "label": "新人数 66"
+      },
+      {
+       "re": "increas|risen|rose|gone up|grew|grown|now|instead of|up from",
+       "label": "表示增加"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "Our guest count has increased from 60 to 66.",
+     "e": "from 60 to 66。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "餐食要求",
+     "q": "写一句：两位客人需要无麸质餐，八位吃素。",
+     "need": [
+      {
+       "re": "[Tt]wo|\\b2\\b",
+       "label": "两位"
+      },
+      {
+       "re": "gluten-free",
+       "label": "无麸质餐"
+      },
+      {
+       "re": "[Ee]ight|\\b8\\b",
+       "label": "八位"
+      },
+      {
+       "re": "vegetarian",
+       "label": "素食"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "Two guests need gluten-free meals, and eight guests will have the vegetarian option.",
+     "e": "gluten-free；vegetarian。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "招募公告写 A forklift certificate is required; a driving licence is preferred. 申请人没有驾照，结果怎样？（第 2 课）",
+     "o": [
+      "仍符合资格，驾照只是加分项",
+      "不符合资格",
+      "必须先补交驾照才能申请"
+     ],
+     "a": 0,
+     "why": [
+      "对。preferred 不是必备条件。",
+      "required 才是必备条件。",
+      "preferred 不构成门槛。"
+     ]
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "提案、变更请求和批准记录给出不同安排时，以哪一个为准？（第 5 课）",
+     "o": [
+      "有审批权的人批准、且生效时间最晚的那一个",
+      "最早提出的那一个",
+      "邮件里第一次出现的那一个"
+     ],
+     "a": 0,
+     "why": [
+      "对。审批权和生效时间共同决定最终安排。",
+      "提案只是提议。",
+      "先出现不等于被批准。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The anniversary dinner is a special ___ for the whole team.（场合）",
+     "a": [
+      "occasion"
+     ],
+     "e": "occasion。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The event will be hold on 14 November.",
+     "ins": "改正这句话",
+     "a": [
+      "The event will be held on 14 November."
+     ],
+     "need": [
+      {
+       "re": "will be held",
+       "label": "被动语态"
+      }
+     ],
+     "errs": [
+      {
+       "re": "will be hold\\b",
+       "hint": "will be + 过去分词"
+      }
+     ],
+     "e": "held。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "请按修订发票上的余额付款。",
+     "a": [
+      "Please pay the balance shown on the revised invoice.",
+      "Please pay the balance on the revised invoice."
+     ],
+     "need": [
+      {
+       "re": "balance",
+       "label": "余额"
+      },
+      {
+       "re": "revised invoice",
+       "label": "修订发票"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "e": "the balance on the revised invoice。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "场地保留",
+     "q": "写一句：场地已为我们保留，但最终人数必须在活动前七天确认。",
+     "need": [
+      {
+       "re": "(seven|7) days",
+       "label": "七天"
+      },
+      {
+       "re": "confirm",
+       "label": "确认"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "The room is held for us, but the final guest count must be confirmed seven days before the event.",
+     "e": "seven days before the event。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句<b>不对</b>？",
+     "o": [
+      "The invoice charges for 66 guests.",
+      "The caterer provide meals for 66 guests.",
+      "Please quote reference BK-4821 in your reply."
+     ],
+     "a": 1,
+     "why": [
+      "正确，主谓一致。",
+      "不对，主语 the caterer 是单数，应为 provides。",
+      "正确。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "回信",
+     "n": 3,
+     "prompt": "给贝利尼餐饮回一封三句短信：① 引用编号 BK-4821，说明你指的是哪一单 ② 用本课一个核心词（caterer・guest・occasion）说明人数或场合 ③ 确认一项具体条件（布置时间、餐食要求或押金截止日）。",
+     "need": [
+      {
+       "re": "[Bb][Kk][ -]?4821",
+       "label": "① 引用编号"
+      },
+      {
+       "re": "caterer|guests?|occasion",
+       "label": "② 用本课核心词"
+      },
+      {
+       "re": "4:30|four thirty|gluten-free|vegetarian|deposit|24 October|October 24",
+       "label": "③ 一项具体条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "①Thank you for confirming booking BK-4821. ②The caterer will now serve 66 guests, including two who need gluten-free meals. ③Please start set-up at 4:30 p.m.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 编号写作 BK-4821，与三份材料一致",
+      "② 核心词拼写正确：caterer・guest・occasion",
+      "③ 条件写到具体数字或餐食名称",
+      "三句各说一件事，不重复"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "迁移",
+     "q": "写一句：公司晚宴是一个重要场合，请餐饮公司确认 80 位客人的菜单。",
+     "need": [
+      {
+       "re": "occasion",
+       "label": "occasion"
+      },
+      {
+       "re": "caterer",
+       "label": "caterer"
+      },
+      {
+       "re": "\\b80\\b|eighty",
+       "label": "80 位"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "The company dinner is an important occasion, so please ask the caterer to confirm the menu for 80 guests.",
+     "e": "occasion；caterer；80 guests。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "要把布置时间从 5:00 改成 4:30，应该看哪一份材料？",
+     "o": [
+      "客户发出的变更邮件及其后的修订发票",
+      "最初的预订邮件",
+      "确认函"
+     ],
+     "a": 0,
+     "why": [
+      "对。变更和新数字都在后两份材料里。",
+      "预订单只写 6:30 开始。",
+      "确认函写的是 5:00。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The two emails both write BK-4821, so they belong to different bookings.",
+     "ins": "改正这句话",
+     "a": [
+      "The two emails both write BK-4821, so they belong to the same booking."
+     ],
+     "need": [
+      {
+       "re": "same booking",
+       "label": "同一笔预订"
+      }
+     ],
+     "errs": [
+      {
+       "re": "different bookings?",
+       "hint": "同一编号说明是同一笔预订"
+      }
+     ],
+     "e": "the same booking。",
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The ___ count must be confirmed seven days before the event.（客人数）",
+     "a": [
+      "guest"
+     ],
+     "e": "guest count。",
+     "ev": "A"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "核对发票",
+     "q": "写一句：发票按 66 位客人计算，应付余额是 2,459.44 美元。",
+     "need": [
+      {
+       "re": "\\b66\\b",
+       "label": "66 位"
+      },
+      {
+       "re": "2,459\\.44|2459\\.44",
+       "label": "余额"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "The invoice charges for 66 guests, and the balance due is $2,459.44.",
+     "e": "$2,459.44。",
+     "ev": "C"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "押金期限",
+     "q": "写一句：500 美元押金必须在 10 月 24 日前支付。",
+     "need": [
+      {
+       "re": "\\$?500",
+       "label": "500 美元"
+      },
+      {
+       "re": "24 October|October 24",
+       "label": "10 月 24 日"
+      },
+      {
+       "re": "by|before",
+       "label": "截止"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b\\d+ guest\\b",
+       "hint": "数量超过一，guest 要用复数 guests"
+      },
+      {
+       "re": "\\b(number|count) of guests have\\b",
+       "hint": "the number of + 复数名词作主语，谓语用单数"
+      },
+      {
+       "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+       "hint": "情态动词后面用动词原形"
+      },
+      {
+       "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+       "hint": "截止时间用 by，不用 until"
+      },
+      {
+       "re": "\\bquote (this|the) reference on\\b",
+       "hint": "quote … in your reply"
+      },
+      {
+       "re": "\\bguest count (are|were)\\b",
+       "hint": "guest count 作主语，谓语用单数"
+      }
+     ],
+     "model": "The $500 deposit must be paid by 24 October.",
+     "e": "by 24 October。",
+     "ev": "C"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Which word means 承办餐饮的公司？",
+      "o": [
+       "caterer",
+       "guest",
+       "occasion"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "guest 是客人。",
+       "occasion 是场合。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：词义辨认"
+     },
+     {
+      "t": "c",
+      "q": "两份材料都写 BK-4821。这个编号能说明什么？",
+      "o": [
+       "它们属于同一笔预订",
+       "它们价格相同",
+       "它们由同一人签发"
+      ],
+      "a": 0,
+      "why": [
+       "对。编号是配对依据。",
+       "编号与价格无关。",
+       "发件人不同也可以同编号。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：配对依据"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：核对人数",
+      "q": "写一句：66 位客人里有两位需要无麸质餐。",
+      "need": [
+       {
+        "re": "\\b66\\b",
+        "label": "66 位"
+       },
+       {
+        "re": "gluten-free",
+        "label": "无麸质"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b\\d+ guest\\b",
+        "hint": "数量超过一，guest 要用复数 guests"
+       },
+       {
+        "re": "\\b(number|count) of guests have\\b",
+        "hint": "the number of + 复数名词作主语，谓语用单数"
+       },
+       {
+        "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+        "hint": "情态动词后面用动词原形"
+       },
+       {
+        "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+        "hint": "截止时间用 by，不用 until"
+       },
+       {
+        "re": "\\bquote (this|the) reference on\\b",
+        "hint": "quote … in your reply"
+       },
+       {
+        "re": "\\bguest count (are|were)\\b",
+        "hint": "guest count 作主语，谓语用单数"
+       }
+      ],
+      "model": "Of the 66 guests, two need gluten-free meals.",
+      "e": "two need gluten-free meals。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The dinner marks ten years of the company, so it is a special ___.",
+      "o": [
+       "occasion",
+       "portion",
+       "buffet"
+      ],
+      "a": 0,
+      "why": [
+       "对。a special occasion。",
+       "portion 是一份食物。",
+       "buffet 是自助餐形式。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：周年庆"
+     },
+     {
+      "t": "c",
+      "q": "要确认最终人数，应该看哪份材料？",
+      "o": [
+       "活动前客户发出的变更邮件和修订发票",
+       "最初的预订邮件",
+       "餐饮公司的菜单"
+      ],
+      "a": 0,
+      "why": [
+       "对。最终数字在后两份材料里。",
+       "预订单写的是预计人数。",
+       "菜单没有人数的信息。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：材料分工"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：时间变更",
+      "q": "写一句：布置时间从 5:00 提前到 4:30。",
+      "need": [
+       {
+        "re": "4:30",
+        "label": "新时间"
+       },
+       {
+        "re": "5:00|five",
+        "label": "原时间"
+       },
+       {
+        "re": "instead of|from|rather than|moved|earlier",
+        "label": "变更"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b\\d+ guest\\b",
+        "hint": "数量超过一，guest 要用复数 guests"
+       },
+       {
+        "re": "\\b(number|count) of guests have\\b",
+        "hint": "the number of + 复数名词作主语，谓语用单数"
+       },
+       {
+        "re": "\\b(will|can|must|should) (provides|charges|includes|costs|applies)\\b",
+        "hint": "情态动词后面用动词原形"
+       },
+       {
+        "re": "\\b(deposit|payment|balance)\\b[^.]{0,25}\\buntil\\b",
+        "hint": "截止时间用 by，不用 until"
+       },
+       {
+        "re": "\\bquote (this|the) reference on\\b",
+        "hint": "quote … in your reply"
+       },
+       {
+        "re": "\\bguest count (are|were)\\b",
+        "hint": "guest count 作主语，谓语用单数"
+       }
+      ],
+      "model": "Set-up now begins at 4:30 instead of 5:00.",
+      "e": "instead of 5:00。"
+     }
+    ]
+   }
+  }
+ ]
+}
