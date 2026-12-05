@@ -37,8 +37,8 @@
 | | 5 | 数字与百分比 | 倍数比较（el doble, la mitad, tres veces más） |
 | | 6 | 阅读：Una crónica económica | |
 | 4.6 拉美变体 | 1 | ustedes 代替 vosotros | voseo（vos tenés, vos sos） |
-| | 2 | seseo、yeísmo 等发音差异 | 常用词汇差异（coche／carro, ordenador／computadora） |
-| | 3 | 简单过去时 vs 现在完成时的用法差异 | 指小词（ahorita, cerquita） |
+| | 2 | 音节末 /s/ 的保留、气化与脱落及其标准拼写 | 常用词汇差异（coche／carro, ordenador／computadora） |
+| | 3 | 美洲西语中 recién 修饰变位动词，表示刚发生的事 | 指小词（ahorita, cerquita） |
 | | 4 | 墨西哥常用说法 | 阿根廷常用说法 |
 | | 5 | 加勒比地区常用说法 | 安第斯地区常用说法 |
 | | 6 | 阅读：Un viaje por América Latina | |
@@ -60,3 +60,5 @@
 ## 句型调整说明
 - es.4.3.1：es.3.8.3 已将 estar＋过去分词作为新句型教授，本课改教 quedar＋过去分词，并用 estar 复习既有状态的表达。
 - es.4.3.2：es.3.2.5 已把被动 se 和无人称 se 作为说明与告示中的新用法合讲，本课分别进阶到带 le／les 的被动结构和带人称 a 的及物无人称结构。
+- es.4.6.2：es.1.1.4 已把 c／z 的地区读法和 ll／y 的合流作为新发音内容教授，因此本课复习 seseo 和 yeísmo，进阶到音节末 /s/ 的发音差异。
+- es.4.6.3：es.2.1.3 和 es.2.8.1 已把简单过去时与现在完成时的基本对比作为新内容教授，本课用两种时态的地区用法作复习，进阶练习 recién 修饰变位动词。
