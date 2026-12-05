@@ -1,0 +1,6297 @@
+{
+ "id": "es.5.3",
+ "title": "学术表达",
+ "goal": "用 El término X designa… 下定义并判断边界个案，用 X se mide mediante… 说明可重复的测量方式和单位，区分百分点与相对百分比并用 por cada… 统一发生率的分母，用 X se asocia con Y 和 Los datos no permiten distinguir entre… 报告关联、说明因果判断的限制并区分竞争解释，用 La diferencia se mantiene en… 和 Los resultados no son extrapolables a… 报告分层差异和外推边界，写四句研究摘要并用 La discrepancia podría deberse a… 解释摘要间的分歧，最后阅读《¿Cómo se mide la soledad en una ciudad?》辨认研究中的定义和指标。",
+ "lessons": [
+  {
+   "id": "es.5.3.1",
+   "title": "Del término al indicador",
+   "goal": "读懂排水试验的方法说明，能用 El término X designa… 写出术语的所属类别和区别特征、据此判定边界个案，并用 X se mide mediante… 交代可重复的测量方式和单位。",
+   "pre": [
+    "es.3.2.5 的被动 se 及动词与主语的单复数一致",
+    "es.3.5.1 用 que 引导关系从句，说明名词所指的对象",
+    "es.4.5.5 用 más de／menos de 表达数量界限"
+   ],
+   "scope": "在研究方法说明中练习两种表达。用 El término X designa… 为术语下定义并核对边界个案，用 X se mide mediante… 把抽象概念落实为可重复测量的指标。词汇产出聚焦六个核心词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "准确使用 término、designar、distintivo、indicador、protocolo 和 lapso"
+    },
+    {
+     "id": "B",
+     "can": "用 El término X designa… 写出所属类别和区别特征，并用定义中的条件判定边界个案"
+    },
+    {
+     "id": "C",
+     "can": "用 X se mide mediante… 指明指标、可重复的测量方法及结果单位"
+    }
+   ],
+   "core": [
+    "término",
+    "designar",
+    "distintivo",
+    "indicador",
+    "protocolo",
+    "lapso"
+   ],
+   "gloss": [
+    "drenaje",
+    "conducto",
+    "residual"
+   ],
+   "points": [
+    "用 «El término X designa un/una Y que…» 下定义。Y 是所属类别，后面的修饰成分说明具备什么特征才归入这个类别。",
+    "判定边界个案时，逐一核对定义中的条件。尤其留意 al menos 是否包含临界值，以及条件适用于哪个时点或时段。",
+    "用 «X se mide mediante…» 说明如何取得指标值。写清观测或计算的动作、需要固定的条件和结果单位，让另一组能按同样的方法操作。",
+    "下定义常用 término、designar 和 rasgo distintivo；写方法常用 indicador、protocolo 和 lapso de observación。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句用被动 se 表达“两次读数均已记录”？",
+     "o": [
+      "Se registraron ambas lecturas.",
+      "Se registró ambas lecturas.",
+      "Ambas lecturas registraron los resultados."
+     ],
+     "a": 0,
+     "why": [
+      "ambas lecturas 是复数主语，动词用 registraron。",
+      "这里的 registró 与复数主语不一致。",
+      "这句把读数写成了执行记录的事物。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "补一个关系词，说明选中的是哪一根导管。«Seleccionaron el conducto ___ daba al patio.»",
+     "a": [
+      "que"
+     ],
+     "e": "que 指向 el conducto，在从句中作主语。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "记录表只收录 «volúmenes de más de diez litros»。正好十升的记录能否收录？",
+     "o": [
+      "能，十升是最低可收录值。",
+      "不能，必须超过十升。",
+      "能否收录取决于是不是第一次测量。"
+     ],
+     "a": 1,
+     "why": [
+      "más de 设定的是严格超过的界限。",
+      "正好十升没有超过十升。",
+      "这项条件只涉及体积。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "方法说明把哪种情况归为 «obstrucción persistente»？",
+     "o": [
+      "任何在试验开始时发现的堵塞",
+      "连续冲洗两次后仍存在的部分堵塞",
+      "连续冲洗两次后才完全堵死的导管"
+     ],
+     "a": 1,
+     "why": [
+      "定义还要求核对第二次冲洗结束时的状态。",
+      "原文同时限定了堵塞程度和判定时点。",
+      "原文用 parcial 限定为部分堵塞。"
+     ],
+     "lines": [
+      [
+       "Nota metodológica sobre el ensayo de drenaje del patio.",
+       "庭院排水试验方法说明。"
+      ],
+      [
+       "El término «obstrucción persistente» designa un bloqueo parcial del conducto que sigue presente al término de dos enjuagues consecutivos.",
+       "“持续性堵塞”指连续冲洗两次后仍存在的导管部分堵塞。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "报告应如何给这次堵塞归类？",
+     "o": [
+      "归入，因为第一次冲洗后仍有堵塞。",
+      "归入，因为必须冲洗两次才疏通。",
+      "排除，因为第二次冲洗结束时导管已畅通。"
+     ],
+     "a": 2,
+     "why": [
+      "第一次冲洗后的状态不足以满足定义。",
+      "用过两次冲洗并不能证明冲洗结束时还有堵塞。",
+      "第二次冲洗结束时已无堵塞，决定归类的特征不成立。"
+     ],
+     "lines": [
+      [
+       "En la serie de prueba, uno de los conductos seguía parcialmente bloqueado tras el primer enjuague, pero quedó libre al concluir el segundo.",
+       "在这组试验中，一根导管第一次冲洗后仍有部分堵塞，第二次冲洗结束时已经畅通。"
+      ],
+      [
+       "El rasgo distintivo de la categoría es que el bloqueo parcial subsista al concluir el segundo enjuague.",
+       "这类堵塞的区别特征是第二次冲洗结束时仍有部分堵塞。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究组把什么量记为排水能力的指标？",
+     "o": [
+      "阀门打开后前 30 秒内实际收集的水量，以升计。",
+      "试验开始时水箱里的十升水。",
+      "排完十升水所需的时间，以秒计。"
+     ],
+     "a": 0,
+     "why": [
+      "指标是固定时段内的出水体积，结果单位是升。",
+      "十升是每次测量的起始条件。",
+      "时间在这里用于限定观测时段。"
+     ],
+     "lines": [
+      [
+       "La capacidad de evacuación se mide mediante la recogida del agua que sale del conducto durante los treinta segundos posteriores a la apertura de la válvula.",
+       "排水能力的测量方式是收集阀门打开后 30 秒内从导管流出的水。"
+      ],
+      [
+       "Se parte siempre de diez litros en el depósito de entrada y se toma como indicador el volumen recogido, expresado en litros.",
+       "每次都从进水箱里有十升水的状态开始，以收集到的体积作为指标，单位为升。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "另一组把阀门打开前的准备时间也算进 30 秒。按说明应怎样修正？",
+     "o": [
+      "从进水箱装满时开始计时。",
+      "打开阀门时开始计时，测量前倒掉收集容器里的残水。",
+      "从第一次看见出水时开始计时，保留容器里的残水。"
+     ],
+     "a": 1,
+     "why": [
+      "装水和开阀是两个不同的时点。",
+      "这同时符合流程规定的计时起点和容器准备条件。",
+      "看见出水可能晚于开阀，残水也会混入这次的读数。"
+     ],
+     "lines": [
+      [
+       "El protocolo exige vaciar del recipiente colector el agua residual de la prueba anterior.",
+       "操作规程要求在测量前倒掉收集容器里上一次试验留下的水。"
+      ],
+      [
+       "Para que las lecturas sean comparables, el lapso de observación se cuenta desde el instante en que se abre la válvula.",
+       "为使各次读数可比，观测时段从阀门打开的那一刻算起。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «El término «obstrucción persistente» designa un bloqueo parcial que subsiste tras dos enjuagues» 中，哪一组正确区分了所属类别和区别特征？",
+     "o": [
+      "所属类别是“两次冲洗”；区别特征是“部分堵塞”。",
+      "所属类别是“部分堵塞”；区别特征是“两次冲洗后仍存在”。",
+      "所属类别是“导管”；区别特征是“能够排水”。"
+     ],
+     "a": 1,
+     "why": [
+      "冲洗次数参与限定判定条件。",
+      "un bloqueo parcial 给出类别，que 从句在类别内划出符合条件的情况。",
+      "定义要划分的对象是堵塞。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «La capacidad de evacuación se mide mediante la recogida del agua que sale en treinta segundos» 中，mediante 引出哪项信息？",
+     "o": [
+      "测量所得结果的单位",
+      "待测的抽象概念",
+      "取得指标值的操作"
+     ],
+     "a": 2,
+     "why": [
+      "结果单位在文中另用 en litros 交代。",
+      "待测概念由主语 la capacidad de evacuación 给出。",
+      "mediante 引出收集出水这一测量操作。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "定义术语并检验边界",
+     "ask": {
+      "t": "c",
+      "q": "«El término «entrega diferida» designa una entrega que se efectúa al menos veinticuatro horas después de la solicitud.» 正好 24 小时后交付是否符合定义？",
+      "o": [
+       "符合。",
+       "不符合。"
+      ],
+      "a": 0,
+      "why": [
+       "al menos 包含 24 小时这个界值。",
+       "只有把条件改成 más de veinticuatro horas，才会排除这个值。"
+      ]
+     },
+     "body": [
+      "先写所属类别，如 una entrega，再用 que 从句写出把该术语与同类其他成员区分开的条件。",
+      "应用定义时，先核对个案是否属于上位类别，再逐项检查区别特征。",
+      "看到 al menos、más de 或 al concluir 时，把临界值或判定时点直接与个案信息对照。"
+     ],
+     "ex": [
+      [
+       "El término «entrega diferida» designa una entrega que se efectúa al menos veinticuatro horas después de la solicitud.",
+       "“延后交付”指在提出申请至少 24 小时后进行的交付。"
+      ],
+      [
+       "La entrega efectuada exactamente veinticuatro horas después de la solicitud se ajusta a esa definición.",
+       "在提出申请正好 24 小时后进行的交付符合该定义。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "写出指标、测量方式和单位",
+     "ask": {
+      "t": "f",
+      "q": "用本课的方式介词补全方法说明。«La demora se mide ___ el registro del tiempo transcurrido.»",
+      "a": [
+       "mediante"
+      ],
+      "e": "mediante 直接接说明方法的名词短语 el registro del tiempo transcurrido。"
+     },
+     "body": [
+      "先写待测概念，再用 se mide mediante… 交代用什么操作取得观测值。",
+      "把观测对象、起止点或计算办法说明到别人可以照做的程度。需要固定的条件也要写明。",
+      "用 en litros、en segundos 等给结果标单位，并区分结果单位和观测时长。"
+     ],
+     "ex": [
+      [
+       "La demora se mide mediante el registro del tiempo transcurrido entre la solicitud y el inicio de la atención.",
+       "用提出申请到开始受理之间的用时来衡量延迟。"
+      ],
+      [
+       "El valor se expresa en segundos y se obtiene a partir de dos marcas de tiempo del mismo sistema.",
+       "结果以秒表示，通过同一系统中的两条时间记录得出。"
+      ]
+     ],
+     "err": [
+      [
+       "mediante de la recogida",
+       "mediante la recogida",
+       "mediante 后直接接名词短语。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "方法说明中的六个核心词",
+     "ask": {
+      "t": "c",
+      "q": "«El volumen recogido sirve de ___ de la capacidad de evacuación.» 要说明收集体积是用来表征排水能力的量，应选哪个词？",
+      "o": [
+       "protocolo",
+       "lapso",
+       "indicador"
+      ],
+      "a": 2,
+      "why": [
+       "protocolo 指规定操作步骤的规程。",
+       "lapso 指一段时间。",
+       "indicador 指用来表征或衡量某项概念的指标。"
+      ]
+     },
+     "body": [
+      "término 是术语，designar 表示术语指称什么，rasgo distintivo 是用于划分类别的区别特征。",
+      "indicador 是观察或计算得到的量，protocolo 规定取值步骤，lapso de observación 是实施观测的时间段。"
+     ],
+     "ex": [
+      [
+       "El rasgo distintivo de la categoría se precisa en la definición del término.",
+       "术语定义具体说明了该类别的区别特征。"
+      ],
+      [
+       "El protocolo fija el lapso de observación y especifica cómo se obtiene el indicador.",
+       "规程规定了观测时段，并说明如何得出指标值。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "要把“同一场测试中至少出现两次的故障”定义为 «fallo recurrente»，哪句保留了全部条件？",
+     "o": [
+      "El término «fallo recurrente» designa un fallo que se produce en dos pruebas distintas.",
+      "El término «fallo recurrente» designa un fallo que se produce más de dos veces en una misma prueba.",
+      "El término «fallo recurrente» designa un fallo que se produce al menos dos veces en una misma prueba."
+     ],
+     "a": 2,
+     "why": [
+      "把一次测试内的重复改成了跨测试发生。",
+      "más de dos veces 排除了正好两次。",
+      "既保留了正好两次的情况，也限定在同一场测试内。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "团队要用秒表测开门耗时。哪句交代了测量工具、起止点和结果单位？",
+     "o": [
+      "La duración de la apertura se mide mediante un cronómetro, desde que se pulsa el interruptor hasta que la puerta queda completamente abierta, y se expresa en segundos.",
+      "La duración de la apertura se mide mediante un cronómetro de precisión.",
+      "La duración de la apertura se expresa en segundos mediante un registro digital."
+     ],
+     "a": 0,
+     "why": [
+      "说明了计时工具、启动和停止计时的时点以及单位。",
+      "给了工具，起止点和结果单位仍待交代。",
+      "给了单位和记录方式，计时起止点仍不明确。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把 designar 改成陈述式现在时。«El término «lectura válida» ___ una lectura obtenida sin alterar el protocolo.»",
+     "a": [
+      "designa"
+     ],
+     "e": "主语的中心词 término 是单数，因此用 designa。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "用本课的方式介词补回漏掉的成分。«La capacidad de evacuación se mide ___ la recogida del agua que sale del conducto.»",
+     "a": [
+      "mediante"
+     ],
+     "e": "mediante 引出取得指标值的操作，直接接 la recogida。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "修订标点，保留定义。«El término «obstrucción persistente», designa un bloqueo parcial que subsiste tras dos enjuagues consecutivos.»",
+     "a": [
+      "El término «obstrucción persistente» designa un bloqueo parcial que subsiste tras dos enjuagues consecutivos.",
+      "Un bloqueo parcial que subsiste tras dos enjuagues consecutivos es lo que designa el término «obstrucción persistente»."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]esign",
+       "label": "用 designar 写出定义"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]l\\s+t[ée]rmino\\s+«obstrucci[oó]n\\s+persistente»,\\s+designa\\b",
+       "hint": "去掉把主语 El término «obstrucción persistente» 与谓语 designa 隔开的逗号。"
+      }
+     ],
+     "e": "引号标出术语，完整主语与谓语之间不加逗号。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "修订单复数一致，保留复数主语和原有测量方法。«Los volúmenes de salida se mide mediante la lectura de un recipiente graduado.»",
+     "a": [
+      "Los volúmenes de salida se miden mediante la lectura de un recipiente graduado.",
+      "Mediante la lectura de un recipiente graduado se miden los volúmenes de salida."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm](?:ed|id)",
+       "label": "用 medir"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "用 mediante 引出测量方法"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ll]os\\s+vol[úu]menes\\s+de\\s+salida\\s+se\\s+mide\\b",
+       "hint": "复数主语 los volúmenes de salida 对应 se miden。"
+      }
+     ],
+     "e": "无论 los volúmenes de salida 放在哪里，动词都用复数 se miden。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "排成一句定义，先引出术语，再写所属类别和区别特征。",
+     "p": [
+      "El término «lectura inválida» ",
+      "designa una observación ",
+      "obtenida fuera del lapso ",
+      "fijado por el protocolo."
+     ],
+     "a": "El término «lectura inválida» designa una observación obtenida fuera del lapso fijado por el protocolo.",
+     "e": "«una observación» 给出所属类别，«obtenida fuera del lapso fijado por el protocolo» 说明区别特征，即观测结果是在规程规定的时段之外取得的。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "规程明确规定了观测时段。用 protocolo 和 lapso。",
+     "a": [
+      "El protocolo especifica el lapso de observación.",
+      "En el protocolo se especifica el lapso de observación.",
+      "El lapso de observación se especifica en el protocolo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Pp]rotocolos?\\b",
+       "label": "用 protocolo"
+      },
+      {
+       "re": "\\b[Ll]apsos?\\b",
+       "label": "用 lapso"
+      }
+     ],
+     "e": "protocolo 是操作规程，lapso de observación 是规程规定的观测时段。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "剧场彩排记录",
+     "q": "用 «El término X designa…» 定义 «interrupción del ensayo»。它属于停顿，要求全体演员停下至少一分钟。在同一句中判断全体演员停下 59 秒是否符合。",
+     "need": [
+      {
+       "re": "\\b[Dd]esign",
+       "label": "用 designar 给术语下定义"
+      }
+     ],
+     "model": "El término «interrupción del ensayo» designa una pausa que obliga a todo el elenco a detenerse durante al menos un minuto, por lo que una pausa general de cincuenta y nueve segundos queda fuera de esa categoría.",
+     "e": "定义须同时写出谁停下以及最短时长。59 秒达不到一分钟。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把速记 «resultado expresado / litros» 写成正文，补上表示结果单位的介词。«El resultado se expresa ___ litros.»",
+     "a": [
+      "en"
+     ],
+     "e": "用 expresarse en 加单位，说明结果按什么单位报告。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "同一份规程给出导管的区别特征、观测时段和一个排水能力指标。编辑要在数据表里加一列填指标值，应选哪一项？",
+     "o": [
+      "第二次冲洗后是否仍有部分堵塞",
+      "开阀到停止收集之间的 30 秒",
+      "开阀后 30 秒内收集到的水量，单位为升"
+     ],
+     "a": 2,
+     "why": [
+      "这用于按定义归类堵塞。",
+      "这规定每次观测持续多久。",
+      "这个体积值是规程用来衡量排水能力的指标。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "数字资料编目",
+     "q": "编目规程要求人工核对后才归入“已核对”类。某条记录仅获系统自动编号。用 protocolo 写一句归类意见。",
+     "need": [
+      {
+       "re": "\\b[Pp]rotocolos?\\b",
+       "label": "用 protocolo 指明判定依据"
+      }
+     ],
+     "model": "Según el protocolo, una ficha que solo ha recibido un número automático queda fuera de la categoría de fichas verificadas.",
+     "e": "编号和核对是不同的操作。该记录缺少规程要求的人工核对。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "在那段时间内没有人工干预，是该流程的区别特征。用 lapso 和 distintivo。",
+     "a": [
+      "La ausencia de intervención manual durante ese lapso es el rasgo distintivo del procedimiento.",
+      "El rasgo distintivo del procedimiento es la ausencia de intervención manual durante ese lapso."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ll]apsos?\\b",
+       "label": "用 lapso 表示时段"
+      },
+      {
+       "re": "\\b[Dd]istintiv[oa]s?\\b",
+       "label": "用 distintivo 表示区别特征"
+      }
+     ],
+     "e": "durante ese lapso 限定无人工干预的时段，rasgo distintivo 点出据以区分流程的特征。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把 «La rapidez de apertura se mide mediante un dispositivo» 改成可复测的方法句。用秒表，从按下开关计到门完全打开，以秒报告。",
+     "a": [
+      "La rapidez de apertura se mide mediante un cronómetro que registra, en segundos, el tiempo transcurrido desde que se pulsa el interruptor hasta que la puerta queda completamente abierta.",
+      "Mediante un cronómetro se mide la rapidez de apertura, expresada en segundos desde que se pulsa el interruptor hasta la apertura completa de la puerta."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm](?:ed|id)",
+       "label": "用 medir"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "用 mediante 引出计时方法"
+      },
+      {
+       "re": "\\b(?:[Ss]egundos?|s)\\b",
+       "label": "结果以秒表示"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Mm]ediante\\s+de\\s+(?:un|el)\\s+cron[oó]metro\\b",
+       "hint": "mediante 直接接 un cronómetro 或 el cronómetro。"
+      }
+     ],
+     "e": "把笼统的 dispositivo 换成秒表，写全计时起点、终点和单位。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "某导管在第二次冲洗结束时仍部分堵塞，第三次冲洗后畅通。在另一次标准排水测量中，开阀后前 30 秒收集到 7 升水。按试验说明应怎样记录？",
+     "o": [
+      "属于持续性堵塞，排水能力的指标值为 7 升。",
+      "不属于持续性堵塞，因为第三次冲洗后已畅通，指标值为 7 升。",
+      "属于持续性堵塞，排水能力的指标值为 30 秒。"
+     ],
+     "a": 0,
+     "why": [
+      "归类看第二次冲洗结束时的状态，指标取规定时段内收集的体积。",
+      "第三次冲洗的结果发生在定义规定的判定时点之后。",
+      "30 秒是观测时长，记录的指标值是 7 升。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "写作前核对条件。研究把 «gestión autónoma» 定义为个人在自助终端上无需他人协助即可办完的业务。工作人员帮用户完成第一步，用户独自完成其余步骤。应怎样归类？",
+     "o": [
+      "归入，因为用户完成了最后一步。",
+      "排除，因为办理过程有他人协助。",
+      "归入，因为工作人员只协助了第一步。"
+     ],
+     "a": 1,
+     "why": [
+      "定义考察整个办理过程。",
+      "第一步获得协助就已经不满足区别特征。",
+      "定义没有给第一步设置例外。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "自助终端可用性研究",
+     "n": 3,
+     "prompt": "为研究简报写三句西语。① 用 «El término X designa…» 定义 «gestión autónoma»，说明它是个人在自助终端上无需他人协助即可办完的业务。② 用 protocolo 判定一个只按终端提示操作就办完的个案。③ 用 «X se mide mediante…» 说明如何衡量 «agilidad de la tramitación»，取系统自动记录的点击 «Iniciar» 与屏幕出现确认提示的时间差，单位为秒。",
+     "need": [
+      {
+       "re": "\\b[Dd]esign",
+       "label": "① 用 designar 写出定义"
+      },
+      {
+       "re": "\\b[Pp]rotocolos?\\b",
+       "label": "② 用 protocolo 判定个案"
+      },
+      {
+       "re": "\\b[Mm](?:ed|id)",
+       "label": "③ 用 medir 引出指标"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "③ 交代取得指标值的方法"
+      },
+      {
+       "re": "\\b(?:[Ss]egundos?|s)\\b",
+       "label": "③ 写出秒这一结果单位"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Mm]ediante\\s+de\\s+la\\s+diferencia\\b",
+       "hint": "用 mediante la diferencia 直接引出计算方法。"
+      }
+     ],
+     "model": "El término «gestión autónoma» designa un trámite que una persona completa en el terminal sin ayuda de otra persona. Según el protocolo, el trámite que se completa siguiendo únicamente las instrucciones del terminal sí pertenece a esta categoría. La agilidad de la tramitación se mide mediante la diferencia, en segundos, entre las marcas de tiempo de la pulsación de «Iniciar» y de la aparición de la confirmación en pantalla.",
+     "e": "定义包含业务类别和全程无需他人协助这一特征。个案符合定义。两条时间记录的差值给出可复算的指标。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "按三项自查修订刚才的简报，再提交。",
+     "check": [
+      "定义中能划出所属类别和区别特征，并明确需要办完业务。",
+      "个案判断说明只按终端提示操作符合无需他人协助的条件。",
+      "方法句交代两条时间记录、取差的办法和秒这一单位。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "展览动线评估",
+     "q": "用 «X se mide mediante…» 写一句方法说明。研究用绕行长度衡量展厅参观路线的绕行程度。按同一张比例图计算入口到出口的标示路线长度与两地直线距离，取两者的差，结果以米表示。",
+     "need": [
+      {
+       "re": "\\b[Mm](?:ed|id)",
+       "label": "用 medir 说明如何衡量绕行程度"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "用 mediante 引出计算办法"
+      },
+      {
+       "re": "\\b(?:[Mm]etros?|m)\\b",
+       "label": "结果以米表示"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Mm]ediante\\s+de\\s+la\\s+diferencia\\b",
+       "hint": "写 mediante la diferencia，删去 mediante 后多余的 de。"
+      }
+     ],
+     "model": "El grado de desvío del recorrido se mide mediante la diferencia, en metros, entre la longitud del itinerario señalizado y la distancia en línea recta entre la entrada y la salida, calculadas sobre el mismo plano a escala.",
+     "e": "写清两条距离所用的共同起终点和比例图，并明确指标取两者相差的米数。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "选一组词补全研究简报。«El ___ fija las condiciones de la prueba y el volumen recogido sirve de ___ de la capacidad de evacuación.»",
+     "o": [
+      "protocolo / indicador",
+      "indicador / lapso",
+      "término / protocolo"
+     ],
+     "a": 0,
+     "why": [
+      "规程规定试验条件，收集体积是衡量排水能力的指标。",
+      "指标是观测值，lapso 表示时段，不能指这里的体积。",
+      "término 用于命名概念，protocolo 指操作规程。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "«El término «parada prolongada» designa una interrupción del servicio que dura más de diez minutos.» 有一次服务正好中断十分钟，应怎样归类？",
+     "o": [
+      "归入，因为十分钟已经达到定义的界限。",
+      "排除，因为定义要求超过十分钟。",
+      "无法判断，因为不知道中断的原因。"
+     ],
+     "a": 1,
+     "why": [
+      "正好达到十分钟还不满足 más de。",
+      "个案属于服务中断，但不满足定义规定的时长。",
+      "定义给出的区别特征是时长，原因不影响本题的判断。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "食堂供餐评估",
+     "q": "用 «X se mide mediante…» 写一句话，说明如何用候餐时长衡量供餐的及时性。对每位用餐者从加入队列计到领到餐食，用计时器记录，以分钟报告。",
+     "need": [
+      {
+       "re": "\\b[Mm](?:ed|id)",
+       "label": "用 medir 说明如何衡量供餐及时性"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "用 mediante 引出计时方法"
+      },
+      {
+       "re": "\\b[Mm]in(?:utos?)?\\b",
+       "label": "结果以分钟表示"
+      }
+     ],
+     "model": "La puntualidad del servicio de comedor se mide mediante el cronometraje del tiempo que transcurre, para cada comensal, entre su incorporación a la fila y la entrega de la comida, expresado en minutos.",
+     "e": "明确按人计时，加入队列时开始，领到餐食时结束。分钟是候餐时长的单位。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "软件测试简报",
+     "q": "用 «El término X designa…» 定义 «incidencia repetida»，指在同一次操作会话中至少发生两次的故障。用同一句判断某故障在两次不同的会话中各出现一次是否符合。",
+     "need": [
+      {
+       "re": "\\b[Dd]esign",
+       "label": "用 designar 给术语下定义"
+      }
+     ],
+     "model": "El término «incidencia repetida» designa un fallo que se manifiesta al menos dos veces en una misma sesión, por lo que un fallo observado una sola vez en cada una de dos sesiones no reúne el requisito.",
+     "e": "定义须保留故障类别、次数下限和同一次会话三个要素。分属两次会话的故障次数不能相加后归类。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "仪器读数规程",
+     "q": "用 distintivo 和 lapso 写一句话，说明该流程的区别特征是两次读数都在同一观测时段内完成。",
+     "need": [
+      {
+       "re": "\\b[Dd]istintiv[oa]s?\\b",
+       "label": "用 distintivo 表示区别特征"
+      },
+      {
+       "re": "\\b[Ll]apsos?\\b",
+       "label": "用 lapso 表示观测时段"
+      }
+     ],
+     "model": "El rasgo distintivo del procedimiento es que ambas lecturas se toman dentro del mismo lapso de observación.",
+     "e": "用 ambas 或 las dos 保留“两次都”的范围，mismo lapso 说明共用一个观测时段。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "口述史整理进度简报",
+      "q": "研究组用每日完成转录的录音时长来评估转录进度。句中应选哪个词？«La duración de las grabaciones transcritas cada día se utiliza como ___ del avance de la transcripción.»",
+      "o": [
+       "término",
+       "indicador",
+       "protocolo"
+      ],
+      "a": 1,
+      "why": [
+       "término 用来命名概念。",
+       "已完成转录的时长是用来衡量进度的量。",
+       "protocolo 指执行或测量所依据的操作规程。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "车站出入口检修记录",
+      "q": "用 «El término X designa…» 定义 «reapertura inmediata»。它是关闭后最多一分钟就恢复通行的重新开放。在同一句中判断关闭正好 60 秒后恢复通行的个案。",
+      "need": [
+       {
+        "re": "\\b[Dd]esign",
+        "label": "用 designar 写出定义"
+       }
+      ],
+      "model": "El término «reapertura inmediata» designa la reanudación del acceso como máximo un minuto después del cierre, por lo que una reapertura al cabo de sesenta segundos sí cumple el criterio.",
+      "e": "como máximo 包含上限，60 秒正好等于一分钟。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "纸张回收站统计",
+      "q": "用 «X se mide mediante…» 写一句方法说明，说明怎样衡量回收纸张的量。逐箱称空箱重量和装纸后的重量，两者相减，单位为千克。",
+      "need": [
+       {
+        "re": "\\b[Mm](?:ed|id)",
+        "label": "用 medir 引出回收量的测法"
+       },
+       {
+        "re": "\\b[Mm]ediante\\b",
+        "label": "用 mediante 说明怎样取得指标值"
+       },
+       {
+        "re": "\\b(?:[Kk]ilogramos?|[Kk]ilos?|kg)\\b",
+        "label": "结果以千克表示"
+       }
+      ],
+      "model": "La cantidad de papel recuperado se mide mediante el pesaje de cada caja antes y después de llenarla, y se expresa en kilogramos como la diferencia entre ambas lecturas.",
+      "e": "两次称量针对同一个箱子，相减后得到纸张的重量。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "码头运行观察记录",
+      "q": "填入本课表示一段时间的核心词。«Durante ese ___ de observación, el personal anotó cada maniobra de atraque.»",
+      "a": [
+       "lapso"
+      ],
+      "e": "lapso de observación 指实施观察的一段时间。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "设备借用记录审查",
+      "q": "用 «El término X designa…» 定义 «préstamo prorrogado»，指在原定到期日前已获延长的借用。在同一句中判断按时提出延期申请、但在原定到期日前一直未获批准的个案。",
+      "need": [
+       {
+        "re": "\\b[Dd]esign",
+        "label": "用 designar 写出类别及区别特征"
+       }
+      ],
+      "model": "El término «préstamo prorrogado» designa un préstamo cuyo vencimiento se amplía antes de la fecha límite inicial, de modo que solicitar una ampliación sin obtenerla antes de esa fecha no basta para clasificarlo así.",
+      "e": "定义看原定到期日前是否已实际获准延长。按时提交申请还不满足该条件。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "放映设备验收记录",
+      "q": "用 «X se mide mediante…» 说明如何衡量放映的连续性。只记录放映开始后前十分钟里因播放故障而出现的黑屏，把这些黑屏时长加总，以秒报告。",
+      "need": [
+       {
+        "re": "\\b[Mm](?:ed|id)",
+        "label": "用 medir 引出放映连续性的测法"
+       },
+       {
+        "re": "\\b[Mm]ediante\\b",
+        "label": "用 mediante 交代如何取得指标值"
+       },
+       {
+        "re": "\\b(?:[Ss]egundos?|s)\\b",
+        "label": "结果以秒表示"
+       }
+      ],
+      "model": "La continuidad de una proyección se mide mediante el registro del tiempo total de pantalla en negro por fallos de reproducción durante los diez primeros minutos, expresado en segundos.",
+      "e": "指标是指定时段内因故障发生的黑屏总时长。十分钟规定观测窗口，秒用于报告结果。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.3.2",
+   "title": "Diez puntos porcentuales, un 25 % de aumento",
+   "goal": "能在学术简报中区分百分点差值与相对变化，按共同分母报告和比较两组发生率，并准确使用六个核心词。",
+   "pre": [
+    "es.4.5.5 已学用 % 或 por ciento 在新闻正文中报告百分比。",
+    "es.1.8.2 已学用 mayor que／menor que 比较两个数值。",
+    "能把部分除以整体换算为百分比。"
+   ],
+   "scope": "用两期数据报告百分点差值和相对变化，再用同一统计口径下的两组数据换算并比较发生率。核心词用于统计简报和审阅批注。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 tasa、proporción、variación、relativo、comparable 和 incidencia。"
+    },
+    {
+     "id": "B",
+     "can": "用 aumentó／disminuyó en… puntos porcentuales 报告百分点差值，再以初期数值为基数，用 aumentó／disminuyó un… % 报告相对变化。"
+    },
+    {
+     "id": "C",
+     "can": "用 por cada… 把两组的事件发生率换到同一分母，并写一句比较。"
+    }
+   ],
+   "core": [
+    "tasa",
+    "proporción",
+    "variación",
+    "relativo",
+    "comparable",
+    "incidencia"
+   ],
+   "gloss": [
+    "comité",
+    "preliminar",
+    "consecutivo"
+   ],
+   "points": [
+    "两期百分比相减得到百分点差值。用 aumentó／disminuyó en… puntos porcentuales 报告差值的大小。",
+    "相对变化以初期数值为基数。用差值大小除以初值，再换成百分比，写作 aumentó／disminuyó un… %。初值为零时无法按此公式计算相对变化。",
+    "比较两组时，先确认事件口径、观察单位和观察期可比。分别用事件数除以本组总量，再乘以共同基数，用 por cada… 报告换算结果，然后比较。",
+    "proporción de… 描述部分占整体的份额。tasa de… 用于报告某事件的发生率，una incidencia 可指一宗异常。variación relativa 表示相对变化，tasas comparables 指可直接比较的发生率。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "上一学期学过百分比的写法。哪句适合写进正文？",
+     "o": [
+      "Se validó el 24 % de las solicitudes.",
+      "Se validó el 24 de las solicitudes.",
+      "Se validó el 24 por de las solicitudes."
+     ],
+     "a": 0,
+     "why": [
+      "百分比可写作 el 24 %。",
+      "24 后面缺少百分比单位。",
+      "拼写要用完整的 por ciento。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Una cuarta parte equivale al ___ %.（用数字填空。）",
+     "a": [
+      "25"
+     ],
+     "e": "四分之一写成百分数是 25%。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "80 份申请中有 12 份逾期。计算逾期百分比时，以哪个数作分母？",
+     "o": [
+      "12",
+      "80",
+      "100"
+     ],
+     "a": 1,
+     "why": [
+      "12 是逾期份数。",
+      "80 是本批申请的总数。",
+      "100 是百分比换算后的共同基数，原始分母是 80。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份初步简报在年度数据中追踪什么？",
+     "o": [
+      "送修电器中首次到访就修好的比例",
+      "修好后再次送修的电器数量",
+      "参加培训的维修人员比例"
+     ],
+     "a": 0,
+     "why": [
+      "原文把送交维修的电器作为总数，关注首次到访的维修结果。",
+      "再次送修在随后比较两个站点时才出现。",
+      "首段的统计对象是电器。"
+     ],
+     "lines": [
+      [
+       "Informe preliminar para el comité de la red municipal de reparación. Se examinan los resultados de dos ejercicios consecutivos, 2024 y 2025.",
+       "市政维修网络委员会初步简报。简报分析 2024 年和 2025 年两个连续年度的结果。"
+      ],
+      [
+       "Entre los aparatos admitidos, la proporción de los que se repararon en la primera visita pasó del 40 % al 50 %.",
+       "在接收的电器中，首次到访时修好的比例从 40% 升至 50%。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "简报中的 25% 以什么为基数？",
+     "o": [
+      "两期相差的 10 个百分点",
+      "2025 年的 50%",
+      "2024 年的 40%"
+     ],
+     "a": 2,
+     "why": [
+      "10 个百分点是要除以初期数值的差额。",
+      "50% 是期末数值。",
+      "用 10 除以 40，得到 25% 的相对增幅。"
+     ],
+     "lines": [
+      [
+       "La proporción aumentó en 10 puntos porcentuales. Si se toma como referencia el 40 % de 2024, aumentó un 25 %.",
+       "该比例上升了 10 个百分点。若以 2024 年的 40% 为基数，则相对增长了 25%。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "某台电器在交付后 30 天内因同一故障返修两次，计入几次？",
+     "o": [
+      "零次",
+      "一次",
+      "两次"
+     ],
+     "a": 1,
+     "why": [
+      "同一故障在观察期内再次出现，符合计入条件。",
+      "每台符合条件的电器只计一次。",
+      "每台电器只计首次符合条件的返修。"
+     ],
+     "lines": [
+      [
+       "Para comparar los centros de la Vega y del Prado en 2025, se consideró una incidencia el regreso de un aparato por la misma avería dentro de los treinta días siguientes a la entrega. Cada aparato se contó una sola vez.",
+       "为了比较 2025 年的贝加站和普拉多站，电器在交付后 30 天内因同一故障返修即计为一起事件。每台电器只计一次。"
+      ],
+      [
+       "En la Vega se registraron 18 incidencias entre 300 aparatos entregados, y en el Prado, 24 entre 600.",
+       "贝加站交付了 300 台，其中发生 18 起返修事件。普拉多站交付了 600 台，其中发生 24 起。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "统一分母后，比较结论是什么？",
+     "o": [
+      "普拉多站的返修率更高",
+      "两站的返修率相同",
+      "贝加站的返修率更高"
+     ],
+     "a": 2,
+     "why": [
+      "普拉多站的返修总数较大，换算后的发生率是每千台 40 起。",
+      "共同分母下的分子分别是 60 和 40。",
+      "每千台交付电器中，贝加站有 60 起，普拉多站有 40 起。"
+     ],
+     "lines": [
+      [
+       "La tasa de la Vega fue de 60 incidencias por cada mil aparatos entregados, frente a 40 por cada mil en el Prado.",
+       "贝加站每千台交付电器发生 60 起返修事件，普拉多站每千台发生 40 起。"
+      ],
+      [
+       "Por tanto, la tasa fue mayor en la Vega, pese a que el Prado registró más incidencias en total.",
+       "因此，贝加站的返修率更高，尽管普拉多站记录的返修事件总数更多。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "数值从 40% 升至 50%。哪句准确报告百分点差值？",
+     "o": [
+      "La proporción aumentó al 10 %.",
+      "La proporción aumentó en 10 puntos porcentuales.",
+      "La proporción aumentó un 10 %."
+     ],
+     "a": 1,
+     "why": [
+      "al 10 % 把 10% 写成了终值。",
+      "50 减 40 等于 10，差值的单位是百分点。",
+      "un 10 % 表示相对增幅为 10%，这里的相对增幅为 25%。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "核对比较句时，哪组数值可以直接用来判断两站的返修率高低？",
+     "o": [
+      "贝加站的 18 起与普拉多站的 24 起",
+      "贝加站每千台 60 起与普拉多站每千台 40 起",
+      "贝加站每千台 60 起与普拉多站每百台 4 起"
+     ],
+     "a": 1,
+     "why": [
+      "两站交付总量不同，原始次数适合比较事件总量。",
+      "两项都以 1 000 台交付电器为分母。",
+      "每千台和每百台的数值要先换到同一分母。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用百分点报告两期差值",
+     "ask": {
+      "t": "c",
+      "q": "比例从 55% 降至 44%。应怎样报告降幅的百分点数？",
+      "o": [
+       "Disminuyó en 11 puntos porcentuales.",
+       "Disminuyó en 20 puntos porcentuales.",
+       "Disminuyó al 11 %."
+      ],
+      "a": 0,
+      "why": [
+       "55 减 44 得 11 个百分点。",
+       "20 是相对于初值的降幅百分比。",
+       "al 11 % 会把 11% 写成终值，实际终值是 44%。"
+      ]
+     },
+     "body": [
+      "把两期百分比相减，差额用 puntos porcentuales 表示。",
+      "上升用 aumentó en…，下降用 disminuyó en…，随后写差值的绝对大小。",
+      "交代两个端点可写 del 55 % al 44 %。用 en 11 puntos porcentuales 报告两期数值相差多少。"
+     ],
+     "ex": [
+      [
+       "La proporción de expedientes completos aumentó en 8 puntos porcentuales, del 32 % al 40 %.",
+       "材料齐全的案卷比例从 32% 升至 40%，上升了 8 个百分点。"
+      ],
+      [
+       "La tasa de abandono disminuyó en 14 puntos porcentuales, del 70 % al 56 %.",
+       "退出率由 70% 降至 56%，下降了 14 个百分点。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用初期数值算相对变化",
+     "ask": {
+      "t": "f",
+      "q": "La tasa pasó del 50 % al 40 %. En términos relativos, disminuyó un ___ %.（用数字填空。）",
+      "a": [
+       "20"
+      ],
+      "e": "差值大小为 10 个百分点。10 除以 50 得 0.2，写成百分数是 20%。"
+     },
+     "body": [
+      "用两期差值的绝对值除以初期数值，再把所得比值换成百分数。",
+      "用 aumentó un… % 或 disminuyó un… % 报告相对变化。用 respecto del valor inicial 可明确参照。",
+      "初值为零时，仍可报告百分点差值。此时相对变化公式的分母为零，无法使用。",
+      "variación relativa 指相对变化，variación en puntos porcentuales 指百分点差值。"
+     ],
+     "ex": [
+      [
+       "Del 25 % al 30 %, la proporción aumentó en 5 puntos porcentuales y, en términos relativos, aumentó un 20 %.",
+       "该比例从 25% 升至 30%，增加了 5 个百分点，相对增长了 20%。"
+      ],
+      [
+       "La tasa pasó del 50 % al 40 % y disminuyó un 20 % respecto del valor inicial.",
+       "该发生率从 50% 降至 40%，较初值相对下降了 20%。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 por cada 统一发生率的分母",
+     "ask": {
+      "t": "c",
+      "q": "某站交付 250 台设备，有 15 台在规定时限内返修。按每台至多记一起计算，每百台发生多少起？",
+      "o": [
+       "15 incidencias por cada 100 aparatos entregados",
+       "6 incidencias por cada 100 aparatos entregados",
+       "60 incidencias por cada 100 aparatos entregados"
+      ],
+      "a": 1,
+      "why": [
+       "15 是实际记入的次数，原始分母是 250 台。",
+       "15 除以 250 再乘以 100，得到每百台 6 起。",
+       "60 是按每千台换算的结果。"
+      ]
+     },
+     "body": [
+      "两组都用事件次数除以各自的观察单位总数，再乘以同一个基数，例如 100 或 1 000。",
+      "用 por cada + 数量 + 观察单位写清分母。上下文明确时，两项可共用一个分母短语。",
+      "判断哪组更高时，用 la tasa fue mayor en… 或用 frente a 对照两个数值。",
+      "单次返修可记为 una incidencia。比较 tasa 时还要核对事件口径、观察单位和观察期是否一致。"
+     ],
+     "ex": [
+      [
+       "Por cada 100 envíos se registraron 6 incidencias en la ruta norte y 4 en la ruta sur.",
+       "每 100 件发货中，北线记录了 6 起异常，南线记录了 4 起。"
+      ],
+      [
+       "Con el mismo periodo de seguimiento, las tasas son comparables y la del centro norte es mayor.",
+       "随访期相同，两处的发生率可比，北站的发生率更高。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "简报要登记一宗因故障返修的事件。«La ficha recoge una ___ relacionada con el regreso del aparato por la misma avería.»",
+     "o": [
+      "incidencia",
+      "proporción",
+      "variación"
+     ],
+     "a": 0,
+     "why": [
+      "incidencia 可指记录在案的一起异常事件。",
+      "proporción 表示部分占整体的份额。",
+      "variación 表示数值或状态的变化。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两站观察的设备类型和返修口径相同。一站每台跟踪 30 天，另一站跟踪 90 天。直接比较前，应先统一什么？",
+     "o": [
+      "两站的返修次数",
+      "两站的初始设备数",
+      "两站的跟踪期长度"
+     ],
+     "a": 2,
+     "why": [
+      "次数是实际观测结果。",
+      "不同设备总数可通过换算处理。",
+      "更长的跟踪期给设备更多发生返修的时间。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "比例从 35% 降到 28%。把误写的 «un 7 %» 改成百分点表达。La proporción disminuyó ___.",
+     "a": [
+      "en 7 puntos porcentuales",
+      "en siete puntos porcentuales"
+     ],
+     "e": "35 减 28 等于 7，下降了 7 个百分点。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "发生率从 80% 降到 60%。把误填的 20 改成相对降幅数值。La tasa disminuyó un ___ %.（用数字填空。）",
+     "a": [
+      "25"
+     ],
+     "e": "差值是 20 个百分点，相对降幅为 20 除以 80，即 25%。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "La tasa pasó del 30 % al 36 % y aumentó un 6 %.",
+     "ins": "根据两期数值，用一句话报告上升的百分点数和相对于初期的增幅。",
+     "a": [
+      "La tasa aumentó en 6 puntos porcentuales y, en términos relativos, aumentó un 20 %.",
+      "Aumentó en seis puntos porcentuales y aumentó un veinte por ciento respecto del valor inicial.",
+      "La tasa aumentó un 20 % respecto del valor inicial y, en términos de diferencia absoluta, se elevó en 6 puntos porcentuales.",
+      "Del 30 % al 36 %, la tasa aumentó en 6 puntos porcentuales y, respecto al valor inicial, aumentó un 20 %."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]ument",
+       "label": "报告上升"
+      },
+      {
+       "re": "\\b[Ee]n\\b",
+       "label": "用 en 引出百分点差值"
+      },
+      {
+       "re": "\\b(?:6(?:[,.]0+)?|[Ss]eis)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+       "label": "6 个百分点"
+      },
+      {
+       "re": "\\b(?:20(?:[,.]0+)?|[Vv]einte)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+       "label": "相对变化 20 %"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+       "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+      }
+     ],
+     "e": "36 减 30 得 6 个百分点。6 除以 30 得 20%。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Sistema A: 12 fallos en 200 ciclos. Sistema B: 15 fallos en 500 ciclos. B tuvo una tasa de fallos mayor porque sumó más fallos.",
+     "ins": "两个系统采用同样的统计口径。用 por cada… 换算成每百次运行的故障数，再用一句话对比。",
+     "a": [
+      "El sistema A registró 6 fallos por cada 100 ciclos, frente a 3 en B.",
+      "Por cada cien ciclos, se registraron seis fallos en A y tres en B, de modo que A tuvo una tasa de fallos mayor.",
+      "La tasa de fallos fue menor en B, con tres por cada cien ciclos frente a seis en A.",
+      "B registró 3 fallos por cada 100 ciclos y A registró 6 en la misma base, por lo que la tasa fue mayor en A."
+     ],
+     "need": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+       "label": "用 por cada 引出共同分母"
+      },
+      {
+       "re": "\\b(?:100|[Cc]ien|[Cc]entenar)\\b",
+       "label": "换算到每 100 个观察单位"
+      },
+      {
+       "re": "\\b(?:6(?:[,.]0+)?|[Ss]eis)\\b",
+       "label": "A 的换算值为 6"
+      },
+      {
+       "re": "\\b(?:3(?:[,.]0+)?|[Tt]res)\\b",
+       "label": "B 的换算值为 3"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+       "hint": "cada 的词形固定，写 por cada。"
+      }
+     ],
+     "e": "两个系统分别为每百次运行 6 起和 3 起。A 的故障率更高。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "p": [
+      "En términos relativos, ",
+      "la tasa de devolución ",
+      "disminuyó ",
+      "un 20 %."
+     ],
+     "a": "En términos relativos, la tasa de devolución disminuyó un 20 %.",
+     "e": "句首的 En términos relativos 说明按初值计算。La tasa de devolución 是主语，disminuyó 后的 un 20 % 表示相对降幅。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "只有观察期等长，两组的发生率才可比。用 tasa 和 comparable。",
+     "a": [
+      "Las tasas de ambos grupos solo son comparables si los periodos de observación tienen la misma duración.",
+      "Solo si los períodos de observación duran lo mismo son comparables las tasas de los dos grupos.",
+      "Las tasas de los dos grupos son comparables únicamente si sus períodos de observación son de igual duración."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]asas?\\b",
+       "label": "用 tasa"
+      },
+      {
+       "re": "\\b[Cc]omparables?\\b",
+       "label": "用 comparable"
+      }
+     ],
+     "e": "用 tasas 指两组各自的发生率。comparable 修饰 tasas 时用复数 comparables。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "期刊投稿统计",
+     "q": "按同一口径统计，进入外审的稿件比例由 45% 降至 36%。为编辑简报写一句话，分别报告下降的百分点数和相对降幅。",
+     "need": [
+      {
+       "re": "\\b[Dd]isminu",
+       "label": "报告下降"
+      },
+      {
+       "re": "\\b[Ee]n\\b",
+       "label": "用 en 引出百分点差值"
+      },
+      {
+       "re": "\\b(?:9(?:[,.]0+)?|[Nn]ueve)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+       "label": "9 个百分点"
+      },
+      {
+       "re": "\\b(?:20(?:[,.]0+)?|[Vv]einte)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+       "label": "相对变化 20 %"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+       "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+      }
+     ],
+     "model": "La proporción de manuscritos enviados a evaluación externa disminuyó en 9 puntos porcentuales y, respecto del valor inicial, disminuyó un 20 %.",
+     "e": "差值为 9 个百分点，9 除以 45 得 20%。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "La variación ___ se calculó con respecto al valor de partida.（把草稿中的 «absoluta» 换成本课恰当的核心词词形。）",
+     "a": [
+      "relativa"
+     ],
+     "e": "初值作基数，得到 variación relativa。relativa 与阴性名词 variación 一致。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "甲从 10% 降至 8%，乙从 50% 降至 48%。哪条编辑意见正确？",
+     "o": [
+      "两组的百分点降幅相同，甲的相对降幅更大。",
+      "两组的百分点降幅和相对降幅都相同。",
+      "两组的百分点降幅相同，乙的相对降幅更大。"
+     ],
+     "a": 0,
+     "why": [
+      "两组均降 2 个百分点，但 2 除以 10 大于 2 除以 50。",
+      "相对降幅分别为 20% 和 4%。",
+      "甲的初值较小，同样的差值占初值的比例更大。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "公交运营简报",
+     "q": "同月同口径统计，北线计划发车 200 班，取消 8 班。南线计划发车 500 班，取消 10 班。用 por cada… 报告每百班计划发车中的取消班次，并用一句话比较两线。",
+     "need": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+       "label": "用 por cada 引出共同分母"
+      },
+      {
+       "re": "\\b(?:100|[Cc]ien|[Cc]entenar)\\b",
+       "label": "换算到每 100 个观察单位"
+      },
+      {
+       "re": "\\b(?:4(?:[,.]0+)?|[Cc]uatro)\\b",
+       "label": "北线每百班取消 4 班"
+      },
+      {
+       "re": "\\b(?:2(?:[,.]0+)?|[Dd]os)\\b",
+       "label": "南线每百班取消 2 班"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+       "hint": "cada 的词形固定，写 por cada。"
+      }
+     ],
+     "model": "Por cada cien salidas programadas, se cancelaron cuatro en la línea norte y dos en la línea sur, por lo que la tasa de cancelación fue mayor en el norte.",
+     "e": "按每百班比较，北线为 4 班，南线为 2 班。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "初步报告列出了两期之间的相对变化。用 variación relativa。",
+     "a": [
+      "El informe preliminar recoge la variación relativa entre ambos periodos.",
+      "En el informe preliminar figura la variación relativa entre los dos períodos.",
+      "La variación relativa entre ambos períodos se recoge en el informe preliminar."
+     ],
+     "need": [
+      {
+       "re": "\\b[Vv]ariaci[oó]n(?:es)?\\b",
+       "label": "用 variación"
+      },
+      {
+       "re": "\\b[Rr]elativ[oa]s?\\b",
+       "label": "用 relativo 的相应词形"
+      }
+     ],
+     "e": "可以让报告作主语，也可以用 se recoge 突出相对变化。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "La proporción pasó del 60 % al 48 %. Disminuyó en 20 puntos porcentuales y disminuyó al 12 %.",
+     "ins": "修正单位和数值，用一句话报告两种降幅。",
+     "a": [
+      "La proporción disminuyó en 12 puntos porcentuales y, en términos relativos, disminuyó un 20 %.",
+      "Disminuyó en doce puntos porcentuales y disminuyó un veinte por ciento con respecto al valor inicial.",
+      "En términos relativos disminuyó un 20 %, lo que equivale a decir que disminuyó en 12 puntos porcentuales."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]isminu",
+       "label": "报告下降"
+      },
+      {
+       "re": "\\b[Ee]n\\b",
+       "label": "用 en 引出百分点差值"
+      },
+      {
+       "re": "\\b(?:12(?:[,.]0+)?|[Dd]oce)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+       "label": "12 个百分点"
+      },
+      {
+       "re": "\\b(?:20(?:[,.]0+)?|[Vv]einte)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+       "label": "相对变化 20 %"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+       "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+      }
+     ],
+     "e": "60 减 48 得 12 个百分点。以 60 为基数，相对降幅是 20%。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "简报给出的精确发生率是 «30 incidencias por cada 1 000 envíos»，实际共发出 500 件货。由此可推出实际发生了几起异常？",
+     "o": [
+      "30 起",
+      "15 起",
+      "60 起"
+     ],
+     "a": 1,
+     "why": [
+      "30 是换算到每千件后的数值。",
+      "500 是共同基数的一半，因此实际发生了 15 起。",
+      "这里要从每千件折回 500 件，数值相应减半。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "比例从 48% 升至 60%。审阅简报时，哪一版可以保留？",
+     "o": [
+      "Aumentó en 12 puntos porcentuales y aumentó un 25 % respecto del valor inicial.",
+      "Aumentó en 25 puntos porcentuales y aumentó un 12 % respecto del valor inicial.",
+      "Aumentó en 12 puntos porcentuales y aumentó un 20 % respecto del valor inicial."
+     ],
+     "a": 0,
+     "why": [
+      "差值是 12 个百分点。12 除以 48 得 25%。",
+      "两种单位对应的数值写反了。",
+      "20% 来自 12 除以期末数值 60，应以 48 为基数。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "公共服务办理简报",
+     "n": 3,
+     "prompt": "为审阅委员会写三句可独立摘录的西语简报。按期补齐材料的申请比例从 60% 降到 45%。① 用 disminuyó en… puntos porcentuales 报告差值。② 用 disminuyó un… % 报告相对降幅。另有同季同口径的系统报错数据，Linar 的 300 份申请中有 12 份报错，Olmeda 的 500 份中有 15 份报错。③ 用 por cada… 在一句中写出两处每千份申请中的报错申请数，并指出哪处的报错率更高。",
+     "need": [
+      {
+       "re": "\\b[Dd]isminu",
+       "label": "报告下降"
+      },
+      {
+       "re": "\\b[Ee]n\\b",
+       "label": "用 en 引出百分点差值"
+      },
+      {
+       "re": "\\b(?:15(?:[,.]0+)?|[Qq]uince)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+       "label": "15 个百分点"
+      },
+      {
+       "re": "\\b(?:25(?:[,.]0+)?|[Vv]einticinco)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+       "label": "相对变化 25 %"
+      },
+      {
+       "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+       "label": "用 por cada 引出共同分母"
+      },
+      {
+       "re": "\\b(?:1[.,\\s]?000|[Mm]il|[Mm]illar)\\b",
+       "label": "换算到每 1 000 个观察单位"
+      },
+      {
+       "re": "\\b(?:40(?:[,.]0+)?|[Cc]uarenta)\\b",
+       "label": "Linar 每千份 40 份报错"
+      },
+      {
+       "re": "\\b(?:30(?:[,.]0+)?|[Tt]reinta)\\b",
+       "label": "Olmeda 每千份 30 份报错"
+      },
+      {
+       "re": "\\b[Ll]inar\\b",
+       "label": "写出 Linar"
+      },
+      {
+       "re": "\\b[Oo]lmeda\\b",
+       "label": "写出 Olmeda"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+       "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+      },
+      {
+       "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+       "hint": "cada 的词形固定，写 por cada。"
+      }
+     ],
+     "model": "La proporción de solicitudes subsanadas a tiempo disminuyó en 15 puntos porcentuales. Respecto del valor inicial, la proporción de solicitudes subsanadas a tiempo disminuyó un 25 %. Por cada mil solicitudes se registraron 40 solicitudes con errores de carga en Linar y 30 en Olmeda, de modo que la tasa fue mayor en Linar.",
+     "e": "前两句分别交代 15 个百分点和 25% 的相对降幅。第三句可共用分母，比较方向以换算所得的 40 和 30 为依据。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈修订上一屏的三句简报，逐项核对后再提交。",
+     "check": [
+      "第一句用 en 引出 15 puntos porcentuales，动词表达下降。",
+      "第二句以 60% 为基数，报告 25% 的相对降幅。",
+      "第三句用 por cada 明确分母为 1 000 份申请，把 40 和 30 分别归给 Linar 和 Olmeda。",
+      "比较结论写明 Linar 的报错率更高。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "读者服务通讯",
+     "q": "同月同口径统计，河畔馆 200 笔借阅中有 12 笔逾期，河谷馆 500 笔中有 25 笔逾期。用 tasa 和 por cada… 写一句通讯，按每百笔借阅报告逾期率并比较。馆名可写 Ribera 和 Vega。",
+     "need": [
+      {
+       "re": "\\b[Tt]asas?\\b",
+       "label": "用 tasa"
+      },
+      {
+       "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+       "label": "用 por cada 引出共同分母"
+      },
+      {
+       "re": "\\b(?:100|[Cc]ien|[Cc]entenar)\\b",
+       "label": "换算到每 100 个观察单位"
+      },
+      {
+       "re": "\\b(?:6(?:[,.]0+)?|[Ss]eis)\\b",
+       "label": "河畔馆每百笔 6 笔逾期"
+      },
+      {
+       "re": "\\b(?:5(?:[,.]0+)?|[Cc]inco)\\b",
+       "label": "河谷馆每百笔 5 笔逾期"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+       "hint": "cada 的词形固定，写 por cada。"
+      }
+     ],
+     "model": "La tasa de devolución fuera de plazo fue mayor en la Ribera, con seis devoluciones tardías por cada cien préstamos, frente a cinco por cada cien en la Vega.",
+     "e": "同一分母下，河畔馆为 6，河谷馆为 5。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "研究摘要要表达「有在线目录的分馆占全部分馆的份额」。选最贴切的词。",
+     "o": [
+      "proporción",
+      "incidencia",
+      "variación"
+     ],
+     "a": 0,
+     "why": [
+      "proporción 表达部分占整体的份额。",
+      "incidencia 可以指异常事件，这里谈的是目录覆盖的份额。",
+      "variación 指数值的变化，这里只问当前份额。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两个年度的修复率分别为 20% 和 28%。哪条简报准确区分了两种增幅？",
+     "o": [
+      "Aumentó en 8 puntos porcentuales y aumentó un 28 %.",
+      "Aumentó en 8 puntos porcentuales y aumentó un 40 %.",
+      "Aumentó en 40 puntos porcentuales y aumentó un 8 %."
+     ],
+     "a": 1,
+     "why": [
+      "28% 是修复率终值。",
+      "28 减 20 得 8 个百分点。8 除以 20 得 40%。",
+      "百分点值与相对增幅的值调换了。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "公共广播服务统计",
+     "q": "同一季度，甲台 300 次直播中有 27 次出现杂音，乙台 600 次直播中有 36 次出现杂音。用 por cada… 写一句，比较两台每百次直播中出现杂音的场次。台名可写 A 和 B。",
+     "need": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+       "label": "用 por cada 引出共同分母"
+      },
+      {
+       "re": "\\b(?:100|[Cc]ien|[Cc]entenar)\\b",
+       "label": "换算到每 100 个观察单位"
+      },
+      {
+       "re": "\\b(?:9(?:[,.]0+)?|[Nn]ueve)\\b",
+       "label": "甲台每百次有 9 次"
+      },
+      {
+       "re": "\\b(?:6(?:[,.]0+)?|[Ss]eis)\\b",
+       "label": "乙台每百次有 6 次"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+       "hint": "cada 的词形固定，写 por cada。"
+      }
+     ],
+     "model": "Por cada cien emisiones en directo se detectó ruido en nueve emisiones de la emisora A y en seis de la B, por lo que la tasa fue mayor en A.",
+     "e": "每百次直播中，甲台有 9 次出现杂音，乙台有 6 次。甲台的发生率更高。",
+     "ev": "C"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "q": "La proporción de entregas puntuales pasó del 80 % al 68 % y disminuyó un 12 %.",
+     "ins": "写一句更正，分别用百分点和相对百分比报告降幅。",
+     "a": [
+      "La proporción de entregas puntuales disminuyó en 12 puntos porcentuales y, en términos relativos, disminuyó un 15 %.",
+      "Disminuyó en doce puntos porcentuales y disminuyó un quince por ciento respecto del valor inicial.",
+      "Respecto del valor inicial disminuyó un 15 %, lo que equivale a decir que disminuyó en 12 puntos porcentuales."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]isminu",
+       "label": "报告下降"
+      },
+      {
+       "re": "\\b[Ee]n\\b",
+       "label": "用 en 引出百分点差值"
+      },
+      {
+       "re": "\\b(?:12(?:[,.]0+)?|[Dd]oce)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+       "label": "12 个百分点"
+      },
+      {
+       "re": "\\b(?:15(?:[,.]0+)?|[Qq]uince)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+       "label": "相对变化 15 %"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+       "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+      }
+     ],
+     "e": "准时交付的比例下滑 12 个百分点，12 除以 80 得 15%。",
+     "ev": "B"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "订阅服务审阅批注",
+     "q": "用 comparable 写一句，说明直接比较两项退订率时，需要统一观察期的长度和分母单位。",
+     "need": [
+      {
+       "re": "\\b[Cc]omparables?\\b",
+       "label": "用 comparable"
+      }
+     ],
+     "model": "Para que las tasas de cancelación de suscripciones sean comparables, los periodos de observación deben tener la misma duración y las tasas han de expresarse con la misma unidad en el denominador.",
+     "e": "用 tasas 作主语时，comparable 用复数 comparables。也可用单数 una tasa es comparable con la otra。",
+     "ev": "A"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "q": "Se anotó una ___ por cada paquete que llegó con la etiqueta ilegible.（用本课核心词补全，指一宗异常。）",
+      "a": [
+       "incidencia"
+      ],
+      "e": "una incidencia 指一宗登记在案的异常。",
+      "ctx": "包裹分拣质量记录",
+      "ev": "A"
+     },
+     {
+      "t": "free",
+      "ctx": "学校交换报名简报",
+      "q": "同口径统计，参加交换项目的学生比例从 16% 升到 20%。用一句话分别报告增加的百分点数和相对增幅。",
+      "need": [
+       {
+        "re": "\\b[Aa]ument",
+        "label": "报告上升"
+       },
+       {
+        "re": "\\b[Ee]n\\b",
+        "label": "用 en 引出百分点差值"
+       },
+       {
+        "re": "\\b(?:4(?:[,.]0+)?|[Cc]uatro)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+        "label": "4 个百分点"
+       },
+       {
+        "re": "\\b(?:25(?:[,.]0+)?|[Vv]einticinco)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+        "label": "相对变化 25 %"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+        "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+       }
+      ],
+      "model": "La proporción de estudiantes que participaron en intercambios aumentó en 4 puntos porcentuales y, respecto del valor inicial, aumentó un 25 %.",
+      "e": "差值是 4 个百分点。4 除以 16 得 25%。",
+      "ev": "B"
+     },
+     {
+      "t": "free",
+      "ctx": "设备生产质检",
+      "q": "同一批次，A 线生产 200 件，有 14 件未通过质检。B 线生产 600 件，有 18 件未通过。用 por cada… 写一句，按每百件报告两线的不合格件数并比较。",
+      "need": [
+       {
+        "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+        "label": "用 por cada 引出共同分母"
+       },
+       {
+        "re": "\\b(?:100|[Cc]ien|[Cc]entenar)\\b",
+        "label": "换算到每 100 个观察单位"
+       },
+       {
+        "re": "\\b(?:7(?:[,.]0+)?|[Ss]iete)\\b",
+        "label": "A 线每百件 7 件不合格"
+       },
+       {
+        "re": "\\b(?:3(?:[,.]0+)?|[Tt]res)\\b",
+        "label": "B 线每百件 3 件不合格"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+        "hint": "cada 的词形固定，写 por cada。"
+       }
+      ],
+      "model": "Por cada cien unidades examinadas, siete no superaron el control en la línea A y tres en la B, de modo que la tasa fue mayor en A.",
+      "e": "A 线每百件 7 件，B 线每百件 3 件。",
+      "ev": "C"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "zh": "我们用初值计算相对变化。用 variación relativa。",
+      "a": [
+       "Calculamos la variación relativa a partir del valor inicial.",
+       "Para calcular la variación relativa, tomamos como base el valor inicial.",
+       "Con el valor inicial como base, calculamos la variación relativa.",
+       "La variación relativa la calculamos a partir del valor inicial."
+      ],
+      "need": [
+       {
+        "re": "\\b[Vv]ariaci[oó]n(?:es)?\\b",
+        "label": "用 variación"
+       },
+       {
+        "re": "\\b[Rr]elativ[oa]s?\\b",
+        "label": "用 relativo 的相应词形"
+       }
+      ],
+      "e": "variación relativa 表达相对变化，valor inicial 交代计算所用的基数。",
+      "ctx": "评估手册",
+      "ev": "A"
+     },
+     {
+      "t": "free",
+      "ctx": "协会年度名册",
+      "q": "按同一口径，按期缴纳会费的会员比例由 75% 降至 60%。给年报写一句话，分别报告百分点降幅和相对降幅。",
+      "need": [
+       {
+        "re": "\\b[Dd]isminu",
+        "label": "报告下降"
+       },
+       {
+        "re": "\\b[Ee]n\\b",
+        "label": "用 en 引出百分点差值"
+       },
+       {
+        "re": "\\b(?:15(?:[,.]0+)?|[Qq]uince)\\b\\s+[Pp]untos\\s+[Pp]orcentuales\\b",
+        "label": "15 个百分点"
+       },
+       {
+        "re": "\\b(?:20(?:[,.]0+)?|[Vv]einte)\\b\\s*(?:%|[Pp]or\\s+[Cc]iento\\b)",
+        "label": "相对变化 20 %"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Pp]untos\\s+[Pp]orcentual\\b",
+        "hint": "多个百分点写作 puntos porcentuales，形容词也用复数。"
+       }
+      ],
+      "model": "La proporción de socios que pagaron la cuota a tiempo disminuyó en 15 puntos porcentuales y, en términos relativos, disminuyó un 20 %.",
+      "e": "差值为 15 个百分点。15 除以 75 得 20%。",
+      "ev": "B"
+     },
+     {
+      "t": "free",
+      "ctx": "展会扫码服务复盘",
+      "q": "同一时段，北门 500 次扫码中有 7 次需要人工处理，南门 1 000 次扫码中有 10 次。用 por cada… 写一句，比较每千次扫码中需要人工处理的次数。",
+      "need": [
+       {
+        "re": "\\b[Pp]or\\s+[Cc]ada\\b",
+        "label": "用 por cada 引出共同分母"
+       },
+       {
+        "re": "\\b(?:1[.,\\s]?000|[Mm]il|[Mm]illar)\\b",
+        "label": "换算到每 1 000 个观察单位"
+       },
+       {
+        "re": "\\b(?:14(?:[,.]0+)?|[Cc]atorce)\\b",
+        "label": "北门每千次有 14 次"
+       },
+       {
+        "re": "\\b(?:10(?:[,.]0+)?|[Dd]iez)\\b",
+        "label": "南门每千次有 10 次"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Pp]or\\s+[Cc]adas\\b",
+        "hint": "cada 的词形固定，写 por cada。"
+       }
+      ],
+      "model": "Por cada mil lecturas del código, la entrada norte requirió catorce intervenciones manuales y la entrada sur requirió diez, por lo que la tasa fue mayor en el norte.",
+      "e": "北门 7 除以 500 再乘 1 000 得 14。南门以 1 000 为原始分母，换算值为 10。",
+      "ev": "C"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.3.3",
+   "title": "Lo que permite afirmar el mapa térmico",
+   "goal": "能根据观察记录写明关联方向及妨碍因果判断的信息缺口，说明同一结果为何支持两种解释，并提出能够区分两者的追加观测。",
+   "pre": [
+    "能根据比较对象、测量单位和观察条件解读组间差异",
+    "能用条件式和条件从句说明追加观测可能得到的结果"
+   ],
+   "scope": "以市政热环境简报为主线，练习报告观察关联、说明因果判断的局限，并通过可比较的追加观测检验两种解释。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在研究简报中用对 vinculación、variable、mecanismo、observación、aislar、preliminar"
+    },
+    {
+     "id": "B",
+     "can": "用 X se asocia con Y 写明观察到的关联方向，并指出哪项信息缺失、因此无法作出什么因果判断"
+    },
+    {
+     "id": "C",
+     "can": "用 Los datos no permiten distinguir entre X e Y 写出两种解释，说明同一结果为何与两者相容，并提出有区分力的追加观测"
+    }
+   ],
+   "core": [
+    "vinculación",
+    "variable",
+    "mecanismo",
+    "observación",
+    "aislar",
+    "preliminar"
+   ],
+   "gloss": [
+    "trazado",
+    "ribera",
+    "térmico"
+   ],
+   "points": [
+    "用 «X se asocia con Y» 报告观察到的关联，动词随主语变为 se asocia 或 se asocian。用 mayor、menor、más、menos 等写明哪一组的结果更高或更低。",
+    "先点明具体缺项，再写它妨碍什么因果判断。本课缺少的是各路段到河流的距离，因此现有记录无法判定树荫是否造成气温差异。",
+    "用 «Los datos no permiten distinguir entre X e Y» 并列两种解释，再说明二者各自如何产生同一观察结果。第二项以 /i/ 音开头时用 e，如 «e intervenciones»。如果第二项以冠词 la 或 las 开头，则按冠词的起始音选择 y。",
+    "提出追加观测时，写清要比较什么、要保持什么条件相近，以及哪种结果会增强哪一种解释。",
+    "用 vinculación entre 描述关联，用 variable 和 mecanismo 分别说可记录的因素与可能产生结果的过程。observación preliminar 表示初步观察，aislar el efecto de 表示把某个因素的作用单独拿出来考察。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "两份简报分别用分钟和秒报告等候时间。直接比较前应先做什么？",
+     "o": [
+      "把时间换算成相同单位",
+      "各取一份简报中最大的数",
+      "把两份简报的数值相加"
+     ],
+     "a": 0,
+     "why": [
+      "对，统一单位后才能比较数值。",
+      "最大值仍以不同单位表示。",
+      "相加无法解决单位不一致的问题。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "补出条件式，说明拿到记录后可以做什么。«Si dispusiéramos de las fichas, ___ comprobarlo.»（poder，nosotros）",
+     "a": [
+      "podríamos"
+     ],
+     "e": "用 podríamos 说明获得记录后可以做的核查。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在 «Según el registro de junio, el aforo fue mayor los sábados» 中，«según el registro de junio» 交代了什么？",
+     "o": [
+      "这项说法所依据的记录",
+      "周六人更多的原因",
+      "所有周六的具体人数"
+     ],
+     "a": 0,
+     "why": [
+      "对，según 引出信息来源。",
+      "六月的记录是说法的出处。",
+      "句子报告了比较结果，未给出具体人数。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "市政团队如何让两组路段的现场读数可以比较？",
+     "o": [
+      "在同一时段和同一离地高度测两组的气温",
+      "只在河岸测气温，再用地图估算其他路段",
+      "上午测树多的路段，下午测树少的路段"
+     ],
+     "a": 0,
+     "why": [
+      "对，测量对象、时段和高度统一。",
+      "团队在两组路段都取了读数。",
+      "两组都在下午的同一时段取读数。"
+     ],
+     "lines": [
+      [
+       "Nota metodológica del mapa térmico. El equipo municipal seleccionó 48 tramos del trazado urbano, 24 con amplia cobertura de arbolado y 24 con escasa cobertura.",
+       "热环境地图的方法说明。市政团队从城市路网中选取了48个路段，其中24个树冠覆盖较广，24个树冠覆盖较少。"
+      ],
+      [
+       "En cuatro tardes calurosas se tomaron lecturas de la temperatura del aire en ambos grupos entre las dos y las cinco, con los aparatos a la misma altura sobre el suelo.",
+       "在四个炎热的下午，团队于两点到五点间测量两组路段的气温，仪器的离地高度保持一致。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "简报报告的组间关联方向是什么？",
+     "o": [
+      "树冠覆盖较广的路段气温较低",
+      "树冠覆盖较广的路段气温较高",
+      "两组路段的平均气温相同"
+     ],
+     "a": 0,
+     "why": [
+      "对，覆盖较广组为29,1度，覆盖较少组为31,4度。",
+      "这个说法把两组的数值颠倒了。",
+      "两组平均值相差2,3度。"
+     ],
+     "lines": [
+      [
+       "La temperatura media del aire fue de 29,1 grados en los tramos con amplia cobertura y de 31,4 grados en los de escasa cobertura.",
+       "树冠覆盖较广的路段平均气温为29.1度，覆盖较少的路段为31.4度。"
+      ],
+      [
+       "En los tramos estudiados, una mayor cobertura de arbolado se asocia con temperaturas más bajas. La vinculación se recoge en el mapa como un resultado preliminar.",
+       "在所考察的路段中，较高的树冠覆盖程度与较低的气温相关。地图将这一关联列为初步结果。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "审阅意见指出，哪项信息缺口使两种降温解释暂时难以区分？",
+     "o": [
+      "气温记录中缺少各路段到河道的距离",
+      "团队未记录两组的气温",
+      "市政地图未显示哪里树木集中"
+     ],
+     "a": 0,
+     "why": [
+      "对，树多的路段集中在河岸一带，逐路段距离有助于比较遮阴和近河的作用。",
+      "上一段已经给出两组的气温。",
+      "地图显示树木集中在河岸一带，气温记录缺的是逐路段的距离。"
+     ],
+     "lines": [
+      [
+       "Observación de la revisora. Los planos municipales sitúan buena parte del arbolado en la ribera, pero el registro de temperaturas no consigna la distancia de cada tramo al cauce.",
+       "审阅意见。市政地图显示不少树木集中在河岸一带，但气温记录未注明各路段离河道有多远。"
+      ],
+      [
+       "Los datos no permiten distinguir entre el efecto de la sombra del arbolado y el posible enfriamiento ligado a la cercanía del río. Ambos mecanismos podrían explicar por qué los tramos más arbolados resultaron más frescos.",
+       "现有数据无法区分树荫的作用和靠近河流可能带来的降温。这两种机制都可以解释为何树较多的路段气温较低。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按审阅意见补测后，哪种结果会增强树荫解释？",
+     "o": [
+      "离河一样远、路况相近时，树冠覆盖较广的路段仍然更凉",
+      "两种覆盖程度的路段都表现为越靠近河越凉，且同距离下两组读数接近",
+      "在原有气温记录上补画所有街道的名称"
+     ],
+     "a": 0,
+     "why": [
+      "对，控制近河距离后，气温差异仍随树冠覆盖程度而变。",
+      "这个结果更符合近河降温的解释。",
+      "街道名称本身无法检验两种解释。"
+     ],
+     "lines": [
+      [
+       "Para aislar el posible efecto de la sombra, se propone una observación adicional. Se cotejarían, a la misma hora, tramos con distinto arbolado a igual distancia del río y con pavimentos y anchuras de calle semejantes.",
+       "为了单独考察树荫可能产生的作用，审阅者提出追加观测。在同一时刻，对比离河同样远、路面和街宽相近、树冠覆盖不同的路段。"
+      ],
+      [
+       "Si persistiera la diferencia, cobraría fuerza la explicación ligada a la sombra. Si se atenuara y el aire fuera más fresco cerca del cauce con independencia del arbolado, ganaría peso la explicación fluvial.",
+       "如果组间差异依旧存在，树荫解释便更有说服力。如果差异缩小，而且无论覆盖程度如何，越靠近河道气温都越低，那么近河降温的解释便更有说服力。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句既报告了观察方向，又写清了为何无法把差异归因于树荫？",
+     "o": [
+      "Una mayor cobertura arbórea se asocia con temperaturas más bajas, pero sin la distancia al río de cada tramo no cabe atribuir la diferencia a la sombra.",
+      "La sombra explica por sí sola las temperaturas más bajas de los tramos arbolados.",
+      "La cobertura arbórea se asocia con la temperatura."
+     ],
+     "a": 0,
+     "why": [
+      "对，写明了覆盖较多时气温较低，也指出了缺少哪项资料。",
+      "现有记录无法支持单一机制的因果断言。",
+      "只说有关联，读者仍不知道方向和证据缺口。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "为何同一个较低的气温读数能够支持树荫和近河降温两种解释？",
+     "o": [
+      "树冠覆盖较广的路段多在近河地带，两种因素都可能带来较低气温",
+      "一条街只能受到一种降温因素影响",
+      "两个组的平均值不同，足以判断是哪个因素造成的"
+     ],
+     "a": 0,
+     "why": [
+      "对，两种条件在同一些路段出现，且各自都能解释偏低的读数。",
+      "两种机制可以在同一路段同时起作用。",
+      "均值差说明存在观察关联，区分机制还需要额外资料。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 se asocia con 写明关联方向",
+     "ask": {
+      "t": "c",
+      "q": "主语是 «las calles con más arbolado»。哪一项补全指定句型？«Las calles con más arbolado ___ temperaturas más bajas.»",
+      "o": [
+       "se asocian con",
+       "se asocia con",
+       "se asocian de"
+      ],
+      "a": 0,
+      "why": [
+       "对，复数主语用 se asocian，指定句型用 con 引出另一项。",
+       "复数主语要求 asocian。",
+       "这一搭配用 con。"
+      ]
+     },
+     "body": [
+      "用 «X se asocia con Y» 写出记录里一起出现的两项。单数主语用 se asocia，复数主语用 se asocian，回顾已完成的观察可用 se asoció 或 se asociaron。",
+      "把高低落到具体量上。«Una mayor cobertura se asocia con temperaturas más bajas» 写出了覆盖程度与气温的反向关系。",
+      "另写一处分句，点明缺少的变量和因此无法作出的归因。可用 «Sin información sobre…, no cabe atribuir… a…»。"
+     ],
+     "ex": [
+      [
+       "En los registros de la red, una mayor frecuencia de paso se asoció con esperas más cortas.",
+       "在公交线路记录中，班次越密集，等候时间越短。"
+      ],
+      [
+       "Sin conocer el número de viajeros por franja, no cabe atribuir esa diferencia únicamente a la frecuencia de paso.",
+       "缺少各时段的乘客人数，因此无法把这个差异仅归因于班次频率。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "列出两种解释，并设计可以区分它们的观测",
+     "ask": {
+      "t": "f",
+      "q": "补连词。«El registro no permite distinguir entre la apertura de más ventanillas ___ intervenciones en el sistema de citas.»",
+      "a": [
+       "e"
+      ],
+      "e": "intervenciones 以 /i/ 音开头，因此这里用 e。"
+     },
+     "body": [
+      "用 «Los datos no permiten distinguir entre X e Y» 并列两个同层级的解释，例如两个可能产生相同结果的机制。连词按后一项实际开头的读音选择，如 «e intervenciones» 和 «y las intervenciones»。",
+      "交代两种解释各自如何产生观察到的结果。如果两项变化同时发生，写明这种重合为什么使归因困难。",
+      "设计追加观测时，让一个因素发生变化，同时尽量把另一个因素保持在同一水平。再想一想，看到怎样的结果会使其中一种解释更可信。"
+     ],
+     "ex": [
+      [
+       "Los datos no permiten distinguir entre el efecto de abrir más ventanillas y el de reorganizar las citas, porque ambas medidas podrían acortar la espera.",
+       "两种措施都可能缩短等候时间，现有数据无法区分多开窗口的作用和重新安排预约的作用。"
+      ],
+      [
+       "Con el mismo número de ventanillas atendidas, una espera menor tras reorganizar las citas reforzaría la segunda explicación.",
+       "如果开放且有人员值守的窗口数量相同，重新安排预约后等候时间更短，就会增强第二种解释。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用研究词汇写出关联、机制与观察计划",
+     "ask": {
+      "t": "c",
+      "q": "要指可以记录为数值的「到河流的距离」，哪一个词最合适？«La distancia al río es una ___ que falta en el registro.»",
+      "o": [
+       "variable",
+       "observación",
+       "vinculación"
+      ],
+      "a": 0,
+      "why": [
+       "对，距离是对各路段可以单独记录的量。",
+       "observación 指观察行动或取得的观察结果。",
+       "vinculación 指两个现象之间的联系。"
+      ]
+     },
+     "body": [
+      "用 «vinculación entre X e Y» 写两个现象的联系。用 «una variable» 写可以记录或控制的因素，如 la distancia al río。",
+      "用 «un mecanismo» 说某个因素可能通过什么过程造成结果。用 «aislar el efecto de algo» 说明比较设计希望单独考察哪个因素的作用。",
+      "«Una observación preliminar» 指仍待后续核查的初步观察。提出下一次观测时，可以写 «una observación adicional»。"
+     ],
+     "ex": [
+      [
+       "La observación preliminar apunta a una vinculación entre el aislamiento acústico y la duración de las visitas.",
+       "初步观察显示，隔音与参观停留时间之间可能存在关联。"
+      ],
+      [
+       "Para aislar el efecto de esa variable, habrá que contrastar salas de aforo semejante y examinar el mecanismo que explicaría la diferencia.",
+       "要单独考察这一变量的作用，须比较容量相近的展厅，并研究可能解释差异的机制。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "研究小组说 «Es una observación preliminar»。在纪要中应怎样理解这句话？",
+     "o": [
+      "已有初步观察，仍有待后续核查",
+      "团队已经证实了造成差异的机制",
+      "团队已经完成所有补测"
+     ],
+     "a": 0,
+     "why": [
+      "对，preliminar 说明这项观察属于初步阶段。",
+      "是否验证机制还要看追加证据。",
+      "文本只说明当前观察是初步的。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "同一时段，树冠覆盖较广的路段平均气温29,1度，覆盖较少的路段31,4度。哪一句准确报告了方向？",
+     "o": [
+      "Una mayor cobertura de arbolado se asocia con temperaturas más bajas.",
+      "Una menor cobertura de arbolado se asocia con temperaturas más bajas.",
+      "Una mayor cobertura de arbolado se asocia con temperaturas más altas."
+     ],
+     "a": 0,
+     "why": [
+      "对，覆盖较广组的气温较低。",
+      "覆盖较少组的气温为31,4度。",
+      "这个说法把气温高低写反了。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "按本课句型补介词。«En el mapa térmico, los tramos más arbolados se asocian ___ temperaturas del aire más bajas.»",
+     "a": [
+      "con"
+     ],
+     "e": "在本课的 «asociarse con» 中，用 con 引出与路段特征关联的气温结果。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "校订连词。«La encuesta no permite distinguir entre cambios de diseño ___ intervenciones del personal.»",
+     "a": [
+      "e"
+     ],
+     "e": "intervenciones 的首音是 /i/，这里写 e。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订 «Una mayor cobertura de arbolado se asocia de temperaturas del aire más bajas.»，注明记录缺少各路段离河的距离，并说明因此无法把气温差异归因于树荫。",
+     "a": [
+      "Una mayor cobertura de arbolado se asocia con temperaturas del aire más bajas, pero el registro no consigna la distancia al río y no permite atribuir la diferencia a la sombra.",
+      "Con temperaturas del aire más bajas se asocia una mayor cobertura de arbolado. Sin la distancia al río de cada tramo, no cabe atribuir esa diferencia a la sombra.",
+      "En los tramos estudiados, una mayor cobertura arbórea se asoció con temperaturas del aire más bajas. El registro no indica la distancia al río, de modo que no se puede establecer si la sombra produjo la diferencia."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]soci[aáeéoó]\\w*",
+       "label": "用 asociar 的相应形式表达关联"
+      },
+      {
+       "re": "\\b[Cc]on\\b",
+       "label": "用 con 引出关联的另一项"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]e\\s+asocia\\s+de\\s+temperaturas\\b",
+       "hint": "报告这项关联时写 se asocia con temperaturas。"
+      }
+     ],
+     "e": "写出较高覆盖对应较低气温，并点明缺少哪项资料及受限的因果判断。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "原稿断言 «La sombra explica por sí sola las temperaturas más bajas.»。按地图资料，用 «Los datos no permiten distinguir entre…» 写出两种解释及其共同依据，再补一句说明应该测哪些路段。",
+     "a": [
+      "Los datos no permiten distinguir entre el efecto de la sombra y el enfriamiento por cercanía al río, pues los tramos más arbolados se concentran en la ribera. Para discriminar entre ambas explicaciones, se podrían comparar tramos con distinta cobertura a igual distancia del cauce.",
+      "Como buena parte del arbolado se concentra en la ribera, los datos no permiten distinguir entre el efecto de la sombra y el de la cercanía al río. Habría que medir la temperatura en tramos con y sin sombra situados a la misma distancia del río.",
+      "Los datos disponibles no nos permiten distinguir entre un efecto de la sombra y otro de la proximidad al cauce, ya que en la ribera coinciden ambas condiciones. Una comparación entre tramos de distinta cobertura a igual distancia del río ayudaría a diferenciarlos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "表明资料尚不足以区分"
+      },
+      {
+       "re": "\\b[Pp]ermit\\w*",
+       "label": "用 permitir 表示资料能支持的判断"
+      },
+      {
+       "re": "\\b[Dd]isting\\w*",
+       "label": "用 distinguir 表明需区分解释"
+      },
+      {
+       "re": "\\b[Ee]ntre\\b",
+       "label": "用 entre 引出两个解释"
+      }
+     ],
+     "e": "把树荫和近河作为两个机制。对比离河距离相同但遮阴程度不同的路段，为树荫解释提供一项可以核查的证据。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "商户的库存下降了。把需求上升和供应中断作为待区分的两个解释，拼成报告句。",
+     "p": [
+      "Los datos ",
+      "no permiten distinguir ",
+      "entre el aumento de la demanda ",
+      "e interrupciones del suministro."
+     ],
+     "a": "Los datos no permiten distinguir entre el aumento de la demanda e interrupciones del suministro.",
+     "e": "用 «entre» 引出需求上升和供应中断这两种解释。«interrupciones» 以 /i/ 音开头，因此用 «e» 连接。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "要单独考察树荫的作用，就必须记录各路段到河流的距离。请用 aislar。",
+     "a": [
+      "Para aislar el efecto de la sombra, hay que registrar la distancia de cada tramo al río.",
+      "Hay que registrar la distancia al río de cada tramo para aislar el efecto de la sombra.",
+      "Para poder aislar el efecto de la sombra, es necesario registrar en cada tramo la distancia al río."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]isl\\w*",
+       "label": "用 aislar 表达单独考察"
+      }
+     ],
+     "e": "用 «aislar el efecto de la sombra» 说明记录距离的目的。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学校期末报告",
+     "q": "参加辅导的学生期末成绩较高，报告未收录辅导前的成绩。用 «se asocia con» 写出方向，再指出缺哪项资料和因此无法确定的因果关系。",
+     "need": [
+      {
+       "re": "\\b[Aa]soci[aáeéoó]\\w*",
+       "label": "用 asociar 的相应形式报告关联"
+      },
+      {
+       "re": "\\b[Cc]on\\b",
+       "label": "用 con 引出关联的另一项"
+      }
+     ],
+     "model": "La asistencia a las tutorías se asoció con calificaciones más altas en el informe de fin de curso. Como faltan las calificaciones previas, no podemos determinar si las tutorías explican esa diferencia."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订 «El registro carece de un variable clave, la distancia al río.»，保留原句的信息，可调整语序。",
+     "a": [
+      "El registro carece de una variable clave, la distancia al río.",
+      "En el registro falta una variable clave, la distancia al río.",
+      "La distancia al río es una variable clave que falta en el registro."
+     ],
+     "need": [
+      {
+       "re": "\\b[Vv]ariables?\\b",
+       "label": "保留研究用词 variable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Uu]n\\s+variable\\s+clave\\b",
+       "hint": "variable 在这里是阴性名词，写 una variable clave。"
+      }
+     ],
+     "e": "用阴性名词搭配 «una variable clave» 指所缺的关键信息。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "市场外的早间噪声下降。货车改道和推迟第一批送货都可能解释这一点。哪项补查最能检验改道解释？",
+     "o": [
+      "在首批送货时间及货车数量相近的日期，对比改道与未改道时的早间噪声",
+      "把实行改道和延迟送货的日期合在一起求均值",
+      "统计一天中接到的全部咨询电话"
+     ],
+     "a": 0,
+     "why": [
+      "对，先约束送货时段和数量，再看路线变化是否仍伴随噪声差异。",
+      "合算后的均值仍混合了两种变化。",
+      "咨询量无法直接核查早间货车噪声。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政务中心服务评估",
+     "q": "办证等候时间缩短。同一周换了预约系统，窗口也加派了人手。用 «Los datos no permiten distinguir entre…» 说明两件事为何都能解释结果，再提出一项追加比较来检验系统的作用。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "表明资料尚不足以区分"
+      },
+      {
+       "re": "\\b[Pp]ermit\\w*",
+       "label": "用 permitir 表示证据能支持的判断"
+      },
+      {
+       "re": "\\b[Dd]isting\\w*",
+       "label": "用 distinguir 引出区分任务"
+      },
+      {
+       "re": "\\b[Ee]ntre\\b",
+       "label": "用 entre 并列解释"
+      }
+     ],
+     "model": "Los datos no permiten distinguir entre el efecto del nuevo sistema de citas y el refuerzo de personal, ya que ambos coincidieron y podían reducir la espera. Con una demanda similar, convendría comparar los tiempos con ambos sistemas manteniendo constante el número de ventanillas atendidas."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这是一项初步观察，河流的影响仍是一种可能的机制。请用 observación、preliminar 和 mecanismo。",
+     "a": [
+      "Es una observación preliminar y la influencia del río sigue siendo un mecanismo posible.",
+      "Se trata de una observación preliminar. La influencia del río sigue siendo un posible mecanismo.",
+      "La influencia del río sigue siendo un mecanismo posible, dado el carácter preliminar de la observación."
+     ],
+     "need": [
+      {
+       "re": "\\b[Oo]bservaci[oó]n(?:es)?\\b",
+       "label": "用 observación 表达观察"
+      },
+      {
+       "re": "\\b[Pp]reliminar(?:es)?\\b",
+       "label": "交代观察仍处于初步阶段"
+      },
+      {
+       "re": "\\b[Mm]ecanismos?\\b",
+       "label": "用 mecanismo 表达可能的作用过程"
+      }
+     ],
+     "e": "既可写 «una observación preliminar»，也可写 «el carácter preliminar de la observación»。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "展厅同时延长开放时间、增开入口，排队变短。校订 «Los datos no permiten distinguir entre la ampliación del horario y intervenciones en los accesos.»，写明两种变化都可能缩短排队，并建议一项追加比较。",
+     "a": [
+      "Los datos no permiten distinguir entre la ampliación del horario y las intervenciones en los accesos, porque ambas coincidieron y podrían acortar la cola. Conviene comparar jornadas de afluencia similar con horarios distintos y el mismo número de accesos habilitados.",
+      "Los datos no permiten distinguir entre la ampliación del horario e intervenciones en los accesos, puesto que ambos cambios se introdujeron a la vez y podían reducir la cola. Habría que comparar jornadas de igual horario y afluencia similar con uno y dos accesos abiertos.",
+      "No permiten distinguir los datos entre el efecto de las intervenciones en los accesos y el de la ampliación del horario, ya que los dos cambios coincidieron y podían reducir la cola. Podrían compararse jornadas de afluencia similar con el mismo horario y distinto número de accesos abiertos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "说明目前无法区分"
+      },
+      {
+       "re": "\\b[Pp]ermit\\w*",
+       "label": "用 permitir 说明证据局限"
+      },
+      {
+       "re": "\\b[Dd]isting\\w*",
+       "label": "用 distinguir 引出待区分的解释"
+      },
+      {
+       "re": "\\b[Ee]ntre\\b",
+       "label": "用 entre 列出两个解释"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Yy]\\s+intervenciones\\s+en\\s+los\\s+accesos\\b",
+       "hint": "直接接 intervenciones 时写 e intervenciones；加 las 时写 y las intervenciones。"
+      }
+     ],
+     "e": "可以固定开放时间比较入口数量，也可以固定入口数量比较不同开放时间。比较日的来访人数应当相近。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在展厅案例中，哪一项写出了一个能够解释排队为何缩短的机制？",
+     "o": [
+      "增开的入口使同一时刻可进场的人数增加",
+      "记录每日开放的入口数量",
+      "两项措施与排队变短出现在同一周"
+     ],
+     "a": 0,
+     "why": [
+      "对，给出了从增开入口到排队变短的作用过程。",
+      "这是记录一个变量的办法。",
+      "这是时间上的重合，仍需说明可能的作用过程。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "你要给市政简报编辑写校订意见。哪一项同时照顾了关联方向、两种解释和追加观测？",
+     "o": [
+      "报告树冠覆盖较广时气温较低，说明树荫和近河降温均与现有结果相容，再建议比较离河同样远但树冠覆盖不同的路段",
+      "直接把两组温差记为树荫的降温幅度，再建议复核小数位",
+      "只说存在差异，再建议到原有的树多近河路段多测一天"
+     ],
+     "a": 0,
+     "why": [
+      "对，这三项分别说明观察结果、解释局限和可进行的核查。",
+      "温差是观察到的组间差异，直接归因超出了材料提供的依据。",
+      "该意见省去了差异方向，而且补测仍把树多和近河放在一起。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "市政热环境简报校样",
+     "n": 3,
+     "prompt": "给编辑写三条独立的西语校订意见，每条一整句。① 用 «se asocia con» 报告树冠覆盖与气温的关联方向，并点明缺少各路段到河流的距离、无法据此把差异归因于树荫。② 用 «Los datos no permiten distinguir entre…» 列出两种解释，并说明它们为何都符合结果。③ 写明补测时要比较什么、保持什么条件相近，并指出哪种新增结果会支持其中一种解释。至少用一个本课核心词。",
+     "need": [
+      {
+       "re": "\\b[Aa]soci[aáeéoó]\\w*",
+       "label": "第①条用 asociar 表达关联"
+      },
+      {
+       "re": "\\b[Cc]on\\b",
+       "label": "第①条用 con 引出关联的另一项"
+      },
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "第②条指出资料局限"
+      },
+      {
+       "re": "\\b[Pp]ermit\\w*",
+       "label": "第②条用 permitir 表述证据限度"
+      },
+      {
+       "re": "\\b[Dd]isting\\w*",
+       "label": "第②条用 distinguir 引出解释"
+      },
+      {
+       "re": "\\b[Ee]ntre\\b",
+       "label": "第②条用 entre 并列解释"
+      },
+      {
+       "re": "\\b(?:[Vv]inculaci[oó]n(?:es)?|[Vv]ariables?|[Mm]ecanismos?|[Oo]bservaci[oó]n(?:es)?|[Aa]isl\\w*|[Pp]reliminar(?:es)?)\\b",
+       "label": "至少用一个本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]e\\s+asocia\\s+de\\s+temperaturas\\b",
+       "hint": "这里用 se asocia con temperaturas。"
+      },
+      {
+       "re": "\\b[Tt]emperaturas\\s+m[aá]s\\s+bajos\\b",
+       "hint": "temperaturas 是阴性复数，写 temperaturas más bajas。"
+      }
+     ],
+     "model": "En los tramos estudiados, una mayor cobertura de arbolado se asocia con temperaturas del aire más bajas, pero sin la distancia de cada tramo al río no cabe atribuir la diferencia a la sombra.\nLos datos no permiten distinguir entre el efecto de la sombra y el de la cercanía al río, pues la mayor presencia de árboles cerca del cauce hace que ambas explicaciones sean compatibles con el resultado.\nPara aislar el posible efecto de la sombra, compararía a la misma hora tramos semejantes a igual distancia del río y con distinta cobertura, pues si los más arbolados siguieran siendo más frescos, ganaría fuerza la explicación ligada a la sombra."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈，在原输入框逐条修订三句校订意见，再提交一次。",
+     "check": [
+      "第①句是否写清哪组气温较低，缺的是逐路段离河距离，以及因此无法作出的因果判断？",
+      "第②句是否说清树多和近河在部分路段同时出现，两种解释如何指向同一组低温读数？",
+      "第③句是否写清要比较不同的覆盖程度，同时保持离河距离和其他观测条件相近？你是否指出了哪种结果支持哪一种解释？",
+      "核心词搭配和主谓的单复数是否合适？entre 后两项之间的连词是否符合下一项首音？"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "旧铁路步道的周末客流简报",
+     "q": "步道装上新指示牌的那一周，周末临时集市也开了，行人数量随即上升。用 «Los datos no permiten distinguir entre…» 写明为什么两件事都可以解释增加，再写一项能区分它们的额外观测及其可能结果。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "表明资料尚不足以区分"
+      },
+      {
+       "re": "\\b[Pp]ermit\\w*",
+       "label": "用 permitir 表示证据限度"
+      },
+      {
+       "re": "\\b[Dd]isting\\w*",
+       "label": "用 distinguir 引出区分任务"
+      },
+      {
+       "re": "\\b[Ee]ntre\\b",
+       "label": "用 entre 并列解释"
+      }
+     ],
+     "model": "Los datos no permiten distinguir entre el efecto de la nueva señalización y el atractivo del mercado, ya que los dos cambios coincidieron y ambos podrían explicar el aumento de peatones. Compararía los recuentos de fines de semana sin mercado antes y después de colocar los carteles, con un tiempo similar. Si aumentaran también en esos fines de semana, ganaría peso la explicación ligada a la señalización."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "编辑要用一个核心名词表示两个现象的联系。«El informe señala una ___ entre la regularidad del servicio y la satisfacción de los usuarios.»",
+     "o": [
+      "vinculación",
+      "variable",
+      "mecanismo"
+     ],
+     "a": 0,
+     "why": [
+      "对，«vinculación entre X e Y» 指两个现象的联系。",
+      "variable 指能够记录或控制的一项因素。",
+      "mecanismo 指可能产生某个结果的过程。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "装隔音窗的阅览室内噪声读数较低，记录未注明各阅览室朝哪条街。哪一句完整报告了结果和证据缺口？",
+     "o": [
+      "Las ventanas insonorizadas se asocian con niveles de ruido más bajos, pero sin conocer la calle a la que da cada sala no cabe atribuirles la diferencia.",
+      "Las ventanas insonorizadas se asocian con niveles de ruido más altos, aunque no consta a qué calle da cada sala.",
+      "Las ventanas insonorizadas explican los niveles de ruido más bajos de todas las salas."
+     ],
+     "a": 0,
+     "why": [
+      "对，方向是较低，缺少朝向资料使隔音窗的作用无法从现有记录中判定。",
+      "把噪声方向写反了。",
+      "句子把观察结果写成因果结论，并把范围扩大到所有阅览室。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "仓库分拣评估",
+     "q": "新分拣线的误分件较少，新线也由更有经验的人员操作。用 «Los datos no permiten distinguir entre…» 写一句评估意见，说清为何两种解释都成立为可能性，并指出该如何追加比较。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "表明资料尚不足以区分"
+      },
+      {
+       "re": "\\b[Pp]ermit\\w*",
+       "label": "用 permitir 表示证据限度"
+      },
+      {
+       "re": "\\b[Dd]isting\\w*",
+       "label": "用 distinguir 引出待区分解释"
+      },
+      {
+       "re": "\\b[Ee]ntre\\b",
+       "label": "用 entre 并列解释"
+      }
+     ],
+     "model": "Los datos no permiten distinguir entre la mayor precisión de la línea nueva y la mayor experiencia de su personal, porque ambas podrían reducir los errores, y una comparación con los mismos operarios en ambas líneas y cargas semejantes permitiría comprobar si la diferencia se mantiene al igualar la experiencia."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "原稿写 «Recibir la mercancía a primera hora reduce la acumulación de cajas en la acera.»。观察显示早收货的商铺人行道上堆放的箱子较少，但记录缺少每家商铺的每日收货量。用 «se asocia con» 改成一句可发表的结果说明。",
+     "a": [
+      "La recepción de mercancías a primera hora se asocia con menos cajas acumuladas en la acera, pero sin conocer el volumen diario de entregas por comercio no puede determinarse si el horario explica la diferencia.",
+      "En los comercios observados, menos cajas acumuladas en la acera se asocian con la recepción temprana de mercancías, aunque el registro no indica el volumen diario de entregas por local y por tanto no permite atribuir la diferencia al horario.",
+      "La recepción temprana se asoció con una menor acumulación de cajas en la acera, si bien, al faltar el volumen de entregas de cada local, no puede establecerse un efecto causal del horario."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]soci[aáeéoó]\\w*",
+       "label": "用 asociar 的相应形式报告关联"
+      },
+      {
+       "re": "\\b[Cc]on\\b",
+       "label": "用 con 引出关联的另一项"
+      }
+     ],
+     "e": "保留早收货和少堆箱的关联方向，并写清缺少每日收货量使收货时段的作用暂时无法判定。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "骑行路线评估",
+     "q": "用 aislar 和 variable 给研究团队写一句提醒。为了单独考察新标识对骑行路线选择的作用，需要控制道路坡度。",
+     "need": [
+      {
+       "re": "\\b[Aa]isl\\w*",
+       "label": "用 aislar 表示单独考察作用"
+      },
+      {
+       "re": "\\b[Vv]ariables?\\b",
+       "label": "用 variable 表示需控制的因素"
+      }
+     ],
+     "model": "Para aislar el efecto de la nueva señalización sobre la elección de ruta, conviene controlar una variable como la pendiente de la vía."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "供货简报",
+      "q": "用本课表示两个现象之间联系的名词补空。«El informe apunta a una ___ entre la regularidad de los envíos y la continuidad de los pedidos.»",
+      "a": [
+       "vinculación"
+      ],
+      "e": "«vinculación entre» 引出有关联的两项。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "公寓声环境调查",
+      "q": "窗户朝内院的住宅收到的夜间噪声投诉较少，调查未记录哪些住宅装了双层玻璃。用 «se asocia con» 报告方向，并说明这一缺项如何限制对朝向的归因。",
+      "need": [
+       {
+        "re": "\\b[Aa]soci[aáeéoó]\\w*",
+        "label": "用 asociar 的相应形式报告关联"
+       },
+       {
+        "re": "\\b[Cc]on\\b",
+        "label": "用 con 引出关联的另一项"
+       }
+      ],
+      "model": "La orientación de las ventanas hacia el patio interior se asocia con menos quejas por ruido nocturno, pero, sin saber qué viviendas disponen de doble acristalamiento, no cabe atribuir la diferencia a la orientación."
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "展馆参观记录",
+      "q": "展厅新设座椅并同时提供语音导览，参观者停留得更久。用 «Los datos no permiten distinguir entre…» 说清两种解释为何都与结果相容，再说明怎样补查座椅的作用。",
+      "need": [
+       {
+        "re": "\\b[Nn]o\\b",
+        "label": "表明资料尚不足以区分"
+       },
+       {
+        "re": "\\b[Pp]ermit\\w*",
+        "label": "用 permitir 表示证据限度"
+       },
+       {
+        "re": "\\b[Dd]isting\\w*",
+        "label": "用 distinguir 表示需要区分"
+       },
+       {
+        "re": "\\b[Ee]ntre\\b",
+        "label": "用 entre 并列解释"
+       }
+      ],
+      "model": "Los datos no permiten distinguir entre el efecto de los bancos y el de las audioguías, ya que ambos se introdujeron a la vez y podrían prolongar la visita. Compararía salas de contenido semejante con la misma disponibilidad de audioguías y distinta dotación de bancos para ver si la diferencia persiste."
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "排练厅通风检查",
+      "zh": "还需要一次额外观测，以便单独考察通风的作用。请用 observación 和 aislar。",
+      "a": [
+       "Hace falta una observación adicional para aislar el efecto de la ventilación.",
+       "Para aislar el efecto de la ventilación, se necesita una observación adicional.",
+       "Se requiere una observación más para poder aislar el efecto de la ventilación."
+      ],
+      "need": [
+       {
+        "re": "\\b[Oo]bservaci[oó]n(?:es)?\\b",
+        "label": "用 observación 表示观测"
+       },
+       {
+        "re": "\\b[Aa]isl\\w*",
+        "label": "用 aislar 表示单独考察"
+       }
+      ],
+      "e": "可用 «una observación adicional» 或 «una observación más» 表达再观测一次。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "农田旱季调查",
+      "q": "旱季有防风林的地块土壤含水量较高，日志未记录每块地的灌溉量。用 «se asocia con» 写明方向，并指出因此无法对防风林作出什么因果判断。",
+      "need": [
+       {
+        "re": "\\b[Aa]soci[aáeéoó]\\w*",
+        "label": "用 asociar 的相应形式报告关联"
+       },
+       {
+        "re": "\\b[Cc]on\\b",
+        "label": "用 con 引出关联的另一项"
+       }
+      ],
+      "model": "La presencia de cortavientos se asoció con una mayor humedad del suelo en la estación seca, pero el registro no detalla cuánta agua de riego recibió cada parcela y, por ello, no puede establecerse si los cortavientos explican la diferencia."
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "展映中心票务复盘",
+      "q": "展映中心同时更新指示牌并增加现场引导，售票处的问询量减少。用 «Los datos no permiten distinguir entre…» 说明两种解释为何都能解释当前结果，并建议一项能检验指示牌作用的追加比较。",
+      "need": [
+       {
+        "re": "\\b[Nn]o\\b",
+        "label": "表明资料尚不足以区分"
+       },
+       {
+        "re": "\\b[Pp]ermit\\w*",
+        "label": "用 permitir 表示证据限度"
+       },
+       {
+        "re": "\\b[Dd]isting\\w*",
+        "label": "用 distinguir 表示需要区分"
+       },
+       {
+        "re": "\\b[Ee]ntre\\b",
+        "label": "用 entre 列出两个解释"
+       }
+      ],
+      "model": "Los datos no permiten distinguir entre el efecto de la nueva señalización y el de la ayuda prestada por el personal, pues ambas medidas coinciden y podrían reducir las consultas en taquilla. Compararía sesiones de afluencia similar con el mismo dispositivo de atención y distinta señalización para ver si la diferencia se mantiene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.3.4",
+   "title": "La ventaja del SMS, estrato por estrato",
+   "goal": "读懂市政文化中心的调查简报，用本课核心词报告总体差异在各组的表现，并根据抽样范围写明结论不能外推到哪里及其理由。",
+   "pre": [
+    "es.5.3.2：读懂以各组人数为分母的百分比，比较高低并计算百分点差值。",
+    "es.5.3.3：区分资料显示的结果与需要更多证据才能作出的判断。"
+   ],
+   "scope": "用汇总数据和按组列出的百分比报告同向、持平和反转，再根据纳入样本的对象、地点或时段限定结论的适用范围。持平指材料中报告的数值相同，本课聚焦描述性比较。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 estrato、segmentar、agregado、revertir、representativo、generalizar。"
+    },
+    {
+     "id": "B",
+     "can": "用 «La diferencia se mantiene en…» 点明与总体差异同向的组，另报持平组和反转组。"
+    },
+    {
+     "id": "C",
+     "can": "用 «Los resultados no son extrapolables a…» 点明无法外推的对象，并用实际抽样范围说明理由。"
+    }
+   ],
+   "core": [
+    "estrato",
+    "segmentar",
+    "agregado",
+    "revertir",
+    "representativo",
+    "generalizar"
+   ],
+   "gloss": [
+    "territorial",
+    "demográfico",
+    "exhaustivo"
+   ],
+   "points": [
+    "先写总体比较的方向，再按同样的顺序比各组的两个数值。用 «La diferencia se mantiene en…» 点出同向组。组内差值可以比总体差值大或小。",
+    "把持平组和反转组另列出来。可用 «Los porcentajes coinciden en…» 报告持平，用 «La ventaja se revierte en…» 报告反转，并写明反转后哪一方领先。",
+    "用 «Los resultados no son extrapolables a…» 写明外推目标，再交代样本实际覆盖的对象、地点或时段。extrapolable 随主语变单复数，外推目标用 a 引出。",
+    "汇总数据可写 datos agregados，按报名次数分组可写 segmentar por número de inscripciones，分出的一组是 un estrato。用 una muestra representativa de… 说明样本代表哪个总体，用 generalizar los resultados a… 说明结论要推广到哪里。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "同一份简报中，甲、乙两组的完成率分别是 62 % 和 56 %。怎样报告两组百分比相减所得的差值？",
+     "o": [
+      "甲高 6 %",
+      "甲低 6 个百分点",
+      "甲高 6 个百分点"
+     ],
+     "a": 2,
+     "why": [
+      "6 % 表示百分比，不能直接拿来报告两个百分比相减的结果。",
+      "甲组数值更高，方向写反了。",
+      "62 减 56 得 6，差值用百分点表示。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "甲组有 24 人完成，共 30 人。乙组有 36 人完成，共 60 人。哪组的完成率更高？",
+     "o": [
+      "甲组，80 % 高于 60 %",
+      "乙组，36 人多于 24 人",
+      "两组相同，完成的人数合计为 60"
+     ],
+     "a": 0,
+     "why": [
+      "分别用完成的人数除以本组总人数，就能比较。",
+      "完成的人数较多，完成率仍可能较低。",
+      "合计人数不能说明两组各自的完成率。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "两个班用了不同版本的线上表格，甲班提交率较高，材料未说明表格版本如何分配。哪项能直接写进结果栏？",
+     "o": [
+      "表格版本造成了提交率差异。",
+      "在记录中，甲班的提交率高于乙班。",
+      "下学期所有班级使用甲版时都会有更高的提交率。"
+     ],
+     "a": 1,
+     "why": [
+      "组间结果和现有分配信息不足以确定原因。",
+      "这句话只报告材料中实际观察到的高低。",
+      "材料记录的是这两个班，不能据此断定下学期所有班级的结果。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份市政简报纳入了哪些报名记录？",
+     "o": [
+      "三家市政文化中心九至十一月的成人免费活动报名记录",
+      "全市文化中心一整年的活动报名记录",
+      "同一文化中心九至十一月的全部付费活动报名记录"
+     ],
+     "a": 0,
+     "why": [
+      "对象、地点、时段和收费条件都与原文相符。",
+      "简报只涵盖三个中心和三个月。",
+      "简报纳入的是三个中心的免费活动。"
+     ],
+     "lines": [
+      [
+       "Para examinar la confirmación de plazas, la red de centros culturales municipales reunió 240 inscripciones de personas adultas en talleres gratuitos celebrados entre septiembre y noviembre en tres centros de la ciudad.",
+       "为了了解名额确认情况，市政文化中心网络汇集了本市三个中心九至十一月举办的成人免费活动的 240 条报名记录。"
+      ],
+      [
+       "Se incluyó una inscripción por persona. Cada participante recibió un único recordatorio, por SMS o por correo electrónico.",
+       "每人只计一条报名记录。每位参与者只收到一次提醒，渠道为短信或电子邮件。"
+      ],
+      [
+       "El informe compara el porcentaje de plazas confirmadas antes del cierre del plazo en cada canal.",
+       "简报比较两个提醒渠道各自在截止前确认名额的百分比。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "先看汇总结果，再看首次报名组。两个层面上，哪个渠道的确认率更高？",
+     "o": [
+      "汇总时短信更高，首次报名组邮件更高。",
+      "两个层面都是短信更高。",
+      "两个层面都是邮件更高。"
+     ],
+     "a": 1,
+     "why": [
+      "首次报名组的短信确认率是 90 %，高于邮件的 70 %。",
+      "总体是 65 % 对 60 %，首次报名组是 90 % 对 70 %，两次都是短信在前。",
+      "两个层面上邮件的确认率都较低。"
+     ],
+     "lines": [
+      [
+       "En los datos agregados, confirmaron su plaza 78 de las 120 personas avisadas por SMS (65 %) y 72 de las 120 avisadas por correo electrónico (60 %).",
+       "汇总数据显示，收到短信提醒的 120 人中有 78 人确认（65 %），收到电子邮件提醒的 120 人中有 72 人确认（60 %）。"
+      ],
+      [
+       "Al segmentar la muestra por el número de inscripciones previas en los últimos doce meses, se obtuvieron tres estratos, con 40 personas por canal en cada uno.",
+       "按过去十二个月的报名次数对样本分组，得到三个分层组，每组的两个提醒渠道各有 40 人。"
+      ],
+      [
+       "En el estrato de primera inscripción, sin inscripciones previas en ese período, confirmaron 36 de las 40 personas avisadas por SMS y 28 de las 40 avisadas por correo (90 % y 70 %, respectivamente).",
+       "首次报名组在这段时间内没有以往的报名记录。收到短信提醒的 40 人中有 36 人确认，收到邮件提醒的 40 人中有 28 人确认，分别是 90 % 和 70 %。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "与总体上短信领先的结果相比，偶尔报名组和经常报名组分别出现了什么情况？",
+     "o": [
+      "偶尔报名组短信仍领先，经常报名组持平。",
+      "偶尔报名组邮件领先，经常报名组短信仍领先。",
+      "偶尔报名组持平，经常报名组改为邮件领先。"
+     ],
+     "a": 2,
+     "why": [
+      "偶尔报名组两边都是 60 %，经常报名组的两个数值不同。",
+      "偶尔报名组两边一样，经常报名组是邮件较高。",
+      "偶尔报名组是 60 % 对 60 %，经常报名组是短信 45 %、邮件 50 %。"
+     ],
+     "lines": [
+      [
+       "La diferencia se mantiene en el estrato de primera inscripción, donde la ventaja del SMS asciende a veinte puntos porcentuales.",
+       "首次报名组仍呈现总体上的差异方向，短信在这一组领先二十个百分点。"
+      ],
+      [
+       "Entre quienes se habían inscrito una o dos veces, el porcentaje de confirmación fue del 60 % en ambos canales (24 de 40 en cada uno).",
+       "曾报名一至两次的人中，两个渠道的确认率都是 60 %（各为 40 人中的 24 人）。"
+      ],
+      [
+       "Entre quienes se habían inscrito al menos tres veces se revierte la ventaja del SMS. El correo alcanza el 50 % (20 de 40), frente al 45 % del SMS (18 de 40).",
+       "在曾报名至少三次的人中，短信的优势发生反转。邮件确认率为 50 %（40 人中的 20 人），短信为 45 %（40 人中的 18 人）。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者为什么同时限定了活动类别和地理范围？",
+     "o": [
+      "因为样本只覆盖本市三个中心的免费活动。",
+      "因为付费活动和外市活动的确认率都更低。",
+      "因为经常报名组中邮件的确认率较高。"
+     ],
+     "a": 0,
+     "why": [
+      "免费与本市三个中心分别是样本的活动类别和地理边界。",
+      "文中没有提供这两类活动的确认率。",
+      "组内哪个渠道领先，与哪些场所或活动被纳入样本是两个问题。"
+     ],
+     "lines": [
+      [
+       "Los resultados no son extrapolables a los talleres de pago ni a los de otros municipios, dado que solo se incluyeron talleres gratuitos de tres centros de una misma ciudad.",
+       "结论不能外推到付费活动或其他市镇的活动，因为研究只纳入了同一城市三个中心的免费活动。"
+      ],
+      [
+       "La cobertura territorial del registro se limita a esos tres centros. El registro tampoco constituye un censo exhaustivo de la red ni permite asegurar que la muestra sea representativa de todos sus perfiles demográficos.",
+       "记录的地理覆盖范围仅限这三个中心。这份记录既不是对整个中心网络的全面普查，也不足以确认样本能代表该网络中的各类人口群体。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "总体上短信领先 5 个百分点，首次报名组领先 20 个百分点。原文在描述什么意义上的「保持」？",
+     "o": [
+      "保持差值大小",
+      "保持哪个渠道领先",
+      "保持两个渠道各自的确认率"
+     ],
+     "a": 1,
+     "why": [
+      "5 和 20 表明差值大小有变化。",
+      "短信在总体和这个组里都领先，所以差异方向保持。",
+      "总体和这个组的两个确认率也分别不同。"
+     ],
+     "lines": [
+      [
+       "La diferencia se mantiene en el estrato de primera inscripción.",
+       "首次报名组仍呈现总体上的差异方向。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在原文的外推句中，a 引出的内容和 dado que 引出的内容分别是什么？",
+     "o": [
+      "a 引出样本来源，dado que 引出待验证的组内结果。",
+      "a 引出差异消失的组，dado que 引出反转的组。",
+      "a 引出外推目标，dado que 引出样本实际覆盖的范围。"
+     ],
+     "a": 2,
+     "why": [
+      "样本来源在 dado que 后说明。",
+      "这句话在划定抽样所能支持的结论范围。",
+      "付费活动和外市活动是目标，本市三个中心的免费活动是实际样本来源。"
+     ],
+     "lines": [
+      [
+       "Los resultados no son extrapolables a los talleres de pago ni a los de otros municipios, dado que solo se incluyeron talleres gratuitos de tres centros de una misma ciudad.",
+       "结论不能外推到付费活动或其他市镇的活动，因为研究只纳入了同一城市三个中心的免费活动。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "按总体方向读分层数据",
+     "ask": {
+      "t": "c",
+      "q": "总体上甲高于乙，某组中甲为 48 %、乙为 52 %。对这个组应怎样写？",
+      "o": [
+       "乙在该组领先，优势方向反转。",
+       "甲在该组仍领先，但领先幅度变小。",
+       "该组持平。"
+      ],
+      "a": 0,
+      "why": [
+       "在组内，乙的 52 % 高于甲的 48 %。",
+       "甲的数值低于乙。",
+       "两项数值相差 4 个百分点。"
+      ]
+     },
+     "body": [
+      "把同一结果的两个渠道按固定顺序比较，先判断总体哪方较高，再逐个判断组内哪方较高。",
+      "同向组可写 «La diferencia se mantiene en…»，也可以把 en 引出的组提前。前文若没交代总体方向，可先补出哪方领先。",
+      "值相同的组可写 «Los porcentajes coinciden»。反转组可写 «La ventaja se revierte»，再点明组内领先的一方。"
+     ],
+     "ex": [
+      [
+       "La diferencia global a favor de la cita previa se mantiene en el turno de mañana, aunque allí es de menor magnitud.",
+       "总体上预约方式更占优势的差异在上午班仍存在，只是差值较小。"
+      ],
+      [
+       "En el turno de tarde, ambos sistemas registran el mismo porcentaje. En el de noche se revierte la ventaja de la cita previa y queda por delante la atención sin cita.",
+       "下午班的两种方式百分比相同。晚班的预约优势发生反转，无预约方式领先。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "把外推边界和抽样依据写在一起",
+     "ask": {
+      "t": "f",
+      "q": "填入外推目标前的介词。«Los resultados no son extrapolables ___ los talleres de pago.»",
+      "a": [
+       "a"
+      ],
+      "e": "用 extrapolable a 加外推目标。"
+     },
+     "body": [
+      "用 «Los resultados no son extrapolables a…» 点名样本未覆盖且结论要推广到的对象。a 后接 el 时写 al。",
+      "写明哪项取样条件划出了边界，例如只调查某类机构、一个城市或某个时段。理由可以放在句首或句末。",
+      "extrapolable 是形容词。单数主语可写 «El resultado no es extrapolable»，复数主语可写 «Los resultados no son extrapolables»。"
+     ],
+     "ex": [
+      [
+       "El resultado no es extrapolable al turno de noche, pues el registro se limita al horario diurno.",
+       "该结果不能外推到晚班，因为记录仅覆盖白班时段。"
+      ],
+      [
+       "Dado que la encuesta solo abarcó centros urbanos, los resultados no son extrapolables a los centros rurales.",
+       "由于调查只覆盖了城市里的中心，结论不能外推到农村地区的中心。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "分组、汇总与代表性",
+     "ask": {
+      "t": "c",
+      "q": "研究者将报名记录按先前的报名次数划为三组。哪种西语写法准确描述了这一步？",
+      "o": [
+       "Generalizó los resultados a toda la red.",
+       "Revirtió el orden de las cifras.",
+       "Segmentó la muestra por número de inscripciones previas."
+      ],
+      "a": 2,
+      "why": [
+       "这说的是把结果推广到整个中心网络。",
+       "这说的是调换数值的次序。",
+       "segmentar por 用于交代分组所依据的条件。"
+      ]
+     },
+     "body": [
+      "用 segmentar la muestra por… 交代分组依据，分出的一组可称为 un estrato。把各组记录合在一起呈现时，可写 datos agregados。",
+      "用 revertirse 描述优势发生反转，例如 «se revierte la ventaja del SMS»。用它时，组内领先方与总体领先方相反。",
+      "representativo de… 回答样本能代表谁。generalizar los resultados a… 回答结论可推广到哪里。"
+     ],
+     "ex": [
+      [
+       "Al segmentar las respuestas por antigüedad, el patrón de los datos agregados solo se mantuvo en un estrato.",
+       "按资历对答复分组后，汇总数据的趋势只在一个组中保持。"
+      ],
+      [
+       "Para generalizar los resultados al conjunto de la red, habría que contar con una muestra representativa de los centros que la integran.",
+       "要把结果推广到整个网络，需要有能够代表网络内各中心的样本。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "总数据显示甲、乙分别为 74 %、66 %，周末组分别为 58 %、54 %。哪句话可以写入周末组的简报？",
+     "o": [
+      "La diferencia desaparece durante el fin de semana.",
+      "La diferencia se mantiene durante el fin de semana, aunque se reduce.",
+      "La ventaja se revierte durante el fin de semana."
+     ],
+     "a": 1,
+     "why": [
+      "周末组仍有 4 个百分点的差值。",
+      "甲在两个层面都较高，组内差值从总体的 8 个百分点缩至 4 个百分点。",
+      "周末组中仍是甲领先。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "一份报告只说回收了很多问卷，未交代样本来自哪些站点。哪句评语准确指出还要核查的信息？",
+     "o": [
+      "Hay que comprobar si la muestra es representativa del conjunto de los centros.",
+      "La muestra es representativa porque contiene muchas respuestas.",
+      "El resultado agregado ya es extrapolable a todos los centros."
+     ],
+     "a": 0,
+     "why": [
+      "应核查问卷的实际来源及抽样方式，才能判断样本是否能代表所有站点。",
+      "数量多本身不能保证代表性。",
+      "汇总结果的适用范围仍取决于取样。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "根据语境，从 agregado、representativo、territorial 中选词填空。«Al reunir, sin separar por centro, todas las respuestas de la muestra, se obtiene un resultado ___.»",
+     "a": [
+      "agregado"
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]gregad",
+       "label": "汇总用 agregado"
+      }
+     ],
+     "e": "把样本的答复合在一起得出的是 un resultado agregado。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "上午班仍是甲领先。用 mantenerse 的陈述式现在时填空。«La diferencia ___ en el turno de mañana.»",
+     "a": [
+      "se mantiene"
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]e\\s+mantiene\\b",
+       "label": "单数主语搭配 se mantiene"
+      }
+     ],
+     "e": "主语 la diferencia 是单数，用 se mantiene。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "改正 «La diferencia se mantiene en los tres estratos.» 总体上短信领先。首次报名组短信仍领先，偶尔报名组持平，经常报名组邮件领先。用 mantenerse 写同向组，另写其余两组，并用 revertirse 报告反转。",
+     "a": [
+      "La diferencia se mantiene en el estrato de primera inscripción. Entre quienes se inscriben ocasionalmente, ambos canales quedan igualados. Entre los habituales se revierte la ventaja del SMS.",
+      "En el estrato de primera inscripción se mantiene la diferencia. Hay empate en el de inscripción ocasional y la ventaja del SMS se revierte en el de inscripción habitual."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+       "label": "用 mantenerse 报告同向组"
+      },
+      {
+       "re": "\\b[Rr]e(?:v[eé]rt|vi[eé]rt|virt)",
+       "label": "用 revertirse 报告反转"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]a diferencia\\s+se mantienen\\s+en\\b",
+       "hint": "主语 la diferencia 是单数，写 se mantiene。"
+      }
+     ],
+     "e": "首次报名组才和总体方向一致。偶尔报名组是持平，经常报名组是邮件领先。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "修订 «Los resultados no son extrapolables los talleres de pago porque el estudio solo incluyó talleres gratuitos.» 保留无法外推的对象与理由。",
+     "a": [
+      "Los resultados no son extrapolables a los talleres de pago porque el estudio solo incluyó talleres gratuitos.",
+      "Como el estudio solo incluyó talleres gratuitos, los resultados no son extrapolables a los de pago.",
+      "No son extrapolables a los talleres de pago, ya que solo se incluyeron talleres gratuitos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "保留否定"
+      },
+      {
+       "re": "\\b[Ee]xtrapolabl",
+       "label": "用 extrapolable 表达外推边界"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]os resultados\\s+no\\s+son\\s+extrapolables\\s+los talleres de pago\\b",
+       "hint": "外推对象前要加 a，写 extrapolables a los talleres de pago。"
+      }
+     ],
+     "e": "a los talleres de pago 是外推的目标。porque 后面交代研究只纳入免费活动。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "把指定分层组放在句首，组成一句完整的简报。",
+     "p": [
+      "En el estrato de la mañana ",
+      "se mantiene ",
+      "la diferencia."
+     ],
+     "a": "En el estrato de la mañana se mantiene la diferencia.",
+     "e": "把 En el estrato de la mañana 放在句首，先交代分层组。主语 la diferencia 放在动词后，仍用单数 se mantiene。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "研究团队在汇总结果中报告了两个渠道之间的差异。用 agregado。",
+     "a": [
+      "El equipo de investigación informó de la diferencia entre los dos canales en el resultado agregado.",
+      "En los resultados agregados, el equipo investigador consignó la diferencia entre ambos canales.",
+      "El equipo dio cuenta de la diferencia entre los dos canales al presentar los datos agregados."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]gregad",
+       "label": "用 agregado 描述汇总结果"
+      }
+     ],
+     "e": "agregado 随名词变单复数，例如 el resultado agregado 或 los datos agregados。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "校园餐厅终端试用简报",
+     "q": "总体上，终端 A 的订单完成率高于终端 B。午餐时 A 仍较高，晚餐时两者相同。用 mantenerse 写明哪个餐段保持总体差异，再报告另一餐段的结果。",
+     "need": [
+      {
+       "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+       "label": "用 mantenerse 点明同向组"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]a diferencia\\s+se mantienen\\s+en\\b",
+       "hint": "主语 la diferencia 是单数，写 se mantiene。"
+      }
+     ],
+     "model": "La diferencia se mantiene a la hora del almuerzo, con un porcentaje más alto de pedidos completados en el terminal A. En la cena, ambos terminales registran el mismo porcentaje."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "样本只含公办中心。修订 «Los resultados son extrapolables a los centros privados, porque la muestra solo incluía centros públicos.» 保留事实，明确外推边界。",
+     "a": [
+      "Los resultados no son extrapolables a los centros privados porque la muestra solo incluía centros públicos.",
+      "Dado que la muestra solo incluía centros públicos, los resultados no son extrapolables a los privados.",
+      "A los centros privados no son extrapolables, pues el estudio solo abarcó centros públicos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "明确无法外推"
+      },
+      {
+       "re": "\\b[Ee]xtrapolabl",
+       "label": "用 extrapolable 表达界限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]os resultados\\s+no\\s+son\\s+extrapolable\\s+a\\b",
+       "hint": "和复数主语 los resultados 一致，写 extrapolables。"
+      }
+     ],
+     "e": "只抽取公办中心的记录，是这份研究不能把结论推广到私立中心的具体理由。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "甲渠道在两个组中分别有 9/10 和 45/90 的人完成操作。不分组地合并记录，哪个表述准确？",
+     "o": [
+      "El resultado agregado es del 70 %.",
+      "El resultado agregado es del 54 %.",
+      "El resultado del primer estrato es del 54 %."
+     ],
+     "a": 1,
+     "why": [
+      "70 % 是把两个组的百分比直接取平均值，两个组的人数不同。",
+      "合并后是 54 人完成，共 100 人，汇总结果为 54 %。",
+      "第一组是 9/10，即 90 %。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "博物馆导览登记",
+     "q": "登记只包括周六的带讲解参观。用含 no 和 extrapolable 的写法给报告补一句，限定结论对周一至周五参观的适用性，并说明依据。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "明确无法外推"
+      },
+      {
+       "re": "\\b[Ee]xtrapolabl",
+       "label": "用 extrapolable 划定边界"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]os resultados\\s+no\\s+son\\s+extrapolable\\s+a\\b",
+       "hint": "主语是 los resultados 时，写 extrapolables。"
+      }
+     ],
+     "model": "Los resultados no son extrapolables a las visitas de lunes a viernes, pues el registro solo recoge visitas guiadas de los sábados."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "将记录按报名次数分组有助于解读汇总结果。用 segmentar 或其派生名词，以及 agregado。",
+     "a": [
+      "Segmentar los registros por número de inscripciones ayuda a interpretar el resultado agregado.",
+      "Para interpretar los datos agregados, conviene segmentar los registros según el número de inscripciones.",
+      "La segmentación de los registros por número de inscripciones facilita la interpretación de los resultados agregados."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]egment",
+       "label": "写出按条件分组"
+      },
+      {
+       "re": "\\b[Aa]gregad",
+       "label": "写出要解读的是汇总结果"
+      }
+     ],
+     "e": "分组依据可用 por 或 según 引出。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "总体上短表单的完成率较高。上午两种表单持平，下午长表单较高。修订 «La diferencia se mantiene en el turno de tarde, donde el formulario breve va por delante.» 报告两个时段，并用 revertirse 写出反转。",
+     "a": [
+      "Por la mañana, los dos formularios registran el mismo porcentaje. Por la tarde se revierte la ventaja global del formulario breve y queda por delante el largo.",
+      "Por la tarde se revierte la ventaja global del formulario breve, ya que el largo queda por delante. Por la mañana hay empate."
+     ],
+     "need": [
+      {
+       "re": "\\b[Rr]e(?:v[eé]rt|vi[eé]rt|virt)",
+       "label": "用 revertirse 报告反转组"
+      }
+     ],
+     "e": "上午是持平。下午的比较方向反转，领先的是长表单。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "甲渠道在样本总体及三个分层组中均领先。调查只纳入市区站点。要把结论写成适用于郊区站点，眼下缺少什么？",
+     "o": [
+      "对同一批市区记录重新汇总。",
+      "对三个市区分层组重新命名。",
+      "关于郊区站点的数据或能支持外推的其他依据。"
+     ],
+     "a": 2,
+     "why": [
+      "重新汇总同一批记录不会增加郊区方面的证据。",
+      "组名改变后，样本地点仍然相同。",
+      "各组同向说的是样本内的结果，郊区站点需要有相应证据。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "给市政文化中心简报加一句边注。哪条既保留了反转组，又给出了材料支持的外推界限？",
+     "o": [
+      "El SMS queda por delante en los tres estratos, por lo que cabe extender el resultado a los talleres de pago.",
+      "Entre los participantes habituales queda por delante el correo. Los resultados no son extrapolables a los talleres de pago, pues solo se incluyeron talleres gratuitos.",
+      "Entre los participantes habituales queda por delante el correo. Los resultados no son extrapolables a los talleres de pago porque en ese estrato se invierte la ventaja del SMS."
+     ],
+     "a": 1,
+     "why": [
+      "经常报名组是邮件领先，且样本没有纳入付费活动。",
+      "邮件在经常报名组领先，免费活动的抽样条件也写清了。",
+      "反转确实发生了，但它不是无法外推到付费活动的取样理由。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "市政文化中心简报的三条结果摘录",
+     "n": 3,
+     "prompt": "根据课堂材料写三条可独立摘录的西语短讯。① 总体短信 65 %、邮件 60 %，用 agregado 报告总体，用 mantenerse 点出首次报名组同向。② 偶尔报名组两边都是 60 %，经常报名组短信 45 %、邮件 50 %，分别报告持平与反转，并用 revertirse。③ 用含 no 和 extrapolable 的一句话写明结论不能推广到付费活动，并交代纳入的活动类型。",
+     "need": [
+      {
+       "re": "\\b[Aa]gregad",
+       "label": "① 报告汇总差异"
+      },
+      {
+       "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+       "label": "① 点出同向组"
+      },
+      {
+       "re": "\\b[Rr]e(?:v[eé]rt|vi[eé]rt|virt)",
+       "label": "② 表述优势反转"
+      },
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "③ 明确无法外推"
+      },
+      {
+       "re": "\\b[Ee]xtrapolabl",
+       "label": "③ 用 extrapolable 写出边界"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(^|\\n)\\s*(?:[①②③]\\s*)?[Ll]os resultados\\s+no\\s+son\\s+extrapolables\\s+los talleres de pago\\b",
+       "hint": "在外推目标前加 a，写 a los talleres de pago。"
+      }
+     ],
+     "model": "① En los datos agregados, el SMS queda por delante del correo electrónico (65 % frente a 60 %). La diferencia se mantiene en el estrato de primera inscripción.\n② En el estrato de inscripción ocasional hay empate (60 % en ambos canales). En el de inscripción habitual se revierte la ventaja del SMS (45 % frente al 50 % del correo).\n③ Los resultados no son extrapolables a los talleres de pago, pues el estudio solo incluyó talleres gratuitos."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈修订三条短讯，把调整后的表述提交一次。",
+     "check": [
+      "① 总体确认率与渠道逐一对应，首次报名组写明为同向组。",
+      "② 偶尔报名组和经常报名组分开写，邮件明确为反转后领先的渠道。",
+      "③ a 后是付费活动，抽样理由写明只纳入免费活动。",
+      "核对 la diferencia se mantiene 与 los resultados no son extrapolables 的单复数。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "公共图书馆归还提醒",
+     "q": "图书馆简报显示，总体上短信提醒组的按时归还率高于邮件提醒组。短期借阅组仍是短信领先，长期借阅组两个渠道相同。用 mantenerse 报告同向组，再单列长期借阅组。",
+     "need": [
+      {
+       "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+       "label": "用 mantenerse 报告仍有总体差异的组"
+      }
+     ],
+     "model": "La diferencia se mantiene entre los préstamos de corta duración, con un porcentaje mayor de devoluciones puntuales tras el recordatorio por SMS. En los préstamos de larga duración, ambos canales registran el mismo porcentaje."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "依次为「汇总后的结果」「按报名次数划出的一组」「组内优势反转」挑选贴切的表述。",
+     "o": [
+      "resultado agregado / estrato / la ventaja se revierte",
+      "resultado representativo / estrato / la ventaja se mantiene",
+      "resultado agregado / muestra representativa / los resultados se generalizan"
+     ],
+     "a": 0,
+     "why": [
+      "agregado 描述汇总，estrato 指按条件分出的一组，se revierte 表示发生反转。",
+      "representativo 说的是代表性，se mantiene 指优势保持。",
+      "muestra representativa 指有代表性的样本，generalizar 指推广结果。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "总体上，甲比乙高 7 个百分点。按办公时段分组后，上午甲高 3 个百分点，中午持平，晚上乙高 2 个百分点。句子 «La diferencia se mantiene en…» 应点名哪个组？",
+     "o": [
+      "上午组和晚上组，因为两个组的差值都不为零。",
+      "上午组，因为甲在该组仍领先。",
+      "晚上组，因为该组的差异方向发生了变化。"
+     ],
+     "a": 1,
+     "why": [
+      "晚上组虽有差值，领先的一方已换成乙。",
+      "总体和上午组均为甲领先，差值大小可以不同。",
+      "晚上组应单列为反转组。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "博物馆预约网页评估",
+     "q": "总体上，新版网页的预约完成率高于旧版。按设备分组后，手机组仍是新版较高，电脑组两版相同，平板组旧版较高。用 mantenerse 点明同向组，再单列持平组和反转组。",
+     "need": [
+      {
+       "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+       "label": "用 mantenerse 点明同向组"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]a diferencia\\s+se mantienen\\s+en\\b",
+       "hint": "la diferencia 作主语时，用单数 se mantiene。"
+      }
+     ],
+     "model": "La diferencia se mantiene en el móvil, donde la versión nueva registra un porcentaje más alto de reservas completadas. En el ordenador se igualan los porcentajes, mientras que en la tableta la versión antigua queda por delante."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "大学图书馆使用调查",
+     "q": "图书馆问卷只访问了本科生。用含 no 和 extrapolable 的一句话，说明结论对研究生的适用界限，并交代依据。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "明确无法向目标群体外推"
+      },
+      {
+       "re": "\\b[Ee]xtrapolabl",
+       "label": "用 extrapolable 表述界限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ll]os resultados\\s+no\\s+son\\s+extrapolables\\s+(?:los estudiantes de posgrado|los posgraduados)\\b",
+       "hint": "外推目标前加 a，例如 a los estudiantes de posgrado。"
+      }
+     ],
+     "model": "Los resultados no son extrapolables a los estudiantes de posgrado, dado que solo se encuestó a estudiantes de grado."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "培训机构反馈审核",
+     "q": "一家培训机构把仅来自一个分部的反馈按班次分组。用 segmentar、representativo 和 generalizar 写一句审核意见，交代分组方式、样本代表性受到的限制，以及能否将结论推广到其余分部。",
+     "need": [
+      {
+       "re": "\\b[Ss]egment",
+       "label": "用 segmentar 交代分组依据"
+      },
+      {
+       "re": "\\b[Rr]epresentativ",
+       "label": "用 representativo 说明代表性"
+      },
+      {
+       "re": "\\b[Gg]enerali[zc]",
+       "label": "用 generalizar 交代推广范围"
+      }
+     ],
+     "model": "Segmentamos las respuestas por turno, pero, como todas proceden de una sola sede, no hay base para considerar que la muestra sea representativa del conjunto de la entidad ni para generalizar los resultados a las demás sedes."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "招聘会登记简报",
+      "q": "把上午和下午的登记记录合起来报告时，应怎样称呼这组汇总数据？",
+      "o": [
+       "datos representativos",
+       "datos agregados",
+       "estratos horarios"
+      ],
+      "a": 1,
+      "why": [
+       "是否代表目标总体还需要抽样依据。",
+       "agregados 表明两段的记录已合并呈现。",
+       "estratos horarios 指按时段划出的组。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "小额资助申请简报",
+      "q": "总体上，电子表单的申请填报完整率更高。个人申请中电子表单领先，集体申请中两种方式持平。修订 «La diferencia se mantiene en ambas categorías.» 用 mantenerse 点明同向类别，另报持平类别。",
+      "a": [
+       "La diferencia se mantiene en la categoría de ayudas individuales. En la categoría colectiva, ambas modalidades tienen el mismo porcentaje de solicitudes completas.",
+       "En las ayudas individuales se mantiene la diferencia a favor del formulario electrónico. En las colectivas, los porcentajes coinciden."
+      ],
+      "need": [
+       {
+        "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+        "label": "用 mantenerse 报告同向组"
+       }
+      ],
+      "e": "同向的是个人申请。集体申请的两个百分比相同。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "市政渡轮白班运行记录",
+      "q": "渡轮调查只记录白天运行的班次。用含 no 和 extrapolable 的一句话限定结论对夜间班次的适用性，并解释为什么。",
+      "need": [
+       {
+        "re": "\\b[Nn]o\\b",
+        "label": "明确无法外推"
+       },
+       {
+        "re": "\\b[Ee]xtrapolabl",
+        "label": "用 extrapolable 写外推边界"
+       }
+      ],
+      "model": "Los resultados no son extrapolables al servicio nocturno, pues el estudio solo abarcó el horario diurno."
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "线上展览问卷审稿意见",
+      "zh": "样本量大本身不足以保证代表性，也不足以将结果推广出去。用 representativo 和 generalizar。",
+      "a": [
+       "Por sí sola, una muestra de gran tamaño no garantiza que sea representativa ni permite generalizar los resultados.",
+       "Una muestra numerosa no es necesariamente representativa ni basta para generalizar los resultados.",
+       "Que la muestra sea grande no garantiza su carácter representativo ni autoriza a generalizar los resultados."
+      ],
+      "need": [
+       {
+        "re": "\\b[Rr]epresentativ",
+        "label": "用 representativo 说明代表性"
+       },
+       {
+        "re": "\\b[Gg]enerali[zc]",
+        "label": "用 generalizar 表达推广"
+       }
+      ],
+      "e": "representativo 描述样本与目标总体的关系，generalizar 描述把研究结果推广出去的动作。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "科普通讯编辑部简报",
+      "q": "汇总数据显示，短版的打开率高于长版。按发行频率分组后，周报仍是短版较高，月报则是长版较高。用 mantenerse 报告周报，再单列反转组。",
+      "need": [
+       {
+        "re": "\\b[Mm]ant(?:[eé]n|ien|uv)",
+        "label": "用 mantenerse 写出同向组"
+       }
+      ],
+      "model": "La diferencia se mantiene en el boletín semanal, donde la versión breve obtiene un porcentaje de apertura mayor. En el mensual se invierte la ventaja y queda por delante la versión larga."
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "季节性步道使用报告",
+      "q": "记录只覆盖夏季。修订 «Los resultados son extrapolables al invierno.» 用含 no 和 extrapolable 的写法给出正确的外推界限及取样理由。",
+      "a": [
+       "Los resultados no son extrapolables al invierno, pues solo se recogieron datos en verano.",
+       "Puesto que el registro solo abarca el verano, los resultados no son extrapolables al invierno.",
+       "Al invierno no son extrapolables, dado que solo se recogieron datos estivales."
+      ],
+      "need": [
+       {
+        "re": "\\b[Nn]o\\b",
+        "label": "明确无法外推"
+       },
+       {
+        "re": "\\b[Ee]xtrapolabl",
+        "label": "用 extrapolable 表达边界"
+       }
+      ],
+      "e": "al invierno 指外推目标。只在夏季收集记录是限制外推的依据。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.3.5",
+   "title": "¿Localizar la sala o llegar a ella?",
+   "goal": "将研究材料压缩成依次交代问题、方法、主要结果和局限的四句摘要，并根据样本或测量差异解释两篇摘要之间的表面分歧。",
+   "pre": [
+    "用 si 引出间接是非疑问句（es.3.7.5）",
+    "用被动和无人称结构交代研究操作（es.4.3）",
+    "根据证据控制结论的确定程度（es.5.3.3）"
+   ],
+   "scope": "练习四句研究摘要，以及用 «La discrepancia podría deberse a…» 根据样本或测量差异解释表面分歧。题中研究均为教学用材料。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在研究摘要或评述中准确使用 formular、metodología、hallazgo、limitación、diferir、síntesis。"
+    },
+    {
+     "id": "B",
+     "can": "将研究材料压缩成四句，依次交代研究问题、方法、主要结果和具体局限。"
+    },
+    {
+     "id": "C",
+     "can": "用 «La discrepancia podría deberse a…» 解释两篇摘要的表面分歧，指出样本或测量的具体差异，并说明该差异可能怎样影响结果。"
+    }
+   ],
+   "core": [
+    "formular",
+    "metodología",
+    "hallazgo",
+    "limitación",
+    "diferir",
+    "síntesis"
+   ],
+   "gloss": [
+    "mediana",
+    "interfaz",
+    "dispositivo"
+   ],
+   "points": [
+    "四句摘要依次交代研究要查明什么、研究者做了什么、得到了什么结果，以及哪项判断受到限制。研究问题可用 «El estudio examinó si…» 写成陈述句。",
+    "方法句保留读者理解结果所需的样本、分组和操作。结果句标明所测对象，把每个数值与对应的组别配对。局限句写明缺失的资料和因此无法回答的问题。",
+    "比较两篇摘要时，先对齐两边的结论，再核对样本或测量。用 «La discrepancia podría deberse a + 名词短语» 或 «… a que + 从句» 提出可能的解释，并写清这项差异怎样影响结果。",
+    "formular una pregunta 表示提出问题，metodología 指研究方法，hallazgo principal 指主要发现，limitación 指具体局限，diferir en 表示在某方面不同，síntesis 指保留要点的综合概述。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "把直接问题 «¿Influye el formato del plano en la consulta?» 嵌入摘要首句，哪一句仍在问是否有影响？",
+     "o": [
+      "El equipo se preguntó si el formato del plano influía en la consulta.",
+      "El equipo confirmó que el formato del plano influía en la consulta.",
+      "El equipo se preguntó por qué el formato del plano influía en la consulta."
+     ],
+     "a": 0,
+     "why": [
+      "si 保留了是否有影响这个尚待回答的问题。",
+      "confirmó que 把有影响写成了已证实的结果。",
+      "por qué 追问原因，把有影响当作已知信息。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "El retraso ___ obedecer a un fallo de sincronización, según una explicación aún por confirmar.（填 poder 的简单条件式）",
+     "a": [
+      "podría"
+     ],
+     "e": "主语 el retraso 是第三人称单数。podría 表明这是一种有待核实的解释。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "记录表写着 «No se anotó cuánto duraron las pausas». 哪个判断有依据？",
+     "o": [
+      "停顿的耗时未知。",
+      "参与者没有停顿。",
+      "每个人停顿的时间一样长。"
+     ],
+     "a": 0,
+     "why": [
+      "记录没有提供停顿耗时。",
+      "未记录时长无法证明没有停顿。",
+      "缺少时长也就无法比较各人的停顿。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "编辑要从甲研究的原始材料中提取方法。哪一项该保留？",
+     "o": [
+      "96 名参观者随机分组，分别使用数字版和印刷版地图。",
+      "两版的地图均为蓝色。",
+      "研究团队计划在学术会议上介绍这项工作。"
+     ],
+     "a": 0,
+     "why": [
+      "样本和分组帮助读者理解两组计时结果从何而来。",
+      "两组地图的颜色相同，研究也未比较颜色。",
+      "会议信息与计时方法无关。"
+     ],
+     "lines": [
+      [
+       "Ficha de trabajo del estudio A sobre los planos de orientación en un museo de artes decorativas.",
+       "甲研究的工作记录讨论一座装饰艺术博物馆的导览地图。"
+      ],
+      [
+       "Se distribuyó al azar a 96 visitantes entre dos grupos. Uno consultó un plano digital en un dispositivo y el otro recibió el plano impreso.",
+       "研究者将 96 名参观者随机分为两组。一组在设备上查看数字地图，另一组拿到印刷地图。"
+      ],
+      [
+       "Las dos versiones eran azules. El equipo tiene previsto presentar el trabajo en un congreso.",
+       "两个版本都是蓝色的。团队计划在学术会议上介绍这项工作。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "甲摘要中，40 秒和 65 秒比较的是什么？",
+     "o": [
+      "两组在地图上找到目标展厅所用时间的中位数。",
+      "两组从入口步行到展厅所用时间的中位数。",
+      "同一组使用数字地图前后所用时间的中位数。"
+     ],
+     "a": 0,
+     "why": [
+      "计时在参观者指出地图上的展厅时结束，数值按地图版本分组。",
+      "甲在参观者指出地图上的展厅时就停表了。",
+      "两项数值来自使用不同版本地图的两组人。"
+     ],
+     "lines": [
+      [
+       "El estudio A examinó si el plano digital permitía localizar antes la primera sala del itinerario en el propio plano.",
+       "甲研究考察数字地图是否能让参观者更快在地图上找到路线中的第一个展厅。"
+      ],
+      [
+       "Se asignó al azar a 96 visitantes uno de los dos formatos y se cronometró, desde la entrega del plano, cuánto tardaban en señalar la sala en él.",
+       "研究者将两种地图随机分配给 96 名参观者，从交付地图起，记录他们在图上指出该展厅用了多久。"
+      ],
+      [
+       "La mediana fue de 40 segundos con el plano digital y de 65 con el impreso.",
+       "数字地图组的中位数为 40 秒，印刷地图组为 65 秒。"
+      ],
+      [
+       "El estudio no registró el tiempo que se tardó en llegar a la sala.",
+       "这项研究没有记录实际抵达展厅所需的时间。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "乙摘要为什么把沿途查图没有单独计时列为局限？",
+     "o": [
+      "因此无法算出沿途查图占了多少时间。",
+      "因此无法比较两组抵达展厅的总耗时。",
+      "因此只能依据参观者的回忆估算总耗时。"
+     ],
+     "a": 0,
+     "why": [
+      "总耗时包含查图，材料没有提供可单独计算查图耗时的记录。",
+      "两个组的抵达耗时已有中位数可以比较。",
+      "研究者直接计了从交付地图到抵达的时间。"
+     ],
+     "lines": [
+      [
+       "El estudio B examinó si el plano digital acortaba el tiempo necesario para llegar desde el punto de entrega del plano hasta la primera sala del itinerario.",
+       "乙研究考察数字地图是否能缩短从地图领取处到路线中第一个展厅的用时。"
+      ],
+      [
+       "Se asignó al azar a 104 visitantes uno de los dos formatos y se cronometró el tiempo transcurrido entre la entrega del plano y la llegada a la sala.",
+       "研究者将两种地图随机分配给 104 名参观者，记录从交付地图到抵达展厅的时间。"
+      ],
+      [
+       "La mediana fue de 150 segundos con el plano digital y de 125 con el impreso.",
+       "数字地图组的中位数为 150 秒，印刷地图组为 125 秒。"
+      ],
+      [
+       "Al no cronometrarse por separado las consultas del plano durante el trayecto, no se pudo cuantificar cuánto tiempo ocuparon.",
+       "由于沿途查图没有单独计时，研究无法量化查图花了多少时间。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "编辑札记指出哪项细节可以帮助解释两份摘要对数字地图快慢的判断为何不同？",
+     "o": [
+      "甲在认出图上的展厅时停表，乙继续计时到实际抵达，期间有人反复打开数字地图。",
+      "乙有证据表明数字地图失灵，甲则始终正常。",
+      "甲的参观者比乙的参观者更熟悉这座建筑。"
+     ],
+     "a": 0,
+     "why": [
+      "乙计入步行过程和沿途查图，甲的计时在这些动作之前已经结束。",
+      "记录只说有人反复打开地图，没有报告设备故障。",
+      "札记没有比较两批参观者对建筑的熟悉程度。"
+     ],
+     "lines": [
+      [
+       "Los dos trabajos usan la expresión «tiempo de orientación», pero sus cronómetros se detienen en momentos distintos.",
+       "两项研究都使用了“导览用时”这一说法，但停表时点不同。"
+      ],
+      [
+       "En B consta que algunos visitantes volvieron a abrir el plano digital al llegar a varias bifurcaciones del recorrido.",
+       "乙的记录显示，有些参观者走到沿途几个岔路口时重新打开了数字地图。"
+      ],
+      [
+       "Esa consulta durante la marcha queda fuera del intervalo registrado en A.",
+       "甲的计时不包括行进中的这种查图操作。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "摘要中的 «Se asignó al azar a 96 visitantes uno de los dos formatos y se cronometró cuánto tardaban en señalar la sala en el plano» 应归到哪一项？",
+     "o": [
+      "方法",
+      "主要结果",
+      "局限"
+     ],
+     "a": 0,
+     "why": [
+      "这句交代分组和计时动作。",
+      "主要结果要报告量到的时间以及各自对应的版本。",
+      "局限句可以指出这项计时没有覆盖哪一阶段。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句既指出两份研究的计时差异，又保留了解释应有的确定程度？",
+     "o": [
+      "La discrepancia podría deberse a que solo B contabilizó el tiempo de desplazamiento hasta la sala.",
+      "La discrepancia se debe sin duda a que los visitantes de B conocían peor el museo.",
+      "La discrepancia confirma que consultar un plano digital retrasa cualquier visita."
+     ],
+     "a": 0,
+     "why": [
+      "句子指出了两份材料可核对的差异，并把解释写成一种可能。",
+      "材料没有提供熟悉程度的比较，更不足以确认原因。",
+      "两项研究计时的任务不同，证据的范围也达不到所有参观活动。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "四句话各交代一项信息",
+     "ask": {
+      "t": "c",
+      "q": "一份工作记录列出了研究目的、抽签步骤、文件颜色、两组结果和未收集的信息。哪项内容最适合从四句摘要里删去？",
+      "o": [
+       "两种文件共同使用的颜色",
+       "决定如何分配参与者的抽签步骤",
+       "影响结果判断的资料缺项"
+      ],
+      "a": 0,
+      "why": [
+       "两组颜色相同且研究未考察颜色，删除后仍可理解比较。",
+       "抽签决定参与者如何分组，属于关键方法。",
+       "资料缺项及其后果构成局限句。"
+      ]
+     },
+     "body": [
+      "首句写研究要回答的问题。可用 «El estudio examinó si…» 引出待回答的是非问题。",
+      "第二句交代研究对象和关键操作。第三句给出与问题直接相关的结果，把数字和组别配对。",
+      "第四句点明缺少哪一项资料，再说明它妨碍判断什么。两组例句连起来构成一篇四句摘要。"
+     ],
+     "ex": [
+      [
+       "El estudio examinó si un índice abreviaba la búsqueda de referencias. Se repartieron al azar dos versiones del catálogo entre 50 lectores.",
+       "研究考察索引能否缩短查找参考资料的时间。研究者把两个版本的目录随机分配给 50 名读者。"
+      ],
+      [
+       "Con índice, la mediana fue de 28 segundos, frente a 41 sin índice. No se verificó la exactitud de las referencias recuperadas, por lo que se desconoce si la búsqueda fue igualmente precisa.",
+       "有索引时用时中位数为 28 秒，无索引时为 41 秒。研究没有核对找出的参考资料是否正确，因此无法判断两种检索是否同样准确。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "为表面分歧提出有依据的解释",
+     "ask": {
+      "t": "f",
+      "q": "La discrepancia podría deberse ___ que los dos equipos detuvieron el cronómetro en momentos distintos.（补出介词）",
+      "a": [
+       "a"
+      ],
+      "e": "用 «deberse a que + 从句» 交代可能原因。"
+     },
+     "body": [
+      "先说清两份摘要各得出了什么结果，再找材料直接支持的差异，例如记录的起止点或两批参与者的经验。",
+      "用 «La discrepancia podría deberse a + 名词短语» 或 «… a que + 从句»。条件式 podría 把解释呈现为有待检验的可能性。",
+      "写明这项差异怎样影响比较。例如，认出图上的地点可以更快，实际走到那里却还要在岔路口查图。",
+      "上下文已经说明是什么分歧时，可以省略 la discrepancia。也可以把 se 放到 podría 前，写成 «se podría deber a…»。"
+     ],
+     "ex": [
+      [
+       "La discrepancia podría deberse al distinto punto de cierre del cronometraje, pues el segundo estudio incluyó el tiempo empleado en volver a consultar el plano.",
+       "分歧可能源于停表时点不同，因为第二项研究计入了再次查图的时间。"
+      ],
+      [
+       "La discrepancia podría deberse a que el primer estudio incluyó a usuarios habituales y el segundo a principiantes, que podían tardar más en familiarizarse con la interfaz.",
+       "分歧可能源于第一项研究纳入的是经常使用的人，第二项纳入的是新手。新手熟悉界面可能要花更久。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用词体现材料在摘要中的作用",
+     "ask": {
+      "t": "c",
+      "q": "要说「甲乙研究在计时终点上不同」，应怎样补全 «Los estudios ___ en el punto en que se detiene el cronómetro»？",
+      "o": [
+       "difieren",
+       "formulan",
+       "sintetizan"
+      ],
+      "a": 0,
+      "why": [
+       "diferir en 引出差异所在的方面。",
+       "formular 可用于提出问题，不能在这里表达两项研究有差别。",
+       "sintetizar 表示概括，句意需要的是指出差异。"
+      ]
+     },
+     "body": [
+      "formular una pregunta 是提出研究问题，metodología del estudio 指为回答问题采用的方法。",
+      "hallazgo principal 是研究最重要的发现。说明 limitación 时，要点出是什么限制了某项判断。",
+      "用 diferir en 交代差异所在，用 síntesis de los resultados 表示对结果的综合概述。"
+     ],
+     "ex": [
+      [
+       "La síntesis recoge el hallazgo principal y la limitación que impide valorar el recorrido completo.",
+       "概述写出了主要发现，也点明了妨碍评价完整路线的局限。"
+      ],
+      [
+       "Los estudios formulan preguntas distintas y difieren en su metodología.",
+       "两项研究提出的问题不同，方法也有差别。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "编辑要给 «La mediana fue de 40 segundos con el plano digital y de 65 con el impreso» 加一个内容标签，哪个最贴切？",
+     "o": [
+      "Hallazgo principal",
+      "Pregunta de partida",
+      "Limitación del estudio"
+     ],
+     "a": 0,
+     "why": [
+      "这里报告实际获得的两组结果。",
+      "研究问题写的是要查明什么。",
+      "研究局限应交代现有记录妨碍了哪项判断。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句把两项发现的方向和各自的计时终点都交代正确？",
+     "o": [
+      "Con el plano digital, se tardó menos en localizar la sala en el mapa, pero más en llegar a ella.",
+      "Con el plano digital, se tardó más en localizar la sala en el mapa, pero menos en llegar a ella.",
+      "El plano impreso fue más rápido en las dos tareas."
+     ],
+     "a": 0,
+     "why": [
+      "甲数字版为 40 秒，短于印刷版的 65 秒。乙数字版为 150 秒，长于印刷版的 125 秒。",
+      "甲乙各自的快慢方向都被调换了。",
+      "甲研究中用时更短的是数字版。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "Para delimitar el estudio, conviene ___ una pregunta que pueda responderse con las observaciones previstas.（用本课核心动词原形替换 plantear）",
+     "a": [
+      "formular"
+     ],
+     "e": "«formular una pregunta» 表示提出一个措辞明确的问题。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "Los dos trabajos difieren ___ el criterio que marca el final del cronometraje.（补出表示差异所在方面的介词）",
+     "a": [
+      "en"
+     ],
+     "e": "«diferir en algo» 用 en 引出不同之处。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "改正 «La discrepancia podría deberse el hecho de que B incluyó el desplazamiento hasta la sala» 中的介词错误，保留推测语气。",
+     "a": [
+      "La discrepancia podría deberse al hecho de que B incluyó el desplazamiento hasta la sala.",
+      "La discrepancia podría deberse a que B incluyó el desplazamiento hasta la sala.",
+      "Al hecho de que B incluyó el desplazamiento hasta la sala podría deberse la discrepancia.",
+      "La discrepancia se podría deber al hecho de que B incluyó el desplazamiento hasta la sala."
+     ],
+     "need": [
+      {
+       "re": "\\b[Pp]odr[ií]a\\b",
+       "label": "用条件式保留推测语气"
+      },
+      {
+       "re": "\\b[Dd]eber(?:se)?\\b",
+       "label": "用 deberse 引出原因"
+      },
+      {
+       "re": "\\b[Aa](?:l)?\\b",
+       "label": "用 a 或 al 引出原因"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s+)[Ll]a discrepancia\\s+podr[ií]a\\s+deberse\\s+(?:a\\s+)?el hecho de que\\b",
+       "hint": "用 al hecho de que，a 与 el 要缩合。也可直接用 a que。"
+      }
+     ],
+     "e": "deberse 后用 a，引出 el hecho 时合写为 al。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把 «El plano digital aceleró la visita» 改成甲研究的主要结果句。保留两组的中位数 40 秒和 65 秒，限定为在地图上找到展厅的用时。",
+     "a": [
+      "La mediana del tiempo necesario para localizar la sala en el plano fue de 40 segundos con la versión digital y de 65 con la impresa.",
+      "Para localizar la sala en el plano, la mediana fue de 40 segundos con el plano digital, frente a 65 con el impreso.",
+      "En la localización de la sala en el plano, la versión impresa registró una mediana de 65 segundos, frente a los 40 de la digital.",
+      "Al localizar la sala en el mapa, se registraron medianas de 40 segundos con el plano digital y de 65 con el impreso."
+     ],
+     "e": "把 40 秒配给数字版、65 秒配给印刷版，再注明计时在图上找到展厅时结束。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "重排片段，用一句话写出甲研究要查明的问题。",
+     "p": [
+      "El estudio ",
+      "se propuso ",
+      "determinar si ",
+      "la consulta del plano digital ",
+      "acortaba el tiempo necesario para localizar la sala en el plano."
+     ],
+     "a": "El estudio se propuso determinar si la consulta del plano digital acortaba el tiempo necesario para localizar la sala en el plano.",
+     "e": "«Se propuso determinar si…» 引出待回答的研究问题。si 后接完整从句，说明要考察的是查阅数字地图能否缩短在图上定位展厅的时间。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "两项研究的主要发现都有记录，但每项研究都有一项局限。用 hallazgo 和 limitación。",
+     "a": [
+      "Se documentaron los hallazgos principales de ambos estudios, aunque cada uno presenta una limitación.",
+      "Los hallazgos principales de los dos estudios quedaron documentados, pero cada estudio tiene una limitación.",
+      "Aunque los dos estudios documentaron sus principales hallazgos, cada uno tiene una limitación.",
+      "Cada uno de los dos estudios presenta una limitación, aunque sus hallazgos principales estén documentados."
+     ],
+     "need": [
+      {
+       "re": "\\b[Hh]allazgos?\\b",
+       "label": "用 hallazgo 表达研究发现"
+      },
+      {
+       "re": "\\b[Ll]imitaci[oó]n(?:es)?\\b",
+       "label": "用 limitación 表达局限"
+      }
+     ],
+     "e": "常用 «hallazgo principal» 和 «presentar una limitación»。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "数字档案检索",
+     "q": "根据材料写四句摘要，依次交代问题、方法、主要结果和局限。研究想知道新界面能否加快查找档案编号。48 名志愿者随机分用新旧界面，查找同一个编号。用时中位数为新版 31 秒、旧版 47 秒。研究没有记录误查，无法比较查找的准确性。保留样本数，两个中位数均用秒报告。",
+     "need": [
+      {
+       "re": "\\b(?:48|[Cc]uarenta\\s+y\\s+ocho)\\b",
+       "label": "保留 48 名志愿者"
+      },
+      {
+       "re": "\\b(?:31|[Tt]reinta\\s+y\\s+un[oa]?)\\b",
+       "label": "报告新版用时 31 秒"
+      },
+      {
+       "re": "\\b(?:47|[Cc]uarenta\\s+y\\s+siete)\\b",
+       "label": "报告旧版用时 47 秒"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s+)[Ll]a limitaci[oó]n,\\s+fue que\\b",
+       "hint": "主语 la limitación 与谓语 fue 之间去掉逗号。"
+      }
+     ],
+     "model": "El estudio examinó si la nueva interfaz agilizaba la búsqueda de una signatura de archivo. Se asignó al azar a 48 voluntarios una de las dos interfaces para buscar la misma signatura. La mediana fue de 31 segundos con la interfaz nueva y de 47 con la anterior. Como no se registraron los errores, no pudo compararse la exactitud de las búsquedas.",
+     "e": "检查四句的分工。第三句把 31 秒配给新版、47 秒配给旧版，末句说明缺少误查记录使准确性比较无法进行。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "El comité encargó ___ de los resultados para el boletín.（用本课表示「综合概述」的名词，连同阴性不定冠词填入空格）",
+     "a": [
+      "una síntesis"
+     ],
+     "e": "«Una síntesis de los resultados» 只保留读者需要理解的结果要点。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两篇摘要分别称有声导览让人更快、更慢找到展品。哪条记录最适合用来提出与样本经验有关的解释？",
+     "o": [
+      "两项任务相同，甲只招募用过该导览的人，乙只招募首次使用者。",
+      "两项任务相同，甲比乙多招募了两人，两边的使用经验均未记录。",
+      "两边都只招募首次使用者，甲记录找到展品的时间，乙记录参观全程。"
+     ],
+     "a": 0,
+     "why": [
+      "两批样本的导览使用经验不同。初次使用者可能需要先熟悉操作。",
+      "人数不同无法提供使用经验不同的证据。",
+      "这里的证据指向测量范围不同。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "图书展的语音检索",
+     "q": "甲乙使用相同的检索任务。甲只招募经常用语音搜索的人，语音输入比键入更快。乙只招募首次用语音搜索的人，语音输入反而更慢。用一句以 «La discrepancia podría deberse a…» 为基础的话，写明样本差异及其可能怎样影响用时。",
+     "need": [
+      {
+       "re": "\\b[Pp]odr[ií]a\\b",
+       "label": "用条件式提出解释"
+      },
+      {
+       "re": "\\b[Dd]eber(?:se)?\\b",
+       "label": "用 deberse 引出可能原因"
+      },
+      {
+       "re": "\\b[Aa](?:l)?\\b",
+       "label": "用 a 或 al 引出原因"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s+)(?:[Ll]a discrepancia\\s+)?[Pp]odr[ií]a\\s+deberse\\s+que\\b",
+       "hint": "deberse 后接 que 从句时先加 a。"
+      }
+     ],
+     "model": "La discrepancia podría deberse a la distinta familiaridad de las muestras con la búsqueda por voz, pues quienes la usaban por primera vez podían necesitar más tiempo para aprender a activar el micrófono y dictar la consulta.",
+     "e": "两项研究的任务一致。解释可落在熟练用户与初次用户身上，例如初次用户可能先要摸索语音输入操作。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "两项研究在停止计时的时点上有差异。用 diferir en。",
+     "a": [
+      "Los dos estudios difieren en el momento en que se detiene el cronómetro.",
+      "Ambos estudios difieren en el momento en que concluye el cronometraje.",
+      "Las dos investigaciones difirieron en el momento en que se dejó de cronometrar.",
+      "Es en el momento de detener el cronómetro donde difieren los dos estudios."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]if(?:er|ier|ir)",
+       "label": "用 diferir 表示有差异"
+      },
+      {
+       "re": "\\b[Ee]n\\b",
+       "label": "用 en 引出差异的方面"
+      }
+     ],
+     "e": "diferir en 引出计时在哪一刻停止，时点短语也可以前置。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "两份摘要显示计时终点不同，原因解释仍有待检验。保留两项研究各自的终点，将 «La discrepancia se debe a que A cronometró hasta la localización en el plano y B hasta la llegada a la sala» 改为推测。",
+     "ins": "用 «La discrepancia podría deberse a…» 改写。",
+     "a": [
+      "La discrepancia podría deberse a que A cronometró hasta la localización en el plano y B hasta la llegada a la sala.",
+      "La discrepancia se podría deber a que A dejó de cronometrar al localizarse la sala en el plano, mientras que B siguió hasta la llegada.",
+      "La discrepancia podría deberse a que los equipos midieron tiempos distintos, pues A terminó cuando se localizó la sala en el plano y B cuando los visitantes llegaron a ella."
+     ],
+     "e": "把确定的 «se debe a» 改成带条件式的表达。保留甲在图上定位后停表、乙到场后停表的差异。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "同事打算用甲有 96 人、乙有 104 人来解释两项结果为何方向不同。哪条编辑意见最准确？",
+     "o": [
+      "已有记录显示计时终点不同。样本人数之差本身无法说明差异为何指向相反结果。",
+      "只要样本人数不同，就可以断定人数较多的研究更能反映真实耗时。",
+      "从两批人数可推知乙组的参观者更熟悉博物馆。"
+     ],
+     "a": 0,
+     "why": [
+      "一个可核对的差异是乙把走到展厅的过程也计入了。",
+      "人数无法消除两项研究在测量任务上的差异。",
+      "样本人数没有提供熟悉程度的信息。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "交稿前发现乙摘要的第四句写成 «La diferencia de 25 segundos obedeció a las consultas del plano durante el trayecto». 改成哪句能准确写出局限？",
+     "o": [
+      "Como no se cronometraron por separado las consultas del plano durante el trayecto, no se pudo cuantificar cuánto tiempo ocuparon.",
+      "La ventaja de 25 segundos demuestra que quienes usaron el plano impreso nunca tuvieron que consultarlo de nuevo.",
+      "Algunos usuarios abrieron el plano digital en las bifurcaciones, lo que permite atribuirles los 25 segundos de diferencia."
+     ],
+     "a": 0,
+     "why": [
+      "这句同时写明缺少分项计时及其后果。",
+      "两个总耗时的中位数之差无法证明印刷版用户没有再次查图。",
+      "有记录表明有人重新查图，但这些记录无法量化查图对差值的贡献。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "提交给学术简报编辑的两份摘要和一则比较短评",
+     "n": 3,
+     "prompt": "给学术简报编辑写三条独立短文并分段。① 甲研究的四句摘要。96 人随机分用两种地图，从发图计时到在地图上指出展厅，数字版用时中位数 40 秒、印刷版 65 秒，未记录抵达耗时。② 乙研究的四句摘要。104 人随机分用两种地图，从发图计时到实际抵达展厅，数字版中位数 150 秒、印刷版 125 秒，未单独计沿途查图的时间。两份摘要均按问题、方法、主要结果、局限排列，中位数均用秒报告。③ 用一句包含 «La discrepancia podría deberse a…» 或其语序变体的话评述分歧，写清两个停表时点，并说明为何乙记录中有些人在岔路口重新打开数字地图这一细节与解释有关。",
+     "need": [
+      {
+       "re": "\\b(?:40|[Cc]uarenta)\\b",
+       "label": "保留甲数字版的中位数"
+      },
+      {
+       "re": "\\b(?:65|[Ss]esenta\\s+y\\s+cinco)\\b",
+       "label": "保留甲印刷版的中位数"
+      },
+      {
+       "re": "\\b(?:150|[Cc]iento\\s+cincuenta)\\b",
+       "label": "保留乙数字版的中位数"
+      },
+      {
+       "re": "\\b(?:125|[Cc]iento\\s+veinticinco)\\b",
+       "label": "保留乙印刷版的中位数"
+      },
+      {
+       "re": "\\b[Pp]odr[ií]a\\b",
+       "label": "短评保留推测语气"
+      },
+      {
+       "re": "\\b[Dd]eber(?:se)?\\b",
+       "label": "短评用 deberse 引出可能原因"
+      },
+      {
+       "re": "\\b[Aa](?:l)?\\b",
+       "label": "用 a 或 al 引出原因"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s+)(?:[Ll]a discrepancia\\s+)?[Pp]odr[ií]a\\s+deberse\\s+que\\b",
+       "hint": "deberse 后接 que 从句时先加 a。"
+      },
+      {
+       "re": "(?:^|[.!?]\\s+)[Ll]a discrepancia,\\s+podr[ií]a\\s+deberse\\b",
+       "hint": "主语 la discrepancia 与谓语 podría deberse 之间去掉逗号。"
+      }
+     ],
+     "model": "El estudio A examinó si el plano digital permitía localizar antes la primera sala en el plano. Se asignó al azar a 96 visitantes uno de los dos formatos y se cronometró el tiempo transcurrido desde la entrega del plano hasta que señalaron la sala en él. La mediana fue de 40 segundos con el formato digital y de 65 con el impreso. Como el cronometraje terminó antes del desplazamiento, el estudio no permite comparar el tiempo total necesario para llegar a la sala.\n\nEl estudio B examinó si se llegaba antes a la primera sala con el plano digital. Se asignó al azar a 104 visitantes uno de los dos formatos y se cronometró el tiempo transcurrido desde la entrega del plano hasta la llegada a la sala. La mediana fue de 150 segundos con el formato digital y de 125 con el impreso. Como no se cronometraron por separado las consultas durante el trayecto, se desconoce cuánto tiempo ocuparon.\n\nLa discrepancia podría deberse a que A detuvo el cronómetro al localizarse la sala en el plano y B al llegar a ella, con lo que solo B contabilizó el tiempo de las nuevas consultas que se observaron en algunas bifurcaciones.",
+     "e": "摘要各四句，第三段一句。两份摘要的主要结果各自只回答该研究的问题。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "按以下项目检查并修订三条短文，再提交修订稿。",
+     "check": [
+      "两份摘要各有四个完整句子，依次写问题、方法、主要结果和局限。",
+      "方法句保留随机分组、样本人数和各自的计时终点。两组中位数与地图版本配对正确。",
+      "甲的局限写未记录抵达耗时。乙的局限写沿途查图未单独计时。",
+      "评述写出两个计时终点以及沿途重复查图如何进入乙的总耗时。用 podría 表明解释仍属推测。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "社区讲座字幕评估",
+     "q": "甲研究报告开字幕后听众更容易答对主旨题。乙研究报告开字幕后听众逐字复述原话的能力没有提升。两篇摘要都称自己评价了听讲效果。给编辑写一句比较，用 «La discrepancia podría deberse a…» 点明两项研究各自评估什么，并说明为什么两项发现可以同时成立。",
+     "need": [
+      {
+       "re": "\\b[Pp]odr[ií]a\\b",
+       "label": "用条件式提出解释"
+      },
+      {
+       "re": "\\b[Dd]eber(?:se)?\\b",
+       "label": "用 deberse 引出测量差异"
+      },
+      {
+       "re": "\\b[Aa](?:l)?\\b",
+       "label": "用 a 或 al 引出原因"
+      }
+     ],
+     "model": "La discrepancia podría deberse a que A evaluó la comprensión de las ideas principales y B el recuerdo literal, pues los subtítulos pueden ayudar a seguir el hilo de una charla sin favorecer por ello la retención de las palabras exactas.",
+     "e": "解释应保留甲的主旨理解改善和乙的逐字复述未改善，并说明两项任务要求不同。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "编辑要求 «una ___ del informe que reúna la pregunta, el método, el resultado principal y la cautela final». 应填哪个词？",
+     "o": [
+      "síntesis",
+      "metodología",
+      "limitación"
+     ],
+     "a": 0,
+     "why": [
+      "síntesis 可以整合报告的几个关键部分。",
+      "metodología 单指研究方法。",
+      "limitación 指约束结论的某项不足或缺项。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "把以下飞蛾诱集研究的材料排成四句摘要。① 未记录各晚降雨，无法判断雨天表现。② 研究考察两类灯光是否吸引不同数量的飞蛾。③ 暖光灯附近记录到的飞蛾更多。④ 研究者在四个观测点交替用两类灯，在固定时段计数。",
+     "o": [
+      "②→④→③→①",
+      "②→③→④→①",
+      "④→②→①→③"
+     ],
+     "a": 0,
+     "why": [
+      "依次是研究问题、方法、结果和局限。",
+      "③是研究结果，留到交代计数方法后再写。",
+      "④是操作，摘要应先交代②提出的问题。①是局限，应在结果之后。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "线上申请表的可用性评估",
+     "q": "甲报告新版表格更快，计时在填完字段时结束。乙报告新版更慢，计时到上传附件并提交成功才结束。乙的操作记录显示，新版要求逐份上传，旧版支持批量上传。用一句 «La discrepancia podría deberse a…» 根据两种计时范围解释表面分歧。",
+     "need": [
+      {
+       "re": "\\b[Pp]odr[ií]a\\b",
+       "label": "保留推测语气"
+      },
+      {
+       "re": "\\b[Dd]eber(?:se)?\\b",
+       "label": "用 deberse 引出测量差异"
+      },
+      {
+       "re": "\\b[Aa](?:l)?\\b",
+       "label": "用 a 或 al 引出原因"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s+)(?:[Ll]a discrepancia\\s+)?[Pp]odr[ií]a\\s+deberse\\s+que\\b",
+       "hint": "在 que 前补上 a，写成 deberse a que。"
+      }
+     ],
+     "model": "La discrepancia podría deberse a que A cronometró solo la cumplimentación de los campos, mientras que B incluyó la carga de los archivos, una operación que en la versión nueva debía hacerse de uno en uno.",
+     "e": "甲的秒表停在字段填完时，乙的继续计入提交前的附件上传。逐份上传可能增加后一阶段的耗时。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "摘要草稿写道 «Como la búsqueda fue más rápida, los registros recuperados eran correctos». 研究者记录了检索速度，却没有核查找出的条目是否正确。请另写一句局限，包含具体缺项及其后果。",
+     "a": [
+      "Al no comprobarse si los registros recuperados eran correctos, no se pudo evaluar la exactitud de la búsqueda.",
+      "El estudio no verificó la corrección de los registros recuperados, por lo que no fue posible valorar la exactitud de la búsqueda.",
+      "No se pudo evaluar la precisión de la búsqueda porque no se comprobó si los registros recuperados eran correctos.",
+      "Como no se verificó si los registros recuperados eran correctos, se desconoce la precisión de la búsqueda."
+     ],
+     "e": "末句要指出没有核查找出的条目，因此无法评价检索准确性。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "社区合唱团排练报告",
+     "q": "合唱团改用按乐段分开的音频后，第一次排练中停顿更少。研究只记录了第一次排练，后续是否保持这一变化还不知道。用一句话写明结果和局限，使用 hallazgo 和 limitación。",
+     "need": [
+      {
+       "re": "\\b[Hh]allazgos?\\b",
+       "label": "用 hallazgo 引出发现"
+      },
+      {
+       "re": "\\b[Ll]imitaci[oó]n(?:es)?\\b",
+       "label": "用 limitación 点明资料缺项"
+      }
+     ],
+     "model": "El principal hallazgo fue que hubo menos interrupciones en el primer ensayo con audios divididos por pasajes, con la limitación de que no se documentaron los ensayos posteriores.",
+     "e": "结果限于首次排练。局限应点出后续排练没有记录。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "社区种植观察报告",
+      "q": "La ___ del estudio detalla cómo se seleccionaron los huertos y cómo se recogieron los datos.（用本课表示「研究方法」的名词）",
+      "a": [
+       "metodología"
+      ],
+      "e": "«Metodología del estudio» 指研究所采用的方法。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "社区公厨的食谱测试",
+      "q": "根据材料写四句摘要，依次交代问题、方法、主要结果和局限。研究考察图解食谱能否缩短备料时间。42 名志愿者随机分用图解版或纯文字版，两版要求相同。备料用时中位数分别为 12 和 16 分钟。研究没有检验成品质量。保留两个用时，并写明局限妨碍哪项判断。",
+      "need": [
+       {
+        "re": "\\b(?:12|[Dd]oce)\\b",
+        "label": "报告图解版的中位数"
+       },
+       {
+        "re": "\\b(?:16|[Dd]iecis[eé]is)\\b",
+        "label": "报告纯文字版的中位数"
+       }
+      ],
+      "model": "El estudio examinó si una receta ilustrada acortaba la preparación de los ingredientes. Se asignó al azar a 42 voluntarios la versión ilustrada o la versión solo textual, ambas con las mismas instrucciones. La mediana fue de 12 minutos con las ilustraciones y de 16 con el texto solo. Como no se evaluó el plato terminado, se desconoce si ambas versiones permitieron obtener un producto de la misma calidad.",
+      "e": "12 分钟对应图解版，16 分钟对应纯文字版。最后一句交代成品质量未检测。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "自助借伞柜的评估",
+      "q": "甲发现自助柜让借伞更快，只计从刷卡到取出伞的时间。乙发现自助柜让借伞更慢，从到达借伞点开始计时，并记录到自助柜前经常排队。用 «La discrepancia podría deberse a…» 写一句解释，说明等候时间怎样影响两份摘要的比较。",
+      "need": [
+       {
+        "re": "\\b[Pp]odr[ií]a\\b",
+        "label": "保留推测语气"
+       },
+       {
+        "re": "\\b[Dd]eber(?:se)?\\b",
+        "label": "用 deberse 引出测量差异"
+       },
+       {
+        "re": "\\b[Aa](?:l)?\\b",
+        "label": "用 a 或 al 引出原因"
+       }
+      ],
+      "model": "La discrepancia podría deberse a que solo B contó el tiempo de espera en la cola, que podía superar el tiempo ahorrado en la retirada del paraguas.",
+      "e": "乙计入排队等候，因此即使取伞操作更快，总用时也可能更长。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "校园修理站的研究评述",
+      "zh": "研究团队提出了一个关于自助修理站的问题，并详细说明了研究方法。用 formular 和 metodología。",
+      "a": [
+       "El equipo formuló una pregunta sobre el puesto de reparación de autoservicio y detalló la metodología del estudio.",
+       "Los investigadores formularon una pregunta sobre el puesto de autorreparación y explicaron en detalle su metodología.",
+       "Tras formular una pregunta sobre el puesto de reparación de autoservicio, el equipo explicó detalladamente la metodología de su estudio."
+      ],
+      "need": [
+       {
+        "re": "\\b[Ff]ormul",
+        "label": "用 formular 表达提出问题"
+       },
+       {
+        "re": "\\b[Mm]etodolog[ií]as?\\b",
+        "label": "用 metodología 说明研究方法"
+       }
+      ],
+      "e": "可以用主动句交代谁提出问题，也可用 «tras formular…» 交代动作顺序。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "组装说明书的编辑评估",
+      "q": "写四句摘要，依次交代问题、方法、主要结果和局限。研究想知道带图示的说明书能否减少组装错误。32 组志愿者随机分用带图版或纯文字版，组装同一款盒子。组装错误数中位数分别为 2 处和 4 处。研究只提供了标准工具，没有测试使用自备工具的情况。",
+      "need": [
+       {
+        "re": "\\b(?:2|[Dd]os)\\b",
+        "label": "保留带图版的错误数中位数"
+       },
+       {
+        "re": "\\b(?:4|[Cc]uatro)\\b",
+        "label": "保留纯文字版的错误数中位数"
+       }
+      ],
+      "model": "El estudio examinó si las instrucciones ilustradas reducían los errores de montaje. Se asignó al azar a 32 grupos de voluntarios la versión ilustrada o la versión solo textual para montar el mismo modelo de caja. La mediana fue de dos errores con las ilustraciones y de cuatro con el texto solo. Todos los grupos recibieron herramientas idénticas, por lo que queda por determinar qué ocurre cuando se utilizan herramientas propias.",
+      "e": "结果句要让 2 处和 4 处分别对应两种说明书。末句指出自备工具条件下的表现仍待检验。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "自习室背景音乐研究",
+      "q": "甲乙使用同一篇文章和同一组理解题。甲只招募平时听音乐学习的人，有背景音乐时得分更高。乙只招募习惯安静学习的人，有音乐时得分更低。用 «La discrepancia podría deberse a…» 写一句比较，指出两批样本在什么方面不同，并说明这可能如何影响答题。",
+      "need": [
+       {
+        "re": "\\b[Pp]odr[ií]a\\b",
+        "label": "保留推测语气"
+       },
+       {
+        "re": "\\b[Dd]eber(?:se)?\\b",
+        "label": "用 deberse 引出样本差异"
+       },
+       {
+        "re": "\\b[Aa](?:l)?\\b",
+        "label": "用 a 或 al 引出原因"
+       }
+      ],
+      "model": "La discrepancia podría deberse a los distintos hábitos de estudio de las dos muestras, pues la música de fondo podía distraer a quienes estaban acostumbrados a leer en silencio más que a quienes solían estudiar con música.",
+      "e": "两项研究使用相同的阅读任务。可从安静学习者和习惯听音乐的学习者对背景声的反应差异来解释结果。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.3.6",
+   "title": "单元阅读：¿Cómo se mide la soledad en una ciudad?",
+   "goal": "读懂一篇关于城市孤独感的调查报道，能用西语交代测量方法和计分单位，并根据招募范围说明结果可以推及哪些人。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "通过一篇原创的模拟市政调查报道，区分主观孤独感、社交接触和同住情况，重点复习测量方法与外推边界的写法。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用 aislamiento 描述社交隔离，用 padrón 指居民登记册，用 subestimar 表达低估及其条件。"
+    },
+    {
+     "id": "B",
+     "can": "用 «X se mide mediante…» 或 medir 与 mediante 的主动结构，交代测量操作、时段和结果单位。"
+    },
+    {
+     "id": "C",
+     "can": "用 «Los resultados no son extrapolables a…» 写明外推目标，并以实际抽样范围说明理由。"
+    }
+   ],
+   "core": [
+    "aislamiento",
+    "padrón",
+    "subestimar"
+   ],
+   "gloss": [
+    "convivencia",
+    "percepción",
+    "confidencial"
+   ],
+   "points": [
+    "本文用三道题记录过去七天的孤独感体验，每题计 0 至 3 分，总分为 0 至 9 分。社交接触另外记录，单位为有过交谈的天数。",
+    "写测量方法时，用 medir 点明所测对象，用 mediante 引出取得数值的操作，再交代观察时段和单位。用被动 se 时，让 medir 与所测对象保持单复数一致。",
+    "用 «Los resultados no son extrapolables a…» 交代结果无法推及的对象，再写明调查实际覆盖了谁。本文的样本来自两个区的在册成年居民。",
+    "aislamiento social 指社交接触稀少的状态，padrón municipal 指市镇居民登记册。用 subestimar 说明低估时，要写清漏掉了谁，以及他们的情况怎样才会使估计偏低。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "某项调查的答复率从 40 % 升到 50 %。哪句用百分点报告了变化？",
+     "o": [
+      "La tasa de respuesta aumentó un 10 %.",
+      "La tasa de respuesta aumentó en 10 puntos porcentuales.",
+      "La tasa de respuesta aumentó en 25 puntos porcentuales."
+     ],
+     "a": 1,
+     "why": [
+      "un 10 % 表示相对增幅，基数为 40 % 时，相对增幅应为 25 %。",
+      "50 减 40 得 10 个百分点。",
+      "25 是相对增幅的百分数，百分点差值为 10。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "o",
+     "q": "把三段拼成一句，报告短暂休息和转录错误较少之间的关联。",
+     "p": [
+      "Las pausas breves ",
+      "se asocian con ",
+      "menos errores de transcripción."
+     ],
+     "a": "Las pausas breves se asocian con menos errores de transcripción.",
+     "e": "主语 Las pausas breves 是复数，因此用 se asocian。con 引出关联的另一项，menos errores 写明错误较少。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "两份报告对同一地区居民收听地方广播的比例给出了不同数字。甲问昨天是否收听过，乙问过去一个月是否收听过。哪句解释有材料支持？",
+     "o": [
+      "La discrepancia podría deberse a que las preguntas abarcaban periodos distintos.",
+      "La discrepancia podría deberse a que la emisora cambió de frecuencia.",
+      "La discrepancia podría deberse a que los estudios se hicieron en regiones distintas."
+     ],
+     "a": 0,
+     "why": [
+      "一天和一个月提供的收听机会不同，可能改变肯定回答的比例。",
+      "材料没有提到电台调整频率。",
+      "两份报告调查的是同一地区。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究组为什么没有把每户留宿人数直接当作孤独感的测量值？",
+     "o": [
+      "因为留宿人数只能提供住户构成的信息，很难反映个人对人际关系的感受。",
+      "因为研究组只关心居民与谁住在一起。",
+      "因为研究组认为只有独居者才有社交接触。"
+     ],
+     "a": 0,
+     "why": [
+      "研究关注居民感到缺少重要人际关系的频率，同住人数回答的是住户构成问题。",
+      "研究组想了解居民是否感到缺少对自己重要的关系。",
+      "文中把同住情况与社交接触频率作为不同信息。"
+     ],
+     "lines": [
+      [
+       "El primer borrador del cuestionario municipal incluía una pregunta sobre cuántas personas dormían habitualmente en la vivienda.",
+       "市政问卷初稿有一道题，询问通常有几个人在这套住房里过夜。"
+      ],
+      [
+       "Ese dato parecía fácil de verificar, pero el equipo quería saber con qué frecuencia los vecinos echaban en falta relaciones que consideraban importantes.",
+       "这个数据似乎容易核实，但研究组想了解的是，居民多常感到缺少自己看重的人际关系。"
+      ],
+      [
+       "La soledad, en este estudio, remite a esa percepción de carencia.",
+       "本研究所说的孤独感，指的就是这种主观上的缺失感。"
+      ],
+      [
+       "El aislamiento social, en cambio, describe la escasez de contactos que pueden registrarse.",
+       "社交隔离描述的则是可记录的社交接触较少。"
+      ],
+      [
+       "La convivencia aporta información sobre el hogar, pero por sí sola dice poco sobre la frecuencia de los contactos o sobre cómo valora cada persona sus relaciones.",
+       "同住情况能提供家庭构成方面的信息，但单靠它很难知道社交接触有多频繁，也很难知道每个人如何看待自己的人际关系。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "同一位受访者可以得到哪两种记录？",
+     "o": [
+      "一项 0 至 9 分的孤独感得分，以及过去七天的谈话总次数。",
+      "一项 0 至 7 天的孤独感得分，以及三道交谈题加总后的分数。",
+      "一项 0 至 9 分的孤独感得分，以及过去七天里有过交谈的天数。"
+     ],
+     "a": 2,
+     "why": [
+      "当天交谈一次或多次都只算一天，表里记录的是天数。",
+      "0 至 9 分来自孤独感问卷，交谈记录以天为单位。",
+      "三道题的分数相加得到孤独感得分，交谈天数单独填写。"
+     ],
+     "lines": [
+      [
+       "La soledad se mide mediante un cuestionario confidencial de tres preguntas referidas a los últimos siete días.",
+       "孤独感通过一份保密问卷测量，三道题均针对过去七天。"
+      ],
+      [
+       "Se le pide a cada participante que indique, por separado, en cuántos días echó en falta compañía, se sintió al margen o sintió que no tenía a quién recurrir.",
+       "每位受访者分别报告，过去七天里有几天觉得缺少陪伴、有几天感到被排除在外，以及有几天觉得无人可求助。"
+      ],
+      [
+       "En cada pregunta se asignan 0 puntos si la situación no se dio ningún día, 1 si se dio uno o dos días, 2 si se dio tres o cuatro y 3 si se dio cinco o más.",
+       "每题的计分方式相同。情况一天都未发生记 0 分，发生一到两天记 1 分，三到四天记 2 分，五天及以上记 3 分。"
+      ],
+      [
+       "La suma de las tres respuestas da una puntuación de 0 a 9 puntos por persona.",
+       "三题分数相加，每人的得分在 0 至 9 分之间。"
+      ],
+      [
+       "En una ficha aparte se anota en cuántos días de esa misma semana la persona mantuvo al menos una conversación de carácter personal, en persona o por teléfono.",
+       "另一张表记录同一周里有多少天至少进行过一次私人交谈，面对面或打电话都算。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于交谈天数和孤独感得分，调查结果支持哪一项判断？",
+     "o": [
+      "独居受访者的孤独感得分一律高于合住者。",
+      "交谈天数较少的一组平均得分较高，两种情况的先后顺序仍无法确定。",
+      "孤独感先出现，随后才导致交谈天数变少。"
+     ],
+     "a": 1,
+     "why": [
+      "文中的独居受访者得了 1 分，合住受访者得了 8 分。",
+      "两天及以下组平均 5 分，超过两天组平均 3 分。两项记录覆盖同一周。",
+      "问卷没有提供两种情况各自发生的时间顺序。"
+     ],
+     "lines": [
+      [
+       "En total respondieron 480 personas adultas seleccionadas del padrón municipal, todas con domicilio registrado en uno de los dos distritos estudiados.",
+       "共有 480 名从市镇居民登记册中选出的成年人作答，他们登记的住址均在接受调查的两个区之一。"
+      ],
+      [
+       "Una mujer que vivía sola y hablaba con su hermana casi a diario obtuvo un punto.",
+       "一名独居女性几乎每天和姐妹交谈，得了 1 分。"
+      ],
+      [
+       "Un hombre que compartía piso y conversaba a menudo con sus compañeros de vivienda obtuvo ocho.",
+       "一名与人合住的男性经常和室友聊天，得了 8 分。"
+      ],
+      [
+       "Quienes habían conversado en dos días o menos obtuvieron una media de 5 puntos, frente a los 3 de quienes habían conversado en más días.",
+       "有过交谈的天数不超过两天的人平均得了 5 分，超过两天的人平均得了 3 分。"
+      ],
+      [
+       "Como ambas medidas se referían a la misma semana, el equipo no pudo determinar qué se había producido primero, la escasez de contactos o la sensación de soledad.",
+       "两项测量都针对同一周，研究组无法确定是社交接触先减少，还是孤独感先出现。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者在什么条件下提出，调查可能低估了所调查街区的孤独感？",
+     "o": [
+      "未登记居民比同区在册居民更常感到孤独，而调查只纳入了在册居民。",
+      "未登记居民比同区在册居民更少感到孤独，而调查只纳入了在册居民。",
+      "在册居民的得分高低不一，但三道题都用了同一套计分规则。"
+     ],
+     "a": 0,
+     "why": [
+      "如果遗漏的人更常感到孤独，只根据已覆盖的人会有低估的可能。",
+      "这个条件与文章给出的偏差方向相反。",
+      "统一计分与漏掉某类受访者是两个问题。"
+     ],
+     "lines": [
+      [
+       "Los resultados no son extrapolables a toda la ciudad, pues el trabajo de campo se limitó a dos distritos y la selección se hizo a partir del padrón.",
+       "调查结果不能推及全市，因为实地调查只在两个区开展，而且受访者依据居民登记册选出。"
+      ],
+      [
+       "Quedaron fuera, por ejemplo, las personas que residían en esos distritos sin estar empadronadas.",
+       "例如，居住在这两个区、却没有办理居民登记的人就未被纳入。"
+      ],
+      [
+       "Si la soledad fuera más frecuente entre esas personas que entre los residentes empadronados de los mismos distritos, basarse solo en estos últimos podría subestimar la frecuencia con que se experimenta la soledad en la zona estudiada.",
+       "如果未登记的居民比同区在册居民更常感到孤独，仅依据后者的数据，就可能低估调查区域内居民感到孤独的频率。"
+      ],
+      [
+       "Para ampliar el estudio, el equipo propone incluir otros distritos y combinar el padrón con vías de contacto que no requieran estar inscrito.",
+       "为扩大调查，研究组提议纳入其他区，并在使用居民登记册的同时，增加无需办理登记的联络渠道。"
+      ],
+      [
+       "La ficha que acompañe al próximo informe deberá explicar qué se preguntó, cómo se puntuó y a quiénes pudo llegar el equipo.",
+       "下一份报告随附的说明应交代问了什么、如何计分，以及研究组实际接触到了哪些人。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "写出 «La soledad se mide mediante un cuestionario» 后，要让另一组按同样方法得到可比的分数，最需要补上什么？",
+     "o": [
+      "问卷的排版和调查员的姓名。",
+      "问卷所问的时段、逐题计分规则和总分算法。",
+      "调查结果的发布地点和发布时间。"
+     ],
+     "a": 1,
+     "why": [
+      "排版和姓名无法说明如何从回答得出分数。",
+      "这些信息决定如何提问、如何把答案转换为分数。",
+      "发布信息交代的是传播安排。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «Los resultados no son extrapolables a toda la ciudad» 中，«a toda la ciudad» 承担什么作用？",
+     "o": [
+      "交代研究者实际到访的范围。",
+      "交代所有未登记居民的分布。",
+      "指明研究者无法把结论推及的目标范围。"
+     ],
+     "a": 2,
+     "why": [
+      "实地调查的覆盖范围由后文的两个区说明。",
+      "这一短语没有提供未登记居民的分布信息。",
+      "a 引出外推的目标，这里指全市。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "写清测量操作和单位",
+     "ask": {
+      "t": "c",
+      "q": "如果要测的是每班车的停站时长，哪种补充写法最便于复测？",
+      "o": [
+       "记录开门和关门时刻，逐车相减，以秒报告。",
+       "查看运行记录，然后报告停站情况。",
+       "记录车次和站名，按路线汇总。"
+      ],
+      "a": 0,
+      "why": [
+       "明确了起止事件、计算动作和单位。",
+       "查阅记录的操作还需细化到可复现的步骤。",
+       "车次和站名无法算出停站时长。"
+      ]
+     },
+     "body": [
+      "在 «X se mide mediante…» 中，X 是测量对象，mediante 后面写取得数值的方法。",
+      "把「查记录」具体化为查哪两个时间点、如何计算，或交代每题怎样计分、总分怎样合成。",
+      "结果单位要对应对象。原文描述个人孤独感用 puntos，描述发生过交谈的天数用 días。"
+     ],
+     "ex": [
+      [
+       "El tiempo de parada de cada tren se mide mediante el registro de los segundos transcurridos entre la apertura y el cierre de las puertas.",
+       "每班列车的停站时长通过记录车门从打开到关上所经过的秒数来测量。"
+      ],
+      [
+       "Medimos la humedad relativa mediante tres lecturas diarias de un higrómetro y expresamos cada resultado en porcentaje.",
+       "我们每天用湿度计读数三次来测量相对湿度，以百分比表示每次结果。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "把外推目标与抽样范围写清楚",
+     "ask": {
+      "t": "f",
+      "q": "Los resultados no son extrapolables ___ conjunto del municipio.（填介词与冠词的缩合形式。）",
+      "a": [
+       "al"
+      ],
+      "e": "外推目标用 a 引出，a 和 el 缩合为 al。"
+     },
+     "body": [
+      "先用 «Los resultados no son extrapolables a…» 点明想要推广到的对象，再用原因成分说明样本实际来自哪里、谁有机会入样。",
+      "extrapolable 与所描述的名词保持数的一致。el resultado 对应 extrapolable，los resultados 对应 extrapolables。",
+      "同一项研究可以提供样本内的观察结果，同时缺少把该结果推及更大人群所需的覆盖。"
+     ],
+     "ex": [
+      [
+       "Los resultados no son extrapolables a las explotaciones de secano, pues la muestra solo incluía fincas de regadío.",
+       "结果无法推及雨养农场，因为样本只纳入了灌溉农场。"
+      ],
+      [
+       "La estimación no es extrapolable al conjunto del año, dado que las mediciones se efectuaron en agosto.",
+       "这项估计无法推广到全年，因为测量在八月进行。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "社交隔离、居民登记与低估",
+     "ask": {
+      "t": "c",
+      "q": "夜间噪声最强的区域没有布点，报告给出的平均噪声可能偏低。哪个动词表达这种偏差？",
+      "o": [
+       "subestimar",
+       "registrar",
+       "estabilizar"
+      ],
+      "a": 0,
+      "why": [
+       "subestimar 表示把水平或数量估得偏低。",
+       "registrar 表示登记或记录。",
+       "estabilizar 表示使某物趋于稳定。"
+      ]
+     },
+     "body": [
+      "aislamiento social 在本文指社交接触稀少的状态。独居描述居住安排，与社交隔离可以分别记录。",
+      "padrón municipal 是市镇居民登记册。调查组可以 seleccionar a los participantes a partir del padrón，即从登记册中选取受访者。",
+      "subestimar 可直接接所估计的对象，如 subestimar la frecuencia de un fenómeno。说明偏差时，交代遗漏对象为何可能使估计偏低。"
+     ],
+     "ex": [
+      [
+       "El padrón municipal proporcionó las direcciones de las personas invitadas a participar.",
+       "市镇居民登记册提供了受邀参加调查的人员地址。"
+      ],
+      [
+       "Si quedan fuera quienes apenas tienen contacto con otras personas, el informe podría subestimar el aislamiento social.",
+       "如果几乎不与他人接触的人被遗漏，报告就可能低估社交隔离的程度。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "按原文规则，一位受访者有 4 天觉得缺少陪伴、0 天感到被排除在外、6 天觉得无人可求助。总分是多少？",
+     "o": [
+      "4 分",
+      "5 分",
+      "10 分"
+     ],
+     "a": 1,
+     "why": [
+      "6 天对应 3 分，4 天对应 2 分。",
+      "三道题分别计 2、0、3 分，合计 5 分。",
+      "10 是三个题目的天数之和，问卷要求先逐题换算为分数。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "如果报道要用一句话说明调查实际覆盖的人，哪项最准确？",
+     "o": [
+      "来自全市、只要年满 18 岁的人。",
+      "居住在两个区的所有人，包括未登记者。",
+      "从两个区的在册成年居民中选出的 480 名答卷者。"
+     ],
+     "a": 2,
+     "why": [
+      "抽样实际只涉及两个区。",
+      "未登记居民没有通过登记册入样。",
+      "保留了地理范围、登记条件和答卷人数。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把括号里的词改成与主语一致的形式。Los resultados no son ___ (extrapolable) a todos los distritos.",
+     "a": [
+      "extrapolables"
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]xtrapolables\\b",
+       "label": "形容词与 resultados 一致"
+      }
+     ],
+     "e": "主语 los resultados 是复数，形容词用 extrapolables。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "按第 1 课的测量表达补上介词。La puntuación se obtuvo ___ la suma de los puntos de las tres preguntas.",
+     "a": [
+      "mediante"
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "用 mediante 引出计算方法"
+      }
+     ],
+     "e": "mediante la suma 交代取得总分的操作。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "改正动词的单复数，保留测量步骤。El tiempo de espera se miden mediante el registro de los minutos transcurridos desde la llegada hasta el inicio de la atención.",
+     "a": [
+      "El tiempo de espera se mide mediante el registro de los minutos transcurridos desde la llegada hasta el inicio de la atención.",
+      "Mediante el registro de los minutos transcurridos desde la llegada hasta el inicio de la atención se mide el tiempo de espera."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm](?:[ií]d|ed[ií](?!ante\\b))",
+       "label": "使用 medir"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "引出测量操作"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]l tiempo de espera se miden\\s+mediante\\b",
+       "hint": "所测对象 el tiempo de espera 是单数，动词用 se mide。"
+      }
+     ],
+     "e": "决定动词单复数的是 el tiempo de espera。los minutos 位于方法短语内。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "改写这句话，用介词明确「整个市镇」是外推目标，并保留抽样理由。Los resultados no son extrapolables en todo el municipio, pues el muestreo se limitó al casco histórico.",
+     "a": [
+      "Los resultados no son extrapolables a todo el municipio, pues el muestreo se limitó al casco histórico.",
+      "Como la muestra se limitó al casco histórico, los resultados no son extrapolables a todo el municipio."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "保留否定"
+      },
+      {
+       "re": "\\b[Ee]xtrapolables?\\b",
+       "label": "使用 extrapolable"
+      },
+      {
+       "re": "\\b[Aa]l?\\b",
+       "label": "用 a 引出外推目标"
+      }
+     ],
+     "e": "用 a todo el municipio 点明想推广到的范围。casco histórico 是实际抽样的城区。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订这句话，说明研究组用居民登记册选择邀请对象。El padrón es la lista de quienes contestaron el cuestionario.",
+     "a": [
+      "El padrón es el registro del que se seleccionó a las personas invitadas a responder.",
+      "Las personas invitadas a responder se seleccionaron a partir del padrón.",
+      "Del padrón se extrajeron los nombres de las personas a las que se invitó a responder."
+     ],
+     "need": [
+      {
+       "re": "\\b[Pp]adr[oó]n(?:es)?\\b",
+       "label": "使用 padrón"
+      }
+     ],
+     "e": "登记册提供抽样名单，答卷名单要根据实际回复另行记录。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "社交隔离可以和融洽的同住关系同时存在。用 aislamiento social。",
+     "a": [
+      "El aislamiento social puede coexistir con una convivencia satisfactoria.",
+      "Se puede experimentar aislamiento social y, al mismo tiempo, convivir satisfactoriamente con otras personas.",
+      "Una convivencia satisfactoria es compatible con el aislamiento social."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]islamientos?\\b",
+       "label": "使用 aislamiento"
+      }
+     ],
+     "e": "aislamiento social 描述社交接触，convivencia satisfactoria 描述同住体验。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "食堂减废试点",
+     "q": "食堂连续一周称量每份餐的餐盘剩食，以每份餐的克数报告。用 medir 和 mediante 写一句测量说明。",
+     "need": [
+      {
+       "re": "\\b[Mm](?:[ií]d|ed[ií](?!ante\\b))",
+       "label": "使用 medir"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "使用 mediante 交代操作"
+      }
+     ],
+     "model": "Durante una semana medimos las sobras mediante el pesaje de lo que queda en cada plato y expresamos el resultado en gramos por ración."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订这句过强的判断，说明社交隔离的人也可能并不觉得孤独。用 aislamiento。Quienes tienen pocos contactos se sienten solos necesariamente.",
+     "a": [
+      "El aislamiento social no implica necesariamente que una persona se sienta sola.",
+      "Una persona puede experimentar aislamiento social sin sentirse sola.",
+      "Quienes experimentan aislamiento social no tienen por qué sentirse solos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]islamientos?\\b",
+       "label": "使用 aislamiento"
+      }
+     ],
+     "e": "可以分别描述一个人的接触状况和他的主观感受。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "一间文化馆只向报名成功的人询问报名难度。如果没有报上名的人遇到更多困难，哪句适合写进调查说明？",
+     "o": [
+      "La encuesta podría subestimar las dificultades de inscripción.",
+      "La encuesta demuestra que apenas hubo dificultades de inscripción.",
+      "La encuesta podría sobrestimar las dificultades de inscripción."
+     ],
+     "a": 0,
+     "why": [
+      "遇到更多困难的人被漏掉，估计可能偏低。",
+      "调查范围无法支持这样确定的总体判断。",
+      "漏掉困难较多的人所造成的偏差方向与这句相反。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "夜间换乘观察",
+     "q": "交通组只观察了晚上十点以后的换乘。用 no、extrapolable 和 a 写一句话，说明结果无法推及白天的换乘，并写明原因。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "保留否定"
+      },
+      {
+       "re": "\\b[Ee]xtrapolables?\\b",
+       "label": "使用 extrapolable"
+      },
+      {
+       "re": "\\b[Aa]l?\\b",
+       "label": "用 a 标出外推目标"
+      }
+     ],
+     "model": "Los resultados no son extrapolables a los transbordos diurnos, pues la observación se limitó a los realizados después de las diez de la noche."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "研究组根据居民登记册的信息联系了参与者。用 padrón。",
+     "a": [
+      "El equipo recurrió al padrón para ponerse en contacto con los participantes.",
+      "El equipo de investigación se puso en contacto con los participantes a partir de los datos del padrón.",
+      "A partir del padrón, el equipo contactó con los participantes.",
+      "A partir del padrón, el equipo contactó a los participantes."
+     ],
+     "need": [
+      {
+       "re": "\\b[Pp]adr[oó]n(?:es)?\\b",
+       "label": "用 padrón 指居民登记册"
+      }
+     ],
+     "e": "可以用 a partir de 说明联系信息的来源，也可以用 recurrir a 说明使用了哪项资源。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "食堂最繁忙的几天可能产生更多剩食。用 subestimar 把下面的记录改成一句简报，说明漏掉这些日期可能怎样影响对每日食物浪费的估计。El informe excluye los días de mayor afluencia.",
+     "a": [
+      "Al excluir los días de mayor afluencia, podríamos subestimar el desperdicio diario de alimentos.",
+      "El informe podría subestimar el desperdicio diario de alimentos porque excluye los días de mayor afluencia.",
+      "Si quedan fuera los días de mayor afluencia, se podría subestimar el desperdicio diario de alimentos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]ubestim",
+       "label": "用 subestimar 表达低估"
+      }
+     ],
+     "e": "保留「可能」的语气，并把估计偏低与被遗漏的日期联系起来。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "研究组希望接触更多居民，同时沿用原问卷的计分方法。哪项方案符合这两个要求？",
+     "o": [
+      "只在原来的两个区增加在册样本，并删去一道题。",
+      "进入更多区，通过无需居民登记的渠道补充招募，同时保留原题和计分规则。",
+      "保持原招募范围，把有过交谈的天数直接当作孤独感得分。"
+     ],
+     "a": 1,
+     "why": [
+      "这会增加原抽样范围内的人数，同时改变总分的构成。",
+      "这既扩大了接触渠道，也使新旧问卷按同一规则计分。",
+      "这会改变测量对象，招募覆盖面也仍受原条件限制。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "编辑要给原文调查写导语。哪句准确保留了结果方向和调查范围？",
+     "o": [
+      "La falta de conversación causa soledad en toda la ciudad.",
+      "Vivir solo aumenta la puntuación de soledad en todos los casos observados.",
+      "Entre las personas encuestadas, quienes conversaron en menos días obtuvieron, en promedio, puntuaciones de soledad más altas."
+     ],
+     "a": 2,
+     "why": [
+      "因果方向和全市范围都超出了材料能支持的判断。",
+      "文中给出了独居得分低、合住得分高的个案。",
+      "把差异限定在受访者中，并明确比较的是两组的平均得分。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "市议会调查简报",
+     "n": 3,
+     "prompt": "根据原文写三条独立的简报句，每条另起一行。① 用 medir 和 mediante 交代孤独感问卷的题数、回顾时段与总分范围。② 用 no、extrapolable 和 a 说明结果无法推及谁，并写明样本来自哪里。③ 用 subestimar 说明在什么条件下，漏掉未登记居民可能使对孤独感频率的估计偏低。",
+     "need": [
+      {
+       "re": "\\b[Mm](?:[ií]d|ed[ií](?!ante\\b))",
+       "label": "① 用 medir 交代所测对象"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "① 用 mediante 引出方法"
+      },
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "② 保留外推限制"
+      },
+      {
+       "re": "\\b[Ee]xtrapolables?\\b",
+       "label": "② 使用 extrapolable"
+      },
+      {
+       "re": "\\b[Aa]l?\\b",
+       "label": "② 用 a 引出外推目标"
+      },
+      {
+       "re": "\\b[Ss]ubestim",
+       "label": "③ 用 subestimar 报告可能的低估"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ll]os resultados no son extrapolable\\s+[Aa]l?\\b",
+       "hint": "los resultados 是复数，写 son extrapolables。"
+      }
+     ],
+     "model": "La soledad se mide mediante tres preguntas sobre los últimos siete días cuyas respuestas se convierten en una puntuación total de 0 a 9 puntos.\nLos resultados no son extrapolables al conjunto de la ciudad, pues solo se encuestó a personas empadronadas en dos distritos.\nSi la soledad es más frecuente entre quienes no figuran en el padrón, excluirlos podría subestimar su frecuencia en los distritos estudiados."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照原文和反馈逐条检查，在原输入框中修订三句。",
+     "check": [
+      "第一句写明三道题、过去七天和每人 0 至 9 分。",
+      "第二句用 a 引出全市，并写清样本来自两个区的在册居民。",
+      "第三句明确说出低估成立的条件，即未登记居民更常感到孤独。",
+      "核对 medir 和 extrapolable 的单复数是否与对应名词一致。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "港口噪声简报",
+     "q": "港口周末通常比工作日更吵，但监测只在工作日进行。用 subestimar 写一句简报，说明这会怎样影响对一周平均噪声水平的估计。",
+     "need": [
+      {
+       "re": "\\b[Ss]ubestim",
+       "label": "用 subestimar 表达偏差方向"
+      }
+     ],
+     "model": "Si se excluye el fin de semana, cuando hay más ruido en el puerto, se podría subestimar el nivel medio de ruido semanal."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "哪句准确使用 padrón 和 aislamiento social？",
+     "o": [
+      "El padrón registró cuántos días había conversado cada vecino y sirvió para medir su aislamiento social.",
+      "El padrón permitió localizar domicilios y el aislamiento social se examinó a partir de los contactos declarados.",
+      "El padrón recogió las puntuaciones y se consideró que compartir vivienda era una forma de aislamiento social."
+     ],
+     "a": 1,
+     "why": [
+      "交谈天数由研究另行记录，居民登记册提供登记信息。",
+      "padrón 用于定位住址，aislamiento social 则通过社交接触状况来考察。",
+      "孤独感分数来自问卷，同住情况也不能直接作为社交隔离的判据。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "博物馆要记录每位游客在展厅的停留时长。哪句给出了可复测的操作和单位？",
+     "o": [
+      "La duración de la visita se mide mediante una revisión regular de las entradas.",
+      "El número de visitantes se mide mediante el recuento de las entradas validadas por hora.",
+      "La duración de la visita se mide mediante el registro, en minutos, del tiempo transcurrido entre la entrada y la salida de cada visitante."
+     ],
+     "a": 2,
+     "why": [
+      "没有交代用哪些记录确定停留时长，也没有给出单位。",
+      "这项操作得出的是每小时入场人数。",
+      "对每位游客使用同样的起止时点，以分钟记录。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "社区调查说明",
+     "q": "调查依据居民登记册招募。如果未登记者的社交接触更少，这种取样可能低估社区的社交隔离。用 padrón、aislamiento 和 subestimar 写一句，保留这个条件。",
+     "need": [
+      {
+       "re": "\\b[Pp]adr[oó]n(?:es)?\\b",
+       "label": "用 padrón 指招募所依据的登记册"
+      },
+      {
+       "re": "\\b[Aa]islamientos?\\b",
+       "label": "用 aislamiento 指社交隔离"
+      },
+      {
+       "re": "\\b[Ss]ubestim",
+       "label": "用 subestimar 表达低估"
+      }
+     ],
+     "model": "Si las personas que no figuran en el padrón tienen menos contactos, una encuesta basada en ese registro podría subestimar el aislamiento social en el barrio."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "校门通行测量",
+     "q": "学校连续三个工作日记录进校等候时长。每人的起点是加入队伍，终点是刷卡，结果以分钟表示。用 medir 和 mediante 写一句方法说明。",
+     "need": [
+      {
+       "re": "\\b[Mm](?:[ií]d|ed[ií](?!ante\\b))",
+       "label": "使用 medir"
+      },
+      {
+       "re": "\\b[Mm]ediante\\b",
+       "label": "用 mediante 引出测量操作"
+      }
+     ],
+     "model": "Durante tres días laborables se midió el tiempo de espera mediante el registro de los minutos transcurridos, para cada persona, desde que se incorporó a la cola hasta que pasó su tarjeta por el lector."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "图书馆自习室调查",
+     "q": "调查只在工作日下午访问自习室使用者。用 no、extrapolable 和 a 写一句话，说明结果无法推及周末使用者，并写明原因。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b",
+       "label": "保留否定"
+      },
+      {
+       "re": "\\b[Ee]xtrapolables?\\b",
+       "label": "使用 extrapolable"
+      },
+      {
+       "re": "\\b[Aa]l?\\b",
+       "label": "用 a 引出外推目标"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ll]os resultados no son extrapolable\\s+[Aa]l?\\b",
+       "hint": "los resultados 是复数，形容词也用复数 extrapolables。"
+      }
+     ],
+     "model": "Los resultados no son extrapolables a los usuarios de fin de semana, ya que solo se entrevistó a quienes acudieron en tardes laborables."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "无障碍通行审查",
+      "q": "调查漏掉了最难通行的路段。用本课表示「低估」的动词补全句子。El informe podría ___ las dificultades de acceso.",
+      "a": [
+       "subestimar"
+      ],
+      "need": [
+       {
+        "re": "\\b[Ss]ubestim",
+        "label": "使用 subestimar"
+       }
+      ],
+      "e": "漏掉困难较多的路段，可能把通行难度估得偏低。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "期刊编辑部",
+      "q": "用 medir 和 mediante 写一句话，说明如何测量稿件的初审历时。从收到稿件算到作出第一次编辑决定，单位为自然日。",
+      "need": [
+       {
+        "re": "\\b[Mm](?:[ií]d|ed[ií](?!ante\\b))",
+        "label": "使用 medir"
+       },
+       {
+        "re": "\\b[Mm]ediante\\b",
+        "label": "用 mediante 引出计算操作"
+       }
+      ],
+      "model": "Medimos la duración de la primera revisión mediante el cómputo de los días naturales transcurridos entre la recepción del artículo y la primera decisión editorial."
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "商户经营调查",
+      "q": "把两句改成一句，说明为什么无法把结果推广到全区所有商户。用 no、extrapolable 和 a。Los resultados pueden extenderse a todos los comercios de la comarca. La encuesta se limitó a los puestos del mercado cubierto.",
+      "a": [
+       "Los resultados no son extrapolables a todos los comercios de la comarca, pues la encuesta se limitó a los puestos del mercado cubierto.",
+       "Como solo se encuestó a los comerciantes del mercado cubierto, los resultados no son extrapolables a todos los comercios de la comarca."
+      ],
+      "need": [
+       {
+        "re": "\\b[Nn]o\\b",
+        "label": "保留否定"
+       },
+       {
+        "re": "\\b[Ee]xtrapolables?\\b",
+        "label": "使用 extrapolable"
+       },
+       {
+        "re": "\\b[Aa]l?\\b",
+        "label": "用 a 引出外推目标"
+       }
+      ],
+      "e": "整个地区的所有商户是外推目标，室内市场的摊主是问卷覆盖的对象。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "free",
+      "ev": "A",
+      "ctx": "社区健康服务评估",
+      "q": "工作人员从居民登记册招募参与者，通过每周的接触记录评估社交隔离。用 padrón 和 aislamiento 写一句工作记录。",
+      "need": [
+       {
+        "re": "\\b[Pp]adr[oó]n(?:es)?\\b",
+        "label": "用 padrón 表明招募来源"
+       },
+       {
+        "re": "\\b[Aa]islamientos?\\b",
+        "label": "用 aislamiento 表明评估内容"
+       }
+      ],
+      "model": "El equipo reclutó a los participantes a partir del padrón y evaluó el aislamiento social con un registro semanal de contactos."
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "电梯维修报告",
+      "q": "把方法写得可复核。技术台账记录报修和恢复运行的时刻，按每台电梯计算经过的小时数。用 medir 和 mediante 改写。Medimos el tiempo de reparación de los ascensores con datos del servicio técnico.",
+      "a": [
+       "Medimos el tiempo de reparación de cada ascensor mediante el cómputo de las horas transcurridas entre el aviso y la vuelta al servicio.",
+       "El tiempo de reparación de cada ascensor se midió mediante el cálculo de las horas transcurridas desde el aviso hasta la reanudación del servicio."
+      ],
+      "need": [
+       {
+        "re": "\\b[Mm](?:[ií]d|ed[ií](?!ante\\b))",
+        "label": "使用 medir"
+       },
+       {
+        "re": "\\b[Mm]ediante\\b",
+        "label": "使用 mediante 引出计算方法"
+       }
+      ],
+      "e": "报修和恢复运行是计算的起止点，单位是每台电梯经历的小时数。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "成人夜校试点评估",
+      "q": "夜校试点只招募工作时间固定在白天的人。用 no、extrapolable 和 a 写一句，说明试点结果无法推及轮班工作者，并保留抽样理由。",
+      "need": [
+       {
+        "re": "\\b[Nn]o\\b",
+        "label": "保留否定"
+       },
+       {
+        "re": "\\b[Ee]xtrapolables?\\b",
+        "label": "使用 extrapolable"
+       },
+       {
+        "re": "\\b[Aa]l?\\b",
+        "label": "用 a 引出外推目标"
+       }
+      ],
+      "model": "Los resultados no son extrapolables a quienes trabajan por turnos, dado que solo participaron personas con horario fijo de día."
+     }
+    ]
+   },
+   "read": {
+    "title": "¿Cómo se mide la soledad en una ciudad?",
+    "lines": [
+     [
+      "El primer borrador del cuestionario municipal incluía una pregunta sobre cuántas personas dormían habitualmente en la vivienda.",
+      "市政问卷初稿有一道题，询问通常有几个人在这套住房里过夜。"
+     ],
+     [
+      "Ese dato parecía fácil de verificar, pero el equipo quería saber con qué frecuencia los vecinos echaban en falta relaciones que consideraban importantes.",
+      "这个数据似乎容易核实，但研究组想了解的是，居民多常感到缺少自己看重的人际关系。"
+     ],
+     [
+      "La soledad, en este estudio, remite a esa percepción de carencia.",
+      "本研究所说的孤独感，指的就是这种主观上的缺失感。"
+     ],
+     [
+      "El aislamiento social, en cambio, describe la escasez de contactos que pueden registrarse.",
+      "社交隔离描述的则是可记录的社交接触较少。"
+     ],
+     [
+      "La convivencia aporta información sobre el hogar, pero por sí sola dice poco sobre la frecuencia de los contactos o sobre cómo valora cada persona sus relaciones.",
+      "同住情况能提供家庭构成方面的信息，但单靠它很难知道社交接触有多频繁，也很难知道每个人如何看待自己的人际关系。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "La soledad se mide mediante un cuestionario confidencial de tres preguntas referidas a los últimos siete días.",
+      "孤独感通过一份保密问卷测量，三道题均针对过去七天。"
+     ],
+     [
+      "Se le pide a cada participante que indique, por separado, en cuántos días echó en falta compañía, se sintió al margen o sintió que no tenía a quién recurrir.",
+      "每位受访者分别报告，过去七天里有几天觉得缺少陪伴、有几天感到被排除在外，以及有几天觉得无人可求助。"
+     ],
+     [
+      "En cada pregunta se asignan 0 puntos si la situación no se dio ningún día, 1 si se dio uno o dos días, 2 si se dio tres o cuatro y 3 si se dio cinco o más.",
+      "每题的计分方式相同。情况一天都未发生记 0 分，发生一到两天记 1 分，三到四天记 2 分，五天及以上记 3 分。"
+     ],
+     [
+      "La suma de las tres respuestas da una puntuación de 0 a 9 puntos por persona.",
+      "三题分数相加，每人的得分在 0 至 9 分之间。"
+     ],
+     [
+      "En una ficha aparte se anota en cuántos días de esa misma semana la persona mantuvo al menos una conversación de carácter personal, en persona o por teléfono.",
+      "另一张表记录同一周里有多少天至少进行过一次私人交谈，面对面或打电话都算。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "En total respondieron 480 personas adultas seleccionadas del padrón municipal, todas con domicilio registrado en uno de los dos distritos estudiados.",
+      "共有 480 名从市镇居民登记册中选出的成年人作答，他们登记的住址均在接受调查的两个区之一。"
+     ],
+     [
+      "Una mujer que vivía sola y hablaba con su hermana casi a diario obtuvo un punto.",
+      "一名独居女性几乎每天和姐妹交谈，得了 1 分。"
+     ],
+     [
+      "Un hombre que compartía piso y conversaba a menudo con sus compañeros de vivienda obtuvo ocho.",
+      "一名与人合住的男性经常和室友聊天，得了 8 分。"
+     ],
+     [
+      "Quienes habían conversado en dos días o menos obtuvieron una media de 5 puntos, frente a los 3 de quienes habían conversado en más días.",
+      "有过交谈的天数不超过两天的人平均得了 5 分，超过两天的人平均得了 3 分。"
+     ],
+     [
+      "Como ambas medidas se referían a la misma semana, el equipo no pudo determinar qué se había producido primero, la escasez de contactos o la sensación de soledad.",
+      "两项测量都针对同一周，研究组无法确定是社交接触先减少，还是孤独感先出现。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Los resultados no son extrapolables a toda la ciudad, pues el trabajo de campo se limitó a dos distritos y la selección se hizo a partir del padrón.",
+      "调查结果不能推及全市，因为实地调查只在两个区开展，而且受访者依据居民登记册选出。"
+     ],
+     [
+      "Quedaron fuera, por ejemplo, las personas que residían en esos distritos sin estar empadronadas.",
+      "例如，居住在这两个区、却没有办理居民登记的人就未被纳入。"
+     ],
+     [
+      "Si la soledad fuera más frecuente entre esas personas que entre los residentes empadronados de los mismos distritos, basarse solo en estos últimos podría subestimar la frecuencia con que se experimenta la soledad en la zona estudiada.",
+      "如果未登记的居民比同区在册居民更常感到孤独，仅依据后者的数据，就可能低估调查区域内居民感到孤独的频率。"
+     ],
+     [
+      "Para ampliar el estudio, el equipo propone incluir otros distritos y combinar el padrón con vías de contacto que no requieran estar inscrito.",
+      "为扩大调查，研究组提议纳入其他区，并在使用居民登记册的同时，增加无需办理登记的联络渠道。"
+     ],
+     [
+      "La ficha que acompañe al próximo informe deberá explicar qué se preguntó, cómo se puntuó y a quiénes pudo llegar el equipo.",
+      "下一份报告随附的说明应交代问了什么、如何计分，以及研究组实际接触到了哪些人。"
+     ]
+    ]
+   }
+  }
+ ]
+}
