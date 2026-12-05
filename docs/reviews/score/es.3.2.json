@@ -1,0 +1,1393 @@
+{
+ "unit": "es.3.2",
+ "scorer": "A",
+ "lessons": [
+  {
+   "id": "es.3.2.1",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "把否定命令统称为换词尾，并写成「不能用现在时」，混淆了直陈式现在时与虚拟式现在时。「不规则从 yo 来」也说得过满。-ar 的 dar 给出 no deis，已经超出原词尾规则。",
+     "fix": "改为「vosotros 肯定命令把不定式末尾的 -r 换成 -d，ir → id 也符合这个规则。否定命令用 no＋vosotros 的虚拟式现在时。规则动词通常是 -ar → -éis、-er／-ir → -áis。pongo、hago、salgo 可帮助记住 pongáis、hagáis、salgáis。ir → vayáis，dar → deis。作禁止指令时用 no toquéis，直陈式 no tocáis 可用来陈述你们没有碰。」同步改写 points、n4.body、o3.check。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "must",
+     "problem": "题干没明说要发出禁止指令。No dejas 可以是对 Diego 的陈述，no deja 也可以是对 Diego 陈述第三人的行为。对 deja 的解析只给了它的一种用法。",
+     "fix": "题干改为「（提醒 Diego 别把衣服放地上）Diego, no ___ la ropa en el suelo.」why 改为「dejes 是 tú 的虚拟式，用于否定命令」「deja 可作 tú 的肯定命令，也可作第三人称直陈式」「dejas 是 tú 的直陈式现在时」。",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "should",
+     "problem": "两个干扰项的解析没有解释人称不匹配。",
+     "fix": "将第二、三项 why 改为「limpian 搭配 ustedes，此句主语是 vosotros」「limpiamos 搭配 nosotros」。",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "首道意义题之前已直接讲出 -r → -d，破坏先理解再发现规则的顺序。两个干扰项也没有各自的文本依据。",
+     "fix": "删除 lines 第三行，用 n3 在作答之后讲规则。why 改为「纸条称呼两个孩子，开头已经介绍了 Diego 和 Lucas」「纸条也写给 Lucas」「说话者是妈妈，收件人是两个孩子」。",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "must",
+     "problem": "把汤盛在 fuente 里并译为「大盘」显得生硬。第三行在意义题之前重复讲规则，并把符合 -r → -d 的 id 单独列出，容易被读成例外。选项解析只有对错。",
+     "fix": "前两行改为「Después, limpiad la cocina y calentad la sopa. Está en la nevera, en una olla.」和「Poned la mesa para cuatro, colocad los platos grandes y dejad la fuente azul en el centro. Haced los deberes antes de cenar.」中文分别写明汤在冰箱里的锅里、把蓝色大盘放在桌子中间。删除第三行。why 逐项说明冰箱是汤的位置、烤箱没用来放汤、桌子是摆餐具的地方。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "规则行抢在意义题之前讲解，且遗漏「虚拟式现在时」这一条件。正确选项脱离上文读作 Abrir la puerta a nadie，措辞生硬。中文「扔在」也比 dejar 的原义更强。",
+     "fix": "删除 lines 第二行，把第一行译为「请别把衣服留在地上，也别为了电视遥控器吵架」。正确选项改为「Abrir la puerta a quien llame」，why 写「纸条禁止给任何来敲门的人开门」。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "must",
+     "problem": "意义题之前又插入了变位讲解。消息只写给妈妈、也只称呼 mamá，随即用了复数 tardéis，另一个受话人需要读者猜。题干也没限定在修灯的那一刻。",
+     "fix": "删除 lines 第一行。结尾改为「Los chicos escriben a sus padres: “Todo listo. ¡Pero no tardéis mucho, que tenemos hambre!”」并译为「孩子们给爸妈发消息：都准备好了。你们别太晚回来，我们饿了！」题干改为「¿Qué hace Diego mientras Lucas mueve el sofá?」why 分别指明迭戈修灯、卢卡斯挪沙发、摆桌是纸条上的任务。",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "should",
+     "problem": "把 ustedes 标成「客人」容易让学生误以为 它由受话人是否为客人决定。",
+     "fix": "第三项改为「ustedes（另一种复数称呼）」，对应 why 改为「对 ustedes 的肯定命令是 recojan；本文妈妈对两个孩子用 vosotros」。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "should",
+     "problem": "正确项只写「对」，没有点明这里的 -éis 属于虚拟式。",
+     "fix": "正确项 why 改为「dejar 的 vosotros 虚拟式现在时是 dejéis，前面加 no 构成否定命令」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "should",
+     "problem": "「写纸条、消息要用 -d」没限定为直接面向熟悉的复数受话人，且将规则内的 id 写得像例外。",
+     "fix": "第二条结尾改为「ir 去掉 -r 再加 -d，得到 id」。第三条改为「在西班牙，对几个熟人直接写肯定指令时，本课用 vosotros 的 -d 形式。部分说话者口语中会用不定式代替。拉美日常通常用 ustedes，命令式如 recojan。」",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "正文和错例提示都把否定命令简化成「换元音」，没有确立虚拟式规则。No coméis galletas 本身可作陈述，裸列为错句会误导。",
+     "fix": "正文首条改为「对 vosotros 发出否定命令，用 no＋虚拟式现在时。规则形式例如 no dejéis、no comáis、no abráis。」把第二个错例中的两句话都加上呼语 Chicos，提示改为「要表达禁止时用 no comáis；no coméis 是直陈式，可表达情况陈述」。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "should",
+     "problem": "前一个 err 用「收拾桌子」笼统否定带后置修饰语的 la mesa。两个干扰项的 why 也没解释词义。",
+     "fix": "把第一条 err 改为「Calentad la mesa después de cenar.」→「Recoged la mesa después de cenar.」，提示写「饭后收拾桌子和餐具用 recoger la mesa」。ask 的干扰项解析分别写「arreglar 是修理，这里要把汤弄热」「ordenar 是整理，这里要把汤弄热」。",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "should",
+     "problem": "坏掉的灯也可能需要挪走。题干没把「让它重新可用」设为目标，干扰项解析只有对错。",
+     "fix": "改为「La lámpara no funciona. ¿Puedes ___ para que vuelva a funcionar?」why 分别写「arreglarla 是把它修好」「calentarla 是给它加热」「colocarla 是摆放它」。",
+     "done": true
+    },
+    {
+     "step": "p2",
+     "severity": "must",
+     "problem": "把 Abráis 解释成「否定形式」，忽略了它本身是虚拟式，配 no 才是这里要对比的否定命令。",
+     "fix": "第三项 why 改为「abŕais 对应的正确写法 abráis 是 vosotros 的虚拟式；否定命令是 no abráis，本题的肯定命令用 abrid」。",
+     "done": true
+    },
+    {
+     "step": "p3",
+     "severity": "should",
+     "problem": "que se enfría 隐去具体变凉的东西。单句填空里明示参照物更清楚。",
+     "fix": "题干改为「Chicos, ___ (venir) a cenar, que se enfría la cena.」",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "题目未限定西班牙的 vosotros 或两个孩子是否共用一个房间。a 漏收换语序及呼语的写法。need 还会放过无关命令，如 Calentad la sopa。errs 会误报补充说明里的直陈式，如 Chicos, ordenad la habitación, que Ana limpia el resto de la casa。",
+     "fix": "ins 改为「用 vosotros 对共用一个房间的两个孩子发出同一条指令，保留 ordenar」。a 保留原有两条，再加「Chicos, ordenad vuestra habitación.」「Ordenad vuestra habitación, chicos.」「Ordenad vuestro cuarto.」「Ordenad el cuarto.」。此 rw 按 a 判，删除通用 need 和 errs。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "a 漏收呼语后置。need 会把 No comáis galletas 等无关指令判为满足条件，并漏收无重音符号的 toqueis。",
+     "fix": "a 加「No toquéis el horno, chicos.」「No toquéis el horno.」，按西语重音容错也加这三种相应的 toqueis 写法。此 rw 删除 need 和 errs，用 a 核对完整改写。e 改为「用 tocar 的 vosotros 虚拟式 toquéis；c 在 e 前写成 qu」。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 只收一种顺序。「摆好桌子」也可用 preparad la mesa。need 只需一个词形相似的词便能通过，单写 Calentad la sopa 也满足。errs 会把 Chicos, calentad la sopa y poned la mesa, que el abuelo come con nosotros 中的 come 当成错命令。",
+     "fix": "zh 改为「（对两个朋友，用 vosotros）把汤热一热，把餐具摆好。」a 加「Calentad la sopa y preparad la mesa.」「Poned la mesa y calentad la sopa.」「Preparad la mesa y calentad la sopa.」「Calentad la sopa y poned los cubiertos en la mesa.」。删除此 tr 的通用 need 和 errs。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "单写 Pasad 或一个未排除的名词如 autoridad 就可命中 need。通用 errs 会误报「Chicos, pasad y dejad aquí las chaquetas, que Ana limpia el pasillo」。",
+     "fix": "q 限定「用 pasar 或 entrar 请他们进屋，再用 dejar 或 poner 请他们把外套放在这里」。need 分三项检查 `(?i)\\b(?:pasad|entrad)\\b`、`(?i)\\b(?:dej[aá]d|pon[eé]d)(?:los|las)?\\b`、`(?i)\\b(?:aqu[ií]|ac[aá])\\b`。模型补收「Entrad y poned aquí los abrigos.」。把宽泛的呼语 errs 改为 `(?i)^\\s*¡?\\s*(?:(?:chicos|chicas|amigos)\\s*,\\s*)?(?:pasa|entra)\\b`，提示给两人说 pasad 或 entrad。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "tengáis 本身是虚拟式，不应解析为「否定形式」。",
+     "fix": "第三项 why 改为「tengáis 是虚拟式；本题直接发出肯定提醒，用 tened」。第一项补「tened cuidado 是对 vosotros 说小心」。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "need 漏收 No abrais，且 No comáis 等无关禁止指令也能通过。现有 errs 会误报正确的条件从句，例如「No abráis la ventana. Si no usáis la mosquitera, el gato se escapará」。",
+     "fix": "q 改为「朋友们知道你说的是哪扇窗。用 abrir 或 dejar 告诉他们不要开窗或把窗留开，写一句 vosotros 否定命令」。need 用 `(?i)\\bno\\s+(?:(?:me|os|la|las)\\s+){0,2}(?:abr[aá]is|dej[eé]is|vay[aá]is\\s+a\\s+abrir(?:la|las)?)\\b`；用 abrir 时允许省略已知宾语，用 dejar 时另验 abierta／abiertas。删除两个全句扫词的 errs，替换为 `(?i)^\\s*[¡¿]?\\s*no\\s+(?:(?:me|os|la|las)\\s+){0,2}(?:abrid|abr[ií]s|dejad|dej[aá]is)\\b`。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏收 sobre、encima de 等常见位置表达。need 只看无边界词片段，两个 errs 与题目无关，并会把如 recoged la mesa del comedor 这种正确搭配标错。",
+     "fix": "若要测指定词，zh 加「用 colocar 或 poner」。a 加「Coloca los platos sobre la mesa.」「Pon los platos sobre la mesa.」「Coloca los platos encima de la mesa.」「Pon los platos encima de la mesa.」。删除此 tr 的 need 和 errs。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "a 漏收呼语换位置。need 会放过无关的 -d 形式，errs 会误报「Chicos, recoged la mesa, que el abuelo come aquí」中的 come。",
+     "fix": "a 加「Recoged la mesa, chicos.」「Recoged la mesa.」。此 rw 删除通用 need 和 errs。e 改为「把对一个人说的 recoge 改成对两个孩子说的 recoged」。",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "must",
+     "problem": "题干仍说孩子们只对妈妈说话，和 no tardéis 的复数受话人不清。两个干扰项也只有对错。",
+     "fix": "随 i4 改为「孩子们在给爸妈的消息结尾提出了什么请求？」why 分别写「no tardéis mucho 是叫爸妈别太晚回来」「消息没让爸妈担心或不担心作业」「纸条只说晚饭前别吃饼干，孩子们并未请爸妈买饼干」。",
+     "done": true
+    },
+    {
+     "step": "o1",
+     "severity": "should",
+     "problem": "题干逗号直接连接两句独立陈述，解析仅给形式标签。",
+     "fix": "改为「（对两个朋友，请他们保密）No ___ nada a Marta. Es una sorpresa.」why 写「digáis 是 decir 的 vosotros 虚拟式」「decid 用于肯定命令」「decís 是直陈式现在时」。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "三项 need 可以从同一条消息或词片段里凑齐，无法判定三条各自作答。通用白名单漏收 No metáis 外的大量合法否定形式，例如 No invitéis a nadie；也会把「Salad la carne」的正确 salad，以及「Calentad en el microondas la sopa」「Recoged la mesa del comedor」标错。",
+     "fix": "prompt 改为「分三行，分别以 1、2、3 开头。第 1 行用 regar 或 cuidar 给室友交代植物；第 2 行用 dejar 或 abrir 写一条禁止指令；第 3 行用 limpiar 或 ordenar 写另一条家务指令。三条均对 vosotros 说，自己补上对象、地点或时间。」每行按独立条件检查，行首词形可分别用 `(?im)^[ \\t]*1[.)、]?[ \\t]+(?:regad|cuidad)\\b`、`(?im)^[ \\t]*2[.)、]?[ \\t]+no[ \\t]+(?:(?:la|las|lo|los|me|os)[ \\t]+){0,2}(?:dej[eé]is|abr[aá]is)\\b`、`(?im)^[ \\t]*3[.)、]?[ \\t]+(?:limpiad|ordenad)\\b`。明确要求编号后直接写命令。model 改用同样的行格式。删除全局食物搭配、salad 和跨分句人称 errs，在第 2 行保留 `(?im)^[ \\t]*2[.)、]?[ \\t]+no[ \\t]+(?:(?:la|las|lo|los|me|os)[ \\t]+){0,2}(?:dejad|abrid|dej[aá]is|abr[ií]s)\\b`，提示用 no dejéis 或 no abráis。",
+     "done": true
+    },
+    {
+     "step": "o3",
+     "severity": "must",
+     "problem": "自查仍用「no + 词尾」概括规则，也没有检查上一屏的三条任务是否分别完成。",
+     "fix": "check 改为「第 1、3 行各有一条给 vosotros 的肯定指令，词尾按 -r → -d 构成」「第 2 行用 no＋vosotros 的虚拟式现在时」「三行各写明要做或别做的事」「第 3 行正确使用 limpiar 或 ordenar」。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "把肯定和否定合为一个任选其一的 need，单写 Corred 就能通过，甚至模型的 no paréis 不在否定分支白名单中。也漏收 no os detengáis、no os pareis。",
+     "fix": "q 加「用 correr，说得更快一点；再用 parar 或 detenerse 明说别停」。分别检查 `(?i)\\bcorred\\b`、`(?i)\\b(?:m[aá]s\\s+(?:r[aá]pido|deprisa|aprisa)|m[aá]s\\s+velozmente)\\b`、`(?i)\\bno\\s+(?:os\\s+)?(?:par[eé]is|deteng[aá]is)\\b`。删除跨整句的通用 errs，只在否定分句开头查 `(?i)(?:^|[;.!¡]|\\by\\b)\\s*no\\s+(?:os\\s+)?(?:parad|par[aá]is|detened|deten[eé]is)\\b`。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "仅凭饭后语境，arreglad la mesa 仍可解释为修理或重新摆整桌子。出口 A 当前只检查 recoged 和 ordenar，漏检另外四个核心词。",
+     "fix": "本屏改为三空组合选择：「Antes de cenar, ___ la sopa para servirla caliente y ___ los platos en la mesa. Después de cenar, ___ la mesa y llevad los platos sucios al fregadero.」正确项「calentad / colocad / recoged」，干扰项「recoged / colocad / calentad」「calentad / recoged / colocad」。why 逐项解释加热、摆盘、饭后收拾的顺序。其余三个词放在 e5 产出。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "Niños, no jugáis en la calle 在陈述习惯时成立，题干没明说发出禁止。",
+     "fix": "题干改为「（家长禁止孩子们在马路上玩）Niños, no ___ en la calle.」why 写「juguéis 是 jugar 的 vosotros 虚拟式」「jugad 是肯定命令」「jugáis 是直陈式，可陈述习惯」。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "need 只要求出现任一类似肯定命令的词，单写 Abrid el libro 即可通过。通用 errs 会把「Chicos, entregadme los deberes y abrid el libro, que Ana recoge las hojas」中的 recoge 当成错命令。",
+     "fix": "题干加「用 entregar 或 dar 表达交作业，用 abrir 表达打开书；两件事都写」。设置两项 need `(?i)\\b(?:entreg[aá]d|d[aá]d)(?:me|los|melos)?\\b`、`(?i)\\babr[ií]d(?:lo|los)?\\b`，保留原模型并补收「Entregadme los deberes y abrid el libro.」。删除通用 errs，若需错法提示，可只用 `(?i)^\\s*(?:(?:chicos|alumnos)\\s*,\\s*)?(?:entr[eé]game|dame|abre)\\b` 提示改为复数命令。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "题干的「画」未明确单复数。need 会放过任意白名单内的禁止指令，并漏收 No toqueis。errs 会误报「No toquéis los cuadros. Si no tocáis nada, podremos seguir con la visita」中的直陈式条件从句。",
+     "fix": "ctx 写「大家刚在讨论展厅里的几幅画」，q 写「用 tocar 和 vosotros 的否定命令，请朋友别碰这些画」。need 用 `(?i)\\bno\\s+(?:(?:me|os|los|las)\\s+){0,2}toqu[eé]is\\b`，接受「No los toquéis, por favor.」和原模型。删除整句扫词 errs，改用 `(?i)^\\s*[¡¿]?\\s*no\\s+(?:(?:me|os|los|las)\\s+){0,2}(?:tocad|toc[aá]is)\\b`。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "只测 ordenar，且题干直接给出目标词。need 漏收「El sábado ordeno mi cuarto」，同时「Es una habitación ordenada」没有表达周末计划却能通过。两个 errs 都与本题无关。",
+     "fix": "q 改为「告诉室友你的周末计划。用本课词写一句，说明你要整理房间、打扫厨房、修台灯。」model 改为「Este fin de semana voy a ordenar mi cuarto, limpiar la cocina y arreglar la lámpara.」。分别验时间、三个动作，可用 `(?i)\\b(?:fin\\s+de\\s+semana|s[aá]bado|domingo)\\b`、`(?i)\\borden(?:ar[eé]|ar|o)\\b`、`(?i)\\blimpi(?:ar[eé]|ar|o)\\b`、`(?i)\\barregl(?:ar[eé]|ar|o)\\b`，收录例句「El sábado ordeno mi cuarto, limpio la cocina y arreglo la lámpara.」。删除原 errs。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "must",
+     "problem": "办公室里技术人员既可以来修打印机，也可以来取走打印机，arreglar 和 recoger 都能成立。",
+     "fix": "改为「La impresora está averiada. El técnico va a ___ la impresora para que vuelva a funcionar.」why 分别写「arreglar 是修好」「calentar 是加热」「recoger 是收走，无法表达修好」。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1]",
+     "severity": "must",
+     "problem": "need 不查带来物品的动作，并漏收带两个附着代词的正确形式。宽泛 errs 也会误报正确的插入或说明分句。",
+     "fix": "q 改为「大家知道野餐要带饮料和水果。用 traer 或 llevar 的 vosotros 肯定命令，叫两个朋友把这些东西带到野餐地点」。need 用 `(?i)\\b(?:tra[eé]d|llev[aá]d)(?:lo|la|los|las|me|nos|melo|mela|melos|melas|noslo|nosla|noslos|noslas)?\\b`。保留原模型并加「Llevad las bebidas y la fruta al pícnic.」。删除两个通用 errs。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "没限定 vosotros，No hablen tan alto 也符合题干。need 漏收 No hableis tan alto 和 No alcéis la voz，并放过无关的否定命令。",
+     "fix": "q 改为「在图书馆里，用 hablar 或 alzar la voz 的 vosotros 否定命令，请朋友别大声说话」。need 用 `(?i)\\bno\\s+(?:(?:me|os)\\s+)?(?:habl[eé]is|alc[eé]is)\\b`，并用 `(?i)\\b(?:alto|fuerte|voz|gritos)\\b` 核查所禁行为。收录「No alcéis la voz, por favor.」，删除通用 errs。",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "should",
+     "problem": "逐项解析只有对错。",
+     "fix": "改为「coloca 表示把杯子摆在桌上」「calienta 是加热」「arregla 是修理，场景没说杯子坏了」。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "vengáis 被直接说成「否定」，但它是虚拟式词形。",
+     "fix": "第三项 why 改为「vengáis 是 vosotros 的虚拟式；否定命令是 no vengáis。这里邀请大家来，用 venid」。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "「新语境：说明」没有新的使用场景，也没有测用否定命令发出禁止。need 命中「肯定」就通过，甚至可放过把两种命令说反的答案。",
+     "fix": "换成游泳池情境的 f 题，保留 ev 为 C。q 写「（对几个朋友，禁止在池边跑）Chicos, no ___ (correr) al borde de la piscina.」a 写「corráis」「corrais」，e 写「否定命令用 no＋vosotros 的虚拟式 corráis」。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.2.2",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "goal",
+     "severity": "should",
+     "problem": "故事里两人到咖啡馆后碰见朋友，请朋友留下来坐，目标却说办完手续后约朋友喝咖啡。",
+     "fix": "把故事描述改为「两个室友去市政府办手续，出来后在咖啡馆遇见朋友并请他们留下来坐」。",
+     "done": true
+    },
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "「usted 命令式＋-mos」被写成机械拼写公式，照抄会产生 dérive 出的 *démos 一类错误。「ir 用 vamos」漏掉 vayamos 和 vayámonos。把 lo 和 se lo 的 -s 一概说成「保留」也未说明连续两个 s 的写法，idos 之外还漏掉了可接受的 iros。",
+     "fix": "改为「nosotros 的劝勉用虚拟式现在时。可借 usted 命令的词干来记，例如 saque → saquemos、haga → hagamos、dé → demos；重音符号按新词形重算。ir 肯定提议多用 vamos，也可用 vayamos；irse 可用 vámonos 或较少见的 vayámonos。肯定命令后直接加 nos 时去掉 -s。加 lo 时保留 -s，如 celebrémoslo；加 se lo 时两个 s 合为一个，如 digámoselo。vosotros 肯定命令后接 os 通常去 -d。irse 的 idos 保留 -d，iros 也可接受。」同步改写 points、n3、n4 和 o3 的相应条目。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "must",
+     "problem": "pongáis 被标成「否定」，但它是虚拟式，构成此处的否定命令还需 no。",
+     "fix": "第三项 why 改为「pongáis 是虚拟式；否定命令是 no pongáis。这里的肯定命令是 poned」。",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "should",
+     "problem": "两个干扰项只有对错，没有解释句型。",
+     "fix": "第二、三项 why 写为「hacemos 可接宾语，如 hacemos una fiesta；这里用 vamos a celebrar」「somos 用于描述身份等，不能在这里构成表示计划的 vamos a＋不定式」。",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "意义题之前明示目标规则。场景又没有交代取号后为何还得排队，下一屏却直接坐着候叫。三项解析只有对错。",
+     "fix": "删除讲解行，保留 n3 作答后讲解。情节改为「En el vestíbulo hay una máquina de turnos y una cola para pasar el control de entrada. Ana dice: —Saquemos primero un número y después hagamos cola para el control.」n1 同步引用新句。why 写「primero 引出取号」「他们来办登记，没提议回家」「工作人员之后才叫到他们」。",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "must",
+     "problem": "规则和答案无关，却在意义题之前讲出 -s 脱落。正确选项 Sentados en dos asientos libres 表达的是姿势与座位，措辞不如直接回答地点自然。",
+     "fix": "删除第二行，在 n4 作答后讲变位。正确选项改为「En los asientos del vestíbulo」。why 分别写「安娜看到空座位并提议坐下等」「排队是入场前的事」「他们已在大厅内」。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "在意义题之前解释 vamos 和 vámonos，并把 irse 只教成说 vámonos。两个时间干扰项也没有解释。",
+     "fix": "删除第三行，把形式对比移到 n3、n4 的答后正文，包含 vayamos 和 vayámonos。why 写「dentro de una semana 是一周后」「第二天要说 mañana」「一个月后要说 dentro de un mes」。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "must",
+     "problem": "第二行先讲规则，再让学生做意义题。正式登记是否已完成也没有交代，最后一句却断言他们已成为「正式居民」。",
+     "fix": "删除规则行。伟的话改为「Vale, pero hagamos una foto primero. ¡Ya hemos hecho el trámite!」译为「好，不过我们先拍张照吧。手续总算办完了！」m6 同步改写。",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "should",
+     "problem": "过去时干扰项只有「不对」，第二项也没写明 haced 是本课采用的 vosotros 形式。",
+     "fix": "第二、三项 why 改为「对 vosotros 发指令可说 haced cola」「叙述已经排过队可说 hicimos cola；hagamos cola 是现在发出提议」。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "must",
+     "problem": "把「加了重音」和「加了重音符号」混为一谈。原来的重读位置并没改变。",
+     "fix": "第三项改为「sentemos 的词重音」，对应 why 改为「重读仍在 te 上；加 nos 并去掉 -s 后写成 sentémonos，用重音符号标出原来的重读位置」。第二项 why 改为「nos 保持完整」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "正文把 -mos 当作直接拼接公式，没有处理 dé → demos。错例把「没书写重音符号」说成「没有重音」。ask 的干扰项未给原因。",
+     "fix": "正文改为「用 nosotros 的虚拟式现在时表达提议；可用 usted 形式帮助记词干。saque → saquemos，haga → hagamos，dé → demos。肯定提议可用 vamos 或 vayamos，否定用 no vayamos」。错例提示改为「hagamos 按一般规则重读 ga，无须写重音符号」。ask 的 why 分别说明 pidamos 敦促大家点东西、pedimos ayer 是叙述昨天、vamos a 后面应接 pedir。",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "Vayámosnos 确实多写了 s，但 why 只写「不对」，容易使人以为以 vayamos 为基础的形式也错。正文对 iros 的规范地位交代不足。",
+     "fix": "ask 第二项 why 写「vamos＋nos 去 -s 后是 vámonos」，第三项写「vayamos＋nos 也去 -s，写作 vayámonos；本选项多写了 s」。正文改为「肯定命令后接 os 通常去 -d，如 sentaos。irse 可说 idos，也可说 iros。直接对朋友写 sentarse 的命令时，本课用 sentaos」。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "Tome un asiento 和带修饰成分的 hacer una cola 都可成立，不能把冠词一概列为错误。「出示护照才能登记」的原题里，在护照上签字也可能是要求。",
+     "fix": "ask 改为「Para que la funcionaria compruebe quién eres, tienes que ___ el pasaporte en la ventanilla.」选项用「presentar」「guardar」「perder」，why 分别说明出示、收起、遗失。删除两条 err，把 body 写成「常用搭配有 tome asiento 和 hacer cola；有特定座位或队伍时也可用冠词，如 Tome un asiento junto a la puerta、Hicimos una cola larguísima」。",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "should",
+     "problem": "三个 why 只有对错。",
+     "fix": "分别说明「certificado de empadronamiento 指住址登记证明」「asiento 在本课是座位」「cola 在本课是队伍」。",
+     "done": true
+    },
+    {
+     "step": "p2",
+     "severity": "should",
+     "problem": "Sentamosnos 的解析缺少两处具体错误。",
+     "fix": "第三项 why 改为「sentarse 的 nosotros 劝勉以 sentemos 为基础，接 nos 去掉 -s 并写重音符号，得到 sentémonos」。",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "need 将原句 Vamos a buscar un restaurante 直接判为达标，因为单独匹配 vamos，也会放过 Hagamos otra cosa。a 没给正常的句子内语序变体。",
+     "fix": "ins 改为「用 buscar 的 nosotros 虚拟式直接发出同一条提议」。a 保留原答案并加「Busquemos un restaurante, pues.」「Pues busquemos un restaurante.」。此 rw 删除通用 need 和 errs。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "need 会让 Sentaos en la terraza 或 Vámonos 通过，前者改变人称，后者改变动作。共用 errs 还把规范可接受的 iros 列为错误。",
+     "fix": "ins 改为「保留 nosotros 和原地点，改正自反命令的词形」。a 保留重音及无重音的原答案，加「En la terraza, sentémonos.」「En la terraza, sentemonos.」。删除 need 和通用 errs，e 写「sentemos 后直接接 nos，去掉 -s，并按重读位置写成 sentémonos」。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 漏收句末 primero。题干未要求特定句型，Vamos a firmar primero el contrato 也能表达提议。need 只找 firmemos，无法核对合同和先后顺序。座位及排队 errs 会误报合法搭配。",
+     "fix": "zh 加「用 firmar 的 nosotros 命令式」。a 保留原答案并加「Firmemos el contrato primero.」「Antes de nada, firmemos el contrato.」「Firmemos, primero, el contrato.」。删除此 tr 的 need 和 errs。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "need 漏收 Viajemos juntos el sábado 等正常劝勉，也不检查周六，并把 vamos a＋不定式当成目标形式。混用 errs 会命中正确句子「Vamos a Álamos este sábado」。",
+     "fix": "缩清任务，q 改为「提议大家周六租自行车或去海边。可用 alquilar 的 nosotros 劝勉形式，或用 ir 的肯定提议形式」。分别用 `(?i)\\bs[aá]bado\\b` 和 `(?i)\\b(?:alquilemos\\s+(?:(?:unas?|dos|las)\\s+)?(?:bicis|bicicletas)|(?:vamos|vayamos)\\s+(?:a\\s+la\\s+playa|al\\s+mar))\\b` 检查时间和行动。补收「Vamos a la playa el sábado.」。把混用 errs 收窄为 `(?i)\\bvamos\\s+a\\s+(?:alquilemos|vayamos)\\b`。",
+     "done": true
+    },
+    {
+     "step": "m1",
+     "severity": "must",
+     "problem": "a 漏收规范可用的 vayámonos。",
+     "fix": "a 加「Vayámonos」「vayámonos」「Vayamonos」「vayamonos」。e 改为「vamos 或 vayamos 直接接 nos 时都去掉 -s；vámonos 更常见，vayámonos 也成立」。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "Sentados 可独立用作省略式指令，在当前语境可能是在叫朋友坐好。原题未要求用 sentarse 的命令式，所以不宜把它只当形容词排除。",
+     "fix": "q 改为「（用 sentarse 的 vosotros 肯定命令请两个站着的朋友坐下）___ un momento, que ya traen el café.」why 写「sentaos 是指定命令式」「sentados 是分词形式，可用于 ¡Todos sentados! 之类的省略指令」「sentéis 是虚拟式，可见于 no os sentéis」。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "need 会收 Sentaos 或单写 Vámonos，没有验证 nosotros、人坐下及休息。errs 会误报正确句子中的 sentados，例如「Paremos y quedémonos sentados un momento」。",
+     "fix": "q 改为「用 sentarse 的 nosotros 自反命令，提议大家坐下来休息片刻」。need 分别用 `(?i)\\bsent[eé]monos\\b` 和 `(?i)\\b(?:descansar|descansemos|paremos|pausa|descanso|respiro|un\\s+(?:rato|momento|poco))\\b`，补收「Sentémonos un rato a descansar.」。errs 仅保留本题词形错误 `(?i)\\bsent[eé]mosnos\\b`。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏收前置 por favor、显式 usted 等写法。题干只规定对 usted 说，¿Podría firmar aquí, por favor? 也成立。need 的 firme 缺左词界，连 confirme 也可命中。",
+     "fix": "zh 加「用 firmar 的 usted 肯定命令」。a 加「Por favor, firme aquí.」「Firme usted aquí.」「Firme usted aquí, por favor.」。删除此 tr 的 need 和与题目无关的 errs。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "hacer la cola 在特指一条队伍时成立。题干只要求纠正混用，a 却拒收「Hagamos la cola」和「Vamos a hacer la cola」。need 本身也只看 hagamos 或 vamos a hacer，没查排队。",
+     "fix": "ins 改为「保留 hacer 和排队的意思，改掉 vamos a＋虚拟式的混用」。a 增加「Hagamos la cola.」「Vamos a hacer la cola.」，保留无冠词的两条。删除此 rw 的 need 和 errs。e 写「vamos a 后接 hacer；单独发出劝勉可用 hagamos。泛指排队常说 hacer cola，特指时可说 hacer la cola」。",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "should",
+     "problem": "题干的原因原来只能从「正式居民」推断，三个 why 没有引用故事中的行动。",
+     "fix": "随 i4 改为「伟想拍张照纪念什么？」正确项为「他们总算办完了手续」，why 写「伟说 Ya hemos hecho el trámite」。其余两项分别指出故事没评价咖啡馆外观、朋友要走是安娜请他们留下的原因。",
+     "done": true
+    },
+    {
+     "step": "o1",
+     "severity": "should",
+     "problem": "两个干扰项没有解释代词和动词词尾的问题。",
+     "fix": "第二项 why 改为「这里只用 lo 指代刚才的好消息，无须加 nos」；第三项改为「celebrar 是 -ar 动词，nosotros 虚拟式为 celebremos，加 lo 后写 celebrémoslo」。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "三项 need 没绑定三行，单写「Sentémonos junto a la cola」就能同时命中三项。词片段 firm 会误收 firme 的形容词义，单数 cola 白名单又漏收 colas。errs 误报 iros、Quedaos sentados un momento、Tomemos un asiento junto a la entrada 等正确写法。",
+     "fix": "prompt 改为「分三行，以 1、2、3 编号。第 1 行用 dejar 或 llevar 提议怎样处理行李。第 2 行用 sentarse 或 levantarse 的肯定自反命令，告诉同伴坐下或起身。第 3 行用 presentar，说明谁得提交什么文件。」可要求前两行编号后直接写命令，再分别用 `(?im)^[ \\t]*1[.)、]?[ \\t]+(?:dej[eé]mos|llev[eé]mos)(?:lo|la|los|las|les|nos|elo|ela|elos|elas)?\\b`、`(?im)^[ \\t]*2[.)、]?[ \\t]+(?:sent[eé]monos|levant[eé]monos|sentaos|levantaos)\\b` 作形式检查。第 3 行可指定用 tener que＋presentar 或 hay que＋presentar，用 `(?im)^[ \\t]*3[.)、]?[ \\t]+[^\\n]*\\b(?:tengo|tienes|tiene|tenemos|ten[eé]is|tienen|hay)[ \\t]+que[ \\t]+presentar\\b`。模型改成「1. Dejemos las maletas aquí.\\n2. Sentaos en el sofá un momento.\\n3. Tenemos que presentar los pasaportes en recepción.」。删除全局冠词、分词和 iros 的 errs，在第 2 行保留 `(?im)^[ \\t]*2[.)、]?[ \\t]+(?:sent[eé]mosnos|levant[eé]mosnos|sentaros|levantaros)\\b` 作为本题指定词形的提示。",
+     "done": true
+    },
+    {
+     "step": "o3",
+     "severity": "must",
+     "problem": "自查继续使用机械的「usted 形式 + -mos」，且没有让学生核对三条各自的目标。",
+     "fix": "check 改为「第 1 行的提议用 nosotros 的虚拟式现在时」「第 2 行的肯定自反命令检查 nos 前去 -s 或 os 前去 -d」「第 3 行的 presentar 后写清要提交的文件」「三行都写清要做的事」。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "need 将 Sentaos、Idos 等 vosotros 形式以及无关的 Firmemos 当成合格答案。它也漏收 Aceleremos el paso。通用 errs 仍会错判 iros 及正确的分词搭配。",
+     "fix": "q 改为「电影快开始了。用 irse、marcharse 或 salir 的 nosotros 肯定命令，催大家现在出发」。need 分别用 `(?i)\\b(?:v[aá]monos|vay[aá]monos|march[eé]monos|salgamos)\\b` 和 `(?i)\\b(?:ya|ahora|deprisa|aprisa|r[aá]pido|empieza|comienza)\\b`。保留原模型，收录「¡Salgamos ya!」「¡Vayámonos, que empieza la película!」。用 `(?i)\\b(?:v[aá]mosnos|vay[aá]mosnos|march[eé]mosnos)\\b` 代替通用 errs。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "出口 A 当前只测 cola 和 firmar。e5 模型里出现 documento，也没有判定它。另三个核心词完全没有出口证据。",
+     "fix": "本屏改成三空组合选择：「En la oficina hay una ___ para recoger el ___ de empadronamiento. Mientras esperas tu turno, puedes buscar un ___ libre.」正确项「cola / certificado / asiento」，干扰项「asiento / cola / certificado」「certificado / asiento / cola」。why 逐项核对排队、证明、座位对应的语境。e5 补测 presentar、documento、firmar。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "lavaros 可在西班牙的非正式口语中作直接指令，而题干没有要求规范书写。lavados 的解析也没有指出它是分词而且不能在这里带 las manos 作宾语。",
+     "fix": "q 加「选用规范书面语中的 vosotros 肯定命令」。why 写「lavaos 是 lavad 接 os 后去掉 -d」「lavados 是过去分词」「lavaros 是不定式加 os，有口语命令用法；本题规范书写用 lavaos」。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "只要命中通用词表就会通过，Hagamos una foto 和 Vamos a cocinar 都能满足现有 need。正常的 Guisemos juntos esta noche 却没有命中。",
+     "fix": "q 改为「用 cocinar 或 preparar la cena 的 nosotros 肯定劝勉形式，提议今晚一起做饭」。need 分设 `(?i)\\b(?:cocinemos|preparemos\\s+(?:junt[oa]s\\s+)?la\\s+cena)\\b` 和 `(?i)\\b(?:esta\\s+noche|hoy\\s+(?:por|a)\\s+la\\s+noche)\\b`，收录「Esta noche preparemos juntos la cena.」。将混用 errs 收窄为 `(?i)\\bvamos\\s+a\\s+(?:cocinemos|preparemos)\\b`。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "题干没指定自反命令，Vamos, que ya es tarde 符合原意却被拒。反过来只写 Sentaos 就能命中现有 need。",
+     "fix": "q 改为「用 irse 或 marcharse 的 nosotros 肯定自反命令，提议现在离开，并说已经很晚了」。need 分为 `(?i)\\b(?:v[aá]monos|vay[aá]monos|march[eé]monos)\\b` 和 `(?i)\\b(?:tarde|tard[ií]simo|son\\s+las\\s+tantas)\\b`。收录「Marchémonos, que ya se ha hecho tarde.」「Vayámonos, que es tardísimo.」。仅保留 `(?i)\\b(?:v[aá]mosnos|vay[aá]mosnos|march[eé]mosnos)\\b` 作目标词形的 errs。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "题干直接给 firmar，need 只搜索 firm 片段，El documento está firme 也会通过。两个词汇 errs 与本题无关。",
+     "fix": "q 改为「在银行，说明你明天需要提交文件，并在收据上签字。用本课词写一句」。model 改为「Mañana tengo que presentar los documentos y firmar el recibo.」。分别用 `(?i)\\b(?:tengo\\s+que|debo|necesito|me\\s+toca)\\b`、`(?i)\\bpresentar(?:lo|la|los|las)?\\b`、`(?i)\\bdocumentos?\\b`、`(?i)\\bfirmar(?:lo|la|los|las)?\\b`、`(?i)\\brecibos?\\b` 检查，补收「Mañana debo firmar el recibo y presentar un documento.」。删除原 errs。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "should",
+     "problem": "逐项解析只说对错。",
+     "fix": "why 分别说明「asiento 是座位，libre 表示空着，可问还能不能坐」「certificado 是证明」「documento 是文件」。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1]",
+     "severity": "must",
+     "problem": "题干未指定 nosotros 劝勉形式；need 漏收 Partamos temprano mañana 和 Marchemos temprano mañana，并可用与出发无关的词通过。",
+     "fix": "q 改为「用 nosotros 的肯定劝勉形式，提议大家明天早点出发」。need 分设 `(?i)\\b(?:salgamos|partamos|marchemos|march[eé]monos|v[aá]monos|vay[aá]monos|arranquemos)\\b`、`(?i)\\bma[ñn]ana\\b`、`(?i)\\b(?:temprano|pronto|a\\s+primera\\s+hora|de\\s+madrugada|al\\s+amanecer)\\b`。保留原模型并补上述两个变体，删除通用 errs。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "未限定地区称呼，Siéntense y guarden silencio 是正确回答却不被接受。need 单收 Sentaos，漏判「安静」这一半。把 sentados 作全句禁词会误报正确的分词用法。",
+     "fix": "q 改为「用 sentarse 的 vosotros 肯定命令请学生坐下，再让他们安静」。need 一项用 `(?i)\\bsentaos\\b`，另一项用 `(?i)\\b(?:callaos|silencio|no\\s+(?:habl[eé]is|hag[aá]is\\s+ruido)|estad\\s+callados|quedaos\\s+callados)\\b`。收录「Sentaos y guardad silencio, por favor.」「Sentaos y no habléis.」。删除通用 errs，仅用 `(?i)^\\s*[¡¿]?\\s*sentaros\\b` 提示指定的直接命令形式。",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "should",
+     "problem": "逐项解析只有对错。",
+     "fix": "why 写「presentar estos documentos 是提交这些文件」「sentar 指让人坐下等，不表达提交」「hacer cola 表示排队，不能直接带 estos documentos 作宾语」。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "题干没写明这是结账提议，解析也没有说明 Pedimos ayer 与 Vamos a pidamos 错在哪里。",
+     "fix": "q 改为「（你想提议大家现在结账）___ la cuenta, que ya es tarde.」why 写「pidamos 是 pedir 的 nosotros 劝勉形式」「pedimos ayer 是叙述昨天」「vamos a 后须接 pedir 这样的不定式」。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "题目重问课堂中的两个示例，没有新使用情境。need 只要出现 os 或 nos 就通过，即使说反了 -s 和 -d。",
+     "fix": "换成游泳池场景的 f 题，保留 ev 为 C。q 写「（教练提醒几名孩子，用 vosotros 的肯定自反命令）Niños, ___ (ducharse) antes de entrar en la piscina.」a 写「duchaos」，e 写「duchad 接 os 时去掉末尾的 -d，写成 duchaos」。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.2.3",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "title",
+     "severity": "should",
+     "problem": "Quita la sartén, o se quemará 省略了后半句的主语，最容易读成“否则平底锅会烧焦”。课文警告的是锅里的东西会烧焦。",
+     "fix": "标题改为 «Quita la sartén del fuego o se quemará todo»。",
+     "done": true
+    },
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "scope、points、i3 和 n3 把 y 结构的好结果、承诺写成了结构本身的意义。«Estudia y aprobarás» 是对好结果的预测，未必是承诺。«Toca ese cable y te electrocutarás» 同样是命令式＋y＋将来时，表达警告。",
+     "fix": "scope 改为“本课用‘命令式＋y＋将来时’练习预期好结果或承诺，用‘命令式＋o／u＋将来时’练习不照做的后果。判断结果的好坏要看后半句。”i3 把 «Estudia y aprobarás» 标为 «resultado favorable»，用 «Espera un poco y te dejaré darles la vuelta» 示范承诺。n3、n4 和 points 同步采用这一表述。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "“不能同时用 si 和 y”“si 后用现在时”都是过度概括。«Si estudias y repasas, aprobarás» 和 «Si estudias, aprobarás y te sentirás más seguro» 都成立。«No sé si estudiarás» 里的 si 也可以接将来时。scope、points、m2 和 o3 重复了同一错误规则。",
+     "fix": "n3 改为“本课的真实未来条件可写成 Si estudias, aprobarás。单独一个条件从句和它的结果之间用逗号，不用 y 代替逗号。条件从句内部或结果之间仍可用 y。这里表示未来的条件用 estudias。”m2 的 why 改为 [\"Si comes bien 是条件从句，后面应用逗号引出结果。\",\"Come 是肯定命令，y 引出结果。\",\"逗号分开条件和结果，comes 和 estarás 的时态都符合语境。\"]。scope、points、o3 改用同一条具体规则。",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "o 变 u 取决于后一个词的起始读音。scope、points、n4、o3 把条件写成只看字母。B 的判题也整体漏掉了 y 在 /i/ 音前的 e 形式。",
+     "fix": "统一写为“后词以 /o/ 音开头时，把 o 写成 u，如 u olvidarás、u hoy；后词以 /i/ 音开头时，把 y 写成 e，如 «Repasa e irás al examen con más confianza»。”points 中的 «Corre, u olvidarás…» 换成完整且有因果关系的 «Apúntalo u olvidarás la fecha»。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "should",
+     "problem": "正确项只写“对”，toca 和 tocas 的人称、语气也没有交代清楚。",
+     "fix": "why 改为 [\"toques 是 tú 的现在虚拟式，no toques 是 tú 的否定命令。\",\"toca 可以作 tú 的肯定命令，不能直接接在 no 后构成这里的否定命令。\",\"tocas 是 tú 的陈述式现在时，no tocas 表示你平时不碰。\"]。",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "must",
+     "problem": "why 把 echéis 直接标为“否定”。单独的 echéis 是虚拟式形式，no echéis 才是本题所涉及的否定命令。",
+     "fix": "why 改为 [\"echad 是 vosotros 的肯定命令，和 Niños 对应。\",\"echa 作肯定命令时对一个用 tú 称呼的人说。\",\"echéis 是 vosotros 的现在虚拟式，否定命令要写 no echéis。\"]。",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "i1–i3 都在意义题前直接给出目标结构的规则或整句改写，学生尚未读懂情境就看到了讲解。i1 的 «¿cómo saldrán bien las tortitas?» 也不如直接问巴勃罗需要做什么自然。",
+     "fix": "i1 从 lines 删除第三行，放进 n3 的答后讲解。i2 从 lines 删除第二行，放进 n4 的答后讲解。i3 从 lines 删除第二行，把修订后的对比放入 n4。i1 的 q 改为 «¿Qué tiene que hacer Pablo para que le salgan bien las tortitas?»，o 改为 [\"Seguir la receta\",\"Añadir mucho azúcar\",\"Usar el horno\"]，why 分别写“努丽娅让他照菜谱做”“她没让他加很多糖”“她没让他用烤箱”。",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "should",
+     "problem": "面粉没拌开通常说 se formarán grumos。se formarán bolas 容易让人想到有意搓成的球，且两个错误项的解释不完整。",
+     "fix": "i2 的课文、正确选项和 n4 的例句都用 «se formarán grumos»。i2 的选项用 [\"Se formarán grumos\",\"Se quemarán las tortitas\",\"Caerá un trozo de cáscara en el bol\"]，why 分别写“面粉没拌匀会结块”“烧焦是后文没有及时拿开锅的后果”“蛋壳掉进碗里是打蛋时的风险”。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "should",
+     "problem": "why 未解释错误项。“Está fría”省略了所指对象，正确项也没有说明这是不拿开锅才会发生的事。",
+     "fix": "第三个选项改为 «La sartén está fría»。why 改为 [\"努丽娅说，如果不拿开锅，里面的东西就会烧焦。\",\"巴勃罗想开火发生在报警之前，和拿开锅的原因不同。\",\"锅还在火上，课文没有说锅是冷的。\"]。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "should",
+     "problem": "«quita la batería de la alarma para limpiarla» 的 la 可以指 batería 或 alarma，译文也没有消除歧义。why 未说明游戏项为何不对。",
+     "fix": "改成 «Cuando se disipa el humo, Nuria quita la batería vieja de la alarma y pone una nueva. —No le digas nada a tu madre y te compraré un helado.»，译为“烟散后，努丽娅取下报警器里的旧电池，换上一节新的。‘别跟你妈妈说，我就给你买冰淇淋。’”why 改为 [\"她说 te compraré un helado。\",\"再做一个松饼是巴勃罗提的条件。\",\"对话没有提到游戏。\"]。",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "must",
+     "problem": "why 将 «Si no sigues la receta, saldrán mal» 说成“那是 o 句的意思”，掩盖了这个选项同时换了条件和结果，且不能从原句推出。",
+     "fix": "why 改为 [\"两句都说照菜谱做就会做得很成功。\",\"这句另外断言不照做就会失败，原句只说明照做的结果。\",\"salieron 是过去时，本句把未来结果改成了过去发生的事。\"]。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "should",
+     "problem": "why 只解释了正确项，没有区分前半句的命令和后半句的警告。",
+     "fix": "why 改为 [\"o 引出不拿开锅的后果，也就是烧焦。\",\"后半句没有承诺要为对方做什么。\",\"拿开锅是前半句要求的动作，后半句说明不照做的后果。\"]。",
+     "done": true
+    },
+    {
+     "step": "n3.ask",
+     "severity": "must",
+     "problem": "裸填连接词没有规定要传达哪种条件关系。«Haz los deberes o podrás jugar después» 在特殊语境中可以读成二选一。n4.ask、p2、p4、o1、e2、review.w1[1] 也依靠读者自行补出好结果或警告的关系。",
+     "fix": "在各题 q 中明确目标意义。n3.ask 加“做完作业就能玩”，n4.ask 加“不快点就会错过火车”，p2 加“不带伞就会淋湿”，p4 加“不关火晚饭就会烧焦”，o1 加“不记下来就会忘”，e2 加“不关窗冷空气就会进来”，review.w1[1] 加“运动后会感觉好些”。对应 why 中用“y／e 把后半句写成照做后的结果”“o／u 把后半句写成不照做的后果”“si 引导条件从句，这里不能直接替代连接词”等具体解释。o1 另写明 olvidarás 以 /o/ 音开头，所以选 u。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "err 把 «echar a la sopa sal» 当成语法错误。地点补语可以先于直接宾语，尤其是后置宾语较长或承载焦点时，如 «Echa a la sopa sal y pimienta»。",
+     "fix": "删除这条错例。body 可写“常见词序是 echar sal a la sopa，也可以把目的地提前，如 Echa a la sopa sal y pimienta。”ask.why 改为 [\"Quitar algo del fuego 表示把东西从火上拿开。\",\"Echar 常表示倒入或扔出，这里要表达的是把锅拿离火源。\",\"Caer 表示主语自己掉落，这里需要能带 la sartén 作直接宾语的动词。\"]。",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "should",
+     "problem": "三个 why 都只有结论，没有说明 tener poca batería 的搭配，也没有解释 fuego 的性数不合。",
+     "fix": "why 改为 [\"Tener poca batería 表示电量不多，因此要充电。\",\"Alarma 是警报或报警装置，poca alarma 不表示低电量。\",\"Fuego 是阳性，且不表示手机电量。\"]。",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 漏收 «Practica todos los días y hablarás mejor» 和 «Practica a diario y hablarás mejor»。need 只找 y 后的将来时，连 «Practicas cada día y hablarás mejor» 都能命中。",
+     "fix": "a 至少加入 «Practica todos los días y hablarás mejor.»、«Practica a diario y hablarás mejor.»、«Practica cada día y hablarás mejor el español.» 中与题意对应的前两条，并加入 «Practica cada día, y hablarás mejor.»。删除本题宽泛的 need 和 errs，以 a 为判键。e 改成“把条件从句的 practicas 改为 tú 的肯定命令 practica，保留表示结果的 hablarás。”",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "a 漏收 «Abrígate o enfermarás»。need 也会接受 «Te abrigas o te pondrás enfermo»，没有核对命令形式。",
+     "fix": "a 加入 «Abrígate o enfermarás.»、«Abrígate, o enfermarás.»、«Abrígate o te vas a poner enfermo.» 中符合简单将来时要求的前两条，并加入 «Abrígate bien o te pondrás enfermo.»。删除本题宽泛的 need 和 errs。e 改为“用肯定命令 Abrígate 说该做什么，o 引出不照做的后果。从句里的 te 在肯定命令中接到动词后面。”",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "«Duerme pronto» 用来劝人早点上床不够自然。a 将两种动词分别绑定到不同性别，漏收常见的 temprano、cansado／cansada 和时间状语位置。题干也没有明示必须用目标结构。",
+     "fix": "zh 加“用肯定命令＋y＋简单将来时”。a 用 «Acuéstate pronto»、«Acuéstate temprano» 和 «Vete a dormir temprano» 分别搭配 «y mañana no estarás cansado.»、«y mañana no estarás cansada.»、«y no estarás cansado mañana.»、«y no estarás cansada mañana.»。另加 «Acuéstate temprano y mañana no te sentirás cansado.» 及阴性版。移除当前宽泛的 need、errs。e 改为“先用 acuéstate 或 vete a dormir 劝对方早点上床，再说第二天不会累。no 放在 estarás 或 te sentirás 前。”",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "p9、m3、o2、o4、e3、e4、review.d1[1]、review.d1[2] 的将来时 need 只接受带重音的词尾，漏掉 cabr、valdr，也会漏掉连接词后插入逗号的正确句子。B 还漏 e。比如 «Repasa e irás mejor preparado al examen» 和 «Repasa y, con un poco de suerte, aprobarás» 都不通过。",
+     "fix": "B 的连接词和将来时检测改为 `(?i)\\b(?:y|e)\\b[\\s,]+[^.!?;]*?\\b\\w*(?:ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|habr|querr|har|dir|cabr|valdr)(?:[eé]|[aá]s?|emos|[eé]is|[aá]n)\\b`。C 用同式，把 `(?:y|e)` 换成 `[ou]`。把条件标签分别写成“结果前有 y／e，后半句有将来时”和“后果前有 o／u，后半句有将来时”。在需检查具体内容的各题另加该题的命令及内容条件。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "e3、e4、m3、o4 的 need 只检查连接词和将来时。e3 可用 «Cocina y comerás» 通过，e4 可用 «Te quedas aquí o llamaré a mamá» 通过，两者都未完成题干要求。p9 也没有核对是否给出备考建议。",
+     "fix": "在连接词条件外补具体且与题干一致的条件。e3 题干允许用 mira、ve 或 ponte a ver，并加 `(?i)\\b(?:mira|ve|ponte\\s+a\\s+ver)\\b`、`(?i)\\b(?:tele(?:visi[oó]n)?|programas?)\\b`、`(?i)\\b(?:en\\s+(?:espa[nñ]ol|castellano)|espa[nñ]ol(?:es|as)?|hispanohablantes?)\\b` 和 `(?i)\\b(?:cada\\s+d[ií]a|todos\\s+los\\s+d[ií]as|a\\s+diario|diariamente)\\b`。e4 题干指定用 levántate 或 sal de la cama，并在结果中用 llegar tarde 或 hacérsele tarde，增加 `(?i)\\b(?:lev[aá]ntate|sal\\s+de\\s+la\\s+cama)\\b` 与 `(?i)\\b(?:llegar[aá]s|se\\s+te\\s+har[aá])\\b[^.!?;]*\\btarde\\b`。m3、o4、p9 分别把题干范围明确为带外套并预告会冷、给手机充电并预告没电、建议复习并预告考试结果，然后分别核对 «coge/lleva + chaqueta/abrigo» 与 frío、«carga/recarga/enchufa + móvil/teléfono/celular» 与 «sin batería/se apagará»、«repasa/estudia/practica» 与 «aprobarás/pasarás el examen»。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "p9、o2、e3、review.d1[1] 的 si…y…将来时 errs 会命中合法句 «Si tienes tiempo, repasa un poco y aprobarás»。另一条 si 后将来时 errs 也没区分条件和间接疑问，会命中正确的 «Averigua si habrá clases y podrás organizarte mejor»。",
+     "fix": "删除两条无句法边界的通用 errs。若要反馈本课给出的错例，仅保留封闭匹配 `(?i)^\\s*si\\s+estudias\\s+y\\s+aprobar[aá]s\\s*[.!?]?\\s*$` 和 `(?i)^\\s*si\\s+estudiar[aá]s\\s*,\\s*aprobar[aá]s\\s*[.!?]?\\s*$`，提示分别写“用逗号隔开条件和结果”和“这个真实未来条件用 estudias”。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "m3、o2、o4、e4、review.d1[2] 的 `no (toca|come|...)` errs 会把合法的现在时从句当成否定命令。例如 «Abrígate, o te pondrás enfermo si el monitor no enciende la calefacción» 命中 no enciende。o 的拼写提示也按字母粗抓，且没有限定它检查的是目标连接词。",
+     "fix": "从这些开放题删除 `\\bno (toca|come|abre|echa|pon|haz|di|olvida|deja|quita|enciende)\\b`。把 o／u 练习的确定性反馈放在 o1。开放题若保留忘记日期的错误提示，只匹配题设可确定的具体搭配 `(?i)\\bo\\s+olvidar[aá]s\\b`，提示“olvidarás 以 /o/ 音开头，写 u olvidarás”。",
+     "done": true
+    },
+    {
+     "step": "m1",
+     "severity": "must",
+     "problem": "题干说只填动词，却没在空前给 o。代入唯一答案得到错误句 «Date prisa, perderás el autobús»，与 e 显示的 «o perderás» 不一致。",
+     "fix": "q 改为 «Date prisa, o ___ (perder) el autobús.（填简单将来时）»，a 保留 [\"perderás\"]。e 改为“对 tú 的结果用 perderás，o 已在题干里，用来引出不快点的后果。”",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏收 «¡Cuidado, que se va a caer!» 和 «¡Cuidado, que está a punto de caerse!» 等常见写法。need 只查 caer 字串，无法区分即将掉落和无关陈述。errs 检查举锅和否定命令，与这道翻译不对应。",
+     "fix": "a 加 «¡Cuidado, que se va a caer!»、«¡Cuidado, que está a punto de caerse!»、«¡Cuidado, que eso se cae!»、«¡Cuidado! ¡Eso se va a caer!»、«¡Ojo, que se cae!»。删除 need 和 errs。e 改成“se va a caer 和 está a punto de caerse 都表示马上要掉；口语也用 que se cae 发出紧急提醒。”",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "题干只要求保留 si。先结果后条件的 «Aprobarás si estudias» 完全正确，却同时被 a 和 need 排除。m5 也重复用了会误报的通用 si errs。",
+     "fix": "删除 need 和两条通用 errs。a 写 [\"Si estudias, aprobarás.\",\"Aprobarás si estudias.\",\"Si tú estudias, aprobarás.\"]。e 改为“条件在前时用逗号隔开两部分；条件在后也可以，写 Aprobarás si estudias。”",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "should",
+     "problem": "“让他开火”的 why 只有“不对”，没有指出故事中的干扰来源。",
+     "fix": "第三项 why 改为“巴勃罗之前想自己开火，但他开出的保密条件是 Hazme otra tortita。”",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "三个 need 没有绑定到三条独立短讯。第 ③ 句空白时，第 ① 或第 ② 句里的核心词仍可使三项都通过。词根规则还会把 leche、noche、café 之外的非目标片段当词，例如 leche 命中 ech，caigo 之外的 cae 字串也可出现在其他词里。",
+     "fix": "prompt 加“每句另起一行，以 ①、②、③ 开头”，model 改成同样的三行格式。把 B、C 的条件分别以 `(?im)^[ \\t]*①[ \\t]*` 和 `(?im)^[ \\t]*②[ \\t]*` 限定在对应行，连接词之前和之后都用不跨行的字符类。第 ③ 句允许用三个核心名词之一或指定的动词搭配，并单独用 `(?im)^[ \\t]*③[^\\r\\n]*\\b(?:fuegos?|alarmas?|bater[ií]as?|ech(?:a|ar|o|an|amos)|ca(?:e|er|en|erse|iga|y[oó])|quit(?:a|ar|o|an|amos))\\b` 检查。o3 的清单加“第 ③ 句单独用到一个核心词”。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "o2、o4、e5 和 m4 共用的词汇 errs 会把正确的时间状语和其他合法意义误判。例如 «No caigas la próxima vez que cruces el arroyo» 命中 no caigas la，«Quita el fuego de la foto del campamento» 命中 quitar el fuego de。",
+     "fix": "删除 `\\bno caigas (el|la|los|las|nada)\\b` 和 `\\bquit\\w* (el|la) (fuego) de`。在 n5 只以具体课例讲解 «No dejes caer la cáscara» 和 «Quita la sartén del fuego»。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "A 要求六个词的使用证据，现有出口只检查 echar、quitar 和 fuego，缺 caer、alarma、batería。e1 本身没有明确要补成口头指令，且 «Cae un poco de sal a la sopa» 可以另作陈述句解读。e5 的 `quit` 会让 «Quítate el abrigo» 通过。",
+     "fix": "把 e1 改为 «Hay que cambiar la ___ de la ___ de humo.»，o 用 [\"batería / alarma\",\"alarma / batería\",\"batería / sartén\"]，why 分别说明“给烟雾报警器换电池”“搭配关系颠倒”“平底锅在这里没有电池”。e5 改为“对家人说一句话，叫他把锅从火上拿开并倒入面粉，当心别让碗掉了。用 quitar、fuego、echar、caer。”model 用 «Quita la olla del fuego y echa la harina con cuidado para que no se te caiga el bol.»。将 need 分为有词界的四项，分别检查 quitar 的命令式、del fuego、echar 的命令式和 caer 的活用，并另外检查锅、面粉、碗三个指代对象。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "should",
+     "problem": "«fuego de» 是无法填完的残片，三个 why 都没有解释搭配。",
+     "fix": "o 改为 [\"alarma\",\"batería\",\"linterna\"]。why 改为 [\"Sonar la alarma 表示警报响起。\",\"电池给装置供电，句中响起来的是警报。\",\"手电筒用来照明，这里要根据警报疏散。\"]。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "题干只要求提醒同事保存文件，«Si no guardas el archivo, lo perderás» 也完全符合文字要求，却过不了 o／u 的 need。",
+     "fix": "q 改为“用一句命令式＋o／u＋简单将来时提醒同事保存文件，不然会丢。可用 guardar 或 guardar una copia。”model 保留 «Guarda el archivo, o lo perderás.»，并加 `(?i)\\bguarda\\b[^.!?;]*\\b(?:archivo|documento|fichero)\\b` 检查保存文件的动作。",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "must",
+     "problem": "手机没电在 p1 和 o4 已经使用，换一个问法仍是同一核心词、同一设备和同一状态。why 也未说明正确搭配。",
+     "fix": "ctx 改为“夜间骑行”，q 改为 «Antes de salir en bici de noche, carga la ___ de la luz delantera.»，o 改为 [\"batería\",\"alarma\",\"sartén\"]，why 分别写“车灯的电池要充电”“这里要给车灯供电”“平底锅和车灯供电无关”。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "C 要求用西语提出警告。这题只要求中文解释，甚至仅写“好”也能通过，导致一周窗口没有 C 的有效证据。",
+     "fix": "改为 `t: \"rw\"`、`ev: \"C\"`、`ctx: \"新语境：博物馆入场\"`。q 用 «Si no guardas la entrada, no podrás volver a entrar.»，ins 用“改为命令式＋o／u＋简单将来时”。a 用 [\"Guarda la entrada o no podrás volver a entrar.\",\"Guarda la entrada, o no podrás volver a entrar.\",\"Conserva la entrada o no podrás volver a entrar.\",\"Conserva la entrada, o no podrás volver a entrar.\"]。删除原 need。e 写“Guarda 或 Conserva 交代该做什么，o 引出不保留门票的后果。”",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.2.4",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "scope、points 和 n3 把“当面对人说话用命令式”写成硬规则，正好与本课的口头 «¡A comer!» 冲突。n3 的“别和不定式混在一句里”也会把正确的 «Marque la casilla antes de enviar el formulario» 判成错误。",
+     "fix": "统一改为“面向不特定读者的表格、清单、菜谱和告示常用独立不定式作指令。直接对人说话常用变位的命令式，也可以用本课的 ¡A…!。书面说明也可用 tú 或 usted 的命令式。若用 Marque la casilla，句中仍可以有其他功能的不定式，如 antes de enviar el formulario。”",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "“语气比命令式更随意”不成立，«¡Todos al suelo!» 就可以是很强的命令。“不分 tú／vosotros”没有区分不定式词形与所带代词，且教学遗漏了名词短语前 a＋el 变成 al。",
+     "fix": "body 改为“¡A＋不定式! 可用于催促、邀请或发令，力度看场景和语调。动词用不定式，代词可随对象变化，如 ¡A lavarte! 和 ¡A lavaros!。¡A＋地点名词短语! 也能发令，如 ¡A la cama!、¡A vuestros puestos!、¡Al comedor!。a＋el 缩成 al。”ask.why 改为 [\"dormir 是不定式，¡A dormir! 在这里催孩子们睡觉。\",\"dormimos 是 nosotros 的陈述式，不能填进这个口令。\",\"al dormir 可表示睡觉时，题目要的是催大家睡觉。\"]。err 的提示同样写明 al dormir 的合法时间用法。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "must",
+     "problem": "«Te pones el abrigo o te pondrás enfermo» 在口语中也可以用陈述式发指令。题干没指定要选命令式，A、B 都可表达催对方把外套穿上。",
+     "fix": "q 加“选 tú 的肯定命令式”。why 改为 [\"Ponte 是 ponerse 的 tú 肯定命令。\",\"Te pones 是陈述式。口语可以用它催促，本题指定命令式。\",\"Ponerte 是带代词的不定式。\"]。",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "must",
+     "problem": "Señora 暗示礼貌场合，但单独的称呼不能保证说话人一定使用 usted。firma 在采用 tú 的语境下也可以作命令。",
+     "fix": "q 加“以 usted 称呼这位女士”。why 改为 [\"firme 是 firmar 的 usted 命令形式。\",\"firma 作命令时与 tú 对应。\",\"firmar usted 含不定式，未构成当面发出的 usted 命令。\"]。",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "i1–i4 的 lines 都先给语法说明或对比，再让学生答内容题。i1 的报名表还无条件要求勾选过敏栏，缺少实际填表所需的条件。n1 重用了这段。",
+     "fix": "从 i1、i2、i3、i4 的 lines 分别移走第 3、3、2、1 行讲解，放进 n3 或 n4 的答后反馈。i1 和 n1 的报名表改为 «Escribir el nombre completo del niño. Si el niño tiene alguna alergia, marcar con una X la casilla correspondiente.»。i1 问 «¿Qué hay que hacer si el niño tiene alguna alergia?»，o 用 [\"Marcar la casilla correspondiente\",\"Escribir el nombre del padre\",\"Enviar otra foto\"]，why 分别说明打叉是针对过敏情况，表格要写的是孩子姓名，上传照片不由是否过敏决定。",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "should",
+     "problem": "把面向所有读者的表格指令译成“对所有人”，容易把“指令不指定称呼对象”理解成“要求在场所有人同时行动”。正确和错误项的解释也可以直接引用对应清单内容。",
+     "fix": "移到 n3 的对比说明中把 «para todos» 改成 «instrucción general»，中文用“面向填写表格的人，没有指定称呼对象”。i2 的 why 改为 [\"No traer el móvil 明说不能带手机。\",\"清单要求带 una linterna。\",\"清单要求带 una gorra。\"]。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "should",
+     "problem": "why 对睡觉和洗澡仅写“不对”，没有帮助学生区分故事中的三条营地口令。",
+     "fix": "why 改为 [\"放好背包后，辅导员说 ¡Y ahora, a comer!。\",\"辅导员晚上十点才让孩子们睡觉。\",\"故事里提到洗澡口令，但放好背包后叫孩子们去吃饭。\"]。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "should",
+     "problem": "选项 A las ocho 的 why 只有“不对”，正确项也未指向起床时间的依据。",
+     "fix": "why 改为 [\"Mañana nos levantamos a las siete 给出次日的起床时间。\",\"十点是关灯睡觉的时间。\",\"课文没有给出八点这个时间。\"]。",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "should",
+     "problem": "三个 why 没说明 Marcar 是不定式，也没指出表格的直接读者是填写人。",
+     "fix": "why 改为 [\"Marcar 是不定式，这里用来给填写表格的人发通用指令。\",\"Marcar 没有过去时词尾。\",\"这条指令是写给填表人的，孩子是报名对象。\"]。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "should",
+     "problem": "“简短的命令”没有解释吃饭、吃过和去餐厅三项的区别。",
+     "fix": "why 改为 [\"a comer 是催孩子们现在去吃饭。\",\"comer 在这里是不定式，没有表示已经吃过。\",\"口令要求吃饭，没有指定去哪家餐厅。\"]。",
+     "done": true
+    },
+    {
+     "step": "n3.ask",
+     "severity": "must",
+     "problem": "“表格上”本身不能决定必须用不定式。why 的“书面指令用不定式”强化了错误的绝对规则。p2 和 o1 的陈述式选项也可能出现在用第二人称叙述步骤的文字里。",
+     "fix": "n3.ask、p2 和 o1 都加“选择不定式写法”。n3.ask 的 why 用“Escribir 是不定式，可独立写成通用填写指令”“Escribes 是 tú 的陈述式现在时”“Escribiste 是 tú 的简单过去时”。p2 的 why 对应说明 Calentar 是不定式、Calentáis 是 vosotros 的陈述式、Calentamos ayer 描述昨天做过的事。o1 的 why 对应说明 Desenchufar 是不定式、Desenchufas 是 tú 陈述式、desenchufamos 不能放进 ¡A＋不定式!。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "should",
+     "problem": "词汇教学只给 ir de campamento，没解释课文所用的 ir a un campamento。ask 的 «inscribir de» 是残缺干扰项，why 也只写“不对”。",
+     "fix": "body 加“ir de campamento 表示去参加露营活动；ir a un campamento 或 ir al campamento 指去某个营地或参加某次营队活动。”ask 第三项改为 «inscribir»，why 改为 [\"marcar la casilla con una X 表示在方框里打叉。\",\"linterna 是手电筒，是名词。\",\"inscribir a alguien 表示给某人报名，本题要标记的是方框。\"]。",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "should",
+     "problem": "why 没解释三项的词义和语境关联。",
+     "fix": "why 改为 [\"linterna 是手电筒，能在夜里的树林中照明。\",\"casilla 是表格上的方框。\",\"inscripción 是报名，不能用来照明。\"]。",
+     "done": true
+    },
+    {
+     "step": "p4",
+     "severity": "must",
+     "problem": "空格位于句号后的独立感叹句句首。小写 a 代入后得到 «Ya está la cena. ¡a cenar!»；a 不应作为这一题的标准答案。",
+     "fix": "a 改为 [\"A\"]。e 改为“口令用 A＋不定式。这里另起一句，写 ¡A cenar!。”",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 漏了仍保留题意的 tu 和多个常见词序。need 只找一个形似不定式的开头，会放过 «Borrar el nombre aquí»。",
+     "fix": "a 加入 «Escribir tu nombre aquí.»、«Escribir aquí el nombre.»、«Escribir aquí su nombre.»、«Escribir aquí tu nombre.»、«Aquí, escribir el nombre.»。删除本题通用 need 和 errs。e 改为“把对 tú 说的 Escribe 改为表格指令 Escribir。aquí 可以放在动词后，也可以放在姓名短语后。”",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "a 漏掉包含同一称呼的常见写法 «¡Chicos, a comer!»。need 会收 «¡A la cama!» 或 «¡A dormir!»，两者都改掉了原指令的内容。",
+     "fix": "a 加 «¡Chicos, a comer!»。删除本题通用 need 和 errs。e 改为“保留吃饭的指令，把 venid a comer 缩成 a comer；chicos 可放在口令之前或之后，并用逗号隔开。”",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 漏收两个并列物件换序的常见译法。need 只看不定式，使丢掉一个物件甚至改成别的指令的答案也能通过。与报名措辞相关的 errs 在这道题没有判题价值。",
+     "fix": "a 加 «Llevar una linterna y una mochila pequeña.»、«Traer una linterna y una mochila pequeña.»、«Llevar consigo una mochila pequeña y una linterna.»、«Llevar consigo una linterna y una mochila pequeña.»。删除 need 和 errs。e 改为“用 llevar 或 traer 的不定式开头；两样东西用 y 并列，pequeña 修饰 mochila。”",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "p9、o2、e3、review.d1[1] 的书面指令 need 只猜词尾。p9 的 «Ir a la ducha antes de entrar en la piscina» 和 «Antes de entrar en la piscina, ducharse» 都漏收。e3 的 «Calentar el horno» 和复习题中意义反转的 «Comer en la biblioteca» 却能命中。",
+     "fix": "按题写局部条件。p9 题干明确允许“淋浴”或“去淋浴区”，need 用 `(?i)\\b(?:ducharse|darse\\s+una\\s+ducha|tomar\\s+una\\s+ducha|ir\\s+a\\s+(?:la\\s+ducha|las\\s+duchas))\\b` 和 `(?i)\\bantes\\s+de\\b[^.!?;]*\\b(?:piscina|agua)\\b`，两者各自匹配，允许条件放前面。e3 题干给 echar、verter、poner 三个可选词，分别核对 `(?i)\\b(?:echar|verter|poner)\\b`、`(?i)\\bharina\\b`、`(?i)\\b(?:bol|cuenco|taz[oó]n|recipiente)\\b`。review.d1[1] 单独要求 `(?i)\\bno\\s+(?:comer|(?:consumir|ingerir|tomar)\\s+(?:comida|alimentos))\\b` 与 `(?i)\\bbiblioteca\\b`。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "p5、p8、p9、o2、e3、review.d1[1] 的 `olvidar de` errs 会误伤 «No olvidar de nuevo la foto»；除法式搜索外，也把句子后面出现 usted 当成混用了人称，连 «Escribe la palabra “usted” en la casilla» 都会命中。",
+     "fix": "删除两条通用 errs。只在练习该搭配时用 `(?i)\\bno\\s+olvidar\\s+de\\s+(?:la\\s+foto|la\\s+tarjeta|el\\s+m[oó]vil)\\b`，提示“写 No olvidar la foto 或 No olvidarse de la foto”。用 n3 的具体例句说明 Escribe 对应 tú，Escriba 对应 usted。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "“哪一句是书面说明的写法”过宽。«Trae comida, Juan» 完全可以写在便条上；目标差别是有没有用面向不特定读者的独立不定式。",
+     "fix": "q 改为“哪条是用不定式写给所有场地使用者的规定？”why 改为 [\"No traer 用 no＋不定式写禁止事项。\",\"¡A comer! 是催人吃饭的口令。\",\"Trae 是 tú 的命令式，Juan 指明了收话人。\"]。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "p6、m3、m5、o2、o4、e4、review.d1[2] 共用的口令 need 只收有限名词，也只覆盖 se 型后附代词。m3 的 «¡Al gimnasio, chicos!»、o4 的 «¡A lavaros!» 和 e4 的 «¡A repasar el tema!» 以外的复合代词形式可能被漏收。规则同时会让普通陈述 «Vamos a entrenar mañana» 或 «A la mesa le falta una pata» 命中。",
+     "fix": "p6、m5 用各自的 a。开放题要求把口令写进感叹号，允许口令前的称呼。m3 句型检查用 `(?i)¡\\s*(?:[^!\\r\\n]*?,\\s*)?(?:a\\s+(?:volver\\s+a\\s+)?(?:entrenar|practicar|calentar|seguir(?:\\s+entrenando)?)(?:se|nos|os)?|al\\s+(?:gimnasio|entrenamiento)|a\\s+(?:la\\s+pista|la\\s+cancha|vuestros\\s+puestos))\\b[^!\\r\\n]*!`，题干说明可用训练动作或归队地点喊话。o4 和 e4 用各自与题意对应的口令式判键。o2 明列可自由选择的动词和地点，如 comer、subir、ponerse en fila、la fila、el autobús、vuestros puestos，并在第 ② 行单独接受对应的反身形式和 al autobús。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "p6、m3、m5、o2、o4、e4、review.d1[2] 复用的 al errs 会误伤正确的时间从句。符合郊游语境的 «¡Al comer, dejad las mochilas aquí y todos a la mesa!» 包含合格口令，却仍命中 al comer。`a + -amos/-emos/-imos` 也不应靠任意词尾推断词性。",
+     "fix": "在开放题删除 `¡\\s*al (comer|cenar|dormir|trabajar|desayunar|jugar)\\b` 和任意词尾版的 `¡\\s*a (\\w+(amos|emos|imos))\\b`。将 a comemos 的反馈放入 m5。若保留写作提示，仅匹配独立错误口令 `(?im)^\\s*(?:②\\s*)?¡?\\s*a\\s+(?:comemos|dormimos|cenamos|trabajamos|entrenamos|estudiamos)(?:\\s*,\\s*(?:chicos|niños))?\\s*[!.]?\\s*$`。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏 «Hugo fue de campamento» 等和原文时态、意义相符的常见答案。need 也会让 «Hugo no fue al campamento» 通过。",
+     "fix": "a 加 «Hugo fue de campamento.»、«Hugo se fue de campamento.»、«Hugo fue a un campamento de verano.»、«Hugo ha ido a un campamento de verano.»。删除 need 和 errs。e 改为“ir de campamento 表示去参加露营活动，ir a un campamento de verano 表示去参加一个夏令营。这里的中文没有规定必须用简单过去时或现在完成时。”",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "a 漏掉 «¡Niños, a comer!»、«Niños, ¡a comer!»。need 又接受 «¡A la cama!» 等换掉原意的指令。",
+     "fix": "a 写 [\"¡A comer, niños!\",\"¡Niños, a comer!\",\"Niños, ¡a comer!\"]，删除宽泛的 need 和 errs。e 改为“在这个口令中用不定式 comer。niños 是称呼，可以放在前面或后面。”",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "should",
+     "problem": "why 对正确项和“饭不好吃”没有解释依据。",
+     "fix": "why 改为 [\"信里用 todo el día oigo 引出他反复听见的三个口令。\",\"信里没有评价饭菜。\",\"清单写过不带手机，但雨果在信里没有抱怨这件事。\"]。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "B、C、A 的 need 可以分别在任意一行命中，两句就能通过三句写作。`marc` 还会把 Marco 当成核心词。示范第 ② 句的 «A las doce:» 是时间标签，并非当天喊给学生听的话。",
+     "fix": "prompt 加“分别以 ①、②、③ 开头，每句单起一行”，model 改成三行 «① Llevar agua y algo de comer.»、«② ¡Al autobús, chicos!»、«③ La inscripción termina el viernes.»。B 的条件绑定 `(?im)^[ \\t]*①`，指定句首可用 Llevar、Traer、Presentar、No olvidar、No traer 等清单动词。C 的口令绑定 `(?im)^[ \\t]*②` 并禁止跨行。③ 单独检查 `(?im)^[ \\t]*③[^\\r\\n]*\\b(?:inscripci[oó]n|inscripciones|marcar|marca|marque|marcad|marquen|casillas?|campamentos?|mochilas?|linternas?)\\b`，并在 prompt 明示选用这些形式。o3 加“第 ③ 句独立用对一个核心词”。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "p8、m4、o2、e5 的报名 errs 会错杀 «La inscripción para el campamento de mi colegio termina el viernes»。同组 marcar errs 还会误伤 «La entrada del campamento está marcada por una X en el mapa»。",
+     "fix": "删除 `\\binscripción (para|de) (el|un) campamento (de|en) (mi|tu)` 和 `\\bmarc\\w* (en|por) una x\\b`。n5 可以并列举出 «inscripción en el campamento» 和 «inscripción para el campamento»。打叉继续以 «Marcar la casilla con una X» 示范。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "q 要求一句话同时叫孩子起床和洗澡，model 给了两个感叹句，need 只要写出洗澡口令就会通过。«¡A levantaros y a ducharos!» 则因附着 os 被漏掉。",
+     "fix": "ctx 改为“孩子们已经起床”，q 改为“用一句口令叫孩子们去洗澡。可用 a la ducha 或 ducharse 的口令形式。”model 用 «¡A la ducha, chicos!»。need 改为 `(?i)¡\\s*(?:chicos,\\s*)?a\\s+(?:la\\s+ducha|duchar(?:se|os|nos))\\b[^!\\r\\n]*!`。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "出口 A 实际只要求选择 mochila 和写出 inscripción，campamento 已给在题干中，marcar、casilla、linterna 没有用词证据。e5 仅查 inscrip，连 «La inscripción empieza el lunes» 都通过。",
+     "fix": "e1 改成 «Para ver de noche, mete la ___ en la ___.»，o 用 [\"linterna / mochila\",\"mochila / casilla\",\"casilla / linterna\"]，why 分别解释照明工具和装东西的容器、以及两组错误搭配。e5 改为“用 inscripción、campamento、marcar、casilla 写一句提醒。说明周五是报名截止日，并提醒勾选相应的方框。”model 用 «Marca la casilla antes de que cierre la inscripción en el campamento el viernes.»。把 need 拆成四个词项及截止时间和动作关系。明确允许 «hasta el viernes»、«cierra el viernes»、«termina el viernes»、«el último día es el viernes» 等写法。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "B 的证据项要求读懂并写出书面指令，出口只有 e3 测写，未测读懂。C 的两个原出口项一项认名词口令、一项写不定式口令，未给使用名词口令的出口机会。",
+     "fix": "e2 改标 `ev: \"B\"`，q 用“场馆入口写着 «Dejar las bolsas en la taquilla antes de entrar». 进去前要做什么？”，o 用 [\"把包放进储物柜\",\"进门后再取包\",\"把储物柜搬进去\"]，why 分别解释 dejar、antes de entrar 和 en la taquilla。e4 保留 C，改为“课间结束，老师叫学生回去学习。可用 ¡A＋不定式! 或 ¡A／Al＋地点!。”model 用 «¡A estudiar!» 并加 «¡Todos al aula!» 作另一种示范；need 明列 estudiar、repasar、trabajar、volver a estudiar、a clase、a vuestra clase、al aula。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "should",
+     "problem": "«Marque la respuesta correcta en la casilla» 没说明应该标记与答案对应的方框，且 why 未解释物件、位置之间的关系。",
+     "fix": "q 改为 «Ponga una X en la ___ que hay junto a la respuesta correcta.»，why 改为 [\"casilla 是答案旁可打叉的方框。\",\"linterna 是照明用的手电筒。\",\"mochila 是随身背包。\"]。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "“叫家人来吃晚饭”没有指定目标口令，«Venid a cenar» 符合题干却过不了 need。晚饭又复用了 p4 的 ¡A cenar! 场景。",
+     "fix": "换成“火车即将出发，你招呼同行的人上车。用 ¡A＋不定式! 或 ¡A／Al＋地点!。”model 用 «¡A subir al tren!»。need 用 `(?i)¡\\s*(?:(?:vamos|venga|chicos)\\s*,\\s*)?(?:(?:todos\\s+)?al\\s+tren|a\\s+(?:subir(?:se|nos|os)?\\s+al\\s+tren|entrar\\s+en\\s+el\\s+vag[oó]n|embarcar))\\b[^!\\r\\n]*!`。e 写“¡A subir al tren! 用不定式招呼大家上车，¡Todos al tren! 也可以直接说目的地。”",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "should",
+     "problem": "why 都只有判断，没说明停电与手电筒的关系。",
+     "fix": "why 改为 [\"停电后要找能照明的手电筒。\",\"casilla 是表格里的方框。\",\"inscripción 是报名，这里找的是照明物品。\"]。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "should",
+     "problem": "填表与课文场景相同。三个 why 也没有指出题目考的是通用书面指令。",
+     "fix": "换成“自助洗衣店的操作贴纸”，q 用 «（选不定式写法）___ el detergente en el compartimento.»，o 用 [\"Añadir\",\"Añades\",\"¡A añadimos!\"]，why 分别说明 Añadir 是独立不定式指令，Añades 是 tú 的陈述式，añadimos 是 nosotros 的陈述式且不能接在口令的 a 后面。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "标为 C 的题只比较 Marcar 和 Marca，测的是 B 的书面指令与变位命令的区别。仅写“不定式”就能通过，一周窗口缺少 C。",
+     "fix": "改为 `t: \"rw\"`、`ev: \"C\"`、`ctx: \"新语境：工坊收尾\"`。q 用 «Todos, venid a limpiar las mesas.»，ins 写“保留清理桌子的意思，改成简短的 ¡A＋不定式! 口令”。a 用 [\"¡A limpiar las mesas!\",\"¡Todos a limpiar las mesas!\",\"¡A limpiar las mesas, todos!\",\"¡Venga, a limpiar las mesas!\"]。删除原 need。e 写“省去 venid，用 a limpiar 发口令，保留 las mesas 作为要清理的对象。”",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.2.5",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 3,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 44,
+   "issues": [
+    {
+     "step": "scope, points, i1, i4, n3, n4, o3",
+     "severity": "must",
+     "problem": "把无人称 se 和被动 se 合讲后，笼统要求动词与后面的名词一致。被动 se 的主语也可以在动词前，真正的无人称 se 用第三人称单数。另外，固定写成 Se prohíbe＋名词会让人以为复数主语也用 prohíbe。",
+     "fix": "把一致规则统一改为「本课练被动 se。动词与表示被处理或被禁止事物的主语保持单复数一致，主语可在动词前或后。比较 Se lava el plato / Se lavan los platos / Los platos se lavan aquí。无人称 se 用第三人称单数，本课只认读 Se vive bien aquí。」禁止告示补上「Se prohíbe fumar / Se prohíbe el acceso / Se prohíben las visitas」。o3 的自查项同步改成「找到每个被动 se 的主语，检查动词是否与它一致」。",
+     "done": true
+    },
+    {
+     "step": "r1",
+     "severity": "must",
+     "problem": "表格语境本身没有限定写法。Marcas con una X 可以用于口头告诉对方怎么填表。",
+     "fix": "题干改为「选出能印在表格上的不定式指令。___ con una X.」why 改为「Marcar 是不定式，可印在表格上作指令」「Marcas 是 tú 的陈述式现在时」「Marcamos ayer 说的是昨天做过的事」。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "should",
+     "problem": "括号原样给出 cenar，答后反馈也只重复答案。",
+     "fix": "题干改为「用表示‘吃晚饭’的西语动词完成招呼。Ya está la cena. ¡A ___!」e 改为「¡A＋不定式! 可以招呼大家开始做某事。这里 cenar 表示吃晚饭。」",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "should",
+     "problem": "第三项 es hablado 只用「不自然」来区分，未说明题目查的是当地通用语言的表达。",
+     "fix": "把第三项换成 se hablas。why 依次改为「Se habla español 表示这里有人说西班牙语」「español 在这里是单数，不能配 hablan」「hablas 是 tú 的形式，这里的 se 结构用第三人称」。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, i3, i4",
+     "severity": "must",
+     "problem": "意义题作答前已经显示了语法讲解，未形成先读故事答意义题、再归纳形式的顺序。",
+     "fix": "i1 删掉以 «Se lavan», «se apaga» 开头的讲解行，i2 删掉以 En las recetas 开头的讲解行，i3 删掉 Prohibido＋不定式的讲解行，i4 删掉 Con un nombre 开头的讲解行。把这些要点放进 n3、n4 的答后 body。n3 用「三种写法都可给步骤；corta 直接对一个人说，cortar 常作书面指令，se cortan 把重点放在步骤上」替代「最概括」的排序。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, i4",
+     "severity": "should",
+     "problem": "i2 的 con tu nombre 放在 en la nevera 后面，没说清标签贴在哪里。三题的 why 基本只报正误。",
+     "fix": "i2 改成「La comida se guarda en la nevera en recipientes etiquetados con el nombre de quien la ha traído.」中文改成「食物要装进标有带来者姓名的容器，再放进冰箱。」i1 的 why 写明离开前要关火、洗衣和关窗均未提到。i2 写明原文 al final 指最后加盐、并非一开始、盐也并非不加。i4 写明告示禁止进入天台、原文没有下雨、禁令也没有限定在夜间。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "问十一点以后什么被禁止时，放音乐和在花园吸烟都符合。整个旅舍全天禁烟，原 why 反而证实了第二项也成立。",
+     "fix": "题干改为「¿Qué prohibición empieza a aplicarse después de las once?」保留选项。why 改为「告示特别规定十一点以后不能放音乐」「花园一直禁烟，禁令并非十一点才生效」「文中没有说十一点以后禁止做饭」。",
+     "done": true
+    },
+    {
+     "step": "n1, n2, n3.ask, n4.ask, n5.ask",
+     "severity": "should",
+     "problem": "多项 why 只报正误，未给出选项本身的理由。",
+     "fix": "n1 补「清洗者的人数没有交代」「规定的用途不决定动词的数」。n2 的 why 改为「la música 是阴性单数」「写告示的人不影响词形」「prohibida 的 -a 标记阴性，不表示时间」。n3.ask 第三项写「即使用 ser，被动分词也应为 cortadas；菜谱这里选 se cortan」。n4.ask 第一项写「告示可直接用 Prohibido＋不定式 aparcar」。n5.ask 第一项写「un 后可接阳性单数名词 cartel，un cartel con las normas 指写有规定的告示」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "把语法成立的 Los platos son lavados aquí 当作错句。它在这类告示里不如 se 自然，属于写法选择。",
+     "fix": "把该 err 三元组换为 [\"En esta receta, se corta las patatas en dados.\", \"En esta receta, se cortan las patatas en dados.\", \"被动 se 的主语 las patatas 是复数，动词用 cortan。\"]，并删掉原来暗示 ser 被动本身有错的反馈。",
+     "done": true
+    },
+    {
+     "step": "n5, m4, o2, e5",
+     "severity": "must",
+     "problem": "fumar el tabaco 在指特定烟草时完全成立，例如 No se permite fumar el tabaco que traigáis de fuera。n5 把它直接当错，其余三屏的 errs 会命中这类句子。",
+     "fix": "删掉 n5 的 fumar el tabaco 错例，以及 m4、o2、e5 中匹配 `(?i)\\bfumar el tabaco\\b` 的 errs。词义讲解改成「泛指抽烟可单用 fumar。说到特定烟草时可以加宾语，例如 fumar el tabaco que compró ayer。」",
+     "done": true
+    },
+    {
+     "step": "p1, p2, m2, m6, o1, e1, e2",
+     "severity": "should",
+     "problem": "有多个选项缺具体解析，部分干扰项也没有说明究竟违反了哪条规则。",
+     "fix": "p1 说明 normas 给出应遵守的规定、carteles 是阳性且 carteles de 在此不成句、fumar 是动词且不能接在 las 后。p2 第三项写「用 ser 也得说 son añadidos；本题查菜谱里的 se añaden」。m2 第二项写「prohibido 是单数，los perros 是复数」。m6 逐项说明马克斯说有人不读规定、未评价音乐好听、未提换旅舍。o1 第二项写「后面是 comer，用默认的阳性单数 prohibido」。e1 说明 aviso 是门上张贴的营业通知、norma 指规定且与 un 不匹配、fumar 是动词。e2 第二、三项分别说明 prohibida 是阴性单数、prohibidos 是阳性复数，均与 el paso 不一致。",
+     "done": true
+    },
+    {
+     "step": "p3, p5, p6, m5",
+     "severity": "must",
+     "problem": "答案列表漏了常见位置变体。p5、m5 的句首 se 也没有必要固定，p6 的地点可以前置。",
+     "fix": "p3 的 a 加「Se separa」。p5 的 a 加「Las patatas se cortan y la sal se añade.」「Primero se cortan las patatas y luego se añade la sal.」。p6 的 a 加「Aquí, prohibido fumar.」。m5 的 a 加「Las patatas se cortan en trozos.」「En trozos se cortan las patatas.」。这三道 rw 用 a 核对整句，删掉额外的宽泛 need 和通用 errs。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "题干是晚上十一点后，两条答案却都是十一点整。need 只查 se 的表面形式，连相反时间也能匹配。",
+     "fix": "保留中文，将 a 换成「Se apagan las luces después de las once de la noche.」「Las luces se apagan después de las once.」「Después de las once de la noche se apagan las luces.」「Pasadas las once de la noche, se apagan las luces.」。删掉通用 need、errs，e 改成「después de las once 或 pasadas las once 表示十一点后；a las once 表示十一点整」。",
+     "done": true
+    },
+    {
+     "step": "p9, o2, o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "se 的 need 漏收含与格代词或带重音将来时的正确表达，如 Al salir, se les devuelven las llaves a los encargados 和 El desayuno se servirá de siete a diez。它还能把 Se cortan las cebollas 当作切番茄步骤的证据。",
+     "fix": "结构筛选改为 `(?i)\\bse\\s+(?:(?:me|te|le|les|nos|os|lo|la|los|las)\\s+)*(?:es|son|\\w+[aeoáéó]n?)\\b`，并写出每题的内容标准。p9 查垃圾、碗筷或钥匙的处理办法，o2 第一条查厨房规则，o4 查切番茄，e3 查早餐供应时间，d1 第二题查电池的安装位置。o4 明示「请用 tomate 或 tomates」，另加 `(?i)\\btomates?\\b`；d1 第二题明示「用 pila 或 batería」，另加 `(?i)\\b(?:pilas?|bater[ií]as?)\\b`。",
+     "done": true
+    },
+    {
+     "step": "p5, p8, p9, m5, o2, o4, e3, review.d1[2]",
+     "severity": "must",
+     "problem": "用动词后紧挨的冠词或数词猜主语会误伤正确句子。La basura se separa los lunes 命中单数后接复数的 errs，Se añade dos veces la sal 也是。Las verduras se cortan el día anterior 命中复数后接单数的 errs。禁止出现 ser 被动的 errs 还会打回 Los platos son lavados a mano y se dejan secar。",
+     "fix": "在所列屏删除两个按相邻冠词或数词猜一致的 errs，以及搜 `es|son` 加分词的 errs。若保留 m5 的针对性反馈，可只用 `(?i)^\\s*se corta las patatas en trozos[.!]?\\s*$` 提示改成 Se cortan las patatas en trozos；自由题在 e 或 o3 按真正的主语检查一致。",
+     "done": true
+    },
+    {
+     "step": "p6, m3, o2, e4, e5, review.d1[3]",
+     "severity": "must",
+     "problem": "告示 errs 会把复合时态误判为分词不一致，如 Se ha prohibido la fotografía en el museo 或 En casa se ha prohibido la venta de tabaco y tampoco se puede fumar。全句搜 no＋副动词也会打回 Prohibido tocar las obras, aun no estando expuestas。",
+     "fix": "删掉全文检索 `prohibido (la|las|los)`、`prohibida (el|los)` 和 `no \\w+(ando|iendo)` 的规则。若要提示固定告示错误，只在相应题里查开头，例如入口题用 `(?i)^\\s*prohibido\\s+la entrada\\b`，图书馆题用 `(?i)^\\s*prohibida\\s+comer\\b`。e5 删掉告示专用 errs。",
+     "done": true
+    },
+    {
+     "step": "m3, o2, e4, review.d1[3]",
+     "severity": "must",
+     "problem": "告示 need 漏掉带附着代词或重音的不定式、非定冠词限定语和复数 se prohíben，如 Prohibido tocarlas、Prohibida cualquier grabación 和 Se prohíben las fotos。反过来，单写 Se prohíbe 或写 Prohibida tocar 也可通过。e4 只要求 Prohibido，当前还会放行与题干无关的禁令。",
+     "fix": "把「不定式」分支改成 `(?i)\\bprohibido\\s+(?:\\w*[aáeéií]r)(?:(?:me|te|se|nos|os|le|les)(?:lo|la|los|las)?|lo|la|los|las)?\\b`，在允许 se 的各题另收 `(?i)\\bse\\s+proh[ií]be(?:n)?\\s+\\w+`，并用本题禁令对象核对内容。m3 将 model 改为「Prohibido hacer fotos en el museo.」，接受包括「Se prohíben las fotos」「Prohibido tocarlas」在内的两类任务答案。e4 明示「用 prohibido 和 comer」，用 `(?i)\\bprohibido\\s+comer\\b` 查目标。d1 第三题题干补「用 Prohibido… 或 Se prohíbe／prohíben…」，收「Prohibido entrar con perros」「Prohibidos los perros」「Se prohíbe llevar perros a la playa」「Se prohíben los perros en la playa」；若保留现题干，还须收「No llevar perros a la playa」。",
+     "done": true
+    },
+    {
+     "step": "m4, e5",
+     "severity": "must",
+     "problem": "裸 fum 会命中 perfume 或 fumador。m4 漏了常见译法；e5 写 En mi casa se puede fumar 也能通过。",
+     "fix": "m4 的 a 加「Mi padre dejó de fumar.」「Mi papá ya no fuma.」「Mi padre no fuma más.」「Mi padre ha dejado el tabaco.」，删掉裸 fum 的 need。e5 题干改为「用 fumar 的不定式写一句话，明确说明家里禁烟」，接受「En casa no se puede fumar.」「En casa no se permite fumar.」「No está permitido fumar en casa.」「Prohibido fumar en casa.」；结构提示可用 `(?i)\\b(?:no\\s+\\w+(?:\\s+\\w+){0,4}|(?:est[aá]|queda)\\s+prohibido|prohibido|se\\s+proh[ií]be)\\s+fumar\\b`，核对时明确要求表达禁止。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "三个 need 都能跨条借词。仅写 Se prohíbe fumar 就能同时满足 se、告示和核心词三个条件，不能证明写了三条。",
+     "fix": "prompt 加「分三行，分别以 ①、②、③ 开头。③ 用 norma、aviso 或 cartel 写一条独立消息。」第一条的结构 need 加 `(?im)^[ \\t]*①[^\\r\\n]*?` 行首限制，第二条的每个告示分支加 `(?im)^[ \\t]*②[^\\r\\n]*?` 行首限制，第三条改为 `(?im)^[ \\t]*③[^\\r\\n]*?\\b(?:normas?|avisos?|cartel(?:es)?)\\b`。同步把 model 改成三行。",
+     "done": true
+    },
+    {
+     "step": "e1, e2, e3, e4, e5",
+     "severity": "must",
+     "problem": "出口 A 只实测 aviso、fumar，B 允许只答单数，C 无须写 Se prohíbe 或 Se prohíben。证据标签齐全，实际没有测全 ev。",
+     "fix": "e1 用两份短文做词汇辨别，让选项同时判断 cartel、aviso、norma 的用法。e5 要求用一句话同时说明「家中禁止吸烟」，让 prohibir 和 fumar 都进入答案，示范「En casa se prohíbe fumar.」。e3 改成酒店早餐须知，要求同一句交代早餐和饮料各何时供应，示范「El desayuno se sirve a las siete y las bebidas se sirven a partir de las seis.」。e4 改成「分别用 Prohibido 和 Se prohíbe 写出同一条图书馆禁食告示」，分两行核对，并在 e2 继续单独考 prohibido 的词形。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1], review.w1[1], review.w1[2], review.w1[3]",
+     "severity": "must",
+     "problem": "两道词汇选择题的 why 缺理由。w1 第二题回到已练菜谱，第三题直接呈现课堂对比例句，改成中文术语回忆；只写「名词」或「阴性」也能通过，未检验全新的实际告示。",
+     "fix": "d1 第一题逐项解释 normas de seguridad 指安全规定、carteles 为阳性且选项多一个 de、fumar 是动词。w1 第一题解释 cartel 是写有站台消息的牌子，另两项分别为形容词和动词。w1 第二题换成自助洗衣店说明「Las prendas blancas ___ por separado.」，选项用 se lavan、se lava、son lavado，why 分别说明主语复数、单数不一致、ser 被动若用则需 lavadas。w1 第三题换成档案馆语境「写一张禁止拍照的告示，用 Prohibido＋不定式，明确说到拍照」，示范「Prohibido hacer fotos en el archivo.」，收 hacer、sacar、tomar fotos／fotografías 和 fotografiar。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.3.2.6",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 7,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 48,
+   "issues": [
+    {
+     "step": "read, i1, i2, i3, n1, n2, n3, n4, p6, points, review.w1[2]",
+     "severity": "should",
+     "problem": "切薄片写成 trozos finos 不够准确，面糊结块用 bolas 生硬，Se deja en el horno 紧接复数 manzanas 时主语也不够清楚。菜谱还没交代糖和面粉用量及装模，后面又要求蛋糕凉了再吃。",
+     "fix": "把切苹果改为「Después, cortadlas en láminas finas.」，把警告统一改成「Mezclad bien, o la masa os quedará con grumos.」，烤箱句用「Precalentad el horno a 180 grados. No abráis la puerta antes de tiempo, o la tarta se hundirá.」。明确原方 120 克糖、奶奶用 60 克，另用 150 克面粉。书面段补「Se vierte la masa en un molde. Se colocan las manzanas encima. Se hornea la tarta durante cuarenta minutos y se deja enfriar. Servir fría.」。同步更新引用、题干、答案及中文；把「晚饭前禁止偷吃」改成「晚饭前不许吃」。",
+     "done": true
+    },
+    {
+     "step": "r1, r2, r3",
+     "severity": "should",
+     "problem": "r1 的解析没说明否定命令选虚拟式。r2 句首有 Después，但答案只列小写。r3 没交代要发出哪一种警告，y 也能构成语法成立的句子。",
+     "fix": "r1 第一项 why 改成「no 后用 vosotros 的现在虚拟式 abráis 表示否定命令」。r2 a 补「Se añaden」。r3 加语境「催朋友快一点，否则就会迟到」，why 依次写「o 引出不快点的后果」「y 会把迟到说成快点以后发生的结果」「si 放在这里会引出一个条件从句，句子没有交代主句结果」。",
+     "done": true
+    },
+    {
+     "step": "i1, i2, i3, i4",
+     "severity": "must",
+     "problem": "i3 问何时不能吃蛋糕，Por la mañana 在通常时间顺序下也属于晚饭前，Fría 却回答状态。其余输入题的 why 也多为泛泛报正误。",
+     "fix": "i3 改成「¿Hasta qué momento prohíbe la receta comer la tarta?」，选项换为「Hasta la cena」「Hasta que llegue la abuela」「Hasta la mañana siguiente」，why 分别指出晚饭是原文的限期、奶奶到场和次日早晨均未提到。i1 的 why 分别解释先洗削、烘烤在后、打的是鸡蛋。i2 分别核对 a la mitad、并非加倍、也并非完全不放。i4 分别说明母亲比较的是味道，她没有评价糖量，也没说蛋糕凉不凉。",
+     "done": true
+    },
+    {
+     "step": "n1, n2, n3.ask, n4.ask, n5.ask",
+     "severity": "must",
+     "problem": "n3.ask 把 batáis 本身解释为否定形式，漏了 no 和虚拟式的关系。n1 的「那是 y」把连词和承诺直接绑定，其余多个选项只写正误。",
+     "fix": "n3.ask 的 why 改为「batid 是 vosotros 肯定命令」「bate 是 tú 的肯定命令」「batáis 是 vosotros 现在虚拟式；否定命令要说 no batáis」。n1 依次写「不搅匀会结块，所以是在警告」「没说照做就会得到某个好处」「奶奶在给操作指令」。n2 分别说明 las manzanas 是复数主语、孙子人数不决定动词形式、菜谱用途不决定动词的数。n4.ask 第三项写「即使用 ser 也须说 son colocadas；这里查被动 se」。n5.ask 的第二项写「reducir 表示减少，不能用来要求把鸡蛋打起泡」。",
+     "done": true
+    },
+    {
+     "step": "n3, n4, n5, o3",
+     "severity": "must",
+     "problem": "vosotros 肯定命令的 -r→-d 写成无条件规则，修订清单也只看 -d，无法解释正确的 lavaos。n4 把 se 的一致关系只说成跟「东西」走。n5 把 azúcar 写成只能用阳性冠词，忽略了阴阳两性的用法。",
+     "fix": "n3 改为「vosotros 肯定命令一般由不定式去 -r 加 -d，如 batir→batid；肯定式接反身 os 时通常去掉 -d，如 lavad→lavaos。否定用 no＋现在虚拟式，如 no os lavéis。」n4 改为「被动 se 的动词与主语一致，比较 Se coloca la manzana / Se colocan las manzanas。」n5 改为「本课用常见的 el azúcar；azúcar 可用阳性或阴性，例如 azúcar moreno、azúcar blanca。」o3 改查本题三项「vosotros 命令及代词位置」「被动 se 与主语是否一致」「第三句是否从命令引出好结果或不照做的后果」，去掉本写作未要求的 Prohibido 检查项。",
+     "done": true
+    },
+    {
+     "step": "p1, p3, p4, m1, m2",
+     "severity": "must",
+     "problem": "p3、p4、m1 没限定欲考的语气或时态，batís、reducía、empezamos 在相应题面下都能成句。m1 的 e 也把 empiece 写成 empecemos 的推导起点。p1 和 m2 有泛泛的 why。",
+     "fix": "p3 题干补「用 vosotros 肯定命令式」，p4 补「用陈述式现在时说平时的做法」，m1 补「用 nosotros 提议式」，e 改为「empezar 的 z 在 e 前改为 c，nosotros 形式是 empecemos。」p1 改用「Para cuidar tu salud, intenta ___ el consumo de azúcar y sal.」，why 区分减少、搅打和削皮。m2 补「Servís 是 vosotros 陈述式现在时」「Servimos ayer 说的是昨天做过的事」。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, m4, m5",
+     "severity": "must",
+     "problem": "答案列表漏常见词序、词汇和代词变体。p8 只说两个朋友，未限定 vosotros，正确的 ustedes 命令也符合题面。",
+     "fix": "p5 的 a 加「Las manzanas se colocan encima de la masa.」「Encima de la masa se colocan las manzanas.」。p6 统一用 grumos，a 加「Mezclad bien, o la masa os quedará con grumos.」「Mezclad bien u os quedará una masa con grumos.」「Mezclad bien, o se formarán grumos en la masa.」。p8 题干补「用 vosotros」，a 加「No añadáis todo el azúcar.」「No le echéis todo el azúcar a la mezcla.」「No echéis el azúcar entero.」。m4 的 a 加「Debemos echar un poco menos de azúcar.」「Tenemos que añadir un poco menos de azúcar.」「Hay que poner menos azúcar.」。m5 写明「用 vosotros 改正，保留称呼和动作」，a 加「Batid los huevos, hijos.」。这些 rw、tr 删掉通用 need 和 errs，按整句答案核对。",
+     "done": true
+    },
+    {
+     "step": "p5, p6, p8, p9, m3, m4, m5, o2, o4, e3, e4, e5, review.d1[3], review.w1[3]",
+     "severity": "must",
+     "problem": "共用 errs 在全文里用词面猜句法。Chicos, batid los huevos mientras Ana añade la harina 会被当成对多人用了 añade。Si la masa está espesa y no se puede verter, añadid leche, o no se cocinará bien 会被当成 si 和 y 冲突。La harina se añade dos veces 合乎语法，也会被复数提示误伤。Prohibido la 的检索还误伤 Se ha prohibido la entrada。",
+     "fix": "从这些屏删除四个通用 errs，分别是「称呼后搜索 tú 形式」「si 后搜索 y 和将来时」「se 后用冠词或数词猜主语」「全文搜索 prohibido la／las」。有针对性的错误保留在相关题，例如 m5 用 `(?i)^\\s*(?:hijos,\\s*bate los huevos|bate los huevos,\\s*hijos)[.!]?\\s*$`，o2 可用 `(?im)^[ \\t]*②[ \\t]*se coloca las manzanas\\b` 抓具体的一致错误。",
+     "done": true
+    },
+    {
+     "step": "p9, o2, review.d1[3]",
+     "severity": "must",
+     "problem": "vosotros 的 need 漏收 lavaos、cortádmelas 和省略重音的 no echeis。另一方面，黑名单式词尾检测会把 bondad 等名词当成命令，no coméis 这一陈述式也满足否定分支。",
+     "fix": "肯定分支保留原名词排除，并把词尾扩成 `[aáeéií]d(?:(?:me|te|se|nos|os|le|les)(?:lo|la|los|las)?|lo|la|los|las)?`，增收 `\\b\\w+[aáeéií]os(?:(?:lo|la|los|las))?\\b`；否定分支把重音写成 `[eé]is|[aá]is`，用该分支筛候选。e 中明确核对命令动词本身和制作步骤，列「Lavaos las manos」「Cortádmelas en rodajas」「No echeis toda la sal」为接受例、「No coméis aquí」为不合题意例。不要以句中任意一个名词的词尾作为命令证据。",
+     "done": true
+    },
+    {
+     "step": "p6, o2, e4",
+     "severity": "must",
+     "problem": "将来时正则漏无重音写法和部分不规则词干，例如 os saldra、valdrá。只查连词与将来时还会给非命令的陈述句通过，p6 可错收 y，e4 可错收 o 或 u。",
+     "fix": "将来时部分改用 `\\w*(?:ar|er|ir|cabr|dir|habr|har|podr|pondr|querr|sabr|saldr|tendr|valdr|vendr)(?:[eé]|[aá]s?|emos|[eé]is|[aá]n)\\b`，连词后允许空白和逗号。p6 按改写答案收 o／u，e4 仅查独立的 `\\by\\b`，o2 第三行可查 y／o／u。e 明确要求连词前本身就是命令或提议，后半句是对应结果。列「Sigue la receta y te saldra bien」为接受例，「Conozco la receta y la prepararé」为不合题意例。",
+     "done": true
+    },
+    {
+     "step": "m3, review.w1[3]",
+     "severity": "must",
+     "problem": "告示 need 只要 prohibido 后有词就通过，例如 Prohibido come 和 Prohibida comer。m3 也没有核对禁令的对象与生效时间。w1 第三题的 se 分支同样不核对是不是厨房规则，还漏收正确的 se deberán 等带重音形式。",
+     "fix": "m3 明示「用 Prohibido＋comer，说清蛋糕或甜点和晚饭前」，将 Prohibido 分支改为 `(?i)\\bprohibido\\s+comer(?:lo|la|los|las)?\\b`，另查 `(?i)\\bantes\\s+de\\s+(?:(?:la\\s+cena)|cenar)\\b`，e 核对宾语。w1 第三题改为食品加工间新语境，提供「写蔬菜怎么处理，或禁止在室内吃东西」两种任务。用 `(?i)\\bse\\s+(?:(?:le|les)\\s+)*(?:es|son|\\w+[aeoáéó]n?)\\b|\\bprohibido\\s+comer\\b` 筛选，并收「Las verduras se lavan por separado」「Las verduras se deberán lavar antes de cortarlas」「Prohibido comer dentro」。",
+     "done": true
+    },
+    {
+     "step": "m6, o1, e1, e2",
+     "severity": "should",
+     "problem": "多处 why 缺具体解释，e2 对错项只说「去 -s」也容易看成在解释该词形的来源。",
+     "fix": "m6 后两项写「原文未说奶奶忘了菜谱」「孙子是否会做饭不是奶奶这句话给出的理由」。o1 改为「a la mesa 是招呼大家上桌的固定说法」「mesa 是阴性，用 a la」「mesamos 并非这里的名词或命令形式」。e1 区分「不能提前开门」「奶奶要求预热」「清洁烤箱没被提及」。e2 改为「lavemos 加 nos 时去掉 -s，写 lavémonos」「lavémosnos 错留了 -s」「ayer 指过去，本题要当前的提议」。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "两句话即可通过三项判定。例如 Se fríen las patatas. No subáis el fuego, o se quemarán. 缺少第一条独立操作指令，但第三条的 no subáis 能替它过关。",
+     "fix": "prompt 加「分三行，分别以 ①、②、③ 开头」。把三个 need 分别限定在相应编号行，以 `(?im)^[ \\t]*①[^\\r\\n]*?`、`(?im)^[ \\t]*②[^\\r\\n]*?`、`(?im)^[ \\t]*③[^\\r\\n]*?` 起头，带分支的规则放在同一个 `(?:...)` 内。model 换成三行，并把第二条改成「Se fríen las patatas con la cebolla.」，每条单独核对。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "不定式 need 漏收 Ir añadiendo la leche、Primero, batir los huevos 和带重音的 Añadírselo poco a poco，却把食材表里的 Azúcar, 50 g 当成步骤。",
+     "fix": "将 need 改为 `(?i)^\\s*(?:[•\\-]\\s*|\\d+[.)]\\s*)?(?:(?:primero|despu[eé]s|luego|a continuaci[oó]n|al final)\\s*[,：:]?\\s+)?(?:no\\s+)?(?!az[uú]car\\b)(?:[a-zñáéíóúü]*[aáeéií]r)(?:(?:me|te|se|nos|os|le|les)(?:lo|la|los|las)?|lo|la|los|las)?\\b`。e 写明菜谱步骤要有实际操作，并把上述三种正确形式列作范例。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "need 漏收 Preparémosla、Pongámosle las velas、Hagámoslo juntos，也会把 Tenemos mucho que preparar 当作提议。派对布置本身也不能证明能写菜谱。",
+     "fix": "改为「做蛋糕前，向同伴提议大家一起准备食材或厨具，用 nosotros 的命令」。将 `\\w+monos` 分支换成 `\\b\\w+(?:[aá]monos|[eé]monos|[aáeé]mos(?:lo|la|los|las|le|les|se(?:lo|la|los|las))?)\\b`，原无代词分支保留作筛选。e 明确只收共同提议，列「Preparemos los ingredientes」「Preparémoslos ahora」「Lavémonos las manos」为接受例，并排除陈述式 Tenemos。",
+     "done": true
+    },
+    {
+     "step": "goal, ev, e4, e5",
+     "severity": "must",
+     "problem": "出口 A 只考开烤箱与糖的零散细节，没让学习者按顺序复述步骤。e5 写 Poned el doble de azúcar 或只写「糖」也会通过，且未规定回答语言。e4 几乎可背写原文的 Sigue la receta。现有出口也没有检验把步骤组织成一份简短菜谱。",
+     "fix": "A 改为「用 batir、reducir、azúcar 按顺序复述菜谱的前几个步骤和减糖提醒」，B 写明「辨别并使用复数命令及书面指令」，C 写明「写相连的做法步骤和结果或警告」。e5 改为「用西语按顺序说苹果先怎么处理、接下来怎么打鸡蛋、糖怎么减」，model 写「Primero se lavan, se pelan y se cortan las manzanas. Después se baten los huevos con la mitad del azúcar de la receta.」。分设苹果、搅打和糖减半三个证据条件，糖量条件用 `(?i)\\b(?:la\\s+mitad\\s+del\\s+az[uú]car|(?:el\\s+)?az[uú]car\\b[^.!?\\n]*\\ba\\s+la\\s+mitad|la\\s+mitad\\s+de\\s+la\\s+cantidad\\s+de\\s+az[uú]car)\\b`，e 写明也接受「la mitad de lo indicado」等有明确指代的说法。e4 换成给朋友写饼干做法，要求写一条步骤并用肯定命令式＋y＋将来时说好结果，model 用「Deja enfriar las galletas en una rejilla y quedarán crujientes.」，题干不给任何西语半句。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1], review.d1[2], review.w1[1], review.w1[2]",
+     "severity": "must",
+     "problem": "次日第一题和一周第一题仍问原故事，次日第二题只把已经讲过的单复数错误拿来重测，一周第二题几乎复用课文警告。ctx 标注为新语境没有改变题目内容。",
+     "fix": "d1 第一题用三明治新短文「Primero se tuesta el pan. Después se corta el tomate. No se añade sal hasta el final.」，问「¿Qué se hace justo después de tostar el pan?」，答案为「Cortar el tomate」，另两项用 Tostar el pan 和 Añadir la sal，逐项解释顺序。d1 第二题换为沙拉说明，选项用「Se añade dos tomates」「Se añaden dos tomates」「Añadid dos tomates」，问哪句有误，并解释复数一致和 vosotros 命令。w1 第一题改用汤谱「Primero se cuece la calabaza. Después se tritura. No se añade nata hasta el final.」，问哪项完整保留顺序和提醒，正项为「Cocer la calabaza, triturarla y añadir la nata al final.」，另两项分别颠倒前两步和提前加奶油。w1 第二题换成搅拌机安全提醒「No llenéis la batidora hasta arriba, ___ se derramará la mezcla.」，答案 o，why 写清 o 引出不照做的后果、y 会把遵守指令当成溢出的条件、si 放此处没有说完整条件关系。",
+     "done": true
+    }
+   ]
+  }
+ ],
+ "fixer": "A",
+ "self_revised": true
+}
