@@ -1,2394 +1,5443 @@
 {
  "id": "es.1.1",
  "title": "发音与拼读复习",
- "goal": "元音、音节、重音规则、r/rr、c/z/g/j/ll/ñ、连读与语调",
+ "goal": "复习五个单元音、音节划分和双元音，按默认规则和书面重音符号朗读并选写 tú／tu、él／el，听辨并朗读 l、单击 r 和颤音 r，拼读 c／z、g／j、qu／gu、h、ll／y 和 ñ 并辨认常见地区读法，练习跨词连读、三种句调及成对的问号和叹号，最后朗读并读懂《En el café》。",
  "lessons": [
   {
    "id": "es.1.1.1",
-   "title": "五个元音与音节",
+   "title": "De mesa a aire",
+   "goal": "能读出 a／e／i／o／u 五个单元音，在 mesa、vino 等词里保持元音音质，给 casa、amigo、aire 划分音节，并用六个核心词为图片和字卡配上简单的文字。",
+   "pre": [
+    "见过西语字母，能辨认常见的元音字母和辅音字母。"
+   ],
+   "scope": "本课练习五个单元音、常见词的词内音节边界和 aire 中同属一个音节的 ai。重音规则、辅音的地区读法和跨词连读在后续课学习。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 casa、vino、uva、luna、letra、dibujo，为图片或字卡配上简单的文字。"
+    },
+    {
+     "id": "B",
+     "can": "读出 a／e／i／o／u，在 mesa、vino 等词里保持各个单元音的音质。"
+    },
+    {
+     "id": "C",
+     "can": "写出 ca-sa、a-mi-go 和 ai-re，并把 ai-re 中的 ai 读在同一音节里。"
+    }
+   ],
+   "core": [
+    "casa",
+    "vino",
+    "uva",
+    "luna",
+    "letra",
+    "dibujo"
+   ],
+   "gloss": [
+    "cuaderno",
+    "lago",
+    "pato"
+   ],
+   "points": [
+    "a／e／i／o／u 各有一个基本音质。读 mesa 的 e 时保持 /e/，读 vino 的 o 时保持 /o/。读 luna 时，u 和 a 各自在自己的音节里发一个稳定的音。",
+    "常见词可以逐个音节读，如 ca-sa、a-mi-go。用短横线记录音节边界。",
+    "aire 分成 ai-re。ai 是双元音，口形从 a 滑向 i，两个元音读在同一拍里，全词两拍。",
+    "用 una casa、vino、una uva、la luna、una letra、un dibujo 给图片或字卡配文字。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "打招呼",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一组选出了西语的五个元音字母？选好后逐个读一遍。",
+     "o": [
+      "a／e／i／o／u",
+      "a／e／l／o／u",
+      "a／e／i／n／u"
+     ],
+     "a": 0,
+     "why": [
+      "这组齐全。",
+      "这一组把 i 换成了辅音 l。",
+      "这一组把 o 换成了辅音 n。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "把 «ma» 慢慢读一遍，再写出其中的元音字母 ___。",
+     "a": [
+      "a",
+      "A"
+     ],
+     "e": "ma 里的 m 是辅音，a 是元音。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "辨别",
+     "t": "c",
+     "q": "读 «la» 时，哪个字母可以单独读成一个元音？",
+     "o": [
+      "l",
+      "a",
+      "两个字母都可以"
+     ],
+     "a": 1,
+     "why": [
+      "l 在 la 里是辅音。",
+      "a 可以单独读作 /a/。",
+      "la 里只有一个元音字母。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "利奥在本子上画了什么？",
+     "o": [
+      "一栋房子",
+      "一只鸭子",
+      "一个月亮"
+     ],
+     "a": 0,
+     "why": [
+      "«Una casa» 指一栋房子。",
+      "鸭子是 pato。",
+      "月亮是 luna。"
+     ],
      "lines": [
       [
-       "A",
-       "¡Hola! ¿Qué tal?",
-       "你好！怎么样？"
+       "Eva: ¿Qué hay en el cuaderno?",
+       "埃娃：本子上是什么？"
       ],
       [
-       "B",
-       "Muy bien, gracias. ¿Y tú?",
-       "很好，谢谢。你呢？"
-      ],
-      [
-       "A",
-       "Bien. ¡Adiós, hasta mañana!",
-       "还好。再见，明天见！"
-      ]
-     ],
-     "note": "西语是“写什么读什么”的语言，只要五个元音读准，大部分单词看到就能读。"
-    },
-    {
-     "t": "teach",
-     "title": "元音短而清楚，写什么读什么",
-     "body": [
-      "西语只有 5 个元音：a e i o u，永远读同一个音，<b>短促、不拖长、不变成双元音</b>。a 像“啊”，e 像“诶”（不滑），i 像“衣”，o 像“喔”（不读成“欧”），u 像“乌”。",
-      "强元音 a e o，弱元音 i u。弱 + 强 / 强 + 弱 / 弱 + 弱 在同一个音节里构成<b>二重元音</b>：a-gua, gra-cias, bien, ciu-dad。",
-      "两个强元音分开成两个音节：le-er, pa-se-o；带重音符号的弱元音也独立：dí-a, rí-o。",
-      "音节一般以元音结尾：ca-sa, no-che, a-mi-go；两个辅音之间分开：tar-de, li-bro（bl, br, pl, pr, tr, cl, cr 等不拆）。"
-     ],
-     "ex": [
-      [
-       "Hola, ¿qué tal?",
-       "你好，怎么样？"
-      ],
-      [
-       "Buenas noches.",
-       "晚安。"
+       "Leo: Una casa. Es mi dibujo.",
+       "利奥：一栋房子。是我画的。"
       ]
      ]
     },
     {
-     "t": "word",
-     "w": "hola"
-    },
-    {
-     "t": "word",
-     "w": "adiós"
-    },
-    {
-     "t": "word",
-     "w": "gracias"
-    },
-    {
-     "t": "word",
-     "w": "sí"
-    },
-    {
-     "t": "word",
-     "w": "no"
-    },
-    {
-     "t": "word",
-     "w": "casa"
-    },
-    {
-     "t": "key",
-     "title": "五个元音：短、纯、不滑动",
-     "what": [
-      "西语只有 5 个元音 <b>a e i o u</b>，在任何位置都读同一个音：",
-      "a ≈ “啊”　e ≈ “诶”（嘴形不动）　i ≈ “衣”　o ≈ “喔”（嘴形不动）　u ≈ “乌”",
-      "每个元音<b>短促、清楚、口型从头到尾不变</b>；不重读的元音也照样读清楚，不弱化。"
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第二张照片上是什么？",
+     "o": [
+      "一颗葡萄",
+      "葡萄酒",
+      "一栋房子"
      ],
+     "a": 1,
      "why": [
-      "这和英语正好相反：英语的 o 常读成滑动的 /əʊ/（no → “闹”），不重读的元音变成含糊的 /ə/；西语里 no 就是干脆的“喏”，casa 的两个 a 一样清楚。",
-      "元音读准了，西语听起来就“干净”；元音一滑，就是“英语口音的西语”。"
+      "一颗葡萄在第一张照片里。",
+      "第二张照片里有 vino，也就是葡萄酒。",
+      "房子是本子上的画。"
      ],
-     "zh": [
-      "中文“欧”“诶”在口语里常带滑动（“欧”其实是 ou）。读西语的 o 和 e 时，<b>口型摆好就别动</b>。"
+     "lines": [
+      [
+       "Eva: Mira estas dos fotos.",
+       "埃娃：看这两张照片。"
+      ],
+      [
+       "Leo: En la primera hay una uva. En la segunda hay vino.",
+       "利奥：第一张里有一颗葡萄，第二张里有葡萄酒。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "埃娃让利奥把月亮图放在哪张照片旁？",
+     "o": [
+      "鸭子的照片",
+      "葡萄的照片",
+      "湖的照片"
+     ],
+     "a": 2,
+     "why": [
+      "埃娃另外指出了鸭子图的位置。",
+      "葡萄出现在前面两人的对话里。",
+      "«Al lado de la foto del lago» 表示在湖的照片旁边。"
+     ],
+     "lines": [
+      [
+       "Leo: ¿Dónde pongo el dibujo de la luna?",
+       "利奥：我把月亮图放哪儿？"
+      ],
+      [
+       "Eva: Al lado de la foto del lago. El pato va aquí.",
+       "埃娃：放在湖的照片旁。鸭子图放这儿。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两人发现哪张字卡需要补一个字母？",
+     "o": [
+      "aire",
+      "luna",
+      "uva"
+     ],
+     "a": 0,
+     "why": [
+      "字卡印成了 «are»，埃娃指出 «aire» 少了 i。",
+      "月亮图已经安排了位置。",
+      "葡萄出现在第一张照片上。"
+     ],
+     "lines": [
+      [
+       "Leo: En la tarjeta pone «are».",
+       "利奥：卡上写的是 «are»。"
+      ],
+      [
+       "Eva: La palabra es «aire». Falta la letra i.",
+       "埃娃：这个词是 «aire»。少了字母 i。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "慢读利奥说的 «vino»。读到最后的 o 时，哪种做法符合本课的读法？",
+     "o": [
+      "从 o 滑向 u",
+      "保持一个圆唇的 /o/",
+      "把 o 读成 /u/"
+     ],
+     "a": 1,
+     "why": [
+      "从 o 滑向 u 会给词尾多加一个音。",
+      "嘴唇保持圆形，清楚地读完一个 /o/。",
+      "/u/ 是另一个元音。"
+     ],
+     "lines": [
+      [
+       "Leo: En la segunda hay vino.",
+       "利奥：第二张里有葡萄酒。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "把埃娃说的 «aire» 慢读两遍。哪组划分让 a、i 在同一个音节里？",
+     "o": [
+      "a-i-re",
+      "ai-re",
+      "a-ire"
+     ],
+     "a": 1,
+     "why": [
+      "这组把 a 和 i 拆开了。",
+      "ai 在第一个音节里，re 是第二个音节。",
+      "这组把 i 划给了后面。"
+     ],
+     "lines": [
+      [
+       "Eva: La palabra es «aire».",
+       "埃娃：这个词是 «aire»。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "五个单元音",
+     "ask": {
+      "t": "c",
+      "q": "慢读 «mesa»。第一个音节里的 e 应怎样读？",
+      "o": [
+       "读一个 /e/",
+       "从 e 滑向 i",
+       "在 e 前加一个 i"
+      ],
+      "a": 0,
+      "why": [
+       "me 里的 e 保持一个音质。",
+       "这会把 /e/ 读成类似 ei 的声音。",
+       "这样会多加一个 /i/。"
+      ]
+     },
+     "body": [
+      "依次读 a／e／i／o／u。读 a 时嘴张得较开，读 e 时开口略收，读 i 时嘴角稍展。",
+      "读 o 和 u 时嘴唇都收圆，读 u 时唇口更小。",
+      "逐音节慢读 me-sa、vi-no、lu-na。每读到一个单元音，就稳住当下的口形，读完再接下一个辅音。"
      ],
      "ex": [
       [
-       "casa — cosa",
-       "房子 — 东西"
+       "La mesa es pequeña.",
+       "桌子很小。"
       ],
       [
-       "no, noche, hola",
-       "o 不滑成“欧”"
-      ],
-      [
-       "¿Qué tal? — Muy bien.",
-       "怎么样？——很好。"
-      ],
-      [
-       "El agua está buena.",
-       "水很好。"
+       "Hay vino en la mesa.",
+       "桌上有葡萄酒。"
       ]
-     ],
-     "err": [
-      [
-       "no 读成 /nəʊ/（像英语 know）",
-       "no：干脆的 /no/",
-       "o 不滑"
-      ],
-      [
-       "noche 的 e 读成含糊的 /ə/",
-       "noche：e 读清楚",
-       "不弱化"
-      ]
-     ],
-     "sum": "<b>五个元音短、纯、不滑</b>，不重读也读清楚。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "casa",
-        "cosa"
-       ],
-       "a": 0,
-       "say": "casa",
-       "e": "听到的元音是 a（张大嘴）：casa 房子。cosa（东西）是圆唇的 o，只差一个元音，意思完全不同。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "sí",
-        "se"
-       ],
-       "a": 0,
-       "say": "sí",
-       "e": "听到的是 i（“衣”，嘴角往两边拉）：sí 是的。se 的 e 是“诶”，嘴张得更开。"
-      },
-      {
-       "t": "c",
-       "q": "noche 的 o 应该读成？",
-       "o": [
-        "欧（滑音）",
-        "短促的“喔”",
-        "乌",
-        "啊"
-       ],
-       "a": 1,
-       "e": "西语 o 是短促、不滑动的“喔”。读成英语 go 那样的滑音“欧”是中国学生最常见的错；乌是 u，啊是 a。"
-      },
-      {
-       "t": "c",
-       "q": "西语有几个元音？",
-       "o": [
-        "5",
-        "7",
-        "10",
-        "12"
-       ],
-       "a": 0,
-       "e": "只有 a、e、i、o、u 五个元音，每个永远只读一种音，不像英语一个字母有好几种读法。"
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "agua"
-    },
-    {
-     "t": "word",
-     "w": "día"
-    },
-    {
-     "t": "word",
-     "w": "noche"
-    },
-    {
-     "t": "word",
-     "w": "¡Hola!",
-     "s": [
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用音节拼读",
+     "ask": {
+      "t": "f",
+      "q": "用短横线划分 «casa» 的音节 ___。",
+      "a": [
+       "ca-sa",
+       "Ca-sa",
+       "CA-SA"
+      ],
+      "e": "ca 和 sa 各读一拍。"
+     },
+     "body": [
+      "按拍读 ca-sa 和 a-mi-go。casa 有两拍，amigo 有三拍，开头的 a 自己就能成一拍。",
+      "aire 也有两拍。第一拍 ai 从 a 滑向 i，第二拍读 re。",
+      "用短横线标出两拍之间的边界，写成 ai-re。"
+     ],
+     "ex": [
       [
-       "",
-       "你好！"
-      ]
-     ],
-     "x": [
-      "¡Hola, Ana!",
-      "你好，安娜！"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Muchas gracias.",
-     "s": [
+       "Es mi casa.",
+       "这是我家。"
+      ],
       [
-       "",
-       "非常感谢。"
+       "El aire es frío.",
+       "空气很凉。"
       ]
-     ],
-     "x": [
-      "Muchas gracias por todo.",
-      "谢谢你做的一切。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "word",
-     "w": "Adiós.",
-     "s": [
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "给图片和字卡配词",
+     "ask": {
+      "t": "c",
+      "q": "你手里拿着一颗葡萄。哪句话可以用来介绍它？",
+      "o": [
+       "Es vino.",
+       "Es una uva.",
+       "Es una letra."
+      ],
+      "a": 1,
+      "why": [
+       "vino 是葡萄酒。",
+       "una uva 是一颗葡萄。",
+       "una letra 是一个字母。"
+      ]
+     },
+     "body": [
+      "una casa 是一栋房子，un dibujo 是一幅画。可以用 «Es un dibujo de una casa» 介绍房子的画。",
+      "una uva 是一颗葡萄，vino 是葡萄酒。",
+      "la luna 是月亮，una letra 是一个字母。字卡上的 i 可以说 «la letra i»。"
+     ],
+     "ex": [
       [
-       "",
-       "再见。"
+       "Es una uva.",
+       "这是一颗葡萄。"
+      ],
+      [
+       "Veo la luna.",
+       "我看见月亮。"
       ]
-     ],
-     "x": [
-      "Adiós, hasta mañana.",
-      "再见，明天见。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "speak",
-     "text": "Hola, ¿qué tal? Muy bien, gracias.",
-     "zh": "你好，怎么样？很好，谢谢。",
-     "focus": "每个元音都短而清楚"
-    },
-    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
      "t": "c",
-     "q": "agua 分成几个音节？",
+     "q": "把 «mesa» 和 «vino» 各读一遍。按词内顺序，它们的元音分别是什么？",
      "o": [
-      "1",
-      "2",
-      "3",
-      "4"
+      "mesa 是 e、a，vino 是 i、u",
+      "mesa 是 i、a，vino 是 i、o",
+      "mesa 是 e、a，vino 是 i、o"
+     ],
+     "a": 2,
+     "why": [
+      "vino 的第二个元音是 o。",
+      "mesa 的第一个元音是 e。",
+      "me、sa、vi、no 里的元音依次是 e、a、i、o。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪张拼读卡把 «amigo» 的音节划对了？",
+     "o": [
+      "am-i-go",
+      "a-mi-go",
+      "a-mig-o"
      ],
      "a": 1,
-     "e": "a-gua，gua 是二重元音。"
+     "why": [
+      "m 和后面的 i 组成 mi。",
+      "a、mi、go 各占一拍。",
+      "g 和后面的 o 组成 go。"
+     ]
     },
     {
-     "t": "c",
-     "q": "día 分成几个音节？",
-     "o": [
-      "1",
-      "2",
-      "3"
-     ],
-     "a": 1,
-     "e": "dí-a，带重音的 í 独立成音节。"
-    },
-    {
-     "t": "c",
-     "q": "leer 怎么分音节？",
-     "o": [
-      "leer",
-      "le-er",
-      "l-eer",
-      "lee-r"
-     ],
-     "a": 1,
-     "e": "两个强元音 e-e 分开。"
-    },
-    {
-     "t": "f",
-     "q": "Muchas ___. (谢谢)",
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "拼读卡把 «vino» 标成了 «vi-nou»。改成正确的划分，只写用短横线分隔的音节，再读一遍。",
      "a": [
-      "gracias"
-     ]
+      "vi-no",
+      "Vi-no",
+      "VI-NO"
+     ],
+     "e": "第二拍是 no。读 /o/ 时嘴唇保持圆形，读完就收住。"
     },
     {
-     "t": "o",
-     "a": "Hola, ¿qué tal?",
-     "zh": "你好，怎么样？"
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "拼读卡把 «mesa» 标成了 «mei-sa»。改成正确的划分，只写用短横线分隔的音节，再读一遍。",
+     "a": [
+      "me-sa",
+      "Me-sa",
+      "ME-SA"
+     ],
+     "e": "第一拍是 me，e 保持单元音 /e/。"
     },
     {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "同学把 «casa» 分成了 «cas-a»。用短横线重写正确的音节划分。",
+     "a": [
+      "ca-sa",
+      "Ca-sa",
+      "CA-SA"
+     ],
+     "e": "s 和后面的 a 组成 sa，所以在 s 前分开。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把拼读卡上的 «a-i-re» 改成 «aire» 的正确音节划分，用短横线分隔。",
+     "a": [
+      "ai-re",
+      "Ai-re",
+      "AI-RE"
+     ],
+     "e": "a 和 i 一起读成第一拍 ai，后面是 re。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
      "t": "dict",
-     "a": "Hola, ¿qué tal?"
+     "a": "Veo la luna.",
+     "zh": "我看见月亮。",
+     "e": "把写下的句子读一遍，检查 luna 的第一拍是 lu，第二拍是 na。"
     },
     {
-     "t": "tr",
-     "zh": "非常感谢。",
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "o",
+     "q": "把片段排成一句给房子照片配的图注。",
+     "p": [
+      "Veo ",
+      "una ",
+      "casa."
+     ],
+     "a": "Veo una casa.",
+     "e": "Veo 表示“我看见”，后接 una casa，意思是“我看见一栋房子”。朗读 casa 时，ca 和 sa 各读一拍。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "水果照片",
+     "q": "照片里有一颗葡萄。用 «uva» 写一句西语图注，再读一遍。可以用 «Veo…» 开头。",
+     "need": [
+      {
+       "re": "\\b[Uu][Vv][Aa][Ss]?\\b",
+       "label": "用 uva 指葡萄"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Vv]eo\\s+un\\s+[Uu]va[.!]?\\s*$",
+       "hint": "uva 是阴性名词，一颗葡萄写 una uva。"
+      }
+     ],
+     "model": "Veo una uva."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "水果摊词卡把 «uva» 分成了 «uv-a»。用短横线改写，再慢读两拍。",
      "a": [
-      "Muchas gracias."
+      "u-va",
+      "U-va",
+      "U-VA"
+     ],
+     "e": "u 自成一拍，v 和后面的 a 组成 va。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "字卡上的 «vino» 印成了 «vno»。老师说 «Falta una letra»，他指出了什么？",
+     "o": [
+      "少了一个字母",
+      "少了一张图",
+      "少了一个词"
+     ],
+     "a": 0,
+     "why": [
+      "letra 是字母，少的是 i。",
+      "一幅画可以说 un dibujo。",
+      "Falta una letra 指缺少的单位是字母。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：a e i o u 永远读同一个音，短、纯、不滑动，不重读也读清楚。",
-      "强元音 a e o，弱元音 i u；弱 + 强组成二重元音（a-gua），两个强元音分开（le-er）。",
-      "¡Hola! · Muchas gracias. · Adiós."
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "家人便条",
+     "q": "给家人写一句西语便条，说桌上有葡萄酒。用上 «vino» 和 «mesa»，写完读一遍。",
+     "need": [
+      {
+       "re": "\\b[Vv][Ii][Nn][Oo][Ss]?\\b",
+       "label": "用 vino 指葡萄酒"
+      },
+      {
+       "re": "\\b[Mm][Ee][Ss][Aa][Ss]?\\b",
+       "label": "用 mesa 指桌子"
+      }
+     ],
+     "model": "En la mesa hay vino.",
+     "e": "读 vino 的词尾时保持 /o/，读 mesa 的第一个元音时保持 /e/。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这是一个字母。",
+     "a": [
+      "Es una letra.",
+      "Esto es una letra.",
+      "Esta es una letra.",
+      "Ésta es una letra."
+     ],
+     "e": "指着卡上的字母，可以直接说 «Es una letra»。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "录音提示把 «luna» 的第二拍写成了 «nai»。写出 luna 的正确划分，用短横线分隔，然后读出整词。",
+     "a": [
+      "lu-na",
+      "Lu-na",
+      "LU-NA"
+     ],
+     "e": "第二拍是 na，里面只有一个 /a/。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "湖边标牌上的词是 «lago»。参照 ca-sa，选出音节划分正确的写法。",
+     "o": [
+      "lag-o",
+      "l-ago",
+      "la-go"
+     ],
+     "a": 2,
+     "why": [
+      "g 和后面的 o 组成 go。",
+      "l 和后面的 a 组成 la。",
+      "la 和 go 各是一拍。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "写完图注后准备朗读。哪条提示同时适用于 «vino» 和 «aire»？",
+     "o": [
+      "vino 的 o 滑向 u，aire 的 ai 读在同一拍",
+      "vino 的 o 保持一个音质，aire 的 ai 读在同一拍",
+      "vino 的 o 保持一个音质，aire 的 a 和 i 各读一拍"
+     ],
+     "a": 1,
+     "why": [
+      "vino 的词尾只读 /o/。",
+      "vino 的词尾是单元音 /o/，aire 的第一拍是双元音 ai。",
+      "aire 的 a 和 i 属于同一个音节。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "班级画展",
+     "n": 3,
+     "prompt": "给三幅图各写一句西语图注，分别用 «casa» 写房子、用 «uva» 写葡萄、用 «luna» 写月亮。可以用 «Veo…» 或 «Es un dibujo de…»，三张图的顺序可以互换。写完把三句读一遍。",
+     "need": [
+      {
+       "re": "\\b[Cc][Aa][Ss][Aa][Ss]?\\b",
+       "label": "房子图注用 casa"
+      },
+      {
+       "re": "\\b[Uu][Vv][Aa][Ss]?\\b",
+       "label": "葡萄图注用 uva"
+      },
+      {
+       "re": "\\b[Ll][Uu][Nn][Aa][Ss]?\\b",
+       "label": "月亮图注用 luna"
+      }
+     ],
+     "model": "Veo una casa.\nEs una uva.\nEs un dibujo de la luna."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照三幅图，在原输入框里修改图注，再朗读并提交。",
+     "check": [
+      "三幅图各有一句西语图注，图和词一一对应。",
+      "如果用了不定冠词，单数可以写 una casa、una uva。",
+      "慢读 ca-sa、u-va、lu-na，每个单元音保持自己的音质。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "录音提示卡",
+     "q": "给搭档留一张录音提示卡。可用 «Leo…» 开头，在卡上用短横线标出 «aire» 和 «amigo» 的完整音节划分，顺序自选。交卡前按标注读一遍。",
+     "need": [
+      {
+       "re": "\\b[Aa][Ii]\\s*[-‐‑‒–—−]\\s*[Rr][Ee]\\b",
+       "label": "把 aire 分成 ai-re"
+      },
+      {
+       "re": "\\b[Aa]\\s*[-‐‑‒–—−]\\s*[Mm][Ii]\\s*[-‐‑‒–—−]\\s*[Gg][Oo]\\b",
+       "label": "把 amigo 分成 a-mi-go"
+      }
+     ],
+     "model": "Leo «ai-re» y «a-mi-go»."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "给一杯葡萄酒贴上西语名称。你选哪张标签？",
+     "o": [
+      "uva",
+      "vino",
+      "dibujo"
+     ],
+     "a": 1,
+     "why": [
+      "uva 指葡萄这颗水果。",
+      "vino 指葡萄酒。",
+      "dibujo 指一幅画。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "先依次朗读 a／e／i／o／u，再读 «mesa» 和 «vino»。哪一项说明了这两个词里 e 和 o 的读法？",
+     "o": [
+      "e 和 o 各保持一个音质",
+      "e 后接一个 i，o 保持一个音质",
+      "e 保持一个音质，o 后接一个 u"
+     ],
+     "a": 0,
+     "why": [
+      "me 里的 /e/ 和 no 里的 /o/ 都是单元音。",
+      "me 只需一个 /e/。",
+      "no 只需一个 /o/。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "给朗读卡上的 «aire» 加上短横线，写出完整的音节划分，再按划分读出来。",
+     "a": [
+      "ai-re",
+      "Ai-re",
+      "AI-RE"
+     ],
+     "e": "先把 ai 连成一拍，再读 re，全词两拍。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "f",
+     "ev": "B",
+     "q": "慢读 «vino»，把最后一个元音单独读一遍，再写出对应的元音字母 ___。",
+     "a": [
+      "o",
+      "O"
+     ],
+     "e": "最后一个元音是 /o/。发完这个音就收住。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "同学消息",
+     "q": "同学发来一张画着葡萄的图。回一句西语说明你看到的图画内容，用上 «dibujo» 和 «uva»。",
+     "need": [
+      {
+       "re": "\\b[Dd][Ii][Bb][Uu][Jj][Oo][Ss]?\\b",
+       "label": "用 dibujo 指图画"
+      },
+      {
+       "re": "\\b[Uu][Vv][Aa][Ss]?\\b",
+       "label": "用 uva 指葡萄"
+      }
+     ],
+     "model": "Veo un dibujo de una uva."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "天文馆海报",
+      "q": "海报上是月亮。用本课学过的词补全 «Es una foto de la ___»。",
+      "a": [
+       "luna",
+       "Luna"
+      ],
+      "e": "la luna 指月亮。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "睡前故事",
+      "q": "慢读故事标题里的 «luna»。按 lu、na 的顺序，两个单元音分别是什么？",
+      "o": [
+       "/o/、/a/",
+       "/u/、/a/",
+       "/u/、/e/"
+      ],
+      "a": 1,
+      "why": [
+       "lu 里读 /u/。",
+       "lu 里读 /u/，na 里读 /a/。",
+       "na 里读 /a/。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "给朋友的录音词卡",
+      "q": "词卡上的 «amigo» 要逐拍朗读。先用短横线写出音节划分，再读给朋友听。",
+      "a": [
+       "a-mi-go",
+       "A-mi-go",
+       "A-MI-GO"
+      ],
+      "e": "a 自成一拍，mi 和 go 各是一拍。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "练字课",
+      "q": "纸上只有大写的 A。用本课学过的词补全 «Es una ___»，意思是“这是一个字母”。",
+      "a": [
+       "letra",
+       "Letra"
+      ],
+      "e": "una letra 指一个字母。"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "农场指路牌",
+      "q": "牌子上写着 «pato»。慢读一遍，稳住最后一个元音的口形，再写出这个元音字母 ___。",
+      "a": [
+       "o",
+       "O"
+      ],
+      "e": "pato 的后一个音节是 to，元音是 /o/。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "舞蹈课节目单",
+      "q": "节目单上写着 «baile»（舞蹈）。参照 «aire» 里 ai 的读法，用短横线写出 baile 的音节划分。",
+      "a": [
+       "bai-le",
+       "Bai-le",
+       "BAI-LE"
+      ],
+      "e": "ai 同属第一拍 bai，第二拍是 le。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.1.2",
-   "title": "重音规则与重音符号",
+   "title": "El lunes, en la escuela",
+   "goal": "读懂学校书市的简短消息，能按词尾或书面重音符号找出常见词的重读音节，并根据词在句中的功能选写 tú／tu、él／el，准确使用六个核心词。",
+   "pre": [
+    "能读出 a／e／i／o／u 的基本音质。",
+    "能给常见词划分音节，辨认同一音节里的双元音。"
+   ],
+   "scope": "B 练常见词的默认重音与书面重音，重点朗读 casa、joven、lunes、reloj、café、lápiz。C 在简短对话和留言中，按人称代词、物主词和冠词的功能选写 tú／tu、él／el。eres 和 es 随例句认读。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在报名、物品和饮品的语境中用对 café、lápiz、cuaderno、escuela、apellido、agua。"
+    },
+    {
+     "id": "B",
+     "can": "根据词尾或书面重音符号判断常见词的重读音节，并读出该音节。"
+    },
+    {
+     "id": "C",
+     "can": "在句子中把指人的代词写成 tú、él，把表示归属的物主词写成 tu，把名词前的冠词写成 el。"
+    }
+   ],
+   "core": [
+    "café",
+    "lápiz",
+    "cuaderno",
+    "escuela",
+    "apellido",
+    "agua"
+   ],
+   "gloss": [
+    "lista",
+    "llevar",
+    "mañana"
+   ],
+   "points": [
+    "先看词上有没有书面重音符号。有的话，重读带符号的音节，如 ca-FÉ、LÁ-piz。",
+    "没有符号时，常见词以元音结尾，或以元音加 n／s 结尾，通常重读倒数第二拍，如 CA-sa、JO-ven、LU-nes。以 j、l、r、z 等辅音结尾的常见词通常重读最后一拍，如 re-LOJ。",
+    "tú 和 él 是指人的人称代词。tu 放在名词前表示「你的」，如 tu apellido。el 是冠词，如 el libro。",
+    "café 是咖啡，lápiz 是铅笔，cuaderno 是笔记本，escuela 是学校，apellido 是姓，agua 是水。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "请再说一遍",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «tren» 时，e 的口形怎么保持？",
+     "o": [
+      "先读 e，再滑向 i",
+      "保持 e 的音质",
+      "从 e 滑向 a"
+     ],
+     "a": 1,
+     "why": [
+      "这里的 e 只读一个稳定的元音。",
+      "对，保持 /e/。",
+      "这个词的元音是 e。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "给 «ropa» 划分音节。用小写和短横线填写 ___。",
+     "a": [
+      "ro-pa"
+     ],
+     "e": "ro 和 pa 各占一拍。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«puerta» 里的 ue 怎么读？",
+     "o": [
+      "两个元音分两拍读",
+      "只读 e",
+      "在同一拍里从 u 滑向 e"
+     ],
+     "a": 2,
+     "why": [
+      "puerta 分成 puer-ta，ue 在第一拍。",
+      "u 和 e 都参与发音。",
+      "对，ue 合在 puer 这一拍里。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "书市安排在什么时候、什么地方？",
+     "o": [
+      "周日，在学校",
+      "周一，在学校",
+      "周一，在图书馆"
+     ],
+     "a": 1,
+     "why": [
+      "消息里说的是明天，也就是周一。",
+      "对，lunes 是周一，en la escuela 是在学校。",
+      "消息写的是 en la escuela。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Cómo se dice \"phone\" en español?",
-       "“phone”用西语怎么说？"
-      ],
-      [
-       "B",
-       "Teléfono.",
-       "teléfono。"
-      ],
-      [
-       "A",
-       "Otra vez, por favor.",
-       "请再说一遍。"
-      ],
-      [
-       "B",
-       "Te-lé-fo-no.",
-       "te-lé-fo-no。"
+       "Hola, Ana. Mañana, lunes, hay una feria de libros en la escuela.",
+       "你好，安娜。明天是周一，学校有书市。"
       ]
-     ],
-     "note": "西语重音有规则：看拼写就知道重音在哪；不符合规则的，就写重音符号。"
-    },
-    {
-     "t": "word",
-     "w": "café"
-    },
-    {
-     "t": "word",
-     "w": "teléfono"
-    },
-    {
-     "t": "word",
-     "w": "árbol"
-    },
-    {
-     "t": "word",
-     "w": "médico"
-    },
-    {
-     "t": "word",
-     "w": "música"
-    },
-    {
-     "t": "word",
-     "w": "película"
-    },
-    {
-     "t": "key",
-     "title": "重音规则：两条规则 + 重音符号",
-     "what": [
-      "<b>规则 1</b>：以<b>元音、n、s</b> 结尾 → 重音在<b>倒数第二个</b>音节：CA-sa，HA-blan，LU-nes",
-      "<b>规则 2</b>：以 n、s 以外的<b>辅音</b>结尾 → 重音在<b>最后一个</b>音节：ha-BLAR，ciu-DAD，es-pa-ÑOL",
-      "<b>不符合规则</b>的词，必须写<b>重音符号</b>：ca-FÉ，ÁR-bol，te-LÉ-fo-no，MÚ-si-ca"
-     ],
-     "why": [
-      "重音符号就是“例外标记”：看到它就重读那个音节；看不到就按两条规则。所以西语单词的重音一看就知道，不用像英语那样一个个记。",
-      "重音位置能改变意思：papa（土豆）/ papá（爸爸）；hablo（我说）/ habló（他说了）。"
-     ],
-     "zh": [
-      "中文靠声调区分字，西语靠重音位置区分词。中国学生常把重音平均分配，或把每个词都重读在第一个音节。"
-     ],
-     "ex": [
-      [
-       "CA-sa · ha-BLAR · ca-FÉ",
-       "规则 1 · 规则 2 · 例外"
-      ],
-      [
-       "papa — papá",
-       "土豆 — 爸爸"
-      ],
-      [
-       "La música es fácil.",
-       "音乐很简单。"
-      ],
-      [
-       "Mi número de teléfono.",
-       "我的电话号码。"
-      ]
-     ],
-     "err": [
-      [
-       "TE-le-fo-no",
-       "te-LÉ-fo-no",
-       "看重音符号"
-      ],
-      [
-       "ha-BLAN",
-       "HA-blan",
-       "n 结尾，倒数第二音节"
-      ]
-     ],
-     "sum": "<b>元音 / n / s 结尾 → 倒数第二；其他辅音结尾 → 最后；有符号 → 听符号的</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "hablan 的重音在？",
-       "o": [
-        "HA-blan",
-        "ha-BLAN"
-       ],
-       "a": 0,
-       "e": "以元音、n、s 结尾的词，重音在倒数第二个音节：HA-blan。结尾的 n 不会把重音拉到最后。"
-      },
-      {
-       "t": "c",
-       "q": "ciudad 的重音在？",
-       "o": [
-        "CIU-dad",
-        "ciu-DAD"
-       ],
-       "a": 1,
-       "e": "以 n、s 以外的辅音（这里是 d）结尾，重音在最后一个音节：ciu-DAD，所以不用写重音符号。"
-      },
-      {
-       "t": "c",
-       "q": "哪个词的重音符号是必需的？",
-       "o": [
-        "casa",
-        "café",
-        "comer",
-        "lunes"
-       ],
-       "a": 1,
-       "e": "café 以元音结尾，按规则应读 CA-fe，实际重音在最后，违反规则才要写重音符号。casa、comer、lunes 都符合规则，不用写。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "papa",
-        "papá"
-       ],
-       "a": 1,
-       "say": "papá",
-       "e": "听到的重音在最后：pa-PÁ 爸爸。papa 重音在前，意思是土豆。重音符号能区分意思。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出重音正确的读法。",
-       "o": [
-        "TE-le-fo-no",
-        "te-LÉ-fo-no"
-       ],
-       "a": 1,
-       "say": "teléfono",
-       "e": "听到的是 te-LÉ-fo-no，重音在倒数第三个音节，不符合规则，所以要写重音符号。"
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "fácil"
-    },
-    {
-     "t": "word",
-     "w": "difícil"
-    },
-    {
-     "t": "word",
-     "w": "número"
-    },
-    {
-     "t": "key",
-     "title": "重音符号区分同形词",
-     "what": [
-      "有些词只靠重音符号区分意思：",
-      "<b>sí</b> 是 / <b>si</b> 如果　<b>tú</b> 你 / <b>tu</b> 你的　<b>él</b> 他 / <b>el</b> 定冠词",
-      "<b>qué, cómo, dónde, cuándo</b>（疑问词）/ que, como, donde, cuando（连词）"
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "工作人员还需要安娜提供什么信息？",
+     "o": [
+      "她的姓",
+      "她的名字",
+      "她的电话号码"
      ],
+     "a": 0,
      "why": [
-      "写的时候漏掉重音符号，意思就变了：Tu hablas 是错的，Tú hablas 才是“你说”。"
+      "对，¿Y tu apellido? 问的是她的姓。",
+      "工作人员说名字已经在名单上了。",
+      "这段对话问的是 apellido。"
      ],
-     "zh": [
-      "中文没有这种标记，中国学生最常漏写，尤其是疑问词：<s>¿Como estás?</s>"
-     ],
-     "ex": [
+     "lines": [
       [
-       "Sí, si quieres.",
-       "好啊，如果你想的话。"
+       "—Tú eres Ana, ¿verdad? Tu nombre está en la lista. ¿Y tu apellido?",
+       "——你是安娜，对吧？你的名字在名单上。你姓什么？"
       ],
       [
-       "Tú y tu hermano.",
-       "你和你的兄弟。"
-      ],
-      [
-       "¿Qué es esto?",
-       "这是什么？"
+       "—Soto.",
+       "——索托。"
       ]
-     ],
-     "err": [
-      [
-       "¿Como estas?",
-       "¿Cómo estás?",
-       "疑问词和 estás 都要符号"
-      ]
-     ],
-     "sum": "<b>疑问词一律带符号</b>；sí / si、tú / tu、él / el 靠符号区分。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "tu 和 tú 的区别？",
-       "o": [
-        "没有区别",
-        "tu 你的 / tú 你",
-        "tu 你 / tú 你的"
-       ],
-       "a": 1,
-       "e": "带重音符号的 tú 是代词“你”（Tú eres Ana），不带的 tu 是“你的”（tu casa）。"
-      },
-      {
-       "t": "f",
-       "q": "¿Cómo se ___ \"book\" en español? — Libro.",
-       "a": [
-        "dice"
-       ]
-      },
-      {
-       "t": "tr",
-       "zh": "用西语怎么说？",
-       "a": [
-        "¿Cómo se dice en español?"
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "¿Cómo se dice … en español?",
-     "s": [
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "安娜的那本书在谁手里？",
+     "o": [
+      "安娜自己",
+      "工作人员",
+      "莱奥"
+     ],
+     "a": 2,
+     "why": [
+      "el libro de Ana 说明书是安娜的。",
+      "工作人员在介绍莱奥。",
+      "对，Tiene el libro de Ana 的主语承接上句的 Él，指莱奥。"
+     ],
+     "lines": [
       [
-       "",
-       "……用西语怎么说？"
-      ]
-     ],
-     "x": [
-      "¿Cómo se dice \"手机\" en español?",
-      "“手机”用西语怎么说？"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "¿Qué significa …?",
-     "s": [
+       "—¿Quién es Leo?",
+       "——莱奥是谁？"
+      ],
       [
-       "",
-       "……是什么意思？"
+       "—Él es de Lima. Tiene el libro de Ana.",
+       "——他来自利马。安娜的书在他手里。"
       ]
-     ],
-     "x": [
-      "¿Qué significa \"árbol\"?",
-      "árbol 是什么意思？"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "word",
-     "w": "Otra vez, por favor.",
-     "s": [
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "安娜需要自带哪两样东西？",
+     "o": [
+      "水和咖啡",
+      "铅笔和笔记本",
+      "笔记本和水"
+     ],
+     "a": 1,
+     "why": [
+      "Hay agua y café 表示现场有水和咖啡。",
+      "对，lleva 后面列出的是铅笔和笔记本。",
+      "笔记本要带，水在现场有。"
+     ],
+     "lines": [
       [
-       "",
-       "请再说一遍。"
+       "Para el lunes, lleva un lápiz y un cuaderno. Hay agua y café.",
+       "周一带一支铅笔和一本笔记本。现场有水和咖啡。"
       ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "大写部分表示读得较重的一拍。哪组四个词的重拍都标对了？",
+     "o": [
+      "ca-SA・jo-VEN・lu-NES・RE-loj",
+      "CA-sa・jo-VEN・LU-nes・RE-loj",
+      "CA-sa・JO-ven・LU-nes・re-LOJ"
      ],
-     "tt": "常用表达",
-     "sp": true
+     "a": 2,
+     "why": [
+      "这组把四个词的重拍都标反了。",
+      "joven 重读 jo，reloj 重读 loj。",
+      "对，前三个词重读倒数第二拍，reloj 重读最后一拍。"
+     ]
     },
     {
-     "t": "speak",
-     "text": "¿Cómo se dice teléfono en español?",
-     "zh": "teléfono 用西语怎么说？",
-     "focus": "te-LÉ-fo-no，es-pa-ÑOL"
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "读这两句。哪项说清了 «Tú» 和 «Tu» 各自的作用？",
+     "o": [
+      "Tú 指正在说话的人，Tu 指安娜",
+      "Tú 指被说话的人，Tu 表示名字属于她",
+      "两个词都直接指人"
+     ],
+     "a": 1,
+     "why": [
+      "Tú 指说话人正在对话的对象，也就是安娜。",
+      "对，Tú 是「你」，Tu nombre 是「你的名字」。",
+      "Tu 和 nombre 一起表示「你的名字」。"
+     ],
+     "lines": [
+      [
+       "Tú eres Ana. Tu nombre está en la lista.",
+       "你是安娜。你的名字在名单上。"
+      ]
+     ]
     },
     {
-     "t": "o",
-     "a": "Otra vez, por favor.",
-     "zh": "请再说一遍。"
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "看词尾找默认重拍",
+     "ask": {
+      "t": "c",
+      "q": "«reloj» 没有重音符号，重读哪一拍？",
+      "o": [
+       "re",
+       "loj"
+      ],
+      "a": 1,
+      "why": [
+       "reloj 以 j 结尾，按这类词的规则读末拍。",
+       "对，读 re-LOJ。"
+      ]
+     },
+     "body": [
+      "词上没有书面重音符号时，先看词尾。",
+      "以元音结尾，或以元音加 n／s 结尾的常见词，通常重读倒数第二拍，如 CA-sa、JO-ven、LU-nes。",
+      "以 j、l、r、z 等辅音结尾的常见词，通常重读最后一拍，如 re-LOJ。"
+     ],
+     "ex": [
+      [
+       "El lunes hay una feria.",
+       "周一有书市。lunes 读 LU-nes。"
+      ],
+      [
+       "¿Dónde está el reloj?",
+       "钟在哪儿？reloj 读 re-LOJ。"
+      ]
+     ]
     },
     {
-     "t": "dict",
-     "a": "Otra vez, por favor."
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "看见重音符号就按符号读",
+     "ask": {
+      "t": "c",
+      "q": "«lápiz» 的重读音节是哪一拍？",
+      "o": [
+       "lá",
+       "piz"
+      ],
+      "a": 0,
+      "why": [
+       "对，á 在第一拍。",
+       "词尾是 z，但这里 á 已经标出了重读位置。"
+      ]
+     },
+     "body": [
+      "先找带符号的元音，重读它所在的那一拍。",
+      "café 的 é 在最后一拍，读 ca-FÉ。lápiz 的 á 在倒数第二拍，读 LÁ-piz。",
+      "重读时读清该音节，保持元音原有的音质。"
+     ],
+     "ex": [
+      [
+       "Un café, por favor.",
+       "请给我一杯咖啡。café 读 ca-FÉ。"
+      ],
+      [
+       "Aquí está el lápiz.",
+       "铅笔在这儿。lápiz 读 LÁ-piz。"
+      ]
+     ]
     },
     {
-     "t": "tr",
-     "zh": "这是什么意思？",
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用词的功能区分 tú／tu、él／el",
+     "ask": {
+      "t": "f",
+      "q": "说对方的姓。把句首缺的词填上 ___ apellido es Soto.",
+      "a": [
+       "Tu"
+      ],
+      "e": "Tu apellido 表示「你的姓」。句首用大写 T。"
+     },
+     "body": [
+      "tú 指「你」，él 指「他」。这里用来指人的两个代词都带重音符号。",
+      "tu 放在名词前表示「你的」，如 tu nombre。el 是冠词，如 el libro。两个词都写成无重音符号的形式。",
+      "写的时候先问：这个词直接指人，还是和后面的名词合在一起？"
+     ],
+     "ex": [
+      [
+       "Tú eres Ana. Tu nombre está en la lista.",
+       "你是安娜。你的名字在名单上。"
+      ],
+      [
+       "Él es de Lima. Aquí está el libro.",
+       "他来自利马。那本书在这儿。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "为什么 «casa» 和 «joven» 都重读倒数第二拍？",
+     "o": [
+      "casa 以元音结尾，joven 以元音加 n 结尾",
+      "两个词都带书面重音符号",
+      "两个词都以 s 结尾"
+     ],
+     "a": 0,
+     "why": [
+      "对，两种词尾在这里都符合倒数第二拍的默认规则。",
+      "这两个词都没有书面重音符号。",
+      "casa 的最后一个字母是 a，joven 的最后一个字母是 n。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一组按 «café» 和 «lápiz» 上的符号读对了？",
+     "o": [
+      "CA-fé・la-PIZ",
+      "ca-FÉ・LÁ-piz",
+      "ca-FÉ・la-PIZ"
+     ],
+     "a": 1,
+     "why": [
+      "这组照无符号时的默认规则读，漏看了两个符号。",
+      "对，café 重读 fé，lápiz 重读 lá。",
+      "café 读对了，lápiz 的符号标在第一拍。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "青年票上把 «joven» 印成了 «jovén»。按 JO-ven 的读法，把这个词改成标准小写拼写。",
      "a": [
-      "¿Qué significa esto?",
-      "¿Qué quiere decir esto?"
+      "joven"
+     ],
+     "e": "joven 以元音加 n 结尾，按默认规则就重读 jo。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "朗读提示把 «reloj» 错标成了 RE-loj。重新填写 ___。用短横线隔开两拍，重拍用大写。",
+     "a": [
+      "re-LOJ"
+     ],
+     "e": "j 是词尾，重拍是 loj。这里的大写只用来提示朗读。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "报名短讯写成了 «Tú apellido es Soto.»。只改写错的词，再抄写整句。",
+     "a": [
+      "Tu apellido es Soto."
+     ],
+     "e": "apellido 是姓，前面的 Tu 表示「你的」。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "只改这两句里的 el／él，再抄写两句。«El es de Lima. Aquí está él libro.»",
+     "a": [
+      "Él es de Lima. Aquí está el libro."
+     ],
+     "e": "Él 指人，el 和 libro 组成名词短语。大写的 É 也保留重音符号。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "物品清单上的 «lapiz» 漏印了重音符号。用小写写出完整单词 ___。",
+     "a": [
+      "lápiz"
+     ],
+     "e": "重读 lá，在 a 上补写重音符号。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "o",
+     "q": "把给同学的留言排成一句话，告诉他「你的笔记本在这里」。",
+     "p": [
+      "Tu ",
+      "cuaderno ",
+      "está ",
+      "aquí."
+     ],
+     "a": "Tu cuaderno está aquí.",
+     "e": "Tu 放在 cuaderno 前，表示「你的笔记本」。está aquí 表示「在这里」。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "书市签到",
+     "q": "志愿者问你带了什么。用 «lápiz» 或 «cuaderno» 回一句，也可以两样都写。",
+     "need": [
+      {
+       "re": "\\b(?:[Ll][aá]piz|[Ll][aá]pices|L[AÁ]PIZ|L[AÁ]PICES|[Cc]uadernos?|CUADERNOS?)\\b",
+       "label": "说到铅笔或笔记本"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ll][aá]pizes|L[AÁ]PIZES)\\b",
+       "hint": "铅笔的复数写作 lápices。"
+      }
+     ],
+     "model": "Tengo un lápiz y un cuaderno."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "室友写了 «Aquí está tú lápiz.»。只改表示「你的」的词，再抄写整句。",
+     "a": [
+      "Aquí está tu lápiz."
+     ],
+     "e": "tu lápiz 是「你的铅笔」。lápiz 里的 á 标出铅笔一词的重拍。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Él es de Lima. El cuaderno es de Leo.» 哪个词可以直接换成 «Leo»，用来指人？",
+     "o": [
+      "第一句的 Él",
+      "第二句的 El",
+      "两处都可以"
+     ],
+     "a": 0,
+     "why": [
+      "对，Leo es de Lima 和 Él es de Lima 都说同一个人的来处。",
+      "这里 El 和 cuaderno 组成名词短语。",
+      "只有第一句的 Él 在这个位置直接指人。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：元音 / n / s 结尾重读倒数第二音节；其他辅音结尾重读最后；不合规则写重音符号。",
-      "<b>重点</b>：sí / si、tú / tu、él / el；疑问词一律带重音符号。",
-      "¿Cómo se dice …? · ¿Qué significa …? · Otra vez, por favor."
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "民宿早餐",
+     "q": "同伴问你早餐喝什么。用 «agua» 或 «café» 回一句，也可以两种都写。",
+     "need": [
+      {
+       "re": "\\b(?:[Aa]guas?|AGUAS?|[Cc]af[eé]s?|CAF[EÉ]S?)(?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "说到水或咖啡"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Cc]áfes?|CÁFES?)\\b",
+       "hint": "café 重读最后一拍，符号写在 e 上。"
+      }
+     ],
+     "model": "Tomo café."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我的姓是王。用名词 «apellido»，把王写成 «Wang»。",
+     "a": [
+      "Mi apellido es Wang.",
+      "Wang es mi apellido."
+     ],
+     "e": "mi apellido 表示「我的姓」。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "餐车公告写成了 «El lunes hay cafe.»。只补漏写的重音符号，再抄写整句并朗读。",
+     "a": [
+      "El lunes hay café."
+     ],
+     "e": "lunes 重读 lu，按默认规则直接写 lunes。café 重读 fé，写上 é。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "签到处传来一句 «Busca tu apellido en la lista.»。你要在名单上找什么？",
+     "o": [
+      "学校名称",
+      "自己的名字",
+      "自己的姓"
+     ],
+     "a": 2,
+     "why": [
+      "学校是 escuela。",
+      "nombre 才是这里与姓相对的名字。",
+      "对，tu apellido 指你自己的姓。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "同桌指着纸上的姓名问你 «Ana, ¿verdad?»。哪条回复同时用人称代词指对方、用物主词说对方的笔记本？",
+     "o": [
+      "Tu eres Ana. Este es tú cuaderno.",
+      "Tú eres Ana. Este es tu cuaderno.",
+      "Tú eres Ana. Este es tú cuaderno."
+     ],
+     "a": 1,
+     "why": [
+      "指人的词应写 Tú，「你的笔记本」应写 tu cuaderno。",
+      "对，Tú 指安娜，tu cuaderno 表示「你的笔记本」。",
+      "第一处写对了，第二处应写 tu cuaderno。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "学校书市当天的短讯",
+     "n": 3,
+     "prompt": "写三条西语短讯，每条一句。① 告诉同学去名单上找自己的姓，用 «tu» 和 «apellido»。② 告诉志愿者学校有水，用 «escuela» 和 «agua»。③ 给搭档发一句关于约好要用的铅笔或要喝的咖啡的消息，用冠词 «el» 和 «lápiz» 或 «café»。",
+     "need": [
+      {
+       "re": "\\b[Tt][uúUÚ](?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "第①条用物主词表示「你的」"
+      },
+      {
+       "re": "\\b(?:[Aa]pellidos?|APELLIDOS?)\\b",
+       "label": "第①条提到姓"
+      },
+      {
+       "re": "\\b(?:[Aa]gua|AGUA)\\b",
+       "label": "第②条提到水"
+      },
+      {
+       "re": "\\b(?:[Ee]scuela|ESCUELA)\\b",
+       "label": "第②条提到学校"
+      },
+      {
+       "re": "\\b[Ee][Ll]\\b",
+       "label": "第③条用冠词 el"
+      },
+      {
+       "re": "\\b(?:[Cc]af[eé]|CAF[EÉ]|[Ll][aá]piz|L[AÁ]PIZ)(?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "第③条提到咖啡或铅笔"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Tt][úÚ]\\s+(?:apellido|APELLIDO)\\b",
+       "hint": "表示「你的姓」时写 tu apellido。"
+      },
+      {
+       "re": "\\b(?:[Cc]áfe|CÁFE)\\b",
+       "hint": "咖啡读 ca-FÉ，重音符号写在 e 上。"
+      }
+     ],
+     "model": "Busca tu apellido en la lista.\nEn la escuela hay agua.\nEl café está listo."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "读一遍三条短讯，对照反馈修改后再提交。",
+     "check": [
+      "第①条的 tu 表示「你的」，apellido 指姓。",
+      "第②条说明水在学校有供应。",
+      "第③条的 el 用作冠词，lápiz 的符号写在 a 上，café 的符号写在 e 上。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "家里找东西",
+     "q": "家人找不到自己的笔记本。用 «tu» 和 «cuaderno» 回一句，告诉他笔记本在哪儿。地点自选。",
+     "need": [
+      {
+       "re": "\\b[Tt][uúUÚ](?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用物主词表示「你的」"
+      },
+      {
+       "re": "\\b(?:[Cc]uaderno|CUADERNO)\\b",
+       "label": "提到笔记本"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Tt]ú\\s+cuaderno\\s+está(?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "hint": "用 tu cuaderno 表示「你的笔记本」。"
+      }
+     ],
+     "model": "Aquí está tu cuaderno."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "报名桌上的便条说 «Para escribir, trae un ___ y un cuaderno.»。选出适合填入的物品。",
+     "o": [
+      "agua",
+      "café",
+      "lápiz"
+     ],
+     "a": 2,
+     "why": [
+      "agua 是水。",
+      "café 是咖啡。",
+      "对，用铅笔在笔记本上写字。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "朗读日程里的 «lunes» 和设备清单里的 «reloj»，哪组重拍标对了？",
+     "o": [
+      "lu-NES・RE-loj",
+      "LU-nes・re-LOJ",
+      "LU-nes・RE-loj"
+     ],
+     "a": 1,
+     "why": [
+      "lunes 的重拍在 lu，reloj 的重拍在 loj。",
+      "对，lunes 以元音加 s 结尾，reloj 以 j 结尾。",
+      "lunes 读对了，reloj 重读末拍。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "想表达「他拿着那本书」。只改 el／él，再抄写这句 «El tiene él libro.»",
+     "a": [
+      "Él tiene el libro."
+     ],
+     "e": "Él 代替这个人的名字，el 放在 libro 前作冠词。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "抄写便条 «En la bolsa hay un lapiz.»，只补漏写的重音符号。写好后朗读整句。",
+     "a": [
+      "En la bolsa hay un lápiz."
+     ],
+     "e": "lápiz 重读第一拍 lá。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "给家人报平安",
+     "q": "家人问你到了哪儿。用 «escuela» 写一句短讯，告诉家人你在学校。",
+     "need": [
+      {
+       "re": "\\b(?:[Ee]scuela|ESCUELA)\\b",
+       "label": "用 escuela 表示学校"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]scuella|ESCUELLA)\\b",
+       "hint": "学校写作 escuela，最后一拍是 la。"
+      }
+     ],
+     "model": "Estoy en la escuela."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "餐馆点饮品",
+      "q": "你想要一杯水。用小写补上表示「水」的词 «Un vaso de ___, por favor.»",
+      "a": [
+       "agua"
+      ],
+      "e": "un vaso de agua 是一杯水。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "朗读住宿地址",
+      "q": "在地址里遇到 «hotel»。没有书面重音符号时，这个词哪一拍重读？",
+      "o": [
+       "ho",
+       "tel"
+      ],
+      "a": 1,
+      "why": [
+       "hotel 以 l 结尾，重读最后一拍。",
+       "对，读 ho-TEL。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "球赛报名",
+      "q": "对报名的队友说「你的姓在这里」。补全句首 ___ apellido está aquí.",
+      "a": [
+       "Tu"
+      ],
+      "e": "Tu apellido 表示「你的姓」。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "文具店挑用品",
+      "q": "你想买一本笔记本。用小写补全 «Un ___, por favor.»",
+      "a": [
+       "cuaderno"
+      ],
+      "e": "un cuaderno 是一本笔记本。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "拼图游戏留言",
+      "q": "朋友想说「这个很简单」，写成了 «Es facil.»。只补漏写的重音符号，再抄写整句并读出来。",
+      "a": [
+       "Es fácil."
+      ],
+      "e": "fácil 的符号写在 a 上，读 FÁ-cil。"
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "车站接朋友",
+      "q": "对同伴说「你是马特奥，对吧？」补全句首 ___ eres Mateo, ¿verdad?",
+      "a": [
+       "Tú"
+      ],
+      "e": "Tú 直接指你正在说话的对象。"
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "运动队介绍及器材提醒",
+      "q": "「他来自波哥大。那个球在这儿。」哪组词能补全句首？«___ es de Bogotá. ___ balón está aquí.»",
+      "o": [
+       "El／Él",
+       "Él／El",
+       "El／El"
+      ],
+      "a": 1,
+      "why": [
+       "第一句指人，应写 Él。第二句用冠词 El。",
+       "对，Él 指人，El 放在 balón 前。",
+       "第二处写对了，第一处「他」要写成 Él。"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "es.1.1.3",
-   "title": "r 与 rr",
-   "steps": [
+   "title": "Un perro y una rosa",
+   "goal": "听懂社区电台的简短对话，能听辨并朗读 pero／perro、读出 rosa 的词首颤音，能在 pelo／pero 中选出听到的词，并在短句中用对六个核心词。",
+   "pre": [
+    "能把常见西语词按音节读出来。",
+    "能找到常见词的重读音节。"
+   ],
+   "scope": "在 pelo、pero、perro 和 rosa 中练习 l、单击 r 和颤音，再用 correr 和 rojo 巩固颤音。本课聚焦两元音之间和词首的发音，朗读时对照录音自查。",
+   "ev": [
     {
-     "t": "intro",
-     "title": "狗吃米饭",
-     "lines": [
-      [
-       "",
-       "El perro come arroz.",
-       "狗吃米饭。"
-      ],
-      [
-       "",
-       "Pero el gato no.",
-       "但猫不吃。"
-      ],
-      [
-       "",
-       "¡Qué rico!",
-       "真好吃！"
-      ]
-     ],
-     "note": "perro 和 pero、arroz 和 caro：r 和 rr 是两个不同的音，读错就是另一个词。"
+     "id": "A",
+     "can": "用对 pero、perro、rosa、pelo、correr 和 rojo。"
     },
     {
+     "id": "B",
+     "can": "听辨并朗读 pero／perro，读出 rosa 的词首颤音。"
+    },
+    {
+     "id": "C",
+     "can": "听辨 pelo／pero 中的 l 和单击 r，选出听到的词。"
+    }
+   ],
+   "core": [
+    "pero",
+    "perro",
+    "rosa",
+    "pelo",
+    "correr",
+    "rojo"
+   ],
+   "gloss": [
+    "parte",
+    "despacio",
+    "color"
+   ],
+   "points": [
+    "pero 表示「但是」，perro 表示「狗」，rosa 表示「玫瑰」，pelo 表示「头发、毛发」，correr 表示「跑」，rojo 表示「红色的」。",
+    "两元音之间，pero 的 r 用舌尖轻点上齿龈一下，perro 和 correr 的 rr 让放松的舌尖在同一带连续振动。",
+    "rosa 和 rojo 词首写一个 r，读颤音。先听，再连着后面的元音念 ro。",
+    "在 pelo 中，舌尖抵住上齿龈，气流从舌侧通过。在 pero 中，舌尖轻点上齿龈一下就离开。听不清时，重点听第二拍开头。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «nube» 时，u 的音质怎样保持？",
+     "o": [
+      "从 u 滑到 o",
+      "保持 /u/",
+      "从 u 滑到 i"
+     ],
+     "a": 1,
+     "why": [
+      "nu 的元音是稳定的 /u/。",
+      "对，nu 这一拍的元音保持 /u/。",
+      "nu 里只有一个元音。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "用一条短横线写出 «mapa» 的两个音节 ___。",
+     "a": [
+      "ma-pa"
+     ],
+     "e": "ma 和 pa 各占一拍。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "朗读 «música»。哪一拍有书面重音符号？",
+     "o": [
+      "si",
+      "ca",
+      "mú"
+     ],
+     "a": 2,
+     "why": [
+      "si 上没有重音符号。",
+      "ca 上没有重音符号。",
+      "对，ú 上的符号标出重读的 mú。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "社区电台的主播说，伊内斯手里有什么？",
+     "o": [
+      "一朵玫瑰",
+      "一张照片",
+      "一封信"
+     ],
+     "a": 0,
+     "why": [
+      "对，tiene una rosa。",
+      "主播提到的是一朵花。",
+      "una rosa 是一朵玫瑰。"
+     ],
+     "say": "Esta es la primera parte del programa. Inés tiene una rosa.",
+     "lines": [
+      [
+       "Esta es la primera parte del programa.",
+       "这是节目的第一部分。"
+      ],
+      [
+       "Inés tiene una rosa.",
+       "伊内斯手里有一朵玫瑰。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯介绍了狗的哪件事？",
+     "o": [
+      "它不跑",
+      "它跑得慢",
+      "它跑得快"
+     ],
+     "a": 1,
+     "why": [
+      "puede correr 说它能跑。",
+      "对，corre despacio 是跑得慢。",
+      "despacio 表示慢慢地。"
+     ],
+     "say": "Mi perro puede correr, pero corre despacio.",
+     "lines": [
+      [
+       "Mi perro puede correr, pero corre despacio.",
+       "我的狗能跑，但跑得慢。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "主播问狗的毛长不长，伊内斯怎么回答？",
+     "o": [
+      "毛很长",
+      "毛是黑色的",
+      "毛很短"
+     ],
+     "a": 2,
+     "why": [
+      "largo 是长的，伊内斯说的是 corto。",
+      "她回答的是毛的长短。",
+      "对，tiene el pelo corto 是毛短。"
+     ],
+     "say": "¿Tu perro tiene el pelo largo? No, tiene el pelo corto.",
+     "lines": [
+      [
+       "—¿Tu perro tiene el pelo largo?",
+       "——你的狗毛长吗？"
+      ],
+      [
+       "—No, tiene el pelo corto.",
+       "——不，它的毛短。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯的玫瑰是什么颜色的？",
+     "o": [
+      "白色",
+      "红色",
+      "黄色"
+     ],
+     "a": 1,
+     "why": [
+      "blanca 表示白色，伊内斯说的是 roja。",
+      "对，roja 表示红色。",
+      "amarilla 表示黄色，伊内斯说的是 roja。"
+     ],
+     "say": "La rosa es roja. El rojo es mi color favorito.",
+     "lines": [
+      [
+       "La rosa es roja.",
+       "这朵玫瑰是红色的。"
+      ],
+      [
+       "El rojo es mi color favorito.",
+       "红色是我最喜欢的颜色。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "听两个词，哪个词的中间有连续的舌尖振动？",
+     "say": "Pero. Perro.",
+     "o": [
+      "第一个词 pero",
+      "第二个词 perro"
+     ],
+     "a": 1,
+     "why": [
+      "pero 的舌尖只轻点一下。",
+      "对，perro 的 rr 是颤音。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "听两个词，哪个词的第二拍以 l 开头？",
+     "say": "Pelo. Pero.",
+     "o": [
+      "第一个词 pelo",
+      "第二个词 pero"
+     ],
+     "a": 0,
+     "why": [
+      "对，pelo 的第二拍是 lo。",
+      "pero 的第二拍以单击 r 开头。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
      "t": "teach",
-     "title": "l 和 r 也要分清",
+     "title": "两元音之间的 r 和 rr",
+     "ask": {
+      "t": "c",
+      "q": "哪一个词中间的舌尖只轻点一下？",
+      "o": [
+       "correr",
+       "perro",
+       "pero"
+      ],
+      "a": 2,
+      "why": [
+       "correr 中间的 rr 是颤音。",
+       "perro 中间的 rr 是颤音。",
+       "对，pero 中间的 r 是单击音。"
+      ]
+     },
      "body": [
-      "<b>l</b>：舌尖<b>顶住</b>上齿龈不动，气从两边出 —— lago, pelo。",
-      "<b>r</b>：舌尖<b>弹一下就离开</b> —— raro, pero。",
-      "pelo（头发）≠ pero（但是）。"
+      "读 pero 时，舌尖快速碰一下上齿龈，也就是上门牙后面稍微凸起的地方。",
+      "读 perro 时，舌尖放松，靠近同一个位置，让气流带动舌尖连续振动。两元音之间，这个音写 rr。",
+      "慢读 pe-ro、pe-rro。两词都读两拍，把注意力放在第二拍开头。"
      ],
      "ex": [
       [
-       "pelo — pero",
-       "头发 — 但是"
+       "Quiero ir, pero no puedo.",
+       "我想去，但我去不了。"
+      ],
+      [
+       "El perro puede correr.",
+       "这只狗会跑。"
       ]
-     ],
-     "check": {
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "词首的 r 读颤音",
+     "ask": {
       "t": "c",
-      "q": "听音，选出听到的词。",
+      "q": "«rosa» 开头的 r 和哪个词的中间辅音同类？",
+      "say": "Rosa. Perro. Pero. Pelo.",
+      "o": [
+       "perro",
+       "pero",
+       "pelo"
+      ],
+      "a": 0,
+      "why": [
+       "对，两处都读颤音。",
+       "pero 的 r 只轻点一下。",
+       "pelo 的 l 让气流从舌侧通过。"
+      ]
+     },
+     "body": [
+      "词首的颤音写一个 r，rosa 和 rojo 都这样读。",
+      "先听词首的 ro，再把舌尖的振动和 o 连起来，读成同一拍。"
+     ],
+     "ex": [
+      [
+       "La rosa es blanca.",
+       "这朵玫瑰是白色的。"
+      ],
+      [
+       "El coche es rojo.",
+       "这辆车是红色的。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "听出 pelo 和 pero",
+     "ask": {
+      "t": "c",
+      "q": "听一个词，在 pelo 和 pero 中选出听到的词。",
+      "say": "Pelo.",
+      "o": [
+       "pero",
+       "pelo"
+      ],
+      "a": 1,
+      "why": [
+       "pero 中间是短促的单击 r。",
+       "对，听到的是 pe-lo，中间是 l。"
+      ]
+     },
+     "body": [
+      "在 pelo 的 lo 中，舌尖抵住上齿龈，气流从舌侧通过。",
+      "在 pero 的 ro 中，舌尖轻点上齿龈一下，动作一结束就接 o。",
+      "先听完两拍再选词，重点听第二拍开头是可以稍微拖长的 l 还是短促的一下。"
+     ],
+     "ex": [
+      [
+       "Ana tiene el pelo largo.",
+       "安娜留着长发。"
+      ],
+      [
+       "Quiero correr, pero estoy cansado.",
+       "我想跑步，但我累了。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "听录音，选词。提交后把两个选项依次读一遍。",
+     "say": "Pero.",
+     "o": [
+      "perro",
+      "pero"
+     ],
+     "a": 1,
+     "why": [
+      "perro 的中间是颤音。",
+      "对，听到的是单击 r，写 pero。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "听录音，选出听到的词。",
+     "say": "Pelo.",
+     "o": [
+      "pelo",
+      "pero"
+     ],
+     "a": 0,
+     "why": [
+      "对，第二拍以 l 开头。",
+      "pero 的第二拍以单击 r 开头。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "花摊把玫瑰的标签误写成了 «una rrosa»。写出改好的花名 ___。",
+     "a": [
+      "rosa"
+     ],
+     "e": "rosa 的词首读颤音，写一个 r。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "广播稿把表示「跑」的词误写成 «corer»。写出改好的动词 ___。",
+     "a": [
+      "correr"
+     ],
+     "e": "correr 中间的颤音在两个元音之间，写 rr。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "伊内斯想说「我想去，但今天没时间」。只改转折词，再抄写整句 «Quiero ir, perro hoy no tengo tiempo.»",
+     "a": [
+      "Quiero ir, pero hoy no tengo tiempo."
+     ],
+     "e": "表示「但是」的词是 pero，中间读单击 r。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "宠物档案想说「狗的毛很短」。只把误写的毛发一词改正确，再抄写整句 «El perro tiene el pero corto.»",
+     "a": [
+      "El perro tiene el pelo corto."
+     ],
+     "e": "表示毛发用 pelo。句首的 perro 表示狗。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Tengo una rosa roja.",
+     "e": "rosa 和 roja 的词首都写一个 r，读颤音。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "o",
+     "zh": "拼出「这朵玫瑰是红色的」。",
+     "p": [
+      "La rosa",
+      " es",
+      " roja."
+     ],
+     "a": "La rosa es roja.",
+     "e": "这朵花用 la rosa，描述它的颜色用 roja。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "花店预约",
+     "q": "给花店写一句预约短讯，说明你想要一朵玫瑰。用 «rosa»。",
+     "need": [
+      {
+       "re": "\\b(?:[Rr]osas?|ROSAS?)\\b",
+       "label": "用 rosa 表示玫瑰"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Rr]rosas?|RROSAS?)\\b",
+       "hint": "玫瑰词首写一个 r，拼作 rosa。"
+      }
+     ],
+     "model": "Quiero una rosa."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "标牌的颜色词写成了 «rrojo»。保留原来的意思，写出改好的词 ___。",
+     "a": [
+      "rojo"
+     ],
+     "e": "rojo 的词首写一个 r，读颤音。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "听录音，选出听到的词。",
+     "say": "Pero.",
+     "o": [
+      "pelo",
+      "pero"
+     ],
+     "a": 1,
+     "why": [
+      "pelo 的第二拍以 l 开头。",
+      "对，第二拍以单击 r 开头。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "理发店",
+     "q": "理发师问你现在头发长不长。用 «pelo» 写一句回答，长短由你决定。",
+     "need": [
+      {
+       "re": "\\b(?:[Pp]elos?|PELOS?)\\b",
+       "label": "用 pelo 表示头发"
+      }
+     ],
+     "model": "Tengo el pelo corto."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我有一朵玫瑰。",
+     "a": [
+      "Tengo una rosa.",
+      "Yo tengo una rosa."
+     ],
+     "need": [
+      {
+       "re": "\\b(?:[Rr]osa|ROSA)\\b",
+       "label": "用 rosa 表示玫瑰"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Rr]rosa|RROSA)\\b",
+       "hint": "玫瑰写作 rosa。"
+      }
+     ],
+     "e": "一朵玫瑰是 una rosa。主语 yo 可以省略。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "相册的配文想说「照片里有一朵红玫瑰」。只改颜色词的词尾，再抄写整句 «En la foto hay una rosa rojo.»",
+     "a": [
+      "En la foto hay una rosa roja."
+     ],
+     "e": "rosa 是阴性单数，后面的颜色词用 roja。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "听节目结束时伊内斯的话。狗在做什么？",
+     "say": "El perro no corre. Duerme.",
+     "o": [
+      "跑步",
+      "睡觉",
+      "吃东西"
+     ],
+     "a": 1,
+     "why": [
+      "no corre 说明它没在跑。",
+      "对，duerme 表示它在睡觉。",
+      "原话用 duerme 说它在睡觉。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "开录前做一次听音检查。选出录音里的词。",
+     "say": "Pelo.",
+     "o": [
+      "pero",
+      "pelo"
+     ],
+     "a": 1,
+     "why": [
+      "pero 的第二拍以单击 r 开头。",
+      "对，听到的是 l，选 pelo。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "社区电台节目稿",
+     "n": 3,
+     "prompt": "替社区电台写三条简短的节目稿，每条一句。① 用 «perro» 介绍一只狗，可以说它会跑。② 用 «pero» 写一条有转折的活动留言。③ 用 «rosa» 和 «rojo» 介绍红玫瑰，按需要选词形。",
+     "need": [
+      {
+       "re": "\\b(?:[Pp]err[oa]s?|PERR[OA]S?)\\b",
+       "label": "用 perro 表示狗"
+      },
+      {
+       "re": "\\b(?:[Pp]ero|PERO)\\b",
+       "label": "用 pero 表示转折"
+      },
+      {
+       "re": "\\b(?:[Rr]osas?|ROSAS?)\\b",
+       "label": "用 rosa 表示玫瑰"
+      },
+      {
+       "re": "\\b(?:[Rr]oj[oa]s?|ROJ[OA]S?)\\b",
+       "label": "用 rojo 表示红色"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Pp]errr[oa]s?|PERRR[OA]S?)\\b",
+       "hint": "表示狗的词中间写两个 r。"
+      },
+      {
+       "re": "\\b(?:[Rr]rosas?|RROSAS?)\\b",
+       "hint": "rosa 的词首写一个 r。"
+      }
+     ],
+     "model": "Mi perro puede correr.\nQuiero ir, pero hoy no puedo.\nLa rosa es roja."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈修订三句节目稿，再把修订后的稿子读一遍。",
+     "check": [
+      "表示狗用 perro，中间写 rr，舌尖连续振动。",
+      "表示转折用 pero，中间写 r，舌尖只轻点一下。",
+      "rosa 词首写一个 r，朗读时读颤音。用颜色描述玫瑰时，核对 roja／rojas 的词尾。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "跑步群",
+     "q": "用原形 «correr» 给跑步群写一句短讯，说明你或同伴想跑步、能跑步，或喜欢跑步。",
+     "need": [
+      {
+       "re": "\\b(?:[Cc]orrer|CORRER)\\b",
+       "label": "用 correr 表示跑步"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Cc]orer|CORER)\\b",
+       "hint": "correr 两元音之间的颤音写 rr。"
+      }
+     ],
+     "model": "Hoy quiero correr."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "听音选词。提交后跟读录音，再读另一个词。",
+     "say": "Perro.",
+     "o": [
+      "pero",
+      "perro"
+     ],
+     "a": 1,
+     "why": [
+      "pero 中间是单击 r。",
+      "对，听到的中间辅音是颤音，写 perro。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "听第二拍开头，选出录音里读的词。",
+     "say": "Pero.",
+     "o": [
+      "pero",
+      "pelo"
+     ],
+     "a": 0,
+     "why": [
+      "对，听到的是短促的单击 r。",
+      "pelo 的第二拍以 l 开头。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "美术小组",
+     "q": "搭档问你选了什么颜色的物品。自己选一样红色物品，用 «rojo» 的适当形式写一句回答。",
+     "need": [
+      {
+       "re": "\\b(?:[Rr]oj[oa]s?|ROJ[OA]S?)\\b",
+       "label": "用 rojo 的合适词形表示红色"
+      }
+     ],
+     "model": "Tengo un sombrero rojo."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "领养站把「狗」写错了。只改 «El pero está aquí.» 中表示狗的词，再抄写整句。写完依次读 «pero»、改好的句子和 «rosa»。",
+     "a": [
+      "El perro está aquí."
+     ],
+     "e": "pero 中间轻点一下，perro 中间连续颤动，rosa 词首也读颤音。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "野餐分工",
+     "q": "用 «pero» 给同伴写一句短讯，说明你能带什么、不能带什么。物品自选。",
+     "need": [
+      {
+       "re": "\\b(?:[Pp]ero|PERO)\\b",
+       "label": "用 pero 连接两项相反的信息"
+      }
+     ],
+     "model": "Puedo llevar pan, pero no puedo llevar fruta."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "运动会报名",
+      "q": "用表示「跑步」的动词原形补全回答。«Sí, puedo ___.»",
+      "a": [
+       "correr"
+      ],
+      "e": "puedo correr 表示「我能跑」。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "公园找图游戏",
+      "q": "听录音，选出游戏的提示词。提交后把两个选项都读一遍。",
+      "say": "Perro.",
+      "o": [
+       "perro",
+       "pero"
+      ],
+      "a": 0,
+      "why": [
+       "对，听到的词中间有舌尖的连续振动。",
+       "pero 的 r 只轻点一下。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "剧场试音",
+      "q": "试音时读了一个词。选出你听到的词。",
+      "say": "Pelo.",
+      "o": [
+       "pero",
+       "pelo"
+      ],
+      "a": 1,
+      "why": [
+       "pero 的第二拍以单击 r 开头。",
+       "对，pelo 的第二拍以 l 开头。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "剧团服装清单",
+      "q": "用本课的颜色词补全表示「一件红衬衫」的 «una camisa ___»。",
+      "a": [
+       "roja"
+      ],
+      "e": "camisa 是阴性单数，颜色词用 roja。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "生日卡片",
+      "q": "卡片上写着 «Una rrosa para ti.»。只改花名，再抄写卡片并朗读。",
+      "a": [
+       "Una rosa para ti."
+      ],
+      "e": "rosa 词首写一个 r，读连续振动的颤音。"
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "配音重录",
+      "q": "录音师重录了一个词。听第二拍开头，选出这个词。",
+      "say": "Pero.",
       "o": [
        "pelo",
        "pero"
       ],
-      "a": 0,
-      "say": "pelo"
+      "a": 1,
+      "why": [
+       "pelo 中间是 l。",
+       "对，听到的是单击 r，写 pero。"
+      ]
      }
-    },
-    {
-     "t": "word",
-     "w": "arroz"
-    },
-    {
-     "t": "word",
-     "w": "perro"
-    },
-    {
-     "t": "word",
-     "w": "pero"
-    },
-    {
-     "t": "word",
-     "w": "río"
-    },
-    {
-     "t": "word",
-     "w": "rojo"
-    },
-    {
-     "t": "word",
-     "w": "correr"
-    },
-    {
-     "t": "key",
-     "title": "r（单击）和 rr（颤音）：pero 不是 perro",
-     "what": [
-      "<b>单击 r</b>（两个元音之间、辅音后的单个 r）：舌尖向上<b>轻弹一下</b>上齿龈，只碰一次 —— pe<b>r</b>o，ca<b>r</b>a，pa<b>r</b>a。",
-      "<b>颤音 rr</b>（写成 rr、<b>词首</b>的 r、<b>n / l / s 后</b>的 r）：舌尖放松，被气流吹得<b>连续颤动</b> 3–5 次 —— pe<b>rr</b>o，<b>r</b>ojo，<b>r</b>ío，hon<b>r</b>a。",
-      "两者区别<b>就在颤几下</b>：一下 vs 好几下。"
-     ],
-     "why": [
-      "西语里大量词只靠这一点区分：pero 但是 / perro 狗，caro 贵 / carro 车，coro 合唱 / corro 我跑。",
-      "单击 r 其实很容易：美式英语 butter、water 中间那个轻快的 t（“巴的”的“的”）就是它。颤音才需要专门练。"
-     ],
-     "zh": [
-      "中文和英语都没有颤音，所以中国学生常把 rr 读成单击 r，或者读成英语卷舌的 r（舌头往后卷），两种都不对。",
-      "<b>练颤音</b>：① 舌尖放在上齿龈后，很放松；② 快速说“得了得了得了”，越来越快；③ 或者先发“t-r”“d-r”（tres, dra）借力；④ 每天练几分钟，一般两三周能颤起来。颤不出来时，先用清楚的单击 r 代替，<b>不要</b>用英语的卷舌 r。"
-     ],
-     "ex": [
-      [
-       "pero — perro",
-       "但是 — 狗"
-      ],
-      [
-       "caro — carro",
-       "贵 — 车"
-      ],
-      [
-       "El perro corre por la calle.",
-       "狗在街上跑。"
-      ],
-      [
-       "Roberto come arroz rojo.",
-       "罗伯托吃红米饭。（词首 r 也颤）"
-      ]
-     ],
-     "err": [
-      [
-       "perro 读成 pero",
-       "perro：舌尖连续颤",
-       "意思变成“但是”"
-      ],
-      [
-       "rojo 用英语卷舌 r",
-       "rojo：词首 r 颤音",
-       "舌头不要往后卷"
-      ],
-      [
-       "pero 读成颤音",
-       "pero：只弹一下",
-       ""
-      ]
-     ],
-     "sum": "<b>r 弹一下，rr 和词首 r 颤好几下</b>；颤不出来先用清楚的单击音，别卷舌。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "pero",
-        "perro"
-       ],
-       "a": 1,
-       "say": "perro",
-       "e": "rr 要颤音。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "pero",
-        "perro"
-       ],
-       "a": 0,
-       "say": "pero",
-       "e": "单击，只弹一下。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "caro",
-        "carro"
-       ],
-       "a": 0,
-       "say": "caro",
-       "e": "听到的 r 只轻弹一下：caro 贵的。carro（车）的 rr 要连续颤动。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "caro",
-        "carro"
-       ],
-       "a": 1,
-       "say": "carro",
-       "e": "听到的是连续颤动的 rr：carro 车。caro（贵的）的 r 只轻弹一下。"
-      },
-      {
-       "t": "c",
-       "q": "rojo 开头的 r 读？",
-       "o": [
-        "单击",
-        "颤音"
-       ],
-       "a": 1,
-       "e": "词首的 r 读颤音。"
-      },
-      {
-       "t": "c",
-       "q": "哪个词里的 r 读颤音？",
-       "o": [
-        "cara",
-        "pero",
-        "río",
-        "para"
-       ],
-       "a": 2,
-       "e": "词首的 r 也读颤音，和 rr 一样：río。cara、pero、para 里元音之间的单个 r 只轻弹一下。"
-      }
-     ]
-    },
-    {
-     "t": "word",
-     "w": "ropa"
-    },
-    {
-     "t": "word",
-     "w": "carta"
-    },
-    {
-     "t": "word",
-     "w": "tren"
-    },
-    {
-     "t": "word",
-     "w": "¡Qué rico!",
-     "s": [
-      [
-       "",
-       "真好吃！"
-      ]
-     ],
-     "x": [
-      "Este arroz está muy rico. ¡Qué rico!",
-      "这米饭很好吃。真好吃！"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Un momento.",
-     "s": [
-      [
-       "",
-       "稍等一下。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "No pasa nada.",
-     "s": [
-      [
-       "",
-       "没关系。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "speak",
-     "text": "El perro de Roberto corre rápido.",
-     "zh": "罗伯托的狗跑得很快。",
-     "focus": "perro、Roberto、corre、rápido 全是颤音"
-    },
-    {
-     "t": "c",
-     "q": "pero 的意思是？",
-     "o": [
-      "狗",
-      "但是",
-      "贵",
-      "车"
-     ],
-     "a": 1,
-     "e": "pero = 但是（单个 r 轻弹）。狗是 perro（rr 颤音），贵是 caro，车是 carro。"
-    },
-    {
-     "t": "f",
-     "q": "No pasa ___. (没关系)",
-     "a": [
-      "nada"
-     ]
-    },
-    {
-     "t": "o",
-     "a": "El perro come arroz.",
-     "zh": "狗吃米饭。"
-    },
-    {
-     "t": "dict",
-     "a": "El perro come arroz."
-    },
-    {
-     "t": "tr",
-     "zh": "没关系。",
-     "a": [
-      "No pasa nada.",
-      "No importa."
-     ]
-    },
-    {
-     "t": "tr",
-     "zh": "这辆车很贵。",
-     "a": [
-      "El coche es caro.",
-      "El carro es caro.",
-      "Este coche es caro.",
-      "Este carro es caro."
-     ]
-    },
-    {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：单个 r 弹一下（pero），rr、词首 r、n/l/s 后的 r 连续颤（perro, rojo, honra）。",
-      "pero 但是 ≠ perro 狗；caro 贵 ≠ carro 车。",
-      "颤音练不出来先用清楚的单击音，不要用英语的卷舌 r。"
-     ]
-    }
-   ]
+    ]
+   }
   },
   {
    "id": "es.1.1.4",
-   "title": "c/z、g/j、h、ll/y、ñ、qu/gu",
+   "title": "La llave y la guitarra",
+   "goal": "能拼读活动告示和留言里的常见词，辨认 c／z 和 ll／y 的常见地区读法，并用对本课六个核心词。",
+   "pre": [
+    "能读出 a、e、i、o、u 的基本音质，并按音节拼读。",
+    "能按拼写找出常见词的重读音节，知道 rr 在词中读颤音。"
+   ],
+   "scope": "B 练习 c、g、j、qu、gu 的拼读，并辨认 cena 和 zapato 的两种常见词首读法。C 练习 hola、llave、yo、niño 中的 h、ll、y、ñ，用成对读音听辨 ll／y 是否合流。地区读法以听懂为目标，口头练习可选一种熟悉的读法。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在告示、标签和短讯中用对 hola、queso、guitarra、llave、niña、zumo。"
+    },
+    {
+     "id": "B",
+     "can": "根据后接元音拼读 c、g、j、qu、gu，并辨认 cena、zapato 词首的 [s] 和 [θ] 两种地区读法。"
+    },
+    {
+     "id": "C",
+     "can": "辨认 hola 的静音 h、llave 和 yo 的词首辅音以及 niño 的 ñ，并听辨 ll／y 是否读成同一个辅音。"
+    }
+   ],
+   "core": [
+    "hola",
+    "queso",
+    "guitarra",
+    "llave",
+    "niña",
+    "zumo"
+   ],
+   "gloss": [
+    "bocadillo",
+    "jamón",
+    "música"
+   ],
+   "points": [
+    "c 在 a、o、u 前读 /k/，如 casa。在 e、i 前，许多地方读 [s]，另一些地方读 [θ]。同一位说话人读 cena 和 zapato 时，两词的开头通常同为 [s] 或同为 [θ]。",
+    "g 在 a、o、u 前读 /g/，如 gato。在 e、i 前，读音跟 j 一样，如 gente 和 jugo 的词首，常用 /x/ 来记，有些地方实际读得接近 [h]。jugo 的第二拍 gu 中，u 要发音。",
+    "que、qui 的 u 通常静音，queso 的首音节读 /ke/。gue、gui 的 u 通常静音，guitarra 的首音节读 /gi/。",
+    "hola 的 h 静音。llave 的 ll 和 yo 的 y 都在词首作辅音。许多地方用同一个辅音读这两个开头，这叫 ll／y 合流。常见的合流读法有 [ʝ]，拉普拉塔河一带也常听到 [ʃ] 或 [ʒ]。有些说话人把 ll 读作 [ʎ]，与 y 区分。",
+    "niño 和 niña 的 ñ 读 /ɲ/。发音时舌面贴近硬腭，气从鼻腔出来。拼写时保留 ñ 上方的波浪号。",
+    "hola 用来打招呼，queso 是奶酪，guitarra 是吉他，llave 是钥匙，niña 是小女孩，zumo 是果汁。在美洲许多地方，果汁常叫 jugo。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "明天见",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «verde» 时，两个 e 的基本音质是什么？",
+     "o": [
+      "/e/",
+      "/ei/",
+      "/i/"
+     ],
+     "a": 0,
+     "why": [
+      "两个 e 都保持 /e/ 的基本音质。",
+      "/ei/ 有从 e 向 i 滑动的过程。",
+      "/i/ 是字母 i 的基本音质。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "«tomate» 没有书面重音符号。用短横线划分音节，并把重读的一拍写成大写：___",
+     "a": [
+      "to-MA-te"
+     ],
+     "e": "tomate 以元音结尾，重读倒数第二拍 ma。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «torre» 第二拍开头的 rr 时，舌尖怎样动？",
+     "o": [
+      "在上齿龈附近连续振动",
+      "轻点上齿龈一下就离开",
+      "抵住上齿龈，让气流从舌侧通过"
+     ],
+     "a": 0,
+     "why": [
+      "两元音之间的 rr 读颤音。",
+      "这是单击 r 的动作。",
+      "这是 l 的动作。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两人在活动室门口。安娜在问什么？",
+     "o": [
+      "莱奥有没有钥匙",
+      "莱奥想不想唱歌",
+      "莱奥是不是饿了"
+     ],
+     "a": 0,
+     "why": [
+      "«¿Tienes la llave?» 是问对方有没有钥匙。",
+      "这里说的是开门。",
+      "对话围绕钥匙和门展开。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Qué hora es?",
-       "几点了？"
+       "—Hola, Leo. ¿Tienes la llave?",
+       "——你好，莱奥。你有钥匙吗？"
       ],
       [
-       "B",
-       "Son las diez. Hasta mañana.",
-       "十点了。明天见。"
-      ],
-      [
-       "A",
-       "¡Qué bien! Mañana hay jamón y queso.",
-       "太好了！明天有火腿和奶酪。"
+       "—Sí. Yo abro la puerta.",
+       "——有。我来开门。"
       ]
-     ],
-     "note": "jamón、mañana、queso、cerveza、llave：几个字母的读法和英语、拼音都不一样。"
-    },
-    {
-     "t": "word",
-     "w": "zumo"
-    },
-    {
-     "t": "word",
-     "w": "jamón"
-    },
-    {
-     "t": "word",
-     "w": "llave"
-    },
-    {
-     "t": "word",
-     "w": "mañana"
-    },
-    {
-     "t": "word",
-     "w": "queso"
-    },
-    {
-     "t": "word",
-     "w": "cerveza"
-    },
-    {
-     "t": "key",
-     "title": "c / z、g / j、qu / gu：看后面的元音",
-     "what": [
-      "<b>c</b>：在 a o u 前读 /k/（casa, como）；在 <b>e i</b> 前读咬舌的 /θ/（西班牙）或 /s/（拉美）：cena, cine",
-      "<b>z</b> 永远读 /θ/ 或 /s/：zumo, cerveza",
-      "<b>g</b>：在 a o u 前读 /g/（gato）；在 <b>e i</b> 前读喉音 /x/，和 j 一样：gente, girar",
-      "<b>j</b> 永远读 /x/：jamón, ojo —— 像用力哈气的“赫”",
-      "要在 e i 前读 /k/、/g/，就写 <b>que, qui, gue, gui</b>（u 不读）：queso, guitarra"
-     ],
-     "why": [
-      "西语拼写是一套“自动规则”：同一个字母在 e、i 前面会变软。记住“e、i 前变”，c 和 g 就都会读了。"
-     ],
-     "zh": [
-      "中国学生容易按拼音读：j 读成“几”、z 读成“兹”、qu 读成“去”。西语 j 是喉音（hijo 像“伊和”），z 是咬舌音（西班牙），qu 就是 /k/。"
-     ],
-     "ex": [
-      [
-       "casa, cena, cine",
-       "/k/ · /θ/ · /θ/"
-      ],
-      [
-       "gato, gente, jamón",
-       "/g/ · /x/ · /x/"
-      ],
-      [
-       "queso, guitarra",
-       "u 不读"
-      ],
-      [
-       "Una cerveza y un zumo, por favor.",
-       "一杯啤酒和一杯果汁，谢谢。"
-      ]
-     ],
-     "err": [
-      [
-       "jamón 读成“佳萌”",
-       "jamón：j 是喉音“哈”",
-       ""
-      ],
-      [
-       "queso 读成“去索”",
-       "queso /ˈkeso/",
-       "u 不读"
-      ],
-      [
-       "gente 读成 /ˈgente/",
-       "gente /ˈxente/",
-       "g 在 e 前读喉音"
-      ]
-     ],
-     "sum": "<b>c、g 在 e、i 前变软</b>；j 永远喉音；que / qui / gue / gui 的 u 不读。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "gente 的 g 读？",
-       "o": [
-        "/g/",
-        "/x/（同 j）",
-        "不读",
-        "/dʒ/"
-       ],
-       "a": 1,
-       "e": "g 在 e、i 前读 /x/，和 j 一样（gente、girar）；在 a、o、u 前才读 /g/。"
-      },
-      {
-       "t": "c",
-       "q": "queso 的 u 读不读？",
-       "o": [
-        "读",
-        "不读"
-       ],
-       "a": 1,
-       "e": "que、qui 里的 u 不发音，只是让 q 读 /k/：queso 读 KE-so。"
-      },
-      {
-       "t": "c",
-       "q": "cine 的 c 在西班牙读？",
-       "o": [
-        "/k/",
-        "/θ/（咬舌）",
-        "/tʃ/",
-        "/ʃ/"
-       ],
-       "a": 1,
-       "e": "c 在 e、i 前，西班牙读咬舌的 /θ/，拉美读 /s/；在 a、o、u 前才读 /k/。"
-      },
-      {
-       "t": "c",
-       "q": "哪个词的 g 读 /g/？",
-       "o": [
-        "gente",
-        "girar",
-        "guitarra",
-        "general"
-       ],
-       "a": 2,
-       "e": "gui、gue 里的 u 不读，作用是让 g 保持 /g/：gi-TA-rra。gente、girar、general 的 g 在 e、i 前读 /x/。"
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "ojo"
-    },
-    {
-     "t": "word",
-     "w": "cuchara"
-    },
-    {
-     "t": "word",
-     "w": "cuchillo"
-    },
-    {
-     "t": "key",
-     "title": "h 不读；ll / y；ñ",
-     "what": [
-      "<b>h</b> 永远不发音：hola, hijo, hora",
-      "<b>ll</b> 和 <b>y</b>（在元音前）多数地区读同一个音，像“呀”的开头 /ʝ/：llave, calle, yo；阿根廷读得像“沙”",
-      "<b>ñ</b> 像“妞”的声母 /ɲ/：mañana, España, niño"
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "晚餐告示列出了哪两种三明治？",
+     "o": [
+      "奶酪和火腿",
+      "奶酪和鸡肉",
+      "火腿和鸡蛋"
      ],
+     "a": 0,
      "why": [
-      "h 在古西语里就已经不读了，只在拼写里留下来。ll 和 y 的合并（yeísmo）是现代西语的主流读法。"
+      "queso 是奶酪，jamón 是火腿。",
+      "告示写的是 jamón，意思是火腿。",
+      "告示写的是 queso，意思是奶酪。"
      ],
-     "zh": [
-      "中国学生常把 hola 读成“齁拉”、把 ll 读成两个 l。"
-     ],
-     "ex": [
+     "lines": [
       [
-       "hola, hijo, hora",
-       "h 不读"
+       "Cena en el patio",
+       "院子里的晚餐"
       ],
       [
-       "llave, calle, yo",
-       "ll / y"
-      ],
-      [
-       "mañana, España",
-       "ñ"
+       "Bocadillos de queso y bocadillos de jamón",
+       "奶酪三明治和火腿三明治"
       ]
-     ],
-     "err": [
-      [
-       "hola 读成 /ˈhola/",
-       "hola /ˈola/",
-       "h 不读"
-      ],
-      [
-       "calle 读成“卡勒”",
-       "calle /ˈkaʝe/",
-       "ll 读 /ʝ/"
-      ]
-     ],
-     "sum": "<b>h 不读，ll ≈ y，ñ ≈ 妞</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "hijo 的 h 读不读？",
-       "o": [
-        "读“喝”",
-        "不读",
-        "读“衣”"
-       ],
-       "a": 1,
-       "e": "西语的 h 永远不发音：hijo 读 I-jo。“喝”的音是 j 的读法，别安到 h 上。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "cama",
-        "caña"
-       ],
-       "a": 1,
-       "say": "caña",
-       "e": "ñ 像“扭”的声母。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的词。",
-       "o": [
-        "jamón",
-        "llamón"
-       ],
-       "a": 0,
-       "say": "jamón",
-       "e": "听到的是喉咙里的 /x/（像“喝”）：jamón 火腿。ll 读得接近“耶”。"
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "¿Qué hora es?",
-     "s": [
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "莱奥在饮料桌上找到了什么？",
+     "o": [
+      "橙汁",
+      "一杯水",
+      "一个橙子"
+     ],
+     "a": 0,
+     "why": [
+      "«Zumo de naranja» 和这里的 «jugo de naranja» 都是橙汁。",
+      "水是 agua。",
+      "naranja 单独用可指橙子，这里是橙汁。"
+     ],
+     "lines": [
       [
-       "",
-       "几点了？"
-      ]
-     ],
-     "x": [
-      "¿Qué hora es? — Son las tres.",
-      "几点了？——三点。"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Hasta mañana.",
-     "s": [
+       "—¿Hay jugo de naranja?",
+       "——有橙汁吗？"
+      ],
       [
-       "",
-       "明天见。"
+       "—Sí, mira. Aquí pone «Zumo de naranja».",
+       "——有，你看，这里写着「橙汁」。"
       ]
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "word",
-     "w": "¡Qué bien!",
-     "s": [
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "谁弹吉他？",
+     "o": [
+      "照片里的小女孩",
+      "莱奥",
+      "安娜"
+     ],
+     "a": 0,
+     "why": [
+      "弹吉他的是伊内斯，也就是照片里的小女孩。",
+      "莱奥在前面的对话里负责开门。",
+      "回答点出了伊内斯。"
+     ],
+     "lines": [
       [
-       "",
-       "太好了！"
+       "Música en el patio",
+       "院子里的音乐表演"
+      ],
+      [
+       "—¿Quién toca la guitarra?",
+       "——谁弹吉他？"
+      ],
+      [
+       "—Inés, la niña de la foto.",
+       "——伊内斯，照片里的小女孩。"
       ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "比较 «casa» 和 «cena»。判断词首 c 的读音时，先看哪里？",
+     "o": [
+      "c 后面的 a 或 e",
+      "第二拍开头的 s 或 n",
+      "词末的 a"
      ],
-     "tt": "常用表达",
-     "sp": true
+     "a": 0,
+     "why": [
+      "c 后接 a 和后接 e 时，读音规则不同。",
+      "s 和 n 属于后面的音节。",
+      "两词都以 a 结尾，词首 c 的读法要看紧跟它的元音。"
+     ]
     },
     {
-     "t": "speak",
-     "text": "Hasta mañana. Una cerveza y un zumo.",
-     "zh": "明天见。一杯啤酒和一杯果汁。",
-     "focus": "h 不读，ñ、z 读准"
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "请同伴按方括号提示依次读两组词。独学时可比较标出的词首音。哪一组把 «llave» 的 ll 和 «yo» 的 y 读成同一个辅音？",
+     "o": [
+      "A 组，llave [ʃ]、yo [ʃ]",
+      "B 组，llave [ʎ]、yo [ʝ]"
+     ],
+     "a": 0,
+     "why": [
+      "两词开头同为 [ʃ]，这是合流的一种地区读法。",
+      "[ʎ] 和 [ʝ] 是两个不同的辅音，这组说话人区分 ll 和 y。"
+     ]
     },
     {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "c 后面的元音和 z 的读法",
+     "ask": {
+      "t": "c",
+      "q": "一位说话人把 «cena» 的词首读成 [s]，也把 «zapato» 的词首读成 [s]。这种读法常见吗？",
+      "o": [
+       "常见",
+       "词首 z 在任何地方都读 [θ]"
+      ],
+      "a": 0,
+      "why": [
+       "美洲大多数地区和西班牙部分地区都有这种读法。",
+       "zapato 在许多地方以 [s] 开头。"
+      ]
+     },
+     "body": [
+      "<b>ca、co、cu</b> 的 c 读 /k/。连着元音读 «casa» 的 ca。",
+      "<b>ce、ci</b> 的 c 和 «zapato» 的 z，在美洲大多数地区和西班牙部分地区读 [s]，在西班牙许多地方读 [θ]。发 [θ] 时，舌尖轻靠上齿边，让气流擦过。",
+      "把 «cena» 和 «zapato» 分别用两种词首音读一遍。两种读法都保留原来的拼写。"
+     ],
+     "ex": [
+      [
+       "La cena es en casa.",
+       "晚餐在家吃。"
+      ],
+      [
+       "El zapato está aquí.",
+       "鞋在这里。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "g、j 和 qu、gu",
+     "ask": {
+      "t": "f",
+      "q": "菜单上「奶酪」的首音节读 /ke/。___eso 的开头填哪两个字母？",
+      "a": [
+       "qu"
+      ],
+      "e": "que 中的 u 静音，三个字母合起来读 /ke/。"
+     },
+     "body": [
+      "<b>ga、go、gu</b> 中 g 读 /g/，如 gato。<b>ge、gi</b> 中 g 与 j 的读音相同，如 gente 和 jugo 的词首，常记作 /x/。有些地方实际读得接近 [h]。",
+      "把 <b>jugo</b> 分成 ju-go。ju 的 j 读 /x/，go 的 g 读 /g/，两个音节的元音都发出来。",
+      "<b>que、qui</b> 中的 u 通常静音。queso 的首音节读 /ke/。",
+      "<b>gue、gui</b> 中的 u 通常静音，g 读 /g/。对照 gente 的 ge 和 guitarra 的 gui，吉他的首音节读 /gi/。"
+     ],
+     "ex": [
+      [
+       "Hay gente con jugo.",
+       "有人拿着果汁。"
+      ],
+      [
+       "La guitarra está al lado del queso.",
+       "吉他在奶酪旁边。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "静音 h、词首 ll／y 和 ñ",
+     "ask": {
+      "t": "c",
+      "q": "«hola»、«llave»、«yo» 中，哪个词以元音开头？",
+      "o": [
+       "hola",
+       "llave",
+       "yo"
+      ],
+      "a": 0,
+      "why": [
+       "h 静音，hola 的第一个音是 /o/。",
+       "ll 在 llave 的词首作辅音。",
+       "y 在 yo 的词首作辅音。"
+      ]
+     },
+     "body": [
+      "读 <b>hola</b> 时跳过静音 h，从 /o/ 开始，接着读 la。",
+      "<b>llave</b> 的 ll 和 <b>yo</b> 的 y 都在词首作辅音。合流的说话人可以把两者都读成 [ʝ]，拉普拉塔河一带也常听到 [ʃ] 或 [ʒ]。有些说话人把 ll 读作 [ʎ]，与 y 区分。",
+      "读 <b>niño、niña</b> 的 ñ 时，把舌面贴近硬腭，让气流从鼻腔出来。接着读出后面的 o 或 a。"
+     ],
+     "ex": [
+      [
+       "Hola, yo tengo la llave.",
+       "你好，钥匙在我手里。"
+      ],
+      [
+       "El niño y la niña cantan.",
+       "小男孩和小女孩在唱歌。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "按顺序选出 «gato» 和 «gente» 的词首辅音。用本课的常用音标记法。",
+     "o": [
+      "/g/、/x/",
+      "/x/、/g/",
+      "/g/、/g/"
+     ],
+     "a": 0,
+     "why": [
+      "ga 的 g 读 /g/，ge 的 g 常记作 /x/。",
+      "这是把两个词的词首音对调了。",
+      "gente 的 g 后面是 e，读音跟 jugo 的 j 一样。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "看 «queso» 和 «guitarra» 的开头。各读一遍，再选首音节的正确组合。",
+     "o": [
+      "/ke/、/gi/",
+      "/kwe/、/gwi/",
+      "/ke/、/xi/"
+     ],
+     "a": 0,
+     "why": [
+      "两个词的 u 都静音，分别读 /ke/ 和 /gi/。",
+      "这个组合把两个 u 都读出来了。",
+      "gui 中的 g 读 /g/。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把菜单短句里「奶酪」的拼写改正确，然后读一遍。«Hay keso.»",
+     "a": [
+      "Hay queso."
+     ],
+     "e": "queso 用 que 表示 /ke/。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
      "t": "f",
-     "q": "¿Qué ___ es? — Son las dos.",
+     "q": "节目单上的「吉他」少了开头两个字母。补全并读出整个词。___itarra",
      "a": [
-      "hora"
-     ]
+      "gu"
+     ],
+     "e": "写 gui，读 /gi/，u 静音。"
     },
     {
-     "t": "o",
-     "a": "Hasta mañana.",
-     "zh": "明天见。"
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "改正演出介绍里「小女孩」的拼写。«La ninña toca el piano.»",
+     "a": [
+      "La niña toca el piano."
+     ],
+     "e": "第二拍写 ña。一个 ñ 就表示 /ɲ/。"
     },
     {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "便签上的「钥匙」漏掉了词首两个字母。补全拼写。la ___ave",
+     "a": [
+      "ll"
+     ],
+     "e": "写 llave。即使 ll 和 yo 的 y 开头读起来一样，钥匙仍写 ll。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
      "t": "dict",
-     "a": "Hasta mañana."
+     "a": "Hola, yo tengo la llave.",
+     "e": "听到 /o/ 开头的问候时写 hola。写 yo 和 llave 时分别保留 y 和 ll。"
     },
     {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
      "t": "tr",
-     "zh": "几点了？",
+     "zh": "摊主对同伴说「有奶酪。」用 queso 写一句话。",
      "a": [
-      "¿Qué hora es?"
+      "Hay queso.",
+      "Hay algo de queso.",
+      "Tenemos queso.",
+      "Nosotros tenemos queso."
+     ],
+     "e": "queso 的 que 读 /ke/。这里泛指奶酪，可以直接说 «Hay queso»。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "野餐准备群",
+     "q": "朋友问谁有果汁或谁能带果汁。用 «zumo» 写一句回复。",
+     "need": [
+      {
+       "re": "\\b(?:[Zz]umos?|ZUMOS?)\\b",
+       "label": "用 zumo 表示果汁"
+      }
+     ],
+     "model": "Yo llevo zumo."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "饮品架上「橙汁」标签的词首漏了一个字母。补全并读一遍。___ugo de naranja",
+     "a": [
+      "j"
+     ],
+     "e": "jugo 写 j。这里 j 的读音和 gente 开头的 g 相同。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "请同伴把 «llave» 和 «yo» 的开头都读成 [ʒ]，听完再选文字稿写法。独学时可先比较这两个词的词首记音。",
+     "o": [
+      "保留 llave 和 yo",
+      "两个开头都写 y",
+      "两个开头都写 ll"
+     ],
+     "a": 0,
+     "why": [
+      "两词开头可以合流为 [ʒ]，原有拼写仍然保留。",
+      "yo 写 y，钥匙要写 llave。",
+      "llave 写 ll，第一人称代词要写 yo。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：c、g 在 e / i 前变软（cena /θ/、gente /x/）；j 永远喉音；que / qui / gue / gui 的 u 不读。",
-      "<b>重点</b>：h 不读；ll 和 y 读法相同；ñ 像“妞”。",
-      "¿Qué hora es? · Hasta mañana. · ¡Qué bien!"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "琴房交接",
+     "q": "同伴问钥匙在谁手上。用 «llave» 回一句，告诉对方你有钥匙。",
+     "need": [
+      {
+       "re": "\\b(?:[Ll]laves?|LLAVES?)\\b",
+       "label": "用 llave 表示钥匙"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ll]labes?|LLABES?)\\b",
+       "hint": "钥匙写 llave，第二拍用 v。"
+      }
+     ],
+     "model": "Tengo la llave."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "排练前告诉同伴「我带吉他。」用 guitarra。",
+     "a": [
+      "Llevo la guitarra.",
+      "Yo llevo la guitarra.",
+      "Llevo una guitarra.",
+      "Yo llevo una guitarra.",
+      "La guitarra la llevo yo.",
+      "Traigo la guitarra.",
+      "Yo traigo la guitarra.",
+      "Traigo una guitarra.",
+      "Yo traigo una guitarra."
+     ],
+     "e": "guitarra 开头写 gui，读 /gi/。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "失物标签上「鞋」的拼写有误。只改这一处。«El sapato es de Ana.»",
+     "a": [
+      "El zapato es de Ana."
+     ],
+     "e": "标准拼写是 zapato。即使听到词首 [s]，这里也写 z。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "节目单的照片说明是 «Una niña con una guitarra»。哪张照片符合？",
+     "o": [
+      "一个小女孩拿着吉他",
+      "一个小男孩拿着吉他",
+      "一个小女孩坐在钢琴旁"
+     ],
+     "a": 0,
+     "why": [
+      "niña 表示小女孩，guitarra 表示吉他。",
+      "小男孩是 niño。",
+      "钢琴是 piano。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "«___ente»（人群）和 «___ugo»（果汁）的词首辅音都可记作 /x/。两张词卡依次该补哪个字母？",
+     "o": [
+      "g、j",
+      "j、g",
+      "g、g"
+     ],
+     "a": 0,
+     "why": [
+      "gente 用 ge，jugo 用 ju。",
+      "两词的标准拼写分别是 gente 和 jugo。",
+      "gu 中的 g 通常读 /g/，果汁写 jugo。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "活动准备群",
+     "n": 3,
+     "prompt": "给活动小组写三条独立短讯。① 用 hola 打招呼，再说你有钥匙（llave）。② 说现场有奶酪和果汁（queso、zumo）。③ 说照片里的小女孩弹吉他（niña、guitarra）。写好后把三条都读出来。",
+     "need": [
+      {
+       "re": "\\b(?:[Hh]ola|HOLA)\\b",
+       "label": "用 hola 打招呼"
+      },
+      {
+       "re": "\\b(?:[Ll]laves?|LLAVES?)\\b",
+       "label": "用 llave 表示钥匙"
+      },
+      {
+       "re": "\\b(?:[Qq]uesos?|QUESOS?)\\b",
+       "label": "用 queso 表示奶酪"
+      },
+      {
+       "re": "\\b(?:[Zz]umos?|ZUMOS?)\\b",
+       "label": "用 zumo 表示果汁"
+      },
+      {
+       "re": "\\b(?:[Nn]i(?:ñ|n\\u0303)as?|NI(?:Ñ|N\\u0303)AS?)\\b",
+       "label": "用 niña 表示小女孩"
+      },
+      {
+       "re": "\\b(?:[Gg]uitarras?|GUITARRAS?)\\b",
+       "label": "用 guitarra 表示吉他"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Kk]esos?|KESOS?)\\b",
+       "hint": "奶酪开头的 /ke/ 写 que。"
+      },
+      {
+       "re": "\\b(?:[Gg]itarras?|GITARRAS?)\\b",
+       "hint": "吉他开头的 /gi/ 写 gui，保留静音 u。"
+      }
+     ],
+     "model": "Hola, tengo la llave.\nHay queso y zumo.\nLa niña de la foto toca la guitarra."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "check": [
+      "第一条说清楚谁有钥匙，并核对 hola 的 h 和 llave 的 ll。",
+      "第二条说清楚有哪些食物和饮料。核对 queso 的 qu 和 zumo 的 z。",
+      "第三条写清楚谁弹吉他。检查 niña 的 ñ 和 guitarra 的 gui。",
+      "再读一遍三条短讯，确认 hola 的 h 和 queso、guitarra 词首字母组合里的 u 都静音。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "给找吉他的同学回消息",
+     "q": "用 «hola» 打招呼，再用 «guitarra» 写明吉他的位置。地点自选。",
+     "need": [
+      {
+       "re": "\\b(?:[Hh]ola|HOLA)\\b",
+       "label": "用 hola 打招呼"
+      },
+      {
+       "re": "\\b(?:[Gg]uitarras?|GUITARRAS?)\\b",
+       "label": "用 guitarra 表示吉他"
+      }
+     ],
+     "model": "Hola, la guitarra está en el aula."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "饮料摊的牌子写着 «Zumo de naranja»。它卖的是什么？",
+     "o": [
+      "橙汁",
+      "鲜橙",
+      "奶酪"
+     ],
+     "a": 0,
+     "why": [
+      "zumo 是果汁，naranja 在这里说明是橙汁。",
+      "鲜橙可以标成 naranjas。",
+      "奶酪写作 queso。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "甲把 «cena» 和 «zapato» 的开头都读作 [s]，乙把两词的开头都读作 [θ]。哪种判断正确？",
+     "o": [
+      "甲和乙都用了常见的地区读法",
+      "只有甲用了常见读法",
+      "只有乙用了常见读法"
+     ],
+     "a": 0,
+     "why": [
+      "这两种读法都常见，两地的词仍写作 cena 和 zapato。",
+      "[θ] 在西班牙许多地方很常见。",
+      "[s] 在美洲大多数地区和西班牙部分地区很常见。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "留言的意思是「你好，钥匙在我手里。」把前两个词的拼写改正确，再读一遍。«Olla, llo tengo la llave.»",
+     "a": [
+      "Hola, yo tengo la llave.",
+      "Hola. Yo tengo la llave.",
+      "¡Hola! Yo tengo la llave."
+     ],
+     "e": "hola 的 h 静音。yo 的词首写 y，llave 的词首写 ll，合流口音里两者可以用同一个辅音。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "为活动清单改正「奶酪」和「吉他」的拼写，然后朗读整句。«Hay keso y una gitarra.»",
+     "a": [
+      "Hay queso y una guitarra."
+     ],
+     "e": "奶酪的 /ke/ 写 que，吉他的 /gi/ 写 gui。两个 u 都静音。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "给家庭相册写说明",
+     "q": "照片里的小女孩手里拿着一把吉他。用 «niña» 和 «guitarra» 写一句照片说明。",
+     "need": [
+      {
+       "re": "\\b(?:[Nn]i(?:ñ|n\\u0303)as?|NI(?:Ñ|N\\u0303)AS?)\\b",
+       "label": "用 niña 表示小女孩"
+      },
+      {
+       "re": "\\b(?:[Gg]uitarras?|GUITARRAS?)\\b",
+       "label": "用 guitarra 表示吉他"
+      }
+     ],
+     "model": "La niña tiene una guitarra."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "水果店打烊前",
+      "q": "老板说 «Solo queda queso»。还剩下什么？",
+      "o": [
+       "奶酪",
+       "果汁",
+       "火腿"
+      ],
+      "a": 0,
+      "why": [
+       "queso 是奶酪。",
+       "果汁在这课的标签上写作 zumo。",
+       "火腿写作 jamón。"
+      ]
+     },
+     {
+      "t": "dict",
+      "ev": "B",
+      "ctx": "寄养猫的家庭发来的语音",
+      "a": "El gato está en casa.",
+      "e": "gato 的 ga 以 /g/ 开头，casa 的 ca 以 /k/ 开头。"
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "托儿所的照片册",
+      "q": "「小男孩」的标签少了一个字母。补全并读出整词。el ni___o",
+      "a": [
+       "ñ"
+      ],
+      "e": "niño 的第二音节写 ño，ñ 读 /ɲ/。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "free",
+      "ev": "A",
+      "ctx": "早餐店的临时告示",
+      "q": "用 «zumo» 写一句告示，告诉客人今天有果汁。可以写上口味。",
+      "need": [
+       {
+        "re": "\\b(?:[Zz]umos?|ZUMOS?)\\b",
+        "label": "用 zumo 表示果汁"
+       }
+      ],
+      "model": "Hoy hay zumo de manzana."
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "校对语音明信片",
+      "q": "说话人把「晚餐」和「鞋」的开头都读成 [θ]。按这个顺序，两词应写成什么？",
+      "o": [
+       "cena、zapato",
+       "zena、zapato",
+       "cena、capato"
+      ],
+      "a": 0,
+      "why": [
+       "cena 的 ce 和 zapato 的 za 在这一读法里都以 [θ] 开头。",
+       "晚餐的标准拼写是 cena。",
+       "ca 开头读 /k/，鞋写 zapato。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "对照两位说话人的语音词卡",
+      "q": "请同伴分别读两组，或独学时比较方括号中的词首音。甲读 «llave» [ʝ]、«yo» [ʝ]，乙读 «llave» [ʎ]、«yo» [ʝ]。谁的 ll 和 y 合流？",
+      "o": [
+       "甲",
+       "乙",
+       "两人都合流"
+      ],
+      "a": 0,
+      "why": [
+       "甲用同一个辅音 [ʝ] 读两个开头。",
+       "乙读出了 [ʎ] 和 [ʝ] 两个不同的辅音。",
+       "只有甲在这两个词中用了相同的词首辅音。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "给新室友的门口便签",
+      "q": "便签的意思是「你好，钥匙在桌子上。」把问候语和「钥匙」的拼写改正确。«Ola, la yave está en la mesa.»",
+      "a": [
+       "Hola, la llave está en la mesa.",
+       "Hola. La llave está en la mesa.",
+       "¡Hola! La llave está en la mesa."
+      ],
+      "e": "问候语 hola 保留静音 h，钥匙 llave 用 ll 开头。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.1.5",
-   "title": "连读与语调",
+   "title": "¿El tren va al aeropuerto?",
+   "goal": "能在旅行对话中把词尾辅音和下一词的开头元音连起来读，结合音频和情境辨认陈述、是非问句和感叹句，给问句和感叹句补写成对的标点并朗读，同时用对本课六个核心词。",
+   "pre": [
+    "能读出五个元音，把常见词按音节拼读。",
+    "能找出常见词的重读音节，知道西语常见词的词首 h 可以静音。"
+   ],
+   "scope": "以同行者协调去机场的火车和酒店为情境。B 练习同一语流内的辅音与元音连读。C 练习根据句调和情境辨认三类句子，为独立的是非问句和感叹句补写成对标点，再按交际意图朗读。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 tren、aeropuerto、hotel、llegar、mañana 和 perfecto。"
+    },
+    {
+     "id": "B",
+     "can": "找出词尾辅音接下一词开头元音的位置，保留词尾辅音并自然连读。"
+    },
+    {
+     "id": "C",
+     "can": "从音频和对话情境判断陈述、是非问句和感叹句，为后两类补写成对的标点并朗读。"
+    }
+   ],
+   "core": [
+    "tren",
+    "aeropuerto",
+    "hotel",
+    "llegar",
+    "mañana",
+    "perfecto"
+   ],
+   "gloss": [
+    "juntos",
+    "temprano",
+    "listo"
+   ],
+   "points": [
+    "tren 是火车，aeropuerto 是机场，hotel 是酒店。llegar 表示到达，llego 是「我到」，llegas 是「你到」，llega 可以说人或车到。mañana 在 «Llego mañana» 里表示「明天」。«¡Perfecto!» 可用来表示「太好了！」。",
+    "两词之间没有停顿时，前词以辅音收尾、后词以元音起音，就把这个辅音接到后面的元音上，如 «mis‿amigos»，慢练时可读成 mi-sa-MI-gos。«el‿hotel» 里的 h 静音，所以 l 可以直接接 o。‿ 是练读时用的标记，正常书写保留词间空格。",
+    "陈述常平稳收尾或降下去。是非问句常在句尾上扬，具体读法会随地区和语境变化。感叹常突出表达情绪的词。听的时候也要留意对方是在告知、求证，还是表达感受。",
+    "独立的是非问句用 «¿…?»，独立的感叹句用 «¡…!»。开头的符号紧贴第一个词，结尾的符号紧贴最后一个词，句末的 ? 或 ! 后直接结束。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "认识新朋友",
-     "lines": [
-      [
-       "A",
-       "Buenos días. ¿Cómo estás?",
-       "早上好。你好吗？"
-      ],
-      [
-       "B",
-       "Muy bien, gracias. ¿Y tú?",
-       "很好，谢谢。你呢？"
-      ],
-      [
-       "A",
-       "Bien. Te presento a mis amigos.",
-       "还好。给你介绍我的朋友们。"
-      ],
-      [
-       "B",
-       "Encantada. Bienvenidos.",
-       "很高兴认识你们。欢迎。"
-      ]
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«enero» 第一个音节里的 e 怎么读？",
+     "o": [
+      "保持一个稳定的 /e/",
+      "滑成 /ei/",
+      "把 e 读成 /i/"
      ],
-     "note": "mis amigos 读成 mi-sa-mi-gos：西语句子是一串一串连起来说的。"
-    },
-    {
-     "t": "word",
-     "w": "¿qué tal?"
-    },
-    {
-     "t": "word",
-     "w": "buenos días"
-    },
-    {
-     "t": "word",
-     "w": "buenas tardes"
-    },
-    {
-     "t": "word",
-     "w": "buenas noches"
-    },
-    {
-     "t": "word",
-     "w": "hasta luego"
-    },
-    {
-     "t": "word",
-     "w": "mucho gusto"
-    },
-    {
-     "t": "key",
-     "title": "连读：词和词之间不断开",
-     "what": [
-      "前一词的<b>辅音</b> + 后一词的<b>元音</b> → 连在一起：los_amigos → lo-sa-mi-gos，mis_hijos → mi-si-jos（h 不读）",
-      "前一词的<b>元音</b> + 后一词的<b>元音</b> → 合成一个音节：la_amiga → la-mi-ga，¿qué_es? → quees",
-      "整个意群（一口气说的一串词）像一个长单词。"
-     ],
+     "a": 0,
      "why": [
-      "西语是“音节等长”的语言：每个音节差不多一样长，词和词之间不停顿。连读让音节保持“辅音 + 元音”的整齐节奏。"
-     ],
-     "zh": [
-      "中国学生一个词一个词地读（mis / amigos），听起来像在念单词表；听力里也会因为连读认不出熟词：¿Qué es eso? 听起来是 quesés-so。"
-     ],
-     "ex": [
-      [
-       "los amigos → lo-sa-mi-gos",
-       ""
-      ],
-      [
-       "¿Qué es esto?",
-       "这是什么？（qué es 连读）"
-      ],
-      [
-       "Te presento a mis amigos.",
-       "给你介绍我的朋友们。"
-      ]
-     ],
-     "err": [
-      [
-       "los / amigos 分开读",
-       "lo-sa-mi-gos",
-       ""
-      ]
-     ],
-     "sum": "<b>辅音 + 元音、元音 + 元音：一律连起来</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "los amigos 连读后最接近？",
-       "o": [
-        "los / amigos 分开",
-        "lo-sa-mi-gos",
-        "los-sa-mi-gos"
-       ],
-       "a": 1,
-       "e": "词尾辅音和下一个词开头的元音连读：s 移到后面，读 lo-sa-mi-gos；不会多出一个 s，也不停顿。"
-      },
-      {
-       "t": "c",
-       "q": "mis hijos 连读后最接近？",
-       "o": [
-        "mis / hi-jos",
-        "mi-si-jos",
-        "mis-hi-jos"
-       ],
-       "a": 1,
-       "e": "h 不读，s 连到元音上。"
-      },
-      {
-       "t": "dict",
-       "a": "Te presento a mis amigos."
-      }
+      "e 在这里是稳定的单元音。",
+      "这一拍只有 e。",
+      "这里的元音是 /e/。"
      ]
     },
     {
-     "t": "word",
-     "w": "encantado"
-    },
-    {
-     "t": "word",
-     "w": "bienvenido"
-    },
-    {
-     "t": "word",
-     "w": "perdón"
-    },
-    {
-     "t": "word",
-     "w": "lo siento"
-    },
-    {
-     "t": "key",
-     "title": "语调和倒写的问号、叹号",
-     "what": [
-      "陈述句：句末<b>下降</b>。",
-      "一般疑问句（回答是 / 否）：句末<b>上扬</b> —— ¿Tienes hambre? ↗",
-      "特殊疑问句（有疑问词）：句末一般<b>下降</b> —— ¿Dónde vives? ↘",
-      "书写：问句和感叹句<b>开头也要写</b>倒置的符号：¿…?　¡…!"
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«papel» 哪一拍重读？",
+     "o": [
+      "pa",
+      "pel"
      ],
+     "a": 1,
      "why": [
-      "西语一般疑问句常常和陈述句词序完全一样（Tienes hambre. / ¿Tienes hambre?），只靠语调区分。所以开头的 ¿ 提前告诉读者“这是问句”，好用上扬的语调读。"
+      "papel 以 l 结尾且无书面重音符号，按常见规则重读最后一拍。",
+      "读 pa-PEL。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "听 «hotel»。第一个发出来的音是什么？",
+     "say": "Hotel.",
+     "o": [
+      "/h/",
+      "/o/",
+      "/t/"
      ],
-     "zh": [
-      "中文问句加“吗”，语调不一定上扬；西语一般疑问句必须上扬，否则听起来就是陈述。"
+     "a": 1,
+     "why": [
+      "词首 h 静音。",
+      "h 静音，直接从 /o/ 起音。",
+      "/t/ 在第二个音节的开头。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯和马特奥在语音里确认去机场的路线。伊内斯想知道什么？",
+     "say": "¿El tren va al aeropuerto? Sí, va al aeropuerto.",
+     "lines": [
+      [
+       "—¿El tren va al aeropuerto?",
+       "——这趟火车到机场吗？"
+      ],
+      [
+       "—Sí, va al aeropuerto.",
+       "——对，到机场。"
+      ]
+     ],
+     "o": [
+      "火车到不到机场",
+      "机场离酒店有多远",
+      "火车几点发车"
+     ],
+     "a": 0,
+     "why": [
+      "她问火车是否开往机场。",
+      "这轮对话只确认火车的目的地。",
+      "两人这时还没谈坐车的时间。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "马特奥接着问伊内斯什么时候到。她怎么回答？",
+     "say": "¿Llegas mañana? Sí, llego mañana temprano.",
+     "lines": [
+      [
+       "—¿Llegas mañana?",
+       "——你明天到吗？"
+      ],
+      [
+       "—Sí, llego mañana temprano.",
+       "——对，我明天一早到。"
+      ]
+     ],
+     "o": [
+      "今天早些时候",
+      "明天一早",
+      "明天晚上"
+     ],
+     "a": 1,
+     "why": [
+      "mañana 在这句话里表示明天。",
+      "mañana temprano 表示明天一早。",
+      "temprano 表示时间早。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "马特奥说酒店在哪一带？",
+     "say": "El hotel está cerca del aeropuerto. Vamos juntos.",
+     "lines": [
+      [
+       "—El hotel está cerca del aeropuerto. Vamos juntos.",
+       "——酒店就在机场附近。我们一起去吧。"
+      ]
+     ],
+     "o": [
+      "机场附近",
+      "市中心",
+      "他们还不知道酒店在哪儿"
+     ],
+     "a": 0,
+     "why": [
+      "cerca del aeropuerto 表示离机场近。",
+      "马特奥说的是机场附近。",
+      "他已经说出了酒店的大致位置。"
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "听到马特奥已经拿到车票，伊内斯有什么反应？",
+     "say": "Ya tengo los billetes. ¡Perfecto! Todo listo.",
+     "lines": [
+      [
+       "—Ya tengo los billetes.",
+       "——我已经拿到车票了。"
+      ],
+      [
+       "—¡Perfecto! Todo listo.",
+       "——太好了！都准备好了。"
+      ]
+     ],
+     "o": [
+      "她很高兴，事情都安排好了",
+      "她想知道酒店在哪儿",
+      "她担心赶不上车"
+     ],
+     "a": 0,
+     "why": [
+      "«¡Perfecto!» 表示她对这个消息很满意。",
+      "这句是对拿到车票的回应。",
+      "«Todo listo» 表示都准备好了。"
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "听 «El tren va al aeropuerto»。哪一处是词尾辅音接下一词开头的元音？",
+     "say": "El tren va al aeropuerto.",
+     "o": [
+      "tren 与 va",
+      "al 与 aeropuerto",
+      "va 与 al"
+     ],
+     "a": 1,
+     "why": [
+      "va 以辅音起音。",
+      "al 的 l 可以直接接上 aeropuerto 的 a。",
+      "这一处是两个元音相邻。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在车站，一人已经看过时刻表，另一人还没看过。听两句用词相同的话，按顺序判断句类。",
+     "say": "El tren llega mañana. ¿El tren llega mañana?",
+     "o": [
+      "陈述、是非问句",
+      "是非问句、陈述",
+      "陈述、感叹"
+     ],
+     "a": 0,
+     "why": [
+      "先告知到达日期，再向对方确认。",
+      "确认日期的是第二句。",
+      "第二句是在等对方确认。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "把词尾辅音接到下一个元音上",
+     "ask": {
+      "t": "c",
+      "q": "读 «mis amigos» 时，mis 的 s 接哪个音？",
+      "o": [
+       "amigos 开头的 a",
+       "amigos 中间的 i",
+       "mis 里的 i 再读一遍"
+      ],
+      "a": 0,
+      "why": [
+       "s 后面紧接 a，可以读成 sa。",
+       "a 在 i 前面，先接 a。",
+       "mis 的 i 只发一次，s 直接接后词的 a。"
+      ]
+     },
+     "body": [
+      "先找前词最后发出的辅音，再找后词最先发出的音。«mis amigos» 中是 s 接 a。",
+      "先慢读 mi-sa-MI-gos，再连贯读一遍。让 s 接上 a，词间尽量不停，也无需加一个额外的元音。",
+      "«el hotel» 的 h 静音。el 的 l 直接接 hotel 开头的 /o/。练习时可用 ‿ 标出接音处，正常书写照常留空格。"
      ],
      "ex": [
       [
-       "Tienes hambre. ↘ / ¿Tienes hambre? ↗",
-       "你饿了。/ 你饿吗？"
+       "Mis amigos llegan mañana.",
+       "我的朋友们明天到。"
       ],
       [
-       "¿Dónde vives? ↘",
-       "你住哪儿？"
+       "Vamos al hotel.",
+       "我们去酒店。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "同样的词可以说成陈述或问句",
+     "ask": {
+      "t": "c",
+      "q": "你已经查过酒店的位置，现在把这个信息告诉朋友。选一句。",
+      "o": [
+       "El hotel está cerca.",
+       "¿El hotel está cerca?",
+       "¡El hotel está cerca!"
+      ],
+      "a": 0,
+      "why": [
+       "这句平常地告知酒店就在附近。",
+       "这句在向对方核实距离。",
+       "这句突出听到或发现这个消息时的情绪。"
+      ]
+     },
+     "body": [
+      "陈述用来告知。平静报告 «El tren llega mañana.» 时，句尾常往下落。",
+      "是非问句用来求证，通常可以用 sí 或 no 回答。练读 «¿El tren llega mañana?» 时，可让句尾上扬。",
+      "听音时要留意上下文。是非问句的具体句调会随地区和说话意图变化。"
+     ],
+     "ex": [
+      [
+       "El tren llega mañana.",
+       "火车明天到。"
+      ],
+      [
+       "¿El tren llega mañana?",
+       "火车明天到吗？"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "问号和叹号都要成对",
+     "ask": {
+      "t": "f",
+      "q": "听到好消息，高兴地说「太好了！」。在句首填一个符号：___Perfecto!",
+      "a": [
+       "¡"
+      ],
+      "e": "感叹句以 ¡ 开头，以 ! 收尾。"
+     },
+     "body": [
+      "听到好消息时，可说 «¡Perfecto!»。朗读时把主要重音放在 FEC 上，让听者听出你的高兴。",
+      "独立的是非问句前写 ¿、后写 ?。独立的感叹句前写 ¡、后写 !。",
+      "标点贴着两端的词。把问句读成向对方确认，把感叹句读成对消息的反应。"
+     ],
+     "ex": [
+      [
+       "¿Llegas mañana?",
+       "你明天到吗？"
       ],
       [
        "¡Qué bien!",
        "太好了！"
       ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "行程上写着 «Llego mañana.»。对方哪天到？",
+     "o": [
+      "今天",
+      "明天",
+      "昨天"
      ],
-     "err": [
-      [
-       "Tienes hambre?（只写一个问号）",
-       "¿Tienes hambre?",
-       "开头要写 ¿"
-      ]
+     "a": 1,
+     "why": [
+      "今天是 hoy。",
+      "这里的 mañana 是明天。",
+      "昨天是 ayer。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "听「酒店很大」。哪一种标法圈出了句里符合本课规则的两处连读？‿ 表示两词之间连着读。",
+     "say": "El hotel es grande.",
+     "o": [
+      "El‿hotel‿es grande.",
+      "El hotel‿es‿grande.",
+      "El‿hotel es‿grande."
      ],
-     "sum": "<b>是非问句上扬，疑问词问句下降；开头写 ¿ ¡</b>。",
-     "drill": [
+     "a": 0,
+     "why": [
+      "先是 l 接 hotel 的 /o/，再是另一个 l 接 es 的 /e/。",
+      "grande 的第一个音是辅音 /g/。",
+      "hotel 到 es 也是 l 接元音，es 到 grande 则遇到辅音。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Mis amigos llegan.» 保留原词，用 ‿ 替换需要连读的一处词间空格，然后读整句。",
+     "a": [
+      "Mis‿amigos llegan."
+     ],
+     "need": [
       {
-       "t": "c",
-       "q": "一般疑问句句末语调？",
-       "o": [
-        "下降",
-        "上扬",
-        "平"
-       ],
-       "a": 1,
-       "e": "一般疑问句（用 sí / no 回答）句末上扬；陈述句和带 qué、dónde 的特殊疑问句一般下降。"
-      },
-      {
-       "t": "c",
-       "q": "问句开头要写？",
-       "o": [
-        "?",
-        "¿",
-        "¡",
-        "不写"
-       ],
-       "a": 1,
-       "e": "西语问句开头写倒问号 ¿，结尾写 ?；¡ 是感叹句的开头。"
-      },
-      {
-       "t": "c",
-       "q": "听音，这是陈述还是一般疑问？",
-       "o": [
-        "陈述句",
-        "一般疑问句"
-       ],
-       "a": 1,
-       "say": "¿Tienes hambre?",
-       "e": "句末语调上扬，是一般疑问句“你饿吗？”；同样的词句末下降就是陈述句“你饿了”。"
+       "re": "\\b[Mm]is‿amigos\\b",
+       "label": "标出 mis 和 amigos 的接音处"
       }
-     ]
-    },
-    {
-     "t": "word",
-     "w": "¿Y tú?",
-     "s": [
-      [
-       "",
-       "你呢？"
-      ]
      ],
-     "x": [
-      "Estoy bien, ¿y tú?",
-      "我很好，你呢？"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     "e": "mis 的 s 接 amigos 的 a。"
     },
     {
-     "t": "word",
-     "w": "Muy bien.",
-     "s": [
-      [
-       "",
-       "很好。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Encantado / Encantada.",
-     "s": [
-      [
-       "",
-       "很高兴认识你（男/女说话人）。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "speak",
-     "text": "Buenos días. ¿Cómo estás?",
-     "zh": "早上好，你好吗？",
-     "focus": "buenos días 连读，¿Cómo estás? 句末下降"
-    },
-    {
-     "t": "c",
-     "q": "女性说“很高兴认识你”用？",
-     "o": [
-      "Encantado",
-      "Encantada"
-     ],
-     "a": 1,
-     "e": "encantado 要和说话人的性别一致：女性说 Encantada，男性说 Encantado。"
-    },
-    {
-     "t": "c",
-     "q": "早上见面打招呼用？",
-     "o": [
-      "Buenas noches",
-      "Buenos días",
-      "Buenas tardes",
-      "Hasta luego"
-     ],
-     "a": 1,
-     "e": "Buenos días 用到中午；Buenas tardes 是下午，Buenas noches 是晚上或道晚安，Hasta luego 是告别。"
-    },
-    {
-     "t": "f",
-     "q": "Estoy bien, ¿y ___?",
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "你在售票处确认火车是不是八点到。听音，把 «El tren llega a las ocho» 的原词照抄，并加上两端的标点，再朗读。",
+     "say": "¿El tren llega a las ocho?",
      "a": [
-      "tú",
-      "tu"
-     ]
+      "¿El tren llega a las ocho?"
+     ],
+     "need": [
+      {
+       "re": "^\\s*¿[Ee]l\\s+tren\\s+llega\\s+a\\s+las\\s+ocho\\?\\s*$",
+       "label": "给原句加上成对问号"
+      }
+     ],
+     "e": "这是向售票员求证，句首加 ¿，句尾加 ?。"
     },
     {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "你听到朋友买到票了，高兴地说 «Qué bien!»。补上缺的标点，再按这个口吻读一遍。",
+     "say": "¡Qué bien!",
+     "a": [
+      "¡Qué bien!"
+     ],
+     "need": [
+      {
+       "re": "^\\s*¡[Qq]u[eé]\\s+bien!\\s*$",
+       "label": "给原话写全成对叹号"
+      }
+     ],
+     "e": "开头补 ¡，保留末尾的 !，朗读时突出 bien。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "群里有人把连读的两个词写在一起了。把 «Vamos alaeropuerto.» 恢复成常规写法，然后连贯朗读。",
+     "a": [
+      "Vamos al aeropuerto."
+     ],
+     "need": [
+      {
+       "re": "\\b(?:[Aa][Ll])\\s+[Aa]eropuerto\\b",
+       "label": "在 al 和 aeropuerto 之间恢复空格"
+      }
+     ],
+     "e": "纸面上写 al aeropuerto。读的时候让 l 直接接 a。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
      "t": "o",
-     "a": "Muy bien, gracias.",
-     "zh": "很好，谢谢。"
+     "zh": "把打乱的片段排成「我们明天去酒店」。拼好后朗读，留意 al 与 hotel 的交界。",
+     "p": [
+      "Vamos",
+      " al",
+      " hotel",
+      " mañana."
+     ],
+     "a": "Vamos al hotel mañana.",
+     "e": "hotel 以 /o/ 起音，al 的 l 接到这个 /o/ 上。"
     },
     {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
      "t": "tr",
-     "zh": "早上好，你好吗？",
+     "zh": "我坐火车去机场。用 tren 和 aeropuerto。",
      "a": [
-      "Buenos días, ¿cómo estás?",
-      "Buenos días. ¿Cómo estás?",
-      "Buenos días, ¿qué tal?"
+      "Voy al aeropuerto en tren.",
+      "Voy en tren al aeropuerto.",
+      "Yo voy al aeropuerto en tren.",
+      "Yo voy en tren al aeropuerto.",
+      "En tren voy al aeropuerto.",
+      "Al aeropuerto voy en tren.",
+      "Me voy al aeropuerto en tren.",
+      "Me voy en tren al aeropuerto.",
+      "Tomo el tren al aeropuerto.",
+      "Cojo el tren al aeropuerto.",
+      "Agarro el tren al aeropuerto.",
+      "Yo me voy al aeropuerto en tren.",
+      "Yo me voy en tren al aeropuerto.",
+      "Yo tomo el tren al aeropuerto.",
+      "Yo cojo el tren al aeropuerto.",
+      "Yo agarro el tren al aeropuerto."
+     ],
+     "need": [
+      {
+       "re": "\\b(?:[Tt]ren|TREN)\\b",
+       "label": "用 tren 表示火车"
+      },
+      {
+       "re": "\\b(?:[Aa]eropuerto|AEROPUERTO)\\b",
+       "label": "用 aeropuerto 表示机场"
+      }
+     ],
+     "e": "«en tren» 表示坐火车，也可以用 «tomar el tren» 表达。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "给接你的人发消息",
+     "q": "对方问你哪天到。写一句话告诉对方你明天到，用 llegar 和 mañana。",
+     "need": [
+      {
+       "re": "\\b(?:[Ll]leg|LLEG)",
+       "label": "用 llegar 表示到达"
+      },
+      {
+       "re": "\\b(?:[Mm]a(?:ñ|n\\u0303)ana|MA(?:Ñ|N\\u0303)ANA)\\b",
+       "label": "用 mañana 交代日期"
+      }
+     ],
+     "model": "Mañana llego temprano.",
+     "e": "也可以把 mañana 放在动词后面，如 «Llego mañana.»。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "看新车照片时，朋友说 «El tren es nuevo.»。用 ‿ 替换需要连读的一处词间空格，再跟读。",
+     "say": "El tren es nuevo.",
+     "a": [
+      "El tren‿es nuevo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]ren‿es\\b",
+       "label": "标出 tren 和 es 的接音处"
+      }
+     ],
+     "e": "tren 的 n 接 es 的 e。el 到 tren、es 到 nuevo 都遇到辅音。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "朋友原以为酒店很远，看到地图才发现就在眼前。听他脱口而出的话，选最贴合的写法。",
+     "say": "¡El hotel está cerca!",
+     "o": [
+      "El hotel está cerca.",
+      "¿El hotel está cerca?",
+      "¡El hotel está cerca!"
+     ],
+     "a": 2,
+     "why": [
+      "句号适合平静地告知位置。",
+      "问号适合向别人确认位置。",
+      "他看到地图后很惊喜，用成对叹号。"
      ]
     },
     {
-     "t": "tr",
-     "zh": "对不起。",
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "向旅游咨询台求证",
+     "q": "你还不知道酒店离这里近不近。用 hotel 写一句可以用 sí 或 no 回答的问题，写完再按询问的口吻朗读。",
+     "need": [
+      {
+       "re": "¿[^¿?\\r\\n]+\\?",
+       "label": "写出带成对问号的直接问句"
+      },
+      {
+       "re": "\\b(?:[Hh]otel|HOTEL)\\b",
+       "label": "询问酒店的位置"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[^¿?\\r\\n]*\\?\\s*$",
+       "hint": "在直接问句开头补上 ¿，与结尾的 ? 配对。"
+      }
+     ],
+     "model": "¿Está cerca el hotel?",
+     "e": "«¿El hotel está cerca?» 也是自然的问法。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "站台广播",
+     "q": "你是车站工作人员。用 tren 和 llegar 通知旅客火车几点到，时间自选。把这条通知平稳地读出来。",
+     "need": [
+      {
+       "re": "\\b(?:[Tt]ren(?:es)?|TREN(?:ES)?)\\b",
+       "label": "用 tren 指明是什么车"
+      },
+      {
+       "re": "\\b(?:[Ll]leg|LLEG)",
+       "label": "用 llegar 报到达时间"
+      }
+     ],
+     "model": "El tren llega a las seis.",
+     "e": "«a las seis» 表示六点。也可以先说时间，如 «A las seis llega el tren.»。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "有人在接机群里发了 «Llegas al aeropuerto mañana?» 来核实日期。补齐这句话的标点，再把 al 与 aeropuerto 连起来读。",
+     "say": "¿Llegas al aeropuerto mañana?",
      "a": [
-      "Lo siento.",
-      "Perdón."
+      "¿Llegas al aeropuerto mañana?"
+     ],
+     "need": [
+      {
+       "re": "^\\s*¿[Ll]legas\\s+al\\s+aeropuerto\\s+ma(?:ñ|n\\u0303)ana\\?\\s*$",
+       "label": "把原话写成有成对问号的问句"
+      }
+     ],
+     "e": "在 Llegas 前补 ¿。朗读时 al 的 l 接 aeropuerto 的 a。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "听车站广播。广播员正在做什么？",
+     "say": "El tren sale a las ocho.",
+     "o": [
+      "询问发车时间",
+      "告知发车时间",
+      "为火车已经开走而惊讶"
+     ],
+     "a": 1,
+     "why": [
+      "录音是在向旅客提供时刻信息。",
+      "«sale a las ocho» 报告八点发车。",
+      "录音平稳地报告发车时间。"
      ]
     },
     {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "你收到朋友的语音 «Llegas mañana»。接着你回了 «Sí, mañana.»。哪种写法最贴合朋友在这轮对话中的意思？",
+     "say": "¿Llegas mañana?",
+     "o": [
+      "¡Llegas mañana!",
+      "Llegas mañana.",
+      "¿Llegas mañana?"
+     ],
+     "a": 2,
+     "why": [
+      "这个写法突出说话人的感受。",
+      "句号适合把明天到当作信息直接告知。",
+      "你的 «Sí» 回答了朋友的是非问句。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
      "t": "write",
-     "prompt": "用西语写 3–4 句话的问候和自我介绍（打招呼、问对方好、说名字、说再见）。写完大声读，注意元音、r / rr 和连读。",
-     "focus": "greetings, vowels, linking, intonation",
-     "model": "¡Hola! Buenos días. Me llamo Lin. ¿Cómo estás? Encantada. ¡Hasta luego!"
+     "ctx": "同行者群聊",
+     "n": 3,
+     "prompt": "写三条独立短讯，每条单独一行。① 告知明天坐火车到机场，用 mañana、tren、llegar 和 aeropuerto，以句号收尾。② 用 hotel 写一个能用 sí 或 no 回答的问题。③ 得知安排妥当后，用 perfecto 写一句感叹。写完按三条短讯各自的口吻朗读。",
+     "need": [
+      {
+       "re": "\\b(?:[Mm]a(?:ñ|n\\u0303)ana|MA(?:Ñ|N\\u0303)ANA)\\b",
+       "label": "交代明天"
+      },
+      {
+       "re": "\\b(?:[Tt]ren(?:es)?|TREN(?:ES)?)\\b",
+       "label": "提到火车"
+      },
+      {
+       "re": "\\b(?:[Ll]leg|LLEG)",
+       "label": "用 llegar 表示到达"
+      },
+      {
+       "re": "\\b(?:[Aa]eropuertos?|AEROPUERTOS?)\\b",
+       "label": "提到机场"
+      },
+      {
+       "re": "\\b(?:[Hh]otel(?:es)?|HOTEL(?:ES)?)\\b",
+       "label": "提到酒店"
+      },
+      {
+       "re": "\\b(?:[Pp]erfect[oa]s?|PERFECT[OA]S?)\\b",
+       "label": "用 perfecto 表达满意"
+      },
+      {
+       "re": "(?:^|[\\r\\n.!?])[^¿?¡!.\\r\\n]+\\.(?=\\s|$)",
+       "label": "有一条以句号收尾的陈述"
+      },
+      {
+       "re": "¿[^¿?\\r\\n]+\\?",
+       "label": "写全问句的成对问号"
+      },
+      {
+       "re": "¡[^¡!\\r\\n]+!",
+       "label": "写全感叹句的成对叹号"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[\\r\\n])[ \\t]*[Pp]erfecto![ \\t]*(?=[\\r\\n]|$)",
+       "hint": "单独用 «¡Perfecto!» 表达满意时，句首也写一个叹号。"
+      },
+      {
+       "re": "(?:^|[\\r\\n])[ \\t]*[Ee]l hotel est[áa] cerca\\?[ \\t]*(?=[\\r\\n]|$)",
+       "hint": "用这句话询问酒店近不近时，从 ¿ 开始写。"
+      }
+     ],
+     "model": "Mañana llegamos al aeropuerto en tren.\n¿Está cerca el hotel?\n¡Perfecto!",
+     "e": "陈述交代行程，问句向同伴求证，感叹句回应好消息。读第一条时，让 al 的 l 接到 aeropuerto 的 a 上。"
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：连读 —— 辅音 + 元音、元音 + 元音连起来：lo-sa-mi-gos。",
-      "<b>重点</b>：是非问句句末上扬，疑问词问句下降；问句、感叹句开头写 ¿ ¡。",
-      "Buenos días / buenas tardes / buenas noches；hasta luego；mucho gusto；lo siento。"
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "check": [
+      "第一条交代明天坐火车到机场，以句号收尾。",
+      "第二条问的是关于酒店的是非问题，句首和句尾的问号配对。",
+      "第三条通过 perfecto 表达满意，句首和句尾的叹号配对。",
+      "改完读一遍。确认正常书写保留词间空格，朗读时把相邻两词的词尾辅音接到后面的元音上。"
      ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "给来接你的司机发短讯",
+     "q": "用 «al aeropuerto» 写一句话，告诉司机你要去机场。正常书写，念出来时让 l 直接接后面的 a。",
+     "need": [
+      {
+       "re": "\\b(?:[Aa][Ll])\\s+(?:[Aa]eropuerto|AEROPUERTO)\\b",
+       "label": "写出分开的两个词 al aeropuerto"
+      }
+     ],
+     "model": "Voy al aeropuerto.",
+     "e": "也可以先说目的地，如 «Al aeropuerto voy.»。两词连着读，纸面上留空格。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "大家以为火车会晚点，看到它准时到站，有人惊喜地说了下面这句话。听后选出对应的写法。",
+     "say": "¡El tren llega a tiempo!",
+     "o": [
+      "¿El tren llega a tiempo?",
+      "El tren llega a tiempo.",
+      "¡El tren llega a tiempo!"
+     ],
+     "a": 2,
+     "why": [
+      "问号表示说话人还在求证。",
+      "句号适合平静地告知到站情况。",
+      "说话人看到火车准点到站，惊喜的语气对应成对叹号。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "听 «Hay un hotel cerca»。哪一处是词尾辅音直接接下一词的开头元音？选完跟读整句。",
+     "say": "Hay un hotel cerca.",
+     "o": [
+      "hotel 与 cerca",
+      "un 与 hotel"
+     ],
+     "a": 1,
+     "why": [
+      "cerca 以辅音起音。",
+      "hotel 的 h 静音，un 的 n 接 /o/。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "车站等候区",
+     "q": "听工作人员的话。你想向同伴核实火车是不是明天到。用 tren、llegar 和 mañana 写一个是非问句，再按询问的口吻读出来。",
+     "say": "El tren llega mañana.",
+     "need": [
+      {
+       "re": "¿[^¿?\\r\\n]+\\?",
+       "label": "写出成对问号"
+      },
+      {
+       "re": "\\b(?:[Tt]ren|TREN)\\b",
+       "label": "问的是火车"
+      },
+      {
+       "re": "\\b(?:[Ll]leg|LLEG)",
+       "label": "询问到达日期"
+      },
+      {
+       "re": "\\b(?:[Mm]a(?:ñ|n\\u0303)ana|MA(?:Ñ|N\\u0303)ANA)\\b",
+       "label": "确认是不是明天"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[^¿?\\r\\n]*\\?\\s*$",
+       "hint": "在直接问句开头补上 ¿。"
+      }
+     ],
+     "model": "¿Llega el tren mañana?",
+     "e": "也可以保持广播里的词序，写成 «¿El tren llega mañana?»。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "看见列车进站，你说 «El tren entra.»。用 ‿ 替换需要连读的一处词间空格，再读出整句。",
+     "a": [
+      "El tren‿entra."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]ren‿entra\\b",
+       "label": "标出 tren 和 entra 的接音处"
+      }
+     ],
+     "e": "让 tren 的 n 接 entra 的第一个 e。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "旅伴在酒店等你",
+     "q": "发一条消息告诉旅伴你什么时候到酒店，用 llegar 和 hotel，时间自选。",
+     "need": [
+      {
+       "re": "\\b(?:[Ll]leg|LLEG)",
+       "label": "用 llegar 说明到达"
+      },
+      {
+       "re": "\\b(?:[Hh]otel|HOTEL)\\b",
+       "label": "用 hotel 说到达地点"
+      }
+     ],
+     "model": "Llego al hotel esta noche.",
+     "e": "«llegar al hotel» 表示到酒店。也可以把时间提前，如 «Esta noche llego al hotel.»。"
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "家人接机",
+      "q": "见面地点就是飞机降落的地方。家人会发哪条消息？",
+      "o": [
+       "Te espero en el hotel.",
+       "Te espero en el aeropuerto.",
+       "Te espero en el tren."
+      ],
+      "a": 1,
+      "why": [
+       "hotel 是酒店。",
+       "aeropuerto 是机场。",
+       "tren 是火车。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "旅行社窗口",
+      "q": "有人指着去马德里的车说 «Un tren a Madrid.»。用 ‿ 替换需要连读的一处词间空格，再读出来。",
+      "a": [
+       "Un tren‿a Madrid."
+      ],
+      "need": [
+       {
+        "re": "\\b[Tt]ren‿a\\b",
+        "label": "标出 tren 和 a 的接音处"
+       }
+      ],
+      "e": "tren 词尾的 n 接到下一个词 a 上。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "同事确认到办公室的时间",
+      "q": "对方需要你确认会不会早到。听语音，抄写 «Llegas temprano» 并加上两端的标点，再读出来。",
+      "say": "¿Llegas temprano?",
+      "a": [
+       "¿Llegas temprano?"
+      ],
+      "need": [
+       {
+        "re": "^\\s*¿[Ll]legas\\s+temprano\\?\\s*$",
+        "label": "给原话补齐成对问号"
+       }
+      ],
+      "e": "对方在求证，写 «¿Llegas temprano?»。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "周末群聊",
+      "q": "今天是周五。你想告诉朋友明天是周六，选哪句？",
+      "o": [
+       "Mañana es domingo.",
+       "Hoy es sábado.",
+       "Mañana es sábado."
+      ],
+      "a": 2,
+      "why": [
+       "mañana 用对了，domingo 是周日。",
+       "hoy 是今天，今天是周五。",
+       "mañana 表示明天，sábado 是周六。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "午餐邀请",
+      "q": "同事说 «Vamos a comer.»。用 ‿ 替换需要连读的一处词间空格，再朗读。",
+      "a": [
+       "Vamos‿a comer."
+      ],
+      "need": [
+       {
+        "re": "\\b[Vv]amos‿a\\b",
+        "label": "标出 vamos 和 a 的接音处"
+       }
+      ],
+      "e": "vamos 的 s 接 a。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "看朋友的新房间",
+      "q": "朋友带你看他的新房间。录音里的人看到房间很大，发出赞叹。保留 «Qué grande» 的原词，加上两端的标点，再读出来。",
+      "say": "¡Qué grande!",
+      "a": [
+       "¡Qué grande!"
+      ],
+      "need": [
+       {
+        "re": "^\\s*¡[Qq]u[eé]\\s+grande!\\s*$",
+        "label": "给原话补齐成对叹号"
+       }
+      ],
+      "e": "开头写 ¡，结尾写 !，朗读时突出 grande。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.1.6",
    "title": "单元阅读：En el café",
-   "story": true,
+   "goal": "读懂咖啡馆里从点单到分享三明治的对话，能用本课三个核心词写简短消息，并复习单词重音及问号、叹号的成对写法。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "阅读咖啡馆短对话，练习 taza、bocadillo、caliente，复习常见词的重音和独立问句、感叹句的标点。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在餐饮语境中用对 taza、bocadillo、caliente。"
+    },
+    {
+     "id": "B",
+     "can": "根据书面重音符号或常见词尾规则指出重读音节，并补写指定词的重音符号。"
+    },
+    {
+     "id": "C",
+     "can": "结合对话判断一句话是在告知、求证还是表达感受，并为独立的是非问句或感叹句配齐标点。"
+    }
+   ],
+   "core": [
+    "taza",
+    "bocadillo",
+    "caliente"
+   ],
+   "gloss": [
+    "carta",
+    "cuchara",
+    "jamón"
+   ],
+   "points": [
+    "店员多端来一份三明治，把它拿去隔壁桌。伊内丝把自己那份分给达尼。",
+    "taza 表示杯子，如 una taza de café。bocadillo 在课文里指夹馅面包。caliente 表示热的，如 El café está caliente。",
+    "看到书面重音符号就重读带符号的音节，如 ja-MÓN。没有符号时，按常见词尾规律找重读音节，如 bo-ca-DI-llo。",
+    "独立的是非问句写成 «¿…?»，独立的感叹句写成 «¡…!»。朗读时结合说话意图体会句调。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "read",
-     "title": "En el café",
-     "note": "先关掉译文读一遍。短文只用学过的词和本单元的重点；读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«baile» 怎么分音节？",
+     "o": [
+      "ba-ile",
+      "bai-le",
+      "ba-i-le"
+     ],
+     "a": 1,
+     "why": [
+      "这里的 ai 连在同一音节里。",
+      "ai 在第一拍，全词两拍。",
+      "ai 合读一拍。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«caro» 和 «carro» 中，哪个词的舌尖要在第二拍开头连续振动？",
+     "o": [
+      "carro",
+      "caro",
+      "两个词都一样"
+     ],
+     "a": 0,
+     "why": [
+      "两个元音之间的 rr 读颤音。",
+      "两个元音之间的单写 r 只轻点一下。",
+      "r 和 rr 在这两个词里读法不同。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "«quince» 中有一个字母通常不发音。写出这个小写字母 ___。",
+     "a": [
+      "u"
+     ],
+     "e": "qui 里的 u 静音，首音节读 /ki/。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内丝和达尼各想点什么？",
+     "o": [
+      "伊内丝想点咖啡，达尼想点三明治",
+      "伊内丝想点火腿三明治，达尼只想点咖啡",
+      "两个人都想点火腿三明治"
+     ],
+     "a": 1,
+     "why": [
+      "达尼先问伊内丝要不要三明治。",
+      "伊内丝说 «uno de jamón»，达尼说 «solo quiero un café»。",
+      "只有伊内丝点了三明治。"
+     ],
      "lines": [
       [
-       "¡Buenos días! Soy Ana y estoy en un café.",
-       "早上好！我是安娜，我在一家咖啡馆。"
+       "Inés está en un café con Dani.",
+       "伊内丝和达尼在一家咖啡馆里。"
       ],
       [
-       "Tomo un café con leche y un poco de pan con jamón.",
-       "我喝一杯牛奶咖啡，吃一点火腿面包。"
+       "En la mesa hay una carta.",
+       "桌上有一份菜单。"
       ],
       [
-       "El camarero dice: «¿Qué tal? ¿Todo bien?»",
-       "服务员说：“怎么样？一切都好吗？”"
+       "—¿Quieres un bocadillo? —pregunta Dani.",
+       "“你想来份三明治吗？”达尼问。"
       ],
       [
-       "«¡Qué rico! Muchas gracias», digo yo.",
-       "“真好吃！非常感谢。”我说。"
+       "—Sí, uno de jamón. ¿Y tú?",
+       "“想，要一份火腿三明治。你呢？”"
       ],
       [
-       "",
-       ""
-      ],
-      [
-       "Un perro pasa por la calle con un señor.",
-       "一只狗跟着一位先生从街上走过。"
-      ],
-      [
-       "El perro es pequeño, pero corre muy rápido.",
-       "狗很小，但跑得很快。"
-      ],
-      [
-       "¿Qué hora es? Son las nueve. ¡Uy, el tren!",
-       "几点了？九点了。哎呀，火车！"
-      ],
-      [
-       "Pago, digo «¡Hasta luego!» y corro a la estación.",
-       "我付了钱，说了声“回头见！”，就跑向车站。"
+       "—Yo solo quiero un café.",
+       "“我只想要一杯咖啡。”"
       ]
      ]
     },
     {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "安娜在哪里？",
+     "q": "勺子在哪儿？",
      "o": [
-      "家里",
-      "火车站",
-      "咖啡馆"
-     ],
-     "a": 2,
-     "e": "第一句：Soy Ana y estoy en un café。火车站是她最后才跑去的地方。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "安娜吃了什么？",
-     "o": [
-      "火腿面包和牛奶咖啡",
-      "奶酪和果汁",
-      "米饭和汤"
+      "在杯子旁边",
+      "在杯子里",
+      "在隔壁桌上"
      ],
      "a": 0,
-     "e": "Tomo un café con leche y un poco de pan con jamón：牛奶咖啡 + 火腿面包。",
-     "rdq": true
+     "why": [
+      "店员说 «al lado de la taza»，指杯子旁边。",
+      "«al lado de» 表示在旁边。",
+      "隔壁桌在下一段才提到，当时说的是另一份三明治。"
+     ],
+     "lines": [
+      [
+       "El camarero trae el café y dos platos.",
+       "店员端来咖啡和两个盘子。"
+      ],
+      [
+       "—Cuidado, el café está caliente.",
+       "“小心，咖啡很热。”"
+      ],
+      [
+       "Dani mira la taza.",
+       "达尼看了看杯子。"
+      ],
+      [
+       "—¿Hay una cuchara?",
+       "“有勺子吗？”"
+      ],
+      [
+       "—Sí, está al lado de la taza.",
+       "“有，就在杯子旁边。”"
+      ]
+     ]
     },
     {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "那只小狗怎么样？",
+     "q": "店员发现哪件事？",
      "o": [
-      "很大，很懒",
-      "是安娜的狗",
-      "很小，但跑得很快"
+      "两个盘子都是达尼的",
+      "伊内丝还想再点一份",
+      "其中一份三明治是隔壁桌的"
      ],
      "a": 2,
-     "e": "El perro es pequeño, pero corre muy rápido：小，但跑得很快；它跟着一位先生，不是安娜的。",
-     "rdq": true
+     "why": [
+      "达尼点的是咖啡。",
+      "伊内丝说自己只要一份。",
+      "店员说另一份是隔壁桌的，随后拿走一个盘子。"
+     ],
+     "lines": [
+      [
+       "Hay un bocadillo en cada plato.",
+       "每个盘子里都有一份三明治。"
+      ],
+      [
+       "—Perdón, solo uno, por favor —dice Inés.",
+       "“打扰一下，我只要一份。”伊内丝说。"
+      ],
+      [
+       "—Ah, el otro es para la mesa de al lado.",
+       "“啊，另一份是隔壁桌的。”"
+      ],
+      [
+       "El camarero se lleva un plato.",
+       "店员拿走一个盘子。"
+      ],
+      [
+       "Inés corta su bocadillo en dos.",
+       "伊内丝把自己的三明治切成两半。"
+      ]
+     ]
     },
     {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "安娜最后为什么跑起来？",
+     "q": "达尼最后为什么也吃到了三明治？",
      "o": [
-      "小狗跑了",
-      "要赶火车",
-      "下雨了"
+      "达尼又点了一份",
+      "伊内丝分给达尼一半",
+      "隔壁桌把自己的那份送给达尼"
      ],
      "a": 1,
-     "e": "Son las nueve. ¡Uy, el tren! 她看了时间想起要赶火车，于是 corro a la estación。",
-     "rdq": true
-    },
-    {
-     "t": "tr",
-     "zh": "真好吃！",
-     "a": [
-      "¡Qué rico!",
-      "¡Qué rico está!"
+     "why": [
+      "最后一段是伊内丝主动提出分享。",
+      "伊内丝问达尼要不要一半，达尼接受了。",
+      "达尼接受的是伊内丝分给他的那半份。"
      ],
-     "rdq": true
+     "lines": [
+      [
+       "—¿Quieres la mitad? —pregunta Inés.",
+       "“你要一半吗？”伊内丝问。"
+      ],
+      [
+       "—Sí, gracias.",
+       "“好，谢谢。”"
+      ],
+      [
+       "Dani prueba el bocadillo.",
+       "达尼尝了尝三明治。"
+      ],
+      [
+       "—¡Está muy rico!",
+       "“真好吃！”"
+      ],
+      [
+       "Inés sonríe y prueba su mitad.",
+       "伊内丝笑了，也尝了尝自己的那一半。"
+      ]
+     ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：r 和 rr —— pero（但是）/ perro（狗）、corre；词首的 r（rico、rápido）也要颤。",
-      "重音：café、está 有重音符号；jamón、estación 以 -ón 结尾，带重音符号。",
-      "h 不读：hasta；ll：calle；j：jamón；倒写的问号、叹号：¿Qué hora es? ¡Uy!"
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "大写表示重读音节。«bocadillo» 应该怎么读？",
+     "o": [
+      "bo-CA-di-llo",
+      "bo-ca-di-LLO",
+      "bo-ca-DI-llo"
+     ],
+     "a": 2,
+     "why": [
+      "ca 是倒数第三拍。",
+      "这个词以元音结尾且没有书面重音符号，按常见规则重读倒数第二拍。",
+      "di 是倒数第二拍。"
      ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "达尼说 «¿Hay una cuchara?» 时想做什么？",
+     "o": [
+      "确认有没有勺子",
+      "告诉对方勺子在哪儿",
+      "称赞三明治好吃"
+     ],
+     "a": 0,
+     "why": [
+      "这是一个可以用 sí 或 no 回答的问题。",
+      "勺子的位置在下一句才给出。",
+      "称赞好吃用到了课文末尾的 «¡Está muy rico!»。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "给单词找重读音节",
+     "ask": {
+      "t": "c",
+      "q": "«jamón» 哪一拍重读？",
+      "o": [
+       "ja",
+       "món"
+      ],
+      "a": 1,
+      "why": [
+       "书面重音符号写在 ó 上。",
+       "重读带符号的音节，读 ja-MÓN。"
+      ]
+     },
+     "body": [
+      "先找书面重音符号，重读带符号的音节，如 ja-MÓN。",
+      "常见词没有符号时，以元音、元音加 n 或元音加 s 结尾的通常重读倒数第二拍，如 bo-ca-DI-llo。",
+      "以 l、r、z 等辅音结尾的常见词没有符号时，通常重读最后一拍，如 a-ni-MAL。"
+     ],
+     "ex": [
+      [
+       "Un bocadillo de jamón, por favor.",
+       "请给我一份火腿三明治。"
+      ],
+      [
+       "El café está caliente.",
+       "咖啡是热的。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "问句和感叹句的两端",
+     "ask": {
+      "t": "c",
+      "q": "你想确认有没有热咖啡。哪句标点完整？",
+      "o": [
+       "Hay café caliente?",
+       "¡Hay café caliente!",
+       "¿Hay café caliente?"
+      ],
+      "a": 2,
+      "why": [
+       "句首还需要 ¿。",
+       "成对的叹号表示感叹。",
+       "用 ¿ 和 ? 把整个独立问句括起来。"
+      ]
+     },
+     "body": [
+      "提一个独立的是非问题时，用 ¿ 开头、用 ? 收尾。",
+      "写独立的感叹句时，用 ¡ 开头、用 ! 收尾。符号紧贴句中的首尾文字。",
+      "朗读是非问句时，句尾常上扬。感叹时常突出表达感受的词。结合对话判断说话意图。"
+     ],
+     "ex": [
+      [
+       "¿Hay una cuchara?",
+       "有勺子吗？"
+      ],
+      [
+       "¡Está muy rico!",
+       "真好吃！"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "咖啡桌上的三个词",
+     "ask": {
+      "t": "f",
+      "q": "要写「一杯咖啡」。用本课核心词补全 «una ___ de café»。",
+      "a": [
+       "taza"
+      ],
+      "e": "Una taza de café 表示一杯咖啡。"
+     },
+     "body": [
+      "taza 是杯子，常用来盛咖啡或茶。una taza de café 表示一杯咖啡。",
+      "bocadillo 在这里指夹馅面包。un bocadillo de jamón 是火腿三明治。",
+      "caliente 表示热的。un bocadillo caliente 和 una taza caliente 里的 caliente 形式相同。"
+     ],
+     "ex": [
+      [
+       "En la mesa hay una taza.",
+       "桌上有一个杯子。"
+      ],
+      [
+       "El bocadillo está caliente.",
+       "三明治是热的。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句话表示「杯子是热的」？",
+     "o": [
+      "La taza está caliente.",
+      "El bocadillo está caliente.",
+      "La taza está fría."
+     ],
+     "a": 0,
+     "why": [
+      "taza 指杯子，caliente 表示热的。",
+      "bocadillo 指夹馅面包。",
+      "fría 表示凉的。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«caliente» 分成 «ca-lien-te»。哪一拍重读？",
+     "o": [
+      "ca",
+      "lien",
+      "te"
+     ],
+     "a": 1,
+     "why": [
+      "ca 是倒数第三拍。",
+      "这个词没有书面重音符号，以元音结尾，重读倒数第二拍 lien。",
+      "te 是最后一拍。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "标签 «sofa» 少了重音符号。这个词读作 so-FÁ。在 ___ 处写出完整单词。",
+     "a": [
+      "sofá"
+     ],
+     "e": "这个词以元音结尾，实际重读最后一拍，所以在 á 上写重音符号。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Hay una taza?",
+     "ins": "保留原词序，补上缺少的标点。",
+     "a": [
+      "¿Hay una taza?"
+     ],
+     "need": [
+      {
+       "re": "¿[^¿?]+\\?",
+       "label": "成对问号"
+      }
+     ],
+     "e": "这是确认有没有杯子的独立问句，句首补 ¿。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El bocadillo está calientes.",
+     "ins": "这句话说的是一份三明治。只改句中写错的词。",
+     "a": [
+      "El bocadillo está caliente."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc]aliente\\b",
+       "label": "单数 caliente"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]l\\s+bocadillo\\s+est[áa]\\s+calientes\\b",
+       "hint": "一份三明治用单数 caliente。"
+      }
+     ],
+     "e": "bocadillo 在这里是单数，caliente 也用单数形式。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "菜单上把夹馅面包写成了 «bocadiyo»。在 ___ 处写出正确拼法。",
+     "a": [
+      "bocadillo"
+     ],
+     "e": "bocadillo 的末音节写 llo。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "¡El café está caliente?",
+     "ins": "说话人惊叹咖啡很烫。保留原词序，改正句末符号。",
+     "a": [
+      "¡El café está caliente!"
+     ],
+     "need": [
+      {
+       "re": "¡[^¡!]+!",
+       "label": "成对叹号"
+      }
+     ],
+     "e": "句首的 ¡ 和句末的 ! 成对。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我带着一份三明治。（用 bocadillo 和现在时。）",
+     "a": [
+      "Llevo un bocadillo.",
+      "Yo llevo un bocadillo.",
+      "Traigo un bocadillo.",
+      "Yo traigo un bocadillo.",
+      "Llevo conmigo un bocadillo.",
+      "Traigo conmigo un bocadillo.",
+      "Yo llevo conmigo un bocadillo.",
+      "Yo traigo conmigo un bocadillo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Bb][Oo][Cc][Aa][Dd][Ii][Ll][Ll][Oo]\\b",
+       "label": "用 bocadillo"
+      }
+     ],
+     "e": "用 llevo 或 traigo 交代自己带着的东西。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "家里的茶桌",
+     "q": "用 taza 和 caliente 写一句话，告诉家人杯子摸起来很烫。",
+     "need": [
+      {
+       "re": "\\b[Tt][Aa][Zz][Aa][Ss]?\\b",
+       "label": "用 taza"
+      },
+      {
+       "re": "\\b[Cc][Aa][Ll][Ii][Ee][Nn][Tt][Ee][Ss]?\\b",
+       "label": "用 caliente"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Cc]alente[s]?\\b",
+       "hint": "caliente 的中间写 ie。"
+      }
+     ],
+     "model": "La taza está muy caliente."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "价目牌上的 «limon» 应该读 li-MÓN。在 ___ 处写出补好重音符号的完整单词。",
+     "a": [
+      "limón"
+     ],
+     "e": "以 n 结尾却重读最后一拍，重读元音 ó 要写重音符号。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "你在门口想确认安娜在不在。选出标点完整的问句。",
+     "o": [
+      "¡Ana está aquí!",
+      "Ana está aquí?",
+      "¿Está aquí Ana?"
+     ],
+     "a": 2,
+     "why": [
+      "这句带叹号，表示看到安娜后的感受。",
+      "这句还缺句首的 ¿。",
+      "两端的问号标出一个独立的是非问句。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "办公室聊天",
+     "q": "用 taza 写一句是非问句，问同事有没有杯子。配齐西语问号。",
+     "need": [
+      {
+       "re": "¿[^¿?]*\\b[Tt][Aa][Zz][Aa][Ss]?\\b[^¿?]*\\?",
+       "label": "用 taza 写成带成对问号的问句"
+      }
+     ],
+     "model": "¿Tienes una taza?"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "水现在是热的。（用 caliente 写一句。）",
+     "a": [
+      "El agua está caliente.",
+      "Ahora el agua está caliente.",
+      "El agua ahora está caliente.",
+      "El agua está caliente ahora.",
+      "Está caliente el agua.",
+      "Ahora está caliente el agua.",
+      "Está caliente el agua ahora."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc][Aa][Ll][Ii][Ee][Nn][Tt][Ee]\\b",
+       "label": "用 caliente"
+      }
+     ],
+     "e": "«El agua está caliente» 描述水此时的温度。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "¡La biblioteca está abierta?",
+     "ins": "你想确认图书馆开没开门。保留原词序，改正句首符号。",
+     "a": [
+      "¿La biblioteca está abierta?"
+     ],
+     "need": [
+      {
+       "re": "¿[^¿?]+\\?",
+       "label": "成对问号"
+      }
+     ],
+     "e": "这是一个独立的是非问句，开头用 ¿。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "连读 «los ojos» 时，中间没有停顿。哪个辅音可以接到后面的 o 上？",
+     "o": [
+      "los 末尾的 s",
+      "los 开头的 l",
+      "ojos 末尾的 s"
+     ],
+     "a": 0,
+     "why": [
+      "los 的词末 s 紧接 ojos 的起始元音。",
+      "l 已经在 los 的词首。",
+      "这个 s 在整个短语的末尾。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "你要告诉朋友三明治是热的，再问朋友有没有杯子。哪条消息符合这个顺序？",
+     "o": [
+      "¿El bocadillo está caliente? Hay una taza.",
+      "El bocadillo está caliente. ¿Hay una taza?",
+      "Hay una taza. ¡El bocadillo está caliente!"
+     ],
+     "a": 1,
+     "why": [
+      "这条先询问温度，再告知有杯子。",
+      "先用陈述句交代温度，再用问句确认有没有杯子。",
+      "这条先告知有杯子，再对三明治的温度表示感叹。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "和朋友一起准备午餐",
+     "n": 3,
+     "prompt": "给朋友写三条独立短讯，每条一句。第一条用 bocadillo 和 caliente 告诉朋友三明治是热的。第二条用 taza 问还有没有杯子，配齐问号。第三条尝过三明治后用一句感叹表达感受，配齐叹号。",
+     "need": [
+      {
+       "re": "\\b[Bb][Oo][Cc][Aa][Dd][Ii][Ll][Ll][Oo][Ss]?\\b",
+       "label": "用 bocadillo"
+      },
+      {
+       "re": "\\b[Cc][Aa][Ll][Ii][Ee][Nn][Tt][Ee][Ss]?\\b",
+       "label": "用 caliente"
+      },
+      {
+       "re": "¿[^¿?]*\\b[Tt][Aa][Zz][Aa][Ss]?\\b[^¿?]*\\?",
+       "label": "用 taza 写一个带成对问号的问句"
+      },
+      {
+       "re": "¡[^¡!]+!",
+       "label": "写一个带成对叹号的感叹句"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Bb]ocadiyo[s]?\\b",
+       "hint": "bocadillo 的末音节写 llo。"
+      },
+      {
+       "re": "\\b[Cc]alente[s]?\\b",
+       "hint": "caliente 的中间写 ie。"
+      }
+     ],
+     "model": "El bocadillo está caliente.\n¿Hay una taza más?\n¡Está muy rico!"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈修改原来的三条短讯，再提交一次。",
+     "check": [
+      "第一条用 bocadillo 和 caliente 交代温度。",
+      "第二条用 taza 问有没有杯子，首尾分别用 ¿ 和 ?。",
+      "第三条表达尝过后的感受，首尾分别用 ¡ 和 !。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "野餐群聊",
+     "q": "用 bocadillo 写一句话，告诉大家你带了几份三明治。",
+     "need": [
+      {
+       "re": "\\b[Bb][Oo][Cc][Aa][Dd][Ii][Ll][Ll][Oo][Ss]?\\b",
+       "label": "用 bocadillo 或 bocadillos"
+      }
+     ],
+     "model": "Traigo dos bocadillos."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "店员用 «El café está caliente» 提醒达尼留意什么？",
+     "o": [
+      "咖啡很贵",
+      "咖啡还没送来",
+      "咖啡很热"
+     ],
+     "a": 2,
+     "why": [
+      "表示贵可以用 caro。",
+      "店员在说咖啡的温度。",
+      "caliente 表示热的。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "大写表示重读音节。«escribir» 该怎么读？",
+     "o": [
+      "es-CRI-bir",
+      "es-cri-BIR",
+      "ES-cri-bir"
+     ],
+     "a": 1,
+     "why": [
+      "cri 是倒数第二拍。",
+      "这个词没有重音符号，以 r 结尾，重读最后一拍 bir。",
+      "首音节 es 是轻读的。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "El jabon está en el baño.",
+     "ins": "香皂读作 ja-BÓN。给 jabon 补写重音符号，抄出完整句子。",
+     "a": [
+      "El jabón está en el baño."
+     ],
+     "need": [
+      {
+       "re": "\\b[Jj]abón\\b",
+       "label": "在 jabón 的 ó 上写重音符号"
+      }
+     ],
+     "e": "jabón 以 n 结尾，实际重读最后一拍，所以写 ó。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "社区活动室",
+     "q": "写一句话，问负责人还有没有座位给你们。写成可以用「是」或「否」回答的独立问句，配齐西语问号。",
+     "need": [
+      {
+       "re": "¿[^¿?]+\\?",
+       "label": "用成对的西语问号"
+      }
+     ],
+     "model": "¿Hay sitio para nosotros?",
+     "e": "问句首尾分别写 ¿ 和 ?。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "午餐留言",
+     "q": "用 taza、bocadillo、caliente 写一句话，告诉室友桌上有一杯热咖啡和一份三明治。",
+     "need": [
+      {
+       "re": "\\b[Tt][Aa][Zz][Aa][Ss]?\\b",
+       "label": "用 taza"
+      },
+      {
+       "re": "\\b[Bb][Oo][Cc][Aa][Dd][Ii][Ll][Ll][Oo][Ss]?\\b",
+       "label": "用 bocadillo"
+      },
+      {
+       "re": "\\b[Cc][Aa][Ll][Ii][Ee][Nn][Tt][Ee][Ss]?\\b",
+       "label": "用 caliente"
+      }
+     ],
+     "model": "En la mesa hay una taza de café caliente y un bocadillo."
     }
-   ]
-  }
- ],
- "test": {
-  "n": 20,
-  "extra": [
-   {
-    "t": "c",
-    "q": "听音，选出听到的词。",
-    "o": [
-     "pero",
-     "perro"
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "野餐准备",
+      "q": "你要在纸袋上标明里面是火腿三明治。用本课核心词补全 «un ___ de jamón»。",
+      "a": [
+       "bocadillo"
+      ],
+      "e": "un bocadillo de jamón 指一份火腿三明治。"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "活动节目单",
+      "q": "「歌曲」读作 can-CIÓN。在 ___ 处写出补好重音符号的完整单词 «cancion»。",
+      "a": [
+       "canción"
+      ],
+      "e": "词尾是 n，实际重读最后一拍，重音符号写在 ó 上。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "图书馆留言",
+      "q": "El libro está en la mesa?",
+      "ins": "你想确认书在不在桌上。保留原词序，补齐标点。",
+      "a": [
+       "¿El libro está en la mesa?"
+      ],
+      "need": [
+       {
+        "re": "¿[^¿?]+\\?",
+        "label": "成对问号"
+       }
+      ],
+      "e": "句末已有 ?，句首补 ¿。"
+     }
     ],
-    "a": 0,
-    "say": "pero",
-    "e": "听到的 r 只轻弹一下：pero 但是。perro（狗）的 rr 要连续颤动。"
-   },
-   {
-    "t": "c",
-    "q": "hola 的 h？",
-    "o": [
-     "读",
-     "不读"
-    ],
-    "a": 1,
-    "e": "西语的 h 永远不发音：hola 读 O-la。"
-   },
-   {
-    "t": "c",
-    "q": "lunes 的重音在？",
-    "o": [
-     "LU-nes",
-     "lu-NES"
-    ],
-    "a": 0,
-    "e": "以 s 结尾，重音在倒数第二个音节：LU-nes，所以不写重音符号。"
-   },
-   {
-    "t": "c",
-    "q": "español 的重音在？",
-    "o": [
-     "ES-pa-ñol",
-     "es-PA-ñol",
-     "es-pa-ÑOL"
-    ],
-    "a": 2,
-    "e": "以 l 结尾（n、s 以外的辅音），重音在最后：es-pa-ÑOL。"
-   },
-   {
-    "t": "c",
-    "q": "gato 的 g 读？",
-    "o": [
-     "/g/",
-     "/x/"
-    ],
-    "a": 0,
-    "e": "g 在 a、o、u 前读 /g/；只有在 e、i 前才读 /x/。"
-   },
-   {
-    "t": "c",
-    "q": "cena 的 c 在拉美读？",
-    "o": [
-     "/k/",
-     "/s/"
-    ],
-    "a": 1,
-    "e": "c 在 e、i 前，拉美读 /s/，西班牙读咬舌的 /θ/；在 a、o、u 前读 /k/。"
-   },
-   {
-    "t": "c",
-    "q": "下午见面问好用？",
-    "o": [
-     "Buenos días",
-     "Buenas tardes",
-     "Buenas noches"
-    ],
-    "a": 1,
-    "e": "下午问好用 Buenas tardes；Buenos días 用到中午，Buenas noches 用于晚上。"
-   },
-   {
-    "t": "c",
-    "q": "听音，选出听到的词。",
-    "o": [
-     "hasta luego",
-     "hasta mañana"
-    ],
-    "a": 0,
-    "say": "hasta luego",
-    "e": "听到的是 luego：hasta luego 回头见。hasta mañana 是“明天见”，后半截完全不同。"
-   },
-   {
-    "t": "f",
-    "q": "Mucho ___. (幸会)",
-    "a": [
-     "gusto"
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "厨房留言",
+      "q": "这杯牛奶现在是热的。用本课核心词补全 «La leche está ___»。",
+      "a": [
+       "caliente"
+      ],
+      "e": "caliente 表示热的。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "给同学读页码提示",
+      "q": "大写表示重读音节。«página» 该怎么读？",
+      "o": [
+       "pa-GI-na",
+       "PÁ-gi-na",
+       "pa-gi-NA"
+      ],
+      "a": 1,
+      "why": [
+       "gi 没有书面重音符号。",
+       "重音符号在 á 上，所以读重第一拍。",
+       "na 没有书面重音符号。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "和朋友出门",
+      "q": "发一句短讯，问朋友带没带钥匙。用一个可以用「是」或「否」回答的独立问句，配齐西语问号。",
+      "need": [
+       {
+        "re": "¿[^¿?]+\\?",
+        "label": "用成对的西语问号"
+       }
+      ],
+      "model": "¿Tienes la llave?",
+      "e": "句首写 ¿，句末写 ?。"
+     }
     ]
    },
-   {
-    "t": "o",
-    "a": "No pasa nada.",
-    "zh": "没关系。"
+   "read": {
+    "title": "En el café",
+    "lines": [
+     [
+      "Inés está en un café con Dani.",
+      "伊内丝和达尼在一家咖啡馆里。"
+     ],
+     [
+      "En la mesa hay una carta.",
+      "桌上有一份菜单。"
+     ],
+     [
+      "—¿Quieres un bocadillo? —pregunta Dani.",
+      "“你想来份三明治吗？”达尼问。"
+     ],
+     [
+      "—Sí, uno de jamón. ¿Y tú?",
+      "“想，要一份火腿三明治。你呢？”"
+     ],
+     [
+      "—Yo solo quiero un café.",
+      "“我只想要一杯咖啡。”"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "El camarero trae el café y dos platos.",
+      "店员端来咖啡和两个盘子。"
+     ],
+     [
+      "—Cuidado, el café está caliente.",
+      "“小心，咖啡很热。”"
+     ],
+     [
+      "Dani mira la taza.",
+      "达尼看了看杯子。"
+     ],
+     [
+      "—¿Hay una cuchara?",
+      "“有勺子吗？”"
+     ],
+     [
+      "—Sí, está al lado de la taza.",
+      "“有，就在杯子旁边。”"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Hay un bocadillo en cada plato.",
+      "每个盘子里都有一份三明治。"
+     ],
+     [
+      "—Perdón, solo uno, por favor —dice Inés.",
+      "“打扰一下，我只要一份。”伊内丝说。"
+     ],
+     [
+      "—Ah, el otro es para la mesa de al lado.",
+      "“啊，另一份是隔壁桌的。”"
+     ],
+     [
+      "El camarero se lleva un plato.",
+      "店员拿走一个盘子。"
+     ],
+     [
+      "Inés corta su bocadillo en dos.",
+      "伊内丝把自己的三明治切成两半。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "—¿Quieres la mitad? —pregunta Inés.",
+      "“你要一半吗？”伊内丝问。"
+     ],
+     [
+      "—Sí, gracias.",
+      "“好，谢谢。”"
+     ],
+     [
+      "Dani prueba el bocadillo.",
+      "达尼尝了尝三明治。"
+     ],
+     [
+      "—¡Está muy rico!",
+      "“真好吃！”"
+     ],
+     [
+      "Inés sonríe y prueba su mitad.",
+      "伊内丝笑了，也尝了尝自己的那一半。"
+     ]
+    ]
    }
-  ]
- },
- "bank": [
-  {
-   "l": 1,
-   "t": "c",
-   "q": "读 casa 时，第一个 a 很清楚，第二个 a 却读得含糊。怎样改？",
-   "o": [
-    "第二个 a 不重读，保留含糊的读法",
-    "两个 a 都用清楚、稳定的口型",
-    "把第二个 a 拉长，并滑向别的元音"
-   ],
-   "e": "两个 a 都要读清楚。吞音或拉长滑动都会改变元音的音质。",
-   "a": 1
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "从 sí 的 i 转到 qué 的 e，怎样调整口型？",
-   "o": [
-    "嘴再闭小一点，把 e 滑回 i",
-    "嘴唇收圆，把 e 读成 u",
-    "嘴稍张开，读到 e 时稳住口型"
-   ],
-   "e": "e 的开口比 i 略大，读稳即可。往回滑会带出 i，收圆会变音。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "哪项同时解释了 bien 的 ie 和 paseo 的 eo 怎样分音节？",
-   "o": [
-    "ie 同属一节，eo 分属两节",
-    "ie 和 eo 都分属两节",
-    "ie 分属两节，eo 同属一节"
-   ],
-   "e": "不带重音符号的 i 可和 e 同读一节。e 和 o 都是强元音，要分开。",
-   "a": 0
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "adiós 的 i 和 o 同属一节，día 的 i 和 a 却分开。原因是什么？",
-   "o": [
-    "相邻元音只要有一个带重音符号就必须分开",
-    "只要强元音排在后面，两个元音就必须分开",
-    "día 的弱元音 í 带重音符号，单独成节"
-   ],
-   "e": "día 的 í 自成一节。adiós 的符号在强元音 ó 上，io 仍同节。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "标记音节边界时，libro 的 br 和 tarde 的 rd 应怎样处理？",
-   "o": [
-    "br 留在同一节，rd 分到两节",
-    "br 分到两节，rd 留在同一节",
-    "br 和 rd 都留在同一节"
-   ],
-   "e": "br 能一起起头，写 li-bro。rd 拆开，写 tar-de。",
-   "a": 0
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "—¿Agua? —___, gracias.（对方问你要不要水，你婉拒。填一个词。）",
-   "a": [
-    "No"
-   ],
-   "e": "婉拒可以说 No, gracias。no 里的 o 要用稳定的圆唇口型，滑成 ou 就带出了额外的音。"
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "De ___ o de noche.（白天或夜里。填一个词。）",
-   "a": [
-    "día"
-   ],
-   "e": "de día 表示在白天。í 带重音符号，和 a 各占一个音节。漏掉符号会把元音组合读成一节。"
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "Un ___, por favor.（请给我一本书。填“书”。）",
-   "a": [
-    "libro"
-   ],
-   "e": "libro 是“书”。读成 li-bro 时，br 一起起头。把 b 拆到前一节会读错节奏。"
-  },
-  {
-   "l": 1,
-   "t": "tr",
-   "zh": "不用了，谢谢。再见！",
-   "a": [
-    "No, gracias. ¡Adiós!",
-    "No, muchas gracias. ¡Adiós!"
-   ],
-   "e": "No, gracias 是礼貌的婉拒，加 muchas 可以加强谢意。no 的 o 要干脆，gracias 中的 ia 要连在同一节。"
-  },
-  {
-   "l": 1,
-   "t": "tr",
-   "zh": "有人问水好不好喝，你回答“是的，水挺好喝的。”",
-   "a": [
-    "Sí, el agua está buena.",
-    "Sí, está buena."
-   ],
-   "e": "肯定回答先说 Sí，水已提到时可省掉 el agua。buena 里的 ue 同属一节，拆开读会多一个音节。"
-  },
-  {
-   "l": 1,
-   "t": "o",
-   "a": "Gracias por el agua. ¡Adiós!",
-   "zh": "谢谢你给的水。再见！",
-   "e": "感谢的对象接在 por 后，道别另起一句。agua 读 a-gua，把 u 和 a 拆开会读多一节。"
-  },
-  {
-   "l": 1,
-   "t": "o",
-   "a": "Adiós y buenas noches.",
-   "zh": "再见，祝你晚安。",
-   "e": "用 y 连起道别和晚安祝福。adiós 的 io 同属一节，noches 最后一节的 e 即使不重读也要读清楚。"
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "假如漏写 fácil 的重音符号，按无符号词的默认规则会重读哪一部分？",
-   "o": [
-    "cil",
-    "fa 和 cil 都重读",
-    "fa"
-   ],
-   "e": "以 l 结尾且无符号时重读末节。写 á 才把重音标在 fa 上。",
-   "a": 0
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "gracias 和 hablar 都没有重音符号。按词尾规则，两词分别重读哪一节？",
-   "o": [
-    "最后一节、最后一节",
-    "倒数第二节、最后一节",
-    "倒数第二节、倒数第二节"
-   ],
-   "e": "gracias 末尾是 s，重读倒数第二节。hablar 末尾是 r，重读末节。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "给词卡按重音位置分组。哪一组的两个词都重读倒数第三节？",
-   "o": [
-    "árbol 和 fácil",
-    "música 和 película",
-    "película 和 café"
-   ],
-   "e": "mú 和 lí 都在倒三。árbol、fácil 重读倒二，café 重读末节。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "___ médico habla.（医生在说话。句首填定冠词。）",
-   "o": [
-    "Él",
-    "El",
-    "Tú"
-   ],
-   "e": "médico 前用定冠词 el。él 和 tú 是人称代词，用在这里会接错。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "¿___ está tu casa?（问对方家在哪里。）",
-   "o": [
-    "Cuándo",
-    "Donde",
-    "Dónde"
-   ],
-   "e": "问地点用带符号的 dónde。donde 漏了符号，cuándo 问的是时间。",
-   "a": 2
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "___ es médico.（他是医生。用一个词写出主语。）",
-   "a": [
-    "Él"
-   ],
-   "e": "Él 能单独作主语，表示“他”。漏写符号就成了定冠词 el，后面要接名词。"
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "¿___ tal la película?（电影怎么样？填一个词。）",
-   "a": [
-    "Qué"
-   ],
-   "e": "¿Qué tal? 用来问感受或近况。此处 qué 是疑问词，漏掉 é 上的符号会写成连词 que。"
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "Mi hermano es ___.（我兄弟是医生。填职业名称。）",
-   "a": [
-    "médico"
-   ],
-   "e": "médico 的重音在倒数第三节。漏写 é 上的符号，就会按元音结尾的默认规则重读 di。"
-  },
-  {
-   "l": 2,
-   "t": "tr",
-   "zh": "是的，这部电影很难懂。",
-   "a": [
-    "Sí, la película es difícil.",
-    "Sí, es una película difícil."
-   ],
-   "e": "确认时写带符号的 Sí，写成 si 就成了“如果”。película 重读 lí，difícil 重读 fí，改动词序也要保留符号。"
-  },
-  {
-   "l": 2,
-   "t": "tr",
-   "zh": "这是你的电话吗？",
-   "a": [
-    "¿Es tu teléfono?",
-    "¿Es este tu teléfono?"
-   ],
-   "e": "现场指着电话时可以省掉 este。tu 放在 teléfono 前表示“你的”，写成 tú 就成了主语代词。teléfono 的重音在 lé。"
-  },
-  {
-   "l": 2,
-   "t": "o",
-   "a": "Tú hablas con él.",
-   "zh": "你跟他说话。",
-   "e": "主语 Tú 配 hablas，con 后接 él。两个代词都要带符号，写成 tu 或 el 会误用物主词或定冠词。"
-  },
-  {
-   "l": 2,
-   "t": "o",
-   "a": "El café es para el médico.",
-   "zh": "咖啡是给医生的。",
-   "e": "用 para 引出收取咖啡的人。café 重读末节，médico 重读倒数第三节，两处符号都要保留。"
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "练习 corro 中的 rr 时，哪种舌尖动作最合适？",
-   "o": [
-    "放松舌尖，让气流带动它连续颤动",
-    "舌尖向后卷，再保持不动",
-    "舌尖轻碰上齿龈一次就离开"
-   ],
-   "e": "rr 靠气流带动舌尖连续颤动。轻触一次只会单击，卷舌会卡住颤动。",
-   "a": 0
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "tres 和 honra 都只写一个 r，为什么读法不同？",
-   "o": [
-    "只要 r 前面是辅音，就要颤动",
-    "只要写一个 r，就只弹一下",
-    "tres 的 tr 同属一节，r 轻弹。honra 的 r 在 n 后，要颤动"
-   ],
-   "e": "tr 里的 r 轻弹。honra 的 r 在 n 后，要颤动。只数 r 会误判。",
-   "a": 2
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "分别读 para 中的 r 和 pelo 中的 l 时，舌尖怎样动作？",
-   "o": [
-    "先轻弹一下，再保持接触",
-    "先保持接触，再轻弹一下",
-    "两次都轻弹一下"
-   ],
-   "e": "para 的 r 一弹就离开。pelo 的 l 要保持接触，轻弹会变音。",
-   "a": 0
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "río 和 arroz 都有颤音，为什么一个写 r，一个写 rr？",
-   "o": [
-    "词首的颤音写 rr，两个元音之间写 r",
-    "词首写 r，两个元音之间的颤音写 rr",
-    "词首和两个元音之间的颤音都写 rr"
-   ],
-   "e": "río 的词首 r 已读颤音。arroz 在元音之间若只写 r 就读单击。",
-   "a": 1
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "El arroz está rico, ___ el café no.（米饭好吃，可咖啡不好喝。）",
-   "o": [
-    "perro",
-    "carro",
-    "pero"
-   ],
-   "e": "用 pero 转折，中间的 r 轻弹。perro 和 carro 都是名词。",
-   "a": 2
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Yo ___ por la calle.（我在街上跑。用 correr 的现在时填空。）",
-   "a": [
-    "corro"
-   ],
-   "e": "主语 yo 配 corro。两个元音之间要保留 rr 的颤音，写成 coro 就变成“合唱”。"
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Yo corro, pero ___ no.（我跑，但他不跑。填主语代词。）",
-   "a": [
-    "él"
-   ],
-   "e": "él 指“他”，漏掉符号就成了定冠词 el。corro 的 rr 连续颤，pero 的 r 只轻弹一下。"
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Una ___ para el médico.（给医生的一封信。填“信”。）",
-   "a": [
-    "carta"
-   ],
-   "e": "carta 的 r 后面是 t，只写一个 r。rr 用在两个元音之间，写成 carrta 会拼错。"
-  },
-  {
-   "l": 3,
-   "t": "tr",
-   "zh": "这是一列红色的火车。",
-   "a": [
-    "Es un tren rojo.",
-    "Este es un tren rojo."
-   ],
-   "e": "este 在现场指认时可以省掉。tren 的 tr 中 r 轻弹，rojo 的词首 r 要颤动，两处都写单个 r。"
-  },
-  {
-   "l": 3,
-   "t": "tr",
-   "zh": "我的衣服挺贵的。",
-   "a": [
-    "Mi ropa es cara.",
-    "Mi ropa es muy cara."
-   ],
-   "e": "ropa 是阴性，形容词用 cara，可加 muy 加强语气。ropa 的词首 r 颤动，cara 的词中 r 只弹一下。"
-  },
-  {
-   "l": 3,
-   "t": "o",
-   "a": "El tren pasa por la ciudad.",
-   "zh": "火车经过这座城市。",
-   "e": "用 pasa por 引出经过的地方。tren 的 tr 要放在同一音节里，舌尖轻弹一下即可，卷舌会改变发音。"
-  },
-  {
-   "l": 3,
-   "t": "o",
-   "a": "La ropa roja está en casa.",
-   "zh": "红色的衣服在家里。",
-   "e": "roja 放在 ropa 后修饰衣服，词尾跟着用 a。两词的开头都只写 r，读时都要让舌尖颤动。"
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "在 z 和 e、i 前的 c 都读 /s/ 的地区，cerveza 和 cuchara 的词首分别读什么音？",
-   "o": [
-    "/s/、/s/",
-    "/s/、/k/",
-    "/k/、/s/"
-   ],
-   "e": "这里 c 遇 e 读 /s/，遇 u 读 /k/。把两处都读成 /s/ 会错。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "同时练读 guitarra 和 ojo 时，哪条发音笔记正确？",
-   "o": [
-    "gui 的 u 要读出来，ojo 的 j 读喉音",
-    "gui 的 u 不发音，ojo 的 j 读喉音",
-    "gui 的 u 不发音，ojo 的 j 也不发音"
-   ],
-   "e": "gui 的 u 用来保留 /g/，自身不发音。ojo 的 j 要读出喉音。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "mañana 的第二节、第三节分别以什么辅音开头？",
-   "o": [
-    "/ɲ/、/n/",
-    "/n/、/ɲ/",
-    "/n/、/n/"
-   ],
-   "e": "ma-ña-na 的第二节用 ñ，第三节用 n。把 ñ 读成 n 会丢掉区别。",
-   "a": 0
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "在 ll 和元音前的 y 同音的地区，哪一对词开头的辅音相同？",
-   "o": [
-    "llave 和 lago",
-    "llave 和 jamón",
-    "llave 和 yo"
-   ],
-   "e": "ll 和 y 在此同音。lago 以 l 起头，jamón 以喉音起头。",
-   "a": 2
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "hijo 和 ojo 里都能听到类似哈气的音。这个音分别由哪个字母表示？",
-   "o": [
-    "h 和 o",
-    "h 和 j",
-    "j 和 j"
-   ],
-   "e": "两词的喉音都由 j 表示。h 自身不发音，o 是元音。",
-   "a": 2
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "Mi ___ está en casa.（我的钥匙在家。填“钥匙”。）",
-   "a": [
-    "llave"
-   ],
-   "e": "llave 表示钥匙。很多地区把 ll 读得和元音前的 y 一样，按听感写成 yave 会拼错。"
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "Yo ___ jamón.（我吃火腿。用 comer 的现在时填空。）",
-   "a": [
-    "como"
-   ],
-   "e": "主语 yo 配 como，写成 come 就用错了人称。c 后面是 o，读 /k/。"
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "—¿Cerveza? —No, ___, por favor.（不要啤酒，请给我果汁。填饮料名称。）",
-   "a": [
-    "zumo"
-   ],
-   "e": "zumo 表示果汁，词首写 z。即使当地把 z 读成 /s/，写成 sumo 也会变成别的词。"
-  },
-  {
-   "l": 4,
-   "t": "tr",
-   "zh": "请给我一把勺子。",
-   "a": [
-    "Una cuchara, por favor.",
-    "Por favor, una cuchara."
-   ],
-   "e": "por favor 放在请求前后都可以。cuchara 是阴性，要用 una。词首 c 遇到 u 读 /k/，读成 /s/ 会用错规则。"
-  },
-  {
-   "l": 4,
-   "t": "tr",
-   "zh": "你明天在家吗？",
-   "a": [
-    "¿Mañana estás en casa?",
-    "¿Estás en casa mañana?"
-   ],
-   "e": "mañana 放在问句开头或末尾都自然。中间先写带波浪号的 ñ，再写 n，把两处都写成 n 会拼错。"
-  },
-  {
-   "l": 4,
-   "t": "o",
-   "a": "La llave está en el coche.",
-   "zh": "钥匙在车里。",
-   "e": "用 está en 接地点，coche 是阳性，要用 el。llave 开头的 ll 在多数地区与元音前的 y 同音，分成两个 l 会读错。"
-  },
-  {
-   "l": 4,
-   "t": "o",
-   "a": "Un cuchillo para el jamón, por favor.",
-   "zh": "请给我一把切火腿的刀。",
-   "e": "para el jamón 说明刀的用途。cuchillo 的词首 c 遇 u 读 /k/，jamón 的 j 读喉音，按汉语拼音读会变音。"
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "一口气读 el agua está buena 时，el 末尾的 l 和后面的哪个音连成一节？",
-   "o": [
-    "agua 里的 u",
-    "está 开头的 e",
-    "agua 开头的 a"
-   ],
-   "e": "l 接上紧邻的 a。连读不会跳过 a 去接后面的 u 或 e。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "轻快地连读 para Ana 时，词界上的两个 a 可以怎样读？",
-   "o": [
-    "在两个 a 中间停顿",
-    "把后一个 a 滑成 e",
-    "共用一个连续的 a"
-   ],
-   "e": "同一个 a 可以合读。中间停顿会切断连读，变成 e 会改音。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "读 El médico habla 时，哪一处符合元音接元音的连读条件？",
-   "o": [
-    "médico 和 habla 之间",
-    "两处都符合",
-    "El 和 médico 之间"
-   ],
-   "e": "habla 的 h 不读，o 可直接接 a。el 后面是辅音 m。",
-   "a": 0
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "先问 ¿El café está bueno?，再问 ¿Dónde está el café?。按本课的常见读法，两句末尾的语调分别怎样？",
-   "o": [
-    "先下降，后上扬",
-    "两句都上扬",
-    "先上扬，后下降"
-   ],
-   "e": "首句问好不好，通常上扬。次句问地点，通常下降。两句都扬会混淆问法。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "用感叹的语气欢迎一位男生回家，哪项的标点完整且匹配？",
-   "o": [
-    "Bienvenido a casa!",
-    "¡Bienvenido a casa?",
-    "¡Bienvenido a casa!"
-   ],
-   "e": "感叹句用 ¡ 开头、! 收尾。漏写开头会少一个符号，用 ? 会混用句式。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "Él ___ a casa.（他跑回家。用 correr 的现在时填空。）",
-   "a": [
-    "corre"
-   ],
-   "e": "él 配 corre，写成 corro 就变成了第一人称。说 corre a casa 时，corre 末尾的 e 和 a 接起来，停顿会破坏连读。"
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "Yo ___ español.（我说西班牙语。用 hablar 的现在时填空。）",
-   "a": [
-    "hablo"
-   ],
-   "e": "主语 yo 配 hablo，写成 habla 就用错了人称。hablo 和 español 连着说，两个词之间硬停会切断元音的衔接。"
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "¿___ un café?（你要喝杯咖啡吗？用 tomar 的 tú 形式填空。）",
-   "a": [
-    "Tomas"
-   ],
-   "e": "tú 配 tomas。漏掉 s 就用错了动词人称，也少了和 un 开头元音相连的辅音。"
-  },
-  {
-   "l": 5,
-   "t": "tr",
-   "zh": "打扰一下，你是医生吗？",
-   "a": [
-    "Perdón, ¿eres médico?",
-    "Perdón. ¿Tú eres médico?"
-   ],
-   "e": "用 Perdón 引起对方注意，eres 已经指“你”，也可明写 tú。¿ 放在实际问句的开头，句末通常上扬。"
-  },
-  {
-   "l": 5,
-   "t": "tr",
-   "zh": "晚上好。很高兴认识你。",
-   "a": [
-    "Buenas noches. Mucho gusto.",
-    "Buenas noches. Encantado.",
-    "Buenas noches. Encantada."
-   ],
-   "e": "晚上见面可用 Buenas noches，说成 buenas tardes 就成了下午问候。选 Encantado 或 Encantada 时，要看说话人的性别。"
-  },
-  {
-   "l": 5,
-   "t": "o",
-   "a": "¿Dónde está el tren?",
-   "zh": "火车在哪里？",
-   "e": "Dónde 放在问句开头，请对方说出地点，句末通常下降。está 和 el 连着读。开头漏掉 ¿ 会使标点不完整。"
-  },
-  {
-   "l": 5,
-   "t": "o",
-   "a": "En casa todo está bien.",
-   "zh": "家里一切都好。用地点开头。",
-   "e": "En casa 先交代地点，todo está bien 说明情况。todo 和 está 的邻接元音连着读，句末上扬容易听成在询问。"
   }
  ]
 }
