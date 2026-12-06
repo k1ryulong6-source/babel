@@ -18,7 +18,7 @@
 | | 6 | 阅读：Briefing for the North Entrance Reopening | |
 | 3.3 Part 5 语法进阶 | 1 | 根据 a number of／the number of 的含义选择单数或复数谓语 | either … or／neither … nor 连接一单一复的主语时，按靠近谓语的一项选择动词形式 |
 | | 2 | 按「再一个」「未特指的其他多个」「两者中剩下的一个」分别选择 another＋单数名词、other＋复数名词、the other＋单数名词 | 用 that of／those of 替代重复名词，使比较双方指向同类对象 |
-| | 3 | 根据不定式所修饰的名词是动作执行者还是承受者，选择 a technician assigned to inspect …／a lift scheduled to be inspected … 一类结构 | 改写句首分词短语的悬垂修饰，使其逻辑主语与主句主语一致 |
+| | 3 | 根据不定式所修饰的名词是动作执行者还是承受者，选择 a technician assigned to inspect …／a lift scheduled to be inspected … 一类结构 | with＋名词＋现在分词／过去分词表示伴随背景 |
 | | 4 | 根据先行词指人或指物及从句内的介词搭配，选择 in which／to whom 等结构 | 用逗号后的 which 指代前面整件事，并在从句中补充其结果或影响 |
 | | 5 | require／recommend 表达要求或建议时，在 that 从句中选择动词原形或 should＋动词原形 | Only after／Not until 引导的时间从句置于句首时，选择主句中「助动词＋主语＋动词原形」的语序，例如 Only after the audit ended ____ the team release the report? 去掉问号。 |
 | | 6 | 阅读：Supplier Approval and Inspection Policy | |
@@ -85,3 +85,6 @@
 
 - **3.7 与 3.8** 按单元目标重新分配商务词汇。3.7 第 1–3 课保留采购和物流，第 4 课加入应收、应付及发票处理，第 5 课加入调岗、招聘、试用期和离职通知期，阅读改为新仓库筹备。3.8 第 1–4 课依次改为市场营销、合同、制造和 IT，第 5 课练习软件验收与数据备份恢复，阅读改为工厂监控系统的推出。
 - **3.3** 第 5 课保留 require／recommend 的虚拟语气要点，将 prevent／enable 补语练习替换为 Only after／Not until 前置引起的主句倒装，并加入可用于 Part 5 的填空句框。第 5 课仍为两个要点。
+
+## 句型调整说明
+- en.3.3.3：原句型 C 的句首分词悬垂修饰及其改法已在 en.4.8.2 的要点 B 中作为新句型讲授。
