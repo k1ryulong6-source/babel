@@ -1,2353 +1,5866 @@
 {
  "id": "es.1.3",
  "title": "家人与身边的东西",
- "goal": "tener、物主形容词、形容词性数一致、hay、数字到 100",
+ "goal": "能看家庭树用 tener 介绍家人和表达饥饿或寒冷，用 mi(s)／tu(s)／su(s) 和配合性数的 nuestro／vuestro 说明归属，用名词后的形容词及名词前的 buen／gran 描述人物与事物，用 hay 引入物品并用 estar 说明位置，读写 21–100 并读懂家庭短文《Mi familia》。",
  "lessons": [
   {
    "id": "es.1.3.1",
-   "title": "家人与 tener",
+   "title": "Tengo dos hermanos",
+   "goal": "能看家庭树，用 tener 的现在时介绍家人，辨认混合性别的 padres、hermanos 和 hijos，并看情境图用 Tengo hambre 或 Tengo frío 说出自己的感受。",
+   "pre": [
+    "es.1.2.2 已练过按人称选用 ser 的现在时形式，并从上下文判断省略的主语。",
+    "es.1.2.3–es.1.2.4 已练过名词和冠词的性数配合。",
+    "es.1.2.5 已学年龄问答 ¿Cuántos años tienes? 和 Tengo … años，以及 0–20 的数字。"
+   ],
+   "scope": "用 tener 的六种常见现在时形式介绍家人，根据家庭树确认 padres、hermanos、hijos 指哪些人。看情境图，用第一人称说 Tengo hambre 或 Tengo frío。练习六个核心词，在语篇中认读 familia、abuela、juntos。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在家庭介绍和生活情境中用对 tener、padre、madre、hermano、hijo、hambre。"
+    },
+    {
+     "id": "B",
+     "can": "按人称选用 tener 的现在时形式介绍家人，并从家庭树辨认 padres、hermanos、hijos 所指的混合性别群体。"
+    },
+    {
+     "id": "C",
+     "can": "根据情境图，用 Tengo hambre 或 Tengo frío 描述自己的身体感受。"
+    }
+   ],
+   "core": [
+    "tener",
+    "padre",
+    "madre",
+    "hermano",
+    "hijo",
+    "hambre"
+   ],
+   "gloss": [
+    "familia",
+    "abuela",
+    "juntos"
+   ],
+   "points": [
+    "tener 的现在时形式是 yo tengo、tú tienes、él／ella／usted tiene、nosotros／nosotras tenemos、vosotros／vosotras tenéis、ellos／ellas／ustedes tienen。",
+    "动词形式跟着句子的主语走。Rosa y Luis tienen tres hijos 里的 tienen 跟 Rosa y Luis 配合。上下文清楚时，可以说 Tienen tres hijos。",
+    "一对父母可以合称 padres，兄弟姐妹中有男有女时可合称 hermanos，儿女中有男有女时可合称 hijos。看家庭树时，先确定是谁的父母、兄弟姐妹或子女。",
+    "饿了说 Tengo hambre，觉得冷说 Tengo frío。这两句都可以省略 yo。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "你有兄弟姐妹吗？",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "说 «Soy estudiante» 的人在介绍谁？",
+     "o": [
+      "对方",
+      "说话人自己",
+      "第三个人"
+     ],
+     "a": 1,
+     "why": [
+      "介绍对方可以说 «Eres estudiante»。",
+      "soy 对应 yo，句中省略了 yo。",
+      "介绍第三个人可以说 «Es estudiante»。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "用学过的固定问句问同学的年龄，只填动词。«¿Cuántos años ___?»",
+     "a": [
+      "tienes"
+     ],
+     "e": "对熟悉的同学问年龄，可以说 «¿Cuántos años tienes?»。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "把 «una profesora» 改成表示两位女教师的词组。",
+     "o": [
+      "dos profesor",
+      "dos profesores",
+      "dos profesoras"
+     ],
+     "a": 2,
+     "why": [
+      "dos 后面的可数名词用复数。",
+      "profesores 是阳性复数。",
+      "profesora 加 -s 变成阴性复数 profesoras。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "萨拉在公园帮忙拍照。尼科说的 dos hermanos 指哪两个人？",
+     "o": [
+      "罗莎和路易斯",
+      "伊娃和莱奥",
+      "莱奥和尼科"
+     ],
+     "a": 1,
+     "why": [
+      "罗莎和路易斯在尼科的父母一栏。",
+      "在尼科的那一层，伊娃和莱奥是他提到的兄弟姐妹。",
+      "尼科是说话人，他数的是自己的兄弟姐妹。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Tienes hermanos?",
-       "你有兄弟姐妹吗？"
+       "Una foto en el parque",
+       "在公园拍张照"
       ],
       [
-       "B",
-       "Sí, tengo dos hermanos: un hermano y una hermana.",
-       "有，两个：一个哥哥一个姐姐。"
+       "Rosa (madre) + Luis (padre) → Eva (hija), Leo (hijo) y Nico (hijo)",
+       "家庭树上，母亲罗莎和父亲路易斯的下一层是女儿伊娃、儿子莱奥和儿子尼科。"
       ],
       [
-       "A",
-       "¿Y tus padres?",
-       "你父母呢？"
+       "Sara — ¿Tienes hermanos, Nico?",
+       "萨拉 — 尼科，你有兄弟姐妹吗？"
       ],
       [
-       "B",
-       "Viven en Pekín. Tengo que llamarlos hoy.",
-       "住在北京。我今天得给他们打电话。"
+       "Nico — Sí, tengo dos hermanos. Son Eva y Leo.",
+       "尼科 — 有，我有两个兄弟姐妹，是伊娃和莱奥。"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊娃说 «Tienen tres hijos»。她说谁有三个孩子？",
+     "o": [
+      "罗莎和路易斯",
+      "伊娃和莱奥",
+      "尼科和奶奶"
      ],
-     "note": "tener 是西语里最忙的动词之一：有、几岁、饿、渴、冷、必须……都靠它。"
-    },
-    {
-     "t": "word",
-     "w": "familia"
-    },
-    {
-     "t": "word",
-     "w": "padre"
-    },
-    {
-     "t": "word",
-     "w": "madre"
-    },
-    {
-     "t": "word",
-     "w": "hijo"
-    },
-    {
-     "t": "word",
-     "w": "hermano"
-    },
-    {
-     "t": "word",
-     "w": "abuelo"
-    },
-    {
-     "t": "key",
-     "title": "tener：有，以及“有饿、有冷”",
-     "what": [
-      "tener 现在时：<b>tengo, tienes, tiene, tenemos, tenéis, tienen</b>（yo 形不规则，e → ie）",
-      "“有”：Tengo dos hermanos. ¿Tienes coche?",
-      "身体感觉用 tener + 名词：<b>tener hambre</b> 饿、<b>sed</b> 渴、<b>frío</b> 冷、<b>calor</b> 热、<b>sueño</b> 困、<b>prisa</b> 急、<b>miedo</b> 怕",
-      "<b>tener que + 动词原形</b> = 必须：Tengo que trabajar."
-     ],
+     "a": 0,
      "why": [
-      "西语把饥饿、寒冷看成“拥有的一种状态”，所以说“我有饿”。很多感觉词是<b>名词</b>，所以前面用 mucho / mucha：Tengo mucha hambre（我很饿）。"
+      "上一句刚介绍罗莎和路易斯，tienen 的主语就是他们。",
+      "伊娃和莱奥是三个孩子中的两位。",
+      "尼科接下来请奶奶来拍照。"
      ],
-     "zh": [
-      "中文“我饿了”“我冷”是形容词，很多人直译成 <s>Estoy hambre</s>、<s>Soy frío</s>。记住：感觉 → tener + 名词。"
+     "lines": [
+      [
+       "Sara — ¿Y los padres de Nico?",
+       "萨拉 — 尼科的父母呢？"
+      ],
+      [
+       "Eva — Son Rosa y Luis. Tienen tres hijos.",
+       "伊娃 — 是罗莎和路易斯。他们有三个孩子。"
+      ],
+      [
+       "Nico — Abuela, ¿una foto con la familia?",
+       "尼科 — 奶奶，要不要来拍张全家福？"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "拍照前，莱奥为什么问有没有三明治？",
+     "o": [
+      "他想给伊娃拿一个",
+      "他想把三明治拍进照片",
+      "他饿了"
+     ],
+     "a": 2,
+     "why": [
+      "路易斯说三明治是给莱奥的。",
+      "莱奥问三明治之前先说了自己的感受。",
+      "«Tengo hambre» 表示莱奥觉得饿。"
+     ],
+     "lines": [
+      [
+       "Leo — Tengo hambre. ¿Un bocadillo?",
+       "莱奥 — 我饿了。有三明治吗？"
+      ],
+      [
+       "Luis — Sí, un bocadillo para Leo.",
+       "路易斯 — 有，给莱奥一个三明治。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "萨拉招呼大家站到一起时，谁说自己冷？",
+     "o": [
+      "莱奥",
+      "伊娃",
+      "萨拉"
+     ],
+     "a": 1,
+     "why": [
+      "莱奥刚才说自己饿了。",
+      "«¡Tengo frío!» 是伊娃说的。",
+      "萨拉在招呼大家站到一起。"
+     ],
+     "lines": [
+      [
+       "Sara — ¡Todos juntos, por favor!",
+       "萨拉 — 请大家站到一起！"
+      ],
+      [
+       "Eva — ¡Tengo frío!",
+       "伊娃 — 我好冷！"
+      ],
+      [
+       "Sara — Una foto y al coche.",
+       "萨拉 — 拍一张就去车上。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "尼科说 «Tengo dos hermanos»。伊娃谈到罗莎和路易斯时说 «Tienen tres hijos»。两句省略的主语依次是什么？",
+     "o": [
+      "tú；nosotros",
+      "él；vosotros",
+      "yo；ellos"
+     ],
+     "a": 2,
+     "why": [
+      "tú 对应 tienes，nosotros 对应 tenemos。",
+      "él 对应 tiene，vosotros 对应 tenéis。",
+      "tengo 对应说话人自己，tienen 在这里对应罗莎和路易斯两个人。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "家庭树上是罗莎和路易斯 → 伊娃、莱奥、尼科。从莱奥的角度看，«padres» 和 «hermanos» 依次指哪两组人？",
+     "o": [
+      "罗莎和路易斯；伊娃和尼科",
+      "罗莎和伊娃；路易斯和尼科",
+      "罗莎和路易斯；伊娃和莱奥"
+     ],
+     "a": 0,
+     "why": [
+      "罗莎和路易斯是莱奥的父母，伊娃和尼科是他的兄弟姐妹。",
+      "伊娃和莱奥同辈，路易斯是莱奥的父亲。",
+      "莱奥在数自己的兄弟姐妹时，指的是伊娃和尼科。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "按人称选 tener 的形式",
+     "ask": {
+      "t": "f",
+      "q": "两位家长一起介绍自己的孩子。«Nosotros ___ dos hijos.» 只填 tener 的形式。",
+      "a": [
+       "tenemos"
+      ],
+      "e": "nosotros 对应 tenemos。"
+     },
+     "body": [
+      "一个人说自己用 <b>tengo</b>，对熟悉的一人说话用 <b>tienes</b>，说 él／ella 或称呼 usted 用 <b>tiene</b>。",
+      "nosotros／nosotras 用 <b>tenemos</b>，vosotros／vosotras 用 <b>tenéis</b>，ellos／ellas／ustedes 用 <b>tienen</b>。",
+      "先找谁有家人，再选动词。用哪个形式取决于主语。上下文已经说明是谁时，可以省略主语。"
      ],
      "ex": [
       [
-       "Tengo mucha hambre.",
-       "我很饿。"
+       "Tiene dos hijos.",
+       "她有两个孩子。"
       ],
       [
-       "¿Tienes frío?",
-       "你冷吗？"
-      ],
-      [
-       "Tenemos prisa.",
-       "我们赶时间。"
-      ],
-      [
-       "Ella tiene que trabajar hoy.",
-       "她今天得上班。"
+       "Vosotros tenéis una hermana.",
+       "你们有一位姐妹。"
       ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "家庭树里的混合性别群体",
+     "ask": {
+      "t": "c",
+      "q": "家庭树上，梅塞和保罗有一儿一女。哪个词可以合称这两个孩子？",
+      "o": [
+       "hijas",
+       "hijos",
+       "padres"
+      ],
+      "a": 1,
+      "why": [
+       "hijas 表示女儿们。",
+       "一个儿子和一个女儿可以合称 hijos。",
+       "padres 在这棵树里指梅塞和保罗。"
+      ]
+     },
+     "body": [
+      "<b>padre</b> 是父亲，<b>madre</b> 是母亲。家庭树上一位父亲和一位母亲合起来可以叫 <b>padres</b>。",
+      "<b>hermano／hermana</b> 指兄弟或姐妹，<b>hijo／hija</b> 指儿子或女儿。组里有男有女时，可以用 <b>hermanos</b> 或 <b>hijos</b> 合称。",
+      "同一组人可以是父母的 <b>hijos</b>，也是某位孩子的 <b>hermanos</b>。先看这组人跟谁的关系。"
      ],
-     "err": [
+     "ex": [
       [
+       "Rosa y Luis son los padres de Eva.",
+       "罗莎和路易斯是伊娃的父母。"
+      ],
+      [
+       "Nico tiene dos hermanos, Eva y Leo.",
+       "尼科有两个兄弟姐妹，伊娃和莱奥。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 tengo 说自己饿了或冷了",
+     "ask": {
+      "t": "c",
+      "q": "图卡［🥣 午饭还没吃，人物捂着肚子看食物］。如果你是图中人物，你会说哪句？",
+      "o": [
+       "Tengo frío.",
        "Estoy hambre.",
-       "Tengo hambre.",
-       ""
+       "Tengo hambre."
       ],
-      [
-       "Tengo muy hambre.",
-       "Tengo mucha hambre.",
-       "hambre 是名词，用 mucha"
-      ],
-      [
-       "Tengo trabajar.",
-       "Tengo que trabajar.",
-       "必须 = tener que"
+      "a": 2,
+      "why": [
+       "这句话表示觉得冷。",
+       "hambre 是名词，这里用 tener 来表达感受。",
+       "图里的人想吃东西，可以说 «Tengo hambre»。"
       ]
-     ],
-     "sum": "<b>饿渴冷热困急怕：tener + 名词</b>；必须：tener que + 原形。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "Nosotros ___ tres hijos.",
-       "o": [
-        "tengo",
-        "tienes",
-        "tenemos",
-        "tienen"
-       ],
-       "a": 2,
-       "e": "nosotros（我们）→ tenemos。tengo 是 yo，tienes 是 tú，tienen 是 ellos / ustedes。"
-      },
-      {
-       "t": "c",
-       "q": "“我很饿”：",
-       "o": [
-        "Estoy hambre.",
-        "Tengo hambre.",
-        "Soy hambre.",
-        "Hay hambre."
-       ],
-       "a": 1,
-       "e": "饿、渴、冷、热、困在西语里是“有”：Tengo hambre。不能用 estar 或 ser，hay 是“存在”。"
-      },
-      {
-       "t": "c",
-       "q": "Ella ___ que trabajar hoy.",
-       "o": [
-        "tengo",
-        "tiene",
-        "es",
-        "está"
-       ],
-       "a": 1,
-       "e": "tener que + 动词原形 = 必须：Ella tiene que trabajar。ella 用第三人称 tiene；ser、estar 没有这个用法。"
-      },
-      {
-       "t": "f",
-       "q": "¿___ (tú) hermanos?",
-       "a": [
-        "Tienes"
-       ]
-      },
-      {
-       "t": "tr",
-       "zh": "我很冷。",
-       "a": [
-        "Tengo mucho frío.",
-        "Tengo frío."
-       ]
-      }
-     ]
-    },
-    {
-     "t": "word",
-     "w": "tío"
-    },
-    {
-     "t": "word",
-     "w": "primo"
-    },
-    {
-     "t": "word",
-     "w": "esposo"
-    },
-    {
-     "t": "word",
-     "w": "tener"
-    },
-    {
-     "t": "key",
-     "title": "阳性复数可以包括男女：padres、hermanos、hijos",
-     "what": [
-      "<b>padres</b> = 父母（不只是“爸爸们”）",
-      "<b>hermanos</b> = 兄弟姐妹　<b>hijos</b> = 子女　<b>abuelos</b> = 祖父母",
-      "只要一群人里有男有女，就用阳性复数；只有全是女性才用阴性复数（hermanas）。"
-     ],
-     "why": [
-      "这是西语语法“阳性复数作为默认”的规则，和 nosotros / ellos 一样。"
-     ],
-     "zh": [
-      "中文“兄弟姐妹”“父母”是两个字合起来，西语用一个阳性复数词就表示了。听到 mis padres 不要理解成“我的两个爸爸”。"
+     },
+     "body": [
+      "<b>Tengo hambre</b> 表示我饿了，<b>Tengo frío</b> 表示我觉得冷。",
+      "这两种基本说法都用 <b>tengo + 名词</b>，名词前省去冠词。要强调感受是谁的，也可以说出 <b>yo</b>。",
+      "<b>hambre</b> 开头的 h 静音，<b>frío</b> 要把重音读在 í 上。"
      ],
      "ex": [
       [
-       "Mis padres viven en Pekín.",
-       "我父母住在北京。"
+       "Tengo hambre.",
+       "我饿了。"
       ],
       [
-       "¿Tienes hijos? — Sí, un hijo y una hija.",
-       "你有孩子吗？——有，一儿一女。"
+       "¡Tengo frío!",
+       "我好冷！"
       ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "家庭树上是西尔维娅和奥马尔 → 女儿安娜、儿子马特奥。哪句准确介绍这两位家长？",
+     "o": [
+      "Tienen dos hijas.",
+      "Tienen tres hijos.",
+      "Tienen dos hijos."
      ],
-     "err": [
-      [
-       "mis padre y madre",
-       "mis padres",
-       ""
-      ]
+     "a": 2,
+     "why": [
+      "安娜是女孩，马特奥是男孩。",
+      "图上标了两个孩子。",
+      "西尔维娅和奥马尔对应 tienen，一儿一女可以合称 dos hijos。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "图卡［🧣 在站台等车，你一边裹紧围巾一边发抖］。你会说哪句？",
+     "o": [
+      "Tengo frío.",
+      "Tengo hambre.",
+      "Tienes frío."
      ],
-     "sum": "<b>padres 父母，hermanos 兄弟姐妹，hijos 子女</b>。",
-     "drill": [
+     "a": 0,
+     "why": [
+      "你在说自己冷，用 «Tengo frío»。",
+      "这句话表示自己饿了。",
+      "tienes 是在说对方的感受，题目问你自己的感受。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "修正 «Tú tiene una hermana» 的动词，只填一词。Tú ___ una hermana.",
+     "a": [
+      "tienes"
+     ],
+     "e": "tú 对应 tienes，句尾的 una hermana 说明有谁。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "姐妹俩一起介绍她们的兄弟。把 «Nosotras tienen dos hermanos» 的动词改正确。Nosotras ___ dos hermanos.",
+     "a": [
+      "tenemos"
+     ],
+     "e": "nosotras 和 nosotros 都用 tenemos。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "你对两位家长用 ustedes 称呼。原句是 «Ustedes tenéis dos hijos.»",
+     "ins": "只改动词，保留原来的主语和词序。",
+     "a": [
+      "Ustedes tienen dos hijos."
+     ],
+     "need": [
       {
-       "t": "c",
-       "q": "mis padres 的意思是？",
-       "o": [
-        "我的爸爸们",
-        "我的父母",
-        "我的祖父母"
-       ],
-       "a": 1,
-       "e": "padres 是阳性复数，既可以指“爸爸们”，日常几乎总是“父母”。祖父母是 abuelos。"
-      },
-      {
-       "t": "c",
-       "q": "hermanos 可以指？",
-       "o": [
-        "只有兄弟",
-        "兄弟姐妹",
-        "只有姐妹"
-       ],
-       "a": 1,
-       "e": "阳性复数可以包括男女：hermanos = 兄弟姐妹（或只有兄弟）。只说姐妹用 hermanas。"
-      },
-      {
-       "t": "tr",
-       "zh": "你有兄弟姐妹吗？",
-       "a": [
-        "¿Tienes hermanos?"
-       ]
+       "re": "\\b[Tt]ienen\\b",
+       "label": "ustedes 对应 tienen"
       }
+     ],
+     "e": "把 tenéis 改成 tienen。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "你想对同伴说自己饿了。原句是 «Estoy hambre.»",
+     "ins": "用 tener 改正，只替换动词。",
+     "a": [
+      "Tengo hambre."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]engo\\b",
+       "label": "用 tengo 说自己的感受"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ee]stoy\\s+[Hh]ambre\\s*[.!]?\\s*$",
+       "hint": "hambre 是名词，说自己饿了用 «Tengo hambre»。"
+      }
+     ],
+     "e": "把 estoy 改成 tengo。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "原句用 ustedes 称呼两人，动词是 tienen。现在改用 vosotras。Vosotras ___ dos hermanos.",
+     "a": [
+      "tenéis",
+      "teneis"
+     ],
+     "e": "vosotras 对应 tenéis，规范拼写在 é 上标重音。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "f",
+     "q": "家谱卡上，莉娜有一位哥哥和一位妹妹。用一个复数词补全她的介绍。Tengo dos ___.",
+     "a": [
+      "hermanos"
+     ],
+     "e": "一位哥哥和一位妹妹可以合称 «dos hermanos»。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "课后训练",
+     "q": "图卡［🍽️ 训练结束，你摸着肚子盯着晚饭］。用 tener 和 hambre 给队友发一句话，说说你现在的感受。",
+     "need": [
+      {
+       "re": "\\b[Tt]engo\\b",
+       "label": "用 tengo 说自己的感受"
+      },
+      {
+       "re": "\\b[Hh]ambre\\b",
+       "label": "用 hambre 表示饥饿"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*¡?\\s*(?:[Yy]o\\s+)?[Ee]stoy\\s+[Hh]ambre\\s*[.!]?\\s*$",
+       "hint": "说自己饿了用 «Tengo hambre»。"
+      }
+     ],
+     "model": "Tengo hambre.",
+     "e": "也可以说 «Yo tengo hambre»。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "报名资料卡上，卡门要介绍露西亚有一个儿子。把 «Lucía tienes un hijo» 的动词改正确。Lucía ___ un hijo.",
+     "a": [
+      "tiene"
+     ],
+     "e": "Lucía 是第三人称单数，动词用 tiene。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "家庭树上是安娜和迭戈 → 伊萨和胡安。谁可以说 «Ana y Diego son los padres» 来介绍自己的父母？",
+     "o": [
+      "伊萨和胡安",
+      "安娜和迭戈",
+      "只有伊萨"
+     ],
+     "a": 0,
+     "why": [
+      "伊萨和胡安都在安娜与迭戈的子女一栏。",
+      "安娜和迭戈是图中的两位家长。",
+      "胡安和伊萨是同一对父母的孩子。"
      ]
     },
     {
-     "t": "word",
-     "w": "tener hambre",
-     "s": [
-      [
-       "",
-       "饿"
-      ]
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "新同学聊天",
+     "q": "同桌的资料卡上「兄弟姐妹」一栏空着。用熟人称呼 tú 对应的 tener 形式和 hermanos，问同桌有没有兄弟姐妹。tú 可以省略。",
+     "need": [
+      {
+       "re": "\\b[Tt]ienes\\b",
+       "label": "用 tienes 向同桌提问"
+      },
+      {
+       "re": "\\b[Hh]ermanos\\b",
+       "label": "问的是兄弟姐妹"
+      },
+      {
+       "re": "\\?",
+       "label": "写成问句"
+      }
      ],
-     "x": [
-      "Tengo mucha hambre.",
-      "我很饿。"
+     "model": "¿Tienes hermanos?",
+     "e": "说出 tú 时，可以说 «¿Tú tienes hermanos?»。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "他有一个女儿。用 tener 和 hija，可以省略主语。",
+     "a": [
+      "Tiene una hija.",
+      "Él tiene una hija.",
+      "El tiene una hija.",
+      "Tiene una hija él.",
+      "Tiene una hija el.",
+      "Una hija tiene.",
+      "Una hija tiene él.",
+      "Una hija tiene el."
      ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "tener que + inf.",
-     "s": [
-      [
-       "",
-       "不得不……"
-      ]
+     "need": [
+      {
+       "re": "\\b[Tt]iene\\b",
+       "label": "用第三人称单数 tiene"
+      },
+      {
+       "re": "\\b[Hh]ija\\b",
+       "label": "用 hija 表示女儿"
+      }
      ],
-     "x": [
-      "Tengo que estudiar.",
-      "我得学习。"
+     "e": "él 对应 tiene，女儿是 una hija。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "图上，奥马尔和卢斯有一个儿子和一个女儿。原句是 «Omar y Luz tienen dos hijas.»",
+     "ins": "只改最后一个词，让句子符合家庭树。",
+     "a": [
+      "Omar y Luz tienen dos hijos."
      ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "¿Tienes hermanos?",
-     "s": [
-      [
-       "",
-       "你有兄弟姐妹吗？"
-      ]
+     "need": [
+      {
+       "re": "\\b[Hh]ijos\\b",
+       "label": "有男有女的一组子女可以用 hijos 合称"
+      }
      ],
-     "tt": "常用表达",
-     "sp": true
+     "e": "把 hijas 改为 hijos，保留主语对应的 tienen。"
     },
     {
-     "t": "speak",
-     "text": "Tengo dos hermanos y mis padres viven en Pekín.",
-     "zh": "我有两个兄弟姐妹，我父母住在北京。",
-     "focus": "tengo 的 g 是硬音"
-    },
-    {
-     "t": "o",
-     "a": "Tengo que estudiar.",
-     "zh": "我得学习。"
-    },
-    {
-     "t": "dict",
-     "a": "Tengo que estudiar."
-    },
-    {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：tener（tengo, tienes, tiene…）：有；饿 / 渴 / 冷 / 热 / 困 / 急 = tener + 名词；必须 = tener que + 原形。",
-      "<b>重点</b>：padres 父母、hermanos 兄弟姐妹、hijos 子女。"
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "朋友在球场边发来 «¡Tengo frío!»。哪一幅图对应这条消息？",
+     "o": [
+      "🥪 他盯着午饭，摸着肚子。",
+      "🧣 他抱紧双臂，冻得发抖。",
+      "👋 他对着朋友挥手告别。"
+     ],
+     "a": 1,
+     "why": [
+      "饿了可以说 «Tengo hambre»。",
+      "«Tengo frío» 表示说话人觉得冷。",
+      "挥手告别时可以说 «Hasta luego»。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "两位家长一起给相册配一句话，介绍他们有一儿一女。哪句符合图中的关系和说话人的身份？",
+     "o": [
+      "Tenemos dos hijos.",
+      "Tienen dos hijos.",
+      "Tenemos dos hijas."
+     ],
+     "a": 0,
+     "why": [
+      "两人一起说自己，用 tenemos，一儿一女合称 hijos。",
+      "tienen 在这里适合由别人介绍这两位家长。",
+      "dos hijas 指两个女儿，图中是一儿一女。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "拍照后给朋友发消息",
+     "n": 3,
+     "prompt": "你是尼科。家庭树上，罗莎和路易斯有三个孩子，伊娃、莱奥和你。给朋友发三条短消息，每条单独一行，都用 tener。第一条用混合性别的复数说你有两个兄弟姐妹。第二条用混合性别的复数说罗莎和路易斯有三个孩子。第三条看图［🥪 照片拍完后，你摸着肚子看三明治］，说出你自己的感受。",
+     "need": [
+      {
+       "re": "(?=[^.!?\\r\\n]*\\b(?:[Dd]os|2)\\b)(?=[^.!?\\r\\n]*\\b[Hh]ermanos\\b)[^.!?\\r\\n]*\\b[Tt]engo\\b",
+       "label": "用 tengo 说自己有两个兄弟姐妹"
+      },
+      {
+       "re": "(?=[^.!?\\r\\n]*\\b(?:[Tt]res|3)\\b)(?=[^.!?\\r\\n]*\\b[Hh]ijos\\b)[^.!?\\r\\n]*\\b[Tt]ienen\\b",
+       "label": "用 tienen 说两位家长有三个孩子"
+      },
+      {
+       "re": "(?=[^.!?\\r\\n]*\\b[Hh]ambre\\b)[^.!?\\r\\n]*\\b[Tt]engo\\b",
+       "label": "用 tengo 和 hambre 说自己饿了"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Rr]osa\\s+y\\s+[Ll]uis\\s+[Tt]iene\\b",
+       "hint": "罗莎和路易斯是两个人，这里用 tienen。"
+      },
+      {
+       "re": "(?:^|[.!?\\r\\n])\\s*¡?\\s*(?:[Yy]o\\s+)?[Ee]stoy\\s+[Hh]ambre\\s*(?:[.!?\\r\\n]|$)",
+       "hint": "说自己饿了用 «Tengo hambre»。"
+      }
+     ],
+     "model": "Tengo dos hermanos.\nRosa y Luis tienen tres hijos.\n¡Tengo hambre!"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈检查三条消息，在原输入框里修订后再提交。",
+     "check": [
+      "第一条是尼科介绍自己，用 tengo。伊娃和莱奥合称 hermanos。",
+      "第二条说的是罗莎和路易斯，用 tienen。三个孩子中有男有女，用 hijos。",
+      "第三条写尼科自己的感受。根据捂肚子、看三明治的线索，用 tengo 和 hambre。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "亲子活动报名留言",
+     "q": "报名卡上，两位家长玛尔塔和巴勃罗有一儿一女。替两人一起写一句留言，用「我们」对应的 tener 形式和混合性别的复数，说他们共有几个孩子。",
+     "need": [
+      {
+       "re": "\\b[Tt]enemos\\b",
+       "label": "两位家长共同发言用 tenemos"
+      },
+      {
+       "re": "\\b(?:[Dd]os|2)\\b",
+       "label": "写出两个孩子"
+      },
+      {
+       "re": "\\b[Hh]ijos\\b",
+       "label": "用 hijos 合称一儿一女"
+      }
+     ],
+     "model": "Tenemos dos hijos.",
+     "e": "两位家长也可以写 «Nosotros tenemos dos hijos»。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "家庭登记卡上，米格尔是露娜的父亲，艾琳是露娜的母亲。按米格尔、艾琳的顺序选标签。",
+     "o": [
+      "hijo、hija",
+      "madre、padre",
+      "padre、madre"
+     ],
+     "a": 2,
+     "why": [
+      "hijo 和 hija 是儿子和女儿。",
+      "这两个词的顺序对应母亲、父亲。",
+      "padre 对应父亲米格尔，madre 对应母亲艾琳。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "家庭树上是莉迪娅和保罗 → 女儿努丽娅、儿子马科斯、女儿莉娅。莉娅把照片分成三组。① 莉迪娅和保罗 ② 努丽娅和马科斯 ③ 努丽娅、马科斯和莉娅。哪组标签依次配对正确？",
+     "o": [
+      "① padres ② hermanos ③ hijos",
+      "① hermanos ② hijos ③ padres",
+      "① padres ② padres ③ hermanos"
+     ],
+     "a": 0,
+     "why": [
+      "第一组是莉娅的父母，第二组是她的兄弟姐妹，第三组是两位家长的子女。",
+      "第一组是上一代的两位家长。",
+      "第二组和莉娅同辈，第三组包括莉娅本人，是两位家长的子女。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "清晨的校门口",
+     "q": "图卡［🧤 你在校门口等同学，缩着脖子，手冻得发抖］。同学问你怎么了。用 tener 和 frío 回一句，说自己的感受。",
+     "need": [
+      {
+       "re": "\\b[Tt]engo\\b",
+       "label": "用 tengo 说自己的感受"
+      },
+      {
+       "re": "\\b[Ff]r[ií]o\\b",
+       "label": "用 frío 表示觉得冷"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*¡?\\s*[Yy]o\\s+[Tt]iene(?:n|s)?\\s+[Ff]r[ií]o\\s*[.!]?\\s*$",
+       "hint": "yo 对应 tengo，可以说 «Yo tengo frío»。"
+      }
+     ],
+     "model": "¡Tengo frío!",
+     "e": "规范拼写是 frío，重音在 í 上。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "一位家长在报名卡上写了 «Clara y yo tiene una hija.»",
+     "ins": "只改动词，保留原句的人物和家庭关系。",
+     "a": [
+      "Clara y yo tenemos una hija."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]enemos\\b",
+       "label": "Clara y yo 对应第一人称复数 tenemos"
+      }
+     ],
+     "e": "Clara y yo 包括说话人自己，动词用 tenemos。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "给笔友写个人简介",
+     "q": "资料卡上，你有一位姐姐。用 tener 和 hermana 给笔友写一句话，介绍这位家人。",
+     "need": [
+      {
+       "re": "\\b[Tt]engo\\b",
+       "label": "用 tengo 介绍自己的家人"
+      },
+      {
+       "re": "\\b[Hh]ermana\\b",
+       "label": "用 hermana 指一位姐妹"
+      }
+     ],
+     "model": "Tengo una hermana.",
+     "e": "hermana 可以表示姐姐或妹妹。这里用 una hermana 就能说明家庭关系。"
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "咖啡馆见面",
+      "q": "露西亚指着陪她来的父亲，对同学说 «Es mi ___»。哪个词符合人物关系？",
+      "o": [
+       "hijo",
+       "padre",
+       "hermano"
+      ],
+      "a": 1,
+      "why": [
+       "hijo 是儿子。",
+       "padre 是父亲。",
+       "hermano 是兄弟。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "老师核对校外活动报名资料",
+      "q": "老师用 usted 称呼一位家长，向对方确认子女人数。¿Usted ___ dos hijos?",
+      "a": [
+       "tiene"
+      ],
+      "e": "usted 虽然指听话人，动词形式和 él／ella 一样，用 tiene。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "博物馆午休",
+      "q": "图卡［🍎 参观到中午，你还没吃午饭，捂着肚子看食品柜台］。用 tener 和 hambre 对同伴说一句自己的感受。",
+      "need": [
+       {
+        "re": "\\b[Tt]engo\\b",
+        "label": "用 tengo 说自己的感受"
+       },
+       {
+        "re": "\\b[Hh]ambre\\b",
+        "label": "用 hambre 表示饥饿"
+       }
+      ],
+      "model": "Yo tengo hambre.",
+      "e": "省略 yo 也可以。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "给家庭录音配字幕",
+      "q": "一位家长在录音里介绍自己的儿子奥斯卡。用 hijo 或 hija 补全字幕。Tengo un ___, Óscar.",
+      "a": [
+       "hijo"
+      ],
+      "e": "hijo 表示儿子，和 un 配合。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "给家庭邮箱里的照片加标签",
+      "q": "家庭树上是卡拉和埃米利奥 → 女儿卢斯、儿子阿莱克斯、女儿阿尔芭。一张照片里是卢斯和阿莱克斯。阿尔芭给照片加哪句最好？",
+      "o": [
+       "Son los padres de Alba.",
+       "Son los hijos de Alba.",
+       "Son los hermanos de Alba."
+      ],
+      "a": 2,
+      "why": [
+       "阿尔芭的父母是卡拉和埃米利奥。",
+       "卢斯和阿莱克斯是卡拉和埃米利奥的子女。",
+       "卢斯和阿莱克斯是阿尔芭的兄弟姐妹，可以合称 hermanos。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "给亲子运动会主持人核对家庭介绍",
+      "q": "报名卡显示两位家长各是安娜和雷内，他们有一个儿子。简介误写成 «Ana y René tiene un hijo.»",
+      "ins": "只改动词，保留主语和其余词序。",
+      "a": [
+       "Ana y René tienen un hijo.",
+       "Ana y Rene tienen un hijo."
+      ],
+      "need": [
+       {
+        "re": "\\b[Tt]ienen\\b",
+        "label": "第三人称复数用 tienen"
+       }
+      ],
+      "e": "Ana y René 是两个人，动词用 tienen。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "傍晚在码头等船",
+      "q": "图卡［🧥 风一吹，你把外套拉紧，还是冷得发抖］。用 tener 和 frío 给朋友回一句，描述自己的感受。",
+      "need": [
+       {
+        "re": "\\b[Tt]engo\\b",
+        "label": "用 tengo 说自己的感受"
+       },
+       {
+        "re": "\\b[Ff]r[ií]o\\b",
+        "label": "用 frío 表示觉得冷"
+       }
+      ],
+      "model": "Tengo frío.",
+      "e": "描述自己的感受用 tengo，frío 的重音在 í 上。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.3.2",
-   "title": "物主形容词",
+   "title": "¿Es tu tenedor?",
+   "goal": "能在核对家具和餐具时，用 mi(s)、tu(s)、su(s)、nuestro 和 vuestro 的相应形式说明物品归谁，并用对本课的六个核心词。",
+   "pre": [
+    "es.1.1.2 的 tú／tu 区分",
+    "es.1.2 的人称代词、ser 的现在时和名词的性与数"
+   ],
+   "scope": "练习放在名词前的物主词。B 根据归属选 mi(s)、tu(s) 或 su(s)，根据物品的单复数选词形。C 用 nuestro 或 vuestro 介绍两组人各自共有的物品，并与名词的性数配合。涉及 vosotros／vosotras 的对话设在西班牙，双方关系熟悉。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 silla、sofá、cama、cuchara、tenedor、cuchillo"
+    },
+    {
+     "id": "B",
+     "can": "按说话人、听话人或第三者的归属选 mi(s)、tu(s) 或 su(s)，并按物品的数选词形"
+    },
+    {
+     "id": "C",
+     "can": "用 nuestro 或 vuestro 的相应形式说明自己一方或对方共有的物品，并与名词的性数配合"
+    }
+   ],
+   "core": [
+    "silla",
+    "sofá",
+    "cama",
+    "cuchara",
+    "tenedor",
+    "cuchillo"
+   ],
+   "gloss": [
+    "apartamento",
+    "salón",
+    "cocina"
+   ],
+   "points": [
+    "先判断物品归谁。说自己的用 mi／mis，跟一位熟人说对方的用 tu／tus，说第三者的用 su／sus。对 usted 或 ustedes 说对方的物品也用 su／sus，具体指谁要看上下文。",
+    "mi、tu、su 单数时男女名词通用。名词是复数就写 mis、tus、sus。Eva 和 Leo 共有一张床可以说 su cama，共有两把刀可以说 sus cuchillos。",
+    "说自己一方共有的用 nuestro、nuestra、nuestros、nuestras。用 vosotros／vosotras 称呼对方时，说对方共有的用 vuestro、vuestra、vuestros、vuestras。看后面的名词选 -o、-a、-os 或 -as。",
+    "把物主词放在名词前，直接说 mi cuchara、vuestro sofá。物主词 tu 写作 tu，人称代词 tú 带重音符号。",
+    "家具词是 la silla（椅子）、el sofá（沙发）、la cama（床）。餐具词是 la cuchara（勺子）、el tenedor（叉子）、el cuchillo（刀）。注意复数 tenedores 和 sofás。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "家庭照片",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一项能补全 «___ mesa»，表示“一张桌子”？",
+     "o": [
+      "un",
+      "una",
+      "unas"
+     ],
+     "a": 1,
+     "why": [
+      "un 配阳性单数名词。",
+      "mesa 是阴性单数，用 una。",
+      "unas 配阴性复数名词。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "按所给数量填名词。«Un libro, dos ___.»",
+     "a": [
+      "libros"
+     ],
+     "e": "libro 以元音结尾，复数加 -s。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "想说“你是安娜”，句首写哪个词？«___ eres Ana.»",
+     "o": [
+      "Tu",
+      "Tú"
+     ],
+     "a": 1,
+     "why": [
+      "Tu 用在名词前，如 tu nombre。",
+      "Tú 表示“你”，在这里作主语。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "四位朋友合订的家具和餐具送到了，他们在群里认领。勺子是谁的？",
+     "o": [
+      "达尼的",
+      "伊内斯的",
+      "达尼和伊内斯共有的"
+     ],
+     "a": 1,
+     "why": [
+      "达尼认领的是叉子。",
+      "«Mis cucharas» 是伊内斯说的。",
+      "伊内斯用 mis 认领了勺子。"
+     ],
      "lines": [
       [
-       "A",
-       "Este es mi hermano y esta es mi hermana.",
-       "这是我哥哥，这是我姐姐。"
+       "Inés: Dani, ¿es tu tenedor?",
+       "伊内斯：达尼，这是你的叉子吗？"
       ],
       [
-       "B",
-       "¿Y ese perro?",
-       "那只狗呢？"
+       "Dani: Sí, es mi tenedor. ¿Y las cucharas?",
+       "达尼：对，是我的叉子。那几把勺子呢？"
       ],
       [
-       "A",
-       "Es nuestro perro. Y aquel es el jardín de nuestros vecinos.",
-       "是我们家的狗。那是我们邻居的花园。"
+       "Inés: Son mis cucharas.",
+       "伊内斯：是我的勺子。"
       ]
-     ],
-     "note": "mi、nuestro、nuestros：西语的“我的、我们的”要跟着后面的名词变。"
-    },
-    {
-     "t": "word",
-     "w": "mi"
-    },
-    {
-     "t": "word",
-     "w": "tu"
-    },
-    {
-     "t": "word",
-     "w": "su"
-    },
-    {
-     "t": "word",
-     "w": "nuestro"
-    },
-    {
-     "t": "word",
-     "w": "vuestro"
-    },
-    {
-     "t": "word",
-     "w": "bebé"
-    },
-    {
-     "t": "key",
-     "title": "物主形容词跟着<b>后面的名词</b>变，不跟“主人”变",
-     "what": [
-      "<b>mi / mis</b> 我的　<b>tu / tus</b> 你的　<b>su / sus</b> 他的 / 她的 / 您的 / 他们的",
-      "<b>nuestro / nuestra / nuestros / nuestras</b> 我们的　<b>vuestro…</b> 你们的",
-      "单复数看<b>后面的名词</b>：mis libros（我的几本书）；nuestro / vuestro 还要看名词的<b>性</b>：nuestra casa"
-     ],
-     "why": [
-      "物主形容词就像形容词，要和它修饰的名词保持一致，所以“几个主人”无所谓，“几样东西”才决定形式：su libro（他的书 / 他们的书），sus libros（他的书们 / 他们的书们）。"
-     ],
-     "zh": [
-      "中文“我的”“我们的”不变；中国学生常按主人的数量选：<s>mi libros</s>（因为“我”是一个人）。规则正相反：看东西。"
-     ],
-     "ex": [
-      [
-       "Mis padres son médicos.",
-       "我父母是医生。"
-      ],
-      [
-       "Nuestra casa es grande.",
-       "我们家很大。"
-      ],
-      [
-       "Ellos y sus hijos viven aquí.",
-       "他们和他们的孩子住在这里。"
-      ],
-      [
-       "Es tu perro.",
-       "这是你的狗。（tu 没有重音符号）"
-      ]
-     ],
-     "err": [
-      [
-       "mi padres",
-       "mis padres",
-       "看名词：复数"
-      ],
-      [
-       "nuestro casa",
-       "nuestra casa",
-       "casa 阴性"
-      ],
-      [
-       "tú perro",
-       "tu perro",
-       "你的 = tu，无重音符号"
-      ]
-     ],
-     "sum": "<b>物主形容词看后面的名词</b>：mis libros，nuestra casa。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "___ padres son médicos. (我的)",
-       "o": [
-        "Mi",
-        "Mis",
-        "Me",
-        "Mío"
-       ],
-       "a": 1,
-       "e": "物主词要和后面的名词数一致：padres 是复数 → mis。mi 配单数，me 是代词，mío 放在名词后面。"
-      },
-      {
-       "t": "c",
-       "q": "___ casa es grande. (我们的)",
-       "o": [
-        "Nuestro",
-        "Nuestra",
-        "Nuestros",
-        "Nuestras"
-       ],
-       "a": 1,
-       "e": "nuestro 要和名词性数一致：casa 是阴性单数 → nuestra。"
-      },
-      {
-       "t": "f",
-       "q": "Ellos y ___ hijos viven aquí. (他们的)",
-       "a": [
-        "sus"
-       ]
-      },
-      {
-       "t": "c",
-       "q": "Es ___ perro. (你的)",
-       "o": [
-        "tú",
-        "tu",
-        "tus",
-        "te"
-       ],
-       "a": 1,
-       "e": "物主词“你的”是不带重音的 tu。tú 是代词“你”，tus 配复数，te 是宾语代词。"
-      },
-      {
-       "t": "tr",
-       "zh": "我们的房子很大。",
-       "a": [
-        "Nuestra casa es grande.",
-        "Nuestra casa es muy grande."
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "vecino"
-    },
-    {
-     "t": "word",
-     "w": "jardín"
-    },
-    {
-     "t": "word",
-     "w": "gato"
-    },
-    {
-     "t": "key",
-     "title": "este / ese / aquel：这个、那个、远处那个",
-     "what": [
-      "<b>este / esta / estos / estas</b>：这（离我近）",
-      "<b>ese / esa / esos / esas</b>：那（离你近或不远）",
-      "<b>aquel / aquella / aquellos / aquellas</b>：那（离我们都远）",
-      "介绍人：<b>Este es</b> mi hermano. <b>Esta es</b> mi madre.（跟着被介绍的人变性）"
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊娃和莱奥共有哪几样东西？",
+     "o": [
+      "一张床和两把刀",
+      "一张床和两把勺子",
+      "两张床和一把刀"
      ],
+     "a": 0,
      "why": [
-      "西语按距离分三档，中文和英语只有两档（这、那）。和形容词一样，跟名词保持性数一致。"
+      "两人共有一张床和两把刀。",
+      "cuchillos 指刀。",
+      "床只有一张，刀有两把。"
      ],
-     "zh": [
-      "介绍女性时很多人说 <s>Este es mi madre</s>，要用 Esta。"
-     ],
-     "ex": [
+     "lines": [
       [
-       "Esta es mi madre.",
-       "这是我妈妈。"
+       "Inés: La cama es de Eva y Leo. Los dos cuchillos también.",
+       "伊内斯：床是伊娃和莱奥的。两把刀也是。"
       ],
       [
-       "¿Cuánto cuesta ese libro?",
-       "那本书多少钱？"
-      ],
-      [
-       "Aquella casa es de mis abuelos.",
-       "那边那栋房子是我祖父母的。"
+       "Dani: Vale. Su cama está aquí. Sus cuchillos también.",
+       "达尼：好。他们的床在这里。他们的刀也在这儿。"
       ]
-     ],
-     "err": [
-      [
-       "Este es mi madre.",
-       "Esta es mi madre.",
-       "madre 阴性"
-      ]
-     ],
-     "sum": "<b>este 这、ese 那、aquel 远处那</b>，都跟名词变性数。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "介绍妈妈：",
-       "o": [
-        "Este es mi madre.",
-        "Esta es mi madre."
-       ],
-       "a": 1,
-       "e": "指示词要和被介绍的人性别一致：madre 是阴性 → esta。este 指阳性。"
-      },
-      {
-       "t": "c",
-       "q": "___ libros son míos. (这些)",
-       "o": [
-        "Este",
-        "Estos",
-        "Esta",
-        "Estas"
-       ],
-       "a": 1,
-       "e": "libros 是阳性复数 → estos。este 是阳性单数，esta / estas 是阴性。"
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "Este es mi …",
-     "s": [
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯和达尼打算把两人共用的椅子放在哪儿？",
+     "o": [
+      "客厅",
+      "厨房",
+      "楼下"
+     ],
+     "a": 1,
+     "why": [
+      "el salón 是沙发要去的地方。",
+      "«para la cocina» 说明椅子是放在厨房的。",
+      "达尼说的是厨房。"
+     ],
+     "lines": [
       [
-       "",
-       "这是我的……（介绍）"
-      ]
-     ],
-     "x": [
-      "Este es mi hermano.",
-      "这是我哥哥。"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Esta es mi …",
-     "s": [
+       "Para el apartamento de Inés y Dani",
+       "送到伊内斯和达尼的公寓"
+      ],
       [
-       "",
-       "这是我的……（阴性）"
-      ]
-     ],
-     "x": [
-      "Esta es mi madre.",
-      "这是我妈妈。"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "¡Qué bonito!",
-     "s": [
+       "Inés: Nuestro sofá es para el salón.",
+       "伊内斯：我们的沙发是放在客厅的。"
+      ],
       [
-       "",
-       "真漂亮！"
+       "Dani: Y nuestras sillas son para la cocina.",
+       "达尼：还有，我们的椅子是放在厨房的。"
       ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "达尼直接跟伊娃和莱奥说话时，提醒他们哪些东西就在这儿？",
+     "o": [
+      "椅子和叉子",
+      "沙发和勺子",
+      "床和刀"
      ],
-     "tt": "常用表达",
-     "sp": true
+     "a": 2,
+     "why": [
+      "达尼这里提到的是 cama 和 cuchillos。",
+      "沙发和勺子出现在前面的对话里。",
+      "«Vuestra cama» 和 «vuestros cuchillos» 都是说听话的两位朋友共有的东西。"
+     ],
+     "lines": [
+      [
+       "Dani (a Eva y Leo): Aquí está vuestra cama. Aquí están vuestros cuchillos.",
+       "达尼（对伊娃和莱奥说）：你们的床在这里。你们的刀也在这里。"
+      ],
+      [
+       "Eva: ¡Gracias, Dani!",
+       "伊娃：谢谢你，达尼！"
+      ]
+     ]
     },
     {
-     "t": "speak",
-     "text": "Esta es mi madre y este es mi padre.",
-     "zh": "这是我妈妈，这是我爸爸。",
-     "focus": "esta / este 分清"
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "同样是伊娃和莱奥的物品，为什么达尼说 «su cama» 和 «sus cuchillos»？",
+     "o": [
+      "因为先说的是伊娃，后说的是莱奥",
+      "因为 cama 是单数，cuchillos 是复数",
+      "因为 cama 是阴性，cuchillos 是阳性"
+     ],
+     "a": 1,
+     "why": [
+      "两处指的都是伊娃和莱奥。",
+      "数一数物品就能选对 su 或 sus。",
+      "su 和 sus 只按名词的数变化。"
+     ],
+     "lines": [
+      [
+       "Dani: Su cama está aquí. Sus cuchillos también.",
+       "达尼：他们的床在这里。他们的刀也在这儿。"
+      ]
+     ]
     },
     {
-     "t": "o",
-     "a": "Este es mi hermano.",
-     "zh": "这是我哥哥。"
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "伊内斯和达尼说的是同一组人共有的东西。为什么用 «nuestro sofá» 和 «nuestras sillas»？",
+     "o": [
+      "因为说第一句的是女性，说第二句的是男性",
+      "因为两句的共有者不同",
+      "因为 sofá 是阳性单数，sillas 是阴性复数"
+     ],
+     "a": 2,
+     "why": [
+      "看的是后面的物品名词。",
+      "两句里的物品都由伊内斯和达尼共有。",
+      "物主词跟后面的名词配合，分别选 nuestro 和 nuestras。"
+     ],
+     "lines": [
+      [
+       "Nuestro sofá es para el salón.",
+       "我们的沙发是放在客厅的。"
+      ],
+      [
+       "Nuestras sillas son para la cocina.",
+       "我们的椅子是放在厨房的。"
+      ]
+     ]
     },
     {
-     "t": "dict",
-     "a": "Este es mi hermano."
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "选 mi、tu 或 su，再看物品的数",
+     "ask": {
+      "t": "c",
+      "q": "伊内斯指着自己的两把勺子，该说哪一项？",
+      "o": [
+       "mis cucharas",
+       "mi cucharas",
+       "sus cucharas"
+      ],
+      "a": 0,
+      "why": [
+       "自己的物品用 mi 这一组，cucharas 是复数，所以用 mis。",
+       "cucharas 是复数，要给 mi 加 -s。",
+       "在这句话里，伊内斯说的是自己的勺子。"
+      ]
+     },
+     "body": [
+      "说话人说自己的东西，用 mi／mis。用 tú 称呼一位熟人时，说这位听话人的东西用 tu／tus。",
+      "说第三者的东西，用 su／sus。对 usted 或 ustedes 说对方的东西时，也用 su／sus。",
+      "单件用 mi、tu、su，多件用 mis、tus、sus。家具或餐具的阴阳性不改变这三组词形。",
+      "物主词直接放在名词前，如 tu cama。物主词 tu 不带重音符号。"
+     ],
+     "ex": [
+      [
+       "Tu cama está aquí.",
+       "你的床在这里。"
+      ],
+      [
+       "Sus cuchillos están aquí.",
+       "他们的刀在这里。"
+      ]
+     ]
     },
     {
-     "t": "tr",
-     "zh": "这是我的邻居。",
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "按名词的性数选 nuestro 或 vuestro 的词形",
+     "ask": {
+      "t": "f",
+      "q": "在西班牙直接对两位熟悉的朋友说“你们共用的椅子”。«___ sillas»（用 vuestro 的相应形式）",
+      "a": [
+       "vuestras"
+      ],
+      "e": "sillas 是阴性复数，所以用 vuestras。"
+     },
+     "body": [
+      "说自己一方共有的物品时，用 nuestro、nuestra、nuestros、nuestras。",
+      "用 vosotros／vosotras 称呼对方时，说对方共有的物品用 vuestro、vuestra、vuestros、vuestras。",
+      "看物主词后面的名词。阳性单数用 -o，阴性单数用 -a，阳性复数用 -os，阴性复数用 -as。比如 nuestro sofá、nuestra cama、vuestros cuchillos、vuestras sillas。"
+     ],
+     "ex": [
+      [
+       "Nuestro sofá es para el salón.",
+       "我们的沙发是放在客厅的。"
+      ],
+      [
+       "Vuestras sillas están aquí.",
+       "你们的椅子在这里。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "认领时会用到的家具和餐具词",
+     "ask": {
+      "t": "c",
+      "q": "清单上的哪一个词表示“叉子”？",
+      "o": [
+       "cuchillo",
+       "cuchara",
+       "tenedor"
+      ],
+      "a": 2,
+      "why": [
+       "cuchillo 是刀。",
+       "cuchara 是勺子。",
+       "tenedor 是叉子，复数是 tenedores。"
+      ]
+     },
+     "body": [
+      "家具：la silla 是椅子，el sofá 是沙发，la cama 是床。",
+      "餐具：la cuchara 是勺子，el tenedor 是叉子，el cuchillo 是刀。",
+      "tenedor 的复数是 tenedores；sofá 的复数是 sofás，保留 á 上的重音符号。"
+     ],
+     "ex": [
+      [
+       "La cuchara es para la sopa.",
+       "这把勺子是喝汤用的。"
+      ],
+      [
+       "Los tenedores y los cuchillos están aquí.",
+       "叉子和刀在这里。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "家具清单上的图画着一件有靠背、能让两人并排坐的软垫家具。选对应的标签。",
+     "o": [
+      "cama",
+      "sofá",
+      "silla"
+     ],
+     "a": 1,
+     "why": [
+      "cama 是床。",
+      "sofá 是沙发，和图上的家具相符。",
+      "silla 是椅子。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "你在填小组的家具清单，要写“我们共有的两张床”。选正确的短语。",
+     "o": [
+      "nuestra camas",
+      "nuestros camas",
+      "nuestras camas"
+     ],
+     "a": 2,
+     "why": [
+      "nuestra 是单数。",
+      "nuestros 是阳性复数。",
+      "camas 是阴性复数，所以用 nuestras。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把 «mis cuchillos» 改成单数，只填物主词。«___ cuchillo»",
      "a": [
-      "Este es mi vecino.",
-      "Esta es mi vecina."
+      "mi"
+     ],
+     "e": "归属还是说话人自己。cuchillo 是单数，所以用 mi。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把 «vuestro sofá» 改成复数，只填物主词。«___ sofás»",
+     "a": [
+      "vuestros"
+     ],
+     "e": "sofás 是阳性复数，物主词也要用阳性复数 vuestros。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Mi sillas están aquí.» 椅子是我一个人的。只改物主词，重写整句。",
+     "a": [
+      "Mis sillas están aquí."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm]is\\s+sillas\\b",
+       "label": "用 mis sillas"
+      }
+     ],
+     "e": "sillas 是复数，mi 要改成 mis。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Nuestro cama es para el apartamento.» 床是我们共有的。只改物主词，重写整句。",
+     "a": [
+      "Nuestra cama es para el apartamento."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]uestra\\s+cama\\b",
+       "label": "用 nuestra cama"
+      }
+     ],
+     "e": "cama 是阴性单数，用 nuestra。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Vuestras sillas son para la cocina.",
+     "zh": "你们共用的椅子是放在厨房的。（对两位熟悉的朋友说）",
+     "e": "听清 vuestras 和 sillas 的词尾。两处都有 -s。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "打开餐具盒，指着里面的一件物品说：“是一把刀。”用 cuchillo。",
+     "a": [
+      "Es un cuchillo.",
+      "Es un cuchillo",
+      "Esto es un cuchillo.",
+      "Este es un cuchillo."
+     ],
+     "e": "cuchillo 是阳性单数，一把刀是 un cuchillo。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "二手平台照片",
+     "q": "给二手平台上的照片配一句西语说明，指出照片里的是你自己的沙发。用 mi 和 sofá。",
+     "need": [
+      {
+       "re": "\\b[Mm]i\\b",
+       "label": "用 mi 表示是自己的"
+      },
+      {
+       "re": "\\b[Ss]of[áa](?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用单数 sofá"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ee]s\\s+[Mm]is\\s+[Ss]of[áa]\\s*[.!]?\\s*$",
+       "hint": "照片里只有一张沙发，用 mi sofá。"
+      }
+     ],
+     "model": "Es mi sofá."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "同一把勺子，原来是用 «tu cuchara» 对熟人说。现在用 usted 称呼这位听话人，填新的物主词。«___ cuchara»",
+     "a": [
+      "su"
+     ],
+     "e": "对 usted 说“一件您的物品”，用 su。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "丽塔跟露西亚说 «Tus sillas son para el salón.» 露西亚转而对丽塔确认同一件事，怎样说？",
+     "o": [
+      "Tus sillas son para el salón.",
+      "Mis sillas son para el salón.",
+      "Nuestras sillas son para el salón."
+     ],
+     "a": 1,
+     "why": [
+      "露西亚说 tus 会指向她的听话人丽塔。",
+      "椅子归露西亚。换成露西亚自己说，就用 mis。",
+      "题里这几把椅子只归露西亚。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：mi(s) / tu(s) / su(s) / nuestro, -a, -os, -as —— 看后面的名词变，不看主人。",
-      "<b>重点</b>：este 这 / ese 那 / aquel 远处那；介绍女性用 Esta es…",
-      "su 可以是他的、她的、您的、他们的。"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "同学借餐具",
+     "q": "来借餐具的同学指着两把刀问归谁。用 nuestro 的相应形式和 cuchillo 的复数写一句，说明两把刀是你和搭档共有的。",
+     "need": [
+      {
+       "re": "\\b[Nn]uestros\\b",
+       "label": "用 nuestros 表示自己一方共有"
+      },
+      {
+       "re": "\\b[Cc]uchillos\\b",
+       "label": "用复数 cuchillos"
+      }
+     ],
+     "model": "Son nuestros cuchillos."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "看住宿登记照片，指着伊娃和莱奥共有的一张床说：“是他们的床。”用 su 和 cama。",
+     "a": [
+      "Es su cama.",
+      "Es su cama",
+      "Esta es su cama.",
+      "Esta es su cama"
+     ],
+     "e": "一张床是单数，有两位共有者也说 su cama。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "在西班牙对两位熟悉的朋友说 «Vuestra cuchillos son para la cocina.» 只改物主词，重写整句。",
+     "a": [
+      "Vuestros cuchillos son para la cocina."
+     ],
+     "need": [
+      {
+       "re": "\\b[Vv]uestros\\s+cuchillos\\b",
+       "label": "用 vuestros cuchillos"
+      }
+     ],
+     "e": "cuchillos 是阳性复数，要用 vuestros。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "纸条上只写着 «Sus tenedores están aquí.» 单凭这句话能确定叉子是谁的吗？",
+     "o": [
+      "能，一定是多个人共有的。",
+      "能，一定是一个人的。",
+      "还要看上下文。"
+     ],
+     "a": 2,
+     "why": [
+      "sus 的 -s 说明叉子是复数。",
+      "单看 sus，无法确定共有者的人数。",
+      "一位或多位物主都可以用 sus，具体归谁由上下文说明。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "你在西班牙跟对面组的两位熟悉同学核对清单。几把椅子是你们组共有的，一张床是对面组共有的。哪组选词对？",
+     "o": [
+      "nuestras sillas y vuestra cama",
+      "vuestras sillas y nuestra cama",
+      "nuestros sillas y vuestro cama"
+     ],
+     "a": 0,
+     "why": [
+      "椅子归自己组，sillas 是阴性复数；床归对面组，cama 是阴性单数。",
+      "这组选词把两组的归属写反了。",
+      "sillas 和 cama 都是阴性。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "西班牙学校义卖群",
+     "n": 3,
+     "prompt": "以小组成员的身份发三条独立的短讯，每条用一个完整的西语句子。① 用 mi 和 tenedor 确认一把叉子是你个人的。② 用 nuestro 的相应形式和 cuchara 确认一把勺子是你们组共有的。③ 对另一组两位熟悉的同学说，用 vuestro 的相应形式和 silla 的复数，确认两把椅子是他们组共有的。",
+     "need": [
+      {
+       "re": "\\b[Mm]i\\b",
+       "label": "① 用 mi"
+      },
+      {
+       "re": "\\b[Tt]enedor\\b",
+       "label": "① 用单数 tenedor"
+      },
+      {
+       "re": "\\b[Nn]uestra\\b",
+       "label": "② 用阴性单数 nuestra"
+      },
+      {
+       "re": "\\b[Cc]uchara\\b",
+       "label": "② 用单数 cuchara"
+      },
+      {
+       "re": "\\b[Vv]uestras\\b",
+       "label": "③ 用阴性复数 vuestras"
+      },
+      {
+       "re": "\\b[Ss]illas\\b",
+       "label": "③ 用复数 sillas"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?\\n])\\s*[Ee]s\\s+[Nn]uestro\\s+[Cc]uchara(?=\\s*(?:[.!?]|$))",
+       "hint": "cuchara 是阴性单数，用 nuestra cuchara。"
+      },
+      {
+       "re": "(?:^|[.!?\\n])\\s*[Ss]on\\s+[Vv]uestra\\s+[Ss]illas(?=\\s*(?:[.!?]|$))",
+       "hint": "sillas 是阴性复数，用 vuestras sillas。"
+      }
+     ],
+     "model": "Es mi tenedor.\nEs nuestra cuchara.\nSon vuestras sillas."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "回到上一屏，逐条检查并修改三条短讯，再提交。",
+     "check": [
+      "第 ① 条用 mi 认领一把叉子。",
+      "第 ② 条用 nuestra 指自己一方共有的一把勺子。",
+      "第 ③ 条用 vuestras 指对面两位同学共有的椅子，sillas 也用复数。",
+      "每条都有完整的陈述，读者能看出物品归谁。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "西班牙排练室",
+     "q": "你正在整理排练室，直接对两位熟悉的朋友说：“这是你们共有的沙发。”写一句西语，用 vuestro 的相应形式和 sofá。",
+     "need": [
+      {
+       "re": "\\b[Vv]uestro\\b",
+       "label": "用阳性单数 vuestro"
+      },
+      {
+       "re": "\\b[Ss]of[áa](?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用单数 sofá"
+      }
+     ],
+     "model": "Es vuestro sofá."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "找出切面包用的那件餐具，补全 «___ es para cortar el pan.»",
+     "o": [
+      "El tenedor",
+      "La cuchara",
+      "El cuchillo"
+     ],
+     "a": 2,
+     "why": [
+      "tenedor 是叉子。",
+      "cuchara 是勺子。",
+      "cuchillo 是刀，可以用来切面包。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "一把刀和两把叉子都归卡拉。用旁观者的口吻，选出两个物主词。«___ cuchillo y ___ dos tenedores»",
+     "o": [
+      "Sus／su",
+      "Su／sus",
+      "Mi／mis"
+     ],
+     "a": 1,
+     "why": [
+      "cuchillo 是单数，tenedores 是复数。",
+      "同一个第三者的物品，单数用 su，复数用 sus。",
+      "mi 和 mis 表示说话人自己的物品。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "在西班牙的野餐桌旁",
+     "q": "你找到一把勺子，直接对两位熟悉的朋友说这是他们共有的。写一句西语，用 vuestro 的相应形式和 cuchara。",
+     "need": [
+      {
+       "re": "\\b[Vv]uestra\\b",
+       "label": "用阴性单数 vuestra"
+      },
+      {
+       "re": "\\b[Cc]uchara\\b",
+       "label": "用单数 cuchara"
+      }
+     ],
+     "model": "Es vuestra cuchara."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "«Ana, tu cucharas están aquí.» 这几把勺子都是熟人安娜的。只改物主词，重写整句。",
+     "a": [
+      "Ana, tus cucharas están aquí."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]us\\s+cucharas\\b",
+       "label": "用 tus cucharas"
+      }
+     ],
+     "e": "直接对一位熟人讲话，cucharas 是复数，所以用 tus。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "家具店客服",
+     "q": "给家具店客服写一句西语，说你需要一张床和一把椅子。用 cama 和 silla，可以用 «Necesito…» 开头。",
+     "need": [
+      {
+       "re": "\\b[Cc]ama\\b",
+       "label": "用 cama 表示床"
+      },
+      {
+       "re": "\\b[Ss]illa\\b",
+       "label": "用 silla 表示椅子"
+      }
+     ],
+     "model": "Necesito una cama y una silla."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "食堂自取餐具",
+      "q": "你端了一碗汤，要从三格餐具里取一把勺子。看哪个标签？",
+      "o": [
+       "tenedor",
+       "cuchillo",
+       "cuchara"
+      ],
+      "a": 2,
+      "why": [
+       "tenedor 是叉子。",
+       "cuchillo 是刀。",
+       "cuchara 是勺子，用来喝汤。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "给丽塔的两把椅子贴标签",
+      "q": "你和同伴谈到不在场的丽塔。两把椅子是她的，只填物主词。«___ dos sillas»",
+      "a": [
+       "sus"
+      ],
+      "e": "说第三者的东西用 su 这组。sillas 是复数，所以用 sus。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "民宿交接清单",
+      "q": "向来帮忙的朋友说明，两张沙发是你和经营搭档共有的。写一句西语，用 nuestro 的相应形式和 sofá 的复数。",
+      "need": [
+       {
+        "re": "\\b[Nn]uestros\\b",
+        "label": "用阳性复数 nuestros"
+       },
+       {
+        "re": "\\b[Ss]of[áa]s\\b",
+        "label": "用复数 sofás"
+       }
+      ],
+      "model": "Son nuestros sofás."
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "露营装备清单",
+      "zh": "写一条清单条目：“一把叉子和一把刀”。次序不限。",
+      "a": [
+       "Un tenedor y un cuchillo",
+       "Un cuchillo y un tenedor",
+       "Un tenedor y un cuchillo.",
+       "Un cuchillo y un tenedor."
+      ],
+      "e": "tenedor 是叉子，cuchillo 是刀。两个名词都是阳性单数。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "帮一位熟人核对租来的椅子",
+      "q": "原来只确认一把椅子 «Es tu silla.» 现在要确认两把。用 «Son …» 开头，把物主词和名词改成复数。",
+      "a": [
+       "Son tus sillas.",
+       "Son tus sillas",
+       "Son tus dos sillas.",
+       "Son tus dos sillas"
+      ],
+      "need": [
+       {
+        "re": "\\b[Tt]us\\s+(?:dos\\s+)?sillas\\b",
+        "label": "用 tus sillas 或 tus dos sillas"
+       }
+      ],
+      "e": "听话人还是同一位熟人，椅子变成了复数，所以用 tus sillas。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "在西班牙还合租公寓的家具",
+      "q": "直接告诉两位熟悉的朋友，两张床是他们共有的。写一句西语，用 vuestro 的相应形式和 cama 的复数。",
+      "need": [
+       {
+        "re": "\\b[Vv]uestras\\b",
+        "label": "用阴性复数 vuestras"
+       },
+       {
+        "re": "\\b[Cc]amas\\b",
+        "label": "用复数 camas"
+       }
+      ],
+      "model": "Son vuestras camas."
+     }
+    ]
+   }
   },
   {
    "id": "es.1.3.3",
-   "title": "形容词的性数一致",
+   "title": "Un buen libro y una gran ciudad",
+   "goal": "能看图用名词后的形容词描述人物和物品，按名词的性数改写形容词，并用 un buen libro 推荐书、根据语境区分 una gran ciudad 和 una ciudad grande。",
+   "pre": [
+    "能辨认常见名词的阴阳性和单复数。",
+    "能按名词的性数选择 un／una 等冠词。",
+    "能用 ser 的现在时介绍人物和物品。"
+   ],
+   "scope": "练习人物和物品图注中的名词后置形容词，掌握 buen 和 gran 在两个常用短语里的词形，并结合书评、城市短评和地图说明理解形容词位置带来的含义变化。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "根据图卡和短讯正确使用 chico、coche、alto、bajo、nuevo、grande。"
+    },
+    {
+     "id": "B",
+     "can": "看图把形容词放在名词后，并按名词的阴阳性和单复数改写词形。"
+    },
+    {
+     "id": "C",
+     "can": "补全 un buen libro 和 una gran ciudad，并把 una gran ciudad 的赞许义和 una ciudad grande 的大小义配给相应语境。"
+    }
+   ],
+   "core": [
+    "chico",
+    "coche",
+    "alto",
+    "bajo",
+    "nuevo",
+    "grande"
+   ],
+   "gloss": [
+    "fotografía",
+    "periódico",
+    "kilómetro"
+   ],
+   "points": [
+    "chico／chica 指男孩或女孩，coche 指汽车。描述人时，alto 表示个子高，bajo 表示个子矮。nuevo 表示新的，grande 可表示个头或面积大。",
+    "写本课的图注时，先写名词，再写形容词。alto、bajo、nuevo 这类形容词有 -o、-a、-os、-as 四种词尾。grande 的阴阳性单数同形，复数都用 grandes。",
+    "在阳性单数名词前，bueno 缩成 buen，如 un buen libro。在本课的单数名词前置搭配里，grande 缩成 gran，如 un gran coche、una gran ciudad。",
+    "写城市短评时，可以用 una gran ciudad 夸一座城。地图说明用 una ciudad grande 可以直接交代城市面积大。同一座城市可以同时符合这两种描述。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "我的城市",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "双方都知道说的是哪一张桌子。选出合适的短语。",
+     "o": [
+      "la mesa",
+      "el mesa",
+      "las mesa"
+     ],
+     "a": 0,
+     "why": [
+      "mesa 是阴性单数，搭配 la。",
+      "el 搭配阳性单数名词。",
+      "las 搭配阴性复数名词。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "把一朵花改成两朵花。«una flor» → «dos ___»。",
+     "a": [
+      "flores"
+     ],
+     "e": "flor 以辅音 r 结尾，复数加 -es。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "有人问 «¿Eres estudiante?»。你要肯定回答，怎么说？",
+     "o": [
+      "Sí, es estudiante.",
+      "Sí, soy estudiante.",
+      "Sí, eres estudiante."
+     ],
+     "a": 1,
+     "why": [
+      "es 可用来介绍第三人称。",
+      "回答自己的身份用 soy，yo 可以省略。",
+      "eres 用于对 tú 说话。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "编辑萨拉要给第一张照片标姓名。图中个子高的是谁？",
+     "o": [
+      "莱奥",
+      "埃娃",
+      "萨拉"
+     ],
+     "a": 0,
+     "why": [
+      "Leo es el chico alto 说高个男孩是莱奥。",
+      "埃娃是图中个子矮的女孩。",
+      "萨拉是邮件的收件人。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Cómo es tu ciudad?",
-       "你的城市怎么样？"
+       "Hola, Sara. Aquí van dos fotografías para el periódico de la escuela.",
+       "你好，萨拉。这是给校报的两张照片。"
       ],
       [
-       "B",
-       "Es grande y bonita. Hay muchas casas nuevas.",
-       "又大又漂亮。有很多新房子。"
-      ],
-      [
-       "A",
-       "¿Y tus hermanos? ¿Cómo son?",
-       "你的兄弟姐妹呢？他们是什么样的人？"
-      ],
-      [
-       "B",
-       "Son altos y muy simpáticos.",
-       "个子高，人很好。"
+       "Foto 1. Leo es el chico alto. Eva es la chica baja.",
+       "照片一。莱奥是高个男孩，埃娃是矮个女孩。"
       ]
-     ],
-     "note": "casas nuevas、hermanos altos：形容词放在名词后面，还要跟名词一起变。"
-    },
-    {
-     "t": "word",
-     "w": "grande"
-    },
-    {
-     "t": "word",
-     "w": "pequeño"
-    },
-    {
-     "t": "word",
-     "w": "nuevo"
-    },
-    {
-     "t": "word",
-     "w": "viejo"
-    },
-    {
-     "t": "word",
-     "w": "joven"
-    },
-    {
-     "t": "word",
-     "w": "alto"
-    },
-    {
-     "t": "key",
-     "title": "形容词放在名词后，性数跟着名词变",
-     "what": [
-      "位置：一般放在名词<b>后面</b>：una casa grande, un coche nuevo, los chicos altos",
-      "-o 结尾的形容词四种形式：alto, alta, altos, altas",
-      "-e 或辅音结尾的只变数：grande / grandes，joven / jóvenes，azul / azules",
-      "用 ser 描述人或物的特征：¿Cómo es…? — Es alto y simpático."
-     ],
-     "why": [
-      "西语里修饰同一个名词的所有词（冠词、形容词）都要“对齐”：las casas nuevas —— 全部阴性复数。这叫性数一致，是西语最基本的语感。"
-     ],
-     "zh": [
-      "中文形容词在前、不变：“新房子”“高个子的兄弟们”。中国学生常把形容词放前面，或忘记变：<s>las casas nuevo</s>。"
-     ],
-     "ex": [
-      [
-       "una casa grande, dos casas grandes",
-       ""
-      ],
-      [
-       "Mis hermanos son altos.",
-       "我的兄弟们个子高。"
-      ],
-      [
-       "Las chicas son simpáticas.",
-       "女孩们很友好。"
-      ],
-      [
-       "Tengo dos coches nuevos.",
-       "我有两辆新车。"
-      ]
-     ],
-     "err": [
-      [
-       "una grande casa",
-       "una casa grande",
-       "一般放后面"
-      ],
-      [
-       "las casas nuevo",
-       "las casas nuevas",
-       "跟着变"
-      ],
-      [
-       "Ella es jovena.",
-       "Ella es joven.",
-       "-n 结尾只变数"
-      ]
-     ],
-     "sum": "<b>名词 + 形容词</b>，性数全部对齐。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "Las casas son ___.",
-       "o": [
-        "bonito",
-        "bonita",
-        "bonitos",
-        "bonitas"
-       ],
-       "a": 3,
-       "e": "casas 是阴性复数，形容词也要阴性复数：bonitas。"
-      },
-      {
-       "t": "c",
-       "q": "Mis hermanos son ___.",
-       "o": [
-        "alto",
-        "altos",
-        "alta",
-        "altas"
-       ],
-       "a": 1,
-       "e": "hermanos 是阳性复数 → altos。alta / altas 配阴性。"
-      },
-      {
-       "t": "c",
-       "q": "Ella es muy ___.",
-       "o": [
-        "joven",
-        "jovena",
-        "jóvenes"
-       ],
-       "a": 0,
-       "e": "以辅音结尾的形容词男女同形：joven。没有 jovena 这个词；jóvenes 是复数。"
-      },
-      {
-       "t": "f",
-       "q": "¿Cómo ___ tu ciudad? — Es grande y bonita.",
-       "a": [
-        "es"
-       ]
-      },
-      {
-       "t": "tr",
-       "zh": "我有一辆新车。",
-       "a": [
-        "Tengo un coche nuevo.",
-        "Tengo un carro nuevo."
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "bajo"
-    },
-    {
-     "t": "word",
-     "w": "bonito"
-    },
-    {
-     "t": "word",
-     "w": "guapo"
-    },
-    {
-     "t": "key",
-     "title": "放在名词前会变形、变意思：buen、gran",
-     "what": [
-      "<b>bueno / malo</b> 在<b>阳性单数</b>名词前去掉 o：un <b>buen</b> amigo，un <b>mal</b> día",
-      "<b>grande</b> 在单数名词前变 <b>gran</b>，意思变成“伟大的”：un gran hombre（伟人）/ un hombre grande（大个子的男人）",
-      "<b>primero / tercero</b> 在阳性单数名词前也去 o：el primer día"
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪条信息与第二张照片的图注相符？",
+     "o": [
+      "只有 2 号车是新的",
+      "两辆都是新车，2 号车是其中的大车",
+      "两辆都是新车，1 号车是其中的大车"
      ],
+     "a": 1,
      "why": [
-      "有少数常用形容词习惯放在名词前，放前面时更强调主观评价，有时意思也变。"
+      "Dos coches nuevos 说两辆车都是新的。",
+      "开头说明两辆都是新车，后一句指出大车是 2 号。",
+      "El coche grande es el número dos 把大车标为 2 号。"
      ],
-     "zh": [
-      "中文“好朋友”“伟大的人”“第一天”，在西语里正好是这几个“例外”。"
-     ],
-     "ex": [
+     "lines": [
       [
-       "Es un buen amigo.",
-       "他是个好朋友。"
+       "Foto 2. Dos coches nuevos en la calle.",
+       "照片二。街上有两辆新车。"
       ],
       [
-       "Es un gran escritor.",
-       "他是位伟大的作家。"
-      ],
-      [
-       "el primer día",
-       "第一天"
+       "El coche grande es el número dos.",
+       "大车是 2 号。"
       ]
-     ],
-     "err": [
-      [
-       "un bueno amigo",
-       "un buen amigo",
-       ""
-      ],
-      [
-       "una buen amiga",
-       "una buena amiga",
-       "只有阳性单数才去 o"
-      ]
-     ],
-     "sum": "<b>buen / mal / gran / primer</b>：放在单数名词前的短形式。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "Es un ___ amigo.",
-       "o": [
-        "bueno",
-        "buen",
-        "buena",
-        "buenos"
-       ],
-       "a": 1,
-       "e": "bueno 放在阳性单数名词前要去掉 -o：un buen amigo。放在名词后才是 bueno。"
-      },
-      {
-       "t": "c",
-       "q": "“伟大的人”：",
-       "o": [
-        "un hombre grande",
-        "un gran hombre"
-       ],
-       "a": 1,
-       "e": "grande 放在名词前变 gran，意思变成“伟大的”：un gran hombre。放在后面 un hombre grande 是“个子大的人”。"
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "¿Cómo es …?",
-     "s": [
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "从校报书栏的短评看，《太阳与海》读起来怎么样？",
+     "o": [
+      "读起来容易",
+      "读起来难",
+      "短评只提到了书名"
+     ],
+     "a": 0,
+     "why": [
+      "Es fácil de leer 说这本书容易读。",
+      "fácil 表示容易。",
+      "短评还推荐了这本书，并说它容易读。"
+     ],
+     "lines": [
       [
-       "",
-       "……是什么样的？"
-      ]
-     ],
-     "x": [
-      "¿Cómo es tu ciudad?",
-      "你的城市是什么样的？"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "muy + adj.",
-     "s": [
+       "El libro de la semana es «Sol y mar».",
+       "本周推荐的书是《太阳与海》。"
+      ],
       [
-       "",
-       "很……"
+       "Es un buen libro. Es fácil de leer.",
+       "这是一本好书，读起来容易。"
       ]
-     ],
-     "x": [
-      "Es muy alto.",
-      "他很高。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "word",
-     "w": "un poco",
-     "s": [
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪句话来自城市地图说明？",
+     "o": [
+      "«Me gusta mucho la gente.»",
+      "«Para mí, es una gran ciudad.»",
+      "«De norte a sur son veinte kilómetros.»"
+     ],
+     "a": 2,
+     "why": [
+      "这句话表达读者对当地人的喜爱。",
+      "Para mí 引出读者的评价。",
+      "从北到南二十公里是地图提供的尺寸信息。"
+     ],
+     "lines": [
       [
-       "",
-       "有点儿"
+       "En el mapa. Puerto Azul es una ciudad grande. De norte a sur son veinte kilómetros.",
+       "地图说明。蓝港是一座面积大的城市，从北到南有二十公里。"
+      ],
+      [
+       "Una lectora. Para mí, Puerto Azul es una gran ciudad. Me gusta mucho la gente.",
+       "一位读者留言。我觉得蓝港是座很棒的城市，我很喜欢那里的人。"
       ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对照 «el chico alto» 和 «la chica baja»，两处图注把描述身高的词放在哪里？",
+     "o": [
+      "冠词前",
+      "名词后",
+      "冠词和名词之间"
      ],
-     "x": [
-      "Es un poco caro.",
-      "有点贵。"
+     "a": 1,
+     "why": [
+      "两处都以冠词开头。",
+      "alto 跟在 chico 后，baja 跟在 chica 后。",
+      "冠词后紧接 chico 或 chica。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对照地图说明和读者留言，哪组理解符合刚才的语境？",
+     "o": [
+      "«una gran ciudad» 夸蓝港，«una ciudad grande» 说蓝港面积大",
+      "两处都只说蓝港面积大",
+      "«una gran ciudad» 说面积大，«una ciudad grande» 夸蓝港"
      ],
-     "tt": "常用表达",
-     "sp": true
+     "a": 0,
+     "why": [
+      "读者留言表达喜爱，地图用距离说明大小。",
+      "读者用 Para mí 表明这是个人评价。",
+      "地图说明里后置的 grande 对应给出的距离。"
+     ]
     },
     {
-     "t": "speak",
-     "text": "Mis hermanos son altos y muy simpáticos.",
-     "zh": "我的兄弟们个子高，人很好。",
-     "focus": "altos、simpáticos 词尾 -os 读清楚"
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "名词后的形容词怎样变",
+     "ask": {
+      "t": "f",
+      "q": "把 «un coche nuevo» 改成两辆。«dos coches ___»。",
+      "a": [
+       "nuevos"
+      ],
+      "e": "coches 是阳性复数，nuevo 改成 nuevos。"
+     },
+     "body": [
+      "描述图中的人物或物品时，可以先写名词，再写形容词，如 chico alto、coche nuevo。",
+      "alto、bajo、nuevo 这类形容词按名词的性数选词尾。阳性单数用 -o，阴性单数用 -a，阳性复数用 -os，阴性复数用 -as。",
+      "grande 的阴阳性单数都用 grande，阴阳性复数都用 grandes。"
+     ],
+     "ex": [
+      [
+       "En la foto salen dos chicas altas.",
+       "照片里有两个高个女孩。"
+      ],
+      [
+       "Veo dos coches grandes.",
+       "我看见两辆大车。"
+      ]
+     ]
     },
     {
-     "t": "o",
-     "a": "Mi casa es un poco pequeña.",
-     "zh": "我家有点小。"
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "写在名词前的 buen 和 gran",
+     "ask": {
+      "t": "c",
+      "q": "给校报写一句推荐语。«Es un ___ libro.»",
+      "o": [
+       "buena",
+       "buen",
+       "buenos"
+      ],
+      "a": 1,
+      "why": [
+       "buena 可搭配阴性单数名词，如 una buena idea。",
+       "libro 是阳性单数，前面的 bueno 写成 buen。",
+       "buenos 可搭配阳性复数名词。"
+      ]
+     },
+     "body": [
+      "bueno 放在阳性单数名词前时缩成 buen，如 un buen libro。",
+      "在本课的前置搭配里，grande 放在单数名词前时缩成 gran。前面的名词可以是阳性，也可以是阴性。",
+      "用同一搭配描述复数时，保留完整词形并加 -s，如 unos buenos libros、unas grandes ciudades。"
+     ],
+     "ex": [
+      [
+       "Es un buen libro para la clase.",
+       "这是一本适合课堂用的好书。"
+      ],
+      [
+       "Para mí, Lima es una gran ciudad.",
+       "我觉得利马是座很棒的城市。"
+      ]
+     ]
     },
     {
-     "t": "dict",
-     "a": "Mi casa es un poco pequeña."
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "赞许一座城和说明城市大小",
+     "ask": {
+      "t": "c",
+      "q": "哪句最适合接在 «Me gusta mucho vivir aquí.» 后面表达赞许？",
+      "o": [
+       "Es una gran ciudad.",
+       "Es una ciudad grande.",
+       "Es un buen libro."
+      ],
+      "a": 0,
+      "why": [
+       "这里 gran 呼应前一句，表达对城市的喜爱。",
+       "后置的 grande 在本课语境中用来交代城市大小。",
+       "这句推荐的是书。"
+      ]
+     },
+     "body": [
+      "在短评里，«una gran ciudad» 可以表示「一座很棒的城市」，Para mí 等词常能提示说话人在表达看法。",
+      "在地图或地理说明里，«una ciudad grande» 可以表示「一座面积大的城市」，距离和面积数据能帮助判断。",
+      "先看说话人在表达评价还是介绍大小，再结合 gran 或 grande 的位置理解短语。"
+     ],
+     "ex": [
+      [
+       "Me gusta vivir en Lima. Es una gran ciudad.",
+       "我喜欢住在利马。这是座很棒的城市。"
+      ],
+      [
+       "Lima es una ciudad grande. El centro está lejos del mar.",
+       "利马是一座面积大的城市。市中心离海很远。"
+      ]
+     ]
     },
     {
-     "t": "tr",
-     "zh": "我的兄弟们很高。",
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "人物图卡【👦 1.85 米，比同龄人高】。选一句合适的图注。",
+     "o": [
+      "Es un chico altos.",
+      "Es un chico alto.",
+      "Es un chico bajo."
+     ],
+     "a": 1,
+     "why": [
+      "chico 是单数，形容词也用单数。",
+      "alto 放在 chico 后，既符合图意，也与 chico 的性数一致。",
+      "bajo 描述个子矮的人。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "车辆图卡【🚗 🚗 两辆大车】。选出表示两辆大车的短语。",
+     "o": [
+      "dos coches grandas",
+      "dos coche grande",
+      "dos coches grandes"
+     ],
+     "a": 2,
+     "why": [
+      "grande 的复数写 grandes。",
+      "dos 后把 coche 和 grande 都改为复数。",
+      "coches 和 grandes 都是复数。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "人物图卡从矮个男孩换成矮个女孩。«un chico bajo» → «una chica ___»。",
      "a": [
-      "Mis hermanos son altos.",
-      "Mis hermanos son muy altos."
+      "baja"
+     ],
+     "e": "chica 是阴性单数，bajo 改成 baja。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "车辆图卡从一辆新车换成两辆新车。«un coche nuevo» → «dos coches ___»。",
+     "a": [
+      "nuevos"
+     ],
+     "e": "coches 是阳性复数，nuevo 改成 nuevos。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把 «una foto nueva» 改为两张新照片。",
+     "ins": "以 dos 开头，只写改好的三个词。",
+     "a": [
+      "dos fotos nuevas"
+     ],
+     "e": "foto 是阴性名词，改成复数 fotos 时，后面的 nueva 也要写成 nuevas。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "补写 bueno 的前置形式。«Es un ___ libro para la clase.»",
+     "a": [
+      "buen"
+     ],
+     "e": "bueno 放在阳性单数名词 libro 前，缩成 buen。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "补写 grande 的前置形式，表达对利马的赞许。«Para mí, Lima es una ___ ciudad.»",
+     "a": [
+      "gran"
+     ],
+     "e": "grande 在这里放在阴性单数名词 ciudad 前，写成 gran。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ctx": "人物图鉴",
+     "zh": "安娜是个高个女孩。用 ser、chica 和 alto 写一句图注，把形容词紧跟在名词后。图中只介绍安娜，可以省略主语。",
+     "a": [
+      "Ana es una chica alta.",
+      "Es una chica alta."
+     ],
+     "e": "chica 是阴性单数，alto 改成 alta。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "班级相册",
+     "q": "人物图卡【👧 1.80 米｜👧 1.82 米】。写一句图注，用以 dos 开头的短语描述两个高个女孩。让 alto 的正确形式紧跟在 chicas 后。",
+     "need": [
+      {
+       "re": "\\b[Dd]os\\s+[Cc]hicas\\s+[Aa]ltas\\b",
+       "label": "用 dos chicas altas 描述两个高个女孩"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Dd]os\\s+[Cc]hicas\\s+[Aa]ltos\\b",
+       "hint": "chicas 是阴性复数，形容词的词尾用 -as。"
+      }
+     ],
+     "model": "En la foto salen dos chicas altas."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "书评草稿中有一句 «Es un bueno libro para la clase.»。",
+     "ins": "保留原意，改正放在 libro 前的形容词。",
+     "a": [
+      "Es un buen libro para la clase.",
+      "Para la clase, es un buen libro.",
+      "Para la clase es un buen libro."
+     ],
+     "need": [
+      {
+       "re": "\\b[Uu]n\\s+[Bb]uen\\s+[Ll]ibro\\b",
+       "label": "写出前置搭配 un buen libro"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Uu]n\\s+[Bb]uenos?\\s+[Ll]ibro\\b",
+       "hint": "bueno 放在阳性单数名词 libro 前时，写成 buen。"
+      }
+     ],
+     "e": "把 bueno 改成 buen。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "地图图例标出城市从北到南有二十公里。用哪个短语直接说明这座城市的大小？",
+     "o": [
+      "una gran ciudad",
+      "una ciudad grande",
+      "una buena idea"
+     ],
+     "a": 1,
+     "why": [
+      "在本课的城市短评里，用这个搭配表达赞许。",
+      "后置的 grande 在这个地图语境中说明面积大。",
+      "这个短语说的是一个好主意。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：形容词放名词后，性数和名词对齐：las casas nuevas。",
-      "<b>重点</b>：buen / mal / gran / primer 放在单数名词前；gran 是“伟大的”。",
-      "¿Cómo es…? 问特征；muy 很；un poco 有点。"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "车行照片",
+     "q": "车辆图卡【🚗 大号】。给同伴写一句话描述这辆车，把 grande 紧跟在 coche 后。",
+     "need": [
+      {
+       "re": "\\b[Cc]oche\\s+[Gg]rande\\b",
+       "label": "用 coche grande 描述大车"
+      }
+     ],
+     "model": "Es un coche grande."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ctx": "活动照片辨认",
+     "zh": "照片里那个高个男孩是丹尼尔。用 chico 和 alto 来说。",
+     "a": [
+      "El chico alto de la foto es Daniel.",
+      "Daniel es el chico alto de la foto.",
+      "Es Daniel, el chico alto de la foto."
+     ],
+     "e": "先用 el chico alto 指出照片里的高个男孩，再用 ser 对上姓名。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "短评用了 «una gran ciudad»。地图栏目需要改成一个只说明面积大的短语。",
+     "ins": "用 una、ciudad 和 grande 写出三个词。",
+     "a": [
+      "una ciudad grande"
+     ],
+     "e": "把 grande 放在 ciudad 后，用完整的 grande。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "街拍照片的说明是 «En la foto sale un coche nuevo.»。照片里拍到了什么？",
+     "o": [
+      "一个矮个男孩",
+      "一座大城市",
+      "一辆新车"
+     ],
+     "a": 2,
+     "why": [
+      "矮个男孩可以说 un chico bajo。",
+      "面积大的城市可以说 una ciudad grande。",
+      "coche 指汽车，nuevo 表示新的。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "编辑在书评 «Es un ___ libro.» 和城市短评 «Es una ___ ciudad.» 里分别漏了一个词。城市短评表达赞许。按顺序选出这两个词。",
+     "o": [
+      "bueno、gran",
+      "buen、grande",
+      "buen、gran"
+     ],
+     "a": 2,
+     "why": [
+      "bueno 在阳性单数名词 libro 前缩成 buen。",
+      "这里把 grande 放在单数名词 ciudad 前，应写 gran。",
+      "两个前置词形分别是 buen 和 gran。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给校报编辑的短讯",
+     "n": 3,
+     "prompt": "给编辑写三条独立短讯，每条一句，顺序可调。① 人物图卡【👧 个子矮】，用 chica 和 bajo 写图注，让形容词紧跟在名词后。② 推荐一本自选的书，在句中原样用 «un buen libro»。③ 赞扬一座自选的城市，在句中原样用 «una gran ciudad»。",
+     "need": [
+      {
+       "re": "\\b[Cc]hica\\s+[Bb]aja\\b",
+       "label": "图注用 chica baja"
+      },
+      {
+       "re": "\\b[Uu]n\\s+[Bb]uen\\s+[Ll]ibro\\b",
+       "label": "书评用 un buen libro"
+      },
+      {
+       "re": "\\b[Uu]na\\s+[Gg]ran\\s+[Cc]iudad\\b",
+       "label": "城市短评用 una gran ciudad"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Uu]n\\s+[Bb]uenos?\\s+[Ll]ibro\\b",
+       "hint": "bueno 放在 libro 前时写成 buen。"
+      },
+      {
+       "re": "\\b[Uu]n\\s+[Gg]ran\\s+[Cc]iudad\\b",
+       "hint": "ciudad 是阴性单数，写 una gran ciudad。"
+      }
+     ],
+     "model": "En la foto sale una chica baja.\nSol y mar es un buen libro.\nLima es una gran ciudad."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈检查三条短讯，在原输入框里修改后重新提交。",
+     "check": [
+      "图注中 baja 紧跟 chica，两者都是阴性单数。",
+      "书评写 un buen libro，城市短评写 una gran ciudad。",
+      "三条各写成一句，并分别交代人物外貌、书的推荐和对城市的赞许。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "地图说明",
+     "q": "地图图卡【🏙️ 南港，南北跨度 20 公里】。用 «una ciudad grande» 写一句地图说明，交代城市的大小。",
+     "need": [
+      {
+       "re": "\\b[Uu]na\\s+[Cc]iudad\\s+[Gg]rande\\b",
+       "label": "用 una ciudad grande 说明城市面积大"
+      }
+     ],
+     "model": "Puerto Sur es una ciudad grande."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "人物图卡【👧 个子比同龄人矮】。哪条标签符合图意？",
+     "o": [
+      "una chica alta",
+      "una chica baja",
+      "un coche nuevo"
+     ],
+     "a": 1,
+     "why": [
+      "alta 表示个子高。",
+      "chica 指女孩，baja 表示个子矮。",
+      "这条标签描述的是一辆新车。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "甲给市区地图写说明，想交代城市面积大。乙给朋友写旅行留言，想夸这座城市很棒。哪组配对符合这两个语境？",
+     "o": [
+      "甲 una ciudad grande；乙 una gran ciudad",
+      "甲 una gran ciudad；乙 una ciudad grande",
+      "甲乙都用 una ciudad grande，只描述大小"
+     ],
+     "a": 0,
+     "why": [
+      "甲说明面积，乙表达赞许，分别用后置的 grande 和前置的 gran。",
+      "这组把本题的地图说明和旅行评价对调了。",
+      "乙需要表达对城市的好评。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "街拍快讯",
+     "q": "图卡【👦 高个男孩｜🚗 一辆新车】。写一句话交代你在照片上看到的两样内容。用 chico、alto、coche、nuevo，把两个形容词各自紧跟在所描述的名词后。",
+     "need": [
+      {
+       "re": "\\b[Cc]hico\\s+[Aa]lto\\b",
+       "label": "用 chico alto 描述高个男孩"
+      },
+      {
+       "re": "\\b[Cc]oche\\s+[Nn]uevo\\b",
+       "label": "用 coche nuevo 描述新车"
+      }
+     ],
+     "model": "Veo un chico alto y un coche nuevo."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "车辆图卡【🚗 🚗 两辆大车】。原图注是 «Es un coche grande.»。",
+     "ins": "把图注改为两辆车，以 «Son dos» 开头。",
+     "a": [
+      "Son dos coches grandes."
+     ],
+     "e": "用 Son dos 引出两个物品，coche 和后面的 grande 都改成复数。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "校园电台推荐",
+     "q": "给校园电台写一句推荐语，串起对一本书和一座城市的推荐。分别补全并嵌入 «un ___ libro»（bueno）和 «una ___ ciudad»（grande，表达赞许）。书名和城市名自选，顺序可调。",
+     "need": [
+      {
+       "re": "\\b[Uu]n\\s+[Bb]uen\\s+[Ll]ibro\\b",
+       "label": "推荐书时补成 un buen libro"
+      },
+      {
+       "re": "\\b[Uu]na\\s+[Gg]ran\\s+[Cc]iudad\\b",
+       "label": "赞许城市时补成 una gran ciudad"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Uu]n\\s+[Bb]uenos?\\s+[Ll]ibro\\b",
+       "hint": "bueno 放在 libro 前时写成 buen。"
+      },
+      {
+       "re": "\\b[Uu]n\\s+[Gg]ran\\s+[Cc]iudad\\b",
+       "hint": "ciudad 是阴性单数，冠词用 una。"
+      }
+     ],
+     "model": "Sol y mar es un buen libro y Lima es una gran ciudad."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ctx": "交通绘本",
+      "ev": "A",
+      "q": "插图【🚗】画的是一辆轿车。给它选一个标签。",
+      "o": [
+       "un chico",
+       "un coche",
+       "una ciudad"
+      ],
+      "a": 1,
+      "why": [
+       "chico 指男孩。",
+       "coche 可以指图上的轿车。",
+       "ciudad 指城市。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ctx": "篮球队合影",
+      "ev": "B",
+      "q": "人物图卡从一个高个女孩换成两个高个女孩。原图注是 «Es una chica alta.»。",
+      "ins": "以 «Son dos» 开头改写图注。",
+      "a": [
+       "Son dos chicas altas."
+      ],
+      "e": "chica 和 alta 都加 -s，保留阴性词尾 -a。"
+     },
+     {
+      "t": "f",
+      "ctx": "读书会便条",
+      "ev": "C",
+      "q": "填写 bueno 的前置形式。«Es un ___ libro para el grupo.»",
+      "a": [
+       "buen"
+      ],
+      "e": "libro 是阳性单数，前面的 bueno 写成 buen。"
+     },
+     {
+      "t": "c",
+      "ctx": "城市欢迎卡",
+      "ev": "C",
+      "q": "来访的朋友看完演出后说 «¡Es una gran ciudad!»。这句话在当时表达什么？",
+      "o": [
+       "朋友在称赞这座城市",
+       "朋友在报告城市面积",
+       "朋友在推荐一本书"
+      ],
+      "a": 0,
+      "why": [
+       "感叹语气和观演后的语境都支持赞许义。",
+       "这里没有测量或地图信息。",
+       "ciudad 指城市。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ctx": "二手车行广告",
+      "ev": "A",
+      "q": "广告图卡【🚗 全新】。用与图片意思相符的词补全标签。«Un coche ___»。",
+      "a": [
+       "nuevo"
+      ],
+      "e": "nuevo 表示新的，coche 是阳性单数。"
+     },
+     {
+      "t": "rw",
+      "ctx": "剧场翻新照片",
+      "ev": "B",
+      "q": "门厅图卡【🚪 🚪 两扇新门】。原图注是 «Es una puerta nueva.»。",
+      "ins": "以 «Son dos» 开头改写图注。",
+      "a": [
+       "Son dos puertas nuevas."
+      ],
+      "e": "puerta 是阴性名词，改成复数 puertas 后，形容词也改成阴性复数 nuevas。"
+     },
+     {
+      "t": "free",
+      "ctx": "城市论坛留言",
+      "ev": "C",
+      "q": "你看过地图，知道这座城市面积大，也很喜欢这里。写一句论坛留言，用 «una ciudad grande» 说面积，用 «una gran ciudad» 表达赞许。两个短语的顺序可调。",
+      "need": [
+       {
+        "re": "\\b[Uu]na\\s+[Cc]iudad\\s+[Gg]rande\\b",
+        "label": "用 una ciudad grande 说明面积"
+       },
+       {
+        "re": "\\b[Uu]na\\s+[Gg]ran\\s+[Cc]iudad\\b",
+        "label": "用 una gran ciudad 表达赞许"
+       }
+      ],
+      "model": "Es una ciudad grande y, para mí, una gran ciudad."
+     }
+    ]
+   }
   },
   {
    "id": "es.1.3.4",
-   "title": "hay：某处有……",
+   "title": "En la habitación hay dos plantas",
+   "goal": "能看房间图用 hay 介绍一个或多个物品，并根据对方是在问有什么还是在找某件物品，选用 hay 或 está 作答。",
+   "pre": [
+    "es.1.2.3：能把常见名词改成复数，如 libro → libros。",
+    "es.1.2.4：能按名词的性数选择冠词，并区分首次介绍的物品和双方已能确定的物品。",
+    "es.1.2.5：能读写基本数量词，如 dos 和 tres。"
+   ],
+   "scope": "借助房间图和短讯，练习用现在时 hay 介绍一个或多个物品，用 está 交代一个已知物品的位置。地点短语可放在句首或句末。词汇产出聚焦六个核心词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "按图和语境用对 habitación、puerta、ventana、planta、pared、apartamento。"
+    },
+    {
+     "id": "B",
+     "can": "看房间图用 En la habitación hay… 介绍物品，分别用 hay un libro 和 hay dos libros 报告一本书和两本书。"
+    },
+    {
+     "id": "C",
+     "can": "用 Hay un libro en la mesa 回答桌上有什么，用 El libro está en la mesa 或 Está en la mesa 回答那本书在哪里。"
+    }
+   ],
+   "core": [
+    "habitación",
+    "puerta",
+    "ventana",
+    "planta",
+    "pared",
+    "apartamento"
+   ],
+   "gloss": [
+    "salón",
+    "encima",
+    "debajo"
+   ],
+   "points": [
+    "公寓是 el apartamento，房间是 la habitación。门、窗、墙分别是 la puerta、la ventana、la pared。盆栽图上的 la planta 指一株植物。",
+    "介绍图里有什么，可以先交代地点，再说 hay 和物品。一本书用 hay un libro，两本书用 hay dos libros。数量变了，hay 的形式保持不变。",
+    "问 «¿Qué hay en la mesa?» 时，用 «Hay un libro en la mesa.» 告诉对方桌上有什么。问 «¿Dónde está el libro?» 时，用 «El libro está en la mesa.» 交代那本书的位置。",
+    "双方都知道在找哪本书时，也可以答 «Está en la mesa.»。地点可以放在句首，如 «En la mesa hay un libro.»。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "看房子",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "图签要写“两本书”。选哪一项？",
+     "o": [
+      "dos libro",
+      "dos libros",
+      "un libro"
+     ],
+     "a": 1,
+     "why": [
+      "dos 表示两个，libro 要写成复数。",
+      "dos 和 libros 一起表示两本书。",
+      "un libro 表示一本书。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "照片上首次出现一张桌子。补写不定冠词。«___ mesa»",
+     "a": [
+      "una"
+     ],
+     "e": "mesa 是阴性单数，首次介绍一张桌子时可以说 una mesa。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "你和同伴都知道刚才说的是哪一本书。用哪个短语指这本书？",
+     "o": [
+      "un libro",
+      "los libros",
+      "el libro"
+     ],
+     "a": 2,
+     "why": [
+      "un libro 适合用来引入一本书。",
+      "los libros 指双方能确定的多本书。",
+      "el libro 指双方都能确定的那一本书。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "安娜发来公寓的照片。房间里靠墙放着什么？",
+     "o": [
+      "一张桌子",
+      "一把椅子",
+      "一盆植物"
+     ],
+     "a": 0,
+     "why": [
+      "«Hay una mesa al lado de la pared» 说墙边有张桌子。",
+      "这条短讯没有交代椅子的位置。",
+      "这条短讯说的是一张桌子。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Cuántas habitaciones hay?",
-       "有几个房间？"
+       "Ana — Hola, Leo. Aquí tienes una foto del apartamento.",
+       "安娜：你好，莱奥。给你看看公寓的照片。"
       ],
       [
-       "B",
-       "Hay tres dormitorios y dos baños.",
-       "三个卧室，两个卫生间。"
-      ],
-      [
-       "A",
-       "¿Dónde está la cocina?",
-       "厨房在哪儿？"
-      ],
-      [
-       "B",
-       "Está al lado del salón.",
-       "在客厅旁边。"
+       "Ana — En la habitación hay una ventana. Hay una mesa al lado de la pared.",
+       "安娜：房间里有一扇窗。墙边有一张桌子。"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两盆植物分别放在哪里？",
+     "o": [
+      "都在窗户下方",
+      "一盆在窗户下方，一盆在门边",
+      "一盆在桌上，一盆在门边"
      ],
-     "note": "hay（有）和 está（在）：问“有没有”和问“在哪儿”用的动词不同。"
-    },
-    {
-     "t": "teach",
-     "title": "位置的说法",
-     "body": [
-      "<b>al lado de</b> 在……旁边　<b>delante de</b> 在……前面　<b>detrás de</b> 在……后面",
-      "<b>encima de</b> 在……上面　<b>debajo de</b> 在……下面　<b>entre</b> 在……之间",
-      "记住缩合：al lado <b>del</b> salón（de + el）"
-     ],
-     "ex": [
-      [
-       "La cocina está al lado del salón.",
-       "厨房在客厅旁边。"
-      ],
-      [
-       "El gato está debajo de la cama.",
-       "猫在床底下。"
-      ]
-     ],
-     "check": {
-      "t": "f",
-      "q": "La cocina está al lado ___ salón.",
-      "a": [
-       "del"
-      ]
-     }
-    },
-    {
-     "t": "word",
-     "w": "habitación"
-    },
-    {
-     "t": "word",
-     "w": "cocina"
-    },
-    {
-     "t": "word",
-     "w": "baño"
-    },
-    {
-     "t": "word",
-     "w": "dormitorio"
-    },
-    {
-     "t": "word",
-     "w": "salón"
-    },
-    {
-     "t": "word",
-     "w": "puerta"
-    },
-    {
-     "t": "key",
-     "title": "hay 和 estar：“有什么”和“在哪儿”",
-     "what": [
-      "<b>hay</b>（不变形）= 某处<b>有</b>（介绍新东西）：Hay un sofá en el salón. Hay dos baños. ¿Hay un banco por aquí?",
-      "<b>estar</b> = 某个<b>特定的</b>东西<b>在</b>哪：El sofá está en el salón. ¿Dónde está el baño?",
-      "看冠词：hay 后面接 un / una / 数字 / 不带冠词的名词；estar 的主语带 el / la / mi 这类“确定的”词。"
-     ],
+     "a": 1,
      "why": [
-      "hay 引出听话人不知道的新东西（“附近有一家银行”）；estar 说一个已知的东西在哪（“那家银行在附近”）。和英语 there is / it is 的分工一样。"
+      "窗户下方只有其中一盆。",
+      "«debajo de la ventana» 是窗户下方，«al lado de la puerta» 是门边。",
+      "安娜提到的是窗户下方和门边。"
      ],
-     "zh": [
-      "中文“厨房有一张桌子”“桌子在厨房”分得很清楚，但中国学生常把 hay 用在 el / la 前面：<s>Hay el baño aquí.</s>"
+     "lines": [
+      [
+       "Leo — ¿Qué hay en la habitación?",
+       "莱奥：房间里有什么？"
+      ],
+      [
+       "Ana — Hay dos plantas. Una está debajo de la ventana. La otra está al lado de la puerta.",
+       "安娜：有两盆植物。一盆在窗户下方，另一盆在门边。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "莱奥在看照片。哪件东西在桌上，哪件在椅子上？",
+     "o": [
+      "桌上是笔记本，椅子上是书",
+      "桌上和椅子上各有一本书",
+      "桌上是书，椅子上是笔记本"
+     ],
+     "a": 2,
+     "why": [
+      "两件物品的位置对调了。",
+      "椅子上是一个 cuaderno。",
+      "桌上有 un libro，椅子上有 un cuaderno。"
+     ],
+     "lines": [
+      [
+       "Leo — ¿Qué hay en la mesa?",
+       "莱奥：桌上有什么？"
+      ],
+      [
+       "Ana — Hay un libro en la mesa.",
+       "安娜：桌上有一本书。"
+      ],
+      [
+       "Leo — ¿Y encima de la silla?",
+       "莱奥：那椅子上呢？"
+      ],
+      [
+       "Ana — Hay un cuaderno.",
+       "安娜：有一个笔记本。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "莱奥到了公寓，想拿刚才说过的那本书。他该去哪里找？",
+     "o": [
+      "门边",
+      "桌上",
+      "窗户下方"
+     ],
+     "a": 1,
+     "why": [
+      "门边放的是一盆植物。",
+      "«El libro está en la mesa» 说明那本书在桌上。",
+      "窗户下方放的是另一盆植物。"
+     ],
+     "lines": [
+      [
+       "Leo — Estoy en el salón. ¿Dónde está el libro?",
+       "莱奥：我在客厅。那本书在哪儿？"
+      ],
+      [
+       "Ana — El libro está en la mesa.",
+       "安娜：那本书在桌上。"
+      ],
+      [
+       "Leo — Gracias, Ana.",
+       "莱奥：谢谢，安娜。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "从一扇窗换成两盆植物，哪一组词随图上的物品和数量变化？",
+     "o": [
+      "una ventana → dos plantas",
+      "hay → dos",
+      "en → hay"
+     ],
+     "a": 0,
+     "why": [
+      "物品和数量写在 hay 后面，两句都用 hay。",
+      "dos 表示数量，两句里的动词都是 hay。",
+      "en 用来引出地点，hay 用来说明有什么。"
+     ],
+     "lines": [
+      [
+       "En la habitación hay una ventana.",
+       "房间里有一扇窗。"
+      ],
+      [
+       "En la habitación hay dos plantas.",
+       "房间里有两盆植物。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句直接回答 «¿Dónde está el libro?»？",
+     "o": [
+      "Hay un libro en la mesa.",
+      "El libro está en la mesa.",
+      "Hay una mesa en la habitación."
+     ],
+     "a": 1,
+     "why": [
+      "这句告诉对方桌上有什么。",
+      "这句交代双方已知道的那本书在哪里。",
+      "这句在介绍房间里有一张桌子。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 hay 介绍物品",
+     "ask": {
+      "t": "f",
+      "q": "房间图上有两扇窗。«En la habitación ___ dos ventanas.»",
+      "a": [
+       "hay"
+      ],
+      "e": "两扇窗也用 hay。"
+     },
+     "body": [
+      "介绍房间里有什么时，可以用 <b>En la habitación hay…</b>，然后报出物品。",
+      "介绍一个物品时，用 <b>un libro</b> 或 <b>una ventana</b> 这样的词组。说两个物品时，用 <b>dos</b> 加复数名词。",
+      "从一个物品变成多个物品，<b>hay</b> 的形式保持不变。"
      ],
      "ex": [
       [
-       "Hay un banco cerca.",
-       "附近有一家银行。"
+       "En la habitación hay un libro.",
+       "房间里有一本书。"
       ],
       [
-       "El banco está cerca.",
-       "那家银行就在附近。"
-      ],
-      [
-       "No hay leche.",
-       "没有牛奶了。"
-      ],
-      [
-       "¿Dónde está el baño?",
-       "洗手间在哪儿？"
+       "En la habitación hay dos libros.",
+       "房间里有两本书。"
       ]
      ],
      "err": [
       [
-       "Hay el baño al fondo.",
-       "El baño está al fondo.",
-       "特定的东西用 estar"
+       "En la habitación han dos libros.",
+       "En la habitación hay dos libros.",
+       "报告多个物品时也用 hay。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "听清对方在问什么",
+     "ask": {
+      "t": "c",
+      "q": "对方已经知道你说的是哪本书，只想知道放在哪儿。选一句回复。",
+      "o": [
+       "Hay una mesa en la habitación.",
+       "Hay un libro en la mesa.",
+       "Está en la mesa."
+      ],
+      "a": 2,
+      "why": [
+       "这句介绍房间里有什么。",
+       "这句介绍桌上有什么。",
+       "上下文已经明确是哪本书，可以用 Está en la mesa 直接交代位置。"
+      ]
+     },
+     "body": [
+      "听到 <b>¿Qué hay en la mesa?</b>，对方想知道桌上有什么。用 <b>hay</b> 引入你看到的物品。",
+      "听到 <b>¿Dónde está el libro?</b>，对方已经指明是哪本书。用 <b>está</b> 交代位置。",
+      "定位时可以说 <b>El libro está en la mesa.</b>。双方都知道在找什么时，也可以说 <b>Está en la mesa.</b>。"
+     ],
+     "ex": [
+      [
+       "Hay un libro en la mesa.",
+       "桌上有一本书。"
       ],
       [
-       "En la cocina está una mesa.",
-       "En la cocina hay una mesa.",
-       "新东西用 hay"
+       "El libro está en la mesa.",
+       "那本书在桌上。"
       ]
      ],
-     "sum": "<b>un / 数字 → hay；el / mi → estar</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "En la cocina ___ una mesa.",
-       "o": [
-        "hay",
-        "está",
-        "es",
-        "tiene"
-       ],
-       "a": 0,
-       "e": "说“某处有（什么东西）”用 hay，后面接不定冠词或数量：hay una mesa。"
-      },
-      {
-       "t": "c",
-       "q": "La mesa ___ en la cocina.",
-       "o": [
-        "hay",
-        "está",
-        "es",
-        "tiene"
-       ],
-       "a": 1,
-       "e": "说特定的东西（la mesa）在哪儿用 estar：La mesa está en la cocina。hay 不接定冠词的特指名词。"
-      },
-      {
-       "t": "c",
-       "q": "¿___ un banco por aquí?",
-       "o": [
-        "Está",
-        "Hay",
-        "Es",
-        "Tiene"
-       ],
-       "a": 1,
-       "e": "问附近有没有（一家）银行，对方不知道是哪家，用 hay：¿Hay un banco por aquí?"
-      },
-      {
-       "t": "c",
-       "q": "No ___ sillas.",
-       "o": [
-        "hay",
-        "están",
-        "son",
-        "tienen"
-       ],
-       "a": 0,
-       "e": "没有某物也用 hay：No hay sillas。hay 不变复数，也不用 están。"
-      },
-      {
-       "t": "tr",
-       "zh": "这附近有洗手间吗？",
-       "a": [
-        "¿Hay un baño por aquí?",
-        "¿Hay un baño cerca?",
-        "¿Hay un servicio por aquí?"
-       ]
-      }
+     "err": [
+      [
+       "El libro es en la mesa.",
+       "El libro está en la mesa.",
+       "交代这件物品在哪里时用 está。"
+      ]
      ]
     },
     {
-     "t": "word",
-     "w": "ventana"
-    },
-    {
-     "t": "word",
-     "w": "silla"
-    },
-    {
-     "t": "word",
-     "w": "cama"
-    },
-    {
-     "t": "word",
-     "w": "sofá"
-    },
-    {
-     "t": "word",
-     "w": "¿Hay … por aquí?",
-     "s": [
-      [
-       "",
-       "这附近有……吗？"
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "看懂房间图上的词",
+     "ask": {
+      "t": "c",
+      "q": "图上箭头指向装在墙上的玻璃窗。哪张词卡可以贴在这里？",
+      "o": [
+       "la planta",
+       "la puerta",
+       "la ventana"
+      ],
+      "a": 2,
+      "why": [
+       "la planta 指植物。",
+       "la puerta 指门。",
+       "la ventana 指窗户。"
       ]
+     },
+     "body": [
+      "<b>el apartamento</b> 是公寓，<b>la habitación</b> 是房间。",
+      "<b>la puerta</b> 是门，<b>la ventana</b> 是窗户，<b>la pared</b> 是墙。",
+      "图上的 <b>la planta</b> 指一株植物。读短讯时，能认出 <b>el salón</b> 是客厅，<b>encima de</b> 和 <b>debajo de</b> 分别表示在物品上方和下方。"
      ],
-     "x": [
-      "¿Hay un baño por aquí?",
-      "这附近有洗手间吗？"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "al lado de",
-     "s": [
+     "ex": [
       [
-       "",
-       "在……旁边"
-      ]
-     ],
-     "x": [
-      "La cocina está al lado del salón.",
-      "厨房在客厅旁边。"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "en casa",
-     "s": [
+       "En el apartamento hay una habitación.",
+       "公寓里有一间房。"
+      ],
       [
-       "",
-       "在家"
+       "La planta está debajo de la ventana.",
+       "那盆植物在窗户下方。"
       ]
-     ],
-     "x": [
-      "Estoy en casa.",
-      "我在家。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "speak",
-     "text": "Hay tres dormitorios y dos baños.",
-     "zh": "三个卧室，两个卫生间。",
-     "focus": "hay 读“爱”，h 不读"
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "看房间图【门 × 1｜窗户 × 2】。只介绍窗户，哪句符合图意？",
+     "o": [
+      "En la habitación hay dos ventanas.",
+      "En la habitación hay una ventana.",
+      "En la habitación hay dos puertas."
+     ],
+     "a": 0,
+     "why": [
+      "dos ventanas 对应图上的两扇窗。",
+      "una ventana 只表示一扇窗。",
+      "puertas 指门。"
+     ]
     },
     {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "同伴问 «¿Dónde está la planta?»，手指着照片里那盆植物。植物在窗户下方，哪句直接回答他？",
+     "o": [
+      "Hay una planta.",
+      "La planta está debajo de la ventana.",
+      "Hay una ventana."
+     ],
+     "a": 1,
+     "why": [
+      "这句只交代有一盆植物。",
+      "这句说明那盆植物在窗户下方。",
+      "这句只交代有一扇窗。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
      "t": "f",
-     "q": "La cocina está al lado ___ salón.",
+     "q": "补全房间图的图注【📘】。«En la habitación ___ un libro.»",
      "a": [
-      "del"
-     ]
+      "hay"
+     ],
+     "e": "用 hay 加 un libro 介绍图上的一本书。"
     },
     {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "图上现在是两本书【📘📘】。填入 libro 的复数。«En la habitación hay dos ___.»",
+     "a": [
+      "libros"
+     ],
+     "e": "dos 后面用 libros，前面的 hay 保持原样。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "图上房间里有两本书，原图注写成了 «En la habitación han dos libros.»。改正动词，写出完整句子。",
+     "a": [
+      "En la habitación hay dos libros.",
+      "Hay dos libros en la habitación."
+     ],
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 介绍物品"
+      },
+      {
+       "re": "\\b[Hh]abitaci[oó]\\u0301?n\\b",
+       "label": "写出房间"
+      },
+      {
+       "re": "\\b(?:[Dd]os|2)\\b",
+       "label": "保留数量二"
+      },
+      {
+       "re": "\\b[Ll]ibros\\b",
+       "label": "用复数 libros"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]an\\s+(?:dos|2)\\s+libros\\b",
+       "hint": "说房间里有两本书时，动词写 hay。"
+      }
+     ],
+     "e": "连同地点一起写。«En la habitación hay dos libros.»"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "对方问 «¿Dónde está el libro?»。原答句是 «El libro es en la mesa.»。改正动词，保留 «en la mesa»，可以省略 el libro。",
+     "a": [
+      "El libro está en la mesa.",
+      "Está en la mesa.",
+      "En la mesa está el libro.",
+      "Está el libro en la mesa.",
+      "En la mesa está."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]st[áa]\\u0301?(?![\\wáéíóúüñÁÉÍÓÚÜÑ\\u0300-\\u036f])",
+       "label": "用 está 定位"
+      },
+      {
+       "re": "\\b[Ee]n\\s+la\\s+mesa\\b",
+       "label": "说明书在桌上"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]l\\s+libro\\s+es\\s+en\\s+la\\s+mesa\\b",
+       "hint": "报告这本书的位置时，把 es 改成 está。"
+      }
+     ],
+     "e": "用 está 交代位置。对方已说明是哪本书，答 «Está en la mesa.» 也可以。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
      "t": "o",
-     "a": "¿Hay un baño por aquí?",
-     "zh": "这附近有洗手间吗？"
+     "q": "用给出的片段拼出图注【房间｜🪴🪴】，把地点放在句首。",
+     "p": [
+      "En la habitación ",
+      "hay ",
+      "dos plantas."
+     ],
+     "a": "En la habitación hay dos plantas.",
+     "e": "先用 En la habitación 交代地点，再用 hay 引入物品。两盆植物写 dos plantas，hay 保持原样。"
     },
     {
-     "t": "dict",
-     "a": "¿Dónde está la cocina?"
-    },
-    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
      "t": "tr",
-     "zh": "卧室里有一张床和两把椅子。",
+     "zh": "公寓里有一间房。用 hay、apartamento 和 habitación 写一句。",
      "a": [
-      "En el dormitorio hay una cama y dos sillas.",
-      "Hay una cama y dos sillas en el dormitorio."
+      "En el apartamento hay una habitación.",
+      "Hay una habitación en el apartamento."
+     ],
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 介绍房间"
+      },
+      {
+       "re": "\\b[Aa]partamento\\b",
+       "label": "写出公寓"
+      },
+      {
+       "re": "\\b[Hh]abitaci[oó]\\u0301?n\\b",
+       "label": "写出房间"
+      }
+     ],
+     "e": "公寓里可说 en el apartamento，地点短语可放在句首或句末。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "房间图注",
+     "q": "图卡【房间｜🚪×1】。给看不到图的同伴写一句，用 hay 和 habitación 说明房间里有一扇门。",
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 介绍物品"
+      },
+      {
+       "re": "\\b[Hh]abitaci[oó]\\u0301?n\\b",
+       "label": "写出房间"
+      },
+      {
+       "re": "\\b(?:[Uu]na|1)\\b",
+       "label": "说明数量是一"
+      },
+      {
+       "re": "\\b[Pp]uerta\\b",
+       "label": "用 puerta 表示门"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+un\\s+puerta\\b",
+       "hint": "puerta 是阴性名词，用 una puerta。"
+      }
+     ],
+     "model": "En la habitación hay una puerta."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "同伴问 «¿Dónde está la planta?»。照片显示那盆植物在桌上。补全定位答句 «La planta ___ en la mesa.»",
+     "a": [
+      "está"
+     ],
+     "e": "la planta 是双方已经说到的那盆植物，用 está 交代它的位置。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "收到短讯 «Hay un libro en la mesa.»。对方最可能在回答哪一个问题？",
+     "o": [
+      "¿Dónde está la mesa?",
+      "¿Dónde está el libro?",
+      "¿Qué hay en la mesa?"
+     ],
+     "a": 2,
+     "why": [
+      "这个问题是在找桌子。",
+      "这个问题是在找双方已能确定的那本书。",
+      "这个问题请你说出桌上有什么，短讯介绍了一本书。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：hay = 某处有（新东西，接 un / 数字）；estar = 特定的东西在哪（接 el / mi）。",
-      "al lado de / delante de / detrás de / encima de / debajo de / entre。"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "看房短讯",
+     "q": "朋友请你看公寓照片。图卡【房间｜两扇窗】。用 hay 和 habitación 写一句，告诉他房间里有两扇窗。",
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 报告看到的物品"
+      },
+      {
+       "re": "\\b[Hh]abitaci[oó]\\u0301?n\\b",
+       "label": "写出房间"
+      },
+      {
+       "re": "\\b(?:[Dd]os|2)\\b",
+       "label": "说明数量是二"
+      },
+      {
+       "re": "\\b[Vv]entanas\\b",
+       "label": "用复数 ventanas"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+dos\\s+ventana\\b",
+       "hint": "dos 后用复数 ventanas。"
+      }
+     ],
+     "model": "Hay dos ventanas en la habitación."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "墙边有一盆植物。用 hay、planta 和 pared 写一句。墙边可说 «al lado de la pared» 或 «junto a la pared»。",
+     "a": [
+      "Hay una planta al lado de la pared.",
+      "Al lado de la pared hay una planta.",
+      "Hay una planta junto a la pared.",
+      "Junto a la pared hay una planta."
+     ],
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 引入植物"
+      },
+      {
+       "re": "\\b[Pp]lanta\\b",
+       "label": "写出植物"
+      },
+      {
+       "re": "\\b[Pp]ared\\b",
+       "label": "写出墙"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+un\\s+planta\\b",
+       "hint": "planta 是阴性名词，用 una planta。"
+      }
+     ],
+     "e": "用 una planta 引入这盆植物，墙边的位置可以先说，也可以后说。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "对方没看过照片，问 «¿Qué hay en la mesa?»。原答句是 «El libro está en la mesa.»。改成用 hay 首次介绍桌上的一本书。",
+     "a": [
+      "Hay un libro en la mesa.",
+      "En la mesa hay un libro.",
+      "Hay un libro sobre la mesa.",
+      "Sobre la mesa hay un libro.",
+      "Hay un libro encima de la mesa.",
+      "Encima de la mesa hay un libro."
+     ],
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 回答有什么"
+      },
+      {
+       "re": "\\b(?:[Uu]n|1)\\b",
+       "label": "交代数量是一"
+      },
+      {
+       "re": "\\b[Ll]ibro\\b",
+       "label": "写出书"
+      },
+      {
+       "re": "\\b(?:[Ee]n|[Ss]obre|(?:[Ee]ncima|[Aa]rriba)\\s+de)\\s+(?:(?:[Ll]a|[Uu]na|[Ee]sta|[Ee]sa|[Aa]quella|[Mm]i|[Tt]u|[Ss]u|[Nn]uestra|[Vv]uestra)\\s+)?(?:[Mm]isma\\s+)?[Mm]esa\\b",
+       "label": "交代书在桌上"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+una\\s+libro\\b",
+       "hint": "libro 是阳性名词，用 un libro。"
+      }
+     ],
+     "e": "告诉对方桌上有什么时，用 hay 引入 un libro。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "给房间图配字幕。短讯 «En el apartamento hay una habitación con dos ventanas.» 里，有两个的是什么？",
+     "o": [
+      "公寓",
+      "房间",
+      "窗户"
+     ],
+     "a": 2,
+     "why": [
+      "el apartamento 指整套公寓。",
+      "una habitación 指一间房。",
+      "dos 放在 ventanas 前，说明有两扇窗。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "图卡【桌上｜📘×1】。朋友只问 «¿Qué hay en la mesa?»，哪条短讯既符合图意，也直接回答了问题？",
+     "o": [
+      "Hay dos libros en la mesa.",
+      "El libro está en la mesa.",
+      "Hay un libro en la mesa."
+     ],
+     "a": 2,
+     "why": [
+      "这句回答了有什么，数量写成了两本。",
+      "这句适合用来交代已知的那本书的位置。",
+      "这句用 hay 介绍桌上的一本书。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "读书会布置短讯",
+     "n": 3,
+     "prompt": "你给来参加读书会的同伴发三条短讯。图卡【房间｜🚪×1、🪴×2】【桌上｜📘×1】。① 用 hay 告诉对方房间里有一扇门。② 用 hay 告诉对方房间里有两盆植物。③ 同伴问 «¿Dónde está el libro?»，用 estar 告诉他那本书在桌上。每条独立成句。前两条写出 habitación，第三条写出 mesa，可以省略 el libro。",
+     "need": [
+      {
+       "re": "(?:^|[.!?…\\r\\n①②③])(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Hh]ay\\b)(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Hh]abitaci[oó]\\u0301?n\\b)(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])(?:[Uu]na|1)\\b)(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Pp]uerta\\b)[^.!?…\\r\\n①②③]*",
+       "label": "用 hay 说房间里有一扇门"
+      },
+      {
+       "re": "(?:^|[.!?…\\r\\n①②③])(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Hh]ay\\b)(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Hh]abitaci[oó]\\u0301?n\\b)(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])(?:[Dd]os|2)\\b)(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Pp]lantas\\b)[^.!?…\\r\\n①②③]*",
+       "label": "用同样的 hay 说房间里有两盆植物"
+      },
+      {
+       "re": "(?:^|[.!?…\\r\\n①②③])(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])[Ee]st[áa]\\u0301?(?![\\wáéíóúüñÁÉÍÓÚÜÑ\\u0300-\\u036f]))(?=[^.!?…\\r\\n①②③]*(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_])(?:[Ee]n|[Ss]obre|(?:[Ee]ncima|[Aa]rriba)\\s+de)\\s+(?:(?:[Ll]a|[Uu]na|[Ee]sta|[Ee]sa|[Aa]quella|[Mm]i|[Tt]u|[Ss]u|[Nn]uestra|[Vv]uestra)\\s+)?(?:[Mm]isma\\s+)?[Mm]esa\\b)[^.!?…\\r\\n①②③]*",
+       "label": "用 está 交代书在桌上"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+un\\s+puerta\\b",
+       "hint": "puerta 是阴性名词，用 una puerta。"
+      },
+      {
+       "re": "\\b[Hh]ay\\s+dos\\s+planta\\b",
+       "hint": "两盆植物写 dos plantas。"
+      },
+      {
+       "re": "\\b[Ee]l\\s+libro\\s+es\\s+en\\s+la\\s+mesa\\b",
+       "hint": "告诉对方那本书的位置时，用 está。"
+      }
+     ],
+     "model": "① En la habitación hay una puerta. ② En la habitación hay dos plantas. ③ Está en la mesa."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照图卡和反馈，修改原来的三条短讯，再提交一次。",
+     "check": [
+      "第一条写出房间里有一扇门，检查 una puerta 的搭配。",
+      "第二条写出房间里有两盆植物，检查 plantas 的复数词尾。",
+      "前两条都用 hay。",
+      "第三条用 está 写明那本书在桌上。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "美术教室",
+     "q": "美术课后，同伴问 «¿Dónde está el dibujo?»。图卡【墙上｜🖼️ 那幅画】。用 estar 回一句，把 pared 写进答句，可以省略 el dibujo。",
+     "need": [
+      {
+       "re": "\\b[Ee]st[áa]\\u0301?(?![\\wáéíóúüñÁÉÍÓÚÜÑ\\u0300-\\u036f])",
+       "label": "用 está 交代已知物品的位置"
+      },
+      {
+       "re": "\\b[Pp]ared\\b",
+       "label": "用 pared 写出墙"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]l\\s+dibujo\\s+es\\s+en\\s+la\\s+pared\\b",
+       "hint": "交代这幅画在墙上时，用 está。"
+      }
+     ],
+     "model": "Está en la pared."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "给房间图贴词卡。箭头指向没有门窗的墙面，应该贴哪一张？",
+     "o": [
+      "la puerta",
+      "la pared",
+      "la ventana"
+     ],
+     "a": 1,
+     "why": [
+      "la puerta 是门。",
+      "la pared 是墙。",
+      "la ventana 是窗户。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "图一【房间｜📘】，图二【房间｜📘📘】。依次补全 «En la habitación ___ un libro.» 和 «En la habitación ___ dos libros.»。",
+     "o": [
+      "hay ／ han",
+      "está ／ están",
+      "hay ／ hay"
+     ],
+     "a": 2,
+     "why": [
+      "图二的动词也写 hay。",
+      "这里要向对方介绍房间里有什么，两句都用 hay。",
+      "一本书用 hay un libro，两本书用 hay dos libros。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "社区阅览室",
+     "q": "同伴已经选定一本书，问 «¿Dónde está el libro?»。你看到那本书在桌上。用 estar 回一句，写出 mesa，可以省略 el libro。",
+     "need": [
+      {
+       "re": "\\b[Ee]st[áa]\\u0301?(?![\\wáéíóúüñÁÉÍÓÚÜÑ\\u0300-\\u036f])",
+       "label": "用 está 交代那本书的位置"
+      },
+      {
+       "re": "\\b(?:[Ee]n|[Ss]obre|(?:[Ee]ncima|[Aa]rriba)\\s+de)\\s+(?:(?:[Ll]a|[Uu]na|[Ee]sta|[Ee]sa|[Aa]quella|[Mm]i|[Tt]u|[Ss]u|[Nn]uestra|[Vv]uestra)\\s+)?(?:[Mm]isma\\s+)?[Mm]esa\\b",
+       "label": "说明书在桌上"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]l\\s+libro\\s+es\\s+en\\s+la\\s+mesa\\b",
+       "hint": "问的是已知物品的位置，答句用 está。"
+      }
+     ],
+     "model": "El libro está en la mesa."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "第一张照片的图注是 «Hay una puerta en la habitación.»。第二张照片显示房间里有两扇门【🚪🚪】。用 hay 为第二张照片写一句图注。",
+     "a": [
+      "Hay dos puertas en la habitación.",
+      "En la habitación hay dos puertas.",
+      "Hay 2 puertas en la habitación.",
+      "En la habitación hay 2 puertas."
+     ],
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "保留 hay"
+      },
+      {
+       "re": "\\b[Hh]abitaci[oó]\\u0301?n\\b",
+       "label": "写出房间"
+      },
+      {
+       "re": "\\b(?:[Dd]os|2)\\b",
+       "label": "写出数量二"
+      },
+      {
+       "re": "\\b[Pp]uertas\\b",
+       "label": "用复数 puertas"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+dos\\s+puerta\\b",
+       "hint": "两扇门写 dos puertas。"
+      }
+     ],
+     "e": "把 una puerta 换成 dos puertas，hay 保持原样。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "公寓照片图注",
+     "q": "图卡【公寓｜🪴×1】。用 hay、apartamento 和 planta 写一句图注，告诉看房的人公寓里有一盆植物。",
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 引入物品"
+      },
+      {
+       "re": "\\b[Aa]partamento\\b",
+       "label": "用 apartamento 表示公寓"
+      },
+      {
+       "re": "\\b(?:[Uu]na|1)\\b",
+       "label": "说明数量是一"
+      },
+      {
+       "re": "\\b[Pp]lanta\\b",
+       "label": "用 planta 表示植物"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ay\\s+un\\s+planta\\b",
+       "hint": "planta 是阴性名词，用 una planta。"
+      }
+     ],
+     "model": "En el apartamento hay una planta."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ctx": "民宿导览卡",
+      "ev": "A",
+      "q": "住客要找能打开透气的那扇窗。导览卡上的哪个词指窗户？",
+      "o": [
+       "la puerta",
+       "la habitación",
+       "la ventana"
+      ],
+      "a": 2,
+      "why": [
+       "la puerta 指门。",
+       "la habitación 指房间。",
+       "la ventana 指窗户。"
+      ]
+     },
+     {
+      "t": "f",
+      "ctx": "剧场道具照片",
+      "ev": "B",
+      "q": "道具清单的照片显示房间里有两扇窗。补全图注 «En la habitación ___ dos ventanas.»",
+      "a": [
+       "hay"
+      ],
+      "e": "即使图上有两扇窗，也用 hay。"
+     },
+     {
+      "t": "free",
+      "ctx": "手工课材料桌",
+      "ev": "C",
+      "q": "同学还没看到材料桌，发来 «¿Qué hay en la mesa?»。桌上有一本书。用 hay 回一句，把 mesa 写进答句。",
+      "need": [
+       {
+        "re": "\\b[Hh]ay\\b",
+        "label": "用 hay 回答桌上有什么"
+       },
+       {
+        "re": "\\b(?:[Uu]n|1)\\b",
+        "label": "写出数量一"
+       },
+       {
+        "re": "\\b[Ll]ibro\\b",
+        "label": "写出书"
+       },
+       {
+        "re": "\\b(?:[Ee]n|[Ss]obre|(?:[Ee]ncima|[Aa]rriba)\\s+de)\\s+(?:(?:[Ll]a|[Uu]na|[Ee]sta|[Ee]sa|[Aa]quella|[Mm]i|[Tt]u|[Ss]u|[Nn]uestra|[Vv]uestra)\\s+)?(?:[Mm]isma\\s+)?[Mm]esa\\b",
+        "label": "说明物品在桌上"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Hh]ay\\s+una\\s+libro\\b",
+        "hint": "一本书用 un libro。"
+       }
+      ],
+      "model": "Sobre la mesa hay un libro."
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ctx": "合租平台照片",
+      "ev": "A",
+      "q": "这张照片展示的是整套公寓。用本课词汇补全照片标签 «El ___»。",
+      "a": [
+       "apartamento"
+      ],
+      "e": "el apartamento 指一套公寓。"
+     },
+     {
+      "t": "free",
+      "ctx": "民宿布置记录",
+      "ev": "B",
+      "q": "房间布置图【🪴🪴】。用 hay 和 habitación 写一句，说明房间里有两盆植物。",
+      "need": [
+       {
+        "re": "\\b[Hh]ay\\b",
+        "label": "用 hay 介绍物品"
+       },
+       {
+        "re": "\\b[Hh]abitaci[oó]\\u0301?n\\b",
+        "label": "写出房间"
+       },
+       {
+        "re": "\\b(?:[Dd]os|2)\\b",
+        "label": "说明数量是二"
+       },
+       {
+        "re": "\\b[Pp]lantas\\b",
+        "label": "用复数 plantas"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Hh]ay\\s+dos\\s+planta\\b",
+        "hint": "dos 后面用 plantas。"
+       }
+      ],
+      "model": "Hay dos plantas en la habitación."
+     },
+     {
+      "t": "free",
+      "ctx": "花店取货",
+      "ev": "C",
+      "q": "客人问 «¿Dónde está la planta?»，指的是他已选好的那盆植物。店员看到它在桌上。用 estar 回一句，写出 mesa，可以省略 la planta。",
+      "need": [
+       {
+        "re": "\\b[Ee]st[áa]\\u0301?(?![\\wáéíóúüñÁÉÍÓÚÜÑ\\u0300-\\u036f])",
+        "label": "用 está 交代已选植物的位置"
+       },
+       {
+        "re": "\\b(?:[Ee]n|[Ss]obre|(?:[Ee]ncima|[Aa]rriba)\\s+de)\\s+(?:(?:[Ll]a|[Uu]na|[Ee]sta|[Ee]sa|[Aa]quella|[Mm]i|[Tt]u|[Ss]u|[Nn]uestra|[Vv]uestra)\\s+)?(?:[Mm]isma\\s+)?[Mm]esa\\b",
+        "label": "说明那盆植物在桌上"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Ll]a\\s+planta\\s+es\\s+en\\s+la\\s+mesa\\b",
+        "hint": "说明这盆植物在哪里时，用 está。"
+       }
+      ],
+      "model": "La planta está en la mesa."
+     }
+    ]
+   }
   },
   {
    "id": "es.1.3.5",
-   "title": "数字 11–100",
+   "title": "Veintidós sombreros y cien flores",
+   "goal": "读懂学校义卖的物品清单，用六个核心词和西语数词报出 21–100 件物品的数量，并写对 21–29 的连写形式和重音符号。",
+   "pre": [
+    "es.1.1.2：默认重音与书面重音符号",
+    "es.1.2.3：常见名词的单复数",
+    "es.1.2.5：0–20 的读写"
+   ],
+   "scope": "B 练习连写 21–29，重点标出 veintidós、veintitrés、veintiséis 的重音符号。C 按物品清单读写 30–99 的整十数和带个位的数，并用 cien 表示 100。以义卖清单、摊位短讯和交接记录为语境。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "认出并用对 sombrero、pantalón、tarta、jabón、flor、periódico 及其常用复数。"
+    },
+    {
+     "id": "B",
+     "can": "连写并朗读 21–29，正确标出 veintidós、veintitrés、veintiséis 的重音符号。"
+    },
+    {
+     "id": "C",
+     "can": "按物品清单读写 30–99，个位非零时用「整十数 + y + 个位数」，恰好 100 时写 cien。"
+    }
+   ],
+   "core": [
+    "sombrero",
+    "pantalón",
+    "tarta",
+    "jabón",
+    "flor",
+    "periódico"
+   ],
+   "gloss": [
+    "lista",
+    "ropa",
+    "dulce"
+   ],
+   "points": [
+    "清单中的物品用复数：sombreros（帽子）、pantalones（长裤）、tartas（蛋糕）、jabones（肥皂）、flores（花）、periódicos（报纸）。pantalones 和 jabones 的重音符号去掉，periódicos 保留重音符号。",
+    "21–29 每个数都连写成一个词。单独写数时，veintidós、veintitrés、veintiséis 在最后一个音节上标重音符号。",
+    "30–90 的整十数依次是 treinta、cuarenta、cincuenta、sesenta、setenta、ochenta、noventa。个位非零时，另写 y 和个位数，如 treinta y cuatro。",
+    "单独报数读 veintiuno、treinta y uno。直接接本课物品名时，用 veintiún sombreros、veintiuna tartas、treinta y un sombreros、treinta y una flores。",
+    "恰好 100 时读写 cien，接物品名也用 cien，如 cien flores。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "多少钱？",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "先朗读三个选项，再选出数字 20 的写法。",
+     "o": [
+      "doce",
+      "veinte",
+      "dieciséis"
+     ],
+     "a": 1,
+     "why": [
+      "doce 是 12。",
+      "veinte 是 20。",
+      "dieciséis 是 16。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "补写清单里的数量。«___ libros»（16 本书）",
+     "a": [
+      "dieciséis"
+     ],
+     "e": "16 写作 dieciséis，重音符号标在最后一个音节的 e 上。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪条清单写的是两本书？",
+     "o": [
+      "Dos libro",
+      "Un libro",
+      "Dos libros"
+     ],
+     "a": 2,
+     "why": [
+      "两本书要用复数 libros。",
+      "这条写的是一本书。",
+      "dos 表示两本，libros 是复数。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "义卖的服装摊有 23 件什么物品？",
+     "o": [
+      "帽子",
+      "长裤",
+      "帽子和长裤各 23 件"
+     ],
+     "a": 1,
+     "why": [
+      "帽子一栏写的是 veintidós，共 22 顶。",
+      "长裤一栏写的是 veintitrés，共 23 条。",
+      "两栏的数量分别是 22 和 23。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Cuánto es?",
-       "多少钱？"
+       "Feria del colegio. Lista del puesto de ropa.",
+       "学校义卖。服装摊清单。"
       ],
       [
-       "B",
-       "Son cuarenta y cinco euros.",
-       "四十五欧。"
+       "Sombreros: veintidós.",
+       "帽子：22 顶。"
       ],
       [
-       "A",
-       "¿Y estos dos libros?",
-       "这两本书呢？"
-      ],
-      [
-       "B",
-       "Treinta y dos euros, más o menos.",
-       "大概三十二欧。"
+       "Pantalones: veintitrés.",
+       "长裤：23 条。"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "甜点摊现场有几个蛋糕？",
+     "o": [
+      "26 个",
+      "28 个",
+      "23 个"
      ],
-     "note": "cuarenta y cinco、treinta y dos：西语数字 30 以后像中文一样“几十 + 几”。"
-    },
-    {
-     "t": "word",
-     "w": "once"
-    },
-    {
-     "t": "word",
-     "w": "doce"
-    },
-    {
-     "t": "word",
-     "w": "trece"
-    },
-    {
-     "t": "word",
-     "w": "catorce"
-    },
-    {
-     "t": "word",
-     "w": "quince"
-    },
-    {
-     "t": "word",
-     "w": "veinte"
-    },
-    {
-     "t": "key",
-     "title": "11–100 的组合规律",
-     "what": [
-      "11–15 单独记：once, doce, trece, catorce, quince",
-      "16–19、21–29 <b>写成一个词</b>：dieciséis, diecisiete…；veintiuno, veintidós, veintitrés…",
-      "30 以后用 <b>y</b> 连接、分开写：treinta y uno, cuarenta y cinco, noventa y nueve",
-      "整十：veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa；100 = <b>cien</b>（101 起是 ciento uno）"
-     ],
+     "a": 0,
      "why": [
-      "16–29 是“十和六”“二十和一”连写合并的结果（diez y seis → dieciséis）。30 以后的规律和中文“四十五”几乎一样。"
+      "现场一栏写的是 veintiséis，共 26 个。",
+      "28 是清单上的数量。",
+      "两行写的是 28 和 26。"
      ],
-     "zh": [
-      "最容易混的：<b>13 trece / 30 treinta</b>、<b>12 doce / 2 dos</b>、<b>15 quince / 50 cincuenta</b>、<b>16 dieciséis / 60 sesenta</b>、<b>17 diecisiete / 70 setenta</b>。听价格、电话时要特别注意。",
-      "注意重音符号：dieciséis, veintidós, veintitrés, veintiséis。"
+     "lines": [
+      [
+       "Puesto de dulces",
+       "甜点摊"
+      ],
+      [
+       "En la lista: veintiocho tartas.",
+       "清单上：28 个蛋糕。"
+      ],
+      [
+       "En el puesto: veintiséis tartas.",
+       "摊位上：26 个蛋糕。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "交接单上，手工活动能领到什么？",
+     "o": [
+      "34 份报纸",
+      "30 块肥皂",
+      "30 份报纸"
+     ],
+     "a": 2,
+     "why": [
+      "34 是肥皂的数量。",
+      "肥皂分给摊位，数量是 34。",
+      "交接单写明手工活动领 30 份报纸。"
+     ],
+     "lines": [
+      [
+       "Lista de entrega",
+       "交接清单"
+      ],
+      [
+       "Periódicos para el taller: treinta.",
+       "手工活动用报纸：30 份。"
+      ],
+      [
+       "Jabones para el puesto: treinta y cuatro.",
+       "摊位用肥皂：34 块。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "负责布置入口的同学要领多少枝花？",
+     "o": [
+      "41 枝",
+      "100 枝",
+      "40 枝"
+     ],
+     "a": 1,
+     "why": [
+      "41 枝花留给桌子。",
+      "入口一栏写的是 cien flores。",
+      "桌子一栏的 cuarenta y una 表示 41。"
+     ],
+     "lines": [
+      [
+       "Flores para la feria",
+       "义卖活动用花"
+      ],
+      [
+       "Para la entrada: cien flores.",
+       "布置入口：100 枝花。"
+      ],
+      [
+       "Para las mesas: cuarenta y una flores.",
+       "布置桌子：41 枝花。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对照两张清单，22 和 28 分别怎样写？",
+     "o": [
+      "veinti dos / veinti ocho",
+      "veintidos / veintiocho",
+      "veintidós / veintiocho"
+     ],
+     "a": 2,
+     "why": [
+      "22 和 28 各自连写成一个词。",
+      "veintidós 的 ó 要带重音符号。",
+      "两个数都连写，只有这组里的 22 带重音符号。"
+     ],
+     "lines": [
+      [
+       "Sombreros: veintidós.",
+       "帽子：22 顶。"
+      ],
+      [
+       "En la lista: veintiocho tartas.",
+       "清单上：28 个蛋糕。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "交接单上 30 和 34 的读法有什么区别？",
+     "o": [
+      "34 要在 treinta 后加 y cuatro。",
+      "30 要在 treinta 后加 y cero。",
+      "34 要把 treinta 和 cuatro 直接连写。"
+     ],
+     "a": 0,
+     "why": [
+      "34 有个位，整十数和个位数之间写 y。",
+      "整十数 30 直接读 treinta。",
+      "本课把 treinta、y、cuatro 分开写。"
+     ],
+     "lines": [
+      [
+       "Periódicos: treinta.",
+       "报纸：30 份。"
+      ],
+      [
+       "Jabones: treinta y cuatro.",
+       "肥皂：34 块。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "连写 21–29，标出重音",
+     "ask": {
+      "t": "c",
+      "q": "数字 26 写成哪个词？",
+      "o": [
+       "veintiseis",
+       "veintiséis",
+       "veinti séis"
+      ],
+      "a": 1,
+      "why": [
+       "veintiséis 要标重音符号。",
+       "26 连写，重音符号标在 é 上。",
+       "26 连写成一个词。"
+      ]
+     },
+     "body": [
+      "21–29 每个数都连写。先读 21–24：veintiuno、veintidós、veintitrés、veinticuatro。",
+      "接着读 25–29：veinticinco、veintiséis、veintisiete、veintiocho、veintinueve。",
+      "单独写数字时，veintidós、veintitrés、veintiséis 要在最后一个音节上标重音符号。",
+      "21 单独报数读 veintiuno。直接接本课的物品名时，写 veintiún sombreros 或 veintiuna tartas。"
      ],
      "ex": [
       [
-       "Son quince euros.",
-       "15 欧。"
+       "Veintitrés pantalones para la feria.",
+       "义卖用的 23 条长裤。"
       ],
       [
-       "Tengo treinta y dos años.",
-       "我 32 岁。"
-      ],
-      [
-       "Mi abuela tiene ochenta y seis años.",
-       "我奶奶 86 岁。"
+       "Veintiuna tartas para el sábado.",
+       "星期六用的 21 个蛋糕。"
       ]
-     ],
-     "err": [
-      [
-       "veinte y dos",
-       "veintidós",
-       "21–29 连写"
-      ],
-      [
-       "cuarenta cinco",
-       "cuarenta y cinco",
-       "30 以后要 y"
-      ],
-      [
-       "ciento",
-       "cien（单独的 100）",
-       ""
-      ]
-     ],
-     "sum": "<b>16–29 连写，30 以后“几十 y 几”</b>；13 / 30、15 / 50 听清楚。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "15 是？",
-       "o": [
-        "once",
-        "quince",
-        "cinco",
-        "cincuenta"
-       ],
-       "a": 1,
-       "e": "quince = 15。once 11，cinco 5，cincuenta 50。"
-      },
-      {
-       "t": "c",
-       "q": "45 是？",
-       "o": [
-        "cuarenta cinco",
-        "cuarenta y cinco",
-        "cuarentaicinco",
-        "cincuenta y cuatro"
-       ],
-       "a": 1,
-       "e": "31 到 99 的十位和个位之间要加 y，分开写：cuarenta y cinco。cincuenta y cuatro 是 54。"
-      },
-      {
-       "t": "c",
-       "q": "22 是？",
-       "o": [
-        "veinte y dos",
-        "veintidós",
-        "dos y veinte"
-       ],
-       "a": 1,
-       "e": "21 到 29 合写成一个词：veintidós（注意重音符号）。veinte y dos 是旧写法，不用。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的数字。",
-       "o": [
-        "13",
-        "30",
-        "33",
-        "3"
-       ],
-       "a": 1,
-       "say": "treinta",
-       "e": "听到的是 treinta：30。13 是 trece，33 是 treinta y tres，3 是 tres。"
-      },
-      {
-       "t": "c",
-       "q": "听音，选出听到的数字。",
-       "o": [
-        "15",
-        "50",
-        "55",
-        "5"
-       ],
-       "a": 1,
-       "say": "cincuenta",
-       "e": "听到的是 cincuenta：50。15 是 quince，55 是 cincuenta y cinco，5 是 cinco。"
-      },
-      {
-       "t": "f",
-       "q": "100 = ___",
-       "a": [
-        "cien"
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "treinta"
-    },
-    {
-     "t": "word",
-     "w": "cuarenta"
-    },
-    {
-     "t": "word",
-     "w": "cincuenta"
-    },
-    {
-     "t": "word",
-     "w": "cien"
-    },
-    {
-     "t": "word",
-     "w": "¿Cuánto es?",
-     "s": [
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "读写整十数、带个位的数和 100",
+     "ask": {
+      "t": "f",
+      "q": "给入口的清单写的是 100 枝花。«___ flores»",
+      "a": [
+       "cien"
+      ],
+      "e": "恰好 100 写 cien。"
+     },
+     "body": [
+      "30、40、50、60、70、80、90 的读法依次是 treinta、cuarenta、cincuenta、sesenta、setenta、ochenta、noventa。",
+      "30–99 的个位非零时，按「整十数 + y + 个位数」写成三个词，如 sesenta y cuatro。整十数单独写，如 sesenta。",
+      "31 单独读 treinta y uno。直接接本课物品名时，用 treinta y un sombreros 或 treinta y una flores。其他以 1 结尾的两位数照此处理。",
+      "恰好 100 用 cien。单独报数读 cien，接物品名也写 cien，如 cien jabones。"
+     ],
+     "ex": [
       [
-       "",
-       "多少钱？"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Son … euros.",
-     "s": [
+       "Sesenta y cuatro periódicos para el taller.",
+       "手工活动用的 64 份报纸。"
+      ],
       [
-       "",
-       "……欧元。"
+       "Cien jabones para la feria.",
+       "义卖用的 100 块肥皂。"
       ]
-     ],
-     "x": [
-      "Son quince euros.",
-      "15 欧元。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "word",
-     "w": "más o menos",
-     "s": [
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "清单上的六种物品",
+     "ask": {
+      "t": "c",
+      "q": "洗手用的肥皂在清单上单列一栏。哪个词适合当栏名？",
+      "o": [
+       "Flores",
+       "Tartas",
+       "Jabones"
+      ],
+      "a": 2,
+      "why": [
+       "flores 是花。",
+       "tartas 是蛋糕。",
+       "jabones 是 jabón 的复数，可以指多块肥皂。"
+      ]
+     },
+     "body": [
+      "服装摊的 el sombrero 是帽子，el pantalón 是长裤。清单上常用复数 sombreros、pantalones。",
+      "la tarta 是蛋糕，el jabón 是肥皂。复数是 tartas、jabones。",
+      "la flor 是花，el periódico 是报纸。复数是 flores、periódicos。",
+      "清单里还会看到 lista（清单）、ropa（衣物）和 dulce（甜食，摊位上用复数 dulces）。"
+     ],
+     "ex": [
       [
-       "",
-       "大概"
+       "Son dos pantalones y tres sombreros.",
+       "一共两条长裤和三顶帽子。"
+      ],
+      [
+       "Para la mesa, cinco tartas y ocho flores.",
+       "桌上用五个蛋糕和八枝花。"
       ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一栏写的是「长裤」？",
+     "o": [
+      "Sombreros",
+      "Pantalones",
+      "Periódicos"
      ],
-     "x": [
-      "Tiene cuarenta años, más o menos.",
-      "他大概四十岁。"
+     "a": 1,
+     "why": [
+      "sombreros 是帽子。",
+      "pantalones 是 pantalón 的复数，表示长裤。",
+      "periódicos 是报纸。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "先读出三个选项，再选出 70 和 90 的正确读法。",
+     "o": [
+      "setenta / noventa",
+      "sesenta / noventa",
+      "setenta / ochenta"
      ],
-     "tt": "常用表达",
-     "sp": true
+     "a": 0,
+     "why": [
+      "setenta 是 70，noventa 是 90。",
+      "sesenta 是 60。",
+      "ochenta 是 80。"
+     ]
     },
     {
-     "t": "speak",
-     "text": "Son cuarenta y cinco euros.",
-     "zh": "四十五欧。",
-     "focus": "cuarenta y cinco 连起来读"
-    },
-    {
-     "t": "o",
-     "a": "Son quince euros.",
-     "zh": "15 欧元。"
-    },
-    {
-     "t": "dict",
-     "a": "Son cuarenta y cinco euros."
-    },
-    {
-     "t": "tr",
-     "zh": "一共多少钱？",
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "草稿把 22 写成 veintidos。补上正确的数词。«___ sombreros»",
      "a": [
-      "¿Cuánto es en total?",
-      "¿Cuánto es todo?",
-      "¿Cuánto es?"
+      "veintidós"
+     ],
+     "e": "22 连写，重音符号标在 ó 上。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "草稿把 23 写成 veintitres。补上正确的数词。«___ flores»",
+     "a": [
+      "veintitrés"
+     ],
+     "e": "23 连写，重音符号标在 é 上。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "草稿写的是 «Son veintiseis tartas.»。只改正 26 的拼写，抄写整句。",
+     "a": [
+      "Son veintiséis tartas.",
+      "Son veintiséis tartas"
+     ],
+     "e": "veintiséis 的重音符号标在末尾音节的 e 上。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "草稿写的是 «Son cincuenta ocho flores.»。只改正 58 的写法，抄写整句。",
+     "a": [
+      "Son cincuenta y ocho flores.",
+      "Son cincuenta y ocho flores"
+     ],
+     "e": "58 的整十数是 cincuenta，个位是 ocho，中间加 y。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Sesenta y siete jabones.",
+     "e": "听到整十数和个位数时，检查有没有把中间的 y 写出来。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "八十顶帽子（写成一条清单记录，数量用西语单词）。",
+     "a": [
+      "Ochenta sombreros",
+      "ochenta sombreros",
+      "Ochenta sombreros.",
+      "ochenta sombreros."
+     ],
+     "e": "80 是整十数，写 ochenta，物品名用 sombreros。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "烘焙摊交接",
+     "q": "给同学写一句，报出甜点摊要用的 29 个蛋糕。用 tarta 的复数和西语数词。",
+     "need": [
+      {
+       "re": "\\b[Vv]eintinueve\\b",
+       "label": "用西语数词写 29"
+      },
+      {
+       "re": "\\b[Tt]artas\\b",
+       "label": "用 tartas 写蛋糕"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Vv]einti[ \\t]+[Nn]ueve\\b",
+       "hint": "29 连写为 veintinueve。"
+      },
+      {
+       "re": "\\b[Vv]eintinueve[ \\t]+[Tt]arta\\b",
+       "hint": "29 个蛋糕用复数 tartas。"
+      }
+     ],
+     "model": "Para el puesto de dulces tenemos veintinueve tartas."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "草稿写成 «veintiuno sombreros»。补写清单上 21 的正确词形。«___ sombreros para el sábado»",
+     "a": [
+      "veintiún"
+     ],
+     "e": "21 直接接 sombreros 写 veintiún，ú 要带重音符号。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "花店的订单写着「91 枝花」。哪条西语记录正确？",
+     "o": [
+      "Noventa y una flores",
+      "Noventa y uno flores",
+      "Noventa una flores"
+     ],
+     "a": 0,
+     "why": [
+      "91 用 noventa y una，flores 来自阴性名词 flor。",
+      "uno 可以单独报数，直接接 flores 时用 una。",
+      "noventa 和 una 之间要写 y。"
      ]
     },
     {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "旧报纸回收点",
+     "q": "给回收点的志愿者写一句话，报告手边有 73 份报纸。用 periódico 的复数和西语数词。",
+     "need": [
+      {
+       "re": "\\b[Ss]etenta\\s+[Yy]\\s+[Tt]res\\b",
+       "label": "用西语数词写 73"
+      },
+      {
+       "re": "\\b[Pp]eri[oó]dicos\\b",
+       "label": "用 periódicos 写报纸"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]etenta[ \\t]+[Tt]res\\b",
+       "hint": "setenta 和 tres 之间要写 y。"
+      }
+     ],
+     "model": "Hoy tenemos setenta y tres periódicos."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "二十四条长裤（用 pantalón 写一条清单记录，数量用西语单词）。",
+     "a": [
+      "Veinticuatro pantalones",
+      "veinticuatro pantalones",
+      "Veinticuatro pantalones.",
+      "veinticuatro pantalones."
+     ],
+     "e": "24 连写成 veinticuatro，pantalón 的复数是 pantalones。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "清单草稿写了 «Total: ciento jabones.»。保留栏名和物品名，只改正 100，抄写整条记录。",
+     "a": [
+      "Total: cien jabones.",
+      "Total: cien jabones"
+     ],
+     "e": "恰好 100 块肥皂写 cien jabones。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "回收点要发最新数量，请朗读第二行并选出正确的数字。",
+     "o": [
+      "70",
+      "79",
+      "97"
+     ],
+     "a": 1,
+     "why": [
+      "70 是十点钟的记录。",
+      "setenta y nueve 表示 79，是现在的记录。",
+      "97 写作 noventa y siete。"
+     ],
+     "lines": [
+      [
+       "A las diez: setenta periódicos.",
+       "十点时：70 份报纸。"
+      ],
+      [
+       "Ahora: setenta y nueve periódicos.",
+       "现在：79 份报纸。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "交接卡写着 40 条长裤、41 块肥皂。哪组西语条目可以直接用？",
+     "o": [
+      "Cuarenta pantalones / cuarenta y una jabones",
+      "Cuarenta y pantalones / cuarenta y un jabones",
+      "Cuarenta pantalones / cuarenta y un jabones"
+     ],
+     "a": 2,
+     "why": [
+      "jabón 是阳性，直接接 jabones 时用 cuarenta y un。",
+      "40 是整十数，cuarenta 后直接接 pantalones。",
+      "40 直接写 cuarenta，41 接阳性复数 jabones 时写 cuarenta y un。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
      "t": "write",
-     "prompt": "用西语写 4–5 句话介绍你的家：家里有谁、他们多大、长什么样，家里有几个房间。",
-     "hint": "检查：tener 说年龄；形容词性数一致；hay / está 用对了吗？",
-     "focus": "tener, possessives, adjective agreement, hay vs estar, numbers",
-     "model": "En mi familia somos cuatro. Mis padres tienen sesenta años. Tengo un hermano; es alto y simpático. Nuestra casa es pequeña: hay dos dormitorios, una cocina y un baño."
+     "ctx": "学校义卖交接群",
+     "n": 3,
+     "prompt": "给义卖交接群写三条简短的西语消息，每条用一句话报告一种物品的数量。肥皂摊有 23 块肥皂，服装摊有 48 顶帽子，手工活动有 100 份报纸。用 jabón、sombrero、periódico 的复数，并用西语单词写出数量。",
+     "need": [
+      {
+       "re": "\\b(?:[Vv]eintitr[eé]s\\b[^.!?;\\r\\n]*\\b[Jj]abones|[Jj]abones\\b[^.!?;\\r\\n]*\\b[Vv]eintitr[eé]s)\\b",
+       "label": "报出 23 块肥皂"
+      },
+      {
+       "re": "\\b(?:[Cc]uarenta\\s+[Yy]\\s+[Oo]cho\\b[^.!?;\\r\\n]*\\b[Ss]ombreros|[Ss]ombreros\\b[^.!?;\\r\\n]*\\b[Cc]uarenta\\s+[Yy]\\s+[Oo]cho)\\b",
+       "label": "报出 48 顶帽子"
+      },
+      {
+       "re": "\\b(?:[Cc]ien\\b[^.!?;\\r\\n]*\\b[Pp]eri[oó]dicos|[Pp]eri[oó]dicos\\b[^.!?;\\r\\n]*\\b[Cc]ien)\\b",
+       "label": "报出 100 份报纸"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Vv]einti[ \\t]+[Tt]r[eé]s\\b",
+       "hint": "23 连写成一个词，标准拼写是 veintitrés。"
+      },
+      {
+       "re": "\\b[Cc]uarenta[ \\t]+[Oo]cho\\b",
+       "hint": "48 写成 cuarenta y ocho。"
+      },
+      {
+       "re": "\\b[Cc]iento[ \\t]+[Pp]eri[oó]dicos\\b",
+       "hint": "100 份报纸写作 cien periódicos。"
+      }
+     ],
+     "model": "Tenemos veintitrés jabones para el puesto. Para el puesto de ropa tenemos cuarenta y ocho sombreros. Para el taller tenemos cien periódicos."
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：11–15 单独记；16–29 连写；30 以后“几十 y 几”；100 cien。",
-      "13 trece / 30 treinta、15 quince / 50 cincuenta 听清楚。",
-      "¿Cuánto es? · Son … euros. · más o menos。"
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照交接资料和反馈，在原输入框里修订三条消息，再提交一次。",
+     "check": [
+      "核对 23 块肥皂、48 顶帽子和 100 份报纸是否各自配对。",
+      "把 veintitrés 连写成一个词，并在 é 上标重音符号。",
+      "检查 cuarenta y ocho 有三个词，100 写成 cien。",
+      "检查复数 jabones、sombreros、periódicos，并在 periódicos 的 ó 上标重音符号。"
      ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "剧团道具清点",
+     "q": "写一句话报告剧团有 86 顶帽子。用 sombrero 的复数和西语数词。",
+     "need": [
+      {
+       "re": "\\b[Oo]chenta\\s+[Yy]\\s+[Ss]eis\\b",
+       "label": "用西语数词写 86"
+      },
+      {
+       "re": "\\b[Ss]ombreros\\b",
+       "label": "用 sombreros 写帽子"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Oo]chenta[ \\t]+[Ss]eis\\b",
+       "hint": "ochenta 和 seis 之间要写 y。"
+      }
+     ],
+     "model": "Para el teatro tenemos ochenta y seis sombreros."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "领用单上写着 «jabones y periódicos»。要领取哪两种物品？",
+     "o": [
+      "肥皂和报纸",
+      "蛋糕和报纸",
+      "肥皂和帽子"
+     ],
+     "a": 0,
+     "why": [
+      "jabones 是肥皂，periódicos 是报纸。",
+      "蛋糕是 tartas。",
+      "帽子是 sombreros。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "22、23、26 依次写成哪组数词？",
+     "o": [
+      "veintidós / veintitres / veintiséis",
+      "veintidós / veintitrés / veintiséis",
+      "veintidos / veintitrés / veintiseis"
+     ],
+     "a": 1,
+     "why": [
+      "23 的 é 要带重音符号。",
+      "这三个数都连写，重音符号的位置也都正确。",
+      "22 的 ó 和 26 的 é 都要带重音符号。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "花店回复",
+     "q": "给订花的客人写一句话，确认店里有 92 枝花。用 flor 的复数和西语数词。",
+     "need": [
+      {
+       "re": "\\b[Nn]oventa\\s+[Yy]\\s+[Dd]os\\b",
+       "label": "用西语数词写 92"
+      },
+      {
+       "re": "\\b[Ff]lores\\b",
+       "label": "用 flores 写花"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Nn]oventa[ \\t]+[Dd]os\\b",
+       "hint": "noventa 和 dos 之间要写 y。"
+      }
+     ],
+     "model": "Tenemos noventa y dos flores."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "草稿写的是 «Para el taller tenemos veinte y seis periódicos.»。只改正 26 的写法，抄写整句。",
+     "a": [
+      "Para el taller tenemos veintiséis periódicos.",
+      "Para el taller tenemos veintiséis periódicos",
+      "Para el taller, tenemos veintiséis periódicos.",
+      "Para el taller, tenemos veintiséis periódicos"
+     ],
+     "e": "26 连写为 veintiséis，重音符号标在末尾音节的 e 上。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "演出服装交接",
+     "q": "给演出搭档写一句话，告诉对方你手上有长裤和帽子。用 pantalón 和 sombrero 的复数。",
+     "need": [
+      {
+       "re": "\\b[Pp]antalones\\b",
+       "label": "用 pantalones 写长裤"
+      },
+      {
+       "re": "\\b[Ss]ombreros\\b",
+       "label": "用 sombreros 写帽子"
+      }
+     ],
+     "model": "Tengo pantalones y sombreros."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ctx": "图书室回收清单",
+      "ev": "A",
+      "q": "图书室要给「报纸」单列一栏。哪个词可以作栏名？",
+      "o": [
+       "Jabones",
+       "Pantalones",
+       "Periódicos"
+      ],
+      "a": 2,
+      "why": [
+       "jabones 是肥皂。",
+       "pantalones 是长裤。",
+       "periódicos 是报纸。"
+      ]
+     },
+     {
+      "t": "f",
+      "ctx": "面包店备货单",
+      "ev": "B",
+      "q": "面包店明天有 25 个蛋糕要准备。补写数量。«Para mañana: ___ tartas.»",
+      "a": [
+       "veinticinco"
+      ],
+      "e": "25 连写成 veinticinco。"
+     },
+     {
+      "t": "free",
+      "ctx": "旅馆备品交接",
+      "ev": "C",
+      "q": "给旅馆同事写一句话，报告备品室有 100 块肥皂。用 jabón 的复数和西语数词。",
+      "need": [
+       {
+        "re": "\\b[Cc]ien\\b",
+        "label": "恰好 100 用 cien"
+       },
+       {
+        "re": "\\b[Jj]abones\\b",
+        "label": "用 jabones 写肥皂"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Cc]iento[ \\t]+[Jj]abones\\b",
+        "hint": "恰好 100 写 cien jabones。"
+       }
+      ],
+      "model": "Tenemos cien jabones para el hotel."
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ctx": "花束材料单",
+      "ev": "A",
+      "zh": "三枝花（用 flor 写一条清单记录，数量用西语单词）。",
+      "a": [
+       "Tres flores",
+       "tres flores",
+       "Tres flores.",
+       "tres flores."
+      ],
+      "e": "flor 以辅音结尾，复数是 flores。"
+     },
+     {
+      "t": "f",
+      "ctx": "服装店库存卡",
+      "ev": "B",
+      "q": "库存卡记录 27 顶帽子。补写数量。«___ sombreros»",
+      "a": [
+       "veintisiete"
+      ],
+      "e": "27 连写成 veintisiete。"
+     },
+     {
+      "t": "rw",
+      "ctx": "报亭交接记录",
+      "ev": "C",
+      "q": "报亭清点了 83 份报纸，草稿写成 «Son ochenta tres periódicos.»。只改正 83 的写法，抄写整句。",
+      "a": [
+       "Son ochenta y tres periódicos.",
+       "Son ochenta y tres periódicos"
+      ],
+      "e": "83 的整十数是 ochenta，个位是 tres，中间写 y。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.3.6",
    "title": "单元阅读：Mi familia",
-   "story": true,
+   "goal": "读懂伊内丝的家庭照片故事，能介绍照片里的亲属，并用 hay 和 estar 分别回答有什么和在哪里。",
+   "pre": [
+    "本单元第 1–5 课",
+    "能用现在时的 ser 介绍身份，能辨认常见名词的阴阳性和单复数"
+   ],
+   "scope": "本课通过一篇家庭照片短文复习第 1 课用 tener 介绍家人和第 4 课按提问选用 hay 或 estar。练习三个亲属词的常见阴阳性和单复数形式。fotografía、jardín、juntos 只要求认读。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用 abuelo、tío、primo 及相应词形说清人物和自己的亲属关系"
+    },
+    {
+     "id": "B",
+     "can": "按主语选择 tener 的现在时形式，介绍家人"
+    },
+    {
+     "id": "C",
+     "can": "按问题的意图用 hay 介绍某处有什么，或用 estar 说明已知的人或物在哪里"
+    }
+   ],
+   "core": [
+    "abuelo",
+    "tío",
+    "primo"
+   ],
+   "gloss": [
+    "fotografía",
+    "jardín",
+    "juntos"
+   ],
+   "points": [
+    "第一张照片里有爷爷、叔叔和堂哥。伊内丝在拍照。第二张由妈妈拍，伊内丝也入镜了。",
+    "abuelo／abuela 指祖父母或外祖父母。tío／tía 可以指父母的兄弟姐妹。primo／prima 指堂表兄弟姐妹。具体是哪一边的亲戚，要看家庭关系。",
+    "先找主语，再选 tener 的形式。Pablo tiene un hijo 里的主语是 Pablo。主语明确时，可以省略。",
+    "听到 «¿Qué hay…?»，用 hay 介绍某处有什么。听到 «¿Dónde está…?» 或 «¿Dónde están…?»，用 estar 说明对方已知的人或物在哪里。"
+   ],
+   "v": 2,
+   "read": {
+    "title": "Mi familia",
+    "lines": [
+     [
+      "Hoy estoy en casa de mi abuelo Luis.",
+      "今天我在爷爷路易斯家。"
+     ],
+     [
+      "En el jardín hay dos sillas y una mesa.",
+      "花园里有两把椅子和一张桌子。"
+     ],
+     [
+      "Tengo el móvil para hacer fotos.",
+      "我拿着手机拍照。"
+     ],
+     [
+      "Necesito una foto para mi clase de español.",
+      "我需要一张照片给西语课用。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "En la primera fotografía hay tres personas.",
+      "第一张照片里有三个人。"
+     ],
+     [
+      "Mi abuelo está en una silla.",
+      "我爷爷坐在一把椅子上。"
+     ],
+     [
+      "Mi tío Pablo está con él.",
+      "我叔叔巴勃罗在爷爷身边。"
+     ],
+     [
+      "Mi primo Nico también está en la foto.",
+      "我堂哥尼科也在照片里。"
+     ],
+     [
+      "Pablo tiene un hijo. Es Nico.",
+      "巴勃罗有一个儿子，就是尼科。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Mi primo mira la foto.",
+      "我堂哥看着照片。"
+     ],
+     [
+      "—¿Dónde estás tú, Inés?",
+      "“伊内丝，你在哪儿？”"
+     ],
+     [
+      "—No estoy en la foto. Yo hago la foto.",
+      "“我没在照片里。我在拍照。”"
+     ],
+     [
+      "Mi madre está en el jardín.",
+      "我妈妈在花园里。"
+     ],
+     [
+      "Ahora ella tiene el móvil.",
+      "现在手机在她手里。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "En la segunda fotografía estamos los cuatro juntos.",
+      "第二张照片里，我们四个人都在一起。"
+     ],
+     [
+      "Estoy al lado de mi abuelo.",
+      "我在爷爷旁边。"
+     ],
+     [
+      "Mi tío y mi primo están detrás de la silla.",
+      "我叔叔和堂哥在椅子后面。"
+     ],
+     [
+      "Nico tiene mi sombrero.",
+      "我的帽子在尼科手里。"
+     ],
+     [
+      "¡Ahora sí! Esta foto es para mi clase.",
+      "这下行了！这张照片就是给我上课用的。"
+     ]
+    ]
+   },
    "steps": [
     {
-     "t": "read",
-     "title": "Mi familia",
-     "note": "先关掉译文读一遍。短文只用学过的词和本单元的重点；读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "按主语填 tener 的现在时。Eva y Luis ___ dos hijos.",
+     "a": [
+      "tienen"
+     ],
+     "e": "Eva y Luis 是两个人，用 tienen。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "同学第一次问 «¿Qué hay en la mesa?»。你看到桌上有两本书，怎么回答？",
+     "o": [
+      "Tengo dos libros.",
+      "Hay dos libros en la mesa.",
+      "Los libros están en la mochila."
+     ],
+     "a": 1,
+     "why": [
+      "这句说你有两本书。",
+      "hay 引出桌上的两本书。",
+      "这句说那几本书在书包里。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "o",
+     "q": "把片段拼成一句话，告诉别人你们共用的桌子在厨房。",
+     "p": [
+      "Nuestra ",
+      "mesa ",
+      "está ",
+      "en la cocina."
+     ],
+     "a": "Nuestra mesa está en la cocina.",
+     "e": "mesa 是阴性单数，前面用 nuestra 表示「我们的」。用 está en la cocina 说明这张桌子在厨房。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内丝在爷爷家拿着手机做什么？",
+     "o": [
+      "给爷爷打电话",
+      "给西语课拍照片",
+      "给同学看家里的桌椅"
+     ],
+     "a": 1,
+     "why": [
+      "文中说她用手机拍照。",
+      "她需要一张照片给西语课用。",
+      "桌椅交代了花园里的布置。"
+     ],
      "lines": [
       [
-       "Me llamo Sofía. Tengo treinta años y vivo en Sevilla.",
-       "我叫索菲亚，三十岁，住在塞维利亚。"
+       "Hoy estoy en casa de mi abuelo Luis.",
+       "今天我在爷爷路易斯家。"
       ],
       [
-       "Mis padres tienen sesenta años. Mi abuela también vive con ellos.",
-       "我父母六十岁了。我奶奶也和他们住在一起。"
+       "En el jardín hay dos sillas y una mesa.",
+       "花园里有两把椅子和一张桌子。"
       ],
       [
-       "Tengo un hermano. Se llama Pablo y es alto y guapo.",
-       "我有一个哥哥，叫巴勃罗，又高又帅。"
+       "Tengo el móvil para hacer fotos.",
+       "我拿着手机拍照。"
       ],
       [
-       "Su esposa, Lucía, es profesora.",
-       "他的妻子露西亚是老师。"
-      ],
-      [
-       "Ellos tienen dos hijos pequeños y un gato negro.",
-       "他们有两个小孩子和一只黑猫。"
-      ],
-      [
-       "",
-       ""
-      ],
-      [
-       "La casa de mis padres es vieja, pero muy bonita.",
-       "我父母的房子很旧，但很漂亮。"
-      ],
-      [
-       "Hay cuatro dormitorios, una cocina grande y un jardín.",
-       "有四间卧室、一个大厨房和一个花园。"
-      ],
-      [
-       "En el jardín hay un árbol muy alto.",
-       "花园里有一棵很高的树。"
-      ],
-      [
-       "Los domingos, toda la familia come allí.",
-       "每个周日，全家都在那儿吃饭。"
-      ],
-      [
-       "¡Somos ocho personas en la mesa, y el gato debajo!",
-       "餐桌边坐八个人，桌子底下还有一只猫！"
+       "Necesito una foto para mi clase de español.",
+       "我需要一张照片给西语课用。"
       ]
      ]
     },
     {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "索菲亚多大？",
+     "q": "第一张照片里，尼科和巴勃罗是什么关系？",
      "o": [
-      "十三岁",
-      "三十岁",
-      "六十岁"
+      "尼科是巴勃罗的儿子。",
+      "尼科是巴勃罗的爸爸。",
+      "尼科是巴勃罗的兄弟。"
      ],
-     "a": 1,
-     "e": "第一句：Tengo treinta años，三十岁。六十岁的是她父母。",
-     "rdq": true
+     "a": 0,
+     "why": [
+      "最后一句说明巴勃罗的儿子是尼科。",
+      "巴勃罗是尼科的爸爸。",
+      "文中说的是父子关系。"
+     ],
+     "lines": [
+      [
+       "En la primera fotografía hay tres personas.",
+       "第一张照片里有三个人。"
+      ],
+      [
+       "Mi abuelo está en una silla.",
+       "我爷爷坐在一把椅子上。"
+      ],
+      [
+       "Mi tío Pablo está con él.",
+       "我叔叔巴勃罗在爷爷身边。"
+      ],
+      [
+       "Mi primo Nico también está en la foto.",
+       "我堂哥尼科也在照片里。"
+      ],
+      [
+       "Pablo tiene un hijo. Es Nico.",
+       "巴勃罗有一个儿子，就是尼科。"
+      ]
+     ]
     },
     {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "巴勃罗是什么样的人？",
+     "q": "尼科问完伊内丝在哪儿之后，手机到了谁手里？",
      "o": [
-      "年轻的学生",
-      "又高又帅",
-      "又矮又胖"
-     ],
-     "a": 1,
-     "e": "Se llama Pablo y es alto y guapo：又高又帅。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "父母的房子怎么样？",
-     "o": [
-      "又小又旧",
-      "新，而且很大",
-      "旧，但很漂亮"
+      "尼科手里",
+      "爷爷手里",
+      "伊内丝的妈妈手里"
      ],
      "a": 2,
-     "e": "La casa de mis padres es vieja, pero muy bonita：旧，但很漂亮。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "周日餐桌边有几个人？",
-     "o": [
-      "七个",
-      "八个",
-      "十一个"
+     "why": [
+      "尼科在看照片，并问起伊内丝。",
+      "这段说的是伊内丝和妈妈先后拿着手机。",
+      "«Ahora ella tiene el móvil» 中的 ella 指上句提到的妈妈。"
      ],
-     "a": 1,
-     "e": "最后一句：¡Somos ocho personas en la mesa!，八个人。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "“我们的房子”怎么说？",
-     "o": [
-      "nuestro casa",
-      "nuestra casa",
-      "nosotros casa"
-     ],
-     "a": 1,
-     "e": "物主形容词跟后面的名词变：casa 是阴性 → nuestra。",
-     "rdq": true
-    },
-    {
-     "t": "tr",
-     "zh": "我有一个哥哥。",
-     "a": [
-      "Tengo un hermano.",
-      "Tengo un hermano mayor."
-     ],
-     "rdq": true
-    },
-    {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：tener —— Tengo treinta años / Tengo un hermano / Tienen dos hijos。",
-      "<b>重点</b>：物主形容词跟后面的名词变 —— mis padres、su esposa。",
-      "形容词放名词后、性数一致：un gato negro、una cocina grande；hay：Hay cuatro dormitorios。",
-      "数字：treinta、sesenta、ocho。"
+     "lines": [
+      [
+       "Mi primo mira la foto.",
+       "我堂哥看着照片。"
+      ],
+      [
+       "—¿Dónde estás tú, Inés?",
+       "“伊内丝，你在哪儿？”"
+      ],
+      [
+       "—No estoy en la foto. Yo hago la foto.",
+       "“我没在照片里。我在拍照。”"
+      ],
+      [
+       "Mi madre está en el jardín.",
+       "我妈妈在花园里。"
+      ],
+      [
+       "Ahora ella tiene el móvil.",
+       "现在手机在她手里。"
+      ]
      ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内丝选了第二张照片。哪一项是这张合照的信息？",
+     "o": [
+      "伊内丝和叔叔都站在椅子后面。",
+      "伊内丝在爷爷旁边，叔叔和堂哥在椅子后面。",
+      "照片里只有伊内丝和爷爷两个人。"
+     ],
+     "a": 1,
+     "why": [
+      "站在椅子后面的是叔叔和堂哥。",
+      "«al lado de mi abuelo» 说明伊内丝在爷爷旁边，«detrás de la silla» 说明叔叔和堂哥的位置。",
+      "合照里四个人都在。"
+     ],
+     "lines": [
+      [
+       "En la segunda fotografía estamos los cuatro juntos.",
+       "第二张照片里，我们四个人都在一起。"
+      ],
+      [
+       "Estoy al lado de mi abuelo.",
+       "我在爷爷旁边。"
+      ],
+      [
+       "Mi tío y mi primo están detrás de la silla.",
+       "我叔叔和堂哥在椅子后面。"
+      ],
+      [
+       "Nico tiene mi sombrero.",
+       "我的帽子在尼科手里。"
+      ],
+      [
+       "¡Ahora sí! Esta foto es para mi clase.",
+       "这下行了！这张照片就是给我上课用的。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Pablo tiene un hijo. Es Nico.» 中，哪个成分决定第一句用 tiene？",
+     "o": [
+      "un hijo",
+      "Pablo",
+      "Nico"
+     ],
+     "a": 1,
+     "why": [
+      "un hijo 说明巴勃罗有谁。",
+      "Pablo 是第一句的主语，用第三人称单数 tiene。",
+      "Nico 在下一句出现，说明儿子是谁。"
+     ],
+     "lines": [
+      [
+       "Pablo tiene un hijo. Es Nico.",
+       "巴勃罗有一个儿子，就是尼科。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«En la primera fotografía hay tres personas» 和 «Mi abuelo está en una silla» 各回答什么问题？",
+     "o": [
+      "先说照片里有谁，再说爷爷在哪儿。",
+      "先说照片在哪儿，再说爷爷有几把椅子。",
+      "两句都在说爷爷在哪儿。"
+     ],
+     "a": 0,
+     "why": [
+      "第一句引出三个人，第二句给出爷爷的位置。",
+      "第一句的 en la primera fotografía 是描述范围。",
+      "第一句给出照片里的人数。"
+     ],
+     "lines": [
+      [
+       "En la primera fotografía hay tres personas.",
+       "第一张照片里有三个人。"
+      ],
+      [
+       "Mi abuelo está en una silla.",
+       "我爷爷坐在一把椅子上。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "用 tener 介绍家人",
+     "ask": {
+      "t": "f",
+      "q": "用 vosotros 对应的 tener 词形补全句子。Tu hermano y tú ___ dos primos.",
+      "a": [
+       "tenéis",
+       "teneis"
+      ],
+      "e": "这里是「你们」，用 tenéis，标准拼写在 é 上标重音符号。"
+     },
+     "body": [
+      "现在时形式依次是 yo tengo、tú tienes、él／ella／usted tiene、nosotros／nosotras tenemos、vosotros／vosotras tenéis、ellos／ellas／ustedes tienen。",
+      "句子里有几位亲属，要看宾语。动词用什么形式，要看主语。",
+      "对话已经说清在介绍谁时，可以省去主语。"
+     ],
+     "ex": [
+      [
+       "Tenemos dos primos.",
+       "我们有两个堂表兄弟。"
+      ],
+      [
+       "Ana y Leo tienen un hijo.",
+       "安娜和莱奥有一个儿子。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "读问题，选 hay 或 estar",
+     "ask": {
+      "t": "c",
+      "q": "朋友问 «¿Dónde está la foto?»。你知道他在找哪一张，怎么答？",
+      "o": [
+       "Hay dos cuadernos.",
+       "Es una foto grande.",
+       "Está en el cuaderno."
+      ],
+      "a": 2,
+      "why": [
+       "这句介绍有两个本子。",
+       "这句描述照片的大小。",
+       "está 交代那张照片在本子里。"
+      ]
+     },
+     "body": [
+      "问某处有什么，用 hay 引出看到的人或物。一个或多个都用 hay。",
+      "问已经说清的人或物在哪里，用 estar。一个用 está，多个用 están。",
+      "地点可以放在句子开头或末尾。双方都知道在找什么时，可以只说 «Está en el cuaderno.»。"
+     ],
+     "ex": [
+      [
+       "En la mochila hay dos libros.",
+       "书包里有两本书。"
+      ],
+      [
+       "Los dos libros están en la mochila.",
+       "那两本书在书包里。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "沿着家庭关系找亲属",
+     "ask": {
+      "t": "c",
+      "q": "妈妈的哥哥是你的谁？",
+      "o": [
+       "Mi abuelo.",
+       "Mi primo.",
+       "Mi tío."
+      ],
+      "a": 2,
+      "why": [
+       "abuelo 指爷爷或外公。",
+       "primo 指堂表兄弟。",
+       "tío 可以指妈妈的兄弟，这里是舅舅。"
+      ]
+     },
+     "body": [
+      "爸爸或妈妈的爸爸都可以叫 abuelo，爸爸或妈妈的妈妈都可以叫 abuela。",
+      "父母的兄弟可以叫 tío，父母的姐妹可以叫 tía。tío 的 í 和 tía 的 í 都带重音符号。",
+      "叔伯、姑姨或舅舅的孩子可以叫 primo 或 prima。先看是谁的孩子，再看人物的性别。",
+      "照片里的 fotografía 指照片，jardín 指花园，juntos 表示在一起。"
+     ],
+     "ex": [
+      [
+       "Mi abuelo es el padre de mi madre.",
+       "我外公是我妈妈的爸爸。"
+      ],
+      [
+       "Marta es mi tía y su hija es mi prima.",
+       "玛尔塔是我姨妈，她的女儿是我表姐妹。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "家谱上写着「露西亚的妈妈是安德烈斯的女儿」。露西亚怎么称呼安德烈斯？",
+     "o": [
+      "Mi primo.",
+      "Mi tío.",
+      "Mi abuelo."
+     ],
+     "a": 2,
+     "why": [
+      "primo 是同辈的堂表兄弟。",
+      "tío 可以指露西亚妈妈的兄弟。",
+      "妈妈的爸爸是外公，用 abuelo。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "你刚看到展桌，想告诉同学桌上有一张照片。选哪一句？",
+     "o": [
+      "La mesa está en la foto.",
+      "Hay una foto en la mesa.",
+      "Tengo una foto en la mochila."
+     ],
+     "a": 1,
+     "why": [
+      "这句说桌子在照片里。",
+      "这句用 hay 介绍桌上有一张照片。",
+      "这句说你的书包里有张照片。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Nosotras tiene tres primos.",
+     "ins": "改正 tener 的形式。主语 nosotras 可以省略。",
+     "a": [
+      "Nosotras tenemos tres primos.",
+      "Tenemos tres primos."
+     ],
+     "e": "nosotras 对应 tenemos。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把 «En la mesa hay una fotografía» 里的照片数量改成三，保留 fotografía 这个词。En la mesa hay ___.",
+     "a": [
+      "tres fotografías",
+      "tres fotografias",
+      "3 fotografías",
+      "3 fotografias"
+     ],
+     "e": "三张照片用复数 fotografías，hay 保持原形。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "同学问 «¿Dónde está mi libro?»。你知道他说的是书包里那一本，却答了 «Hay un libro en la mochila.»。",
+     "ins": "用 estar 改写答句，说明那本书在哪里。",
+     "a": [
+      "Está en la mochila.",
+      "Esta en la mochila.",
+      "El libro está en la mochila.",
+      "El libro esta en la mochila.",
+      "Tu libro está en la mochila.",
+      "Tu libro esta en la mochila.",
+      "En la mochila está el libro.",
+      "En la mochila esta el libro.",
+      "En la mochila está tu libro.",
+      "En la mochila esta tu libro."
+     ],
+     "e": "双方都知道在找哪本书，可以直接用 está 说明位置。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Mis tío está en la foto.",
+     "ins": "图里只有我一位叔叔。只改物主词。",
+     "a": [
+      "Mi tío está en la foto.",
+      "Mi tio está en la foto.",
+      "Mi tío esta en la foto.",
+      "Mi tio esta en la foto."
+     ],
+     "e": "tío 是单数，前面用 mi。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "En la foto hay un sombrero nuevo.",
+     "ins": "把照片里的新帽子改为两顶，保留 hay 和地点。",
+     "a": [
+      "En la foto hay dos sombreros nuevos.",
+      "Hay dos sombreros nuevos en la foto.",
+      "En la foto hay 2 sombreros nuevos.",
+      "Hay 2 sombreros nuevos en la foto."
+     ],
+     "e": "sombreros 和 nuevos 都用复数，hay 保持原形。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "露西亚是我的表姐。（用 primo 的阴性形式。）",
+     "a": [
+      "Lucía es mi prima.",
+      "Lucia es mi prima.",
+      "Mi prima es Lucía.",
+      "Mi prima es Lucia."
+     ],
+     "e": "表姐和表妹都可以用 prima。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "家庭登记表",
+     "q": "你和妹妹共填一张家庭登记表。以你们的口吻，用 tener 写一句，说你们有两个表兄弟。",
+     "need": [
+      {
+       "re": "\\b[Tt](?:engo|ien(?:es|e|en)|en(?:[eé]s|emos|[eé]is))\\b",
+       "label": "用 tener 的现在时"
+      },
+      {
+       "re": "\\b(?:[Dd]os|2)\\b",
+       "label": "数量是二"
+      },
+      {
+       "re": "\\b[Pp]rimos\\b",
+       "label": "写出表兄弟的复数 primos"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Nn]osotr[oa]s\\s+(?:tiene|tienen)\\s+(?:dos|2)\\s+primos\\b",
+       "hint": "用 nosotros 或 nosotras 作主语时，动词用 tenemos。"
+      }
+     ],
+     "model": "Tenemos dos primos."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "打印清单把 22 写成了 veinte y dos。把数词改成正确的连写形式。___ fotografías.",
+     "a": [
+      "veintidós",
+      "veintidos",
+      "Veintidós",
+      "Veintidos"
+     ],
+     "e": "22 连写为 veintidós，标准拼写的 ó 带重音符号。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "从哪条线索可以看出交给西语课的照片里也有伊内丝？",
+     "o": [
+      "在第一张照片的说明里，她说自己在拍照。",
+      "她说第二张照片里四个人都在，并指出自己在爷爷旁边。",
+      "她说尼科拿着她的帽子。"
+     ],
+     "a": 1,
+     "why": [
+      "这条线索解释她为什么没在第一张照片里。",
+      "她说出了自己在第二张照片里的位置。",
+      "帽子的归属无法确定伊内丝是否入镜。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "教室图书角",
+     "q": "同学问正在找的那本书在哪儿。位置卡写着「书在门边」。用 estar 写一句话告诉他。",
+     "need": [
+      {
+       "re": "\\b[Ee]st(?:oy|amos|[aá](?:s|n|is)?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 estar 的现在时交代位置"
+      }
+     ],
+     "model": "Está junto a la puerta."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "诺拉和丹尼尔有两个孩子。（卡片上是一男一女，请用 tener 和 hijos。）",
+     "a": [
+      "Nora y Daniel tienen dos hijos.",
+      "Tienen dos hijos.",
+      "Ellos tienen dos hijos.",
+      "Los dos tienen dos hijos.",
+      "Daniel y Nora tienen dos hijos."
+     ],
+     "e": "Nora y Daniel 对应 tienen。这里的 hijos 合指他们的儿女。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El lápiz está en la silla.",
+     "ins": "刚进屋的同学问椅子上有什么。用 hay 和不定冠词重写答句，保留地点。",
+     "a": [
+      "Hay un lápiz en la silla.",
+      "Hay un lapiz en la silla.",
+      "En la silla hay un lápiz.",
+      "En la silla hay un lapiz."
+     ],
+     "e": "用 hay un lápiz 首次告诉同学椅子上有什么。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "照片背面写着 «Inés y su prima Ana»。这条图注说明了什么？",
+     "o": [
+      "安娜是伊内丝的姑姑或姨妈。",
+      "安娜是伊内丝的妹妹。",
+      "安娜是伊内丝的堂姐妹或表姐妹。"
+     ],
+     "a": 2,
+     "why": [
+      "姑姑或姨妈可以用 tía。",
+      "姐妹用 hermana。",
+      "prima 指女性堂表亲，图注未交代是哪一边的亲戚。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "有人先问 «¿Qué hay en la mesa?»，接着问 «¿Dónde está tu libro?»。你看到桌上有一张照片，自己的书在书包里。选按顺序回答的两句话。",
+     "o": [
+      "Hay una foto en la mesa. Está en la mochila.",
+      "Mi libro está en la mochila. Hay una foto en la mesa.",
+      "Hay un libro en la mesa. La foto está en la mochila."
+     ],
+     "a": 0,
+     "why": [
+      "先用 hay 介绍桌上的照片，再用 está 说明书的位置。",
+      "这组先回答了书的位置，把两个答句倒过来了。",
+      "这组交换了照片和书的位置。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "班级照片墙",
+     "n": 3,
+     "prompt": "为班级照片墙写三条能单独发送的西语短讯。① 用 tener 介绍自己的一位或几位亲属，至少用一个本课亲属词。② 同学第一次问展桌上有什么，用 hay 回答。③ 同学接着问一张已知的合照在哪儿，用 estar 回答。人数、物品和位置由你决定。",
+     "need": [
+      {
+       "re": "\\b[Tt](?:engo|ien(?:es|e|en)|en(?:[eé]s|emos|[eé]is))\\b",
+       "label": "① 用 tener 的现在时"
+      },
+      {
+       "re": "\\b(?:[Aa]buel[oa]s?|[Tt][íi][oa]s?|[Pp]rim[oa]s?)\\b",
+       "label": "① 至少用一个本课亲属词"
+      },
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "② 用 hay 介绍展桌上的物品"
+      },
+      {
+       "re": "\\b[Ee]st(?:oy|amos|[aá](?:s|n|is)?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "③ 用 estar 回答合照的位置"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s*)\\s*[Yy]o\\s+tiene\\s+(?:un|una|dos|tres)\\b",
+       "hint": "主语是 yo 时，用 tengo。"
+      }
+     ],
+     "model": "Tengo dos primos. En la mesa hay un libro. La foto está junto a la ventana."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "看完反馈，在原输入框里修改三条短讯，再提交一次。",
+     "check": [
+      "第一条的 tener 词形和说话人的人称一致。",
+      "第一条的亲属词与人物的性别、人数一致。",
+      "第二条用 hay 告诉同学展桌上有什么，数量和名词单复数一致。",
+      "第三条用 estar 交代那张合照的位置。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "家庭群聊",
+     "q": "家人在群里问 «¿Qué hay junto a la ventana?»。你看到窗边有两盆植物，用 hay 写一句话回复。",
+     "need": [
+      {
+       "re": "\\b[Hh]ay\\b",
+       "label": "用 hay 介绍窗边的物品"
+      },
+      {
+       "re": "\\b(?:[Dd]os|2)\\b",
+       "label": "数量是二"
+      },
+      {
+       "re": "\\b(?:[Pp]lantas|[Mm]acetas)\\b",
+       "label": "说到植物或花盆"
+      }
+     ],
+     "model": "Junto a la ventana hay dos plantas."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "你爸爸的爸爸叫劳尔。埃娃是爸爸的妹妹，马科斯是埃娃的儿子。按劳尔、埃娃、马科斯的顺序，选出三人和你的关系。",
+     "o": [
+      "Mi tío, mi abuela, mi primo.",
+      "Mi abuelo, mi prima, mi tío.",
+      "Mi abuelo, mi tía, mi primo."
+     ],
+     "a": 2,
+     "why": [
+      "爸爸的爸爸是爷爷，爸爸的妹妹是姑姑。",
+      "爸爸的妹妹是姑姑，她的儿子是表兄弟。",
+      "三项分别是爷爷、姑姑和表兄弟。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "C",
+     "q": "参观者第一次问 «¿Qué hay en el jardín?»。你要告诉他花园里有两把椅子。选哪一句？",
+     "o": [
+      "Las sillas están en la habitación.",
+      "En el jardín hay dos sillas.",
+      "Tenemos dos sillas en casa."
+     ],
+     "a": 1,
+     "why": [
+      "这句交代了已知椅子在房间里。",
+      "这句用 hay 引出花园里的两把椅子。",
+      "这句说家里有两把椅子，没交代花园里有什么。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "家庭相册图注",
+     "q": "一张合照里有你的外公、舅舅和表哥。用本课的三个亲属词写一句西语图注，三个人的顺序自定。",
+     "need": [
+      {
+       "re": "\\b[Aa]buelo\\b",
+       "label": "用 abuelo 指外公"
+      },
+      {
+       "re": "\\b[Tt][íi]o\\b",
+       "label": "用 tío 指舅舅"
+      },
+      {
+       "re": "\\b[Pp]rimo\\b",
+       "label": "用 primo 指表哥"
+      }
+     ],
+     "model": "En la foto están mi abuelo, mi tío y mi primo."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "B",
+     "zh": "玛尔塔有两个姑姑。（用 tener。）",
+     "a": [
+      "Marta tiene dos tías.",
+      "Marta tiene dos tias.",
+      "Ella tiene dos tías.",
+      "Ella tiene dos tias.",
+      "Tiene dos tías.",
+      "Tiene dos tias."
+     ],
+     "e": "介绍玛尔塔时用第三人称单数 tiene，亲属的数量写在 dos tías 里。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "归还借来的照片",
+     "q": "同学问两张已知的照片在哪儿。位置卡标明「两张都夹在书里」。用 estar 和 libro 写一句答复。",
+     "need": [
+      {
+       "re": "\\b[Ee]st(?:oy|amos|[aá](?:s|n|is)?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 estar 说明位置"
+      },
+      {
+       "re": "\\b[Ll]ibro\\b",
+       "label": "说清照片在书里"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ll]as\\s+(?:dos\\s+)?(?:fotos|fotograf[ií]as)\\s+est[áa]\\s+en\\b",
+       "hint": "主语是两张照片时，用 están。"
+      }
+     ],
+     "model": "Las dos fotos están en el libro."
     }
-   ]
-  }
- ],
- "test": {
-  "n": 20,
-  "extra": [
-   {
-    "t": "c",
-    "q": "Ellos ___ dos perros.",
-    "o": [
-     "tiene",
-     "tienen",
-     "tenemos",
-     "hay"
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "给亲友看老照片",
+      "zh": "她是我外婆。（用 abuelo 的阴性形式。）",
+      "a": [
+       "Ella es mi abuela.",
+       "Es mi abuela.",
+       "Mi abuela es ella."
+      ],
+      "e": "外婆和奶奶都可以用 abuela。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "夏令营家庭资料卡",
+      "q": "Vosotros tienen una prima.",
+      "ins": "按 vosotros 改正动词。可以省略显式主语。",
+      "a": [
+       "Vosotros tenéis una prima.",
+       "Vosotros teneis una prima.",
+       "Tenéis una prima.",
+       "Teneis una prima."
+      ],
+      "e": "vosotros 对应 tenéis。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "参观新教室",
+      "q": "有人第一次问新教室里有什么。图卡显示里面有两把椅子。用 hay 写一句完整的答复。",
+      "need": [
+       {
+        "re": "\\b[Hh]ay\\b",
+        "label": "用 hay 引出物品"
+       },
+       {
+        "re": "\\b(?:[Dd]os|2)\\b",
+        "label": "椅子的数量是二"
+       },
+       {
+        "re": "\\b[Ss]illas\\b",
+        "label": "用 sillas 表示椅子"
+       }
+      ],
+      "model": "En el aula hay dos sillas."
+     }
     ],
-    "a": 1,
-    "e": "ellos（他们）→ tienen。tiene 是单数，tenemos 是“我们”；hay 不跟主语连用。"
-   },
-   {
-    "t": "c",
-    "q": "___ hijos son estudiantes. (我们的)",
-    "o": [
-     "Nuestro",
-     "Nuestros",
-     "Nuestra",
-     "Mi"
-    ],
-    "a": 1,
-    "e": "hijos 是阳性复数 → nuestros。nuestro 配单数，nuestra 配阴性，mi 是“我的”。"
-   },
-   {
-    "t": "c",
-    "q": "Las sillas son ___.",
-    "o": [
-     "nuevo",
-     "nuevas",
-     "nuevos",
-     "nueva"
-    ],
-    "a": 1,
-    "e": "sillas 是阴性复数 → nuevas。"
-   },
-   {
-    "t": "c",
-    "q": "En el salón ___ un sofá grande.",
-    "o": [
-     "está",
-     "hay",
-     "es",
-     "son"
-    ],
-    "a": 1,
-    "e": "说“某处有（一张沙发）”用 hay：hay un sofá grande。está 用于说特定的东西在哪儿。"
-   },
-   {
-    "t": "c",
-    "q": "El baño ___ al lado del dormitorio.",
-    "o": [
-     "hay",
-     "está",
-     "es",
-     "tiene"
-    ],
-    "a": 1,
-    "e": "说特定的东西（el baño）在哪儿用 estar：está al lado del dormitorio。"
-   },
-   {
-    "t": "c",
-    "q": "70 是？",
-    "o": [
-     "sesenta",
-     "setenta",
-     "siete",
-     "diecisiete"
-    ],
-    "a": 1,
-    "e": "setenta = 70。sesenta 60，siete 7，diecisiete 17。注意 sesenta 和 setenta 只差一个字母。"
-   },
-   {
-    "t": "c",
-    "q": "“我很困”：",
-    "o": [
-     "Estoy sueño.",
-     "Tengo sueño.",
-     "Soy sueño.",
-     "Hay sueño."
-    ],
-    "a": 1,
-    "e": "困、饿、渴在西语里是“有”：Tengo sueño。不能说 estoy / soy sueño。"
-   },
-   {
-    "t": "f",
-    "q": "Tengo ___ estudiar mañana.",
-    "a": [
-     "que"
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "给家庭树配文字",
+      "q": "你舅舅的女儿叫阿尔瓦。用一个亲属词补全图注。Alba es mi ___.",
+      "a": [
+       "prima"
+      ],
+      "e": "舅舅的女儿是表姐或表妹，用 prima。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "和笔友交换家庭情况",
+      "q": "用 tener 和本课的一个亲属词问笔友有没有这样的亲属。你可以自己选择称呼方式。",
+      "need": [
+       {
+        "re": "\\b[Tt](?:engo|ien(?:es|e|en)|en(?:[eé]s|emos|[eé]is))\\b",
+        "label": "用 tener 的现在时"
+       },
+       {
+        "re": "\\b(?:[Aa]buel[oa]s?|[Tt][íi][oa]s?|[Pp]rim[oa]s?)\\b",
+        "label": "用本课的一个亲属词"
+       }
+      ],
+      "model": "¿Tienes una tía?"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "向失物招领处报告物品",
+      "q": "La mochila está debajo de la mesa.",
+      "ins": "管理员还不知道桌下有什么。用 hay 和不定冠词改写，让他知道桌下有一个书包。",
+      "a": [
+       "Hay una mochila debajo de la mesa.",
+       "Debajo de la mesa hay una mochila.",
+       "Debajo de la mesa, hay una mochila."
+      ],
+      "e": "首次向管理员报告书包时，用 hay una mochila 引出物品。"
+     }
     ]
-   },
-   {
-    "t": "f",
-    "q": "Esta es ___ madre. (我的)",
-    "a": [
-     "mi"
-    ]
-   },
-   {
-    "t": "o",
-    "a": "¿Hay un baño por aquí?",
-    "zh": "这附近有洗手间吗？"
    }
-  ]
- },
- "bank": [
-  {
-   "l": 1,
-   "t": "c",
-   "q": "¿___ usted calor?",
-   "o": [
-    "Tengo",
-    "Tiene",
-    "Tienes"
-   ],
-   "e": "usted 用第三人称单数。另两项分别配 tú 和 yo。",
-   "a": 1
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "Yo tengo sed. ¿Vosotros también ___ sed?",
-   "o": [
-    "tiene",
-    "tienen",
-    "tenéis"
-   ],
-   "e": "vosotros 配 tenéis。另两项是第三人称变位。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "Mi abuela y mi abuelo son mis ___.",
-   "o": [
-    "abuelas",
-    "abuelos",
-    "abuelo"
-   ],
-   "e": "祖父母有男有女，用阳性复数。abuelas 只指女性，abuelo 是单数。",
-   "a": 1
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "Los tres ___ de mi tía son un chico y dos chicas.",
-   "o": [
-    "hijo",
-    "hijas",
-    "hijos"
-   ],
-   "e": "三个孩子有男有女，用 hijos。hijas 只指女儿，hijo 只指一人。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "¿Quiénes son tus ___? —Mi primo Pablo y mi prima Ana.",
-   "o": [
-    "primas",
-    "primo",
-    "primos"
-   ],
-   "e": "两位表亲有男有女，用 primos。其余两项或只指女性，或只指一人。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "Yo no ___ (tener) sueño, pero ella sí.",
-   "a": [
-    "tengo"
-   ],
-   "e": "说困用 tener sueño。空格的主语是 yo，要写 tengo，别被后面的 ella 带成 tiene。"
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "Perdón, ¿tenéis que ___ (llamar) hoy?",
-   "a": [
-    "llamar"
-   ],
-   "e": "tenéis 已经和 vosotros 配好。que 后要用动词原形 llamar，别再把它变成 llamáis。"
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "Mi padre y mi madre no tienen coche. ¿Tus ___ (padre) tienen coche?",
-   "a": [
-    "padres"
-   ],
-   "e": "问对方父母时用 padres，阳性复数可以同时指父亲和母亲。padre 只指一位父亲。"
-  },
-  {
-   "l": 1,
-   "t": "tr",
-   "zh": "我们俩都很渴。",
-   "a": [
-    "Los dos tenemos mucha sed.",
-    "Tenemos mucha sed los dos."
-   ],
-   "e": "Los dos 可以放句首或句末。说渴用 tener sed，主语包括说话人，所以用 tenemos。sed 是阴性名词，程度用 mucha，别写 muy sed。"
-  },
-  {
-   "l": 1,
-   "t": "tr",
-   "zh": "我父母今天得给我姑姑打电话。",
-   "a": [
-    "Mis padres tienen que llamar a mi tía hoy.",
-    "Hoy mis padres tienen que llamar a mi tía."
-   ],
-   "e": "padres 合指父母，动词用 tienen。表示必须时别漏掉 que，后接原形 llamar。打电话的对象用 a 引出，hoy 可以放句首或句末。"
-  },
-  {
-   "l": 1,
-   "t": "o",
-   "a": "Mis hermanos tienen un coche.",
-   "zh": "我的兄弟姐妹有一辆车。",
-   "e": "hermanos 可以合指兄弟姐妹。主语是复数，后面接 tienen，别用单数 tiene。"
-  },
-  {
-   "l": 1,
-   "t": "o",
-   "a": "Tengo calor, pero no tengo sed.",
-   "zh": "我觉得热，但我不渴。",
-   "e": "calor 和 sed 都跟 tener 搭配。pero 引出转折，否定第二种感觉时把 no 放在第二个 tengo 前。"
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "Vosotros tenéis un gato. ¿Cómo se llama ___ gato?",
-   "o": [
-    "vuestros",
-    "vuestro",
-    "vuestra"
-   ],
-   "e": "gato 是阳性单数。vuestros 数错，vuestra 性错。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "¿Y el bebé de Ana y Pablo? —___ bebé está en casa.",
-   "o": [
-    "Su",
-    "Sus",
-    "Mis"
-   ],
-   "e": "主人有两位，bebé 仍是单数，用 Su。另两项配复数名词。",
-   "a": 0
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "___ llaves son de mi abuelo. (aquí)",
-   "o": [
-    "Estas",
-    "Estos",
-    "Esta"
-   ],
-   "e": "aquí 提示用近指。llaves 阴性复数，另两项错在数或性。",
-   "a": 0
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "¿Cuántos años tiene ___ niño de allí?",
-   "o": [
-    "aquellos",
-    "aquella",
-    "aquel"
-   ],
-   "e": "allí 提示远指。niño 是阳性单数，另两项错在数或性。",
-   "a": 2
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "Tú tienes una foto. ¿___ foto es de tus padres?",
-   "o": [
-    "Ese",
-    "Esa",
-    "Esas"
-   ],
-   "e": "照片在听话人手上。foto 阴性单数，Ese 性错，Esas 数错。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "Tenemos dos hijas. ___ hijas estudian aquí. (nosotros)",
-   "a": [
-    "Nuestras"
-   ],
-   "e": "hijas 是阴性复数，选 nuestras。“我们”的性别不决定这个词的形式，别看到 nosotros 就写 nuestros。"
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "Tengo un gato y dos perros. ¿Dónde están ___ perros? (yo)",
-   "a": [
-    "mis"
-   ],
-   "e": "两只狗用复数 perros，所以填 mis。即使主人只有我一个人，也不能写 mi perros。"
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "¿Quiénes son ___ chicas de allí? (aquel)",
-   "a": [
-    "aquellas"
-   ],
-   "e": "按提示用远指。chicas 是阴性复数，所以用 aquellas。aquella 少了复数词尾，aquellos 是阳性复数。"
-  },
-  {
-   "l": 2,
-   "t": "tr",
-   "zh": "我们的两只猫在家。",
-   "a": [
-    "Nuestros dos gatos están en casa.",
-    "En casa están nuestros dos gatos."
-   ],
-   "e": "gatos 是阳性复数，物主词用 nuestros，放在 dos 前。猫有两只，表示所在地点用 están，地点也可以提前。"
-  },
-  {
-   "l": 2,
-   "t": "tr",
-   "zh": "那边那个男生叫什么名字？",
-   "a": [
-    "¿Cómo se llama aquel chico?",
-    "¿Cómo se llama el chico de allí?"
-   ],
-   "e": "aquel chico 和 el chico de allí 都指远处的那个男生。chico 是阳性单数，别用 aquella。问他的名字用 se llama，别漏掉 se。"
-  },
-  {
-   "l": 2,
-   "t": "o",
-   "a": "Estas son las fotos de vuestros hijos.",
-   "zh": "这些是你们孩子的照片。",
-   "e": "Estas 指眼前的几张照片，和 fotos 同为阴性复数。vuestros 修饰 hijos，得用阳性复数，别让它跟着 fotos 变。"
-  },
-  {
-   "l": 2,
-   "t": "o",
-   "a": "Tu gato y mi perro están en el jardín.",
-   "zh": "你的猫和我的狗在花园里。",
-   "e": "先把 tu 放在 gato 前、mi 放在 perro 前。两个主语由 y 连接，所以用 están。物主词 tu 不带重音符号。"
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Mi tía y mi madre son dos mujeres ___.",
-   "o": [
-    "jovenas",
-    "joven",
-    "jóvenes"
-   ],
-   "e": "joven 男女同形，复数写 jóvenes。jovenas 多改了性。",
-   "a": 2
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Tengo un perro pequeño y dos gatas ___.",
-   "o": [
-    "pequeños",
-    "pequeña",
-    "pequeñas"
-   ],
-   "e": "gatas 是阴性复数。其余两项分别错在性和数。",
-   "a": 2
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Mi padre es un ___ médico y mi madre es una buena profesora.",
-   "o": [
-    "buen",
-    "bueno",
-    "buena"
-   ],
-   "e": "阳性单数前置用 buen。bueno 未缩短，buena 配阴性。",
-   "a": 0
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Mi ___ libro de español es muy viejo.",
-   "o": [
-    "primero",
-    "primer",
-    "primera"
-   ],
-   "e": "libro 是阳性单数。前置用 primer，另两项或未缩短，或性别不合。",
-   "a": 1
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Mi abuelo vive en una ___ ciudad.",
-   "o": [
-    "gran",
-    "grandes",
-    "grande"
-   ],
-   "e": "ciudad 虽是阴性，前置仍用 gran 来评价。其余两项或未缩短，或数错。",
-   "a": 0
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Mis primos tienen un gato viejo y una perra ___ (viejo).",
-   "a": [
-    "vieja"
-   ],
-   "e": "空格里的形容词跟它修饰的 perra 配合，要用阴性单数 vieja。别照抄修饰 gato 的 viejo。"
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Hoy es un ___ (malo) día. Tengo mucho frío.",
-   "a": [
-    "mal"
-   ],
-   "e": "día 虽然以 a 结尾，却是阳性。malo 放在阳性单数名词前要去掉 o，写成 un mal día。"
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Los dos gatos son muy bonitos. ¿Y las dos gatas? —También son muy ___ (bonito).",
-   "a": [
-    "bonitas"
-   ],
-   "e": "回答说的是 las dos gatas，所以要写阴性复数 bonitas。muy 表示程度，不能代替形容词的性数变化。"
-  },
-  {
-   "l": 3,
-   "t": "tr",
-   "zh": "远处那两辆车有点旧。",
-   "a": [
-    "Aquellos dos coches son un poco viejos.",
-    "Los dos coches de allí son un poco viejos."
-   ],
-   "e": "aquellos 或 de allí 都能表示远指。描述两辆车的特征用 son，viejos 跟 coches 同为阳性复数，un poco 放在 viejos 前。"
-  },
-  {
-   "l": 3,
-   "t": "tr",
-   "zh": "我的姑姑是一位优秀的医生。",
-   "a": [
-    "Mi tía es una gran médica.",
-    "Mi tía es una médica muy buena."
-   ],
-   "e": "gran 放在 médica 前，表示对她的肯定。也可用后置的 muy buena，buena 要跟阴性名词 médica 配合。直接写 médica grande 容易被理解为个子大。"
-  },
-  {
-   "l": 3,
-   "t": "o",
-   "a": "¿Es hoy tu tercer día de clase?",
-   "zh": "今天是你上课的第三天吗？",
-   "e": "先用 es hoy 提问，后接 tu tercer día de clase。día 是阳性单数，tercero 放在它前面要缩成 tercer。"
-  },
-  {
-   "l": 3,
-   "t": "o",
-   "a": "Tenemos dos mesas grandes y una mesa pequeña.",
-   "zh": "我们有两张大桌子和一张小桌子。",
-   "e": "把大小放在各自的名词后。mesas 是复数，配 grandes。mesa 是阴性单数，配 pequeña，别把两个形容词的词尾写成一样。"
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "¿Dónde ___ tus llaves? —Debajo del sofá.",
-   "o": [
-    "están",
-    "hay",
-    "está"
-   ],
-   "e": "找的是特定钥匙，复数用 están。está 是单数，hay 问有没有。",
-   "a": 0
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "¿Hay ventanas en la cocina? —Sí, ___ dos.",
-   "o": [
-    "es",
-    "está",
-    "hay"
-   ],
-   "e": "回答有两扇，沿用 hay。está 定位，es 说明身份或性质。",
-   "a": 2
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "¿Dónde están los libros? —Están encima ___ mesa.",
-   "o": [
-    "del",
-    "de la",
-    "de las"
-   ],
-   "e": "mesa 是阴性单数，用 de la。del 配阳性，de las 配复数。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "En mi habitación ___ una cama. La cama está detrás de la puerta.",
-   "o": [
-    "hay",
-    "están",
-    "son"
-   ],
-   "e": "用 hay 引出一张床。另两项是复数，和 una cama 不搭。",
-   "a": 0
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "¿El gato ___ debajo de tu cama o al lado de la puerta?",
-   "o": [
-    "están",
-    "está",
-    "hay"
-   ],
-   "e": "问特定的猫在哪，用单数 está。están 配复数，hay 问有没有。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "¿Tus abuelos están en casa? —No, ___ (estar) en el jardín.",
-   "a": [
-    "están"
-   ],
-   "e": "回答里省去主语 tus abuelos，动词还是复数 están。说祖父母在哪儿用 estar，别写 hay。"
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "En el café ___ mesas pequeñas y grandes. (hay / estar)",
-   "a": [
-    "hay"
-   ],
-   "e": "这里是在介绍咖啡馆里有什么，用 hay。后面的 mesas 虽然是复数，hay 的形式也不变。"
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "La silla está detrás ___ mi cama.",
-   "a": [
-    "de"
-   ],
-   "e": "说在床后面要用 detrás de。后面接的是 mi cama，没有冠词 el，所以直接写 de。"
-  },
-  {
-   "l": 4,
-   "t": "tr",
-   "zh": "客厅里没有窗户，厨房里有两扇。",
-   "a": [
-    "En el salón no hay ventanas. En la cocina hay dos.",
-    "No hay ventanas en el salón, pero en la cocina hay dos."
-   ],
-   "e": "两处都在说有没有窗户，所以用 hay。否定时 no 放在 hay 前。后半句的 dos 指两扇窗，可以省去 ventanas。"
-  },
-  {
-   "l": 4,
-   "t": "tr",
-   "zh": "那两把椅子在我房间的门后面。",
-   "a": [
-    "Esas dos sillas están detrás de la puerta de mi habitación.",
-    "Detrás de la puerta de mi habitación están esas dos sillas."
-   ],
-   "e": "esas dos sillas 已指明是哪两把椅子，所以用复数 están。门后面用 detrás de la puerta，别漏掉 de。地点放句首也可以。"
-  },
-  {
-   "l": 4,
-   "t": "o",
-   "a": "¿Qué hay en el jardín de tus vecinos?",
-   "zh": "你邻居家的花园里有什么？",
-   "e": "qué 放句首问有什么，后接 hay。en el jardín 交代地点，de tus vecinos 紧跟 jardín，说明花园属于谁。"
-  },
-  {
-   "l": 4,
-   "t": "o",
-   "a": "Mi cama está entre la puerta y la ventana.",
-   "zh": "我的床在门和窗户之间。",
-   "e": "先说具体的床 mi cama，再用 está 说明位置。entre 后用 y 连接作为参照的门和窗户。"
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "Mi primo tiene treinta años y su hermana tiene ___ años. (13)",
-   "o": [
-    "trece",
-    "treinta",
-    "tres"
-   ],
-   "e": "trece 是 13。treinta 是 30，tres 是 3。",
-   "a": 0
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "En esta clase hay ___ estudiantes. (16)",
-   "o": [
-    "dieciseis",
-    "sesenta",
-    "dieciséis"
-   ],
-   "e": "16 连写 dieciséis，é 要标重音。sesenta 是 60。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "El libro rojo cuesta ___ euros. (26)",
-   "o": [
-    "veintiséis",
-    "veintiseis",
-    "veintitrés"
-   ],
-   "e": "26 连写 veintiséis，é 要标重音。veintitrés 是 23。",
-   "a": 0
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "¿Cuántas sillas hay? —Hay ___. (68)",
-   "o": [
-    "sesenta y ocho",
-    "setenta y ocho",
-    "sesenta ocho"
-   ],
-   "e": "68 的十位和个位要用 y 连接。setenta 表示七十。",
-   "a": 0
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "La mesa grande cuesta cien euros. La pequeña cuesta veinte. ¿Cuánto cuesta la mesa grande? —___ euros.",
-   "o": [
-    "100",
-    "10",
-    "20"
-   ],
-   "e": "大桌子是 cien，等于 100。20 是小桌子的价钱，10 要写 diez。",
-   "a": 0
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "En esta foto hay ___ personas. (14, en letras)",
-   "a": [
-    "catorce"
-   ],
-   "e": "14 要单独记成 catorce。cuatro 是 4，也不能把 14 按十和四拆成两个数字来写。"
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "El coche de mi tío tiene ___ años. (27, en letras)",
-   "a": [
-    "veintisiete"
-   ],
-   "e": "27 把 veinti 和 siete 连写成一个词，重音落在正常位置，无须加重音符号。别套用三十以后的分写形式。"
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "En casa tenemos ___ libros de español. (54, en letras)",
-   "a": [
-    "cincuenta y cuatro"
-   ],
-   "e": "54 先写 cincuenta，再用 y 接 cuatro，三个词分开写。十位和个位对调就成了 45。"
-  },
-  {
-   "l": 5,
-   "t": "tr",
-   "zh": "我舅舅大约七十三岁。",
-   "a": [
-    "Mi tío tiene setenta y tres años, más o menos.",
-    "Más o menos, mi tío tiene setenta y tres años."
-   ],
-   "e": "年龄用 tiene 加数字和 años。73 是 setenta y tres，十位和个位之间要加 y。más o menos 表示大约，可以放句首或句末。"
-  },
-  {
-   "l": 5,
-   "t": "tr",
-   "zh": "这把椅子十九欧元，那把二十八欧元。",
-   "a": [
-    "Esta silla cuesta diecinueve euros y esa cuesta veintiocho.",
-    "Esta silla cuesta diecinueve euros. Esa cuesta veintiocho euros."
-   ],
-   "e": "19 和 28 都要连写成一个词，不插入独立的 y。esa 代指第二把椅子，要跟 silla 保持阴性。后一个 euros 可省略。"
-  },
-  {
-   "l": 5,
-   "t": "o",
-   "a": "¿Tienes treinta y siete libros en casa?",
-   "zh": "你家里有三十七本书吗？",
-   "e": "tienes 问对方有没有，后接数量和名词。三十七要先写 treinta，再用 y 接 siete，别把 y 放到 libros 前。"
-  },
-  {
-   "l": 5,
-   "t": "o",
-   "a": "El libro azul cuesta once euros.",
-   "zh": "蓝色的书卖十一欧元。",
-   "e": "先用 el libro azul 指出是哪本书，再用 cuesta 引出价格。once 是十一，放在 euros 前，别把它拆成十和一。"
   }
  ]
 }
