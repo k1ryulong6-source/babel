@@ -1,5 +1,5 @@
 """Snap an AI-generated 'pixel art' image onto a true pixel grid.
-usage: python pixelsnap.py in.jpg out.png [art_width=270] [colors=32] [scale=4]
+usage: python pixelsnap.py in.jpg out.png [art_width=270] [colors=32, 0 = no color reduction] [scale=4]
 Downscales to the art resolution (median of each cell), reduces to a small
 palette without dithering, then upscales with nearest-neighbor."""
 import sys
@@ -13,6 +13,6 @@ h = round(im.height * w / im.width)
 cell = im.width / w
 im = im.filter(ImageFilter.MedianFilter(3 if cell < 4 else 5))
 small = im.resize((w, h), Image.BOX)
-small = small.quantize(colors=n, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGB")
+if n > 0: small = small.quantize(colors=n, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGB")
 small.resize((w * k, h * k), Image.NEAREST).save(dst)
 print(dst, small.size)
