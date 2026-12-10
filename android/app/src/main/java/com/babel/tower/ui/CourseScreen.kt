@@ -114,7 +114,7 @@ private fun UnitRow(u: UnitInfo, k: Int, model: AppModel, cracked: Set<String>, 
                     next?.first == u && next.second == i -> BrickState.Next
                     else -> BrickState.Todo
                 }
-                Clickable({ onLesson(u, i) }) { Brick(st, 16, 16, dash = Color(0xFF9A6858), seed = k * 7 + i) }
+                Clickable({ onLesson(u, i) }) { Brick(st, 16, 16, dash = Color(0xFFFFF3D6), seed = k * 7 + i) }
             }
         }
     }

@@ -16,7 +16,7 @@ def save1(cv, name):
 for lang, pal in PALS.items():
     cv = Canvas(); scene(cv, lang_pal=pal); save1(cv, 'scene_home_' + lang)
     cv = Canvas(); scene(cv, lang_pal=pal, crack=False, today=False); save1(cv, 'scene_done_' + lang)
-cv = Canvas(); room(cv); save1(cv, 'room_wall')
+cv = Canvas(); room(cv, plants=False); save1(cv, 'room_wall')
 # big cracked brick on a workbench, transparent background
 cv = Canvas(bg='#FF00FF')
 import random

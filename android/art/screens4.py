@@ -6,7 +6,7 @@ from home4 import scene, FOREMAN, FOREMAN_PAL
 BR = ['#F09A6A', '#DB7148', '#B6503F', '#86394A']
 
 
-def room(cv, seed=1):
+def room(cv, seed=1, plants=True):
     """cozy room inside the tower: warm brick wall, beam ceiling, round window, plants, wooden floor"""
     # wall bricks (clean, light warm)
     wb = ['#F3C9A0', '#E8B188', '#D49A76', '#B57D66']
@@ -32,7 +32,7 @@ def room(cv, seed=1):
     for x in range(0, cv.w, 24):
         L.rect(x + 3, 2, 2, 5, '#6A3E26')
     L.comp(outline=OUT)
-    for (x, ln) in ((22, 14), (172, 10)):
+    for (x, ln) in (((22, 14), (172, 10)) if plants else ()):
         for y in range(8, 8 + ln):
             px(cv, x, y, '#5A3424')
         P = Layer(cv)

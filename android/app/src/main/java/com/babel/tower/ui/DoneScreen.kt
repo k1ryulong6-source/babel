@@ -59,6 +59,7 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
     }
     val drop = remember { Animatable(if (animate) 0f else 1f) }
     LaunchedEffect(Unit) { if (animate) drop.animateTo(1f, tween(900, easing = LinearEasing)) }
+    val floor = model.units(unit.lang).indexOf(unit) + 1
     val laid = (0 until unit.n).count { model.lessonId(unit, it) in model.progress.done }
 
     Box(Modifier.fillMaxSize()) {
@@ -88,7 +89,7 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
                     Text("砌好了！", style = pixelStyle(16f))
                     Spacer(Modifier.height(up(2)))
                     Text(
-                        "「${lesson.title}」这块砖已经砌进第 ${unit.id.substringAfter('.')} 层，本层 $laid/${unit.n} 块。" +
+                        "「${lesson.title}」这块砖已经砌进第 $floor 层，本层 $laid/${unit.n} 块。" +
                             if (words.isNotEmpty()) "下面 ${words.size} 个核心词进了修补清单，明天会出现第一道裂缝。" else "",
                         style = bodyStyle(14f),
                     )

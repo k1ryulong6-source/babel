@@ -38,7 +38,7 @@ android {
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
-            all { it.systemProperty("shots.dir", project.layout.buildDirectory.dir("shots").get().asFile.absolutePath) }
+            all { it.systemProperty("roborazzi.test.record", "true"); it.systemProperty("shots.dir", project.layout.buildDirectory.dir("shots").get().asFile.absolutePath) }
         }
     }
 }

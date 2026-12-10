@@ -3,6 +3,7 @@ package com.babel.tower
 import android.content.Context
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
@@ -122,13 +123,14 @@ class ScreenshotTest {
     @Test fun dict() {
         val m = model()
         rule.setContent { PixelRoot { DictScreen(m, {}, initial = "警") } }
-        rule.waitForIdle(); rule.mainClock.advanceTimeBy(2000)
+        rule.waitUntil(20_000) { rule.onAllNodesWithText("正在打开词库…").fetchSemanticsNodes().isEmpty() }
         shot("11_dict")
     }
 
     @Test fun done() {
         val m = model(); val (u, l) = unitAndLesson(m, 0, 2)
         rule.setContent { PixelRoot { DoneScreen(m, u, l, {}, animate = false) } }
+        rule.waitUntil(20_000) { l.id in m.progress.done }
         shot("12_done")
     }
 }
