@@ -1,0 +1,6790 @@
+{
+ "id": "en.3.10",
+ "title": "800 分冲刺",
+ "goal": "完成 800 分冲刺：按掌握程度分层抽测 3000 核心词的词义识别率、在未见语境中筛出搭配错误，用两套模考的错题率和首次作答把握度锁定复盘对象，按证据条件复核阅读改答并计算每道复核题的净收益，按正式顺序连做模考并定位后程失分，最后以连续三套未做过的模考验收 800 分。",
+ "lessons": [
+  {
+   "id": "en.3.10.1",
+   "title": "The Words You Only Think You Know",
+   "goal": "读一份词汇审计备忘和分层数据，算出并比较各层的词义识别率；在同一批词的未见商务句里选出正确搭配，记下认得词义却搭配错的词；用对 priority・approve・alternative・assistance・compete・expense。",
+   "pre": [
+    "en.2.8：错题按错因分类，Part 5 词汇题先看搭配",
+    "en.2.4.5：Part 5 先看选项再看空格"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：按掌握程度把词表分成三层，每层抽同样多的词，识别率 = 该层认出的词数 ÷ 该层抽样词数，三层各自换算成百分数再比较，才能看出断层落在哪一层。要点 C：第二遍只换语境不换词，用没读过的商务句测同一批词的搭配；把「认出人数」和「搭配正确人数」并排列出，差距大的词就是认得词义却选错搭配的词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 priority・approve・alternative・assistance・compete・expense"
+    },
+    {
+     "id": "B",
+     "can": "按掌握程度分层抽样，算出并比较各层的词义识别率"
+    },
+    {
+     "id": "C",
+     "can": "在没读过的商务语境里为同一批词选出正确搭配"
+    }
+   ],
+   "core": [
+    "priority",
+    "approve",
+    "alternative",
+    "assistance",
+    "compete",
+    "expense"
+   ],
+   "gloss": [
+    "regarding",
+    "brief",
+    "signal"
+   ],
+   "points": [
+    "分层抽样：按掌握程度分三层（一眼认得／见过不熟／几乎没见过），每层抽同样多的词，三层权重才相同；识别率 = 认出数 ÷ 该层抽样数，10/10、7/10、3/10 → 100%、70%、30%，三层分开算才看得到断层。",
+    "未见语境测搭配：同一批词放进没读过的商务句，只换语境不换词；把「认出人数」和「搭配正确人数」并排比，差距最大的词就是「认得却用错」的词，先练它。",
+    "priority（give priority to sth／take priority over sth）・approve（approve a plan／approve of a decision）・alternative（an alternative to sth／have no alternative but to do）・assistance（assistance with sth／with the assistance of sb）・compete（compete with sb for sth）・expense（at the expense of）。",
+    "认得词义不等于会用：能译出词义却在 Part 5 选错搭配，仍然丢分；错因要按「词义没认出」和「词义认出但搭配错」分开记。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "做 Part 5 词汇题时，先看什么最有效？",
+     "o": [
+      "空格前后能搭配的词",
+      "选项单词的长短",
+      "选项的发音"
+     ],
+     "a": 0,
+     "why": [
+      "对。词汇题多数靠搭配定答案。",
+      "长短与答案无关。",
+      "Part 5 不考发音。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "词汇量测试里说的「认识一个词」，通常指什么？",
+     "o": [
+      "看到能说出意思",
+      "能在句子里用对搭配",
+      "能听写出来"
+     ],
+     "a": 0,
+     "why": [
+      "对。这只说明词义识别，不说明会用。",
+      "这是「会用」，比「认识」高一档。",
+      "这是拼写，是另一项能力。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Please ___ track of every shipment that leaves the dock.",
+     "a": [
+      "keep"
+     ],
+     "e": "keep track of：记录、跟进。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这次词汇审计考的是什么？",
+     "o": [
+      "哪些词真的认得、哪些只是以为认得",
+      "语法结构",
+      "听力辨音"
+     ],
+     "a": 0,
+     "why": [
+      "对，备忘第一段就说 audit did not test grammar。",
+      "文中明确说不考语法。",
+      "审计是纸面测试，不考听音。"
+     ],
+     "lines": [
+      [
+       "Before the March TOEIC session, the Training Office ran a short vocabulary audit. The audit did not test grammar. It asked a narrower question: which words can you actually recognize, and which words do you only think you recognize?",
+       "三月托业考试前，培训部做了一次简短的词汇审计。这次审计不考语法，只问一个更窄的问题：哪些词你真的认得，哪些词你只是以为认得。"
+      ],
+      [
+       "The 3,000-word list was sorted into three layers by how well our staff already knew each word.",
+       "3000 词的词表按员工的掌握程度分成了三层。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么每层都抽十个词？",
+     "o": [
+      "让三层在结果里权重相同",
+      "因为词表只有三十个词",
+      "因为第三层的词最少"
+     ],
+     "a": 0,
+     "why": [
+      "对，so that every layer carried the same weight。",
+      "词表有 3000 个词。",
+      "三层各抽十个，与各层词数无关。"
+     ],
+     "lines": [
+      [
+       "Layer 1 held words that almost everyone recognized at once; Layer 3 held words that few people had met before.",
+       "第一层是几乎人人一眼就认得的词；第三层是很少人见过的词。"
+      ],
+      [
+       "We then drew ten words from each layer — thirty words in all — so that every layer carried the same weight in the result.",
+       "然后每层抽十个词，共三十个，这样每一层在结果里的权重相同。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第二遍测试和第一遍有什么不同？",
+     "o": [
+      "同一个词放进没人读过的商务句里",
+      "换成另一批新词",
+      "加上了语法改错"
+     ],
+     "a": 0,
+     "why": [
+      "对，the same word in an unread business sentence。",
+      "词没有换，只换了语境。",
+      "第二遍仍是在两句中选一句，不是改错。"
+     ],
+     "lines": [
+      [
+       "Each word was shown twice. On the first pass it appeared alone, and staff marked whether they knew its meaning.",
+       "每个词出现两次。第一遍单独出现，员工标记自己是否知道词义。"
+      ],
+      [
+       "On the second pass the same word appeared inside a business sentence that no one in the group had read before, and staff chose the phrase that fit.",
+       "第二遍同一个词放进组里没人读过的商务句，由员工选出合适的说法。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "备忘点名了哪四个「几乎人人认得、却有一半人搭配错」的词？",
+     "o": [
+      "alternative、assistance、compete、priority",
+      "approve、expense、regarding、brief",
+      "sample、layer、audit、rate"
+     ],
+     "a": 0,
+     "why": [
+      "对，第四段末尾就是这四个。",
+      "这几个词没有被这样点名。",
+      "这些是说明用的词，不是被点名的词。"
+     ],
+     "lines": [
+      [
+       "In the unseen sentences, only 8 of the 10 Layer 1 words were paired correctly, 5 of 10 in Layer 2, and 2 of 10 in Layer 3. Four words were recognized by almost everyone yet paired wrongly by half the group: alternative, assistance, compete and priority.",
+       "在没读过的句子里，第一层十个词只有八个搭配正确，第二层五个，第三层两个。有四个词几乎人人认得，却有一半人搭配错：alternative、assistance、compete、priority。"
+      ],
+      [
+       "That gap is the point of the audit. We will drill those four words first, then re-test the same layers with a fresh sample in April.",
+       "这个差距正是审计的重点。我们先练这四个词，四月再用新样本重测同样的三层。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "两遍测试里，被测量的词有没有换？",
+     "o": [
+      "没换，只换了语境",
+      "换了一半",
+      "全部换成新词"
+     ],
+     "a": 0,
+     "why": [
+      "对，the same word appeared…，词不变、句变。",
+      "文中没有换一半的说法。",
+      "换了词就看不出搭配问题了。"
+     ],
+     "lines": [
+      [
+       "On the second pass the same word appeared inside a business sentence that no one in the group had read before.",
+       "第二遍同一个词出现在组里没人读过的商务句里。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "按表中数据，哪个词的「认出人数」和「搭配正确人数」差距最大？",
+     "o": [
+      "priority",
+      "assistance",
+      "compete"
+     ],
+     "a": 0,
+     "why": [
+      "对。10 − 3 = 7，差距最大。",
+      "9 − 4 = 5，比 priority 小。",
+      "8 − 5 = 3，差距最小。"
+     ],
+     "lines": [
+      [
+       "Word | Recognized | Paired correctly",
+       "词 | 认出人数 | 搭配正确人数"
+      ],
+      [
+       "alternative | 10 | 6",
+       "alternative | 10 | 6"
+      ],
+      [
+       "assistance | 9 | 4",
+       "assistance | 9 | 4"
+      ],
+      [
+       "compete | 8 | 5",
+       "compete | 8 | 5"
+      ],
+      [
+       "priority | 10 | 3",
+       "priority | 10 | 3"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "分层抽样：先按掌握程度把词表切开",
+     "ask": {
+      "t": "f",
+      "q": "第二层抽了 10 个词，认出 7 个，识别率是 ___%。",
+      "a": [
+       "70"
+      ],
+      "e": "7 ÷ 10 = 0.7，即 70%。"
+     },
+     "body": [
+      "分层：按掌握程度把词表分成三层——一眼认得的、见过但不熟的、几乎没见过的。",
+      "每层抽<b>同样多</b>的词（本课每层 10 个），三层在结果里权重才相同；抽的数量不一样，合起来的总数就会被抽得多的那一层带偏。",
+      "识别率 = 该层认出的词数 ÷ 该层抽样词数，再换算成百分数：10/10、7/10、3/10 → 100%、70%、30%。三层各算各的，才看得出断层落在哪一层。"
+     ],
+     "ex": [
+      [
+       "Layer 2 came out at 70 percent, far below Layer 1.",
+       "第二层的识别率是 70%，远低于第一层。"
+      ],
+      [
+       "Ten words per layer keep the three layers equally weighted.",
+       "每层抽十个词，三层权重相同。"
+      ]
+     ],
+     "err": [
+      [
+       "7 of 10 → 7%",
+       "7 of 10 → 70%",
+       "识别率要除以抽样数：7 ÷ 10 = 70%"
+      ],
+      [
+       "每层抽的词数不同",
+       "每层抽同样多的词",
+       "否则层与层之间不能直接比较"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "未见语境测搭配：只换句子，不换词",
+     "ask": {
+      "t": "c",
+      "q": "The vendor offered assistance ___ the migration.",
+      "o": [
+       "with",
+       "of",
+       "to"
+      ],
+      "a": 0,
+      "why": [
+       "对，assistance with sth。",
+       "of 只出现在 with the assistance of sb 这类结构里。",
+       "表示在某事上协助，assistance 后不接 to。"
+      ]
+     },
+     "body": [
+      "第二遍<b>只换语境、不换词</b>：同一批词放进没读过的商务句，看还能不能选对固定搭配。",
+      "认得词义 ≠ 选得对搭配。能译出 assistance 是「协助」，仍可能写成 assistance of the migration；正确是 assistance with sth、with the assistance of sb。",
+      "把「认出人数」和「搭配正确人数」并排列出，差距最大的词就是「认得却用错」的词，下一轮先练它。"
+     ],
+     "ex": [
+      [
+       "She provided assistance with the staff training.",
+       "她为员工培训提供了协助。"
+      ],
+      [
+       "With the assistance of a technician, the crew finished the repair.",
+       "在一名技术员的协助下，班组完成了维修。"
+      ]
+     ],
+     "err": [
+      [
+       "assistance of the training",
+       "assistance with the training",
+       "在某事上的协助用 assistance with"
+      ],
+      [
+       "an alternative of the old plan",
+       "an alternative to the old plan",
+       "alternative 后接 to"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "本课的词和它们的搭档",
+     "ask": {
+      "t": "c",
+      "q": "We must give priority ___ safety.",
+      "o": [
+       "to",
+       "on",
+       "for"
+      ],
+      "a": 0,
+      "why": [
+       "对，give priority to sth。",
+       "on 不用于这个搭配。",
+       "for 出现在 a priority for sb 这类句子里，不用于 give priority。"
+      ]
+     },
+     "body": [
+      "priority：give priority to sth／take priority over sth（用 to、over，不用 than）。approve：approve a plan（批准，及物）／approve of a decision（赞成，用 of）。",
+      "alternative：an alternative to sth；have no alternative but to do。expense：at the expense of；expense report。",
+      "assistance：assistance with sth／with the assistance of sb。compete：compete with／against sb for sth。",
+      "读懂即可：regarding（关于，公文用语）、brief（简短的；简报）、signal（信号；预示）。"
+     ],
+     "ex": [
+      [
+       "We have no alternative but to delay the launch.",
+       "我们别无选择，只能推迟发布。"
+      ],
+      [
+       "The new route competes with rail for the same freight.",
+       "新线路与铁路争夺同一批货源。"
+      ]
+     ],
+     "err": [
+      [
+       "give priority on safety",
+       "give priority to safety",
+       "give priority to"
+      ],
+      [
+       "at the expense for quality",
+       "at the expense of quality",
+       "at the expense of"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某一层抽了 10 个词，认出 4 个，识别率是多少？",
+     "o": [
+      "40%",
+      "4%",
+      "25%"
+     ],
+     "a": 0,
+     "why": [
+      "对，4 ÷ 10 = 40%。",
+      "4% 是把分子直接当成了百分数。",
+      "25% 是 10 ÷ 40，算反了。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The audit left the team no ___ but to test the same words again.",
+     "o": [
+      "alternative",
+      "assistance",
+      "priority"
+     ],
+     "a": 0,
+     "why": [
+      "对，no alternative but to do。",
+      "语义不合，assistance 不能构成这个句型。",
+      "no priority but to 不成立。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Routine inspections take priority ___ emergency repairs.",
+     "a": [
+      "over"
+     ],
+     "e": "take priority over：优先于。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The supplier offered assistance ___ the installation.",
+     "a": [
+      "with"
+     ],
+     "e": "assistance with sth：在某事上的协助。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The board approved to the new schedule.",
+     "ins": "改正这句话",
+     "a": [
+      "The board approved the new schedule."
+     ],
+     "need": [
+      {
+       "re": "[Aa]pproved the new schedule",
+       "label": "approve 及物，不加 to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "approv\\w* to\\b",
+       "hint": "approve 是及物动词：approve the schedule，不说 approve to"
+      }
+     ],
+     "e": "批准某份文件用 approve + 宾语。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We found no alternative of the current supplier.",
+     "ins": "改正这句话",
+     "a": [
+      "We found no alternative to the current supplier."
+     ],
+     "need": [
+      {
+       "re": "alternative to the current supplier",
+       "label": "alternative to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "alternative of",
+       "hint": "「……的替代方案」用 an alternative to"
+      }
+     ],
+     "e": "alternative 后接 to。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The delay came at the expense of two major clients.",
+     "zh": "这次延误是以两个大客户为代价的。",
+     "e": "at the expense of：以……为代价。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "两家公司为同一份合同竞争。",
+     "a": [
+      "The two firms competed for the same contract.",
+      "The two companies competed for the same contract.",
+      "Two firms competed for the same contract."
+     ],
+     "need": [
+      {
+       "re": "[Cc]ompet\\w* for",
+       "label": "compete for"
+      }
+     ],
+     "errs": [
+      {
+       "re": "compet\\w* to\\b",
+       "hint": "为某物竞争用 compete for sth；与某人竞争用 compete with／against sb"
+      }
+     ],
+     "e": "compete for sth：为……竞争。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "采购",
+     "q": "写一句：IT 部门为新系统提供了协助。",
+     "need": [
+      {
+       "re": "[Aa]ssistance (with|in|to)\\b",
+       "label": "assistance with sth"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assistance of the (new )?(system|software|platform)",
+       "hint": "在某事上的协助用 assistance with sth"
+      }
+     ],
+     "model": "The IT department provided assistance with the new system.",
+     "e": "assistance with sth，不用 of。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Only after the audit ended ___ the team release the report.（3.3.5 倒装）",
+     "a": [
+      "did"
+     ],
+     "e": "Only after 置于句首，主句部分倒装：did the team release。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "In April the office drew a fresh sample: Layer 3 had 10 words and 4 were recognized. What is the recognition rate for Layer 3?",
+     "o": [
+      "40%",
+      "4%",
+      "10%"
+     ],
+     "a": 0,
+     "why": [
+      "对，4 ÷ 10 = 40%。",
+      "4% 是拿认出数直接当百分数。",
+      "10% 用了抽样数，不是认出数。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "审计记录",
+     "q": "写一句：复测显示第二层认出七个词，第三层只认出三个。",
+     "need": [
+      {
+       "re": "\\bseven\\b",
+       "label": "七个"
+      },
+      {
+       "re": "\\b(three|3)\\b",
+       "label": "三个"
+      },
+      {
+       "re": "[Ll]ayer 2",
+       "label": "第二层"
+      }
+     ],
+     "model": "The re-test showed seven recognized words in Layer 2 and only three in Layer 3.",
+     "e": "两个数字都要写清，并点明所属层。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这次审计只问一个问题：哪些词你真的认得。",
+     "a": [
+      "The audit asked only one question: which words you really recognize.",
+      "The audit asked just one question: which words you actually recognize."
+     ],
+     "need": [
+      {
+       "re": "[Aa]udit",
+       "label": "用 audit"
+      },
+      {
+       "re": "recogni[sz]e",
+       "label": "用 recognize"
+      }
+     ],
+     "e": "audit 作名词；recognize 指「认出」。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The staffs recognized seven of ten words in the second layer.",
+     "ins": "改正这句话",
+     "a": [
+      "The staff recognized seven of ten words in the second layer."
+     ],
+     "need": [
+      {
+       "re": "[Ss]taff recognized",
+       "label": "staff 是集合名词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "staffs",
+       "hint": "staff 是集合名词，泛指员工时复数不加 -s"
+      }
+     ],
+     "e": "staff 指全体员工，用单数形式配复数意义。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "按备忘，培训部下一步先做什么？",
+     "o": [
+      "先练那四个认得却搭配错的词",
+      "重考全部 3000 个词",
+      "取消四月的复测"
+     ],
+     "a": 0,
+     "why": [
+      "对，We will drill those four words first。",
+      "文中没有重考全表。",
+      "四月还要用新样本复测。"
+     ],
+     "lines": [
+      [
+       "That gap is the point of the audit. We will drill those four words first, then re-test the same layers with a fresh sample in April.",
+       "这个差距正是审计的重点。我们先练这四个词，四月再用新样本重测同样的三层。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一组的搭配正确？",
+     "o": [
+      "an alternative to the current vendor",
+      "an alternative of the current vendor",
+      "an alternative at the current vendor"
+     ],
+     "a": 0,
+     "why": [
+      "对，alternative to。",
+      "of 搭配错。",
+      "at 不用于这个搭配。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "词汇审计记录",
+     "n": 3,
+     "prompt": "写三条审计记录：① 用一句说明第二层的识别率是 70%；② 用一句指出一个「认得却搭配错」的核心词，并写出正确搭配；③ 用本课一个核心词写一句没出现过的新语境。",
+     "need": [
+      {
+       "re": "[Ll]ayer 2",
+       "label": "① 写明第二层（Layer 2）"
+      },
+      {
+       "re": "(70|seventy)",
+       "label": "① 识别率写成 70"
+      },
+      {
+       "re": "([Aa]ssistance|[Aa]lternative|[Cc]ompete|[Pp]riority|[Aa]pprove|[Ee]xpense)",
+       "label": "②③ 用到本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assistance of the (new )?(system|software|platform|rollout)",
+       "hint": "在某事上的协助用 assistance with sth"
+      },
+      {
+       "re": "alternative (of|than)",
+       "hint": "alternative 后接 to"
+      },
+      {
+       "re": "priority (than|on)",
+       "hint": "take priority over／give priority to"
+      },
+      {
+       "re": "approv\\w* to\\b",
+       "hint": "approve 是及物动词，不加 to"
+      },
+      {
+       "re": "at the expense for",
+       "hint": "at the expense of"
+      }
+     ],
+     "model": "①Layer 2 came out at 70 percent, so the sample still hides a gap. ②Assistance is the word people pair wrongly most often; the correct form is assistance with a task. ③We have no alternative but to repeat the sample.",
+     "e": "三条各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 第二层的识别率要写成 70%（7 ÷ 10），不是 7%",
+      "② 核心词写的是搭配错在哪：assistance with、alternative to、priority over",
+      "③ 第三条句子换了语境，词没换",
+      "每条只写一句话，主谓一致"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "部门会议",
+     "q": "迁移：要向同事说明为什么先练这四个词。写一句：这四个词大家都认得，但搭配常常选错。",
+     "need": [
+      {
+       "re": "[Rr]ecogni[sz]e",
+       "label": "用 recognize"
+      },
+      {
+       "re": "collocation",
+       "label": "用 collocation"
+      }
+     ],
+     "errs": [
+      {
+       "re": "collocations? (is|was)\\b",
+       "hint": "collocation 是可数名词，复数配 are"
+      },
+      {
+       "re": "everyone recognize\\b",
+       "hint": "everyone 作主语，谓语用单数 recognizes"
+      }
+     ],
+     "model": "Everyone recognizes these four words, but their collocations are often chosen wrongly.",
+     "e": "认出（recognize）与搭配（collocation）要分开说。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The upgrade came at the ___ of two service days.",
+     "o": [
+      "expense",
+      "priority",
+      "assistance"
+     ],
+     "a": 0,
+     "why": [
+      "对，at the expense of。",
+      "priority 不用于 at the … of 这个结构表示代价。",
+      "assistance 语义不合。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "A sample of 12 words, 9 recognized. The recognition rate is ___.",
+     "o": [
+      "75%",
+      "9%",
+      "12%"
+     ],
+     "a": 0,
+     "why": [
+      "对，9 ÷ 12 = 0.75。",
+      "9% 是拿认出数直接当百分数。",
+      "12% 用的是抽样数。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "设施管理",
+     "q": "写一句：维修应优先于外观翻新。",
+     "need": [
+      {
+       "re": "priority over",
+       "label": "take priority over"
+      }
+     ],
+     "errs": [
+      {
+       "re": "priority (than|on)",
+       "hint": "优先于某事物用 take priority over"
+      }
+     ],
+     "model": "Maintenance should take priority over cosmetic upgrades.",
+     "e": "priority over，不用 than。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "In Layer 2, seven of the ten sampled words were recognized.",
+     "ins": "改写成一句带识别率的句子",
+     "a": [
+      "The recognition rate for Layer 2 was 70 percent.",
+      "Layer 2 had a recognition rate of 70 percent.",
+      "Layer 2's recognition rate was 70 percent."
+     ],
+     "need": [
+      {
+       "re": "(70|seventy)",
+       "label": "70%"
+      },
+      {
+       "re": "[Ll]ayer 2",
+       "label": "第二层"
+      }
+     ],
+     "errs": [
+      {
+       "re": "rate (was|is) 7\\b",
+       "hint": "7 ÷ 10 = 70%，别把认出数当百分数"
+      }
+     ],
+     "e": "7 of 10 → 70 percent。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "公司决策",
+     "q": "写一句：公司别无选择，只能推迟发布。",
+     "need": [
+      {
+       "re": "alternative but to",
+       "label": "have no alternative but to do"
+      }
+     ],
+     "errs": [
+      {
+       "re": "alternative (of|than)",
+       "hint": "no alternative but to do"
+      }
+     ],
+     "model": "The company had no alternative but to postpone the launch.",
+     "e": "no alternative but to do sth。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The board will ___ the revised budget on Monday.",
+      "o": [
+       "approve",
+       "approve of",
+       "approve to"
+      ],
+      "a": 0,
+      "why": [
+       "对，批准预算用及物的 approve。",
+       "approve of 表示「赞成」，不用于批准预算这类公文动作。",
+       "approve 后不接 to。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：财务部审批预算（原文是词汇审计）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：四月复测的识别率",
+      "q": "In April, 9 of the 12 sampled words were recognized. The rate was ___ percent.",
+      "a": [
+       "75"
+      ],
+      "e": "9 ÷ 12 = 0.75，即 75%。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：客服中心报修",
+      "q": "写一句：没有技术员的协助，我们无法完成安装。",
+      "need": [
+       {
+        "re": "assistance of a (technician|engineer)|(technician|engineer)'s assistance",
+        "label": "with／without the assistance of sb"
+       }
+      ],
+      "errs": [
+       {
+        "re": "assistance (with|for) a technician",
+        "hint": "表示在某人的协助下用 with／without the assistance of sb"
+       }
+      ],
+      "model": "Without the assistance of a technician, we cannot complete the installation.",
+      "e": "the assistance of sb。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Three suppliers ___ for the maintenance contract last month.",
+      "o": [
+       "competed",
+       "competed with",
+       "competition"
+      ],
+      "a": 0,
+      "why": [
+       "对，compete for sth。",
+       "with 后面要接竞争对手，不能再直接接 for 的宾语。",
+       "competition 是名词，不能作谓语。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：采购招标（原文是内部词汇审计）"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错并把数字换成识别率",
+      "q": "In Layer 3 of the fresh sample, four of ten words were recognized.",
+      "ins": "改写成一句带识别率的句子",
+      "a": [
+       "The recognition rate for Layer 3 was 40 percent.",
+       "Layer 3 had a recognition rate of 40 percent."
+      ],
+      "need": [
+       {
+        "re": "(40|forty)",
+        "label": "40%"
+       },
+       {
+        "re": "[Ll]ayer 3",
+        "label": "第三层"
+       }
+      ],
+      "errs": [
+       {
+        "re": "rate (was|is) 4\\b",
+        "hint": "4 ÷ 10 = 40%"
+       }
+      ],
+      "e": "4 of 10 → 40 percent。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：物流排班",
+      "q": "写一句：新的排班表是旧表的替代方案。",
+      "need": [
+       {
+        "re": "alternative to",
+        "label": "an alternative to"
+       }
+      ],
+      "errs": [
+       {
+        "re": "alternative (of|than)",
+        "hint": "alternative 后接 to"
+       }
+      ],
+      "model": "The new schedule is an alternative to the old one.",
+      "e": "an alternative to sth。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.10.2",
+   "title": "The Errors You Trust",
+   "goal": "读一份两套模考的复盘面谈记录，学会按题型计算连续两套的错题率，找出两套都反复失分的题型，并用首次作答时记录的把握度筛出高把握错题、逐项核验当时采用的证据；用对 error・tendency・accurate・comparison・observation・signal。",
+   "pre": [
+    "en.3.9.1：Part 5 逐题记录首次作答时间和正误，20 秒到点先暂选并标记待复核",
+    "en.3.10.1：分层抽样测词义识别率，用未见语境测搭配",
+    "en.2.8.3：错题本按错因分类"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂（brief・gap・recover）；要点 B：错题率＝该题型答错数 ÷ 该题型题目数，先算比率再比较，两套都高的题型才是反复失分；要点 C：把握度必须在对答案前记录，高把握答错说明方法或证据有问题，复盘时对照当时所用证据与答案依据。不涉及改答收益的计算（见 3.10.3）和整套模考的时间与答题卡核对（见 3.10.4）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 error・tendency・accurate・comparison・observation・signal"
+    },
+    {
+     "id": "B",
+     "can": "按题型计算连续两套模考的错题率，找出两套都反复失分的题型"
+    },
+    {
+     "id": "C",
+     "can": "依据首次作答时记录的把握度筛出高把握错题，逐项核验当时采用的证据"
+    }
+   ],
+   "core": [
+    "error",
+    "tendency",
+    "accurate",
+    "comparison",
+    "observation",
+    "signal"
+   ],
+   "gloss": [
+    "brief",
+    "gap",
+    "recover"
+   ],
+   "points": [
+    "错题率＝该题型答错数 ÷ 该题型题目数；题目数不同的题型，先算比率再比较，不能直接比错几个。连续两套都高的题型才是反复失分，只有一套高的可能只是那篇文章难。",
+    "把握度必须在对答案之前记录。高把握答错说明方法或证据有问题；低把握答错多半是时间不够或生词。",
+    "复盘高把握错题：先写当时用的证据，再写答案依据的证据；两边对不上，就是可以改的习惯。",
+    "词：error（an error rate／make an error）・tendency（a tendency to do sth）・accurate（an accurate record）・comparison（a comparison of A and B）・observation（make an observation）・signal（signal a gap）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.10.1 的分层抽样里，三层各抽 10 个词，为什么每层要抽同样多？",
+     "o": [
+      "这样三层的识别率才能直接比较",
+      "因为三层的词本来一样多",
+      "因为难词更重要"
+     ],
+     "a": 0,
+     "why": [
+      "对，抽样数相同，比率才可比。",
+      "各层词数并不相同。",
+      "难易不是这样处理的。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "en.3.9.1：Part 5 的单题时间预算是 ___ 秒；到点仍没把握，就先暂选并标记待复核。",
+     "a": [
+      "20"
+     ],
+     "e": "20 秒是单题预算，到点先暂选。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.2.8.3 的错题本按错因分类，主要目的是？",
+     "o": [
+      "不同错因要用不同的补救办法",
+      "让错题本看起来整齐",
+      "把错题数量降下来"
+     ],
+     "a": 0,
+     "why": [
+      "对，错因决定怎么补。",
+      "整齐不是目的。",
+      "分类本身不减少错题。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "Part 7 推断题在 Mock 6 的错题率是多少？",
+     "o": [
+      "40%",
+      "33%",
+      "27%"
+     ],
+     "a": 0,
+     "why": [
+      "对，6÷15＝40%。",
+      "33% 是 Mock 5 的。",
+      "27% 是 Part 5 词汇题 Mock 6 的。"
+     ],
+     "lines": [
+      [
+       "Mock Review Session: Wei and his coach Hana, 14 March",
+       "模考复盘面谈：Wei 和教练 Hana，3 月 14 日"
+      ],
+      [
+       "Hana: I have put Mock Test 5 and Mock Test 6 into one comparison, by question type. Both were taken under full timing, and your totals were 795 and 805.",
+       "Hana：我把第 5 套和第 6 套模考按题型放进了同一份比较。两套都是全程限时完成的，总分分别是 795 和 805。"
+      ],
+      [
+       "Part 7 inference: 5 of 15 wrong (33%) in Mock 5; 6 of 15 (40%) in Mock 6.",
+       "Part 7 推断题：第 5 套错 5/15（33%）；第 6 套错 6/15（40%）。"
+      ],
+      [
+       "Part 5 vocabulary: 7 of 30 (23%) in Mock 5; 8 of 30 (27%) in Mock 6.",
+       "Part 5 词汇题：第 5 套错 7/30（23%）；第 6 套错 8/30（27%）。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪两个题型在两套模考里都保持高错题率？",
+     "o": [
+      "Part 5 词汇题和 Part 7 推断题",
+      "Part 2 和 Part 7 细节题",
+      "Part 5 语法题和 Part 2"
+     ],
+     "a": 0,
+     "why": [
+      "对，两套都高于 20%。",
+      "Part 2 在进步，Part 7 细节题稳定在 10%。",
+      "语法题从 13% 降到 10%，Part 2 在进步。"
+     ],
+     "lines": [
+      [
+       "Part 2: 2 of 25 (8%) and 1 of 25 (4%). Part 5 grammar: 4 of 30 (13%) and 3 of 30 (10%). Part 7 detail: 2 of 20 (10%) and 2 of 20 (10%).",
+       "Part 2：2/25（8%）和 1/25（4%）。Part 5 语法：4/30（13%）和 3/30（10%）。Part 7 细节：2/20（10%）和 2/20（10%）。"
+      ],
+      [
+       "Hana: Only two of these types stay above 20% in both tests: Part 5 vocabulary and Part 7 inference. Part 2 is improving, Part 5 grammar fell from 13% to 10%, and Part 7 detail is steady at 10%, so I would leave all three alone this week.",
+       "Hana：这些题型里只有两个在两套中都高于 20%：Part 5 词汇题和 Part 7 推断题。Part 2 在进步，Part 5 语法从 13% 降到 10%，Part 7 细节稳定在 10%，所以这三个这周先不动。"
+      ],
+      [
+       "Hana: A type that fails twice signals a habit; a type that fails once may just be a hard passage.",
+       "Hana：两套都失分的题型说明的是习惯；只失分一次的，可能只是那篇文章难。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "教练为什么说高把握错题最有价值？",
+     "o": [
+      "它说明失分出在方法上，而不是时间上",
+      "它说明题目超出了大纲",
+      "它说明答题卡涂错了"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 method, not the clock。",
+      "文中没有这个说法。",
+      "文中没有这个说法。"
+     ],
+     "lines": [
+      [
+       "Hana: The second file is your confidence log. You marked every question H, M or L before you checked the answer. I pulled out the H items you got wrong — nine in all.",
+       "Hana：第二个文件是你的把握度记录。你在对答案之前给每道题标了 H、M 或 L。我把你标 H 却答错的题挑了出来，一共九道。"
+      ],
+      [
+       "Hana: A low-confidence error usually means you ran out of time or guessed; a high-confidence error means your method, not the clock, let you down.",
+       "Hana：低把握错题通常意味着时间不够或猜的；高把握错题意味着失分的是方法，而不是时间。"
+      ],
+      [
+       "Hana: One observation from the log: your H marks are honest. When you say H, you usually mean it.",
+       "Hana：记录里还有一个观察：你的 H 标记很诚实。你说 H 的时候，通常是真的有把握。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "Wei 发现自己当时主要错在哪里？",
+     "o": [
+      "凭一个眼熟的词选答案，没有核对整个短语",
+      "没有时间读完文章",
+      "看不懂题干里的生词"
+     ],
+     "a": 0,
+     "why": [
+      "对，sounded right next to the word / never checked the whole phrase。",
+      "他标的是 H，不是时间不够。",
+      "问题在短语，不在题干生词。"
+     ],
+     "lines": [
+      [
+       "Hana: For each of the nine, write one line: the evidence you actually used at the time. Then write the evidence the answer key relies on.",
+       "Hana：对这九道题，各写一行：你当时实际用的证据。然后再写答案依据的证据。"
+      ],
+      [
+       "Wei: Six of the nine were the same story. In five Part 5 vocabulary items I picked an option because it sounded right next to the word before the blank; in one Part 7 inference item I picked the option that repeated a phrase from the passage, without checking whether the passage supported it.",
+       "Wei：九道里有六道是同一个故事。五道 Part 5 词汇题，我选某个选项只是因为它在空格前的那个词旁边读起来顺；一道 Part 7 推断题，我选了重复文中短语的那个选项，却没核对文章是否真的支持它。"
+      ],
+      [
+       "Wei: I marked the answer accurate because a word matched, but I never checked the whole phrase. The other three were careless slips. I have written the nine lines and attached them.",
+       "Wei：我因为有一个词对上了就把答案标成准确，却从没核对整个短语。另外三道是粗心。九行我都写好了，随信附上。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "Part 5 词汇题：Mock 5 错 7/30，Mock 6 错 8/30。下面哪个判断对？",
+     "o": [
+      "两套都超过 20%，且 Mock 6 更高",
+      "Mock 5 更高",
+      "两套都低于 20%"
+     ],
+     "a": 0,
+     "why": [
+      "对，7÷30≈23%，8÷30≈27%。",
+      "Mock 5 是 23%，更低。",
+      "两套都超过 20%。"
+     ],
+     "lines": [
+      [
+       "Part 5 vocabulary: 7 of 30 (23%) in Mock 5; 8 of 30 (27%) in Mock 6.",
+       "Part 5 词汇题：第 5 套错 7/30（23%）；第 6 套错 8/30（27%）。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "九道错题里，哪一道最该先复盘？",
+     "o": [
+      "标了 H、答错，并且能写出当时所用证据的那道",
+      "标了 L、答错的那道",
+      "标了 H、答对的那道"
+     ],
+     "a": 0,
+     "why": [
+      "对，高把握加答错，才暴露方法问题。",
+      "低把握多半是时间或猜测。",
+      "答对的题不提供错因。"
+     ],
+     "lines": [
+      [
+       "Hana: I pulled out the H items you got wrong — nine in all. A high-confidence error means your method, not the clock, let you down.",
+       "Hana：我把你标 H 却答错的题挑了出来，一共九道。高把握错题意味着失分的是方法，而不是时间。"
+      ],
+      [
+       "Hana: Write the evidence you actually used, then the evidence the answer key relies on.",
+       "Hana：写下你当时实际用的证据，再写答案依据的证据。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "按题型算错题率，找两套都失分的题型",
+     "ask": {
+      "t": "c",
+      "q": "Part 6 句子插入：Mock 5 错 2 题（共 8 题），Mock 6 错 3 题（共 12 题）。结论是？",
+      "o": [
+       "两套错题率一样，都是 25%",
+       "Mock 6 更高，因为错得更多",
+       "Mock 5 更高，因为题目更少"
+      ],
+      "a": 0,
+      "why": [
+       "对，2÷8＝25%，3÷12＝25%。",
+       "错题个数多不代表比率高。",
+       "题目少也不代表比率高。"
+      ]
+     },
+     "body": [
+      "错题率＝该题型答错数 ÷ 该题型题目数。题目数不同的题型，<b>先算比率再比</b>，不能直接比错几个。",
+      "把连续两套的同一题型并排放：<b>两套都高</b>，才是反复失分的习惯；只有一套高，可能只是那篇文章难。",
+      "先复习两套都失分的题型；一套在进步、一套稳定的，这周先放下。"
+     ],
+     "ex": [
+      [
+       "Part 5 vocabulary failed in both tests, at 23% and 27%.",
+       "Part 5 词汇题在两套里都失分，错题率分别是 23% 和 27%。"
+      ],
+      [
+       "Part 7 detail was steady at 10%, so it was left alone.",
+       "Part 7 细节题稳定在 10%，所以这周没有动它。"
+      ]
+     ],
+     "err": [
+      [
+       "Part 5 failed in both test.",
+       "Part 5 failed in both tests.",
+       "both 后面用复数名词"
+      ],
+      [
+       "The error rate are above 20%.",
+       "The error rate is above 20%.",
+       "主语是 rate，用单数"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "用首次作答的把握度筛高把握错题",
+     "ask": {
+      "t": "f",
+      "q": "A wrong item marked ___ before you check the answer is more useful than one marked L.",
+      "a": [
+       "H"
+      ],
+      "e": "H 表示高把握，而且必须在看答案前标记。"
+     },
+     "body": [
+      "把握度必须<b>在看答案之前</b>记录；事后回想「我其实会」不算证据。",
+      "高把握答错，说明当时的方法或证据有问题；低把握答错，多半是时间不够或生词。",
+      "逐项写出<b>当时用的证据</b>和<b>答案依据的证据</b>，两边对不上，就是可以改的习惯。"
+     ],
+     "ex": [
+      [
+       "I marked the item H, so the mistake was in my method, not my timing.",
+       "我把这道题标成 H，所以错在方法，不在时间。"
+      ],
+      [
+       "Write the evidence you used, then compare it with the key.",
+       "写下你当时用的证据，再和答案依据对照。"
+      ]
+     ],
+     "err": [
+      [
+       "mark H before check the answer",
+       "mark H before checking the answer",
+       "before 后面用动名词"
+      ],
+      [
+       "the evidence what you used",
+       "the evidence you used",
+       "evidence 后面直接接定语从句"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The log ___ a clear gap between what you recognized and what you could use.",
+      "o": [
+       "signals",
+       "observes",
+       "recovers"
+      ],
+      "a": 0,
+      "why": [
+       "对，signal a gap＝表明有差距。",
+       "observe 的主语应是人或机构。",
+       "recover 是恢复，不接 gap。"
+      ]
+     },
+     "body": [
+      "<b>error</b>（错误：make an error／an error rate）・<b>tendency</b>（倾向：a tendency to do sth）・<b>accurate</b>（准确的：an accurate record）。",
+      "<b>comparison</b>（比较：a comparison of A and B／in comparison with）・<b>observation</b>（观察：make an observation）・<b>signal</b>（表明：signal a gap／signal that …）。",
+      "读懂：brief（简短的）・gap（差距）・recover（恢复、追回）。"
+     ],
+     "ex": [
+      [
+       "The log shows a clear tendency to trust familiar words.",
+       "记录显示出一种明显的倾向：相信眼熟的词。"
+      ],
+      [
+       "Keep an accurate record of the evidence you used.",
+       "准确记录你当时用的证据。"
+      ]
+     ],
+     "err": [
+      [
+       "a tendency of rise",
+       "a tendency to rise",
+       "tendency 后接 to do"
+      ],
+      [
+       "do an observation",
+       "make an observation",
+       "observation 与 make 搭配"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某次复盘记录：Part 2 两套错题率 4% 和 16%；Part 5 语法 7% 和 10%；Part 7 推断 40% 和 33%。哪个题型最该优先复习？",
+     "o": [
+      "Part 7 推断题",
+      "Part 2",
+      "Part 5 语法题"
+     ],
+     "a": 0,
+     "why": [
+      "对：两套都高，是反复失分。",
+      "4%→16%，一套低一套高，可能只是那篇难。",
+      "两套都低。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "四道错题的标记：① H・Part 5 词汇・答错；② H・Part 7 推断・答错；③ L・Part 5 词汇・答错；④ H・Part 7 细节・答对。先复盘哪两道？",
+     "o": [
+      "① 和 ②",
+      "③ 和 ④",
+      "① 和 ③"
+     ],
+     "a": 0,
+     "why": [
+      "对：高把握且答错。",
+      "④答对了，③是低把握。",
+      "③是低把握。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The report shows a clear ___ to trust words that look familiar. (tendency)",
+     "a": [
+      "tendency"
+     ],
+     "e": "a tendency to do sth。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Keep an ___ record of the evidence you used on each item. (accurate)",
+     "a": [
+      "accurate"
+     ],
+     "e": "形容词修饰 record。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We compared the two tests by question type.",
+     "ins": "用 comparison 的名词形式改写",
+     "a": [
+      "We made a comparison of the two tests by question type.",
+      "We did a comparison of the two tests by question type.",
+      "We made a comparison between the two tests by question type."
+     ],
+     "need": [
+      {
+       "re": "[Cc]omparison (of|between) (the |these |your )?(two |both )?(mock )?tests?",
+       "label": "comparison of/between"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcomparation\\b",
+       "hint": "英语没有 comparation，用 comparison"
+      },
+      {
+       "re": "comparison of (the )?(two )?tests? (are|were)\\b",
+       "hint": "主语是 comparison，用 is/was"
+      }
+     ],
+     "e": "comparison 是名词：make a comparison of A and B。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The confidence log enables us identify the high-confidence errors.",
+     "ins": "改正这句话",
+     "a": [
+      "The confidence log enables us to identify the high-confidence errors."
+     ],
+     "need": [
+      {
+       "re": "enables? (us|you|me|them|him|her|the team|students) to (identify|see|find|spot|check|review)",
+       "label": "enable sb to do"
+      }
+     ],
+     "errs": [
+      {
+       "re": "enables? (us|you|me|them|him|her) (identify|see|find|spot|check|review)\\b",
+       "hint": "enable＋宾语＋to do，不能漏掉 to"
+      }
+     ],
+     "e": "enable sb to do sth。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The comparison showed an error rate of 27% for Part 5 vocabulary.",
+     "zh": "比较显示，Part 5 词汇题的错题率是 27%。",
+     "e": "照原文写；comparison 是名词，error rate 是搭配。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "高把握错题说明问题出在方法上，而不是时间上。",
+     "a": [
+      "A high-confidence error means the problem is in the method, not the clock.",
+      "High-confidence errors mean the problem is the method, not the time.",
+      "A high-confidence error signals a problem with the method, not the clock."
+     ],
+     "need": [
+      {
+       "re": "([Hh]igh[- ]confidence|H-marked)",
+       "label": "高把握"
+      },
+      {
+       "re": "method",
+       "label": "方法"
+      },
+      {
+       "re": "not (the )?(clock|time|timing)",
+       "label": "不是时间"
+      }
+     ],
+     "errs": [
+      {
+       "re": "high-confidence error mean\\b",
+       "hint": "主语是单数，用 means"
+      },
+      {
+       "re": "the problem are\\b",
+       "hint": "problem 是单数，用 is"
+      }
+     ],
+     "e": "high-confidence error；not the clock。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学习记录",
+     "q": "Part 5 词汇题：Mock 5 错 6/24，Mock 6 错 9/30。用一句话写出两套的错题率，并说明这个题型要不要优先复习。",
+     "need": [
+      {
+       "re": "(25|twenty[- ]five)\\s*(%|percent)",
+       "label": "25%"
+      },
+      {
+       "re": "(30|thirty)\\s*(%|percent)",
+       "label": "30%"
+      },
+      {
+       "re": "(priorit|first|focus|both)",
+       "label": "优先复习"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bpercents\\b",
+       "hint": "percent 不加 s"
+      },
+      {
+       "re": "\\berror rate\\b (are|were)\\b",
+       "hint": "主语是 error rate，用 is/was"
+      }
+     ],
+     "model": "Part 5 vocabulary had a 25% error rate in Mock 5 and 30% in Mock 6, so it should come first.",
+     "e": "25% 和 30%，两套都高，所以要优先。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The number of H-marked errors across the two tests ___ nine. (be)",
+     "a": [
+      "is",
+      "was"
+     ],
+     "e": "the number of＋复数名词，谓语用单数。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "教练为什么建议这周先不动 Part 2、Part 5 语法和 Part 7 细节？",
+     "o": [
+      "一个在进步，一个在下降，一个稳定",
+      "这三个题型题目太少",
+      "这三个题型已经满分"
+     ],
+     "a": 0,
+     "why": [
+      "对，8%→4%、13%→10%、10% 不变。",
+      "文中没有这个理由。",
+      "并不是满分。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "新数据",
+     "q": "某题型 Mock 1 错 4/20，Mock 2 错 5/20。用一句话报告两套的错题率，并判断它是否属于「两套都失分」。",
+     "need": [
+      {
+       "re": "(20|twenty)\\s*(%|percent)",
+       "label": "20%"
+      },
+      {
+       "re": "(25|twenty[- ]five)\\s*(%|percent)",
+       "label": "25%"
+      },
+      {
+       "re": "both (mock )?tests|in both|again",
+       "label": "两套都失分"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bpercents\\b",
+       "hint": "percent 不加 s"
+      },
+      {
+       "re": "\\berror rate\\b (are|were)\\b",
+       "hint": "主语是 error rate，用 is/was"
+      }
+     ],
+     "model": "The error rate was 20% in Mock 1 and 25% in Mock 2, so the type failed in both tests.",
+     "e": "4÷20＝20%，5÷20＝25%，两套都不低。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我的观察是：高把握错题比低把握错题更值得复盘。",
+     "a": [
+      "My observation is that high-confidence errors are worth reviewing more than low-confidence ones.",
+      "My observation is that high-confidence mistakes deserve more review than low-confidence ones.",
+      "In my observation, high-confidence errors are worth more review than low-confidence errors."
+     ],
+     "need": [
+      {
+       "re": "observation",
+       "label": "observation"
+      },
+      {
+       "re": "high[- ]confidence",
+       "label": "高把握"
+      },
+      {
+       "re": "low[- ]confidence",
+       "label": "低把握"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo an observation\\b",
+       "hint": "说 make an observation"
+      },
+      {
+       "re": "\\bobservation are\\b",
+       "hint": "observation 是单数，用 is"
+      }
+     ],
+     "e": "my observation is that …；high-confidence / low-confidence。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The comparison of the two tests show that Part 5 vocabulary failed twice.",
+     "ins": "改正这句话",
+     "a": [
+      "The comparison of the two tests shows that Part 5 vocabulary failed twice."
+     ],
+     "need": [
+      {
+       "re": "comparison of the two tests shows",
+       "label": "shows"
+      }
+     ],
+     "errs": [
+      {
+       "re": "comparison of the two tests show\\b",
+       "hint": "主语是 comparison，用 shows"
+      }
+     ],
+     "e": "主语 comparison 是单数。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Both tests ___ the same weakness: matching familiar words instead of whole phrases.",
+     "o": [
+      "signal",
+      "observe",
+      "recover"
+     ],
+     "a": 0,
+     "why": [
+      "对，signal＝表明。",
+      "observe 需要能观察的人作主语。",
+      "recover 是恢复，意思不通。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句正确？",
+     "o": [
+      "There is a tendency to trust familiar words.",
+      "There is a tendency of trust familiar words.",
+      "There is a tendency to trusting familiar words."
+     ],
+     "a": 0,
+     "why": [
+      "对，tendency to do sth。",
+      "of 后面不能直接接动词原形。",
+      "to 后面用动词原形，不用 -ing。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "复盘邮件",
+     "n": 3,
+     "prompt": "给教练回三条短讯：① 用 error rate 报出两套都失分的两个题型（Part 5 词汇、Part 7 推断）② 用 evidence 或 accurate 写一句当时用的证据出了什么问题 ③ 用 tendency 或 observation 写出你下周要先改的习惯。",
+     "need": [
+      {
+       "re": "[Pp]art 5[\\s\\S]*[Pp]art 7|[Pp]art 7[\\s\\S]*[Pp]art 5",
+       "label": "① 两个题型"
+      },
+      {
+       "re": "[Ee]vidence|[Aa]ccurate(ly)?",
+       "label": "② evidence 或 accurate"
+      },
+      {
+       "re": "[Tt]endency|[Oo]bservation",
+       "label": "③ tendency 或 observation"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo(es|ing)? an? error\\b",
+       "hint": "说 make an error"
+      },
+      {
+       "re": "\\btendency of \\w+ing\\b",
+       "hint": "说 a tendency to do"
+      },
+      {
+       "re": "enables? (us|you|me|them) (identify|see|find|check)\\b",
+       "hint": "enable＋宾语＋to do"
+      },
+      {
+       "re": "\\bcomparation\\b",
+       "hint": "用 comparison"
+      }
+     ],
+     "model": "① Part 5 vocabulary and Part 7 inference failed in both tests, at 23–27% and 33–40%. ② The evidence I used was often just one familiar word, not the whole phrase. ③ My observation is that I check the full phrase before I choose.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 两个题型都写到了吗？错题率是两套各一个数",
+      "② evidence / accurate 是否真的描述了当时用的证据",
+      "③ tendency to do / my observation is that 搭配是否正确",
+      "说清楚下周先改什么"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "换场景：同事的复盘",
+     "q": "用一句话说明：为什么「两套都失分」的题型比「只在一套里失分」的题型更值得优先复习？",
+     "need": [
+      {
+       "re": "both (mock )?tests|in both|two (mock )?tests",
+       "label": "两套"
+      },
+      {
+       "re": "(habit|pattern|method|repeated|systematic|consistent)",
+       "label": "习惯/反复"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a type that fail\\b",
+       "hint": "主谓一致：a type that fails"
+      }
+     ],
+     "model": "A type that fails in both tests is a habit, while a type that fails once may just be a hard passage.",
+     "e": "两套都失分＝习惯；一次失分可能只是文章难。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The log gives an ___ picture of what you actually did under time pressure.",
+     "o": [
+      "accurate",
+      "accuracy",
+      "accurately"
+     ],
+     "a": 0,
+     "why": [
+      "对，形容词修饰 picture。",
+      "accuracy 是名词。",
+      "accurately 是副词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Mock 5：Part 7 推断错 6/15；Mock 6：错 5/15。两套的错题率分别是？",
+     "o": [
+      "40% 和 33%",
+      "33% 和 40%",
+      "40% 和 27%"
+     ],
+     "a": 0,
+     "why": [
+      "对，6÷15＝40%，5÷15≈33%。",
+      "顺序反了。",
+      "27% 是 Part 5 词汇题 Mock 6 的。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "证据核验",
+     "q": "写一句核验记录：你当时用的证据只是一个眼熟的词，答案依据的是整个短语。",
+     "need": [
+      {
+       "re": "evidence",
+       "label": "evidence"
+      },
+      {
+       "re": "(whole|full) (phrase|collocation)",
+       "label": "整个短语"
+      },
+      {
+       "re": "(familiar|sounded right|looked right|recognized)",
+       "label": "眼熟"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bthe evidence what\\b",
+       "hint": "说 the evidence I used 或 the evidence that I used"
+      }
+     ],
+     "model": "The evidence I used was one familiar word, but the key relies on the whole phrase.",
+     "e": "the evidence I used；the whole phrase。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The comparison of the two tests show that only two types failed in both.",
+     "ins": "改正这句话",
+     "a": [
+      "The comparison of the two tests shows that only two types failed in both."
+     ],
+     "need": [
+      {
+       "re": "comparison of the two tests shows",
+       "label": "shows"
+      }
+     ],
+     "errs": [
+      {
+       "re": "comparison of the two tests show\\b",
+       "hint": "主语是 comparison，用 shows"
+      }
+     ],
+     "e": "主语 comparison 是单数。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "学习建议",
+     "q": "写一句：准确记录每道题的把握度，能帮你找出高把握错题。",
+     "need": [
+      {
+       "re": "[Aa]ccurate(ly)?",
+       "label": "accurate"
+      },
+      {
+       "re": "(confidence|high[- ]confidence|H[- ]mark)",
+       "label": "把握度/高把握"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconfidence are\\b",
+       "hint": "confidence 不可数，用 is"
+      },
+      {
+       "re": "\\bdo an? (record|observation)\\b",
+       "hint": "说 keep a record / make an observation"
+      }
+     ],
+     "model": "An accurate record of your confidence helps you find high-confidence errors.",
+     "e": "an accurate record；high-confidence errors。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The ___ between the two tests was clear: the same type failed twice.",
+      "o": [
+       "comparison",
+       "comparation",
+       "comparing"
+      ],
+      "a": 0,
+      "why": [
+       "对，comparison 是名词。",
+       "英语没有 comparation 这个词。",
+       "comparing 不能作这个名词短语的中心词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：周会汇报"
+     },
+     {
+      "t": "c",
+      "q": "Mock 5 错 3/12，Mock 6 错 5/25。下面哪个判断对？",
+      "o": [
+       "Mock 5 更高：25% 对 20%",
+       "Mock 6 更高：错题更多",
+       "两套一样"
+      ],
+      "a": 0,
+      "why": [
+       "对，3÷12＝25%，5÷25＝20%。",
+       "错题个数多，但题目也多。",
+       "两套不同。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：另一组数据"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：口语模考",
+      "q": "写一句：你标了 H 却答错，于是回头核验当时用的证据。",
+      "need": [
+       {
+        "re": "(H\\b|high[- ]confidence)",
+        "label": "H/高把握"
+       },
+       {
+        "re": "evidence",
+        "label": "evidence"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bthe evidence what\\b",
+        "hint": "说 the evidence I used"
+       }
+      ],
+      "model": "I marked it H, so I went back to check the evidence I had used."
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The new figures ___ a gap between the two classes.",
+      "o": [
+       "signal",
+       "signals",
+       "signaling"
+      ],
+      "a": 0,
+      "why": [
+       "对，主语 figures 是复数。",
+       "figures 是复数，不用 signals。",
+       "不能作谓语。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：教学报告"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The error rate of Part 5 vocabulary in Mock 5 are higher than in Mock 6.",
+      "ins": "改正这句话",
+      "a": [
+       "The error rate of Part 5 vocabulary in Mock 5 is higher than in Mock 6."
+      ],
+      "need": [
+       {
+        "re": "error rate .{0,60}\\bis\\b",
+        "label": "is"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\berror rate\\b (are|were)\\b",
+        "hint": "主语是 error rate，用 is/was"
+       }
+      ],
+      "e": "the error rate ... is。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：同事的练习记录",
+      "q": "写一句建议：先复盘高把握错题，写下当时用的证据。",
+      "need": [
+       {
+        "re": "(high[- ]confidence|H[- ]marked|H\\b)",
+        "label": "高把握"
+       },
+       {
+        "re": "evidence",
+        "label": "evidence"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bthe evidence what\\b",
+        "hint": "说 the evidence you used"
+       }
+      ],
+      "model": "Review the high-confidence errors first and write down the evidence you used."
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.10.3",
+   "title": "Only If the Line Rules It Out",
+   "goal": "读米娜的复核记录，按「一行否定原答案、一行支持新选项」的标准决定是否改答，再用（改对数 − 改错数）÷ 复核题数比较各题型的平均净收益；用对 revise・reject・confident・characteristic・minor・immediate。",
+   "pre": [
+    "en.3.9.3：多篇题组回看时，先做只需再核对一处日期或金额的题",
+    "en.3.10.2：按题型算错题率，用首次作答的把握度筛出高把握错题"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：改答前必须找到两行证据——一行能否定原答案，一行能支持新选项，缺第二行就保留原答案；要点 C：按题型算（改对数 − 改错数）÷ 复核题数，分母是复核过的题数，含没有改的题，不是改答题数。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 revise・reject・confident・characteristic・minor・immediate"
+    },
+    {
+     "id": "B",
+     "can": "改答前先定位能否定原答案并支持新选项的文本证据，再决定是否改答"
+    },
+    {
+     "id": "C",
+     "can": "按题型用（改对数 − 改错数）÷ 复核题数，比较每道复核题的平均净收益"
+    }
+   ],
+   "core": [
+    "revise",
+    "reject",
+    "confident",
+    "characteristic",
+    "minor",
+    "immediate"
+   ],
+   "gloss": [
+    "regarding",
+    "brief",
+    "remaining"
+   ],
+   "points": [
+    "词：revise（revise an answer）・reject（reject an option）・confident（be confident that …）・characteristic（a characteristic error）・minor（a minor detail）・immediate（an immediate revision）。",
+    "改答的门槛：一行能否定原答案，另一行能支持新选项。只做到第一步，保留原答案——更弱不等于被否定。",
+    "「提到过」不等于「支持」：同一个词出现在文章里，但那一句说的不是本题对象，就不能当证据；改答后要能报出行号。",
+    "净收益＝改对数 − 改错数；再除以复核题数（含没改的题）。按题型分开算，比的是每道复核题的平均值，不是改对率。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.10.2 里，高把握答错的题说明什么？",
+     "o": [
+      "方法或证据有问题",
+      "只是生词太多",
+      "只是时间不够"
+     ],
+     "a": 0,
+     "why": [
+      "对，高把握却答错说明依据错了。",
+      "生词造成的多半是低把握。",
+      "时间不够也多半是低把握。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复核还剩 4 分钟，没看的题有 6 道，平均每题多少秒？",
+     "o": [
+      "40 秒",
+      "24 秒",
+      "60 秒"
+     ],
+     "a": 0,
+     "why": [
+      "4×60÷6＝40 秒。",
+      "这是把 4 分钟除以 10 题。",
+      "这是把 6 题当成 6 分钟算。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The evidence ___ (support) the new option, but the first line does not rule out the original one.",
+     "a": [
+      "supports"
+     ],
+     "e": "evidence 是不可数名词，谓语用单数。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "导师要求米娜改答前先写下哪两行？",
+     "o": [
+      "一行否定原选项、一行支持新选项",
+      "两行都摘自第一段",
+      "两行都说明原选项更弱"
+     ],
+     "a": 0,
+     "why": [
+      "对，缺第二行就保留原答案。",
+      "两行来自不同位置，不限定第一段。",
+      "只写原选项更弱，不算证据。"
+     ],
+     "lines": [
+      [
+       "From: D. Okafor  To: M. Sato  Subject: Before you revise anything",
+       "发件人：D. Okafor　收件人：M. Sato　主题：在你改任何答案之前"
+      ],
+      [
+       "Mina, you flagged eighteen reading questions on Saturday. Before you revise one of them, write two lines: one that rules out the choice you marked, and one that supports the choice you are considering.",
+       "米娜，你周六标记了十八道阅读题。改其中任何一道之前，先写两行：一行否定你原来选的选项，一行支持你正在考虑的选项。"
+      ],
+      [
+       "Be confident only when both lines exist. If you can write the first line but not the second, keep your original answer: a choice that is merely weaker has not been disproved.",
+       "只有两行都写得出，才算有把握。如果只写得出第一行，就保留原答案：仅仅是更弱的选项，并不等于已被否定。"
+      ],
+      [
+       "Send me the two lines for each item. A blank second line is a decision in itself.",
+       "每道题把这两行发给我。第二行空着，本身就是一种决定。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第 14 题为什么可以从 A 改成 C？",
+     "o": [
+      "第四段否定了 A，确认邮件第 3 行支持 C",
+      "因为 C 写得更具体",
+      "因为 A 在第二段没有出现"
+     ],
+     "a": 0,
+     "why": [
+      "对，两行证据都齐了。",
+      "更具体不等于有证据。",
+      "A 的依据就在第二段。"
+     ],
+     "lines": [
+      [
+       "Review log — Item 14 (payment deadline)",
+       "复核记录——第 14 题（付款期限）"
+      ],
+      [
+       "Marked: A — “within five business days.” I found that phrase in paragraph 2 and stopped reading.",
+       "原选：A——「五个工作日内」。我在第二段找到这个说法就没再往下读。"
+      ],
+      [
+       "Re-read: paragraph 4 says the deadline was revised to ten business days for orders placed after 1 March, and this order was placed on 12 March. A is now ruled out; we can reject it.",
+       "重读：第四段说 3 月 1 日之后下的订单，期限已改为十个工作日，而这笔订单是 3 月 12 日下的。A 因此被否定，可以排除。"
+      ],
+      [
+       "The date is a minor detail, but line 3 of the confirmation email gives “ten business days” as the confirmed figure, which is direct support for C.",
+       "日期是个次要细节，但确认邮件第 3 行写明「十个工作日」是确认的数字，这是对 C 的直接支持。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第 17 题应该怎么处理？",
+     "o": [
+      "保留 B，因为 D 只是被提到、没有得到支持",
+      "改成 D，因为 D 也出现在文章里",
+      "把 B 和 D 都写上"
+     ],
+     "a": 0,
+     "why": [
+      "对，缺支持的选项不能选。",
+      "出现过不等于支持本题。",
+      "答题卡只能填一个。"
+     ],
+     "lines": [
+      [
+       "Review log — Item 17 (cause of the delay)",
+       "复核记录——第 17 题（延误原因）"
+      ],
+      [
+       "Marked: B. The line I used says the shipment was held at customs, which matches B exactly.",
+       "原选：B。我依据的那一行说货件被扣在海关，与 B 完全吻合。"
+      ],
+      [
+       "Re-read: D mentions “a staffing shortage” in paragraph 5. The sentence is about the warehouse, not about this shipment. The immediate reaction is to change to D because the words appear, but that reaction is wrong.",
+       "重读：D 在第五段提到「人手不足」。那一句说的是仓库，不是这批货。看到这些词就立刻想改成 D，但这种反应是错的。"
+      ],
+      [
+       "This is a characteristic mistake: a word is mentioned in the passage, but nothing connects it to the question. B still has the only direct line.",
+       "这是一个典型的错误：文章里确实提到了某个词，但没有任何内容把它和本题连起来。B 仍然拥有唯一直接对应的一行。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按记录，哪种题型的复核更值得继续？",
+     "o": [
+      "推断题，每题净收益 +0.2",
+      "词汇题，每题净收益 −0.2",
+      "两种一样，都是改答过的题"
+     ],
+     "a": 0,
+     "why": [
+      "对，平均值更高。",
+      "负值说明改得多、赚得少。",
+      "分母是复核题数，两者不同。"
+     ],
+     "lines": [
+      [
+       "Study note — is reviewing worth the minutes?",
+       "学习笔记——复核值不值得花这些时间？"
+      ],
+      [
+       "Count only the questions you actually re-checked. For each one, record whether the change was right or wrong. A note regarding the denominator: questions you left alone still count, because they also used review time.",
+       "只统计你真正重新核对过的题。每题记下改动是对还是错。关于分母有一点要说明：没有改的题也要算进去，因为它们同样占用了复核时间。"
+      ],
+      [
+       "Inference items: reviewed 10, changed 6, of which 4 were right and 2 were wrong. Net gain = 4 − 2 = 2. Per reviewed question = 2 ÷ 10 = 0.2.",
+       "推断题：复核 10 题，改答 6 题，其中 4 题改对、2 题改错。净收益＝4−2＝2。每道复核题＝2÷10＝0.2。"
+      ],
+      [
+       "Vocabulary items: reviewed 5, changed 1, and that change was wrong. Net gain = −1. Per reviewed question = −1 ÷ 5 = −0.2.",
+       "词汇题：复核 5 题，改答 1 题，且改错。净收益＝−1。每道复核题＝−1÷5＝−0.2。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句正确概括了改答的依据？",
+     "o": [
+      "第 1 行否定了 A，第 4–6 行支持 B",
+      "A 只是比较弱，B 出现了一个词",
+      "A 和 B 都没有文本依据"
+     ],
+     "a": 0,
+     "why": [
+      "对：否定加支持，两行齐全。",
+      "弱和支持是两回事。",
+      "两句都有明确出处。"
+     ],
+     "lines": [
+      [
+       "Q9 — What is the purpose of the email?",
+       "第 9 题——这封邮件的目的是什么？"
+      ],
+      [
+       "Marked: A — to announce a new product. Line 1 reads “an update on our service schedule” and says nothing about a product.",
+       "原选：A——宣布新产品。第 1 行写的是「服务时间表的最新通知」，完全没有提到产品。"
+      ],
+      [
+       "Lines 4–6 ask recipients to send meter readings before Friday and explain why the readings matter for billing. B — to request meter readings — matches those lines word for word.",
+       "第 4–6 行请收件人在周五前提交电表读数，并说明读数为何与计费有关。B——请人提交电表读数——与这些行逐字对应。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "这次改答的问题在哪？",
+     "o": [
+      "新选项 A 没有任何一行支持，原选项 C 的证据仍然成立",
+      "改答本身没有错，只是时间不够",
+      "应该把 A 和 C 都保留"
+     ],
+     "a": 0,
+     "why": [
+      "对，第二行证据根本不存在。",
+      "问题不在时间，在证据。",
+      "每题只能有一个答案。"
+     ],
+     "lines": [
+      [
+       "Q21 — What does the writer imply about the new branch?",
+       "第 21 题——作者对新分店暗示了什么？"
+      ],
+      [
+       "Marked: C — it will open later than planned. I changed it to A — it is smaller than expected — because A sounded more general and C felt too specific.",
+       "原选：C——它比计划晚开业。我把它改成了 A——它比预期小——因为 A 听起来更笼统，而 C 太具体。"
+      ],
+      [
+       "No line in the passage mentions the size of the branch. The only date reference, line 18, still supports C.",
+       "文章里没有任何一行提到分店的面积。唯一提到日期的一行是第 18 行，它仍然支持 C。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "改答的两道关：否定原答案，支持新选项",
+     "ask": {
+      "t": "c",
+      "q": "下面哪种情况可以改答？",
+      "o": [
+       "一行否定原选项，另一行支持新选项",
+       "只有一行说明原选项比较弱",
+       "新选项读起来更顺"
+      ],
+      "a": 0,
+      "why": [
+       "对，两道关都过了。",
+       "只过第一关，保留原答案。",
+       "读起来顺不是证据。"
+      ]
+     },
+     "body": [
+      "改答要过两道关：一行能否定原答案，另一行能支持新选项。只做到第一步，保留原答案。",
+      "「提到过」不等于「支持」：同一个词出现在文章里，但那一句说的不是本题对象，就不能当证据。",
+      "改写句、时间状语和否定词常常是否定原答案的关键；改答后要能报出具体行号。",
+      "复核时间有限时，先做只差一处日期或金额的题，再处理需要重新通读的题。"
+     ],
+     "ex": [
+      [
+       "The deadline was revised to ten business days, so A is ruled out.",
+       "期限已改为十个工作日，因此 A 被否定。"
+      ],
+      [
+       "Nothing in the passage connects the staffing shortage to this shipment.",
+       "文章中没有任何内容把人手不足和这批货联系起来。"
+      ]
+     ],
+     "err": [
+      [
+       "rule out A by the second line",
+       "rule A out with the second line",
+       "rule out 的宾语可以放中间：rule A out"
+      ],
+      [
+       "support to the new option",
+       "support the new option",
+       "support 直接跟宾语"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "净收益：改对数减改错数，再除以复核题数",
+     "ask": {
+      "t": "f",
+      "q": "复核 8 题，改对 3 题、改错 1 题，每道复核题的平均净收益是 ___。",
+      "a": [
+       "0.25"
+      ],
+      "e": "（3−1）÷8＝0.25。"
+     },
+     "body": [
+      "分子是净收益：改对数 − 改错数。改错的题会把前面的收益抵消掉。",
+      "分母是复核题数，不是改答题数；没有改的题同样占用了时间，所以要算进去。",
+      "按题型分开算，再比较每道复核题的平均值；比较的是平均值，不是改对率。",
+      "平均值接近零或为负的题型，先回到证据标准，不要继续加量。"
+     ],
+     "ex": [
+      [
+       "Net gain = 3 − 1 = 2; per reviewed question = 2 ÷ 8 = 0.25.",
+       "净收益＝3−1＝2；每道复核题＝2÷8＝0.25。"
+      ],
+      [
+       "For vocabulary items the average was negative, so we reviewed them last.",
+       "词汇题的平均值是负的，所以我们把它放到最后复核。"
+      ]
+     ],
+     "err": [
+      [
+       "the net gain divide by the reviewed questions",
+       "the net gain divided by the reviewed questions",
+       "用过去分词 divided"
+      ],
+      [
+       "net gain are two",
+       "net gain is two",
+       "net gain 作主语用单数"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The reviewer was ___ that line 18 ruled out the original answer.",
+      "o": [
+       "confident",
+       "characteristic",
+       "minor"
+      ],
+      "a": 0,
+      "why": [
+       "confident：有把握的，be confident that + 句子。",
+       "characteristic 指「典型的」，不表示人的把握。",
+       "minor 指「次要的」，与句意不符。"
+      ]
+     },
+     "body": [
+      "revise（改答／修改）：revise an answer・revise the estimate。reject（否定／不采纳）：reject an option・reject the claim。",
+      "confident（有把握的）：be confident that + 句子・confident about sth。characteristic（典型的）：a characteristic error・be characteristic of sth。",
+      "minor（次要的）：a minor detail・a minor change。immediate（立即的）：an immediate revision・an immediate reaction。",
+      "读懂即可：regarding（关于）・brief（简短的）・remaining（剩下的）。"
+     ],
+     "ex": [
+      [
+       "She was confident that line 18 ruled out the original answer.",
+       "她有把握第 18 行否定了原答案。"
+      ],
+      [
+       "A minor detail can still decide whether an option stands.",
+       "一个次要细节仍然能决定一个选项是否成立。"
+      ]
+     ],
+     "err": [
+      [
+       "reject to change the answer",
+       "reject the change",
+       "reject 后面直接跟名词，不加 to"
+      ],
+      [
+       "confident of that line 18 ruled out A",
+       "confident that line 18 ruled out A",
+       "从句用 that 引导"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "She was confident ___ the new evidence supported C.",
+     "o": [
+      "that",
+      "of",
+      "to"
+     ],
+     "a": 0,
+     "why": [
+      "that 后面接完整从句，符合句意。",
+      "of 后面接名词或名词短语，不接从句。",
+      "confident 不和 to 搭配。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "复核 12 题，改对 5 题、改错 2 题。每道复核题的平均净收益是？",
+     "o": [
+      "0.25",
+      "0.42",
+      "0.58"
+     ],
+     "a": 0,
+     "why": [
+      "（5−2）÷12＝0.25。",
+      "5÷12≈0.42 只算改对，没有减去改错。",
+      "7÷12≈0.58 是改答占复核题的比例。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Each of the eighteen questions ___ (need) its own two lines of evidence.",
+     "a": [
+      "needs"
+     ],
+     "e": "each of + 复数名词，谓语用单数。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The average net benefit is the net gain ___ (divide) by the number of reviewed questions.",
+     "a": [
+      "divided"
+     ],
+     "e": "被动含义用过去分词：divided by。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The first line rules out A. The second line supports C. Change the answer to C.",
+     "ins": "用 only if 合成一句条件句",
+     "a": [
+      "Change the answer to C only if the first line rules out A and the second line supports C."
+     ],
+     "need": [
+      {
+       "re": "[Oo]nly if",
+       "label": "only if 条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bif only\\b",
+       "hint": "是 only if（只有……才），不是 if only（要是……就好了）"
+      }
+     ],
+     "e": "only if 引导条件，主句在前。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The average net benefit is the net gain divide by the number of reviewed questions.",
+     "ins": "改正这句话",
+     "a": [
+      "The average net benefit is the net gain divided by the number of reviewed questions."
+     ],
+     "need": [
+      {
+       "re": "divided by",
+       "label": "用过去分词 divided"
+      }
+     ],
+     "e": "divide → divided。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Change an answer only when one line rules out the original choice and another line supports the new one.",
+     "zh": "只有当一行否定原选项、另一行支持新选项时，才改答。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "她把答案从 A 改成了 C，因为第 18 行否定了 A。",
+     "a": [
+      "She changed the answer from A to C because line 18 ruled out A.",
+      "She revised the answer from A to C because line 18 ruled out A."
+     ],
+     "need": [
+      {
+       "re": "from A to C",
+       "label": "from A to C"
+      },
+      {
+       "re": "ruled out",
+       "label": "用 rule out"
+      }
+     ],
+     "errs": [
+      {
+       "re": "reject (to|against)\\b",
+       "hint": "reject 后面直接跟名词，不加 to／against"
+      },
+      {
+       "re": "confident on\\b",
+       "hint": "说 confident about／of sth，或 confident that + 句子"
+      }
+     ],
+     "e": "rule out = 否定，排除。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学习",
+     "q": "写一句：说明你在什么条件下才会改答，用 only if 或 only when。",
+     "need": [
+      {
+       "re": "[Oo]nly (if|when)",
+       "label": "条件"
+      },
+      {
+       "re": "rul(e|es|ed) out",
+       "label": "否定原答案"
+      },
+      {
+       "re": "support",
+       "label": "支持新选项"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bif only\\b",
+       "hint": "是 only if，不是 if only"
+      },
+      {
+       "re": "\\bevidence (support|show|suggest|rule)\\b",
+       "hint": "evidence 不可数，谓语用单数：evidence supports"
+      }
+     ],
+     "model": "I revise an answer only if one line rules out my first choice and another line supports the new one.",
+     "e": "两个条件缺一不可。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A choice that is merely weaker is not a choice that has been ___ (disprove).",
+     "a": [
+      "disproved"
+     ],
+     "e": "现在完成被动：has been disproved。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "复核记录：推断题复核 6 题，改对 3 题、改错 1 题；词汇题复核 5 题，改对 1 题、改错 1 题；细节题复核 4 题，改对 0 题、改错 2 题。先继续复核哪种题型？",
+     "o": [
+      "推断题（每题 +0.33）",
+      "词汇题（每题 0）",
+      "细节题（每题 −0.5）"
+     ],
+     "a": 0,
+     "why": [
+      "（3−1）÷6≈0.33，最高。",
+      "（1−1）÷5＝0，没有净收益。",
+      "（0−2）÷4＝−0.5，最差。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学习",
+     "q": "写一句：用净收益说明为什么你不再优先复核词汇题。",
+     "need": [
+      {
+       "re": "net (gain|benefit)",
+       "label": "用 net gain／net benefit"
+      },
+      {
+       "re": "(negative|minus|−|below zero)",
+       "label": "说明是负值"
+      }
+     ],
+     "errs": [
+      {
+       "re": "net (gains?|benefits?) (are|were)\\b",
+       "hint": "net gain／net benefit 作主语时谓语用单数"
+      }
+     ],
+     "model": "The net gain for vocabulary questions was negative, so I stopped reviewing them first.",
+     "e": "负值说明改答反而失分。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "关于第 14 题，确认邮件支持 C。",
+     "a": [
+      "Regarding item 14, the confirmation email supports C.",
+      "Regarding question 14, the confirmation email supports C."
+     ],
+     "need": [
+      {
+       "re": "[Rr]egarding",
+       "label": "用 regarding"
+      },
+      {
+       "re": "support",
+       "label": "用 support"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bregarding to\\b",
+       "hint": "regarding 后面直接跟名词，不加 to"
+      }
+     ],
+     "e": "regarding = 关于，后接名词。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The evidence support the new option, so the reviewer decided to change her answer.",
+     "ins": "改正这句话",
+     "a": [
+      "The evidence supports the new option, so the reviewer decided to change her answer."
+     ],
+     "need": [
+      {
+       "re": "evidence supports",
+       "label": "主谓一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bevidence support\\b",
+       "hint": "evidence 不可数，谓语用 supports"
+      }
+     ],
+     "e": "evidence 不可数。",
+     "ctx": "学习"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "丹尼尔建议把剩下的时间用在哪？",
+     "o": [
+      "只差一处日期或金额的推断题",
+      "词汇题",
+      "把所有题重新读一遍"
+     ],
+     "a": 0,
+     "why": [
+      "对，remaining minutes 用在这里。",
+      "词汇题他让先放下。",
+      "他没有让人重读整篇。"
+     ],
+     "lines": [
+      [
+       "Daniel: Stop with the vocabulary items. Spend the remaining minutes on inference questions where one date or one amount separates the two choices.",
+       "丹尼尔：词汇题先放下。把剩下的几分钟用在推断题上——那里往往只差一处日期或金额就能分辨两个选项。"
+      ],
+      [
+       "Mina: And the brief note at the top of each log?",
+       "米娜：那每份记录最上面那行简短备注呢？"
+      ],
+      [
+       "Daniel: Keep it to one line: what ruled the old answer out, and what supports the new one. If you cannot write both, do not revise.",
+       "丹尼尔：一行就够：什么否定了旧答案，什么支持新答案。两样都写不出来，就别改。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪个句子正确使用了 reject？",
+     "o": [
+      "The reviewer rejected the original answer after line 18 contradicted it.",
+      "The reviewer rejected to the original answer after line 18 contradicted it.",
+      "The reviewer rejected against the original answer after line 18 contradicted it."
+     ],
+     "a": 0,
+     "why": [
+      "reject 后面直接跟宾语。",
+      "reject 不接 to。",
+      "reject 不接 against。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "学习小组",
+     "n": 3,
+     "prompt": "给学习小组写三条短讯：① 用 only if 说明你在什么条件下才改答 ② 用净收益（net gain 或 net benefit）说明哪种题型值得继续复核 ③ 用本课一个核心词（revise・reject・confident・characteristic・minor・immediate）。",
+     "need": [
+      {
+       "re": "[Oo]nly if",
+       "label": "① only if"
+      },
+      {
+       "re": "net (gain|benefit)",
+       "label": "② 净收益"
+      },
+      {
+       "re": "[Rr]evis|[Rr]eject|confiden|characteristic|minor|immediate",
+       "label": "③ 本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bif only\\b",
+       "hint": "是 only if（只有……才），不是 if only"
+      },
+      {
+       "re": "\\bevidence (support|show|suggest|rule)\\b",
+       "hint": "evidence 不可数，谓语用单数：evidence supports"
+      },
+      {
+       "re": "reject (to|against)\\b",
+       "hint": "reject 后面直接跟名词，不加 to／against"
+      },
+      {
+       "re": "confident on\\b",
+       "hint": "说 confident about／of sth，或 confident that + 句子"
+      }
+     ],
+     "model": "① I revise an answer only if one line rules out my first choice and another line supports the new one. ② The net gain for inference items was 0.2 per reviewed question, so they are worth another pass. ③ One minor detail decided item 14: the order date.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① only if 后面是两个条件：一行否定原答案、一行支持新选项",
+      "② 净收益＝改对数 − 改错数，再除以复核题数；分母含没有改的题",
+      "③ 核心词搭配：reject an option（不加 to／against）、be confident that …、a minor detail",
+      "三条各自说清一件事，不要合并成一段"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "工作",
+     "q": "同事建议你改掉报告里的结论。写一句：说明什么条件下你才会改。",
+     "need": [
+      {
+       "re": "[Oo]nly (if|when)",
+       "label": "条件"
+      },
+      {
+       "re": "rul(e|es|ed) out|contradict",
+       "label": "否定原结论"
+      },
+      {
+       "re": "support",
+       "label": "支持新结论"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bif only\\b",
+       "hint": "是 only if，不是 if only"
+      },
+      {
+       "re": "\\bevidence (support|show|suggest|rule)\\b",
+       "hint": "evidence 不可数，谓语用单数"
+      },
+      {
+       "re": "reject (to|against)\\b",
+       "hint": "reject 后面直接跟名词"
+      }
+     ],
+     "model": "I will revise the conclusion only if the new report rules out the current one and supports the alternative.",
+     "e": "两个条件缺一不可。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Changing an answer without a line that supports the new option is a ___ error.",
+     "o": [
+      "characteristic",
+      "confident",
+      "immediate"
+     ],
+     "a": 0,
+     "why": [
+      "characteristic：典型的，与句意相符。",
+      "confident 修饰人，指有把握。",
+      "immediate 指立即的，与「典型」无关。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "复核时间只剩几分钟，一道推断题里只差一处日期。最合适的做法是？",
+     "o": [
+      "先定位能否定原答案并支持新选项的两行，再决定改不改",
+      "直接把答案改成更具体的那个",
+      "从头把整篇再读一遍"
+     ],
+     "a": 0,
+     "why": [
+      "对，依据齐全才改。",
+      "更具体不等于有支持。",
+      "时间不够，也没有必要。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "学习",
+     "q": "复核 8 题，改对 3 题、改错 1 题。写一句报出每道复核题的平均净收益。",
+     "need": [
+      {
+       "re": "0\\.25|1/4",
+       "label": "0.25"
+      }
+     ],
+     "model": "The net gain is 2, so the average net benefit is 0.25 per reviewed question.",
+     "e": "（3−1）÷8＝0.25。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The reviewer changed the answer because the original choice seemed weaker.",
+     "ins": "用 only if 改成有条件的说法",
+     "a": [
+      "The reviewer changes the answer only if the original choice is ruled out and the new choice is supported.",
+      "The reviewer revises the answer only if the original choice is ruled out and the new choice is supported."
+     ],
+     "need": [
+      {
+       "re": "only if",
+       "label": "only if"
+      },
+      {
+       "re": "ruled out",
+       "label": "否定原答案"
+      },
+      {
+       "re": "support",
+       "label": "支持新选项"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bif only\\b",
+       "hint": "是 only if，不是 if only"
+      }
+     ],
+     "e": "两个条件缺一不可。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "工作",
+     "q": "同事的方案你暂时不同意，但还想再核对一次数据。写一句，用 reject。",
+     "need": [
+      {
+       "re": "[Rr]eject",
+       "label": "用 reject"
+      },
+      {
+       "re": "data|figures|numbers|details",
+       "label": "提到数据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "reject (to|against)\\b",
+       "hint": "reject 后面直接跟名词，不加 to／against"
+      },
+      {
+       "re": "confident on\\b",
+       "hint": "说 confident about／of sth，或 confident that + 句子"
+      }
+     ],
+     "model": "I am not ready to reject the proposal, but I will check the figures once more before the meeting.",
+     "e": "reject 直接跟宾语。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The editor asked for a ___ change: one word in the second paragraph.",
+      "o": [
+       "minor",
+       "confident",
+       "characteristic"
+      ],
+      "a": 0,
+      "why": [
+       "minor：小的、次要的，符合「只改一个词」。",
+       "confident 修饰人，指有把握。",
+       "characteristic 指典型的，与「只改一个词」不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：编辑改稿（原文是考试复核）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：把改答条件写成填空",
+      "q": "Change an answer only if one line rules out the original choice and another line ___ (support) the new one.",
+      "a": [
+       "supports"
+      ],
+      "e": "主语 another line 是单数。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：换成 10 题、改对 4 题、改错 1 题",
+      "q": "用一句话报出每道复核题的平均净收益。",
+      "need": [
+       {
+        "re": "0\\.3",
+        "label": "0.3"
+       }
+      ],
+      "model": "The net gain is 3, so the average net benefit is 0.3 per reviewed question.",
+      "e": "（4−1）÷10＝0.3。"
+     },
+     {
+      "t": "c",
+      "q": "第 1 行否定了原答案 A，但没有任何一行支持 B。应该怎么办？",
+      "o": [
+       "保留 A",
+       "改成 B",
+       "两个都不选"
+      ],
+      "a": 0,
+      "why": [
+       "缺第二行证据，保留原答案。",
+       "B 没有任何支持。",
+       "必须选一个。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：第 9 题只有否定的证据"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The two reports are ___ of the same problem: both reviewers stopped reading after the first matching phrase.",
+      "o": [
+       "characteristic",
+       "confident",
+       "immediate"
+      ],
+      "a": 0,
+      "why": [
+       "be characteristic of：是……的典型表现。",
+       "confident 指人有把握，不用于这个结构。",
+       "immediate 指立即的，与句意不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：培训反馈（原文是阅读复核）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：把「更弱不等于被否定」写成填空",
+      "q": "A choice that is merely weaker is not a choice that has been ___ (disprove).",
+      "a": [
+       "disproved"
+      ],
+      "e": "现在完成被动：has been disproved。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：换成 6 题、改对 1 题、改错 2 题",
+      "q": "说明平均净收益，并说明要不要继续先复核这类题。",
+      "need": [
+       {
+        "re": "net",
+        "label": "用 net gain／net benefit"
+       },
+       {
+        "re": "(negative|minus|−|below zero)",
+        "label": "说明是负值"
+       }
+      ],
+      "model": "The net gain is -1, so the average net benefit is negative; I will not review this item type first.",
+      "e": "（1−2）÷6≈−0.17。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.10.4",
+   "title": "The Row That Slipped",
+   "goal": "读一份模考答题卡的复盘邮件，学会按正式顺序连续完成听力和阅读、在题组边界核对答题卡行号与题号，分别统计前后半段的正确率和漏涂数，并按题号定位后程失分集中的题组；用对 gap・sharp・remaining・closely・recover・warning。",
+   "pre": [
+    "en.3.10.3：改答的证据条件与每道复核题的净收益",
+    "en.2.8.5：600 分模考的分数构成，并完成过至少一套 200 题的计时模考"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：按正式顺序连续完成听力（1–100 题）和阅读（101–200 题），在题组边界用「刚涂完的一行」与「该组最后一题」核对题号；要点 C：前后半段分别算正确率和漏涂数，把答错与漏涂的题号升序排列，定位后程失分集中的题组。分数换算与三套模考验收留给下一课。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 gap・sharp・remaining・closely・recover・warning（the gap between、a sharp drop、the remaining questions、check closely、recover the lost points、a warning sign）"
+    },
+    {
+     "id": "B",
+     "can": "按正式顺序连续完成听力和阅读，并在题组边界核对答题卡行号与题号"
+    },
+    {
+     "id": "C",
+     "can": "分别统计前后半段的正确率和漏涂数，再按题号定位后程失分集中的题组"
+    }
+   ],
+   "core": [
+    "gap",
+    "sharp",
+    "remaining",
+    "closely",
+    "recover",
+    "warning"
+   ],
+   "gloss": [
+    "proper",
+    "brief",
+    "solid"
+   ],
+   "points": [
+    "词：gap（the gap between the two halves）・sharp（a sharp drop / fell sharply）・remaining（the remaining questions）・closely（check the numbering closely）・recover（recover the lost points）・warning（a warning sign）。",
+    "正式顺序：听力 1–100 题 → 阅读 101–200 题，中途不换段；顺序固定，题号段与部分才对得上，边界才有可核对的对象。",
+    "题组边界核对：刚涂完的一行＝该组最后一题；下一个空格＝下一题。差一位就在组内按行号对齐，空出来的那一行就是漏涂题。",
+    "前后半段分开算：正确率＝该半段答对数 ÷ 该半段题数，漏涂数单列；比较用百分点（84% → 66% 是降 18 个百分点）。把错题和漏涂题号升序排，最密的一段落在哪个题组，就先修那个题组。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "3.10.1 的分层抽样：某一层抽 10 个词，你认出 7 个。这一层的识别率是多少？",
+     "o": [
+      "70%",
+      "7%",
+      "30%"
+     ],
+     "a": 0,
+     "why": [
+      "对：7 ÷ 10 = 70%。",
+      "7% 是把认出的个数直接当成了百分比。",
+      "30% 是没认出的比例。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "3.10.3：什么情况下才改答？",
+     "o": [
+      "一行能否定原答案，另一行能支持新选项",
+      "新选项读起来更通顺",
+      "原文里出现过新选项中的词"
+     ],
+     "a": 0,
+     "why": [
+      "对：两个条件都满足才改。",
+      "通顺不是证据。",
+      "提到过不等于支持。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "3.10.2：某题型 20 题错 5 题，错题率是 ___%。",
+     "a": [
+      "25"
+     ],
+     "e": "5 ÷ 20 = 25%。先算比率，再和别的题型比。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "梅这次模考是按什么顺序完成的？",
+     "o": [
+      "先听力（1–100 题），再阅读（101–200 题）",
+      "先阅读，再听力",
+      "两部分交叉着做"
+     ],
+     "a": 0,
+     "why": [
+      "对，这就是正式顺序。",
+      "顺序反了。",
+      "文中说她中途没有换段。"
+     ],
+     "lines": [
+      [
+       "Subject: Your Full Mock 4 — Reading the Sheet, Not Just the Score",
+       "主题：你的第四次全真模考——不只看分数，要看答题卡"
+      ],
+      [
+       "I have marked your full mock from Saturday. You took it in the official order — Listening, Questions 1 to 100, then Reading, 101 to 200 — which is what we agreed. The total alone will not tell us where the next forty points are, so I went through the answer sheet closely, row by row.",
+       "我已批改你周六的全真模考。你按正式顺序作答——先听力第 1 到 100 题，再阅读第 101 到 200 题——这是我们说好的。光看总分看不出接下来的四十分在哪里，所以我把答题卡仔细地一行一行看了一遍。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "丹尼尔在第 6 部分末尾发现了什么？",
+     "o": [
+      "最后涂完的一行是 145，146 那一行空着",
+      "最后涂完的一行是 146，145 空着",
+      "她把第 6 部分整段重涂了一遍"
+     ],
+     "a": 0,
+     "why": [
+      "对，答案整体往后错了一行。",
+      "两个数字反了。",
+      "文中没有重涂这回事。"
+     ],
+     "lines": [
+      [
+       "At the end of Part 6 the last row you had filled was 145, not 146, and row 146 was still empty. Your answer for 145 sat in row 144, and your answer for 146 sat in row 145.",
+       "第 6 部分结束时，你最后涂完的一行是 145，而不是 146，146 那一行还空着。你第 145 题的答案涂在了 144 行，第 146 题的答案涂在了 145 行。"
+      ],
+      [
+       "Part 7 began on a new page, so the rest of the sheet lined up again — but three answers in that set were scored against the wrong questions. A brief glance at the two numbers — the row and the question — would have caught it in ten seconds.",
+       "第 7 部分从新的一页开始，所以后面又对齐了——但那一组有三道题被算在了错误的题号上。只要看一眼两个数字——行号和题号——十秒钟就能发现。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "前后半段的成绩分别是？",
+     "o": [
+      "前半 84 题正确、漏涂 1 题；后半 66 题正确、漏涂 8 题",
+      "前半 66 题正确、漏涂 8 题；后半 84 题正确、漏涂 1 题",
+      "前半 84 题正确、漏涂 8 题；后半 66 题正确、漏涂 1 题"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "前后半段颠倒了。",
+      "漏涂数也颠倒了。"
+     ],
+     "lines": [
+      [
+       "The first half was solid: 84 correct out of 100, with one missed bubble. Second half: 66 correct out of 100, with eight missed bubbles — and six of those blanks are at the very end, from 195 to 200. That is a gap of 18 percentage points.",
+       "前半段很扎实：100 题对 84 题，漏涂 1 题。后半段：100 题对 66 题，漏涂 8 题——其中六处空白在最后，从 195 到 200 题。两者相差 18 个百分点。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "后半段的失分集中在哪个题组？",
+     "o": [
+      "第 176–185 题（三篇阅读）",
+      "第 101–130 题（第 5 部分）",
+      "第 131–146 题（第 6 部分）"
+     ],
+     "a": 0,
+     "why": [
+      "对：三十四处失分里有七处在这一组。",
+      "第 5 部分不是失分最密的一段。",
+      "第 6 部分只有三处错位的损失。"
+     ],
+     "lines": [
+      [
+       "When I listed the wrong and missed numbers in order, seven of the thirty-four second-half losses sat in Questions 176 to 185, the triple-passage set.",
+       "我把答错和漏涂的题号按顺序排出来，后半段三十四处失分中有七处落在第 176 到 185 题，也就是三篇阅读那一组。"
+      ],
+      [
+       "A missed bubble is not the same as a wrong answer. A wrong answer tells us what you do not know; a missed bubble tells us what the clock or the numbering did to you.",
+       "漏涂和答错不是一回事。答错说明你哪里不会；漏涂说明时间和题号对你做了什么。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "丹尼尔为什么把漏涂单独统计？",
+     "o": [
+      "因为漏涂反映的是时间或题号造成的流程问题",
+      "因为漏涂不计入错题",
+      "因为漏涂只出现在听力部分"
+     ],
+     "a": 0,
+     "why": [
+      "对：答错看知识，漏涂看流程。",
+      "漏涂同样算错，只是原因不同。",
+      "后半段的漏涂反而更多。"
+     ],
+     "lines": [
+      [
+       "A missed bubble is not the same as a wrong answer. A wrong answer tells us what you do not know; a missed bubble tells us what the clock or the numbering did to you. Fix the process first, then the knowledge.",
+       "漏涂和答错不是一回事。答错说明你哪里不会；漏涂说明时间和题号对你做了什么。先修流程，再补知识。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "第 6 部分（131–146 题）结束时，按信里的方法应该核对哪两个数字？",
+     "o": [
+      "刚涂完的一行（145）与该组最后一题（146）",
+      "刚涂完的一行（145）与下一组第一题（147）",
+      "答对题数（84）与漏涂数（1）"
+     ],
+     "a": 0,
+     "why": [
+      "对：两者应该相同，少一行就说明组内错位。",
+      "147 是下一组的第一题，和 145 本来就差两位。",
+      "这两个数属于前后半段统计，不是边界核对。"
+     ],
+     "lines": [
+      [
+       "At every question-group boundary, check the number of the row you have just filled against the number of the last question in the group.",
+       "每到题组边界，把刚涂完的一行的行号与该组最后一题的题号核对一遍。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "正式顺序与题组边界",
+     "ask": {
+      "t": "c",
+      "q": "第 5 部分（101–130 题）做完时，最后涂完的一行应该是多少号？",
+      "o": [
+       "130",
+       "131",
+       "129"
+      ],
+      "a": 0,
+      "why": [
+       "对：该组最后一题是 130。",
+       "131 是下一组的第一题。",
+       "129 说明少涂了一行。"
+      ]
+     },
+     "body": [
+      "按正式顺序（the proper order）作答：听力 Part 1–4（1–100 题）→ 阅读 Part 5–7（101–200 题），中途不换段。顺序固定，题号段与部分才对得上，边界才有可核对的对象。",
+      "题组边界＝每个部分结束处，以及 Part 7 每篇（组）结束处。核对两个数字：刚涂完的一行＝该组最后一题；下一个空格＝下一题。两个都对，组内没有错位。",
+      "差一位时：在该组内按印好的行号逐行对齐，把答案移到正确的行，不要整段重涂；空出的那一行就是漏涂题，还有时间再回去答。"
+     ],
+     "ex": [
+      [
+       "At the end of Part 6, the last filled row should be 146.",
+       "第 6 部分结束时，最后涂完的一行应该是 146。"
+      ],
+      [
+       "If the next empty row is 170 but the next question is 171, one row has slipped.",
+       "如果下一个空格是 170、下一题却是 171，就有一行错位了。"
+      ]
+     ],
+     "err": [
+      [
+       "at the boundary, checking the row number",
+       "at the boundary, check the row number",
+       "祈使句用动词原形"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "前后半段分开算",
+     "ask": {
+      "t": "c",
+      "q": "后半段 100 题对 66 题，正确率是多少？",
+      "o": [
+       "66%",
+       "34%",
+       "18%"
+      ],
+      "a": 0,
+      "why": [
+       "对：66 ÷ 100。",
+       "34% 是失分比例。",
+       "18 是两个半段的差，不是后半段的正确率。"
+      ]
+     },
+     "body": [
+      "分半段：听力 1–100 题为前半段，阅读 101–200 题为后半段（也可以每个部分再对半）。正确率＝该半段答对数 ÷ 该半段题数；漏涂数单独记一行，不混进答错数里一起看。",
+      "比较用百分点：84% → 66% 是下降 18 个百分点；说「下降 18%」会被理解成相对变化（18 ÷ 84 ≈ 21%）。",
+      "定位题组：把后半段答错和漏涂的题号升序排，看哪一段题号最密；最密的一段落在哪个题组区间（如 176–185），那里就是后程失分集中的题组。先修流程，再补该题组的知识缺口。"
+     ],
+     "ex": [
+      [
+       "There is a gap of 18 percentage points between the two halves.",
+       "两个半段之间相差 18 个百分点。"
+      ],
+      [
+       "Seven of the thirty-four second-half losses sit in Questions 176 to 185.",
+       "后半段三十四处失分中有七处落在第 176 到 185 题。"
+      ]
+     ],
+     "err": [
+      [
+       "fell 18 percent",
+       "fell 18 percentage points",
+       "两个百分数相减，差用 percentage points"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The second half shows a ___ drop in accuracy.",
+      "o": [
+       "sharp",
+       "closely",
+       "warning"
+      ],
+      "a": 0,
+      "why": [
+       "对：sharp 修饰名词 drop。",
+       "closely 是副词，不能修饰名词。",
+       "warning 是名词，意思也不对。"
+      ]
+     },
+     "body": [
+      "gap（差距）：the gap between the two halves / close the gap。",
+      "sharp（急剧的）：a sharp drop / a sharp fall；副词 sharply（fell sharply）。remaining（剩余的）：the remaining questions / the remaining ten minutes。",
+      "closely（仔细地）：check the numbering closely / look closely at the second half。recover（挽回）：recover the lost points。warning（警示）：a warning sign。读懂：proper（适当的；the proper order）・brief（简短的；a brief check）・solid（扎实的；a solid first half）。"
+     ],
+     "ex": [
+      [
+       "The gap between the halves points to a problem in Part 7.",
+       "两个半段之间的差距指向第 7 部分的问题。"
+      ],
+      [
+       "She checked the remaining rows closely and recovered three points.",
+       "她仔细核对了剩下的行，挽回了三分。"
+      ]
+     ],
+     "err": [
+      [
+       "a sharply drop",
+       "a sharp drop",
+       "修饰名词用形容词 sharp"
+      ],
+      [
+       "recover back the points",
+       "recover the points",
+       "recover 已含「找回」，不再加 back"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The ___ between the two halves is 18 percentage points.",
+     "o": [
+      "gap",
+      "warning",
+      "remaining"
+     ],
+     "a": 0,
+     "why": [
+      "对：gap 是差距。",
+      "warning 是警示，不能表示两个数之间的差。",
+      "remaining 是形容词，不能作主语。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "第 6 部分（131–146 题）做完后，下一个空格应该是多少号？",
+     "o": [
+      "147",
+      "146",
+      "148"
+     ],
+     "a": 0,
+     "why": [
+      "对：下一题是 147。",
+      "146 是这一组的最后一题。",
+      "148 说明漏了一行。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Check the row number ___ (closely) at every boundary.",
+     "a": [
+      "closely"
+     ],
+     "e": "修饰动词 check 用副词 closely。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Only thirty-four questions were lost; the ___ (remain) ones were correct.",
+     "a": [
+      "remaining"
+     ],
+     "e": "remaining + 名词：剩下的……。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "There was a sharply drop in second-half accuracy.",
+     "ins": "改正这句话",
+     "a": [
+      "There was a sharp drop in second-half accuracy."
+     ],
+     "need": [
+      {
+       "re": "a sharp (drop|fall|decline)",
+       "label": "形容词修饰名词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a sharply (drop|fall|decline)",
+       "hint": "修饰名词用形容词：a sharp drop"
+      }
+     ],
+     "e": "sharply → sharp。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The gap of the two halves is 18 percentage points.",
+     "ins": "改正这句话",
+     "a": [
+      "The gap between the two halves is 18 percentage points."
+     ],
+     "need": [
+      {
+       "re": "gap between",
+       "label": "the gap between A and B"
+      }
+     ],
+     "errs": [
+      {
+       "re": "gap of the two halves",
+       "hint": "「两者之间的差距」用 the gap between the two halves"
+      }
+     ],
+     "e": "of → between。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "A missed bubble is not the same as a wrong answer.",
+     "zh": "漏涂和答错不是一回事。",
+     "e": "照原文写。missed bubble＝漏涂。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "前后半段之间的差距是 18 个百分点。",
+     "a": [
+      "The gap between the two halves is 18 percentage points.",
+      "There is a gap of 18 percentage points between the two halves."
+     ],
+     "need": [
+      {
+       "re": "[Gg]ap (between|of 18)",
+       "label": "用 gap"
+      },
+      {
+       "re": "18",
+       "label": "写出 18"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Gg]ap of the two halves",
+       "hint": "用 the gap between the two halves"
+      },
+      {
+       "re": "18 percents",
+       "hint": "百分点用 percentage points"
+      }
+     ],
+     "e": "gap between A and B；percentage points。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "模考复盘",
+     "q": "写一句：后半段有八处漏涂，这是流程问题的警示。",
+     "need": [
+      {
+       "re": "([Ee]ight|8)",
+       "label": "写出八处"
+      },
+      {
+       "re": "(missed|blank|unanswered|not filled)",
+       "label": "说漏涂"
+      },
+      {
+       "re": "warning",
+       "label": "用 warning"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]ight missed bubble(?!s)",
+       "hint": "eight 后面用复数 missed bubbles"
+      }
+     ],
+     "model": "Eight missed bubbles in the second half are a warning sign of a process problem.",
+     "e": "a warning sign of …。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The number of missed bubbles in the second half ___ (be) eight.",
+     "a": [
+      "is"
+     ],
+     "e": "the number of + 单数谓语（3.3.1）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "一组题做完，记录显示：最后涂完的一行是 169，下一个空格是 170，下一题是 171。发生了什么？",
+     "o": [
+      "组内有一行错位，需要按行号对齐",
+      "这一组全部正确",
+      "下一题应该是 170"
+     ],
+     "a": 0,
+     "why": [
+      "对：下一个空格应与下一题同号。",
+      "170 和 171 对不上，说明已经错位。",
+      "下一题由题本决定，是 171。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "剩下的时间要仔细核对题号。",
+     "a": [
+      "Check the question numbers closely with the remaining time.",
+      "The remaining time should be used to check the question numbers closely."
+     ],
+     "need": [
+      {
+       "re": "closely",
+       "label": "用 closely"
+      },
+      {
+       "re": "remaining",
+       "label": "用 remaining"
+      }
+     ],
+     "errs": [
+      {
+       "re": "question numbers close\\b",
+       "hint": "修饰 check 用 closely"
+      }
+     ],
+     "e": "closely 修饰 check；remaining + 名词。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "小组复盘",
+     "q": "写一句：用 gap 说明前后半段的差距，后半段需要更多练习。",
+     "need": [
+      {
+       "re": "[Gg]ap between",
+       "label": "用 gap between"
+      },
+      {
+       "re": "(second half|reading)",
+       "label": "指出后半段"
+      }
+     ],
+     "model": "The gap between the two halves shows that the second half needs more practice.",
+     "e": "the gap between … shows that …。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Comparing with the first half, the second half fell by 18 percentage points.",
+     "ins": "改正这句话",
+     "a": [
+      "Compared with the first half, the second half fell by 18 percentage points."
+     ],
+     "need": [
+      {
+       "re": "Compared with",
+       "label": "用 Compared with"
+      }
+     ],
+     "errs": [
+      {
+       "re": "Comparing with the first half",
+       "hint": "句首分词短语的逻辑主语是 the second half，它不能主动去 compare，用 Compared with"
+      }
+     ],
+     "e": "分词短语的逻辑主语（3.3.3）。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "丹尼尔建议先修什么？",
+     "o": [
+      "先修流程（漏涂、题号），再补知识",
+      "先背单词，再练速度",
+      "先换一套新的模考题"
+     ],
+     "a": 0,
+     "why": [
+      "对，信末的原话。",
+      "次序反了。",
+      "文中没有这个建议。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "Eight answers ___ blank in the second half.",
+     "o": [
+      "were left",
+      "left",
+      "are leaving"
+     ],
+     "a": 0,
+     "why": [
+      "对：被动语态，主语是复数。",
+      "left 前面缺 be 动词。",
+      "时态和语态都不对。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "同伴互查",
+     "n": 3,
+     "prompt": "你们班在互查模考答题卡。给同学写三条留言：① 用 gap 或 sharp 说出前后半段的一个数据差别；② 用一句话说明题组边界要核对哪两个数字；③ 用一句话说明怎样按题号找出后程失分集中的题组。",
+     "need": [
+      {
+       "re": "\\b(gap|sharp|sharply)\\b",
+       "label": "① 用 gap 或 sharp"
+      },
+      {
+       "re": "\\b(18|eighteen)\\b",
+       "label": "① 写出具体数字"
+      },
+      {
+       "re": "[Bb]oundary|last filled row",
+       "label": "② 说到边界或最后一行"
+      },
+      {
+       "re": "last question|question number",
+       "label": "② 说到最后一题或题号"
+      },
+      {
+       "re": "(concentrate|cluster)\\w*",
+       "label": "③ 说失分集中"
+      },
+      {
+       "re": "176",
+       "label": "③ 报出题组题号"
+      }
+     ],
+     "errs": [
+      {
+       "re": "gap of the two halves",
+       "hint": "用 the gap between the two halves"
+      },
+      {
+       "re": "a sharply (drop|fall|decline)",
+       "hint": "修饰名词用 a sharp drop"
+      },
+      {
+       "re": "\\b\\d+ percents\\b",
+       "hint": "百分点用 percentage points，不用 percents"
+      },
+      {
+       "re": "recover back",
+       "hint": "recover 后面不加 back"
+      }
+     ],
+     "model": "① The gap between the two halves is 18 percentage points. ② At each boundary, check the last filled row against the last question of the group. ③ List the wrong and missed numbers in order, and the losses concentrate in Questions 176 to 185.",
+     "e": "三条各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 差距用 the gap between …，不用 gap of …；数字后面是 percentage points",
+      "② 边界核对的是「刚涂完的一行」与「该组最后一题」两个编号",
+      "③ 说失分集中要给出 concentrate 的题组区间（176–185）",
+      "三条留言各自独立，每条说清一件事"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "培训学校",
+     "q": "换一个场景：培训老师复查学生的答题卡。写一句：她仔细核对了剩下的答题卡，为学生挽回了四分。",
+     "need": [
+      {
+       "re": "[Cc]losely",
+       "label": "用 closely"
+      },
+      {
+       "re": "remaining",
+       "label": "用 remaining"
+      },
+      {
+       "re": "recover",
+       "label": "用 recover"
+      }
+     ],
+     "errs": [
+      {
+       "re": "recover back",
+       "hint": "recover 后面不加 back"
+      },
+      {
+       "re": "answer sheets close\\b",
+       "hint": "修饰动词用 closely"
+      }
+     ],
+     "model": "She checked the remaining answer sheets closely and recovered four points for the student.",
+     "e": "checked … closely；recovered four points。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "A ___ drop in accuracy appeared in the second half.",
+     "o": [
+      "sharp",
+      "sharply",
+      "remaining"
+     ],
+     "a": 0,
+     "why": [
+      "对：sharp 修饰名词 drop。",
+      "sharply 是副词，不能修饰名词。",
+      "remaining 意思不对，也不能修饰 drop。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确说明了题组边界的核对方法？",
+     "o": [
+      "At the end of the group, check the last filled row against the last question.",
+      "At the end of the group, check the first row against the total score.",
+      "At the end of the group, check the next question against the last question."
+     ],
+     "a": 0,
+     "why": [
+      "对：两个编号应该相同。",
+      "总分不是核对对象。",
+      "这两个编号本来就差一，不能互相对照。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "模考复盘",
+     "q": "写一句：后半段有八处漏涂，失分集中在第 176–185 题。",
+     "need": [
+      {
+       "re": "([Ee]ight|8)",
+       "label": "写出八处"
+      },
+      {
+       "re": "(missed|blank|unanswered)",
+       "label": "说漏涂"
+      },
+      {
+       "re": "176",
+       "label": "报出题组"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]ight missed bubble(?!s)",
+       "hint": "eight 后面用复数 bubbles"
+      },
+      {
+       "re": "\\b\\d+ percents\\b",
+       "hint": "百分点用 percentage points"
+      }
+     ],
+     "model": "There were eight missed bubbles in the second half, and the losses concentrate in Questions 176 to 185.",
+     "e": "eight missed bubbles；concentrate in …。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "At the boundary, check the row number and the question number close.",
+     "ins": "改正这句话（close 的形式不对）",
+     "a": [
+      "At the boundary, check the row number and the question number closely."
+     ],
+     "need": [
+      {
+       "re": "closely",
+       "label": "用副词 closely"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bclose\\b",
+       "hint": "修饰动词用副词 closely"
+      }
+     ],
+     "e": "close → closely。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "复盘会",
+     "q": "写一句：后半段的急剧下降是一个警示，说明流程需要检查。",
+     "need": [
+      {
+       "re": "([Ss]harp (drop|fall|decline)|(dropped|fell|declined) sharply)",
+       "label": "用 sharp 说急剧下降"
+      },
+      {
+       "re": "warning",
+       "label": "用 warning"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a sharply (drop|fall|decline)",
+       "hint": "修饰名词用 sharp"
+      }
+     ],
+     "model": "The sharp drop in the second half is a warning that the process needs checking.",
+     "e": "a sharp drop；a warning that …。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The ___ between the planned budget and the actual cost was 18 percentage points.",
+      "o": [
+       "gap",
+       "warning",
+       "remaining"
+      ],
+      "a": 0,
+      "why": [
+       "对：gap 是差距。",
+       "warning 是警示。",
+       "remaining 是形容词，不能作主语。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：预算与实际支出"
+     },
+     {
+      "t": "f",
+      "q": "At the end of the reading section, the last filled row should be ___.",
+      "a": [
+       "200"
+      ],
+      "e": "最后一组结束时，最后一行就是最后一题。",
+      "ev": "B",
+      "ctx": "新语境：另一场模考的阅读段"
+     },
+     {
+      "t": "free",
+      "q": "某次练习后半段的失分集中在第 155–160 题。写一句说明。",
+      "need": [
+       {
+        "re": "(concentrate|cluster|sit|land)\\w*",
+        "label": "说集中"
+       },
+       {
+        "re": "15[56]\\b",
+        "label": "报出题号"
+       }
+      ],
+      "model": "The losses in the second half concentrate in Questions 155 to 160.",
+      "e": "concentrate in + 题组区间。",
+      "ev": "C",
+      "ctx": "新语境：另一套练习"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The auditor ___ $4,000 in duplicate charges.",
+      "o": [
+       "recovered",
+       "warned",
+       "remained"
+      ],
+      "a": 0,
+      "why": [
+       "对：recover 追回款项。",
+       "warn 警告的是人，不是款项。",
+       "remain 是不及物动词，不能带宾语。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：审计"
+     },
+     {
+      "t": "rw",
+      "q": "Checking the last row against the last question, the numbering error was found by Mei.",
+      "ins": "改正这句话",
+      "a": [
+       "Checking the last row against the last question, Mei found the numbering error."
+      ],
+      "need": [
+       {
+        "re": "Mei found",
+        "label": "分词短语的逻辑主语是 Mei"
+       }
+      ],
+      "errs": [
+       {
+        "re": "was found by Mei",
+        "hint": "句首分词短语的逻辑主语应与主句主语一致"
+       }
+      ],
+      "e": "逻辑主语一致（3.3.3）。",
+      "ev": "B",
+      "ctx": "新语境：改错"
+     },
+     {
+      "t": "free",
+      "q": "用一句话说明：怎样分别统计前后半段的正确率和漏涂数。",
+      "need": [
+       {
+        "re": "([Ee]ach half|both halves|separately|前后|两半|分开)",
+        "label": "分开统计"
+       },
+       {
+        "re": "(missed|blank|unanswered|漏涂)",
+        "label": "提到漏涂"
+       }
+      ],
+      "model": "Count the correct answers and the missed bubbles in each half separately.",
+      "e": "先分半段，再分别算正确率和漏涂数。",
+      "ev": "C",
+      "ctx": "新语境：向同学说明统计方法"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.10.5",
+   "title": "All Three, Not the Average",
+   "goal": "能读懂一份三套模考的成绩记录，用各套自己的换算表算出总分并逐套验收 800，比较听力与阅读的波动，再在波动大的分项里按题型找出变化最大的一类。",
+   "pre": [
+    "en.3.10.2：错题率＝该题型答错数 ÷ 该题型题目数；题数不同先算比率再比",
+    "en.3.10.3：按题型比较每道复核题的平均净收益",
+    "en.3.10.4：用百分点比较前后半段，漏涂题号单列"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；句型 B：原始分先按该套自带的换算表换成分项分，再把听力与阅读相加，并逐套验收三套未做过的模考是否都达到 800；句型 C：比较三套听力与阅读的极差，在极差较大的分项里按题型比较错题率，找出变化最大的题型。不覆盖：听力语速与发音训练、口语、写作评分标准。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 calculate・decline・vary・steady・roughly・crucial"
+    },
+    {
+     "id": "B",
+     "can": "用各套自己的换算表算出总分，并逐套判断三套未做过的模考是否都达到 800"
+    },
+    {
+     "id": "C",
+     "can": "比较三套听力和阅读的极差，在波动大的分项里按题型找出变化最大的题型"
+    }
+   ],
+   "core": [
+    "calculate",
+    "decline",
+    "vary",
+    "steady",
+    "roughly",
+    "crucial"
+   ],
+   "gloss": [
+    "approximately",
+    "precise",
+    "chart"
+   ],
+   "points": [
+    "词：calculate（calculate the total）・decline（a decline of 25 points／declined by 10 points）・vary（vary from … to …／vary between A and B）・steady（remain steady／a steady 860）・roughly（roughly 860）・crucial（be crucial to sth／it is crucial to do sth）。读懂即可：approximately・precise・chart。",
+    "句型 B：原始分先用该套自己的换算表换成分项分，再把听力与阅读相加。各套的表不能互换，也不能用正确率乘系数推算总分。",
+    "验收看每一套：三套未做过的模考，每套总分都要到 800。平均 862 而其中一套 770，仍是不通过；做过或对过答案的套卷不算。",
+    "句型 C：分项波动＝三套里最高分 − 最低分（极差）。在极差大的分项里，把错题按题型换成错题率，某题型的变化＝最高错题率 − 最低错题率，用百分点表示。",
+    "「一直高」不等于「变化大」：一直高是稳定弱项，按 en.3.10.2 的办法处理；变化大才是本课要找的题型，先补它。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "某题型在第 12 套有 30 题，答错 7 题。按 en.3.10.2 的方法，这个题型的错题率是多少？",
+     "o": [
+      "7 ÷ 30 ≈ 23%",
+      "7 ÷ 100 = 7%",
+      "30 ÷ 7 ≈ 4.3 题"
+     ],
+     "a": 0,
+     "why": [
+      "对：错题率＝该题型答错数 ÷ 该题型题目数。",
+      "7 ÷ 100 拿全卷题数当分母，题型之间就没法比了。",
+      "除反了，得到的不是比率。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "某题型共 25 题，答错 5 题，错题率是 ___ %。",
+     "a": [
+      "20"
+     ],
+     "e": "5 ÷ 25 = 0.2，即 20%。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "某分项的正确率从 84% 降到 66%。按 en.3.10.4 的说法，这是下降了多少？",
+     "o": [
+      "18 个百分点",
+      "约 21%",
+      "12 个百分点"
+     ],
+     "a": 0,
+     "why": [
+      "对：84 − 66 = 18，两个百分数相减用百分点。",
+      "把两个百分数再算一次比例，是常见误算。",
+      "减错了。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第 13 套听力的原始分，应该用哪一张换算表换算？",
+     "o": [
+      "第 13 套答案册里那张",
+      "第 12 套那张，因为分数更高",
+      "三张表取平均"
+     ],
+     "a": 0,
+     "why": [
+      "对：Dana 写明各套的表不能互换，换算哪一套就用哪一套自带的表。",
+      "换出高分的表不能挪到别的套上。",
+      "换算表没有取平均的做法。"
+     ],
+     "lines": [
+      [
+       "From: Dana Whitfield, Score Coordinator, Meridian Test Prep",
+       "发件人：Dana Whitfield，Meridian 备考中心成绩协调员"
+      ],
+      [
+       "To: Ray Okonkwo, Learning and Development",
+       "收件人：Ray Okonkwo，学习与发展部"
+      ],
+      [
+       "Subject: Sprint review — Sets 12, 13 and 14, all taken unseen",
+       "主题：冲刺复盘——第 12、13、14 套，全部未做过"
+      ],
+      [
+       "Ray, all three sets were taken unseen and under full timing. Each set ships with its own conversion table, printed in the answer key, and the tables are not interchangeable.",
+       "Ray，三套都是在没做过的状态下全程计时完成的。每套都配有自己的换算表，印在答案册里，各套的表不能互换。"
+      ],
+      [
+       "The figures below are already converted. When you check a raw score, use the table that came with that set and no other.",
+       "下面的数字都已换算好。核对原始分时，用那一套自带的表，不要用别的。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这三套是否通过验收？",
+     "o": [
+      "通过：865、870、850，三套都在 800 及以上",
+      "不通过：三套平均分不到 800",
+      "不通过：有一套低于 800"
+     ],
+     "a": 0,
+     "why": [
+      "对：验收看每一套，三套都过线。",
+      "平均约 862，早就过线，而且验收根本不看平均分。",
+      "850 也高于 800，三套没有一套低于线。"
+     ],
+     "lines": [
+      [
+       "Converted scores — Sprint sets",
+       "换算后的分数——冲刺三套"
+      ],
+      [
+       "Set 12: Listening 455 / Reading 410 / Total 865",
+       "第 12 套：听力 455／阅读 410／总分 865"
+      ],
+      [
+       "Set 13: Listening 445 / Reading 425 / Total 870",
+       "第 13 套：听力 445／阅读 425／总分 870"
+      ],
+      [
+       "Set 14: Listening 450 / Reading 400 / Total 850",
+       "第 14 套：听力 450／阅读 400／总分 850"
+      ],
+      [
+       "Dana's note: the target is 800 or above on each of three unseen sets. An average of the three does not count.",
+       "Dana 的备注：目标是在三套未做过的模考中，每一套都在 800 及以上。三套的平均分不算数。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪个分项的波动更大？",
+     "o": [
+      "阅读：最高 425、最低 400，相差 25 分",
+      "听力：最高 455、最低 445，相差 10 分",
+      "两个分项一样大"
+     ],
+     "a": 0,
+     "why": [
+      "对：425 − 400 = 25。",
+      "10 分是较小的那个极差。",
+      "25 与 10 不同。"
+     ],
+     "lines": [
+      [
+       "Dana: Before we change the plan, measure how far each section moved across the three sets.",
+       "Dana：改计划之前，先量一量每个分项在三套之间移动了多远。"
+      ],
+      [
+       "Listening: 455 → 445 → 450",
+       "听力：455 → 445 → 450"
+      ],
+      [
+       "Reading: 410 → 425 → 400",
+       "阅读：410 → 425 → 400"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按错题率比较，阅读里变化最大的是哪个题型？",
+     "o": [
+      "Part 5：约 13% 到 33%，变化约 20 个百分点",
+      "Part 7 多篇：从 24% 降到 12%",
+      "Part 6：一直在 12% 到 19% 之间"
+     ],
+     "a": 0,
+     "why": [
+      "对：7/30≈23%、4/30≈13%、10/30≈33%，最高减最低约 20 个百分点，四个题型里最大。",
+      "多篇降了 12 个百分点，小于 Part 5 的 20。",
+      "Part 6 的变化只有约 6 个百分点。"
+     ],
+     "lines": [
+      [
+       "Reading, by type — wrong answers, Sets 12 / 13 / 14",
+       "阅读按题型统计——第 12／13／14 套的错题数"
+      ],
+      [
+       "Part 5 [30 items]: 7 / 4 / 10",
+       "Part 5［30 题］：7／4／10"
+      ],
+      [
+       "Part 6 [16 items]: 3 / 2 / 3",
+       "Part 6［16 题］：3／2／3"
+      ],
+      [
+       "Part 7 single [29 items]: 5 / 4 / 8",
+       "Part 7 单篇［29 题］：5／4／8"
+      ],
+      [
+       "Part 7 multiple [25 items]: 6 / 5 / 3",
+       "Part 7 多篇［25 题］：6／5／3"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "Dana 为什么不认那个 870？",
+     "o": [
+      "因为验收要求每一套都到 800，其中有一套只有 770",
+      "因为那个平均分算错了",
+      "因为那三套里有一套以前做过"
+     ],
+     "a": 0,
+     "why": [
+      "对：平均分补不上那一套的缺口。",
+      "平均分本身算得没错，问题是不该用平均分代替逐套验收。",
+      "文中没有这个信息。"
+     ],
+     "lines": [
+      [
+       "Dana: One candidate reported a best score of 870 — that was the average of three sets, and one of the three was 770.",
+       "Dana：有位考生报了一个 870 的最好成绩——那是三套的平均分，其中一套只有 770。"
+      ],
+      [
+       "We did not count it. The check is per set, not on the average.",
+       "我们没算它通过。验收是一套一套看的，不看平均分。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "按句型 C 的要求，哪个题型算「变化最大」？",
+     "o": [
+      "Part 5：最高与最低相差约 20 个百分点",
+      "Part 7 多篇：它每套都最差",
+      "两个都不算，因为都没超过 50%"
+     ],
+     "a": 0,
+     "why": [
+      "对：变化看最高减最低，Part 5 约 20 个百分点，多篇只有 12。",
+      "每套都最差是「一直高」，属于稳定弱项，不是「变化最大」。",
+      "有没有超过 50% 与「变化最大」不是一回事。"
+     ],
+     "lines": [
+      [
+       "Dana: Part 7 multiple was our worst type in every set — 24%, 20%, 12%. Part 5 was never the worst, but it swung from about 13% to about 33%.",
+       "Dana：Part 7 多篇每套都是最差的题型——24%、20%、12%。Part 5 从来不是最差，但它从约 13% 摆到约 33%。"
+      ],
+      [
+       "Both matter, but they are two different problems.",
+       "两个都要管，但它们是两个不同的问题。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 B：用各套自己的换算表算总分，再逐套验收",
+     "ask": {
+      "t": "f",
+      "q": "Set 13 听力 445、阅读 425，两科换算分相加，总分是 ___。",
+      "a": [
+       "870"
+      ],
+      "e": "445 + 425 = 870；总分是两个分项的换算分之和。"
+     },
+     "body": [
+      "原始分先按<b>该套自带的换算表</b>换成分项分，再把听力与阅读相加。各套的表不能互换，也不能用正确率乘系数推算。",
+      "验收的对象是<b>每一套</b>：三套未做过的模考，每套总分都要到 800。平均 870 而其中一套 770，仍是不通过。",
+      "做过、讲过或对过答案的套卷不算：见过题目，分数就不代表第一次作答的水平。",
+      "记录时把<b>套号、听力、阅读、总分</b>四栏写在一起；分项分是下一步比较波动要用的。"
+     ],
+     "ex": [
+      [
+       "Each set is scored with its own conversion table, so the same raw score can produce different section scores.",
+       "每套都按自己的换算表计分，所以同样的原始分可能换出不同的分项分。"
+      ],
+      [
+       "All three unseen sets cleared 800, so the sprint target is met.",
+       "三套未做过的模考都过了 800，冲刺目标达成。"
+      ]
+     ],
+     "err": [
+      [
+       "The average is 861, so all three sets passed.",
+       "All three sets are above 800, so the requirement is met.",
+       "验收看每一套，不看平均分"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 C：先比分项的极差，再在波动大的分项里比题型",
+     "ask": {
+      "t": "c",
+      "q": "Part 5 的错题率是 23%、13%、33%。用句型 C 算出的「变化」是多少？",
+      "o": [
+       "约 20 个百分点（33 − 13）",
+       "10 个百分点（23 − 13）",
+       "23 个百分点（33 − 10）"
+      ],
+      "a": 0,
+      "why": [
+       "对：变化＝最高减最低，三套里最高 33、最低 13。",
+       "这是第一套到第二套的差，漏掉了第三套的峰值。",
+       "减的既不是最高也不是最低。"
+      ]
+     },
+     "body": [
+      "分项波动用<b>极差</b>：三套里最高分 − 最低分。听力 445–455 极差 10，阅读 400–425 极差 25，所以先查阅读。",
+      "在极差大的分项里，把每套的错题按题型换成<b>错题率</b>＝该题型答错数 ÷ 该题型题数；题数不同的题型只有换成比率才能放在一起比。",
+      "某题型的<b>变化</b>＝三套里最高错题率 − 最低错题率，用百分点表示；只看第一套和第三套会漏掉中间那套的峰值。",
+      "「一直高」和「变化大」要分开：一直高按 en.3.10.2 的反复失分处理，变化大才是本句型要找的题型。"
+     ],
+     "ex": [
+      [
+       "The reading range was 25 points, more than twice the listening range of 10.",
+       "阅读的极差是 25 分，是听力极差 10 分的两倍多。"
+      ],
+      [
+       "Part 5 swung from about 13% to about 33%, the largest change of the four reading types.",
+       "Part 5 从约 13% 摆到约 33%，是阅读四个题型里变化最大的。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "本课的词：把分数说准",
+     "ask": {
+      "t": "c",
+      "q": "It is ___ to check each set's own table before you add the two sections.",
+      "o": [
+       "crucial",
+       "crucially",
+       "cruelty"
+      ],
+      "a": 0,
+      "why": [
+       "对：it is crucial to do sth。",
+       "crucially 是副词，这里要形容词作表语。",
+       "cruelty 是名词，意思也不对。"
+      ]
+     },
+     "body": [
+      "<b>calculate</b>（计算：calculate the total）・<b>decline</b>（下降：a decline of 25 points／declined by 10 points）・<b>vary</b>（波动、不同：vary from 795 to 815／vary between two sets）。",
+      "<b>steady</b>（稳定的：remain steady／a steady 860）・<b>roughly</b>（大约：roughly 860）・<b>crucial</b>（关键的：be crucial to sth／it is crucial to do sth）。",
+      "读懂即可：approximately・precise・chart。"
+     ],
+     "ex": [
+      [
+       "Add the two converted scores to calculate the total.",
+       "把两个换算分相加，算出总分。"
+      ],
+      [
+       "Reading declined by 25 points, while listening held steady.",
+       "阅读下降了 25 分，听力则保持稳定。"
+      ]
+     ],
+     "err": [
+      [
+       "rough 860",
+       "roughly 860",
+       "修饰数字用副词 roughly"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "第 14 套阅读的原始分 76 分要换成 Reading 400，应该查哪张表？",
+     "o": [
+      "第 14 套答案册里的表",
+      "第 13 套的表，因为更严",
+      "三套的表取平均"
+     ],
+     "a": 0,
+     "why": [
+      "对：换算哪一套就用哪一套自带的表。",
+      "别的套的表不能挪过来用。",
+      "换算表不能取平均。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "三套总分 865、770、850。按「每套都要到 800」验收，结论是什么？",
+     "o": [
+      "不通过：有一套 770",
+      "通过：平均 828",
+      "通过：有两套超过 800"
+     ],
+     "a": 0,
+     "why": [
+      "对：只要有一套低于 800，验收就不通过。",
+      "平均分不是验收标准。",
+      "要求是每一套，不是三套里有两套。"
+     ],
+     "e": "看每一套，不看平均。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The two section scores are added to ___ the total.（calculate）",
+     "a": [
+      "calculate"
+     ],
+     "e": "to 后面用动词原形 calculate。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Set 13: Listening 445, Reading 425. The converted total is ___.",
+     "a": [
+      "870"
+     ],
+     "e": "445 + 425 = 870。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The reading score declined with 25 points in Set 14.",
+     "ins": "改正介词",
+     "a": [
+      "The reading score declined by 25 points in Set 14."
+     ],
+     "need": [
+      {
+       "re": "declined by 25",
+       "label": "decline by + 幅度"
+      }
+     ],
+     "errs": [
+      {
+       "re": "declin(ed|es) (with|of) \\d",
+       "hint": "动词 decline 后面用 by：declined by 25 points；名词才说 a decline of 25 points"
+      }
+     ],
+     "e": "decline by 25 points。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Listening ___ by only 10 points across the three sets.（vary）",
+     "a": [
+      "varied"
+     ],
+     "e": "三套已经测完，用过去式 varied。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Reading declined by 25 points while listening remained steady.",
+     "zh": "阅读下降了 25 分，听力则保持稳定。",
+     "e": "照原文写，注意 declined by 与 remained steady。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "阅读在三套之间从 400 变到 425，听力保持稳定。",
+     "a": [
+      "Reading varied from 400 to 425 across the three sets, while listening remained steady.",
+      "Reading varied between 400 and 425 across the three sets, while listening remained steady.",
+      "Reading varied from 400 to 425 across the three sets, but listening remained steady."
+     ],
+     "need": [
+      {
+       "re": "[Rr]eading var(y|ied)",
+       "label": "用 vary 说阅读的变化"
+      },
+      {
+       "re": "steady",
+       "label": "用 steady 说听力稳定"
+      }
+     ],
+     "errs": [
+      {
+       "re": "var(y|ied) from \\d+ (and|&) \\d+",
+       "hint": "vary from A to B，不用 and"
+      },
+      {
+       "re": "\\bsteady (rose|increased|declined|fell|grew|dropped)\\b",
+       "hint": "steady 是形容词，修饰动作要用 steadily"
+      }
+     ],
+     "e": "vary from 400 to 425／vary between 400 and 425；remain steady。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "成绩记录",
+     "q": "第 13 套听力 445、阅读 425。用一句话写出这套的总分，并说明它是否达到 800。",
+     "need": [
+      {
+       "re": "\\b870\\b",
+       "label": "总分 870"
+      },
+      {
+       "re": "(above|over|at least|clear(s|ed)?|meet(s|ing)?|met|reach(es|ed)?|pass(es|ed)?|exceed(s|ed)?|no less than|beyond)",
+       "label": "说明达到 800"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\breach(ed|es)? to \\d",
+       "hint": "reach 后面直接跟数字：reach 800"
+      },
+      {
+       "re": "\\bmore (higher|better) than\\b",
+       "hint": "比较级不要叠加：higher than／more than"
+      }
+     ],
+     "model": "Set 13 comes to a total of 870, which is above the 800 line.",
+     "e": "两个分项换算分相加；判断用 above 800 或 at least 800。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Only after all three sets had been scored ___ the coach compare the two sections.",
+     "a": [
+      "could",
+      "did"
+     ],
+     "e": "Only after 置于句首，主句用「助动词＋主语＋动词原形」：could the coach compare／did the coach compare。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Dana 为什么强调三套都必须「没做过」？",
+     "o": [
+      "见过题目，分数就不代表第一次作答的水平",
+      "因为做过的套卷没有换算表",
+      "因为做过的套卷分数一定更低"
+     ],
+     "a": 0,
+     "why": [
+      "对：验收要的是第一次作答时的水平。",
+      "做过的套卷也有换算表。",
+      "分数高低不是重点，见过题目才是问题。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "成绩汇报",
+     "q": "用一句话说明：三套里哪一套总分最低，低在哪个分项。",
+     "need": [
+      {
+       "re": "\\b850\\b",
+       "label": "写出 850"
+      },
+      {
+       "re": "(Set 14|14|third set)",
+       "label": "指出第 14 套"
+      },
+      {
+       "re": "[Rr]eading",
+       "label": "指出阅读"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bmore low\\b",
+       "hint": "low 的比较级是 lower，最高级是 lowest"
+      },
+      {
+       "re": "\\blowest total than\\b",
+       "hint": "the lowest total 后面不加 than"
+      }
+     ],
+     "model": "Set 14 had the lowest total, 850, because its reading score fell to 400.",
+     "e": "最低的是第 14 套，850，阅读只换出 400。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "Part 5 的错题率从约 13% 升到约 33%，是四个题型里变化最大的。",
+     "a": [
+      "The error rate for Part 5 rose from about 13% to about 33%, the largest change of the four types.",
+      "Part 5's error rate rose from about 13% to about 33%, the biggest change among the four types.",
+      "The error rate for Part 5 climbed from about 13% to about 33%, the largest change of the four question types."
+     ],
+     "need": [
+      {
+       "re": "[Pp]art 5",
+       "label": "Part 5"
+      },
+      {
+       "re": "(rose|climbed|increased|went up|jumped|moved)",
+       "label": "说上升"
+      },
+      {
+       "re": "(largest|biggest|greatest)",
+       "label": "变化最大"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bmore (bigger|larger|greater|higher)\\b",
+       "hint": "比较级不要叠加：larger／the largest"
+      },
+      {
+       "re": "\\bincreased? (with|of) \\d",
+       "hint": "increase 后面用 by 引出幅度"
+      }
+     ],
+     "e": "rise from … to …；the largest change of the four types。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Listening scores varied between 445 to 455 across the three sets.",
+     "ins": "改正搭配",
+     "a": [
+      "Listening scores varied between 445 and 455 across the three sets.",
+      "Listening scores varied from 445 to 455 across the three sets."
+     ],
+     "need": [
+      {
+       "re": "var(y|ied) (between 445 and 455|from 445 to 455)",
+       "label": "vary 的两种搭配"
+      }
+     ],
+     "errs": [
+      {
+       "re": "between 445 to",
+       "hint": "between … and …；from … to …，两种不要混用"
+      }
+     ],
+     "e": "between A and B／from A to B。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "按本课的方法，下一步的训练重点应该放在哪里？",
+     "o": [
+      "Part 5：它的错题率摆幅最大",
+      "Part 7 多篇：它每套都最差",
+      "听力：它的极差最大"
+     ],
+     "a": 0,
+     "why": [
+      "对：句型 C 找的是变化最大的题型，四个题型里 Part 5 约 20 个百分点。",
+      "多篇每套最差，是稳定弱项，按 en.3.10.2 另外处理。",
+      "听力极差只有 10 分，比阅读的 25 小。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "要把第 14 套的总分记进成绩表，还差哪一步？",
+     "o": [
+      "把 Reading 400 与 Listening 450 相加",
+      "把 400 和 450 取平均",
+      "用第 12 套的表把 400 重新换算"
+     ],
+     "a": 0,
+     "why": [
+      "对：两个分项换算分相加得 850。",
+      "分项分不相加而取平均，不是总分的算法。",
+      "400 已经是第 14 套的表换出来的，不能再用别的表。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "成绩汇报",
+     "n": 3,
+     "prompt": "给培训协调员写三条英文短讯：① 报出第 12 套的换算总分（听力 455、阅读 410）② 说明三套是否都达到 800 的验收线 ③ 指出阅读里变化最大的题型，并写出它两端的错题率。",
+     "need": [
+      {
+       "re": "\\b865\\b",
+       "label": "① 总分 865"
+      },
+      {
+       "re": "(above|over|at least|clear(s|ed)?|meet(s|ing)?|met|reach(es|ed)?|pass(es|ed)?|exceed(s|ed)?|800 or (above|more)|beyond)",
+       "label": "② 达标判断"
+      },
+      {
+       "re": "[Pp]art 5",
+       "label": "③ 题型 Part 5"
+      },
+      {
+       "re": "13\\s?%|33\\s?%",
+       "label": "③ 一端错题率"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\breach(ed|es)? to \\d",
+       "hint": "reach 后面直接跟数字"
+      },
+      {
+       "re": "\\bmore (higher|better) than\\b",
+       "hint": "比较级不要叠加"
+      },
+      {
+       "re": "\\brough \\d",
+       "hint": "rough 是形容词，修饰数字用 roughly"
+      },
+      {
+       "re": "\\bthe most (big|large) change\\b",
+       "hint": "最高级：the largest change"
+      }
+     ],
+     "model": "① Set 12 comes to a total of 865. ② All three unseen sets are above 800, so the requirement is met. ③ In reading, Part 5 changed the most: its error rate went from about 13% to about 33%.",
+     "e": "三条各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 总分是不是两个分项换算分相加（455 + 410 = 865）",
+      "② 验收说的是「每一套」，不是平均分",
+      "③ 变化用最高减最低，两端写成 13% 到 33%",
+      "数字后面不要漏掉 points 或 % 这类单位"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "同事协作",
+     "q": "同事想用第 12 套的表去换算第 14 套的原始分。用一句话说明为什么不行，并用上 crucial。",
+     "need": [
+      {
+       "re": "crucial",
+       "label": "用 crucial"
+      },
+      {
+       "re": "(each|own|its own|separate|different) (set|table|test|answer key)",
+       "label": "说明各套各有自己的表"
+      }
+     ],
+     "errs": [
+      {
+       "re": "crucial (for|in) to\\b",
+       "hint": "用 it is crucial to do sth 或 be crucial to sth"
+      },
+      {
+       "re": "\\bmore better\\b",
+       "hint": "better 已经是比较级"
+      }
+     ],
+     "model": "It is crucial to use each set's own conversion table, because the tables are not interchangeable.",
+     "e": "crucial 是形容词；各套的表不能互换。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "The three totals are ___ 860 on average, and every one of them clears 800.",
+     "o": [
+      "roughly",
+      "rough",
+      "roughness"
+     ],
+     "a": 0,
+     "why": [
+      "对：roughly 是副词，修饰数字。",
+      "rough 是形容词，不能修饰数字。",
+      "roughness 是名词，意思也不对。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "下面哪种情况才算通过验收？",
+     "o": [
+      "三套未做过，每一套总分都在 800 及以上",
+      "三套平均 870，其中一套 770",
+      "两套 865、870，第三套做过且 810"
+     ],
+     "a": 0,
+     "why": [
+      "对：三套都要没做过，且每一套都到 800。",
+      "平均分不能替一套 770 过关。",
+      "做过的那一套不算数，只剩两套，不够三套。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "成绩对比",
+     "q": "三套阅读是 410、425、400，听力是 455、445、450。用一句话说明哪个分项波动更大，并给出两个极差。",
+     "need": [
+      {
+       "re": "[Rr]eading",
+       "label": "点出阅读"
+      },
+      {
+       "re": "\\b25\\b",
+       "label": "阅读极差 25"
+      },
+      {
+       "re": "\\b10\\b",
+       "label": "听力极差 10"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bmore (bigger|larger|wider|higher)\\b",
+       "hint": "比较级不要叠加"
+      }
+     ],
+     "model": "Reading fluctuated more than listening: its range was 25 points, against 10 for listening.",
+     "e": "极差＝最高减最低；阅读 25，听力 10。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Each set was scored with the same conversion table.",
+     "ins": "改成句型 B 的说法",
+     "a": [
+      "Each set was scored with its own conversion table."
+     ],
+     "need": [
+      {
+       "re": "its own (conversion )?table",
+       "label": "各套自己的表"
+      }
+     ],
+     "errs": [
+      {
+       "re": "same conversion table",
+       "hint": "各套的表不能互换，应说 its own table"
+      }
+     ],
+     "e": "its own conversion table。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "冲刺记录",
+     "q": "写一句：冲刺阶段把每一套的分项分也记下来很关键。用 crucial。",
+     "need": [
+      {
+       "re": "crucial",
+       "label": "用 crucial"
+      },
+      {
+       "re": "(record|log|write|track|keep|note)",
+       "label": "记录"
+      }
+     ],
+     "errs": [
+      {
+       "re": "crucial (for|in) to\\b",
+       "hint": "用 it is crucial to do sth"
+      },
+      {
+       "re": "\\brecord (of )?down\\b",
+       "hint": "record 后面不加 down"
+      }
+     ],
+     "model": "It is crucial to record the section scores for every set, not just the total.",
+     "e": "crucial 后接 to do sth。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Demand for the older model stayed ___ through the summer.",
+      "o": [
+       "steady",
+       "steadily",
+       "steadiness"
+      ],
+      "a": 0,
+      "why": [
+       "对：stay／remain 后面接形容词 steady。",
+       "这里要形容词作表语，不是副词。",
+       "名词不能这样说明状态。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：季度销售报告（原文是模考成绩）"
+     },
+     {
+      "t": "f",
+      "q": "Set 9: Listening 460, Reading 395. The total is ___.",
+      "a": [
+       "855"
+      ],
+      "e": "460 + 395 = 855。",
+      "ev": "B",
+      "ctx": "新语境：另一套模考的换算成绩"
+     },
+     {
+      "t": "free",
+      "q": "某题型三套的错题率是 18%、22%、30%。用一句话说出它的变化幅度。",
+      "need": [
+       {
+        "re": "\\b12\\b",
+        "label": "12 个百分点"
+       }
+      ],
+      "model": "Its error rate moved from 18% to 30%, a change of 12 percentage points.",
+      "ev": "C",
+      "ctx": "新语境：另一个题型的错题率（原文是阅读四题型）",
+      "e": "30 − 18 = 12。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "It is ___ to check the section scores before you change the study plan.",
+      "o": [
+       "crucial",
+       "crucially",
+       "cruelty"
+      ],
+      "a": 0,
+      "why": [
+       "对：It is crucial to do sth。",
+       "副词不能放在 is 后面作表语。",
+       "名词，意思也不对。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：学习计划会议"
+     },
+     {
+      "t": "rw",
+      "q": "Each set should be scored with the same table.",
+      "ins": "改正这句话",
+      "a": [
+       "Each set should be scored with its own conversion table.",
+       "Each set should be scored with its own table."
+      ],
+      "need": [
+       {
+        "re": "its own",
+        "label": "各套自己的表"
+       }
+      ],
+      "errs": [
+       {
+        "re": "same (table|conversion table)",
+        "hint": "各套的表不能互换，应说 its own table"
+       }
+      ],
+      "e": "its own table。",
+      "ev": "B",
+      "ctx": "新语境：给新同事说明评分流程"
+     },
+     {
+      "t": "free",
+      "q": "Part 6 三套错题率 18%、12%、18%，Part 5 是 23%、13%、33%。用一句话指出变化更大的题型和它的幅度。",
+      "need": [
+       {
+        "re": "[Pp]art 5",
+        "label": "Part 5"
+       },
+       {
+        "re": "\\b20\\b",
+        "label": "约 20 个百分点"
+       }
+      ],
+      "model": "Part 5 changed more: it moved about 20 percentage points, while Part 6 moved only about 6.",
+      "ev": "C",
+      "ctx": "新语境：两个题型的对比（原文是阅读四题型）",
+      "e": "33 − 13 = 20 个百分点。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.10.6",
+   "title": "单元阅读：Launch Handover Checklist and Follow-up Emails",
+   "goal": "读懂一份产品发布交接清单和三封跟进邮件，读后能报出行号，说明哪一行否定原选项、哪一行支持新选项，并用 column・incident・proper 写一封三句的交接跟进邮件。",
+   "pre": [
+    "本单元第 1–5 课",
+    "en.3.6 的跨文核对与 en.3.9 的限时阅读"
+   ],
+   "scope": "本课不新增语法；column・incident・proper 是新核心词；technical・narrow・convince 只要求读懂。课文为本课编写；句型 B 复习第 3 课的改答证据条件，句型 C 复习第 5 课的三套验收标准。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 column・incident・proper 三个核心词"
+    },
+    {
+     "id": "B",
+     "can": "复核阅读题时，用一行否定原答案、另一行支持新选项，并报出行号"
+    },
+    {
+     "id": "C",
+     "can": "按三套未做过的模考逐套验收 800，不用平均分替代"
+    }
+   ],
+   "core": [
+    "column",
+    "incident",
+    "proper"
+   ],
+   "gloss": [
+    "technical",
+    "narrow",
+    "convince"
+   ],
+   "points": [
+    "内容主线：交接清单六项（权限已转、11 项缺陷里 3 项阻塞发布、供应商五月换了客户经理、回滚只测过报表且付款改动要重测、排查指南仍写旧仪表板、四月事故已结案）→ 丹尼尔三问（权限可用、链接过期、三月测试对付款是否有效）→ 梅答（只覆盖报表、三个阻塞缺陷都在付款模块、加了负责人栏）→ 总监把发布改到 6 月 30 日，之后丹尼尔是唯一审批人。",
+    "词：column（the owner column / fill in the column）・incident（a security incident / report an incident）・proper（proper approval / the proper procedure）。读懂：technical・narrow・convince。",
+    "句型 B：改答要两行证据——一行能否定原答案，另一行能支持新选项；文章里出现过某个词不等于支持本题；改答后要能报出行号。只有一行否定、没有一行支持，就保留原答案。",
+    "句型 C：三套未做过的模考，每一套总分都要到 800。平均 862 而其中一套 770，仍是不通过；做过或对过答案的套卷不算。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "按正式顺序涂卡时，刚涂完的一行是该组最后一题，下一个空格却已经是下一题。这说明组内___。",
+     "o": [
+      "有一行漏涂",
+      "多涂了一题",
+      "题号印错了"
+     ],
+     "a": 0,
+     "why": [
+      "对，空出来的那一行就是漏涂题。",
+      "多涂会让下一个空格落到更后面。",
+      "题号由考试方统一印刷，不会错位。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "同一份原始分，用不同套试卷的换算表会得到不同的分项分。这说明___。",
+     "o": [
+      "各套的换算表不能互换，也不能用正确率乘系数推算总分",
+      "换算表可以互换，只要比例相同",
+      "总分可以按正确率乘固定系数估算"
+     ],
+     "a": 0,
+     "why": [
+      "对，各套的表不能互换。",
+      "各套表不同，不能互换。",
+      "托业总分要按该套的表换算后相加。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复核阅读题时，什么情况下才改答？",
+     "o": [
+      "一行能否定原答案，另一行能支持新选项",
+      "原文出现过选项里的词",
+      "新选项读起来更顺"
+     ],
+     "a": 0,
+     "why": [
+      "对，两步都做到才改。",
+      "提到过不等于支持。",
+      "语感不能当证据。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份清单的交接双方是谁？",
+     "o": [
+      "卸任的田中梅和接任的丹尼尔·奥卡福",
+      "供应商的两位客户经理",
+      "项目总监和财务主管"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "客户经理只在第 6 行提到，不是交接双方。",
+      "总监只出现在最后一封邮件里。"
+     ],
+     "lines": [
+      [
+       "Launch Handover Checklist — Northwind Analytics, Release 4.2",
+       "发布交接清单——Northwind Analytics，4.2 版"
+      ],
+      [
+       "Outgoing launch lead: Mei Tanaka. Incoming: Daniel Okafor. Handover date: Monday, 9 June.",
+       "卸任发布负责人：田中梅。接任人：丹尼尔·奥卡福。交接日期：6 月 9 日星期一。"
+      ],
+      [
+       "An item is ticked only after the incoming lead has seen the evidence for it.",
+       "只有在接任人看过该项的证据之后，这一项才会被勾选。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "清单第 4 项关于回滚方案说了什么？",
+     "o": [
+      "三月测过一次，付款模块的任何改动都要在发布前重新测试",
+      "从来没有测试过",
+      "六月已经重新测试并通过"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "第 7 行写明 last tested in March。",
+      "六月只安排了重测，还没做。"
+     ],
+     "lines": [
+      [
+       "3. Vendor contact: the hosting vendor changed account managers in May; the new details are in the shared folder.",
+       "3. 供应商联系人：托管供应商在 5 月更换了客户经理；新的联系方式在共享文件夹里。"
+      ],
+      [
+       "4. Rollback plan: last tested in March. Any change to the payment module requires a new test before release.",
+       "4. 回滚方案：上次测试在 3 月。付款模块的任何改动都要在发布前重新测试。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "丹尼尔在邮件里提出的问题是什么？",
+     "o": [
+      "共享文件夹的链接过期了，请重发",
+      "仪表板权限没有开通",
+      "缺陷清单和清单上写的不一致"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "他说权限可以用。",
+      "他说清单和你描述的一致。"
+     ],
+     "lines": [
+      [
+       "Thanks, Mei. The dashboard access works, and the defect list matches what you described.",
+       "谢谢你，梅。仪表板权限可以用了，缺陷清单和你描述的一致。"
+      ],
+      [
+       "I could not open the shared folder because the link had expired; please resend it.",
+       "我没能打开共享文件夹，因为链接已经过期；请重发一次。"
+      ],
+      [
+       "One question about the rollback: is the March test still valid for payments?",
+       "关于回滚有一个问题：3 月的那次测试对付款模块还有效吗？"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "项目总监的邮件改变了什么？",
+     "o": [
+      "发布改到 6 月 30 日，之后丹尼尔是唯一审批人",
+      "取消了 4.2 版发布",
+      "把审批权交给托管供应商"
+     ],
+     "a": 0,
+     "why": [
+      "对，第 19、20 行写明。",
+      "只是改期，没有取消。",
+      "审批权交给丹尼尔，不是供应商。"
+     ],
+     "lines": [
+      [
+       "The launch has moved from 23 June to 30 June so that the payment retest can be completed.",
+       "发布时间已从 6 月 23 日改到 6 月 30 日，以便完成付款模块的重新测试。"
+      ],
+      [
+       "Mei's last day is 13 June. After that, Daniel is the only approver for release 4.2, so send every request for proper approval to him.",
+       "梅的最后工作日是 6 月 13 日。之后丹尼尔是 4.2 版唯一的审批人，所有需要正式批准的申请都发给他。"
+      ],
+      [
+       "Please update the checklist before Friday and confirm that the retest has been booked.",
+       "请在周五前更新清单，并确认重新测试已经预约。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "要证明「三月那次测试对付款模块有效」，第 15 行能当证据吗？",
+     "o": [
+      "不能，第 15 行说那次测试只覆盖报表模块",
+      "能，因为第 15 行出现了 March test",
+      "能，因为第 15 行是梅本人的回答"
+     ],
+     "a": 0,
+     "why": [
+      "对，它否定这个说法，不能拿来支持。",
+      "出现了同一个词，但那一句说的不是本题对象。",
+      "谁回答的不影响证据内容。"
+     ],
+     "lines": [
+      [
+       "One question about the rollback: is the March test still valid for payments?",
+       "关于回滚有一个问题：3 月的那次测试对付款模块还有效吗？"
+      ],
+      [
+       "Link resent this morning. On the rollback: the March test covered the reporting module only, so it says nothing about payments.",
+       "链接今天上午已经重发。关于回滚：3 月那次只覆盖了报表模块，所以对付款模块没有说明。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句正确？",
+     "o": [
+      "Send every request for proper approval to Daniel.",
+      "Send every request for properly approval to Daniel.",
+      "Send every request for proper approve to Daniel."
+     ],
+     "a": 0,
+     "why": [
+      "对，proper 修饰名词 approval。",
+      "修饰名词要用形容词 proper，不是副词。",
+      "approve 是动词，这里要用名词 approval。"
+     ],
+     "lines": [
+      [
+       "Mei's last day is 13 June. After that, Daniel is the only approver for release 4.2, so send every request for proper approval to him.",
+       "梅的最后工作日是 6 月 13 日。之后丹尼尔是 4.2 版唯一的审批人，所有需要正式批准的申请都发给他。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "改答要两行证据",
+     "ask": {
+      "t": "c",
+      "q": "复核时只有一行能否定原答案，没有一行能支持新选项，应该___。",
+      "o": [
+       "保留原答案",
+       "改成新选项",
+       "把这道题直接判错"
+      ],
+      "a": 0,
+      "why": [
+       "对，更弱不等于被否定。",
+       "没有支持新选项的证据就不能改。",
+       "复核不是判错，是决定改不改。"
+      ]
+     },
+     "body": [
+      "<b>两步</b>：一行能否定原答案，另一行能支持新选项；两步都做到才改。",
+      "<b>提到过 ≠ 支持</b>：同一个词出现在文章里，但那一句说的不是本题对象，就不能当证据。",
+      "<b>改完报行号</b>：改答后要能说出是哪一行否定、哪一行支持；说不出来就说明证据还不够。"
+     ],
+     "ex": [
+      [
+       "Line 15 rules out the first option, but no line supports the second.",
+       "第 15 行否定了第一个选项，但没有任何一行支持第二个。"
+      ],
+      [
+       "The word 'folder' appears in line 12, but that sentence is about an expired link, not about approval.",
+       "folder 一词出现在第 12 行，但那一句说的是链接过期，不是批准。"
+      ]
+     ],
+     "err": [
+      [
+       "The passage mentions the word, so I change my answer.",
+       "Line 15 rules out A, and line 16 supports B, so I change my answer.",
+       "提到过要落到具体行号才算证据"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "平均分不是通过线",
+     "ask": {
+      "t": "f",
+      "q": "Every one of the three new mock tests must reach ___ on the 990 scale.",
+      "a": [
+       "800",
+       "800 points"
+      ],
+      "e": "800。"
+     },
+     "body": [
+      "<b>验收看每一套</b>：三套没做过的模考，每套总分都要到 800。",
+      "<b>平均分不算</b>：三套平均 862，其中一套 770，仍然是不通过。",
+      "<b>只算新卷</b>：做过或对过答案的套卷不算进这三套。"
+     ],
+     "ex": [
+      [
+       "The average was 862, but one test scored 770, so the requirement was not met.",
+       "平均分是 862，但有一套只有 770，所以没有达到要求。"
+      ],
+      [
+       "Only tests you have not seen before count toward the three.",
+       "只有没做过的套卷才算在这三套里。"
+      ]
+     ],
+     "err": [
+      [
+       "The average is 862, so we pass.",
+       "Each test must reach 800, and one is 770, so we do not pass.",
+       "平均分不能替代逐套验收"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的三个词",
+     "ask": {
+      "t": "c",
+      "q": "The checklist has a ___ for the owner of each item.",
+      "o": [
+       "column",
+       "row",
+       "line"
+      ],
+      "a": 0,
+      "why": [
+       "对，栏用 column。",
+       "row 是行，指整条记录。",
+       "line 指文字行。"
+      ],
+      "lines": [
+       [
+        "I have added the owner column to the checklist; please keep it up to date after 13 June.",
+        "我已经在清单里加了负责人栏；6 月 13 日之后请保持更新。"
+       ]
+      ]
+     },
+     "body": [
+      "<b>column</b>（栏、列：the owner column / fill in the last column）。",
+      "<b>incident</b>（事故、事件：a security incident / report an incident）。",
+      "<b>proper</b>（适当的、正式的：proper approval / the proper procedure）。读懂：technical・narrow・convince。"
+     ],
+     "ex": [
+      [
+       "Write the owner's name in the last column.",
+       "在最后一栏写负责人的姓名。"
+      ],
+      [
+       "One security incident was closed in April.",
+       "四月的一次安全事故已经结案。"
+      ]
+     ],
+     "err": [
+      [
+       "Please send it for properly approval.",
+       "Please send it for proper approval.",
+       "proper 修饰名词 approval"
+      ],
+      [
+       "An incident was happened in April.",
+       "An incident happened in April.",
+       "happen 不及物，不用被动"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确？",
+     "o": [
+      "Enter the owner's name in the last column.",
+      "Enter the owner's name on the last column.",
+      "Enter the owner's name in the last row."
+     ],
+     "a": 0,
+     "why": [
+      "对，栏用 in the column。",
+      "介词用 in，不用 on。",
+      "row 是行，指整条记录，不是栏。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确？",
+     "o": [
+      "The request needs proper approval.",
+      "The request needs properly approval.",
+      "The request needs proper approve."
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "修饰名词用形容词 proper。",
+      "这里要用名词 approval。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The ___ (technique) issue was fixed before the launch.",
+     "a": [
+      "technical"
+     ],
+     "e": "technical issue；technique 是名词「技巧」。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Two ___ (incident) were logged in April.",
+     "a": [
+      "incidents"
+     ],
+     "e": "可数名词，复数加 -s。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Please send the request for properly approval to Daniel.",
+     "ins": "改正这句话",
+     "a": [
+      "Please send the request for proper approval to Daniel."
+     ],
+     "need": [
+      {
+       "re": "proper approval",
+       "label": "proper＋名词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "properly approval",
+       "hint": "修饰名词用形容词：proper approval"
+      },
+      {
+       "re": "proper approve\\b",
+       "hint": "这里要用名词 approval"
+      }
+     ],
+     "e": "proper approval。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "One security incident was happened in April.",
+     "ins": "改正这句话",
+     "a": [
+      "One security incident happened in April."
+     ],
+     "need": [
+      {
+       "re": "incident happened",
+       "label": "happen 用主动"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(was|were) happened",
+       "hint": "happen 不及物，不用被动"
+      }
+     ],
+     "e": "incident happened。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The three blocking defects are all in the payment module, so nothing can ship until they are closed.",
+     "zh": "三个阻塞性缺陷都在付款模块，所以在它们关闭之前什么都不能发布。",
+     "e": "照第 16 行原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "请把负责人的姓名写在清单的最后一栏。",
+     "a": [
+      "Write the owner's name in the last column of the checklist.",
+      "Enter the owner's name in the last column of the checklist.",
+      "Put the owner's name in the last column of the checklist."
+     ],
+     "need": [
+      {
+       "re": "column",
+       "label": "用 column"
+      },
+      {
+       "re": "owner",
+       "label": "负责人"
+      }
+     ],
+     "errs": [
+      {
+       "re": "on the (last|first|second) column",
+       "hint": "in the column，不用 on"
+      },
+      {
+       "re": "\\bcolum\\b",
+       "hint": "column 的拼写"
+      }
+     ],
+     "e": "in the last column。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "交接",
+     "q": "写一句：付款模块的任何改动都要先取得正式批准。用 proper。",
+     "need": [
+      {
+       "re": "proper approval|proper authori[sz]ation",
+       "label": "proper 搭配"
+      }
+     ],
+     "errs": [
+      {
+       "re": "properly approval",
+       "hint": "修饰名词用形容词 proper"
+      },
+      {
+       "re": "proper approve\\b",
+       "hint": "这里要用名词 approval"
+      },
+      {
+       "re": "\\bproperly approve\\b",
+       "hint": "应改为 proper approval"
+      }
+     ],
+     "model": "Any change to the payment module needs proper approval before release.",
+     "e": "proper approval。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Mei's last day is 13 June; after that, Daniel is the only ___ (approve).",
+     "a": [
+      "approver"
+     ],
+     "e": "approve → approver（审批人）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "第 19 行说发布从 6 月 23 日改到 6 月 30 日，原因是什么？",
+     "o": [
+      "要完成付款模块的重新测试",
+      "供应商换了客户经理",
+      "丹尼尔要休假"
+     ],
+     "a": 0,
+     "why": [
+      "对，so that the payment retest can be completed。",
+      "供应商换人是第 6 行的另一件事。",
+      "文中没有提到休假。"
+     ],
+     "lines": [
+      [
+       "The launch has moved from 23 June to 30 June so that the payment retest can be completed.",
+       "发布时间已从 6 月 23 日改到 6 月 30 日，以便完成付款模块的重新测试。"
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "事故记录",
+     "q": "写一句：四月发生过一次安全事故，已经结案。",
+     "need": [
+      {
+       "re": "incident",
+       "label": "用 incident"
+      },
+      {
+       "re": "closed",
+       "label": "结案"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(was|were) happened",
+       "hint": "happen 不及物，不用被动"
+      },
+      {
+       "re": "incident were",
+       "hint": "单数主语用 was 或 has been"
+      }
+     ],
+     "model": "One security incident happened in April and has been closed.",
+     "e": "incident happened / has been closed。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "供应商说这是技术问题，不是安全事故。",
+     "a": [
+      "The vendor said it was a technical issue, not a security incident.",
+      "The vendor said this was a technical problem, not a security incident."
+     ],
+     "need": [
+      {
+       "re": "technical",
+       "label": "用 technical"
+      },
+      {
+       "re": "incident",
+       "label": "用 incident"
+      }
+     ],
+     "errs": [
+      {
+       "re": "technique (issue|problem)",
+       "hint": "形容词用 technical"
+      },
+      {
+       "re": "(was|were) happened",
+       "hint": "happen 不用被动"
+      }
+     ],
+     "e": "a technical issue / a security incident。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The shared folder link was expire, so Daniel could not open it.",
+     "ins": "改正这句话",
+     "a": [
+      "The shared folder link had expired, so Daniel could not open it.",
+      "The shared folder link expired, so Daniel could not open it."
+     ],
+     "need": [
+      {
+       "re": "expired",
+       "label": "用 expire 的过去式或过去分词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bwas expire\\b",
+       "hint": "expire 是动词：had expired"
+      }
+     ],
+     "e": "had expired。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "第 16 行说 nothing can ship until they are closed，they 指什么？",
+     "o": [
+      "三个阻塞性缺陷",
+      "付款模块的两次改动",
+      "供应商的新联系人"
+     ],
+     "a": 0,
+     "why": [
+      "对，they 指前一句的 the three blocking defects。",
+      "改动不是被关闭的对象。",
+      "联系人不在本句里。"
+     ],
+     "lines": [
+      [
+       "The three blocking defects are all in the payment module, so nothing can ship until they are closed.",
+       "三个阻塞性缺陷都在付款模块，所以在它们关闭之前什么都不能发布。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句用得不对？",
+     "o": [
+      "Please write the date on the last column.",
+      "One incident was reported in May.",
+      "The checklist needs proper approval before release."
+     ],
+     "a": 0,
+     "why": [
+      "对，应为 in the last column。",
+      "正确，incident 可数，用单数。",
+      "正确，proper 修饰 approval。"
+     ],
+     "lines": [
+      [
+       "I have added the owner column to the checklist; please keep it up to date after 13 June.",
+       "我已经在清单里加了负责人栏；6 月 13 日之后请保持更新。"
+      ]
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "交接跟进邮件",
+     "n": 3,
+     "prompt": "给接手的同事写一封三句的交接跟进邮件：① 确认已拿到仪表板权限，并说明还有多少缺陷未关闭；② 用 column・incident・proper 中的一个词，提出一项要补的清单内容；③ 提出一个需要对方答复的问题。",
+     "need": [
+      {
+       "re": "dashboard|access",
+       "label": "① 权限"
+      },
+      {
+       "re": "column|incident|proper",
+       "label": "② 核心词"
+      },
+      {
+       "re": "\\?",
+       "label": "③ 一个问题"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(was|were) happened",
+       "hint": "happen 不及物，不用被动"
+      },
+      {
+       "re": "properly approval",
+       "hint": "修饰名词用形容词 proper"
+      },
+      {
+       "re": "on the (last|first|second) column",
+       "hint": "in the column，不用 on"
+      },
+      {
+       "re": "\\bcolum\\b",
+       "hint": "column 的拼写"
+      }
+     ],
+     "model": "I have checked the dashboard access and confirmed that eleven defects are still open. Please add the owner's name in the last column of the checklist. Could you confirm when the payment retest has been booked?",
+     "e": "三句各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① dashboard access 与未关闭缺陷数（eleven）",
+      "② column 用 in the last column；incident 用主动；proper 修饰名词",
+      "③ 问句语序：Could you confirm when … has been booked",
+      "语气礼貌，三句都完整"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "成绩复盘",
+     "q": "写一句：三套模考平均 862，但有一套只有 770，按标准仍不通过。",
+     "need": [
+      {
+       "re": "[Aa]verage",
+       "label": "提到平均分"
+      },
+      {
+       "re": "[Ee]very|[Ee]ach",
+       "label": "逐套"
+      },
+      {
+       "re": "800",
+       "label": "800"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\beach (test|score)s\\b",
+       "hint": "each 后接单数：each test"
+      },
+      {
+       "re": "\\bevery (test|score)s\\b",
+       "hint": "every 后接单数：every test"
+      },
+      {
+       "re": "\\beach of the (test|score)\\b",
+       "hint": "each of the three tests"
+      },
+      {
+       "re": "\\bmust reaches\\b",
+       "hint": "情态动词后用原形 reach"
+      }
+     ],
+     "model": "The average of the three tests is 862, but every test must reach 800, so a score of 770 still fails.",
+     "e": "every test must reach。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确？",
+     "o": [
+      "Two incidents were reported in April.",
+      "Two incidents was reported in April.",
+      "Two incident were reported in April."
+     ],
+     "a": 0,
+     "why": [
+      "对，复数主语配 were。",
+      "复数主语不能用 was。",
+      "incident 是可数名词，复数要加 -s。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "A",
+     "zh": "四月的那次事故已经结案。",
+     "a": [
+      "The incident in April has been closed.",
+      "The April incident has been closed.",
+      "The incident in April was closed."
+     ],
+     "need": [
+      {
+       "re": "incident",
+       "label": "用 incident"
+      },
+      {
+       "re": "(has been|was) closed",
+       "label": "结案"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(was|were) happened",
+       "hint": "happen 不用被动"
+      },
+      {
+       "re": "incident were",
+       "hint": "单数主语配 was 或 has been"
+      }
+     ],
+     "e": "has been closed。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "复核时发现一行能否定原答案，但没有任何一行能支持新选项。这次该怎么做？",
+     "o": [
+      "保留原答案",
+      "改成新选项",
+      "把这道题判为错题"
+     ],
+     "a": 0,
+     "why": [
+      "对，更弱不等于被否定。",
+      "没有支持新选项的证据不能改。",
+      "复核是判断改不改，不是判错。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "阅读复盘",
+     "q": "写一句：第 15 行否定了第一个选项，第 16 行支持第二个选项。",
+     "need": [
+      {
+       "re": "[Ll]ine \\d+",
+       "label": "报出行号"
+      },
+      {
+       "re": "rules out|does not support|contradicts",
+       "label": "否定原答案"
+      },
+      {
+       "re": "supports|backs",
+       "label": "支持新选项"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bline \\d+ (rule|support|contradict|say|show)\\b",
+       "hint": "单数主语：rules out、supports"
+      }
+     ],
+     "model": "Line 15 rules out the first option, and line 16 supports the second one.",
+     "e": "rules out / supports。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "验收标准",
+     "q": "写一句：三套未做过的模考，每一套都要到 800 分。",
+     "need": [
+      {
+       "re": "[Ee]very|[Ee]ach",
+       "label": "逐套"
+      },
+      {
+       "re": "800",
+       "label": "800"
+      },
+      {
+       "re": "must|has to|needs to|should",
+       "label": "要求"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\beach (test|score)s\\b",
+       "hint": "each 后接单数"
+      },
+      {
+       "re": "\\bevery (test|score)s\\b",
+       "hint": "every 后接单数"
+      },
+      {
+       "re": "\\bmust reaches\\b",
+       "hint": "情态动词后用原形"
+      }
+     ],
+     "model": "Each of the three new mock tests must reach 800.",
+     "e": "must reach。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "哪一句正确？",
+      "o": [
+       "Write the date in the last column.",
+       "Write the date on the last column.",
+       "Write the date in the last row."
+      ],
+      "a": 0,
+      "why": [
+       "对，栏用 in the column。",
+       "介词用 in，不用 on。",
+       "row 是行，指整条记录。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：交接会上填写纸质清单"
+     },
+     {
+      "t": "c",
+      "q": "文章里出现过某个词，这个事实本身能作为改答理由吗？",
+      "o": [
+       "不能，必须有一行支持新选项",
+       "能，只要出现在同一段",
+       "能，只要出现两次"
+      ],
+      "a": 0,
+      "why": [
+       "对，提到过不等于支持。",
+       "同一段也不等于支持本题。",
+       "出现几次都不能当证据。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：复盘时同学给出的改答理由"
+     },
+     {
+      "t": "free",
+      "q": "写一句：三套模考平均 855，但有一套 765，按标准不算通过。",
+      "need": [
+       {
+        "re": "[Aa]verage",
+        "label": "平均分"
+       },
+       {
+        "re": "800",
+        "label": "800"
+       },
+       {
+        "re": "[Ee]ach|[Ee]very|one of",
+        "label": "逐套"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\beach (test|score)s\\b",
+        "hint": "each 后接单数"
+       },
+       {
+        "re": "\\bevery (test|score)s\\b",
+        "hint": "every 后接单数"
+       },
+       {
+        "re": "\\bmust reaches\\b",
+        "hint": "情态动词后用原形"
+       }
+      ],
+      "model": "The average is 855, but one test is 765, and every test must reach 800, so it does not pass.",
+      "ev": "C",
+      "ctx": "新语境：查成绩单时讨论"
+     },
+     {
+      "t": "free",
+      "q": "写一句：请把事故编号写在第二栏。",
+      "need": [
+       {
+        "re": "incident",
+        "label": "用 incident"
+       },
+       {
+        "re": "column",
+        "label": "用 column"
+       }
+      ],
+      "errs": [
+       {
+        "re": "on the (last|first|second) column",
+        "hint": "in the column，不用 on"
+       },
+       {
+        "re": "\\bincident were\\b",
+        "hint": "单数主语配 was"
+       }
+      ],
+      "model": "Please write the incident number in the second column.",
+      "ev": "A",
+      "ctx": "新语境：客服记录表"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "哪个搭配正确？",
+      "o": [
+       "technical support",
+       "technique support",
+       "technical supports"
+      ],
+      "a": 0,
+      "why": [
+       "对，technical 修饰名词。",
+       "technique 是名词「技巧」。",
+       "support 不可数，不加 -s。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：招聘广告里的岗位描述"
+     },
+     {
+      "t": "c",
+      "q": "复核时改了答案，但只有一行否定原答案，没有一行支持新选项。这次改答属于___。",
+      "o": [
+       "不该改，应保留原答案",
+       "改对了",
+       "无法判断，只能凭语感"
+      ],
+      "a": 0,
+      "why": [
+       "对，两步都做到才改。",
+       "缺支持新选项的证据。",
+       "证据不足时不是凭语感，而是保留原答案。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：阅读课上的同伴互评"
+     },
+     {
+      "t": "free",
+      "q": "写一句：每一套都要到 800，平均分到 800 不算。",
+      "need": [
+       {
+        "re": "800",
+        "label": "800"
+       },
+       {
+        "re": "[Ee]ach|[Ee]very",
+        "label": "逐套"
+       },
+       {
+        "re": "[Aa]verage",
+        "label": "平均分"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\beach (test|score)s\\b",
+        "hint": "each 后接单数"
+       },
+       {
+        "re": "\\bevery (test|score)s\\b",
+        "hint": "every 后接单数"
+       },
+       {
+        "re": "\\bmust reaches\\b",
+        "hint": "情态动词后用原形"
+       }
+      ],
+      "model": "Every test must reach 800; an average of 800 is not enough.",
+      "ev": "C",
+      "ctx": "新语境：写备考计划"
+     },
+     {
+      "t": "free",
+      "q": "写一句：那次事故之后我们改了流程，现在需要正式批准。",
+      "need": [
+       {
+        "re": "incident",
+        "label": "用 incident"
+       },
+       {
+        "re": "proper",
+        "label": "用 proper"
+       }
+      ],
+      "errs": [
+       {
+        "re": "properly approval",
+        "hint": "修饰名词用形容词 proper"
+       },
+       {
+        "re": "(was|were) happened",
+        "hint": "happen 不用被动"
+       }
+      ],
+      "model": "After the incident, we changed the process, and it now needs proper approval.",
+      "ev": "A",
+      "ctx": "新语境：流程说明会"
+     }
+    ]
+   },
+   "read": {
+    "title": "Launch Handover Checklist and Follow-up Emails",
+    "lines": [
+     [
+      "Launch Handover Checklist — Northwind Analytics, Release 4.2",
+      "发布交接清单——Northwind Analytics，4.2 版"
+     ],
+     [
+      "Outgoing launch lead: Mei Tanaka. Incoming: Daniel Okafor. Handover date: Monday, 9 June.",
+      "卸任发布负责人：田中梅。接任人：丹尼尔·奥卡福。交接日期：6 月 9 日星期一。"
+     ],
+     [
+      "An item is ticked only after the incoming lead has seen the evidence for it.",
+      "只有在接任人看过该项的证据之后，这一项才会被勾选。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "1. Dashboard access: admin rights were transferred on 6 June, and Daniel confirmed them the next day.",
+      "1. 仪表板权限：管理员权限已于 6 月 6 日转交，丹尼尔第二天确认可用。"
+     ],
+     [
+      "2. Open defects: eleven remain open, three of which are marked launch-blocking.",
+      "2. 未关闭的缺陷：还有 11 项，其中 3 项被标记为阻塞发布。"
+     ],
+     [
+      "3. Vendor contact: the hosting vendor changed account managers in May; the new details are in the shared folder.",
+      "3. 供应商联系人：托管供应商在 5 月更换了客户经理；新的联系方式在共享文件夹里。"
+     ],
+     [
+      "4. Rollback plan: last tested in March. Any change to the payment module requires a new test before release.",
+      "4. 回滚方案：上次测试在 3 月。付款模块的任何改动都要在发布前重新测试。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "5. Documentation: the runbook is current, but the troubleshooting guide still describes the old dashboard.",
+      "5. 文档：操作手册是最新的，但故障排查指南写的还是旧仪表板。"
+     ],
+     [
+      "6. Incident log: one security incident in April was closed, and no incident has been reported since.",
+      "6. 事故日志：4 月的一次安全事故已经结案，此后没有再报告过事故。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "From: Daniel Okafor   To: Mei Tanaka   Subject: Handover — three questions",
+      "发件人：丹尼尔·奥卡福　收件人：田中梅　主题：交接——三个问题"
+     ],
+     [
+      "Thanks, Mei. The dashboard access works, and the defect list matches what you described.",
+      "谢谢你，梅。仪表板权限可以用了，缺陷清单和你描述的一致。"
+     ],
+     [
+      "I could not open the shared folder because the link had expired; please resend it.",
+      "我没能打开共享文件夹，因为链接已经过期；请重发一次。"
+     ],
+     [
+      "One question about the rollback: is the March test still valid for payments?",
+      "关于回滚有一个问题：3 月的那次测试对付款模块还有效吗？"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "From: Mei Tanaka   To: Daniel Okafor   Subject: RE: Handover — three questions",
+      "发件人：田中梅　收件人：丹尼尔·奥卡福　主题：回复：交接——三个问题"
+     ],
+     [
+      "Link resent this morning. On the rollback: the March test covered the reporting module only, so it says nothing about payments.",
+      "链接今天上午已经重发。关于回滚：3 月那次只覆盖了报表模块，所以对付款模块没有说明。"
+     ],
+     [
+      "The three blocking defects are all in the payment module, so nothing can ship until they are closed.",
+      "三个阻塞性缺陷都在付款模块，所以在它们关闭之前什么都不能发布。"
+     ],
+     [
+      "I have added the owner column to the checklist; please keep it up to date after 13 June.",
+      "我已经在清单里加了负责人栏；6 月 13 日之后请保持更新。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "From: Priya Raman, Program Director   To: Launch team   Subject: Release 4.2 — date change",
+      "发件人：普里娅·拉曼，项目总监　收件人：发布团队　主题：4.2 版——日期变更"
+     ],
+     [
+      "The launch has moved from 23 June to 30 June so that the payment retest can be completed.",
+      "发布时间已从 6 月 23 日改到 6 月 30 日，以便完成付款模块的重新测试。"
+     ],
+     [
+      "Mei's last day is 13 June. After that, Daniel is the only approver for release 4.2, so send every request for proper approval to him.",
+      "梅的最后工作日是 6 月 13 日。之后丹尼尔是 4.2 版唯一的审批人，所有需要正式批准的申请都发给他。"
+     ],
+     [
+      "Please update the checklist before Friday and confirm that the retest has been booked.",
+      "请在周五前更新清单，并确认重新测试已经预约。"
+     ]
+    ]
+   }
+  }
+ ]
+}

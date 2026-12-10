@@ -1,0 +1,103 @@
+package com.babel.tower.data
+
+import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import java.time.LocalDate
+
+/** One word waiting to be "repaired" (spaced review). Meaning is a snapshot taken when the lesson was laid. */
+data class ReviewCard(
+    val word: String,
+    val lang: String,
+    val lessonId: String,
+    val reading: String,
+    val meaning: String,
+    val example: String,
+    val exampleZh: String,
+    val level: Int,
+    val due: Long,
+)
+
+/** Learner progress, kept in SharedPreferences as small JSON blobs. All state is Compose-observable. */
+class Progress(context: Context) {
+    private val prefs = context.applicationContext.getSharedPreferences("babel", Context.MODE_PRIVATE)
+
+    var lang by mutableStateOf(prefs.getString("lang", "ja") ?: "ja")
+        private set
+    var done by mutableStateOf(prefs.getStringSet("done", emptySet())!!.toSet())
+        private set
+    var cards by mutableStateOf(loadCards())
+        private set
+
+    fun today(): Long = LocalDate.now().toEpochDay()
+
+    fun dueCards(l: String = lang): List<ReviewCard> = cards.filter { it.lang == l && it.due <= today() }
+
+    fun crackedLessons(): Set<String> = dueCards().map { it.lessonId }.toSet()
+
+    fun setLanguage(code: String) {
+        lang = code
+        prefs.edit().putString("lang", code).apply()
+    }
+
+    fun completeLesson(lessonId: String, newCards: List<ReviewCard>) {
+        done = done + lessonId
+        val have = cards.map { it.lang + "|" + it.word }.toHashSet()
+        cards = cards + newCards.filter { have.add(it.lang + "|" + it.word) }
+        prefs.edit().putStringSet("done", done).apply()
+        saveCards()
+    }
+
+    /** grade: 0 = forgot, 1 = fuzzy, 2 = remembered. Intervals 1/3/7/15/30 days. */
+    fun grade(card: ReviewCard, grade: Int) {
+        val lv = when (grade) {
+            2 -> (card.level + 1).coerceAtMost(INTERVALS.size - 1)
+            1 -> card.level
+            else -> 0
+        }
+        val days = if (grade == 0) 1 else INTERVALS[lv]
+        val updated = card.copy(level = lv, due = today() + days)
+        cards = cards.map { if (it.lang == card.lang && it.word == card.word) updated else it }
+        saveCards()
+    }
+
+    private fun loadCards(): List<ReviewCard> = runCatching {
+        val arr = Json.parseToJsonElement(prefs.getString("cards", "[]") ?: "[]") as JsonArray
+        arr.mapNotNull { e ->
+            val o = e as? JsonObject ?: return@mapNotNull null
+            ReviewCard(
+                word = o.s("w") ?: return@mapNotNull null,
+                lang = o.s("l") ?: "ja",
+                lessonId = o.s("s").orEmpty(),
+                reading = o.s("r").orEmpty(),
+                meaning = o.s("m").orEmpty(),
+                example = o.s("x").orEmpty(),
+                exampleZh = o.s("xz").orEmpty(),
+                level = o.int("lv") ?: 0,
+                due = o["due"].str()?.toLongOrNull() ?: 0L,
+            )
+        }
+    }.getOrElse { emptyList() }
+
+    private fun saveCards() {
+        val arr = JsonArray(cards.map {
+            JsonObject(
+                mapOf(
+                    "w" to JsonPrimitive(it.word), "l" to JsonPrimitive(it.lang), "s" to JsonPrimitive(it.lessonId),
+                    "r" to JsonPrimitive(it.reading), "m" to JsonPrimitive(it.meaning), "x" to JsonPrimitive(it.example),
+                    "xz" to JsonPrimitive(it.exampleZh), "lv" to JsonPrimitive(it.level), "due" to JsonPrimitive(it.due),
+                )
+            )
+        })
+        prefs.edit().putString("cards", arr.toString()).apply()
+    }
+
+    companion object {
+        val INTERVALS = intArrayOf(1, 3, 7, 15, 30)
+    }
+}

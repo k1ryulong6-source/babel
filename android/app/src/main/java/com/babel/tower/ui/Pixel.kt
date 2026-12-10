@@ -1,0 +1,263 @@
+package com.babel.tower.ui
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.composed
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.TextUnit
+import androidx.compose.ui.unit.sp
+import com.babel.tower.R
+import kotlin.math.max
+import kotlin.math.roundToInt
+
+/** Colours of the v4 daytime design (see app-design/pixel-gen-v4/clean.py). */
+object C {
+    val Out = Color(0xFF3B2340)
+    val Shadow = Color(0xFF1C1028)
+    val Paper = Color(0xFFFFF3D6)
+    val PaperEdge = Color(0xFFE9CFA2)
+    val Note = Color(0xFFFFE6BC)
+    val NoteEdge = Color(0xFFE0B67E)
+    val Portrait = Color(0xFFFFE3B0)
+    val Ink = Color(0xFF3B2340)
+    val Sub = Color(0xFF8A6458)
+    val Dash = Color(0xFFC9A884)
+    val Wall = Color(0xFFB57D66)
+    val Sky = Color(0xFF69B9E0)
+    val Grass = Color(0xFF2E6A3E)
+    val Floor = Color(0xFFB87A42)
+    val Good = Color(0xFF3E9A4E)
+    val Bad = Color(0xFFB8483A)
+    val Gold = Color(0xFFFFE27A)
+    val Brick = listOf(Color(0xFFF09A6A), Color(0xFFDB7148), Color(0xFFB6503F), Color(0xFF86394A))
+}
+
+data class BtnPal(val base: Color, val light: Color, val dark: Color, val text: Color = Color.White)
+
+object Pal {
+    val Orange = BtnPal(Color(0xFFF28A2E), Color(0xFFFFC15E), Color(0xFFC25A1E))
+    val Cream = BtnPal(Color(0xFFFFF3D6), Color(0xFFFFFFFF), Color(0xFFE9CFA2), C.Ink)
+    val Red = BtnPal(Color(0xFFF27A6A), Color(0xFFFFAA9A), Color(0xFFB8483A))
+    val Green = BtnPal(Color(0xFF6CCB6A), Color(0xFFA8EE96), Color(0xFF3E9A4E))
+    val Yellow = BtnPal(Color(0xFFFFC93C), Color(0xFFFFE98A), Color(0xFFD0981E), C.Ink)
+    val Gray = BtnPal(Color(0xFFD8CBB8), Color(0xFFEDE3D3), Color(0xFFB0A08C), Color(0xFF8A7A6A))
+    fun lang(code: String) = when (code) {
+        "ja" -> BtnPal(Color(0xFFE2584E), Color(0xFFFF8A7A), Color(0xFFA8323A))
+        "es" -> BtnPal(Color(0xFFF2A23A), Color(0xFFFFCB6E), Color(0xFFC2741E))
+        else -> BtnPal(Color(0xFF4F7BD8), Color(0xFF86A8F0), Color(0xFF2E54A8))
+    }
+}
+
+/** Device pixels per art pixel (the v4 art is 195 art px wide). Always a whole number. */
+val LocalU = staticCompositionLocalOf { 4f }
+
+val PixelFont = FontFamily(Font(R.font.fusion_pixel))
+
+/** n art pixels as Dp. */
+@Composable
+fun up(n: Number): Dp = with(LocalDensity.current) { (n.toFloat() * LocalU.current).toDp() }
+
+/** A pixel-font size that lands on a whole multiple of the font's 12px grid, close to [dp]. */
+@Composable
+fun pixelSize(dp: Float): TextUnit {
+    val d = LocalDensity.current
+    val k = max(1, (dp * d.density / 12f).roundToInt())
+    return (12f * k / (d.density * d.fontScale)).sp
+}
+
+@Composable
+fun pixelStyle(dp: Float = 14f, color: Color = C.Ink, shadow: Boolean = false): TextStyle {
+    val size = pixelSize(dp)
+    val u = LocalU.current
+    return TextStyle(
+        fontFamily = PixelFont, fontSize = size, lineHeight = size * 1.25f, color = color,
+        shadow = if (shadow) Shadow(C.Out, Offset(u * 0.75f, u * 0.75f), 0f) else null,
+    )
+}
+
+/** Body text (long Chinese explanations, sentences) stays in the system font. */
+fun bodyStyle(size: Float = 15f, color: Color = C.Ink, bold: Boolean = false) = TextStyle(
+    fontSize = size.sp, lineHeight = (size * 1.5f).sp, color = color,
+    fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal,
+)
+
+/** Fills a w×h art-pixel rect whose corners are stepped by [cut] (one entry per row from the edge). */
+fun DrawScope.stepRect(x: Float, y: Float, w: Int, h: Int, u: Float, cut: IntArray, color: Color) {
+    if (w <= 0 || h <= 0) return
+    val n = cut.size
+    if (h < 2 * n + 1) {
+        drawRect(color, Offset(x, y), Size(w * u, h * u)); return
+    }
+    for (k in 0 until n) {
+        val c = cut[k]
+        drawRect(color, Offset(x + c * u, y + k * u), Size((w - 2 * c) * u, u))
+        drawRect(color, Offset(x + c * u, y + (h - 1 - k) * u), Size((w - 2 * c) * u, u))
+    }
+    drawRect(color, Offset(x, y + n * u), Size(w * u, (h - 2 * n) * u))
+}
+
+private val PANEL_CUT = intArrayOf(3, 1, 1)
+private val BTN_CUT = intArrayOf(2, 1)
+
+/** Chunky panel: 2px dark ring with stepped corners, bevel and a hard drop shadow. */
+fun Modifier.pixelPanel(
+    fill: Color = C.Paper,
+    edge: Color = C.PaperEdge,
+    light: Color = Color.White,
+    ring: Color = C.Out,
+    shadow: Boolean = true,
+): Modifier = composed {
+    val u = LocalU.current
+    drawBehind {
+        val w = (size.width / u).toInt()
+        val h = (size.height / u).toInt()
+        if (w < 8 || h < 8) return@drawBehind
+        if (shadow) stepRect(2 * u, 3 * u, w, h, u, PANEL_CUT, C.Shadow)
+        stepRect(0f, 0f, w, h, u, PANEL_CUT, ring)
+        stepRect(2 * u, 2 * u, w - 4, h - 4, u, PANEL_CUT, fill)
+        drawRect(light, Offset(4 * u, 2 * u), Size((w - 8) * u, u))
+        drawRect(edge, Offset(4 * u, (h - 4) * u), Size((w - 8) * u, 2 * u))
+    }
+}
+
+/** Flat inset box (example sentences, answers, inputs): 1px ring, no shadow. */
+fun Modifier.pixelNote(fill: Color = C.Note, ring: Color = C.NoteEdge): Modifier = composed {
+    val u = LocalU.current
+    drawBehind {
+        val w = (size.width / u).toInt()
+        val h = (size.height / u).toInt()
+        if (w < 4 || h < 4) return@drawBehind
+        stepRect(0f, 0f, w, h, u, intArrayOf(1), ring)
+        stepRect(u, u, w - 2, h - 2, u, intArrayOf(), fill)
+        drawRect(Color.White, Offset(u, u), Size((w - 2) * u, u))
+    }
+}
+
+private fun DrawScope.buttonBody(w: Int, h: Int, u: Float, pal: BtnPal) {
+    stepRect(0f, 0f, w, h, u, BTN_CUT, C.Out)
+    stepRect(2 * u, 2 * u, w - 4, h - 4, u, BTN_CUT, pal.base)
+    clipRect(top = (h - 6) * u) { stepRect(2 * u, 2 * u, w - 4, h - 4, u, BTN_CUT, pal.dark) }
+    drawRect(pal.light, Offset(4 * u, 3 * u), Size((w - 8) * u, u))
+    drawRect(pal.light, Offset(3 * u, 4 * u), Size(2 * u, u))
+    drawRect(Color.White, Offset((w - 6) * u, 4 * u), Size(u, u))
+    drawRect(Color.White, Offset((w - 8) * u, 4 * u), Size(u, u))
+}
+
+/** Chunky button that sinks 2 art px when pressed. */
+@Composable
+fun PixelButton(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    pal: BtnPal = Pal.Orange,
+    enabled: Boolean = true,
+    raised: Boolean = true,
+    content: @Composable BoxScope.() -> Unit,
+) {
+    val u = LocalU.current
+    val src = remember { MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val sink = if (pressed || !raised) 2 else 0
+    val p = if (enabled) pal else Pal.Gray
+    Box(
+        modifier
+            .clickable(src, indication = null, enabled = enabled, onClick = onClick)
+            .drawBehind {
+                val w = (size.width / u).toInt()
+                val h = (size.height / u).toInt() - 2
+                if (w < 8 || h < 8) return@drawBehind
+                if (sink == 0) drawRect(C.Shadow, Offset(u, h * u), Size((w - 2) * u, 2 * u))
+                translate(top = sink * u) { buttonBody(w, h, u, p) }
+            }
+            .offset { IntOffset(0, (sink * u).toInt()) }
+            .padding(start = up(6), end = up(6), top = up(4), bottom = up(9)),
+        contentAlignment = Alignment.Center,
+        content = content,
+    )
+}
+
+/** Draws a character-map sprite (see FOREMAN) at the current art-pixel scale. */
+@Composable
+fun Sprite(rows: List<String>, pal: Map<Char, Color>, modifier: Modifier = Modifier, scale: Int = 1) {
+    val u = LocalU.current * scale
+    val w = rows.maxOf { it.length }
+    Canvas(modifier.size(with(LocalDensity.current) { (w * u).toDp() }, with(LocalDensity.current) { (rows.size * u).toDp() })) {
+        rows.forEachIndexed { j, row ->
+            row.forEachIndexed { i, ch ->
+                pal[ch]?.let { drawRect(it, Offset(i * u, j * u), Size(u, u)) }
+            }
+        }
+    }
+}
+
+val FOREMAN = listOf(
+    ".....kkkkkkkk.......",
+    "...kkYYYYYYYYkk.....",
+    "..kYYwYYYYYYYYYk....",
+    "..kYwYYYYYYYYYYk....",
+    ".kYYYYYYYYYYYYYYk...",
+    "kkkkkkkkkkkkkkkkkk..",
+    ".kSSSSSSSSSSSSSSk...",
+    ".kSSkkSSSSSSkkSSk...",
+    ".kSSweSSSSSSweSSk...",
+    "kSSSSSSSnnSSSSSSSk..",
+    "kSsSSSSnnnnSSSSsSk..",
+    ".kSSMMMMMMMMMMSSk...",
+    ".kSSMMMkkkkMMMMSk...",
+    "..kSSSSSkkSSSSSk....",
+    "...kkSSSSSSSSkk.....",
+    "....kBBkkkkkBBk.....",
+    "..kkBBBBOOOBBBBkk...",
+    ".kBBBBBBOOOBBBBBBk..",
+    ".kBBbBBBBOBBBBbBBk..",
+    ".kBBbBBBBBBBBBbBBk..",
+)
+val FOREMAN_PAL = mapOf(
+    'k' to Color(0xFF3B2340), 'Y' to Color(0xFFFFC93C), 'w' to Color(0xFFFFF3B0), 'S' to Color(0xFFFFC9A0),
+    's' to Color(0xFFFF9A8A), 'n' to Color(0xFFE89A78), 'M' to Color(0xFFF4F0EA), 'e' to Color(0xFF2A1830),
+    'B' to Color(0xFF3E6FC8), 'b' to Color(0xFF6A95E8), 'O' to Color(0xFFF28A2E),
+)
+
+/** Foreman portrait in its framed box (24×24 art px). */
+@Composable
+fun ForemanPortrait(modifier: Modifier = Modifier) {
+    Box(modifier.size(up(24)).pixelNote(C.Portrait, C.Out), contentAlignment = Alignment.Center) {
+        Sprite(FOREMAN, FOREMAN_PAL, Modifier.offset(x = up(1)))
+    }
+}
+
+/** Little pixel icons used on the hotbar and buttons. */
+object Icons {
+    val TOWER = listOf("...kk...", "..kYYk..", ".kYYYYk.", ".kYkkYk.", ".kYYYYk.", "kYYkkYYk", "kYYYYYYk", "kkkkkkkk")
+    val BOOK = listOf("kkkk.kkk", "kWWkkWWk", "kWWkkWWk", "kWWkkWWk", "kWWkkWWk", "kWWkkWWk", "kkkkkkkk", "........")
+    val TROWEL = listOf("....kkk.", "...kWWWk", "..kWWWk.", ".kWWWk..", "..kkk...", ".kO.....", "kO......", "k.......")
+    val GLASS = listOf(".kkkk...", "kWWWWk..", "kWWWWk..", "kWWWWk..", ".kkkkO..", ".....kO.", "......kO", ".......k")
+    val SPEAK = listOf("...k....", "..kk.k..", "kkWk..k.", "kWWk.k.k", "kWWk.k.k", "kkWk..k.", "..kk.k..", "...k....")
+    val pal = mapOf('k' to C.Out, 'Y' to Color(0xFFF09A6A), 'W' to Color.White, 'O' to Color(0xFFF28A2E))
+}

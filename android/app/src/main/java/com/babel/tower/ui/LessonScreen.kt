@@ -1,0 +1,513 @@
+package com.babel.tower.ui
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextOverflow
+import com.babel.tower.data.Lesson
+import com.babel.tower.data.UnitInfo
+import com.babel.tower.data.arr
+import com.babel.tower.data.int
+import com.babel.tower.data.normFill
+import com.babel.tower.data.normOrder
+import com.babel.tower.data.normTranslate
+import com.babel.tower.data.obj
+import com.babel.tower.data.rows
+import com.babel.tower.data.s
+import com.babel.tower.data.str
+import com.babel.tower.data.strList
+import com.babel.tower.data.stripHtml
+import kotlinx.serialization.json.JsonObject
+
+/** Answer state of one page; kept for the whole lesson so paging back shows what was answered. */
+class StepUi {
+    var choice by mutableIntStateOf(-1)
+    var text by mutableStateOf("")
+    var submitted by mutableStateOf(false)
+    var correct by mutableStateOf<Boolean?>(null)
+    var hint by mutableStateOf<String?>(null)
+    var showZh by mutableStateOf(false)
+    val order = mutableStateListOf<Int>()
+    val checks = mutableStateListOf<Boolean>()
+}
+
+private val INPUT = setOf("f", "rw", "tr", "dict", "free", "write", "o")
+private val CHOICE = setOf("c")
+
+/** The part of a step that asks something: the step itself, or a teach step's embedded `ask`. */
+fun questionOf(step: JsonObject): JsonObject? = when (step.s("t")) {
+    in CHOICE, in INPUT -> step
+    "teach" -> step.obj("ask")
+    else -> null
+}
+
+private fun regexes(q: JsonObject, key: String, label: String): List<Pair<Regex?, String>> =
+    q.arr(key)?.mapNotNull { e ->
+        val o = e as? JsonObject ?: return@mapNotNull null
+        val re = o.s("re")?.let { runCatching { Regex(it) }.getOrNull() }
+        re to (o.s(label) ?: "")
+    } ?: emptyList()
+
+fun evaluate(q: JsonObject, s: StepUi) {
+    val t = q.s("t")
+    val text = if (t == "o") orderText(q, s) else s.text.trim()
+    val answers = q["a"].strList()
+    val needs = regexes(q, "need", "label")
+    s.checks.clear()
+    s.checks.addAll(needs.map { it.first?.containsMatchIn(text) ?: false })
+    s.correct = when (t) {
+        "f" -> answers.any { normFill(it) == normFill(text) }
+        "o" -> normOrder(text) == normOrder(q.s("a").orEmpty())
+        "free", "write" -> s.checks.all { it }
+        "dict" -> answers.any { normTranslate(it) == normTranslate(text) }
+        else -> answers.any { normTranslate(it) == normTranslate(text) } || (needs.isNotEmpty() && s.checks.all { it })
+    }
+    s.hint = if (s.correct == true) null else regexes(q, "errs", "hint").firstOrNull { it.first?.containsMatchIn(text) == true }?.second
+    s.submitted = true
+}
+
+private fun orderText(q: JsonObject, s: StepUi): String {
+    val pieces = q["p"].strList()
+    return s.order.joinToString(" ") { pieces.getOrElse(it) { "" } }
+}
+
+fun needsAnswer(q: JsonObject?, s: StepUi) = q != null && !s.submitted
+
+@Composable
+fun LessonScreen(model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int = 0) {
+    var lesson by remember { mutableStateOf<Lesson?>(null) }
+    LaunchedEffect(unit.id, index) { lesson = model.repo.loadUnit(unit)?.lessons?.getOrNull(index) }
+    val l = lesson
+    Box(Modifier.fillMaxSize()) {
+        RoomBackground()
+        if (l == null) {
+            Text("正在搬砖…", style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
+        } else {
+            LessonBody(model, unit, l, onClose, onFinish, startPage)
+        }
+    }
+}
+
+@Composable
+private fun LessonBody(model: AppModel, unit: UnitInfo, lesson: Lesson, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int) {
+    val steps = remember(lesson.id) { lesson.raw.arr("steps")?.mapNotNull { it as? JsonObject }.orEmpty() }
+    val states = remember(lesson.id) { List(steps.size) { StepUi() } }
+    var page by remember(lesson.id) { mutableIntStateOf(startPage.coerceIn(0, maxOf(0, steps.size - 1))) }
+    var skipAsk by remember { mutableStateOf(false) }
+    val lang = unit.lang
+    if (steps.isEmpty()) {
+        Text("这一课还没有内容。", style = pixelStyle(14f, Color.White, shadow = true)); return
+    }
+    val step = steps[page]
+    val st = states[page]
+    val q = questionOf(step)
+
+    Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding().padding(bottom = up(3))) {
+        // top bar: close, step bricks, counter
+        Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(6), top = up(4)), verticalAlignment = Alignment.CenterVertically) {
+            PixelButton(onClose, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Text("×", style = pixelStyle(14f)) }
+            Spacer(Modifier.width(up(4)))
+            StepBricks(steps, states, page, Modifier.weight(1f).height(up(8)))
+            Spacer(Modifier.width(up(4)))
+            Text("${page + 1}/${steps.size}", style = pixelStyle(11f, Color.White, shadow = true))
+        }
+        Row(Modifier.fillMaxWidth().padding(horizontal = up(6), vertical = up(3)), verticalAlignment = Alignment.CenterVertically) {
+            Text(lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            Text("跳过", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true), modifier = Modifier.clickable { skipAsk = true }.padding(up(2)))
+        }
+        key(page) {
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(6))) {
+                Column(Modifier.fillMaxWidth().pixelPanel().padding(start = up(8), end = up(8), top = up(7), bottom = up(9))) {
+                    StepHeader(step)
+                    StepContent(step, st, states, steps, lang, model)
+                }
+                if (q != null && st.submitted) {
+                    Spacer(Modifier.height(up(6)))
+                    Feedback(q, st, onRetry = if (q.s("t") in INPUT && st.correct != true) ({ st.submitted = false; st.hint = null }) else null)
+                }
+                Spacer(Modifier.height(up(6)))
+            }
+        }
+        // bottom: back + main action
+        Row(Modifier.fillMaxWidth().padding(horizontal = up(6)), horizontalArrangement = Arrangement.spacedBy(up(4))) {
+            PixelButton({ if (page > 0) page-- }, Modifier.weight(0.38f).height(up(28)), pal = Pal.Cream, enabled = page > 0) {
+                Text("上一步", style = pixelStyle(13f, if (page > 0) C.Ink else Color(0xFF8A7A6A)))
+            }
+            val last = page == steps.size - 1
+            val waiting = needsAnswer(q, st)
+            val isChoice = q?.s("t") in CHOICE
+            val canCheck = when {
+                !waiting -> true
+                isChoice -> false
+                q?.s("t") == "o" -> st.order.size == q["p"].strList().size
+                else -> st.text.isNotBlank()
+            }
+            val label = when {
+                waiting && isChoice -> "先选一个"
+                waiting -> "检查"
+                last -> "砌上这块砖"
+                else -> "继续"
+            }
+            PixelButton(
+                {
+                    when {
+                        waiting && q != null -> evaluate(q, st)
+                        last -> onFinish(lesson)
+                        else -> page++
+                    }
+                },
+                Modifier.weight(0.62f).height(up(28)), enabled = canCheck,
+                pal = if (!waiting && st.correct == false) Pal.Orange else if (last && !waiting) Pal.Green else Pal.Orange,
+            ) { Text(label, style = pixelStyle(14f, Color.White, shadow = true)) }
+        }
+    }
+    if (skipAsk) SkipDialog(onDismiss = { skipAsk = false }, onSkip = { skipAsk = false; onFinish(lesson) }, onLater = { skipAsk = false; onClose() })
+}
+
+@Composable
+private fun StepBricks(steps: List<JsonObject>, states: List<StepUi>, page: Int, modifier: Modifier) {
+    val u = LocalU.current
+    Canvas(modifier) {
+        val n = steps.size
+        val wArt = (size.width / u).toInt()
+        val bw = maxOf(2, wArt / n - 1)
+        for (i in 0 until n) {
+            val x = i * (bw + 1) * u
+            val s = states[i]
+            val col = when {
+                i == page -> listOf(Color.White, C.Gold)
+                s.correct == false -> listOf(Color(0xFF5A2A3A), Color(0xFF86394A))
+                i < page || s.submitted -> listOf(C.Out, C.Brick[1])
+                else -> null
+            }
+            if (col == null) {
+                drawRect(Color(0x66FFFFFF), Offset(x, 3 * u), Size(bw * u, 2 * u))
+            } else {
+                drawRect(col[0], Offset(x, 0f), Size(bw * u, 7 * u))
+                drawRect(col[1], Offset(x + u, u), Size((bw - 2).coerceAtLeast(1) * u, 5 * u))
+            }
+        }
+    }
+}
+
+@Composable
+private fun StepHeader(step: JsonObject) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        val act = step.s("act") ?: when (step.s("t")) { "teach" -> "理解"; else -> "练习" }
+        val (bg, fg) = when (step.s("sec")) {
+            "retrieve" -> Color(0xFF4F7BD8) to Color.White
+            "input" -> Color(0xFF56B85C) to Color.White
+            "notice" -> Color(0xFFF2A23A) to Color.White
+            "practice" -> Color(0xFFE2584E) to Color.White
+            "output" -> Color(0xFF8A5AC8) to Color.White
+            else -> Color(0xFF9A6038) to Color.White
+        }
+        Tag(act, bg, textColor = fg)
+        step.s("ctx")?.let {
+            Spacer(Modifier.width(up(3)))
+            Text("情境：$it", style = bodyStyle(12f, C.Sub), maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+    }
+    Spacer(Modifier.height(up(5)))
+}
+
+@Composable
+private fun Lines(lines: List<List<String>>, st: StepUi, lang: String, model: AppModel) {
+    Column(Modifier.fillMaxWidth().pixelNote().padding(horizontal = up(5), vertical = up(4))) {
+        lines.forEach { row ->
+            val target = row.getOrElse(0) { "" }
+            val zh = row.getOrElse(1) { "" }
+            Row(Modifier.padding(vertical = up(1)), verticalAlignment = Alignment.Top) {
+                Column(Modifier.weight(1f)) {
+                    Text(rich(target), style = bodyStyle(16f))
+                    if (st.showZh && zh.isNotBlank()) Text(rich(zh), style = bodyStyle(13f, C.Sub))
+                }
+                Spacer(Modifier.width(up(3)))
+                SpeakButton { model.speaker.say(target, lang) }
+            }
+        }
+        if (lines.any { it.size > 1 && it[1].isNotBlank() }) {
+            Text(
+                if (st.showZh) "收起译文" else "看译文",
+                style = pixelStyle(11f, C.Sub), modifier = Modifier.clickable { st.showZh = !st.showZh }.padding(top = up(2)),
+            )
+        }
+    }
+    Spacer(Modifier.height(up(5)))
+}
+
+@Composable
+private fun StepContent(step: JsonObject, st: StepUi, states: List<StepUi>, steps: List<JsonObject>, lang: String, model: AppModel) {
+    val t = step.s("t")
+    step["lines"].rows().takeIf { it.isNotEmpty() }?.let { Lines(it, st, lang, model) }
+    when (t) {
+        "teach" -> {
+            step.s("title")?.let { Text(it, style = pixelStyle(15f)); Spacer(Modifier.height(up(3))) }
+            step["body"].strList().forEach { Text(rich(it), style = bodyStyle(15f), modifier = Modifier.padding(bottom = up(3))) }
+            val ex = step["ex"].rows() + step["ex2"].rows()
+            if (ex.isNotEmpty()) {
+                Spacer(Modifier.height(up(2)))
+                Column(Modifier.fillMaxWidth().pixelNote().padding(horizontal = up(5), vertical = up(4))) {
+                    Text("例句", style = pixelStyle(11f, C.Sub))
+                    ex.forEach { row ->
+                        Row(Modifier.padding(vertical = up(1)), verticalAlignment = Alignment.Top) {
+                            Column(Modifier.weight(1f)) {
+                                Text(rich(row.getOrElse(0) { "" }), style = bodyStyle(15f))
+                                row.getOrNull(1)?.takeIf { it.isNotBlank() }?.let { Text(rich(it), style = bodyStyle(13f, C.Sub)) }
+                            }
+                            SpeakButton { model.speaker.say(row.getOrElse(0) { "" }, lang) }
+                        }
+                    }
+                }
+            }
+            val errs = step["err"].rows()
+            if (errs.isNotEmpty()) {
+                Spacer(Modifier.height(up(4)))
+                Text("常见错误", style = pixelStyle(11f, C.Sub))
+                errs.forEach { e ->
+                    Column(Modifier.padding(vertical = up(1))) {
+                        Text("✗ " + stripHtml(e.getOrElse(0) { "" }), style = bodyStyle(14f, C.Bad))
+                        Text("✓ " + stripHtml(e.getOrElse(1) { "" }), style = bodyStyle(14f, C.Good))
+                        e.getOrNull(2)?.takeIf { it.isNotBlank() }?.let { Text(it, style = bodyStyle(12f, C.Sub)) }
+                    }
+                }
+            }
+            step.obj("ask")?.let { ask ->
+                Spacer(Modifier.height(up(6)))
+                Box(Modifier.fillMaxWidth().height(up(1)).background(C.PaperEdge))
+                Spacer(Modifier.height(up(5)))
+                Text("马上试试", style = pixelStyle(11f, C.Sub))
+                Spacer(Modifier.height(up(2)))
+                Question(ask, st, lang, model)
+            }
+        }
+        "revise" -> {
+            val of = step.s("of")
+            val srcIdx = steps.indexOfFirst { it.s("id") == of }
+            step.s("ins")?.let { Text(it, style = bodyStyle(14f)); Spacer(Modifier.height(up(4))) }
+            val items = step["check"].strList()
+            if (st.checks.size != items.size) { st.checks.clear(); st.checks.addAll(items.map { false }) }
+            items.forEachIndexed { i, c ->
+                Row(Modifier.fillMaxWidth().clickable { st.checks[i] = !st.checks[i] }.padding(vertical = up(1)), verticalAlignment = Alignment.CenterVertically) {
+                    Box(Modifier.size(up(9)).pixelNote(if (st.checks.getOrElse(i) { false }) Color(0xFF6CCB6A) else Color.White, C.Out), contentAlignment = Alignment.Center) {
+                        if (st.checks.getOrElse(i) { false }) Text("✓", style = pixelStyle(9f, Color.White))
+                    }
+                    Spacer(Modifier.width(up(4)))
+                    Text(c, style = bodyStyle(14f))
+                }
+            }
+            if (srcIdx >= 0) {
+                Spacer(Modifier.height(up(5)))
+                Text("你写的（可以直接改）", style = pixelStyle(11f, C.Sub))
+                Spacer(Modifier.height(up(2)))
+                InputBox(states[srcIdx].text, { states[srcIdx].text = it }, enabled = true, minLines = 4)
+            }
+        }
+        in CHOICE, in INPUT -> Question(step, st, lang, model)
+        else -> Text(stripHtml(step.toString()), style = bodyStyle(13f, C.Sub))
+    }
+}
+
+@Composable
+private fun InputBox(value: String, onChange: (String) -> Unit, enabled: Boolean, minLines: Int = 1, placeholder: String = "在这里输入") {
+    BasicTextField(
+        value, onChange, enabled = enabled, textStyle = bodyStyle(16f), minLines = minLines,
+        modifier = Modifier.fillMaxWidth().heightIn(min = up(20)).pixelNote(if (enabled) Color.White else C.Note, C.Out).padding(horizontal = up(4), vertical = up(4)),
+        decorationBox = { inner -> Box { if (value.isEmpty()) Text(placeholder, style = bodyStyle(16f, C.Dash)); inner() } },
+    )
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
+    val t = q.s("t")
+    q.s("say")?.let { say ->
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = up(4))) {
+            SpeakButton { model.speaker.say(say, lang) }
+            Spacer(Modifier.width(up(4)))
+            Text(if (st.submitted) say else "先听，再回答（点喇叭可以重播）", style = bodyStyle(14f, if (st.submitted) C.Ink else C.Sub), modifier = Modifier.weight(1f))
+        }
+        LaunchedEffect(say) { model.speaker.say(say, lang) }
+    }
+    when (t) {
+        "dict" -> {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                SpeakButton { model.speaker.say(q.s("a") ?: q["a"].strList().firstOrNull().orEmpty(), lang) }
+                Spacer(Modifier.width(up(4)))
+                Text("听写：听句子，把它写下来", style = pixelStyle(13f), modifier = Modifier.weight(1f))
+            }
+            q.s("zh")?.let { Text("提示：$it", style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2))) }
+        }
+        "tr" -> {
+            Text("翻译成${com.babel.tower.data.Langs.long(lang)}", style = pixelStyle(11f, C.Sub))
+            Text(q.s("zh").orEmpty(), style = bodyStyle(17f, bold = true))
+        }
+        "write" -> {
+            Text(rich(q.s("prompt").orEmpty()), style = bodyStyle(15f))
+            val needs = regexes(q, "need", "label")
+            if (needs.isNotEmpty() && !st.submitted) {
+                Spacer(Modifier.height(up(3)))
+                needs.forEach { Text("· ${it.second}", style = bodyStyle(13f, C.Sub)) }
+            }
+        }
+        else -> q.s("q")?.let { Text(rich(it), style = bodyStyle(17f, bold = t != "rw")) }
+    }
+    q.s("ins")?.let { Text(it, style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2))) }
+    Spacer(Modifier.height(up(5)))
+
+    when (t) {
+        "c" -> {
+            val opts = q["o"].strList()
+            val ans = q.int("a") ?: 0
+            opts.forEachIndexed { i, o ->
+                val pal = when {
+                    !st.submitted -> Pal.Cream
+                    i == ans -> Pal.Green
+                    i == st.choice -> Pal.Red
+                    else -> Pal.Cream
+                }
+                PixelButton(
+                    { if (!st.submitted) { st.choice = i; st.correct = i == ans; st.submitted = true } },
+                    Modifier.fillMaxWidth().heightIn(min = up(24)).padding(bottom = up(3)), pal = pal,
+                    raised = !(st.submitted && (i == ans || i == st.choice)),
+                ) {
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Text("ABCDEF".getOrElse(i) { ' ' }.toString(), style = pixelStyle(12f, if (pal == Pal.Cream) C.Sub else Color.White))
+                        Spacer(Modifier.width(up(4)))
+                        Text(rich(o), style = bodyStyle(15f, if (pal == Pal.Cream) C.Ink else Color.White), modifier = Modifier.weight(1f))
+                        if (st.submitted && i == ans) Text("✓", style = pixelStyle(13f, Color.White))
+                        else if (st.submitted && i == st.choice) Text("✗", style = pixelStyle(13f, Color.White))
+                    }
+                }
+            }
+        }
+        "o" -> {
+            val pieces = q["p"].strList()
+            Column(Modifier.fillMaxWidth().heightIn(min = up(20)).pixelNote(Color.White, C.Out).padding(up(4))) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalArrangement = Arrangement.spacedBy(up(2))) {
+                    st.order.toList().forEach { idx ->
+                        Chip(pieces.getOrElse(idx) { "" }, Pal.Orange) { if (!st.submitted) st.order.remove(idx) }
+                    }
+                }
+            }
+            Spacer(Modifier.height(up(4)))
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalArrangement = Arrangement.spacedBy(up(2))) {
+                pieces.forEachIndexed { i, p ->
+                    if (i !in st.order) Chip(p, Pal.Cream) { if (!st.submitted) st.order.add(i) }
+                }
+            }
+        }
+        else -> InputBox(
+            st.text, { st.text = it }, enabled = !st.submitted,
+            minLines = if (t == "free" || t == "write") 4 else 2,
+            placeholder = if (t == "f") "填空" else "在这里输入",
+        )
+    }
+}
+
+@Composable
+private fun Chip(text: String, pal: BtnPal, onClick: () -> Unit) {
+    PixelButton(onClick, Modifier.heightIn(min = up(22)), pal = pal) {
+        Text(text, style = bodyStyle(15f, pal.text))
+    }
+}
+
+@Composable
+private fun Feedback(q: JsonObject, st: StepUi, onRetry: (() -> Unit)?) {
+    val t = q.s("t")
+    val ok = st.correct == true
+    Column(Modifier.fillMaxWidth().pixelPanel().padding(start = up(8), end = up(8), top = up(7), bottom = up(9))) {
+        ForemanSays {
+            Text(
+                when {
+                    t == "free" || t == "write" -> if (ok) "要点都写到了！" else "对照下面的要点再看看。"
+                    ok -> "砌得稳！"
+                    else -> "这块砖歪了一点。"
+                },
+                style = pixelStyle(14f, if (ok) C.Good else C.Bad),
+            )
+            if (t == "c") {
+                val why = q["why"].strList()
+                val ans = q.int("a") ?: 0
+                why.getOrNull(st.choice)?.let { Text(rich(it), style = bodyStyle(14f)) }
+                if (!ok) why.getOrNull(ans)?.let { Text(rich("正确：$it"), style = bodyStyle(14f, C.Good)) }
+            }
+            st.hint?.let { Text(it, style = bodyStyle(14f, C.Bad)) }
+        }
+        val needs = regexes(q, "need", "label")
+        if (needs.isNotEmpty() && t != "c" && t != "f") {
+            Spacer(Modifier.height(up(4)))
+            needs.forEachIndexed { i, (_, label) ->
+                val pass = st.checks.getOrElse(i) { false }
+                Text((if (pass) "✓ " else "✗ ") + label, style = bodyStyle(13f, if (pass) C.Good else C.Bad))
+            }
+        }
+        val model = q.s("model") ?: if (t != "c" && !ok) (q.s("a") ?: q["a"].strList().firstOrNull()) else null
+        if (model != null) {
+            Spacer(Modifier.height(up(4)))
+            Column(Modifier.fillMaxWidth().pixelNote().padding(up(4))) {
+                Text(if (q.s("model") != null) "参考写法" else "参考答案", style = pixelStyle(11f, C.Sub))
+                Text(rich(model), style = bodyStyle(15f))
+            }
+        }
+        q.s("e")?.let {
+            Spacer(Modifier.height(up(3)))
+            Text(rich(it), style = bodyStyle(13f, C.Sub))
+        }
+        if (onRetry != null) {
+            Spacer(Modifier.height(up(4)))
+            PixelButton(onRetry, Modifier.fillMaxWidth().height(up(22)), pal = Pal.Cream) { Text("改一改再交", style = pixelStyle(12f)) }
+        }
+    }
+}
+
+@Composable
+private fun SkipDialog(onDismiss: () -> Unit, onSkip: () -> Unit, onLater: () -> Unit) {
+    Box(Modifier.fillMaxSize().background(Color(0x99000000)).clickable(onClick = onDismiss), contentAlignment = Alignment.Center) {
+        Column(Modifier.padding(horizontal = up(12)).fillMaxWidth().pixelPanel().clickable(enabled = false) {}.padding(up(9))) {
+            ForemanSays { Text("这一课要跳过吗？", style = bodyStyle(15f, bold = true)) }
+            Spacer(Modifier.height(up(6)))
+            PixelButton(onSkip, Modifier.fillMaxWidth().height(up(26))) { Text("我已经会了，直接砌上", style = pixelStyle(13f, Color.White, shadow = true)) }
+            Spacer(Modifier.height(up(3)))
+            PixelButton(onLater, Modifier.fillMaxWidth().height(up(26)), pal = Pal.Cream) { Text("以后再学", style = pixelStyle(13f)) }
+            Spacer(Modifier.height(up(3)))
+            PixelButton(onDismiss, Modifier.fillMaxWidth().height(up(26)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }
+        }
+    }
+}

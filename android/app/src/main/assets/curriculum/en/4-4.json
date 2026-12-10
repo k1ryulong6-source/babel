@@ -1,0 +1,6977 @@
+{
+ "id": "en.4.4",
+ "title": "商务写作",
+ "goal": "掌握 C1 商务写作的核心句型：起草含事项、预算上限与期限的决策备忘录审批首句，用 This request covers X and excludes Y 界定范围，用 The trade-off is between X and Y 与 On balance, we recommend X given Y 权衡方案并提出建议，用 X is blocked pending Y 与 Escalate to X if Y remains unresolved by Z 汇报受阻与升级，用 Our records show X, whereas the invoice lists Y 与 We can release payment for X while Y is under review 处理账单差异，并在事故复盘中区分诱因、失效控制与可验收整改承诺。",
+ "lessons": [
+  {
+   "id": "en.4.4.1",
+   "title": "Approval Up to $48,000 by Friday",
+   "goal": "读一份服务器搬迁决策备忘录，学会将首句写成包含事项、预算上限和决策期限的审批请求，并用 This request covers X and excludes Y 界定审批范围；用对 outsource・subcontractor・surcharge・relocation・configure・compatible。",
+   "pre": [
+    "en.2.6.5：合同与公司规定中的截止时间（no later than / by）与审批表达（subject to approval）",
+    "en.4.1.1：用 excludes Y 交代估算排除项"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；句型 B：把决策备忘录的首句写成审批请求（We request approval for / to … up to [预算上限] by [决策期限]），明确审批事项、预算上限和决策期限。句型 C：用 This request covers X and excludes Y 界定本次审批的范围。不涉及方案取舍与推荐理由（见 4.4.2）及受阻升级（见 4.4.3）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 outsource・subcontractor・surcharge・relocation・configure・compatible"
+    },
+    {
+     "id": "B",
+     "can": "把决策备忘录的首句写成审批请求，明确事项、预算上限和决策期限"
+    },
+    {
+     "id": "C",
+     "can": "用 This request covers X and excludes Y 界定本次审批的范围"
+    }
+   ],
+   "core": [
+    "outsource",
+    "subcontractor",
+    "surcharge",
+    "relocation",
+    "configure",
+    "compatible"
+   ],
+   "gloss": [
+    "subsidiary",
+    "allowance",
+    "wire transfer"
+   ],
+   "points": [
+    "词：outsource（外包：outsource X to Y）・subcontractor（分包商）・surcharge（附加费）・relocation（搬迁）・configure（配置系统/设备）・compatible（兼容的：be compatible with）。",
+    "审批请求首句：We request approval to [动作] / for [事项] at a cost of up to [预算上限] by [决策期限]。把“要批什么、最多花多少、什么时候前批”放进第一句，决策人不用翻全文找重点。",
+    "界定范围：This request covers X and excludes Y。covers 与 excludes 均为一般现在时第三人称单数，并列引出纳入项与排除项，防止审批通过后产生范围蔓延。",
+    "常见误区：不说 and except Y（except 不是动词，应用 excludes）；不说 compatible to（应用 compatible with）；截止期限用 by + 日期，不用 until。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在商务通知中，表示“不迟于周五提交”应选哪项？",
+     "o": [
+      "by Friday",
+      "until Friday",
+      "in Friday"
+     ],
+     "a": 0,
+     "why": [
+      "对，by 表示截止时点。",
+      "until 表示动作持续到某时点，不用于单次审批或提交的截止期限。",
+      "星期前不用 in。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The cost estimate is based on current labor rates and ___ (排除) travel expenses.",
+     "a": [
+      "excludes"
+     ],
+     "e": "主语为单数 estimate，一般现在时用 excludes。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句最符合“须经财务批准”的正式商务表达？",
+     "o": [
+      "All purchases over $5,000 are subject to finance approval.",
+      "All purchases over $5,000 are object to finance approval.",
+      "All purchases over $5,000 are subjected for finance approval."
+     ],
+     "a": 0,
+     "why": [
+      "对，be subject to approval 表示须经批准。",
+      "object to 表示反对，词义不对。",
+      "搭配错误，应用 subject to。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份备忘录的首句请求批准哪项预算上限和决策期限？",
+     "o": [
+      "上限 48,000 美元，10 月 18 日前决定",
+      "上限 48,000 美元，11 月 15 日前决定",
+      "上限 55,000 美元，10 月 18 日前决定"
+     ],
+     "a": 0,
+     "why": [
+      "对，首句明确了 up to $48,000 和 by Friday, 18 October。",
+      "11 月 15 日是预计完成搬迁的日期，不是决策期限。",
+      "文中未提 55,000 美元。"
+     ],
+     "lines": [
+      [
+       "MEMO — To: Regional Finance Director | From: Operations Lead",
+       "备忘录 — 致：区域财务总监 | 发自：运营负责人"
+      ],
+      [
+       "We request approval for up to $48,000 by Friday, 18 October, to outsource the relocation of our subsidiary's server room.",
+       "我们申请在 10 月 18 日（周五）前批准最高 48,000 美元的预算，用于外包本公司子公司的机房搬迁工作。"
+      ],
+      [
+       "Completing the move before 15 November avoids a 15% peak-season surcharge from the building operator.",
+       "在 11 月 15 日前完成搬迁可避免大楼运营方收取 15% 的旺季附加费。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "本次审批涵盖哪些内容，排除了哪些内容？",
+     "o": [
+      "涵盖搬迁、分包商安装和系统配置；排除新硬件采购和年度维护费",
+      "涵盖新硬件采购和系统配置；排除搬迁和分包商安装",
+      "涵盖所有机房费用，没有任何排除项"
+     ],
+     "a": 0,
+     "why": [
+      "对，covers 后为三项纳入内容，excludes 后为两项排除内容。",
+      "新硬件采购在 excludes 之后，属于排除项。",
+      "文中明确列出了两项排除内容。"
+     ],
+     "lines": [
+      [
+       "This request covers server transport, subcontractor installation, and system testing, and excludes new hardware purchases and annual maintenance fees.",
+       "本次申请涵盖服务器运输、分包商安装和系统测试，不包含新硬件采购及年度维护费用。"
+      ],
+      [
+       "The selected subcontractor will configure the backup power units so that they remain compatible with our existing monitoring platform.",
+       "选定的分包商将配置备用电源装置，使其与我们现有的监控平台保持兼容。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "员工搬迁津贴（relocation allowance）为什么不在本次审批范围内？",
+     "o": [
+      "它由人力资源部单独预算承担",
+      "子公司已经取消了这项津贴",
+      "分包商同意免费提供这项津贴"
+     ],
+     "a": 0,
+     "why": [
+      "对，文中说明该项由 HR 单独预算支付。",
+      "文中未说取消。",
+      "分包商不负责员工津贴。"
+     ],
+     "lines": [
+      [
+       "Staff relocation allowances are funded under a separate HR budget and are not part of this request.",
+       "员工搬迁津贴由人力资源部单独预算承担，不属于本次申请范围。"
+      ],
+      [
+       "Upon approval, finance will release the initial 40% deposit by wire transfer to lock in the subcontractor's schedule.",
+       "审批通过后，财务部将通过电汇支付 40% 的首期定金，以锁定分包商的档期。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "如果 10 月 18 日之后才批复，会带来什么直接后果？",
+     "o": [
+      "将失去当前报价档期，并可能产生旺季附加费",
+      "子公司必须自行购买新服务器",
+      "现有监控平台将无法开机"
+     ],
+     "a": 0,
+     "why": [
+      "对，延期批复会错过档期锁定并触发附加费。",
+      "文中未提此后果。",
+      "文中未提此后果。"
+     ],
+     "lines": [
+      [
+       "If approval is delayed past 18 October, the subcontractor cannot hold the November slot, and the project will incur the seasonal surcharge.",
+       "如果审批拖延至 10 月 18 日之后，分包商将无法保留 11 月档期，项目也将产生旺季附加费。"
+      ],
+      [
+       "Please confirm your decision by email so we can issue the work order on Monday morning.",
+       "请通过邮件确认您的决定，以便我们在周一上午签发工单。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "备忘录首句“We request approval for up to $48,000 by Friday, 18 October, to outsource the relocation…”同时交代了哪三项核心信息？",
+     "o": [
+      "审批事项、预算上限、决策期限",
+      "项目背景、历史成本、团队名单",
+      "付款方式、分包商地址、合同编号"
+     ],
+     "a": 0,
+     "why": [
+      "对，事项（outsource the relocation）、上限（up to $48,000）、期限（by Friday, 18 October）缺一不可。",
+      "首句不展开背景和名单。",
+      "这些细节放在正文，不挤进首句。"
+     ],
+     "lines": [
+      [
+       "We request approval for up to $48,000 by Friday, 18 October, to outsource the relocation of our subsidiary's server room.",
+       "我们申请在 10 月 18 日（周五）前批准最高 48,000 美元的预算，用于外包本公司子公司的机房搬迁工作。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "句子“This request covers server transport … and excludes new hardware purchases …”中，为什么用 excludes 而不是 except？",
+     "o": [
+      "excludes 是动词，与 covers 并列作谓语；except 通常是介词",
+      "excludes 比 except 更口语化",
+      "except 只能用于人，不能用于费用"
+     ],
+     "a": 0,
+     "why": [
+      "对，and 连接两个并列谓语动词 covers 和 excludes。",
+      "excludes 更正式，且词性不同。",
+      "except 也可用于事物，但此处需要动词。"
+     ],
+     "lines": [
+      [
+       "This request covers server transport, subcontractor installation, and system testing, and excludes new hardware purchases and annual maintenance fees.",
+       "本次申请涵盖服务器运输、分包商安装和系统测试，不包含新硬件采购及年度维护费用。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "决策备忘录首句：审批请求",
+     "ask": {
+      "t": "c",
+      "q": "哪句最适合作为决策备忘录的首句？",
+      "o": [
+       "We request approval to spend up to $15,000 by 5 May to upgrade the warehouse lighting.",
+       "Last year our warehouse lighting had several minor issues that slowed down night shifts.",
+       "We hope you can consider our lighting plan whenever you have time."
+      ],
+      "a": 0,
+      "why": [
+       "对，开门见山写出事项、预算上限和决策期限。",
+       "先讲背景会拖慢决策人抓重点的速度。",
+       "缺少预算上限和明确决策期限。"
+      ]
+     },
+     "body": [
+      "决策备忘录首句应直接提出审批请求：<b>We request approval for [事项] / to [动作]</b>。",
+      "必须写清<b>预算上限</b>（<b>up to $48,000</b> / <b>not to exceed $48,000</b>）与<b>决策期限</b>（<b>by 18 October</b>）。",
+      "把背景和细节留到第二段，确保审阅者读完第一句就知道需要批什么、何时批。"
+     ],
+     "ex": [
+      [
+       "We request approval for up to $12,000 by Tuesday, 9 April, to outsource payroll migration.",
+       "我们申请在 4 月 9 日（周二）前批准最高 12,000 美元的预算，用于外包薪资系统迁移。"
+      ],
+      [
+       "We request approval to hire a subcontractor at a cost of up to €25,000 by 30 June.",
+       "我们申请在 6 月 30 日前批准以不超过 25,000 欧元的费用聘请一名分包商。"
+      ]
+     ],
+     "err": [
+      [
+       "approval until Friday",
+       "approval by Friday",
+       "决策截止期限用 by，不用 until"
+      ],
+      [
+       "up to more than $48,000",
+       "up to $48,000",
+       "up to 已表示“最高不超过”，不与 more than 连用"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "界定审批范围：This request covers X and excludes Y",
+     "ask": {
+      "t": "f",
+      "q": "This request covers site preparation and ___ (排除) ongoing utility charges.",
+      "a": [
+       "excludes"
+      ],
+      "e": "与 covers 并列，用动词第三人称单数 excludes。"
+     },
+     "body": [
+      "用 <b>This request covers X and excludes Y</b> 清晰划定审批边界，避免日后对费用归属产生争议。",
+      "<b>covers</b> 与 <b>excludes</b> 均为动词第三人称单数，后面都接名词或名词短语。",
+      "当纳入项和排除项都较多时，可保持前后短语结构平行，读起来更清晰。"
+     ],
+     "ex": [
+      [
+       "This request covers software licensing and staff training, and excludes hardware replacements.",
+       "本次申请涵盖软件许可和员工培训，不包含硬件更换。"
+      ],
+      [
+       "This request covers the initial relocation and excludes any customs surcharges.",
+       "本次申请涵盖初始搬迁费用，不包含任何海关附加费。"
+      ]
+     ],
+     "err": [
+      [
+       "and excepts maintenance",
+       "and excludes maintenance",
+       "表示“排除”作谓语动词用 excludes，不用 except"
+      ],
+      [
+       "This request cover X",
+       "This request covers X",
+       "主语 this request 为单数，动词加 -s"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The new backup units must be ___ with our existing monitoring platform.",
+      "o": [
+       "compatible",
+       "surcharge",
+       "relocation"
+      ],
+      "a": 0,
+      "why": [
+       "对，be compatible with 表示“与……兼容”。",
+       "surcharge 是名词“附加费”。",
+       "relocation 是名词“搬迁”。"
+      ]
+     },
+     "body": [
+      "<b>outsource</b>（外包：outsource X to a vendor）・<b>subcontractor</b>（分包商）・<b>surcharge</b>（附加费）。",
+      "<b>relocation</b>（搬迁）・<b>configure</b>（配置系统/设备）・<b>compatible</b>（兼容的：be compatible with）。",
+      "读懂：subsidiary（子公司）・allowance（津贴/额度）・wire transfer（电汇）。"
+     ],
+     "ex": [
+      [
+       "We plan to outsource equipment installation to a certified subcontractor.",
+       "我们计划将设备安装外包给一家有资质的分包商。"
+      ],
+      [
+       "Late bookings will incur a 10% surcharge.",
+       "逾期预订将产生 10% 的附加费。"
+      ]
+     ],
+     "err": [
+      [
+       "compatible to the system",
+       "compatible with the system",
+       "compatible 后接介词 with"
+      ],
+      [
+       "outsource work for a vendor",
+       "outsource work to a vendor",
+       "外包给某方用 outsource X to Y"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句的审批范围界定语法完全正确？",
+     "o": [
+      "This request covers delivery and setup, and excludes storage fees.",
+      "This request covers delivery and setup, and excepts storage fees.",
+      "This request cover delivery and setup, and exclude storage fees."
+     ],
+     "a": 0,
+     "why": [
+      "对，covers 与 excludes 动词形式与搭配均正确。",
+      "except 不能这样作动词表示“排除”。",
+      "单数主语 this request 后动词漏了 -s。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which sentence uses \"compatible\" correctly?",
+     "o": [
+      "The new sensors are compatible with our current software.",
+      "The new sensors are compatible to our current software.",
+      "The new sensors compatible with our current software."
+     ],
+     "a": 0,
+     "why": [
+      "对，be compatible with。",
+      "介词误用，应为 with。",
+      "缺少系动词 are。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "We request approval for up ___ $30,000 by 12 March to configure the new network.",
+     "a": [
+      "to"
+     ],
+     "e": "up to 表示“最高不超过”。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "This request ___ (涵盖) cable installation and excludes permit renewals.",
+     "a": [
+      "covers"
+     ],
+     "e": "单数主语用 covers。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We want to spend $20,000 on office relocation. Please tell us before Friday.",
+     "ins": "改写成正式决策备忘录首句（用 We request approval … up to … by …）",
+     "a": [
+      "We request approval for up to $20,000 by Friday for the office relocation.",
+      "We request approval to spend up to $20,000 by Friday on the office relocation.",
+      "We request approval for the office relocation at a cost of up to $20,000 by Friday."
+     ],
+     "need": [
+      {
+       "re": "[Ww]e request approval",
+       "label": "We request approval"
+      },
+      {
+       "re": "up to \\$20,000",
+       "label": "预算上限 up to $20,000"
+      },
+      {
+       "re": "by Friday",
+       "label": "决策期限 by Friday"
+      }
+     ],
+     "errs": [
+      {
+       "re": "until Friday",
+       "hint": "截止期限用 by Friday，不用 until Friday"
+      },
+      {
+       "re": "up to more than",
+       "hint": "up to 已表上限，不与 more than 连用"
+      }
+     ],
+     "e": "将口语请求改为正式的审批请求首句。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "This request cover equipment testing and excepts rush surcharges.",
+     "ins": "改正句中的两处错误",
+     "a": [
+      "This request covers equipment testing and excludes rush surcharges."
+     ],
+     "need": [
+      {
+       "re": "[Tt]his request covers",
+       "label": "covers 三单"
+      },
+      {
+       "re": "excludes",
+       "label": "动词 excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "excepts?\\b",
+       "hint": "表示“排除”作谓语动词用 excludes，不用 except"
+      },
+      {
+       "re": "[Tt]his request cover\\b",
+       "hint": "单数主语后用 covers"
+      }
+     ],
+     "e": "cover → covers；excepts → excludes。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "This request covers server transport and excludes new hardware purchases.",
+     "zh": "本次申请涵盖服务器运输，不包含新硬件采购。",
+     "e": "注意 covers 和 excludes 的拼写与第三人称单数。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们计划将系统配置外包给一家分包商。",
+     "a": [
+      "We plan to outsource system configuration to a subcontractor.",
+      "We plan to outsource the system configuration to a subcontractor.",
+      "We are planning to outsource system configuration to a subcontractor."
+     ],
+     "need": [
+      {
+       "re": "outsource",
+       "label": "用 outsource"
+      },
+      {
+       "re": "to a subcontractor",
+       "label": "to a subcontractor"
+      }
+     ],
+     "errs": [
+      {
+       "re": "outsource .* for a subcontractor",
+       "hint": "外包给某方用 outsource X to Y，不用 for"
+      }
+     ],
+     "e": "outsource X to a subcontractor。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "行政采购",
+     "q": "写一句决策备忘录首句：申请在 6 月 10 日前批准最高 15,000 美元，用于外包旧档案搬迁。",
+     "need": [
+      {
+       "re": "[Ww]e request approval",
+       "label": "审批请求"
+      },
+      {
+       "re": "up to \\$15,000|not to exceed \\$15,000",
+       "label": "预算上限"
+      },
+      {
+       "re": "by (10 June|June 10)",
+       "label": "决策期限"
+      },
+      {
+       "re": "outsource|relocation",
+       "label": "核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "until (10 June|June 10)",
+       "hint": "决策截止期限用 by，不用 until"
+      },
+      {
+       "re": "up to more than",
+       "hint": "up to 已表示上限，不要加 more than"
+      }
+     ],
+     "model": "We request approval for up to $15,000 by 10 June to outsource the archive relocation.",
+     "e": "首句同时写清事项、预算上限和决策期限。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The updated firewall must be ___ (兼容的) with our subsidiary's existing routers.",
+     "a": [
+      "compatible"
+     ],
+     "e": "be compatible with 与……兼容。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Why did the memo mention the 15% peak-season surcharge?",
+     "o": [
+      "To explain why approval is needed by 18 October",
+      "To ask finance to increase the budget by 15%",
+      "To complain about the subcontractor's pricing"
+     ],
+     "a": 0,
+     "why": [
+      "对，说明按期批复能避免 15% 的旺季附加费。",
+      "不是为了申请追加 15% 预算。",
+      "附加费来自大楼运营方，不是分包商。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "市场活动",
+     "q": "用 This request covers X and excludes Y 写一句：本次申请涵盖展位搭建和运输，不包含差旅费。",
+     "need": [
+      {
+       "re": "[Tt]his request covers",
+       "label": "This request covers"
+      },
+      {
+       "re": "and excludes",
+       "label": "and excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "and excepts?\\b",
+       "hint": "作谓语动词用 excludes，不用 except"
+      },
+      {
+       "re": "[Tt]his request cover\\b",
+       "hint": "单数主语后用 covers"
+      }
+     ],
+     "model": "This request covers booth setup and transport, and excludes travel expenses.",
+     "e": "covers 与 excludes 并列界定范围。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "在 11 月 15 日前完成搬迁可以避免旺季附加费。",
+     "a": [
+      "Completing the relocation before 15 November avoids a peak-season surcharge.",
+      "Completing the relocation before November 15 avoids the peak-season surcharge.",
+      "Finishing the relocation before 15 November avoids a seasonal surcharge."
+     ],
+     "need": [
+      {
+       "re": "relocation",
+       "label": "用 relocation"
+      },
+      {
+       "re": "surcharge",
+       "label": "用 surcharge"
+      }
+     ],
+     "errs": [
+      {
+       "re": "avoid to ",
+       "hint": "avoid 后接名词或动名词，不接 to do"
+      }
+     ],
+     "e": "relocation 与 surcharge。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We request approval until Monday for up to $8,000 to configure the backup server.",
+     "ins": "改正句中的介词错误",
+     "a": [
+      "We request approval by Monday for up to $8,000 to configure the backup server.",
+      "We request approval for up to $8,000 by Monday to configure the backup server."
+     ],
+     "need": [
+      {
+       "re": "by Monday",
+       "label": "by Monday"
+      },
+      {
+       "re": "configure",
+       "label": "保留 configure"
+      }
+     ],
+     "errs": [
+      {
+       "re": "until Monday",
+       "hint": "审批截止期限用 by Monday，不用 until Monday"
+      }
+     ],
+     "e": "until Monday → by Monday。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "According to the memo, how will the 40% deposit be paid after approval?",
+     "o": [
+      "By wire transfer",
+      "By company credit card",
+      "From the HR allowance budget"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文写明 by wire transfer。",
+      "原文未提信用卡。",
+      "HR 预算只负责员工搬迁津贴。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "在界定审批范围时，哪句最能防止日后出现“额外加急费”争议？",
+     "o": [
+      "This request covers standard installation and excludes any rush surcharges.",
+      "This request covers standard installation, and we hope there are no extra fees.",
+      "Standard installation is included, except rush surcharges are not good."
+     ],
+     "a": 0,
+     "why": [
+      "对，明确把 rush surcharges 放进 excludes 项。",
+      "用 hope 无法构成清晰的书面范围边界。",
+      "句法不规范，不适合商务备忘录。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "仓库改造备忘录",
+     "n": 3,
+     "prompt": "起草一份简短的仓库温控系统改造决策备忘录（3 句）：① 首句写成审批请求，明确事项（温控系统配置/外包）、预算上限（up to $35,000）和决策期限（by 20 November）；② 用 This request covers X and excludes Y 界定范围（涵盖设备配置与分包商安装，排除月度电费或附加费）；③ 至少用上本课两个核心词（outsource・subcontractor・surcharge・relocation・configure・compatible）。",
+     "need": [
+      {
+       "re": "[Ww]e request approval",
+       "label": "① 审批请求首句"
+      },
+      {
+       "re": "up to \\$35,000|not to exceed \\$35,000",
+       "label": "① 预算上限 $35,000"
+      },
+      {
+       "re": "by (20 November|November 20)",
+       "label": "① 决策期限 11 月 20 日"
+      },
+      {
+       "re": "[Tt]his request covers .* excludes",
+       "label": "② This request covers X and excludes Y"
+      },
+      {
+       "re": "outsource|subcontractor|surcharge|relocation|configure|compatible",
+       "label": "③ 使用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "until (20 November|November 20)",
+       "hint": "决策期限用 by，不用 until"
+      },
+      {
+       "re": "and excepts?\\b",
+       "hint": "表示“排除”作谓语动词用 excludes，不用 except"
+      },
+      {
+       "re": "compatible to\\b",
+       "hint": "compatible 后接 with，不用 to"
+      },
+      {
+       "re": "[Tt]his request cover\\b",
+       "hint": "单数主语后用 covers"
+      }
+     ],
+     "model": "We request approval for up to $35,000 by 20 November to outsource the warehouse temperature-control upgrade. This request covers subcontractor installation and system configuration, and excludes ongoing utility charges and rush surcharges. The subcontractor will configure the new sensors so they are compatible with our central dashboard.",
+     "e": "三项要求各自核对，构成完整清晰的决策备忘录开头。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查你的备忘录草稿，修改后重新提交。",
+     "check": [
+      "① 首句是否同时包含事项、预算上限（up to $35,000）和决策期限（by 20 November）",
+      "② 第二句是否用 This request covers X and excludes Y 且动词用三单",
+      "③ 核心词搭配是否正确（outsource X to Y / compatible with）",
+      "④ 语气是否简洁正式、无多余客套"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "IT 升级",
+     "q": "迁移：为新办公楼的门禁系统写一句范围界定句，说明涵盖门禁配置，排除员工门禁卡补办费（card replacement fees）。",
+     "need": [
+      {
+       "re": "[Tt]his request covers",
+       "label": "This request covers"
+      },
+      {
+       "re": "excludes",
+       "label": "excludes"
+      },
+      {
+       "re": "configure|configuration",
+       "label": "configure / configuration"
+      }
+     ],
+     "errs": [
+      {
+       "re": "and excepts?\\b",
+       "hint": "用 excludes，不用 except"
+      },
+      {
+       "re": "[Tt]his request cover\\b",
+       "hint": "单数主语后用 covers"
+      }
+     ],
+     "model": "This request covers access-control configuration and excludes card replacement fees.",
+     "e": "在新语境中迁移 covers / excludes 句型与 configure。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "To avoid a weekend ___, the team scheduled the delivery for Thursday.",
+     "o": [
+      "surcharge",
+      "subcontractor",
+      "compatible"
+     ],
+     "a": 0,
+     "why": [
+      "对，weekend surcharge 表示周末附加费。",
+      "subcontractor 是分包商，不合句义。",
+      "compatible 是形容词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪句决策备忘录首句缺少“决策期限”？",
+     "o": [
+      "We request approval for up to $22,000 to outsource the lab relocation.",
+      "We request approval for up to $22,000 by 3 May to outsource the lab relocation.",
+      "We request approval by 3 May to spend up to $22,000 on the lab relocation."
+     ],
+     "a": 0,
+     "why": [
+      "对，此句有事项和预算上限，但没有写明决策期限。",
+      "三要素齐全。",
+      "三要素齐全。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "培训审批",
+     "q": "用 This request covers X and excludes Y 写一句：本次申请涵盖讲师费和教材费，不包含餐饮费（catering costs）。",
+     "need": [
+      {
+       "re": "[Tt]his request covers",
+       "label": "This request covers"
+      },
+      {
+       "re": "excludes",
+       "label": "excludes"
+      },
+      {
+       "re": "catering",
+       "label": "catering costs"
+      }
+     ],
+     "errs": [
+      {
+       "re": "and excepts?\\b",
+       "hint": "作谓语动词用 excludes，不用 except"
+      },
+      {
+       "re": "[Tt]his request cover\\b",
+       "hint": "单数主语后用 covers"
+      }
+     ],
+     "model": "This request covers instructor fees and training materials, and excludes catering costs.",
+     "e": "用 covers 和 excludes 明确培训预算边界。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "We need $10,000 to configure the new billing tool. Please approve it until 14 August.",
+     "ins": "改写成规范的决策备忘录首句（保留金额、事项与正确期限介词）",
+     "a": [
+      "We request approval for up to $10,000 by 14 August to configure the new billing tool.",
+      "We request approval to spend up to $10,000 by 14 August to configure the new billing tool.",
+      "We request approval by 14 August for up to $10,000 to configure the new billing tool."
+     ],
+     "need": [
+      {
+       "re": "[Ww]e request approval",
+       "label": "We request approval"
+      },
+      {
+       "re": "up to \\$10,000",
+       "label": "预算上限"
+      },
+      {
+       "re": "by (14 August|August 14)",
+       "label": "正确截止期限 by"
+      }
+     ],
+     "errs": [
+      {
+       "re": "until (14 August|August 14)",
+       "hint": "审批截止期限用 by，不用 until"
+      }
+     ],
+     "e": "用 We request approval + up to + by 改写。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "物流外包",
+     "q": "写一句商务说明：我们需要确保分包商的扫描仪与我们的仓库系统兼容。（用 subcontractor 和 compatible）",
+     "need": [
+      {
+       "re": "subcontractor",
+       "label": "用 subcontractor"
+      },
+      {
+       "re": "compatible with",
+       "label": "compatible with"
+      }
+     ],
+     "errs": [
+      {
+       "re": "compatible to\\b",
+       "hint": "compatible 后接 with，不用 to"
+      }
+     ],
+     "model": "We need to ensure that the subcontractor's scanners are compatible with our warehouse system.",
+     "e": "subcontractor 与 compatible with。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The firm decided to ___ its night-shift cleaning to a local vendor.",
+      "o": [
+       "outsource",
+       "configure",
+       "relocation"
+      ],
+      "a": 0,
+      "why": [
+       "对，outsource X to Y 表示外包给某方。",
+       "configure 用于配置系统或设备。",
+       "relocation 是名词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：物业外包"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：门店翻新",
+      "q": "写一句决策备忘录首句：申请在 9 月 1 日前批准最高 60,000 美元，用于门店搬迁。",
+      "need": [
+       {
+        "re": "[Ww]e request approval",
+        "label": "审批请求"
+       },
+       {
+        "re": "up to \\$60,000|not to exceed \\$60,000",
+        "label": "预算上限"
+       },
+       {
+        "re": "by (1 September|September 1)",
+        "label": "决策期限"
+       }
+      ],
+      "errs": [
+       {
+        "re": "until (1 September|September 1)",
+        "hint": "截止期限用 by，不用 until"
+       }
+      ],
+      "model": "We request approval for up to $60,000 by 1 September for the store relocation.",
+      "e": "三要素：事项、上限、期限。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "新语境：软件采购",
+      "q": "This request cover license setup and excepts custom reporting.",
+      "ins": "改正句中的两处错误",
+      "a": [
+       "This request covers license setup and excludes custom reporting."
+      ],
+      "need": [
+       {
+        "re": "[Tt]his request covers",
+        "label": "covers"
+       },
+       {
+        "re": "excludes",
+        "label": "excludes"
+       }
+      ],
+      "errs": [
+       {
+        "re": "excepts?\\b",
+        "hint": "用动词 excludes，不用 except"
+       }
+      ],
+      "e": "cover → covers；excepts → excludes。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "新语境：IT 配置",
+      "q": "The engineer will ___ (配置) the backup servers before the branch opens.",
+      "a": [
+       "configure"
+      ],
+      "e": "configure 表示配置系统或设备。"
+     },
+     {
+      "t": "c",
+      "q": "Which memo opening sentence is complete and properly formatted?",
+      "o": [
+       "We request approval for up to $18,000 by 7 October to hire a compliance subcontractor.",
+       "We request approval for $18,000 until 7 October to hire a compliance subcontractor.",
+       "We would like to discuss hiring a compliance subcontractor sometime next month."
+      ],
+      "a": 0,
+      "why": [
+       "对，事项、预算上限和 by 期限都清晰准确。",
+       "截止期限误用 until。",
+       "缺少预算上限和明确决策期限。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：合规外包"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：展会预算",
+      "q": "用 This request covers X and excludes Y 写一句：本次申请涵盖场地租赁和设备配置，不包含加急附加费。",
+      "need": [
+       {
+        "re": "[Tt]his request covers",
+        "label": "This request covers"
+       },
+       {
+        "re": "excludes",
+        "label": "excludes"
+       },
+       {
+        "re": "surcharge",
+        "label": "surcharge"
+       }
+      ],
+      "errs": [
+       {
+        "re": "and excepts?\\b",
+        "hint": "用 excludes，不用 except"
+       },
+       {
+        "re": "[Tt]his request cover\\b",
+        "hint": "用 covers"
+       }
+      ],
+      "model": "This request covers venue rental and equipment configuration, and excludes rush surcharges.",
+      "e": "covers / excludes 搭配 surcharge。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.4.2",
+   "title": "Lower Cost, or Faster Rollout?",
+   "goal": "读供应链升级决策备忘录，用 The trade-off is between X and Y 写出可核对的方案取舍，用 On balance, we recommend X given Y 按约定标准提出建议；用对 automation・dependable・reputable・rebate・clause・negotiation。",
+   "pre": [
+    "en.4.4.1：审批请求首句与范围界定",
+    "en.1.7.4：并列结构与因果连接"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：用 The trade-off is between X and Y 将方案取舍写成两个可核对的业务后果，保持 X 与 Y 结构平行。要点 C：用 On balance, we recommend X given Y 按事先约定的评估标准和比较结果提出建议。不涉及受阻升级（en.4.4.3）和账单差异（en.4.4.4）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 automation・dependable・reputable・rebate・clause・negotiation"
+    },
+    {
+     "id": "B",
+     "can": "用 The trade-off is between X and Y 将方案取舍写成两个可核对的业务后果"
+    },
+    {
+     "id": "C",
+     "can": "用 On balance, we recommend X given Y 按事先约定的评估标准和比较结果提出建议"
+    }
+   ],
+   "core": [
+    "automation",
+    "dependable",
+    "reputable",
+    "rebate",
+    "clause",
+    "negotiation"
+   ],
+   "gloss": [
+    "cutting-edge",
+    "user-friendly",
+    "supply chain"
+   ],
+   "points": [
+    "词：automation（自动化：warehouse automation）・dependable（可靠的：a dependable system）・reputable（有信誉的：a reputable vendor）・rebate（返利/折扣返还：an annual rebate）・clause（条款：a penalty clause）・negotiation（谈判/协商：price negotiation）。",
+    "方案取舍：The trade-off is between X and Y。X 和 Y 用结构平行的名词短语或动名词短语，写出两个可核对的业务后果（如金额、工期、效率），不用空泛评价。",
+    "综合建议：On balance, we recommend X given Y。句首 On balance, 表示“综合权衡后”；recommend 后直接接方案名词或动名词；given 后接名词短语（或 given that + 从句）点明评估标准和比较结果。",
+    "常见误区：不说 In balance（应用 On balance），不说 between X to Y（应用 between X and Y），不说 recommend to adopt（应用 recommend adopting / recommend Option A）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "审批请求备忘录首句通常包含哪三项核心信息？",
+     "o": [
+      "事项、预算上限和决策期限",
+      "团队背景、历史回顾和致谢",
+      "竞争对手名单和市场预测"
+     ],
+     "a": 0,
+     "why": [
+      "对，en.4.4.1 学过首句直接交代事项、上限和期限。",
+      "背景不应占首句。",
+      "与审批首句无关。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "This request covers hardware installation and ___ staff travel.（填 en.4.4.1 学过的动词三单形式）",
+     "a": [
+      "excludes"
+     ],
+     "e": "covers X and excludes Y 界定审批范围。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "介词 between 后面连接两个并列项时，应该用哪个连词？",
+     "o": [
+      "and",
+      "to",
+      "with"
+     ],
+     "a": 0,
+     "why": [
+      "对，固定搭配 between X and Y。",
+      "between 不与 to 连用。",
+      "between 不与 with 连用。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份备忘录要比较的两套方案属于哪个业务领域？",
+     "o": [
+      "仓库自动化升级",
+      "员工差旅报销",
+      "年度市场广告"
+     ],
+     "a": 0,
+     "why": [
+      "对，文中明确写明升级仓库自动化以支持供应链。",
+      "文中未提差旅报销。",
+      "文中未提市场广告。"
+     ],
+     "lines": [
+      [
+       "To: Operations Director | Subject: Warehouse Automation Options",
+       "收件人：运营总监 | 主题：仓库自动化方案"
+      ],
+      [
+       "We evaluated two proposals to upgrade our warehouse automation and strengthen our regional supply chain before the peak season.",
+       "我们评估了两套方案，以在旺季前升级仓库自动化并加强区域供应链。"
+      ],
+      [
+       "Option A comes from a reputable vendor with a dependable, user-friendly platform that can go live in six weeks.",
+       "方案 A 来自一家有信誉的供应商，平台可靠且易于使用，六周内即可上线。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "方案 B 相比方案 A 的主要优势和劣势分别是什么？",
+     "o": [
+      "处理速度更快，但前期成本高且上线慢",
+      "前期更便宜，但没有返利条款",
+      "六周即可上线，但供应商信誉不明"
+     ],
+     "a": 0,
+     "why": [
+      "对，方案 B 速度快 25%、有返利，但贵 6 万美元且需十四周。",
+      "方案 B 反而更贵且有返利。",
+      "六周上线的是方案 A。"
+     ],
+     "lines": [
+      [
+       "Option B offers cutting-edge robotics that cut order handling time by 25% and includes a 5% annual rebate after year one.",
+       "方案 B 提供前沿机器人技术，可将订单处理时间缩短 25%，并在首年后提供 5% 的年度返利。"
+      ],
+      [
+       "However, Option B costs $60,000 more upfront and requires fourteen weeks to deploy.",
+       "但方案 B 前期成本高出 6 万美元，且需要十四周才能部署完成。"
+      ],
+      [
+       "The trade-off is between lower upfront cost with a six-week rollout and faster order processing with a long-term rebate.",
+       "取舍在于：前期成本更低且六周上线，还是订单处理更快并享有长期返利。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "团队最终推荐哪个方案？核心依据是什么？",
+     "o": [
+      "推荐方案 A，因须在旺季前上线并控制首年现金流",
+      "推荐方案 B，因年度返利最高",
+      "两个方案都暂缓，等待明年再议"
+     ],
+     "a": 0,
+     "why": [
+      "对，On balance, we recommend Option A given our Q4 launch deadline and first-year cash limit。",
+      "文中虽提到返利，但最终未选方案 B。",
+      "文中明确给出了推荐方案。"
+     ],
+     "lines": [
+      [
+       "Both proposals were scored against our agreed criteria: launching before Q4 and keeping first-year spending under $150,000.",
+       "两套方案均按事先约定的标准评分：第四季度前上线，且首年支出控制在 15 万美元以内。"
+      ],
+      [
+       "On balance, we recommend Option A given our strict Q4 launch deadline and first-year cash limit.",
+       "综合权衡后，鉴于我们严格的第四季度上线期限和首年现金流上限，我们推荐方案 A。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "团队计划在合同谈判中争取什么？",
+     "o": [
+      "争取修改违约条款以锁定交付日期",
+      "把年度返利提高到 20%",
+      "取消全部用户培训"
+     ],
+     "a": 0,
+     "why": [
+      "对，during final negotiation 争取调整 penalty clause。",
+      "文中未提 20% 返利。",
+      "文中未提取消培训。"
+     ],
+     "lines": [
+      [
+       "During final negotiation, we will ask the vendor to strengthen the late-delivery clause so our launch date is protected.",
+       "在最终谈判中，我们将要求供应商加强延期交付条款，以保障上线日期。"
+      ],
+      [
+       "If approved by Friday, we can sign the contract on Monday and begin staff training next month.",
+       "如果周五前获批，我们周一即可签约，并于下月启动员工培训。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "下面句子中，between 连接的两个取舍项有什么共同特点？",
+     "o": [
+      "都是结构平行的名词短语，且给出了可核对的业务后果",
+      "都是抽象形容词，没有具体数字",
+      "一个是问句，一个是感叹句"
+     ],
+     "a": 0,
+     "why": [
+      "对，分别写清了成本/工期与速度/返利，且结构平行。",
+      "句中有 six-week 等具体可核对信息。",
+      "两者都是名词短语。"
+     ],
+     "lines": [
+      [
+       "The trade-off is between lower upfront cost with a six-week rollout and faster order processing with a long-term rebate.",
+       "取舍在于：前期成本更低且六周上线，还是订单处理更快并享有长期返利。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«On balance, we recommend Option A given our strict Q4 launch deadline…» 中，given 的作用是什么？",
+     "o": [
+      "引出支撑该建议的既定评估标准或比较依据",
+      "表示赠送某项免费服务",
+      "表示假设一个尚未发生的错误"
+     ],
+     "a": 0,
+     "why": [
+      "对，given 作为介词表示“鉴于/考虑到”，交代推荐理由。",
+      "这里不是动词 give 的过去分词表“赠送”。",
+      "这里引出的是既定约束条件。"
+     ],
+     "lines": [
+      [
+       "On balance, we recommend Option A given our strict Q4 launch deadline and first-year cash limit.",
+       "综合权衡后，鉴于我们严格的第四季度上线期限和首年现金流上限，我们推荐方案 A。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "写清方案取舍：The trade-off is between X and Y",
+     "ask": {
+      "t": "c",
+      "q": "哪句符合 The trade-off is between X and Y 的商务写法？",
+      "o": [
+       "The trade-off is between lower unit cost and shorter delivery time.",
+       "The trade-off is between cheaper to faster delivery.",
+       "The trade-off is between good quality and nice service."
+      ],
+      "a": 0,
+      "why": [
+       "对，between X and Y 结构平行，且两项均为可核对的业务后果。",
+       "between 不能配 to，且词性不平行。",
+       "good 和 nice 过于空泛，无法核对。"
+      ]
+     },
+     "body": [
+      "用 <b>The trade-off is between X and Y</b> 一句话点明两个方案的核心取舍。",
+      "<b>X 和 Y 必须结构平行</b>：同为名词短语（lower cost and faster delivery）或同为动名词短语（saving $20,000 and cutting lead time by three days）。",
+      "写<b>可核对的业务后果</b>（成本、工期、返利、错误率），避免空泛评价。"
+     ],
+     "ex": [
+      [
+       "The trade-off is between saving $30,000 this quarter and reducing defect rates by 15%.",
+       "取舍在于本季度节省三万美元，还是将缺陷率降低 15%。"
+      ],
+      [
+       "The trade-off is between a shorter contract term and a 4% volume rebate.",
+       "取舍在于更短的合同期限，还是 4% 的批量返利。"
+      ]
+     ],
+     "err": [
+      [
+       "between lower cost to faster speed",
+       "between lower cost and faster speed",
+       "between 固定搭配 and"
+      ],
+      [
+       "between save money and faster delivery",
+       "between saving money and achieving faster delivery",
+       "前后保持平行结构"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "按标准提建议：On balance, we recommend X given Y",
+     "ask": {
+      "t": "f",
+      "q": "___ balance, we recommend Vendor B given its lower annual fee.",
+      "a": [
+       "On"
+      ],
+      "e": "固定短语为 On balance,（综合权衡后）。"
+     },
+     "body": [
+      "<b>On balance,</b> 置于句首加逗号，表示“综合利弊后”，语气客观克制。",
+      "<b>we recommend X</b> 直接写出推荐方案（名词短语或动名词，不说 recommend to do）。",
+      "<b>given Y</b> 引出事先约定的评估标准或比较结果（given + 名词短语，或 given that + 从句）。"
+     ],
+     "ex": [
+      [
+       "On balance, we recommend Vendor A given its 99% on-time delivery record.",
+       "综合权衡后，鉴于供应商 A 99% 的准时交付记录，我们推荐该公司。"
+      ],
+      [
+       "On balance, we recommend renewing the lease given the $12,000 relocation cost.",
+       "综合权衡后，鉴于一万二千美元的搬迁成本，我们推荐续签租约。"
+      ]
+     ],
+     "err": [
+      [
+       "In balance, we recommend Option A.",
+       "On balance, we recommend Option A.",
+       "用 On balance，不用 In balance"
+      ],
+      [
+       "We recommend to choose Option A.",
+       "We recommend Option A. / We recommend choosing Option A.",
+       "recommend 后不接 to do"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "The vendor offered a 5% annual ___ if our order volume exceeds 10,000 units.",
+      "o": [
+       "rebate",
+       "clause",
+       "automation"
+      ],
+      "a": 0,
+      "why": [
+       "对，达到采购量后给予的返利是 rebate。",
+       "clause 是合同条款。",
+       "automation 是自动化。"
+      ]
+     },
+     "body": [
+      "<b>automation</b>（自动化）・<b>dependable</b>（可靠的，修饰系统/供应商）・<b>reputable</b>（有信誉的）。",
+      "<b>rebate</b>（返利/折扣返还）・<b>clause</b>（合同条款：renewal/penalty clause）・<b>negotiation</b>（谈判/协商）。",
+      "认读：cutting-edge（前沿的）・user-friendly（易于使用的）・supply chain（供应链）。"
+     ],
+     "ex": [
+      [
+       "We only invite reputable suppliers to the final negotiation.",
+       "我们只邀请有信誉的供应商进入最终谈判。"
+      ],
+      [
+       "The penalty clause protects us if automation fails during peak season.",
+       "如果自动化设备在旺季故障，违约条款可以保护我们。"
+      ]
+     ],
+     "err": [
+      [
+       "a depend system",
+       "a dependable system",
+       "形容词用 dependable"
+      ],
+      [
+       "in the negotiate",
+       "in the negotiation",
+       "名词用 negotiation"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The trade-off is between higher initial spending ___ lower maintenance costs over five years.",
+     "o": [
+      "and",
+      "to",
+      "or"
+     ],
+     "a": 0,
+     "why": [
+      "对，between X and Y。",
+      "between 不配 to。",
+      "between 后用 and 而非 or。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句的推荐表达完全正确？",
+     "o": [
+      "On balance, we recommend Option B given its two-week rollout.",
+      "In balance, we recommend Option B given its two-week rollout.",
+      "On balance, we recommend to adopt Option B given its two-week rollout."
+     ],
+     "a": 0,
+     "why": [
+      "对，On balance + recommend + 名词 + given + 依据。",
+      "应用 On balance，不是 In balance。",
+      "recommend 后不接 to adopt。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The trade-off is ___ faster onboarding and lower licensing fees.",
+     "a": [
+      "between"
+     ],
+     "e": "固定结构 The trade-off is between X and Y。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "On balance, we recommend Vendor A ___ our strict compliance deadline.",
+     "a": [
+      "given"
+     ],
+     "e": "given + 名词短语引出推荐依据。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Option A is cheaper now, while Option B saves 10 hours a week. (用 The trade-off is between… 改写)",
+     "ins": "用 The trade-off is between X and Y 改写，保持平行",
+     "a": [
+      "The trade-off is between lower upfront cost and saving 10 hours a week.",
+      "The trade-off is between lower upfront cost and ten hours saved per week.",
+      "The trade-off is between paying less upfront and saving 10 hours a week."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "The trade-off is between X and Y"
+      },
+      {
+       "re": "10 hours|ten hours",
+       "label": "保留可核对后果（10小时）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "between (?![^.]*\\band\\b)[^.]+\\b(to|with)\\b",
+       "hint": "between 后面用 and 连接两项，不用 to 或 with"
+      },
+      {
+       "re": "[Ii]n balance",
+       "hint": "固定搭配为 On balance"
+      }
+     ],
+     "e": "把两项业务后果放进 between X and Y。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "In balance, we recommend to select Vendor A because our Q3 deadline.",
+     "ins": "改正这句话中的三处错误（提示：On balance / recommend / given）",
+     "a": [
+      "On balance, we recommend Vendor A given our Q3 deadline.",
+      "On balance, we recommend selecting Vendor A given our Q3 deadline."
+     ],
+     "need": [
+      {
+       "re": "[Oo]n balance,",
+       "label": "On balance,"
+      },
+      {
+       "re": "recommend (Vendor A|selecting Vendor A)",
+       "label": "recommend + 名词/动名词"
+      },
+      {
+       "re": "given our Q3 deadline",
+       "label": "given + 依据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ii]n balance",
+       "hint": "用 On balance，不用 In balance"
+      },
+      {
+       "re": "recommend to ",
+       "hint": "recommend 后直接接名词或动名词，不用 to do"
+      }
+     ],
+     "e": "In balance → On balance；recommend to select → recommend (selecting)；because + 名词短语 → given。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "On balance, we recommend Option A given our strict Q4 launch deadline.",
+     "zh": "综合权衡后，鉴于我们严格的第四季度上线期限，我们推荐方案 A。",
+     "e": "照原文拼写，注意逗号和 given。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "在最终谈判中，我们要求加入一项返利条款。",
+     "a": [
+      "During final negotiation, we asked to add a rebate clause.",
+      "In the final negotiation, we requested a rebate clause.",
+      "During the final negotiation, we asked for a rebate clause."
+     ],
+     "need": [
+      {
+       "re": "negotiation",
+       "label": "用 negotiation"
+      },
+      {
+       "re": "rebate",
+       "label": "用 rebate"
+      },
+      {
+       "re": "clause",
+       "label": "用 clause"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bnegotiate\\b.*(clause|rebate)",
+       "hint": "在介词 During/In 后需用名词 negotiation"
+      }
+     ],
+     "e": "negotiation、rebate clause。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "供应商评估",
+     "q": "背景：方案 A 便宜 2 万美元，方案 B 能把发货时间缩短 2 天。用 The trade-off is between X and Y 写一句取舍总结。",
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "The trade-off is between X and Y"
+      },
+      {
+       "re": "20,000|\\$20k|twenty thousand",
+       "label": "写出 2 万美元"
+      },
+      {
+       "re": "2 days|two days",
+       "label": "写出 2 天"
+      }
+     ],
+     "errs": [
+      {
+       "re": "between (?![^.]*\\band\\b)[^.]+\\b(to|with)\\b",
+       "hint": "between 搭配 and，不用 to 或 with"
+      },
+      {
+       "re": "between (save|cut|reduce) ",
+       "hint": "between 后接名词短语或动名词（saving/cutting），不用动词原形"
+      }
+     ],
+     "model": "The trade-off is between saving $20,000 and cutting delivery time by 2 days.",
+     "e": "between 后两个动名词短语平行，且数字可核对。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "We need a ___ (repute) partner with a proven track record in warehouse automation.",
+     "a": [
+      "reputable"
+     ],
+     "e": "形容词 reputable（有信誉的）修饰 partner。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪项是「可核对的业务后果」，适合放进 The trade-off is between X and Y？",
+     "o": [
+      "cutting error rates by 12%",
+      "having a much better system",
+      "making everyone happier"
+     ],
+     "a": 0,
+     "why": [
+      "对，12% 的错误率降幅具体可核对。",
+      "better 太笼统。",
+      "happier 无法在商务评估中核对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "系统选型",
+     "q": "背景：既定标准是首年预算不超过 8 万美元。用 On balance, we recommend X given Y 推荐 System A。",
+     "need": [
+      {
+       "re": "[Oo]n balance,",
+       "label": "On balance,"
+      },
+      {
+       "re": "recommend System A",
+       "label": "recommend System A"
+      },
+      {
+       "re": "given ",
+       "label": "given 引出依据"
+      },
+      {
+       "re": "80,000|\\$80k|budget",
+       "label": "提到预算标准"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ii]n balance",
+       "hint": "用 On balance，不用 In balance"
+      },
+      {
+       "re": "recommend to ",
+       "hint": "recommend 后不接 to do"
+      }
+     ],
+     "model": "On balance, we recommend System A given our $80,000 first-year budget cap.",
+     "e": "On balance, we recommend X given Y。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这套自动化系统虽然不是最前沿的，但非常可靠。",
+     "a": [
+      "This automation system is not cutting-edge, but it is very dependable.",
+      "Although this automation system is not cutting-edge, it is very dependable.",
+      "This automation system is not the most cutting-edge, but it is highly dependable."
+     ],
+     "need": [
+      {
+       "re": "automation",
+       "label": "用 automation"
+      },
+      {
+       "re": "dependable",
+       "label": "用 dependable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdepend\\b\\.?$",
+       "hint": "形容词“可靠的”是 dependable，不是动词 depend"
+      },
+      {
+       "re": "[Aa]lthough .+\\bbut\\b",
+       "hint": "although 和 but 不能同时出现在同一句中"
+      }
+     ],
+     "e": "automation、dependable。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The trade-off is between lower rent to a shorter commute for staff.",
+     "ins": "改正这句话",
+     "a": [
+      "The trade-off is between lower rent and a shorter commute for staff."
+     ],
+     "need": [
+      {
+       "re": "between lower rent and a shorter commute",
+       "label": "between X and Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "between (?![^.]*\\band\\b)[^.]+\\bto\\b",
+       "hint": "between 后面用 and，不用 to"
+      }
+     ],
+     "e": "to → and。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "回看课文，团队为什么没有选择处理速度更快且有 5% 返利的方案 B？",
+     "o": [
+      "因为方案 B 前期贵 6 万美元且需十四周部署，无法满足第四季度前上线和预算上限",
+      "因为方案 B 的供应商没有信誉",
+      "因为方案 B 不支持任何自动化"
+     ],
+     "a": 0,
+     "why": [
+      "对，方案 B 违反了两项既定评估标准。",
+      "文中未说方案 B 供应商无信誉。",
+      "方案 B 本身就是前沿机器人自动化方案。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "The finance team reviewed the cancellation ___ before signing the agreement.",
+     "o": [
+      "clause",
+      "rebate",
+      "automation"
+     ],
+     "a": 0,
+     "why": [
+      "对，cancellation clause 指解约条款。",
+      "rebate 是返利。",
+      "automation 是自动化。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "采购决策备忘录",
+     "n": 3,
+     "prompt": "为一份物流外包决策备忘录写三句话：① 用 The trade-off is between X and Y 说明方案 A（年省 3 万美元）与方案 B（配送快 1 天）的取舍；② 用 On balance, we recommend X given Y 按“今年必须压降 10% 运费”的标准推荐方案 A；③ 用至少一个本课核心词（automation・dependable・reputable・rebate・clause・negotiation）说明下一步谈判或合同安排。",
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "① The trade-off is between X and Y"
+      },
+      {
+       "re": "[Oo]n balance,\\s*we recommend .+ given ",
+       "label": "② On balance, we recommend X given Y"
+      },
+      {
+       "re": "automation|dependable|reputable|rebate|clause|negotiation",
+       "label": "③ 使用至少一个本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ii]n balance",
+       "hint": "应用 On balance，不用 In balance"
+      },
+      {
+       "re": "recommend to ",
+       "hint": "recommend 后直接接名词或动名词，不用 to do"
+      },
+      {
+       "re": "between (?![^.]*\\band\\b)[^.]+\\b(to|with)\\b",
+       "hint": "between 固定搭配 and，不用 to 或 with"
+      }
+     ],
+     "model": "①The trade-off is between saving $30,000 a year and cutting delivery time by one day. ②On balance, we recommend Option A given our target to cut shipping costs by 10% this year. ③During final negotiation, we will add a performance clause to keep service dependable.",
+     "e": "三句分别检验取舍句型、推荐句型与核心词运用。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查清单逐条核对你的三句话，修改后再提交一次。",
+     "check": [
+      "① between X and Y 中的 X 和 Y 结构平行，且包含可核对的业务后果（如金额、天数）",
+      "② 句首是 On balance,（不是 In balance），recommend 后未加 to，且用 given 引出既定标准",
+      "③ 至少准确使用了一个核心词（如 negotiation / clause / dependable / rebate）"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "IT 采购",
+     "q": "迁移：公司比较两家云服务商，Vendor X 更可靠（99.9% 在线率），Vendor Y 提供 8% 年度返利。用 The trade-off is between X and Y 写一句取舍，并用到 dependable 或 rebate。",
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "The trade-off is between X and Y"
+      },
+      {
+       "re": "dependable|rebate",
+       "label": "用 dependable 或 rebate"
+      }
+     ],
+     "errs": [
+      {
+       "re": "between (?![^.]*\\band\\b)[^.]+\\b(to|with)\\b",
+       "hint": "between 后面用 and，不用 to 或 with"
+      }
+     ],
+     "model": "The trade-off is between a more dependable 99.9% uptime and an 8% annual rebate.",
+     "e": "保留可核对数字，并准确使用核心词。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "We chose a ___ vendor because our supply chain cannot afford unexpected downtime.",
+     "o": [
+      "dependable",
+      "rebate",
+      "clause"
+     ],
+     "a": 0,
+     "why": [
+      "对，dependable（可靠的）修饰 vendor。",
+      "rebate 是名词“返利”。",
+      "clause 是名词“条款”。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句准确运用了 On balance, we recommend X given Y？",
+     "o": [
+      "On balance, we recommend Plan B given its lower five-year total cost.",
+      "On balance, we recommend to choose Plan B given its lower five-year total cost.",
+      "In balance, we recommend Plan B given its lower five-year total cost."
+     ],
+     "a": 0,
+     "why": [
+      "对，结构与搭配均正确。",
+      "recommend 后不接 to choose。",
+      "应用 On balance。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "办公扩建",
+     "q": "写一句取舍：续租旧址能省 5 万美元搬迁费，搬新址能增加 30 个工位。用 The trade-off is between X and Y。",
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "The trade-off is between X and Y"
+      },
+      {
+       "re": "50,000|\\$50k|fifty thousand",
+       "label": "写出 5 万美元"
+      },
+      {
+       "re": "30|thirty",
+       "label": "写出 30 个工位"
+      }
+     ],
+     "errs": [
+      {
+       "re": "between (?![^.]*\\band\\b)[^.]+\\b(to|with)\\b",
+       "hint": "between 后面用 and，不用 to 或 with"
+      }
+     ],
+     "model": "The trade-off is between saving $50,000 in moving costs and gaining 30 extra workstations.",
+     "e": "两个动名词短语平行，后果可核对。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "In balance, we recommend to hire Vendor C because their proven record.",
+     "ins": "改正这句话，使其符合本课句型 C",
+     "a": [
+      "On balance, we recommend hiring Vendor C given their proven record.",
+      "On balance, we recommend Vendor C given their proven record.",
+      "On balance, we recommend hiring Vendor C given its proven record."
+     ],
+     "need": [
+      {
+       "re": "[Oo]n balance,",
+       "label": "On balance,"
+      },
+      {
+       "re": "recommend (hiring )?Vendor C",
+       "label": "recommend + 名词/动名词"
+      },
+      {
+       "re": "given ",
+       "label": "given 引出依据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ii]n balance",
+       "hint": "用 On balance，不用 In balance"
+      },
+      {
+       "re": "recommend to ",
+       "hint": "recommend 后不用 to do"
+      }
+     ],
+     "e": "On balance, we recommend (hiring) Vendor C given..."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "合同评审",
+     "q": "写一句话：说明在谈判中（negotiation）必须保留一条违约条款（clause）或返利条款（rebate）。",
+     "need": [
+      {
+       "re": "negotiation",
+       "label": "用 negotiation"
+      },
+      {
+       "re": "clause|rebate",
+       "label": "用 clause 或 rebate"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bnegotiate\\b.*(clause|rebate)",
+       "hint": "介词后需用名词 negotiation"
+      }
+     ],
+     "model": "We must keep the penalty clause on the table during contract negotiation.",
+     "e": "准确使用 negotiation 与 clause/rebate。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The supplier is widely considered ___ after twenty years of zero recall incidents.",
+      "o": [
+       "reputable",
+       "automation",
+       "rebate"
+      ],
+      "a": 0,
+      "why": [
+       "对，reputable 表示有信誉的。",
+       "automation 是名词“自动化”。",
+       "rebate 是名词“返利”。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：食品供应商背景审查"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：产品定价讨论",
+      "q": "The trade-off is ___ higher short-term margin and faster market growth.",
+      "a": [
+       "between"
+      ],
+      "e": "The trade-off is between X and Y。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：培训方案选择",
+      "q": "用 On balance, we recommend X given Y 推荐在线培训（online training），依据是团队分散在四个城市（four cities）。",
+      "need": [
+       {
+        "re": "[Oo]n balance,",
+        "label": "On balance,"
+       },
+       {
+        "re": "recommend online training",
+        "label": "recommend online training"
+       },
+       {
+        "re": "given ",
+        "label": "given 引出依据"
+       },
+       {
+        "re": "four cities|4 cities",
+        "label": "提到四个城市"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Ii]n balance",
+        "hint": "用 On balance，不用 In balance"
+       },
+       {
+        "re": "recommend to ",
+        "hint": "recommend 后不用 to do"
+       }
+      ],
+      "model": "On balance, we recommend online training given that our team is spread across four cities.",
+      "e": "given 后接从句时用 given that。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Investing in warehouse ___ reduced manual sorting errors by 40%.",
+      "o": [
+       "automation",
+       "negotiation",
+       "clause"
+      ],
+      "a": 0,
+      "why": [
+       "对，warehouse automation 指仓库自动化。",
+       "negotiation 是谈判。",
+       "clause 是条款。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：季度运营复盘"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：物流路线改写",
+      "q": "Air freight arrives three days earlier, but sea freight costs $18,000 less. (用 The trade-off is between… 改写)",
+      "ins": "用 The trade-off is between X and Y 改写",
+      "a": [
+       "The trade-off is between arriving three days earlier and saving $18,000.",
+       "The trade-off is between saving $18,000 and arriving three days earlier.",
+       "The trade-off is between faster arrival by three days and $18,000 in savings."
+      ],
+      "need": [
+       {
+        "re": "[Tt]he trade-off is between .+ and .+",
+        "label": "The trade-off is between X and Y"
+       },
+       {
+        "re": "three days|3 days",
+        "label": "保留 3 天"
+       },
+       {
+        "re": "18,000|\\$18k",
+        "label": "保留 18,000 美元"
+       }
+      ],
+      "errs": [
+       {
+        "re": "between (?![^.]*\\band\\b)[^.]+\\b(to|with)\\b",
+        "hint": "between 后面用 and，不用 to 或 with"
+       }
+      ],
+      "e": "两个可核对后果保持平行。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：设备采购建议",
+      "q": "用 On balance, we recommend X given Y 推荐 Model X，依据是其三年保修和可靠的售后（dependable support）。",
+      "need": [
+       {
+        "re": "[Oo]n balance,",
+        "label": "On balance,"
+       },
+       {
+        "re": "recommend Model X",
+        "label": "recommend Model X"
+       },
+       {
+        "re": "given ",
+        "label": "given 引出依据"
+       },
+       {
+        "re": "dependable",
+        "label": "用 dependable"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Ii]n balance",
+        "hint": "用 On balance，不用 In balance"
+       },
+       {
+        "re": "recommend to ",
+        "hint": "recommend 后不用 to do"
+       }
+      ],
+      "model": "On balance, we recommend Model X given its three-year warranty and dependable support.",
+      "e": "同时复现推荐句型与核心词 dependable。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.4.3",
+   "title": "Blocked Pending Clearance",
+   "goal": "读懂项目受阻状态更新备忘录，用 X is blocked pending Y 写明交付物受阻所等待的决定或材料，用 Escalate to X if Y remains unresolved by Z 写明升级对象、触发条件和时点，并用对 clearance・carrier・defect・auditor・credential・facilitate。",
+   "pre": [
+    "en.1.8.1：被动语态 is + 过去分词",
+    "en.1.6.3：if 条件从句用一般现在时表示将来",
+    "en.4.4.1–2：商务备忘录的审批与决策表述"
+   ],
+   "scope": "词只练本课 6 个核心，其余（supply chain・customs・collaborate）只要求读懂；要点 B：用 X is blocked pending Y 写明具体交付物及其所等待的决定或材料，pending 作介词直接接名词短语，不加 for/on/to。要点 C：用 Escalate to X if Y remains unresolved by Z 写明升级对象、未解决事项和截止时点，if 从句用一般现在时 remains，时点介词用 by。不涉及账单差异陈述（4.4.4）与事故复盘（4.4.5）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 clearance・carrier・defect・auditor・credential・facilitate"
+    },
+    {
+     "id": "B",
+     "can": "用 X is blocked pending Y 写明交付物受阻所等待的决定或材料"
+    },
+    {
+     "id": "C",
+     "can": "用 Escalate to X if Y remains unresolved by Z 写明升级对象、触发条件和时点"
+    }
+   ],
+   "core": [
+    "clearance",
+    "carrier",
+    "defect",
+    "auditor",
+    "credential",
+    "facilitate"
+   ],
+   "gloss": [
+    "supply chain",
+    "customs",
+    "collaborate"
+   ],
+   "points": [
+    "词：clearance（放行许可/清关：customs clearance）・carrier（承运商：freight carrier）・defect（缺陷：a hardware defect）・auditor（审计员：external auditor）・credential（凭证/资质证明：security credentials）・facilitate（促进/协调：facilitate approval）。",
+    "说明受阻状态：X is blocked pending Y。X 为具体交付物或工序（the Rotterdam shipment），Y 为等待的决定或材料（customs clearance）。pending 本身是介词，后面直接接名词短语，不加 for、on 或 to。",
+    "写明升级机制：Escalate to X if Y remains unresolved by Z。X 是升级对象（人或岗位），Y 是未解决的事项，Z 是触发升级的截止时点。escalate 后接 to；if 从句用一般现在时 remains，不用 will remain；截止时点用 by，不用 until。",
+    "常见误区：不说 is blocking pending（受阻用被动 blocked）；不说 pending for Y（多加介词）；不说 Escalate X（漏掉 to）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«The shipment ___ delayed at the port.»（被动语态）",
+     "o": [
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "why": [
+      "对，单数主语配 is delayed。",
+      "shipment 是单数，不用 are。",
+      "缺少助动词变形。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "If the issue ___ (remain) open tomorrow, please call me.",
+     "a": [
+      "remains"
+     ],
+     "e": "if 条件从句用一般现在时表示将来，单数主语加 -s。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "表示“在周五下午五点前完成”，介词用？",
+     "o": [
+      "by 5:00 p.m. Friday",
+      "until 5:00 p.m. Friday",
+      "for 5:00 p.m. Friday"
+     ],
+     "a": 0,
+     "why": [
+      "对，by 表示截止时点。",
+      "until 表示持续到某时。",
+      "for 表示持续时长。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "鹿特丹传感器批次目前卡在什么环节？",
+     "o": [
+      "等待海关放行许可",
+      "等待客户付款",
+      "等待工厂生产"
+     ],
+     "a": 0,
+     "why": [
+      "对，pending customs clearance。",
+      "文中未提付款问题。",
+      "货物已发运，不在工厂生产阶段。"
+     ],
+     "lines": [
+      [
+       "Subject: Weekly Blocker & Escalation Update — Rotterdam Delivery",
+       "主题：每周受阻与升级更新——鹿特丹交付项目"
+      ],
+      [
+       "The Rotterdam sensor shipment is blocked pending customs clearance.",
+       "鹿特丹传感器批次目前受阻，正在等待海关放行许可。"
+      ],
+      [
+       "Our carrier reported that two export forms are missing a signature.",
+       "我们的承运商报告称，有两份出口表格缺少签字。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "如果海关放行在周四下午三点前仍未解决，应升级给谁？",
+     "o": [
+      "供应链总监",
+      "外部审计员",
+      "承运商客服"
+     ],
+     "a": 0,
+     "why": [
+      "对，Escalate to the supply chain director。",
+      "审计员负责门户凭证核验。",
+      "文中未说升级给承运商客服。"
+     ],
+     "lines": [
+      [
+       "We are collaborating with the carrier to submit the signed forms today.",
+       "我们正在与承运商协作，以便今天提交签好字的表格。"
+      ],
+      [
+       "Escalate to the supply chain director if customs clearance remains unresolved by 3:00 p.m. Thursday.",
+       "如果海关放行许可在周四下午 3 点前仍未解决，请升级给供应链总监。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "新测试门户上线受阻，正在等待谁的审核？",
+     "o": [
+      "外部审计员",
+      "供应链总监",
+      "海关官员"
+     ],
+     "a": 0,
+     "why": [
+      "对，pending the external auditor's review。",
+      "总监处理清关升级。",
+      "海关负责货物放行。"
+     ],
+     "lines": [
+      [
+       "Separately, the portal rollout is blocked pending the external auditor's review of our security credentials.",
+       "另外，门户上线目前受阻，正在等待外部审计员审核我们的安全凭证。"
+      ],
+      [
+       "Last week's inspection also flagged a minor hardware defect in two backup units.",
+       "上周的检查还在两台备用设备中标出了一处轻微硬件缺陷。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "升级给合规负责人的目的是什么？",
+     "o": [
+      "协调跨部门签批",
+      "重新挑选承运商",
+      "取消门户上线"
+     ],
+     "a": 0,
+     "why": [
+      "对，facilitate cross-team sign-off。",
+      "承运商与门户审核无关。",
+      "文中未提取消上线。"
+     ],
+     "lines": [
+      [
+       "Engineering has fixed the defect and uploaded the updated credential package.",
+       "工程部已修复该缺陷，并上传了更新后的凭证材料包。"
+      ],
+      [
+       "Escalate to the compliance lead if credential verification remains unresolved by noon Friday so she can facilitate cross-team sign-off.",
+       "如果凭证核验在周五中午前仍未解决，请升级给合规负责人，以便她协调跨部门签批。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«The Rotterdam sensor shipment is blocked pending customs clearance.» 中 pending 的词性和用法是？",
+     "o": [
+      "介词，直接接名词短语",
+      "动词，前面要加 to",
+      "连词，后面接完整句子"
+     ],
+     "a": 0,
+     "why": [
+      "对，pending 直接接名词短语 customs clearance，不加 for 或 on。",
+      "pending 这里不是不定式。",
+      "后面没有谓语动词，不是从句。"
+     ],
+     "lines": [
+      [
+       "The Rotterdam sensor shipment is blocked pending customs clearance.",
+       "鹿特丹传感器批次目前受阻，正在等待海关放行许可。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Escalate to the supply chain director if customs clearance remains unresolved by 3:00 p.m. Thursday.» 依次交代了哪三项？",
+     "o": [
+      "升级对象、触发条件、截止时点",
+      "受阻原因、预算上限、负责人",
+      "交付日期、承运商、备选方案"
+     ],
+     "a": 0,
+     "why": [
+      "对，to X 是对象，if Y remains unresolved 是条件，by Z 是时点。",
+      "不含预算上限。",
+      "不含备选方案。"
+     ],
+     "lines": [
+      [
+       "Escalate to the supply chain director if customs clearance remains unresolved by 3:00 p.m. Thursday.",
+       "如果海关放行许可在周四下午 3 点前仍未解决，请升级给供应链总监。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 B：X is blocked pending Y",
+     "ask": {
+      "t": "c",
+      "q": "哪句正确写明了受阻状态？",
+      "o": [
+       "The release is blocked pending legal review.",
+       "The release is blocking pending for legal review.",
+       "The release is blocked pending to legal review."
+      ],
+      "a": 0,
+      "why": [
+       "对，is blocked pending + 名词短语。",
+       "blocking 和 pending for 均错。",
+       "pending 后不加 to。"
+      ]
+     },
+     "body": [
+      "<b>X is blocked pending Y</b> 用于项目周报和状态邮件，一句话交代“什么交付物卡住了”以及“在等什么决定或材料”。",
+      "<b>is blocked</b> 用被动语态（受阻），复数交付物用 <b>are blocked</b>。",
+      "<b>pending</b> 作介词，直接接名词短语（如 customs clearance、final approval），不加 for / on / to。"
+     ],
+     "ex": [
+      [
+       "The software release is blocked pending security clearance.",
+       "软件发布目前受阻，正在等待安全放行许可。"
+      ],
+      [
+       "Final invoicing is blocked pending the auditor's confirmation.",
+       "最终开票目前受阻，正在等待审计员确认。"
+      ]
+     ],
+     "err": [
+      [
+       "is blocking pending approval",
+       "is blocked pending approval",
+       "“受阻”用被动 blocked"
+      ],
+      [
+       "blocked pending for approval",
+       "blocked pending approval",
+       "pending 后直接接名词，不加 for"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "句型 C：Escalate to X if Y remains unresolved by Z",
+     "ask": {
+      "t": "f",
+      "q": "Escalate ___ the operations director if the carrier issue remains unresolved by Friday.",
+      "a": [
+       "to"
+      ],
+      "e": "escalate to + 升级对象。"
+     },
+     "body": [
+      "<b>Escalate to X if Y remains unresolved by Z</b> 用于明确升级路径：<b>X</b> 是升级对象（岗位或人名），<b>Y</b> 是未解决的阻塞项，<b>Z</b> 是触发升级的截止时点。",
+      "动词 <b>escalate</b> 接升级对象时必须带介词 <b>to</b>。",
+      "<b>if</b> 条件从句用一般现在时 <b>remains</b>（复数用 remain），不用 will remain；截止时点用 <b>by</b>，不用 until。"
+     ],
+     "ex": [
+      [
+       "Escalate to the legal counsel if the contract dispute remains unresolved by 5:00 p.m. Tuesday.",
+       "如果合同争议在周二下午 5 点前仍未解决，请升级给法务顾问。"
+      ],
+      [
+       "Escalate to the project sponsor if vendor onboarding remains unresolved by 10 May.",
+       "如果供应商入驻在 5 月 10 日前仍未解决，请升级给项目发起人。"
+      ]
+     ],
+     "err": [
+      [
+       "Escalate the director if…",
+       "Escalate to the director if…",
+       "接对象要加 to"
+      ],
+      [
+       "if it will remain unresolved until Friday",
+       "if it remains unresolved by Friday",
+       "if 从句用现在时，时点用 by"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The compliance lead will ___ the final sign-off between both teams.",
+      "o": [
+       "facilitate",
+       "defect",
+       "carrier"
+      ],
+      "a": 0,
+      "why": [
+       "对，facilitate 作动词，意为“促进/协调”。",
+       "defect 是名词“缺陷”。",
+       "carrier 是名词“承运商”。"
+      ]
+     },
+     "body": [
+      "<b>clearance</b>（放行许可/清关：customs/security clearance）・<b>carrier</b>（承运商：freight carrier）・<b>defect</b>（缺陷：a hardware defect）。",
+      "<b>auditor</b>（审计员：external auditor）・<b>credential</b>（凭证/资质证明：security credentials，常用复数）・<b>facilitate</b>（促进/协调：facilitate approval）。",
+      "读懂：supply chain（供应链）・customs（海关）・collaborate（协作）。"
+     ],
+     "ex": [
+      [
+       "The external auditor requested updated credentials before signing off.",
+       "外部审计员在签批前要求提供更新后的凭证。"
+      ],
+      [
+       "Our carrier cannot release the cargo without customs clearance.",
+       "没有海关放行许可，我们的承运商无法放行货物。"
+      ]
+     ],
+     "err": [
+      [
+       "a defective in the unit",
+       "a defect in the unit",
+       "名词用 defect，defective 是形容词"
+      ],
+      [
+       "facilitate to approve",
+       "facilitate approval",
+       "facilitate 是及物动词，直接接名词短语"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The shipment is blocked ___ the carrier's revised invoice.",
+     "o": [
+      "pending",
+      "pending for",
+      "pending on"
+     ],
+     "a": 0,
+     "why": [
+      "对，pending 直接接名词短语。",
+      "不加 for。",
+      "不加 on。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句的升级条件和时点表达正确？",
+     "o": [
+      "Escalate to the IT lead if access remains unresolved by 2:00 p.m.",
+      "Escalate the IT lead if access will remain unresolved by 2:00 p.m.",
+      "Escalate to the IT lead if access remains unresolved until 2:00 p.m."
+     ],
+     "a": 0,
+     "why": [
+      "对，to + 对象，remains，by + 时点。",
+      "漏了 to，且 if 从句不用 will。",
+      "截止触发时点用 by，不用 until。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The portal launch ___ (block) pending the auditor's report.",
+     "a": [
+      "is blocked"
+     ],
+     "e": "单数交付物受阻：is blocked。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Escalate to the plant manager if the hardware defect ___ (remain) unresolved by Monday.",
+     "a": [
+      "remains"
+     ],
+     "e": "if 从句用一般现在时，单数主语用 remains。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The customs team has not issued clearance yet, so the delivery cannot move forward.",
+     "ins": "用 «X is blocked pending Y» 改写，使表述更紧凑",
+     "a": [
+      "The delivery is blocked pending customs clearance.",
+      "Delivery is blocked pending customs clearance."
+     ],
+     "need": [
+      {
+       "re": "[Dd]elivery is blocked pending",
+       "label": "X is blocked pending Y"
+      },
+      {
+       "re": "customs clearance|clearance",
+       "label": "写明等待的材料或决定"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is blocking pending",
+       "hint": "受阻用被动语态 is blocked"
+      },
+      {
+       "re": "pending (for|on|to)\\b",
+       "hint": "pending 后直接接名词短语，不加介词"
+      }
+     ],
+     "e": "用 is blocked pending 压缩原因句。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Escalate the finance director if the audit will remain unresolved until Friday.",
+     "ins": "改正这句话中的三处错误",
+     "a": [
+      "Escalate to the finance director if the audit remains unresolved by Friday."
+     ],
+     "need": [
+      {
+       "re": "[Ee]scalate to the finance director",
+       "label": "escalate to + 对象"
+      },
+      {
+       "re": "if the audit remains unresolved by Friday",
+       "label": "一般现在时 remains + by 时点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]scalate (?!to\\b)",
+       "hint": "escalate 接对象必须加 to"
+      },
+      {
+       "re": "will remain unresolved",
+       "hint": "if 从句用一般现在时 remains"
+      },
+      {
+       "re": "unresolved until\\b",
+       "hint": "触发升级的截止时点用 by，不用 until"
+      }
+     ],
+     "e": "补 to，will remain → remains，until → by。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The portal rollout is blocked pending the auditor's review.",
+     "zh": "门户上线目前受阻，正在等待审计员审核。",
+     "e": "照原文拼写，注意 auditor's。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "外部审计员在放行前需要核验我们的安全凭证。",
+     "a": [
+      "The external auditor needs to verify our security credentials before clearance.",
+      "The external auditor needs to check our security credentials before clearance.",
+      "An external auditor must verify our security credentials before release."
+     ],
+     "need": [
+      {
+       "re": "auditor",
+       "label": "用 auditor"
+      },
+      {
+       "re": "credential",
+       "label": "用 credential(s)"
+      }
+     ],
+     "errs": [
+      {
+       "re": "facilitate to\\b",
+       "hint": "facilitate 后直接接名词短语"
+      }
+     ],
+     "e": "external auditor + security credentials。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "项目周报",
+     "q": "写一句周报状态：新仓库系统部署（the warehouse deployment）目前受阻，正在等待安全放行许可（security clearance）。用 «X is blocked pending Y»。",
+     "need": [
+      {
+       "re": "is blocked pending",
+       "label": "is blocked pending"
+      },
+      {
+       "re": "clearance",
+       "label": "用 clearance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is blocking pending",
+       "hint": "用被动 is blocked"
+      },
+      {
+       "re": "pending (for|on|to)\\b",
+       "hint": "pending 后直接接名词短语，不加介词"
+      }
+     ],
+     "model": "The warehouse deployment is blocked pending security clearance.",
+     "e": "直接套用 X is blocked pending Y。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "This request covers hardware replacement and ___ (exclude) carrier surcharges.（复习 4.4.1）",
+     "a": [
+      "excludes"
+     ],
+     "e": "covers 与 excludes 并列，均为第三人称单数。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«The external auditor flagged a defect in two units.» 中 defect 的意思是？",
+     "o": [
+      "缺陷",
+      "延迟",
+      "凭证"
+     ],
+     "a": 0,
+     "why": [
+      "对，a defect 指产品或设备缺陷。",
+      "延迟是 delay。",
+      "凭证是 credential。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "物流邮件",
+     "q": "给项目经理写一句升级规则：如果承运商（carrier）延误在周三下午 4 点前仍未解决，请升级给物流副总裁（the VP of logistics）。",
+     "need": [
+      {
+       "re": "[Ee]scalate to",
+       "label": "Escalate to X"
+      },
+      {
+       "re": "if .* remains unresolved by",
+       "label": "if Y remains unresolved by Z"
+      },
+      {
+       "re": "carrier",
+       "label": "用 carrier"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]scalate (?!to\\b)",
+       "hint": "escalate 后加 to"
+      },
+      {
+       "re": "will remain unresolved",
+       "hint": "if 从句用一般现在时 remains"
+      },
+      {
+       "re": "unresolved until\\b",
+       "hint": "截止时点用 by"
+      }
+     ],
+     "model": "Escalate to the VP of logistics if the carrier delay remains unresolved by 4:00 p.m. Wednesday.",
+     "e": "对象 + 条件 + 时点三要素齐全。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "合规负责人将协调跨部门审批。",
+     "a": [
+      "The compliance lead will facilitate cross-team approval.",
+      "The compliance lead will facilitate approval across departments.",
+      "The compliance lead will facilitate the cross-team sign-off."
+     ],
+     "need": [
+      {
+       "re": "facilitate",
+       "label": "用 facilitate"
+      }
+     ],
+     "errs": [
+      {
+       "re": "facilitate to\\b",
+       "hint": "facilitate 是及物动词，直接接名词短语"
+      }
+     ],
+     "e": "facilitate + 名词短语。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Two shipments are blocking pending for customs clearance.",
+     "ins": "改正这句话",
+     "a": [
+      "Two shipments are blocked pending customs clearance."
+     ],
+     "need": [
+      {
+       "re": "are blocked pending customs clearance",
+       "label": "被动 + pending 直接接名词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "blocking pending",
+       "hint": "受阻用被动 blocked"
+      },
+      {
+       "re": "pending (for|on|to)\\b",
+       "hint": "pending 后不加介词"
+      }
+     ],
+     "e": "blocking → blocked，删去 for。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "为什么备忘录要同时写明“受阻所等材料”和“升级触发时点”？",
+     "o": [
+      "让干系人明确下一步依赖项和超时后的接手人",
+      "为了延长项目总工期",
+      "为了把责任全部推给承运商"
+     ],
+     "a": 0,
+     "why": [
+      "对，清晰交代阻塞项与升级路径能加速决策。",
+      "目的不是拖延工期。",
+      "不是推卸责任，而是建立兜底机制。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Escalate to the regional director if the ___ remains unresolved by noon.» 空格填哪个词最符合“设备故障尚未解决”？",
+     "o": [
+      "defect",
+      "carrier",
+      "facilitate"
+     ],
+     "a": 0,
+     "why": [
+      "对，defect 指设备缺陷。",
+      "carrier 是承运商。",
+      "facilitate 是动词，不能作主语。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "项目阻塞更新邮件",
+     "n": 3,
+     "prompt": "给项目干系人写三条简短状态更新：① 用 «X is blocked pending Y» 说明某项交付物因等待放行许可或审计员审核而受阻 ② 用 «Escalate to X if Y remains unresolved by Z» 写明升级对象、条件和时点 ③ 用本课另一个核心词（clearance・carrier・defect・auditor・credential・facilitate）说明当前跟进动作。",
+     "need": [
+      {
+       "re": "(is|are) blocked pending",
+       "label": "① X is/are blocked pending Y"
+      },
+      {
+       "re": "[Ee]scalate to .* if .* remain(s)? unresolved by",
+       "label": "② Escalate to X if Y remains unresolved by Z"
+      },
+      {
+       "re": "clearance|carrier|defect|auditor|credential|facilitate",
+       "label": "③ 用到本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(is|are) blocking pending",
+       "hint": "受阻用被动 blocked"
+      },
+      {
+       "re": "pending (for|on|to)\\b",
+       "hint": "pending 后直接接名词短语，不加介词"
+      },
+      {
+       "re": "[Ee]scalate (?!to\\b)",
+       "hint": "escalate 后加 to"
+      },
+      {
+       "re": "will remain unresolved",
+       "hint": "if 从句用一般现在时 remains"
+      },
+      {
+       "re": "unresolved until\\b",
+       "hint": "截止时点用 by"
+      },
+      {
+       "re": "facilitate to\\b",
+       "hint": "facilitate 后直接接名词短语"
+      }
+     ],
+     "model": "① The Berlin shipment is blocked pending customs clearance. ② Escalate to the operations director if the carrier issue remains unresolved by 3:00 p.m. Thursday. ③ Our compliance lead is working with the external auditor to facilitate final sign-off.",
+     "e": "三条分别对应受阻状态、升级规则与跟进动作。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① is/are blocked pending 后直接接名词短语，没有多加 for/on/to",
+      "② Escalate to + 对象，if 从句用一般现在时 remain(s)，时点用 by",
+      "③ 核心词词性和搭配正确（如 facilitate + 名词，auditor / credential / defect 用法准确）",
+      "三条信息具体，包含交付物、升级对象和明确时点"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "IT 上线备忘录",
+     "q": "迁移：写一句话，说明“客户门户上线（the client portal launch）受阻，正在等待外部审计员核验安全凭证（security credentials）”。",
+     "need": [
+      {
+       "re": "is blocked pending",
+       "label": "X is blocked pending Y"
+      },
+      {
+       "re": "auditor",
+       "label": "用 auditor"
+      },
+      {
+       "re": "credential",
+       "label": "用 credential(s)"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is blocking pending",
+       "hint": "用被动 is blocked"
+      },
+      {
+       "re": "pending (for|on|to)\\b",
+       "hint": "pending 后不加介词"
+      }
+     ],
+     "model": "The client portal launch is blocked pending the external auditor's verification of our security credentials.",
+     "e": "把交付物与等待材料压缩进同一句。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The team appointed a coordinator to ___ communication with the carrier.",
+     "o": [
+      "facilitate",
+      "clearance",
+      "auditor"
+     ],
+     "a": 0,
+     "why": [
+      "对，facilitate communication 意为“促进沟通”。",
+      "clearance 是名词。",
+      "auditor 是名词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了 «X is blocked pending Y»？",
+     "o": [
+      "Final payment is blocked pending the auditor's sign-off.",
+      "Final payment is blocking pending the auditor's sign-off.",
+      "Final payment is blocked pending for the auditor's sign-off."
+     ],
+     "a": 0,
+     "why": [
+      "对，被动 blocked + pending + 名词短语。",
+      "不能用主动 blocking。",
+      "pending 后不加 for。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "供应链协调",
+     "q": "写一句升级指示：如果海关放行许可（customs clearance）在周五上午 10 点前仍未解决，请升级给供应链总监（the supply chain director）。",
+     "need": [
+      {
+       "re": "[Ee]scalate to",
+       "label": "Escalate to X"
+      },
+      {
+       "re": "if .* remains unresolved by",
+       "label": "if Y remains unresolved by Z"
+      },
+      {
+       "re": "clearance",
+       "label": "用 clearance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]scalate (?!to\\b)",
+       "hint": "escalate 后加 to"
+      },
+      {
+       "re": "will remain unresolved",
+       "hint": "if 从句用一般现在时 remains"
+      },
+      {
+       "re": "unresolved until\\b",
+       "hint": "截止时点用 by"
+      }
+     ],
+     "model": "Escalate to the supply chain director if customs clearance remains unresolved by 10:00 a.m. Friday.",
+     "e": "对象、条件、时点三项完整。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The equipment handover is blocking pending on the defect repair.",
+     "ins": "改正这句话",
+     "a": [
+      "The equipment handover is blocked pending the defect repair.",
+      "The equipment handover is blocked pending repair of the defect."
+     ],
+     "need": [
+      {
+       "re": "is blocked pending",
+       "label": "is blocked pending"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is blocking pending",
+       "hint": "用被动 is blocked"
+      },
+      {
+       "re": "pending (for|on|to)\\b",
+       "hint": "pending 后不加介词"
+      }
+     ],
+     "e": "blocking → blocked，删去 on。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "质量检查",
+     "q": "写一句话，说明工程团队在交付前修复了一处硬件缺陷（defect），并使用了本课另一个核心词（carrier / auditor / credential / clearance / facilitate 任选其一）。",
+     "need": [
+      {
+       "re": "defect",
+       "label": "用 defect"
+      },
+      {
+       "re": "carrier|auditor|credential|clearance|facilitate",
+       "label": "再用一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "facilitate to\\b",
+       "hint": "facilitate 后直接接名词短语"
+      }
+     ],
+     "model": "The engineering team fixed the hardware defect before the external auditor completed the final inspection.",
+     "e": "自然串联两个核心词。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Without updated security ___, the contractor cannot enter the data center.",
+      "o": [
+       "credentials",
+       "carriers",
+       "defects"
+      ],
+      "a": 0,
+      "why": [
+       "对，security credentials 指安全凭证。",
+       "carrier 是承运商。",
+       "defect 是缺陷。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：数据中心门禁"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：合同签署",
+      "q": "The vendor onboarding is blocked ___ legal clearance.",
+      "a": [
+       "pending"
+      ],
+      "e": "X is blocked pending Y，不加其他介词。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：客服升级",
+      "q": "写一句升级规则：如果账单争议（the billing dispute）在周二下午 5 点前仍未解决，请升级给财务经理（the finance manager）。",
+      "need": [
+       {
+        "re": "[Ee]scalate to",
+        "label": "Escalate to X"
+       },
+       {
+        "re": "if .* remains unresolved by",
+        "label": "if Y remains unresolved by Z"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Ee]scalate (?!to\\b)",
+        "hint": "escalate 后加 to"
+       },
+       {
+        "re": "will remain unresolved",
+        "hint": "if 从句用一般现在时 remains"
+       },
+       {
+        "re": "unresolved until\\b",
+        "hint": "时点用 by"
+       }
+      ],
+      "model": "Escalate to the finance manager if the billing dispute remains unresolved by 5:00 p.m. Tuesday.",
+      "e": "套用 Escalate to X if Y remains unresolved by Z。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The freight ___ confirmed that the cargo will arrive after customs clearance.",
+      "o": [
+       "carrier",
+       "auditor",
+       "defect"
+      ],
+      "a": 0,
+      "why": [
+       "对，freight carrier 指货运承运商。",
+       "auditor 是审计员。",
+       "defect 是缺陷。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：货运通知"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：产品发布",
+      "q": "The app update is blocking pending for store review.",
+      "ins": "改正这句话",
+      "a": [
+       "The app update is blocked pending store review."
+      ],
+      "need": [
+       {
+        "re": "is blocked pending store review",
+        "label": "is blocked pending + 名词"
+       }
+      ],
+      "errs": [
+       {
+        "re": "is blocking pending",
+        "hint": "用被动 is blocked"
+       },
+       {
+        "re": "pending (for|on|to)\\b",
+        "hint": "pending 后不加介词"
+       }
+      ],
+      "e": "blocking → blocked，删去 for。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：安全审计",
+      "q": "写一句升级规则：如果安全缺陷（the security defect）在 6 月 1 日前仍未解决，请升级给首席信息官（the CIO）。",
+      "need": [
+       {
+        "re": "[Ee]scalate to",
+        "label": "Escalate to X"
+       },
+       {
+        "re": "if .* remains unresolved by",
+        "label": "if Y remains unresolved by Z"
+       },
+       {
+        "re": "defect",
+        "label": "用 defect"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Ee]scalate (?!to\\b)",
+        "hint": "escalate 后加 to"
+       },
+       {
+        "re": "will remain unresolved",
+        "hint": "if 从句用一般现在时 remains"
+       },
+       {
+        "re": "unresolved until\\b",
+        "hint": "时点用 by"
+       }
+      ],
+      "model": "Escalate to the CIO if the security defect remains unresolved by 1 June.",
+      "e": "明确对象、条件和日期。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.4.4",
+   "title": "Undisputed Balance First",
+   "goal": "读一封账单核对邮件，用 Our records show X, whereas the invoice lists Y 陈述有记录可查的账单差异，用 We can release payment for X while Y is under review 书面确认无争议款项与待核查款项的处理方式；用对 remittance・deduction・reimbursement・wire transfer・accounting・merchandise。",
+   "pre": [
+    "en.3.6.3：逐行核对订单与发票",
+    "en.3.7.4：accounts payable、credit note 与 revised invoice",
+    "en.4.4.3：受阻状态与升级机制的书面表达"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：用 Our records show X, whereas the invoice lists Y 客观对比内部记录与发票条目，whereas 引出对照分句，前面加逗号，不再加 but。要点 C：用 We can release payment for X while Y is under review 确认先付无争议款项、暂缓有争议款项，注意 release payment for + 款项、under review 前不加 the 且 review 用单数名词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 remittance・deduction・reimbursement・wire transfer・accounting・merchandise"
+    },
+    {
+     "id": "B",
+     "can": "用 Our records show X, whereas the invoice lists Y 陈述有记录可查的账单差异"
+    },
+    {
+     "id": "C",
+     "can": "用 We can release payment for X while Y is under review 书面确认无争议款项和待核查款项的处理方式"
+    }
+   ],
+   "core": [
+    "remittance",
+    "deduction",
+    "reimbursement",
+    "wire transfer",
+    "accounting",
+    "merchandise"
+   ],
+   "gloss": [
+    "exchange rate",
+    "with regard to",
+    "at no extra charge"
+   ],
+   "points": [
+    "词：remittance（汇款/汇款通知：remittance advice）・deduction（扣减项：a $600 deduction）・reimbursement（报销/偿还：travel reimbursement）・wire transfer（电汇：pay by wire transfer）・accounting（账务/会计部：our accounting team）・merchandise（商品/货物：seasonal merchandise）。",
+    "陈述账单差异：Our records show X, whereas the invoice lists Y。X 与 Y 写可核对的具体数量、金额或条目；whereas 是从属连词，前加逗号，后面不再加 but；invoice 是单数，动词用 lists。",
+    "确认分批付款：We can release payment for X while Y is under review。release payment for 后接无争议款项（the undisputed balance），while 后接待核查项目 + is/are under review（单数用 is，复数用 are）。",
+    "常见误区：不说 whereas ... but ...（连词重复）；不说 under reviewing 或 under the review（固定短语为 under review）；不说 release payment to the balance（对某笔款项放款用 for，收款方才用 to）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一项表示供应商另开单据冲减原发票金额？",
+     "o": [
+      "credit note",
+      "purchase order",
+      "packing list"
+     ],
+     "a": 0,
+     "why": [
+      "对，credit note 用于冲减原发票金额。",
+      "这是正式采购订单。",
+      "这是装箱单。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Invoice #402 is still ___ (awaiting) review by our finance team.（用 en.4.4.3 学过的介词 pending）",
+     "a": [
+      "pending"
+     ],
+     "e": "pending 直接接名词短语，不加 for。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "以下哪句正确使用了连词 whereas？",
+     "o": [
+      "Our log shows 80 units, whereas the bill lists 95.",
+      "Our log shows 80 units, whereas but the bill lists 95.",
+      "Our log shows 80 units, whereas the bill list 95."
+     ],
+     "a": 0,
+     "why": [
+      "对，whereas 前加逗号，后接完整分句。",
+      "whereas 和 but 不能连用。",
+      "the bill 是单数，动词应为 lists。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "林梅写这封邮件的主要目的是什么？",
+     "o": [
+      "指出 4819 号发票的账目差异并说明付款安排",
+      "要求供应商立即取消 774 号采购订单",
+      "通知对方更改公司收款银行账户"
+     ],
+     "a": 0,
+     "why": [
+      "对，她列出了发票差异并提出了先付无争议部分的方案。",
+      "文中未要求取消订单。",
+      "文中未涉及更改己方收款账户。"
+     ],
+     "lines": [
+      [
+       "Subject: Billing Discrepancy — Invoice #4819 (PO #774)",
+       "主题：账单差异——4819 号发票（采购单 774）"
+      ],
+      [
+       "Dear Mr. Patel,",
+       "帕特尔先生："
+      ],
+      [
+       "With regard to Invoice #4819, our accounting team completed the line-by-line check this morning and found two discrepancies.",
+       "关于 4819 号发票，我方账务团队今早完成了逐行核对，发现两处差异。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于冬季商品（winter merchandise），我方记录与发票的差异在哪里？",
+     "o": [
+      "我方记录收货 120 件，发票却列了 140 件",
+      "我方记录单价更低，发票提高了单价",
+      "发票漏列了 20 件替换装商品"
+     ],
+     "a": 0,
+     "why": [
+      "对，120 units 对 140 units。",
+      "文中未提单价变动。",
+      "替换件是免费提供的，不是漏列。"
+     ],
+     "lines": [
+      [
+       "First, our records show 120 units of winter merchandise delivered under PO #774, whereas the invoice lists 140 units.",
+       "首先，我方记录显示 774 号采购单下交付了 120 件冬季商品，而发票列出了 140 件。"
+      ],
+      [
+       "The 20 replacement cartons were agreed at no extra charge after the transit damage.",
+       "那 20 箱替换件是在运输受损后约定不另收费的。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第二处差异涉及哪两项费用？",
+     "o": [
+      "一项 600 美元的扣减项和一项未经批准的 350 美元报销费",
+      "一项汇率差额和一项运费附加费",
+      "一项年度返利和一项延期违约金"
+     ],
+     "a": 0,
+     "why": [
+      "对，a $600 deduction 和 an unapproved $350 travel reimbursement。",
+      "汇率只是下文提到付款币种时的背景。",
+      "文中未提返利或违约金。"
+     ],
+     "lines": [
+      [
+       "Second, our records show a $600 deduction for damaged cartons and no approved travel reimbursement, whereas the invoice lists the full balance plus a $350 reimbursement charge.",
+       "其次，我方记录显示有一笔 600 美元的破损纸箱扣减项且无获批的差旅报销，而发票列出了全额并加收了 350 美元报销费。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "林梅提出本周五先如何处理付款？",
+     "o": [
+      "通过电汇支付 18,400 美元的无争议货款，其余 2,950 美元待核查",
+      "等两处差异全部解决后再一次性付款",
+      "按新汇率扣除全部 2,950 美元后结清账单"
+     ],
+     "a": 0,
+     "why": [
+      "对，先付无争议部分，争议部分待核查。",
+      "她同意先付无争议部分，不必等全部解决。",
+      "2,950 美元是待核查，不是直接永久扣除。"
+     ],
+     "lines": [
+      [
+       "We can release payment for the undisputed merchandise balance of $18,400 by wire transfer this Friday while the $2,950 discrepancy is under review.",
+       "我们可于本周五通过电汇支付 18,400 美元的无争议货款，同时核查 2,950 美元的差异部分。"
+      ],
+      [
+       "We will send the remittance advice once the transfer clears at the agreed exchange rate. Please send a revised invoice or supporting documents for the remaining items.",
+       "汇款按约定汇率到账后，我们将发送汇款通知单。请就其余项目提供修订后的发票或证明材料。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "句中 whereas 在功能上最接近以下哪种作用？",
+     "o": [
+      "客观并列对比两项可核对的事实",
+      "解释前一句发生的原因",
+      "引出时间上的先后顺序"
+     ],
+     "a": 0,
+     "why": [
+      "对，whereas 用于正式书面对比两个事实。",
+      "表示原因应用 because 或 since。",
+      "表示时间先后应用 before 或 after。"
+     ],
+     "lines": [
+      [
+       "Our records show 120 units of winter merchandise delivered under PO #774, whereas the invoice lists 140 units.",
+       "我方记录显示 774 号采购单下交付了 120 件冬季商品，而发票列出了 140 件。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 We can release payment for X while Y is under review 中，for 和 under review 分别接什么？",
+     "o": [
+      "for 接无争议款项，under review 说明待核查项正处于审核中",
+      "for 接收款人姓名，under review 说明审核已完成",
+      "for 接付款日期，under review 说明款项已被永久拒付"
+     ],
+     "a": 0,
+     "why": [
+      "对，for 引出要放行的款项，is under review 表示正在核查。",
+      "收款人用 to，under review 不是已完成。",
+      "日期用 on/by，under review 不是永久拒付。"
+     ],
+     "lines": [
+      [
+       "We can release payment for the undisputed merchandise balance of $18,400 by wire transfer this Friday while the $2,950 discrepancy is under review.",
+       "我们可于本周五通过电汇支付 18,400 美元的无争议货款，同时核查 2,950 美元的差异部分。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "陈述账单差异：Our records show X, whereas the invoice lists Y",
+     "ask": {
+      "t": "c",
+      "q": "哪句表达最符合商务邮件规范？",
+      "o": [
+       "Our records show 50 boxes, whereas the invoice lists 65.",
+       "Our records show 50 boxes, whereas but the invoice lists 65.",
+       "Our records shows 50 boxes, whereas the invoice list 65."
+      ],
+      "a": 0,
+      "why": [
+       "对，主谓一致且无多余连词。",
+       "whereas 和 but 不能同时使用。",
+       "records 复数配 show，invoice 单数配 lists。"
+      ]
+     },
+     "body": [
+      "用 <b>Our records show X, whereas the invoice lists Y</b> 客观呈现账单差异，避免情绪化指责。",
+      "<b>X</b> 和 <b>Y</b> 写明可核查的数据、单号或费用条目；<b>whereas</b> 前加逗号，后面直接接完整分句，不再加 <b>but</b>。",
+      "注意主谓一致：<b>records</b> 为复数，用 <b>show</b>；<b>the invoice</b> 为单数，用 <b>lists</b>。"
+     ],
+     "ex": [
+      [
+       "Our records show a $400 deduction, whereas the invoice lists the full amount.",
+       "我方记录显示有一笔 400 美元的扣减项，而发票列出了全额。"
+      ],
+      [
+       "Our records show delivery on 4 May, whereas the invoice lists an express fee for 2 May.",
+       "我方记录显示 5 月 4 日送达，而发票列出了 5 月 2 日的加急费。"
+      ]
+     ],
+     "err": [
+      [
+       "whereas but the invoice lists",
+       "whereas the invoice lists",
+       "whereas 本身表对比，不与 but 连用"
+      ],
+      [
+       "the invoice list",
+       "the invoice lists",
+       "the invoice 为单数，动词加 -s"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "确认分批付款：We can release payment for X while Y is under review",
+     "ask": {
+      "t": "f",
+      "q": "We can release payment ___ the undisputed items while the surcharge is under review.",
+      "a": [
+       "for"
+      ],
+      "e": "release payment for + 款项/项目。"
+     },
+     "body": [
+      "用 <b>We can release payment for X while Y is under review</b> 书面确认“无争议先付、有争议暂核”，既守住底线又维持合作。",
+      "<b>release payment for X</b> 表示放行某笔款项（若要加收款方，再用 <b>to + 收款方</b>）。",
+      "<b>under review</b> 是固定短语，不加 <b>the</b>，也不写成 <b>under reviewing</b>；主语 <b>Y</b> 为复数时用 <b>are under review</b>。"
+     ],
+     "ex": [
+      [
+       "We can release payment for the May merchandise while the travel reimbursement is under review.",
+       "我们可以先放行五月货款，同时核查差旅报销项。"
+      ],
+      [
+       "We can release payment for $12,000 by wire transfer while the two deductions are under review.",
+       "我们可以先通过电汇支付 12,000 美元，同时核查这两项扣减额。"
+      ]
+     ],
+     "err": [
+      [
+       "is under reviewing",
+       "is under review",
+       "review 在此为名词，不用 -ing"
+      ],
+      [
+       "release payment to the balance",
+       "release payment for the balance",
+       "款项前用 for，收款人前用 to"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Please attach the ___ advice once the bank transfer is completed.",
+      "o": [
+       "remittance",
+       "merchandise",
+       "deduction"
+      ],
+      "a": 0,
+      "why": [
+       "对，remittance advice 指汇款通知单。",
+       "merchandise 指商品/货物。",
+       "deduction 指扣减项。"
+      ]
+     },
+     "body": [
+      "<b>remittance</b>（汇款/汇款单：remittance advice）・<b>deduction</b>（扣减项：apply a deduction）・<b>reimbursement</b>（报销/偿还：expense reimbursement）。",
+      "<b>wire transfer</b>（电汇：pay by wire transfer）・<b>accounting</b>（会计/账务部：our accounting team）・<b>merchandise</b>（商品，不可数名词，不加 -s）。",
+      "读懂：exchange rate（汇率）・with regard to（关于）・at no extra charge（不另收费）。"
+     ],
+     "ex": [
+      [
+       "Our accounting team will issue the wire transfer on Friday.",
+       "我方账务团队将于周五发出电汇。"
+      ],
+      [
+       "The damaged merchandise qualifies for a $500 deduction.",
+       "受损货物符合 500 美元扣减的条件。"
+      ]
+     ],
+     "err": [
+      [
+       "many merchandises",
+       "the merchandise",
+       "merchandise 为不可数名词，不加 -s"
+      ],
+      [
+       "by wire transferring",
+       "by wire transfer",
+       "固定搭配为 by wire transfer"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句中的核心词搭配正确？",
+     "o": [
+      "We will settle the balance by wire transfer.",
+      "We received three damaged merchandises.",
+      "Please send the remittance to the deduction."
+     ],
+     "a": 0,
+     "why": [
+      "对，by wire transfer 是固定搭配。",
+      "merchandise 不可数，不加 -s。",
+      "语义与搭配不通。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了 under review？",
+     "o": [
+      "We can release payment for the core fee while the extra charge is under review.",
+      "We can release payment for the core fee while the extra charge is under reviewing.",
+      "We can release payment to the core fee while the extra charge is under the review."
+     ],
+     "a": 0,
+     "why": [
+      "对，release payment for X + while Y is under review。",
+      "不说 under reviewing。",
+      "款项用 for，under review 不加 the。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Our records show 90 units received, ___ the invoice lists 105 units.",
+     "a": [
+      "whereas"
+     ],
+     "e": "对比两个可核对事实用 whereas。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "We can release payment for the approved items while the $800 ___ (报销) is under review.",
+     "a": [
+      "reimbursement"
+     ],
+     "e": "报销/费用偿还：reimbursement。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Our records show a $500 deduction. The invoice lists no deduction. (用 whereas 合并)",
+     "ins": "用 Our records show X, whereas the invoice lists Y 改写",
+     "a": [
+      "Our records show a $500 deduction, whereas the invoice lists no deduction."
+     ],
+     "need": [
+      {
+       "re": "[Oo]ur records show a \\$500 deduction,\\s*whereas the invoice lists no deduction",
+       "label": "Our records show X, whereas the invoice lists Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "whereas\\s+but\\b",
+       "hint": "whereas 不能与 but 连用"
+      },
+      {
+       "re": "invoice\\s+list\\b",
+       "hint": "the invoice 是单数，用 lists"
+      }
+     ],
+     "e": "逗号 + whereas 连接两个对比分句。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We can release payment to the $10,000 balance while the $450 fee is under reviewing.",
+     "ins": "改正两处错误",
+     "a": [
+      "We can release payment for the $10,000 balance while the $450 fee is under review."
+     ],
+     "need": [
+      {
+       "re": "[Ww]e can release payment for",
+       "label": "release payment for"
+      },
+      {
+       "re": "under review\\b",
+       "label": "under review"
+      }
+     ],
+     "errs": [
+      {
+       "re": "release payment to the \\$10,000",
+       "hint": "款项前用 for，不用 to"
+      },
+      {
+       "re": "under reviewing",
+       "hint": "固定短语是 under review"
+      }
+     ],
+     "e": "to → for；under reviewing → under review。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Our accounting team will send the remittance advice after the wire transfer clears.",
+     "zh": "电汇到账后，我方账务团队将发送汇款通知单。",
+     "e": "注意 accounting、remittance advice 与 wire transfer 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我方记录显示有一笔 300 美元的扣减项，而发票列出了全额。",
+     "a": [
+      "Our records show a $300 deduction, whereas the invoice lists the full amount.",
+      "Our records show a $300 deduction, whereas the invoice lists the full balance."
+     ],
+     "need": [
+      {
+       "re": "[Oo]ur records show",
+       "label": "Our records show"
+      },
+      {
+       "re": "deduction",
+       "label": "用 deduction"
+      },
+      {
+       "re": "whereas the invoice lists",
+       "label": "whereas the invoice lists"
+      }
+     ],
+     "errs": [
+      {
+       "re": "whereas\\s+but\\b",
+       "hint": "whereas 后不加 but"
+      },
+      {
+       "re": "invoice\\s+list\\b",
+       "hint": "the invoice 后用 lists"
+      }
+     ],
+     "e": "Our records show a $300 deduction, whereas the invoice lists the full amount."
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "供应商账单核对",
+     "q": "写一句：我们可以先放行 15,000 美元的无争议货款，同时核查 900 美元的报销费用。用 We can release payment for ... while ... is under review。",
+     "need": [
+      {
+       "re": "[Ww]e can release payment for",
+       "label": "We can release payment for"
+      },
+      {
+       "re": "while .*\\b(is|are) under review\\b",
+       "label": "while ... is under review"
+      },
+      {
+       "re": "reimbursement",
+       "label": "用 reimbursement"
+      }
+     ],
+     "errs": [
+      {
+       "re": "release payment to (the )?\\$?15,000",
+       "hint": "款项前用 for，不用 to"
+      },
+      {
+       "re": "under reviewing",
+       "hint": "用 under review，不用 under reviewing"
+      },
+      {
+       "re": "under the review",
+       "hint": "under review 中间不加 the"
+      }
+     ],
+     "model": "We can release payment for the undisputed $15,000 balance while the $900 reimbursement is under review.",
+     "e": "先确认无争议金额，再说明待核查的报销项。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The shipment is blocked ___ customs clearance.（复习 en.4.4.3）",
+     "a": [
+      "pending"
+     ],
+     "e": "X is blocked pending Y。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "邮件里说 The 20 replacement cartons were agreed at no extra charge，这句话的作用是什么？",
+     "o": [
+      "证明发票不应对这 20 箱替换件收费",
+      "要求供应商补发 20 箱替换件",
+      "说明我方愿意额外支付运费"
+     ],
+     "a": 0,
+     "why": [
+      "对，为“发票多列 20 件”提供依据。",
+      "替换件已约定提供，不是新要求。",
+      "at no extra charge 表示不另收费。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "内部账务沟通",
+     "q": "给账务部写一句：我方记录显示交付了 80 件商品，而发票列出了 100 件。用 Our records show ... whereas ... 和 merchandise。",
+     "need": [
+      {
+       "re": "[Oo]ur records show",
+       "label": "Our records show"
+      },
+      {
+       "re": "merchandise",
+       "label": "用 merchandise"
+      },
+      {
+       "re": "whereas the invoice lists",
+       "label": "whereas the invoice lists"
+      }
+     ],
+     "errs": [
+      {
+       "re": "merchandises",
+       "hint": "merchandise 是不可数名词，不加 -s"
+      },
+      {
+       "re": "whereas\\s+but\\b",
+       "hint": "whereas 不与 but 连用"
+      },
+      {
+       "re": "invoice\\s+list\\b",
+       "hint": "the invoice 后用 lists"
+      }
+     ],
+     "model": "Our records show 80 units of merchandise delivered, whereas the invoice lists 100 units.",
+     "e": "merchandise 不可数，可用 units of merchandise 计数。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们可以通过电汇先支付无争议货款，同时核查这笔扣减项。",
+     "a": [
+      "We can release payment for the undisputed merchandise by wire transfer while the deduction is under review.",
+      "We can release payment for the undisputed balance by wire transfer while this deduction is under review."
+     ],
+     "need": [
+      {
+       "re": "[Ww]e can release payment for",
+       "label": "We can release payment for"
+      },
+      {
+       "re": "wire transfer",
+       "label": "用 wire transfer"
+      },
+      {
+       "re": "deduction",
+       "label": "用 deduction"
+      },
+      {
+       "re": "while .*\\bis under review\\b",
+       "label": "while ... is under review"
+      }
+     ],
+     "errs": [
+      {
+       "re": "under reviewing",
+       "hint": "用 under review"
+      },
+      {
+       "re": "under the review",
+       "hint": "under review 不加 the"
+      }
+     ],
+     "e": "by wire transfer 可放在无争议款项后。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Our records shows 40 boxes of merchandises, whereas but the invoice list 50.",
+     "ins": "改正句中的四处语法错误",
+     "a": [
+      "Our records show 40 boxes of merchandise, whereas the invoice lists 50."
+     ],
+     "need": [
+      {
+       "re": "[Oo]ur records show",
+       "label": "records show"
+      },
+      {
+       "re": "merchandise\\b",
+       "label": "merchandise 不可数"
+      },
+      {
+       "re": "whereas the invoice lists",
+       "label": "whereas the invoice lists"
+      }
+     ],
+     "errs": [
+      {
+       "re": "records shows",
+       "hint": "records 为复数，用 show"
+      },
+      {
+       "re": "merchandises",
+       "hint": "merchandise 不可数"
+      },
+      {
+       "re": "whereas\\s+but\\b",
+       "hint": "去掉 but"
+      },
+      {
+       "re": "invoice\\s+list\\b",
+       "hint": "the invoice 后用 lists"
+      }
+     ],
+     "e": "show / merchandise / whereas / lists。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "在商务账单争议邮件中，为什么先确认可以放行无争议款项？",
+     "o": [
+      "既避免多付争议金额，又不拖延正常货款以维持供应关系",
+      "因为公司政策禁止对任何发票提出异议",
+      "因为电汇只能分两次发送"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是专业应付账款沟通的常见做法。",
+      "公司可以合理提出异议。",
+      "电汇本身没有分两次的限制。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "以下哪句最适合作为账单核对邮件的结尾动作？",
+     "o": [
+      "We will send the remittance advice once the wire transfer clears.",
+      "We will send the wire transfer advice once the remittance clears.",
+      "We can release payment to your accounting while the invoice is under reviewing."
+     ],
+     "a": 0,
+     "why": [
+      "对，remittance advice（汇款通知单）与 wire transfer clears（电汇到账）搭配自然。",
+      "remittance advice 才是汇款通知单，不说 wire transfer advice。",
+      "release payment for + 款项，且不说 under reviewing。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给供应商的账单核对邮件",
+     "n": 3,
+     "prompt": "你是账务主管，给供应商写三句邮件正文：① 用 Our records show X, whereas the invoice lists Y 指出商品数量或扣减项差异 ② 用 We can release payment for X while Y is under review 确认先通过电汇付无争议部分、暂核争议部分 ③ 用本课核心词说明账务部（accounting）将在汇款后发送汇款通知单（remittance）。",
+     "need": [
+      {
+       "re": "[Oo]ur records show .*whereas the invoice lists",
+       "label": "① Our records show X, whereas the invoice lists Y"
+      },
+      {
+       "re": "[Ww]e can release payment for .*while .*\\b(is|are) under review\\b",
+       "label": "② We can release payment for X while Y is under review"
+      },
+      {
+       "re": "remittance|accounting|wire transfer|deduction|reimbursement|merchandise",
+       "label": "③ 使用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "whereas\\s+but\\b",
+       "hint": "whereas 不与 but 连用"
+      },
+      {
+       "re": "invoice\\s+list\\b",
+       "hint": "the invoice 为单数，用 lists"
+      },
+      {
+       "re": "under reviewing",
+       "hint": "固定短语为 under review"
+      },
+      {
+       "re": "under the review",
+       "hint": "under review 不加 the"
+      },
+      {
+       "re": "merchandises",
+       "hint": "merchandise 为不可数名词，不加 -s"
+      }
+     ],
+     "model": "①Our records show 200 units of merchandise delivered, whereas the invoice lists 230 units. ②We can release payment for the undisputed $16,000 balance by wire transfer while the $2,400 discrepancy is under review. ③Our accounting team will email the remittance advice as soon as the transfer clears.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① Our records show X, whereas the invoice lists Y 中主谓一致，且无多余 but",
+      "② We can release payment for X while Y is under review 中用 for 接款项、under review 无 the/ing",
+      "③ 核心词拼写与搭配正确（merchandise 不可数、by wire transfer、remittance advice）",
+      "④ 差异数字与无争议金额清晰可核对"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "差旅服务商账单争议",
+     "q": "迁移：差旅服务商发来发票，多算了一笔 420 美元的报销项。写一句同时说明先付 6,500 美元无争议费用、暂核该报销项。",
+     "need": [
+      {
+       "re": "[Ww]e can release payment for",
+       "label": "We can release payment for"
+      },
+      {
+       "re": "while .*\\bis under review\\b",
+       "label": "while ... is under review"
+      },
+      {
+       "re": "reimbursement",
+       "label": "用 reimbursement"
+      }
+     ],
+     "errs": [
+      {
+       "re": "under reviewing",
+       "hint": "用 under review"
+      },
+      {
+       "re": "under the review",
+       "hint": "under review 不加 the"
+      }
+     ],
+     "model": "We can release payment for the undisputed $6,500 balance while the $420 reimbursement is under review.",
+     "e": "把句型迁移到差旅服务商账单场景。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Our ___ team will issue the wire transfer on Monday and email the remittance advice.",
+     "o": [
+      "accounting",
+      "merchandise",
+      "deduction"
+     ],
+     "a": 0,
+     "why": [
+      "对，accounting team 指账务团队。",
+      "merchandise 指商品。",
+      "deduction 指扣减项。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确陈述了账单差异？",
+     "o": [
+      "Our records show a $250 deduction, whereas the invoice lists no deduction.",
+      "Our records show a $250 deduction, whereas but the invoice lists no deduction.",
+      "Our records shows a $250 deduction, whereas the invoice list no deduction."
+     ],
+     "a": 0,
+     "why": [
+      "对，结构与主谓一致均正确。",
+      "whereas 与 but 不能连用。",
+      "主谓一致两处有误。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "物流账单核对",
+     "q": "写一句：我们可以先放行 9,200 美元的基础运费，同时核查 750 美元的附加费。",
+     "need": [
+      {
+       "re": "[Ww]e can release payment for",
+       "label": "We can release payment for"
+      },
+      {
+       "re": "while .*\\bis under review\\b",
+       "label": "while ... is under review"
+      }
+     ],
+     "errs": [
+      {
+       "re": "under reviewing",
+       "hint": "用 under review"
+      },
+      {
+       "re": "under the review",
+       "hint": "under review 不加 the"
+      }
+     ],
+     "model": "We can release payment for the $9,200 base freight charge while the $750 surcharge is under review.",
+     "e": "release payment for X while Y is under review。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Our records show 60 units delivered, whereas but the invoice list 75 units.",
+     "ins": "改正这句话",
+     "a": [
+      "Our records show 60 units delivered, whereas the invoice lists 75 units."
+     ],
+     "need": [
+      {
+       "re": "[Oo]ur records show 60 units delivered,\\s*whereas the invoice lists 75 units",
+       "label": "whereas the invoice lists"
+      }
+     ],
+     "errs": [
+      {
+       "re": "whereas\\s+but\\b",
+       "hint": "去掉 but"
+      },
+      {
+       "re": "invoice\\s+list\\b",
+       "hint": "the invoice 后用 lists"
+      }
+     ],
+     "e": "去掉 but，list 改为 lists。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "付款确认",
+     "q": "写一句：我们将在电汇完成后发送汇款通知单。同时用 wire transfer 和 remittance。",
+     "need": [
+      {
+       "re": "wire transfer",
+       "label": "用 wire transfer"
+      },
+      {
+       "re": "remittance",
+       "label": "用 remittance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "by wire transferring",
+       "hint": "用 wire transfer"
+      }
+     ],
+     "model": "We will send the remittance advice once the wire transfer is completed.",
+     "e": "wire transfer + remittance advice。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The damaged ___ was removed from the warehouse before the audit.",
+      "o": [
+       "merchandise",
+       "remittance",
+       "reimbursement"
+      ],
+      "a": 0,
+      "why": [
+       "对，merchandise 指商品/货物。",
+       "remittance 指汇款。",
+       "reimbursement 指报销。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：仓库审计"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：软件订阅账单",
+      "q": "Our records show 30 active licenses, ___ the invoice lists 42.",
+      "a": [
+       "whereas"
+      ],
+      "e": "whereas 引出对比分句。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：会展场地账单",
+      "q": "写一句：我们可以先支付 11,000 美元的场地费，同时核查 1,200 美元的设备费。",
+      "need": [
+       {
+        "re": "[Ww]e can release payment for",
+        "label": "We can release payment for"
+       },
+       {
+        "re": "while .*\\bis under review\\b",
+        "label": "while ... is under review"
+       }
+      ],
+      "errs": [
+       {
+        "re": "under reviewing",
+        "hint": "用 under review"
+       },
+       {
+        "re": "under the review",
+        "hint": "under review 不加 the"
+       }
+      ],
+      "model": "We can release payment for the $11,000 venue fee while the $1,200 equipment charge is under review.",
+      "e": "release payment for X while Y is under review。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Please submit your receipts to ___ for travel reimbursement.",
+      "o": [
+       "accounting",
+       "merchandise",
+       "deduction"
+      ],
+      "a": 0,
+      "why": [
+       "对，提交给账务部报销。",
+       "商品，不合语境。",
+       "扣减项，不合语境。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：员工差旅报销"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：印刷厂账单",
+      "q": "Our records shows 500 brochures, whereas but the invoice list 600.",
+      "ins": "改正这句话",
+      "a": [
+       "Our records show 500 brochures, whereas the invoice lists 600."
+      ],
+      "need": [
+       {
+        "re": "[Oo]ur records show 500 brochures,\\s*whereas the invoice lists 600",
+        "label": "Our records show ... whereas the invoice lists"
+       }
+      ],
+      "errs": [
+       {
+        "re": "records shows",
+        "hint": "records 复数配 show"
+       },
+       {
+        "re": "whereas\\s+but\\b",
+        "hint": "去掉 but"
+       },
+       {
+        "re": "invoice\\s+list\\b",
+        "hint": "the invoice 后用 lists"
+       }
+      ],
+      "e": "show / whereas / lists。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：咨询公司账单",
+      "q": "写一句：我们可以先通过电汇放行 20,000 美元的无争议顾问费，同时核查两项报销费用。",
+      "need": [
+       {
+        "re": "[Ww]e can release payment for",
+        "label": "We can release payment for"
+       },
+       {
+        "re": "wire transfer",
+        "label": "用 wire transfer"
+       },
+       {
+        "re": "while .*\\b(is|are) under review\\b",
+        "label": "while ... are under review"
+       }
+      ],
+      "errs": [
+       {
+        "re": "under reviewing",
+        "hint": "用 under review"
+       },
+       {
+        "re": "under the review",
+        "hint": "under review 不加 the"
+       }
+      ],
+      "model": "We can release payment for the undisputed $20,000 consulting fee by wire transfer while the two reimbursement items are under review.",
+      "e": "复数主语配 are under review。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.4.5",
+   "title": "Trigger, Control, and Proof",
+   "goal": "读一份装配线停机事故复盘备忘录，能在事故复盘中分别写出直接诱因与失效的控制环节并标明依据，写出包含负责人、动作、期限和完成凭证的可验收整改承诺；用对 assembly line・quality control・hazardous・comply with・carry out・keep track of。",
+   "pre": [
+    "en.4.4.1–4.4.4：商务备忘录结构、范围界定与书面升级表达",
+    "B2–C1：被动语态（evidenced by / verified by）与分词短语作依据说明"
+   ],
+   "scope": "词只练本课 6 个核心，其余（conveyor belt・protective gear・out of order）只要求读懂；要点 B：用 The immediate trigger was X, as shown by Y; the control failure was Z, evidenced by W 在事故复盘中区分直接诱因和失效的控制环节，并标明各自依据。要点 C：用 [Owner] will [action] by [date], verified by [evidence] 写出可验收的整改承诺，明确负责人、动作、期限和完成凭证。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 assembly line・quality control・hazardous・comply with・carry out・keep track of"
+    },
+    {
+     "id": "B",
+     "can": "在事故复盘中分别写出直接诱因和失效的控制环节，并标明各自依据"
+    },
+    {
+     "id": "C",
+     "can": "写出可验收的整改承诺，明确负责人、动作、期限和完成凭证"
+    }
+   ],
+   "core": [
+    "assembly line",
+    "quality control",
+    "hazardous",
+    "comply with",
+    "carry out",
+    "keep track of"
+   ],
+   "gloss": [
+    "conveyor belt",
+    "protective gear",
+    "out of order"
+   ],
+   "points": [
+    "词：assembly line（装配线：stop the assembly line）・quality control（质量控制：quality control log）・hazardous（危险的：hazardous conditions）・comply with（遵守：comply with safety rules）・carry out（执行/开展：carry out an inspection）・keep track of（跟踪记录：keep track of repairs）。",
+    "事故复盘区分两层原因：The immediate trigger was X, as shown by Y; the control failure was Z, evidenced by W。直接诱因（immediate trigger）是引发事故的直接事件，失效的控制环节（control failure）是本应拦住事故却没起作用的检查或流程；两者都要用 as shown by / evidenced by / per 标明具体依据。",
+    "可验收的整改承诺：[Owner] will [action] by [date], verified by [evidence]。四要素缺一不可：明确负责人（不泛写 someone/we）、具体动作、截止日期（by + 日期）、可核查的完成凭证（verified by + 签字表/日志/报告）。",
+    "常见误区：comply 后必须接 with，不说 comply the rule 或 comply to；evidenced by 与 verified by 用过去分词，不说 evidence by 或 verify by。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.4.4.3 中，表示“因等待某项材料而受阻”应写：The shipment is blocked ___ customs clearance.",
+     "o": [
+      "pending",
+      "pending for",
+      "pending to"
+     ],
+     "a": 0,
+     "why": [
+      "对，pending 本身是介词，直接接名词短语。",
+      "pending 后不加 for。",
+      "pending 后不加 to。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Our records show 40 units, ___ the invoice lists 45 units.（en.4.4.4 对比连词）",
+     "a": [
+      "whereas"
+     ],
+     "e": "whereas 引出对比事实，前加逗号，后面不再加 but。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句符合 en.4.4.1 的范围界定写法？",
+     "o": [
+      "This request covers sensor replacement and excludes staff training.",
+      "This request covers sensor replacement and except staff training.",
+      "This request covers sensor replacement and excluding staff training."
+     ],
+     "a": 0,
+     "why": [
+      "对，covers 与 excludes 均为一般现在时第三人称单数并列。",
+      "except 不是动词，不能与 covers 并列。",
+      "excluding 为分词，与 covers 结构不平行。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "周二早上 3 号装配线为什么停机？",
+     "o": [
+      "传送带传感器失灵且油渍引发了危险工况",
+      "工人忘记穿戴防护装备",
+      "原材料供应中断"
+     ],
+     "a": 0,
+     "why": [
+      "对，故障传感器未停住传送带，漏油导致危险工况。",
+      "文中未提工人漏穿防护装备，而是提到防护装备未受污染。",
+      "文中未提原材料中断。"
+     ],
+     "lines": [
+      [
+       "Memo: Post-Incident Review — Assembly Line 3 Shutdown",
+       "备忘录：3 号装配线停机事故复盘"
+      ],
+      [
+       "At 08:40 on Tuesday, Assembly Line 3 halted after a conveyor belt sensor went out of order and leaking oil created hazardous conditions on the floor.",
+       "周二上午 8:40，3 号装配线在一条传送带传感器出故障、漏油在地面造成危险工况后停机。"
+      ],
+      [
+       "No staff were injured, and all protective gear remained intact, but output stopped for three hours.",
+       "无人受伤，所有防护装备完好，但生产中断了三小时。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪项是本次事故的“失效的控制环节”？",
+     "o": [
+      "例行质量控制巡检遗漏了夜间班次",
+      "传感器开关卡住",
+      "停机导致三小时产能损失"
+     ],
+     "a": 0,
+     "why": [
+      "对，control failure 是本应发现隐患却失效的巡检流程。",
+      "那是直接诱因（immediate trigger）。",
+      "那是事故后果，不是控制环节。"
+     ],
+     "lines": [
+      [
+       "The immediate trigger was a jammed conveyor belt sensor, as shown by the 08:38 fault log.",
+       "直接诱因是传送带传感器卡住，8:38 的故障日志显示了这一点。"
+      ],
+      [
+       "However, the control failure was that routine quality control checks skipped the night shift, evidenced by three unsigned inspection sheets.",
+       "然而，失效的控制环节是例行质量控制巡检遗漏了夜班，三张未签字的检查表证明了这一点。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么夜班巡检遗漏一直没被发现？",
+     "o": [
+      "团队未能持续跟踪记录已完成的巡检",
+      "检查表没有打印出来",
+      "夜班不需要遵守安全规定"
+     ],
+     "a": 0,
+     "why": [
+      "对，failed to keep track of completed checks。",
+      "文中未提打印问题。",
+      "文中明确指出必须遵守安全规定。"
+     ],
+     "lines": [
+      [
+       "Although supervisors are required to comply with the two-shift inspection policy, the floor team failed to keep track of completed checks.",
+       "尽管主管必须遵守两班巡检制度，但现场团队未能跟踪记录已完成的检查。"
+      ],
+      [
+       "As a result, the worn sensor was never flagged before Tuesday morning.",
+       "结果，磨损的传感器在周二早上前从未被标出。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "维修主管的整改承诺将用什么作为完成凭证？",
+     "o": [
+      "维修部签字确认的测试报告",
+      "口头汇报",
+      "下个月的产量报表"
+     ],
+     "a": 0,
+     "why": [
+      "对，verified by a signed test report from Maintenance。",
+      "口头汇报不可验收。",
+      "文中未提产量报表。"
+     ],
+     "lines": [
+      [
+       "Corrective Commitments:",
+       "整改承诺："
+      ],
+      [
+       "1. The Maintenance Lead will carry out a full sensor replacement on Assembly Line 3 by 18 May, verified by a signed test report from Maintenance.",
+       "1. 维修主管将于 5 月 18 日前完成 3 号装配线的传感器全面更换，以维修部签字的测试报告为完成凭证。"
+      ],
+      [
+       "2. The Quality Control Manager will launch a digital shift-check log by 20 May, verified by seven consecutive signed daily logs.",
+       "2. 质量控制经理将于 5 月 20 日前启用电子交班检查日志，以连续七份签字的每日日志为完成凭证。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在复盘句中，as shown by 和 evidenced by 后面接的是什么？",
+     "o": [
+      "支持判断的具体证据或记录",
+      "整改的截止日期",
+      "负责整改的部门名称"
+     ],
+     "a": 0,
+     "why": [
+      "对，两者都引出可核查的日志或表单依据。",
+      "截止日期用 by + 日期引出，不接在 evidenced by 后。",
+      "负责人作整改句的主语。"
+     ],
+     "lines": [
+      [
+       "The immediate trigger was a jammed conveyor belt sensor, as shown by the 08:38 fault log.",
+       "直接诱因是传送带传感器卡住，8:38 的故障日志显示了这一点。"
+      ],
+      [
+       "The control failure was that routine quality control checks skipped the night shift, evidenced by three unsigned inspection sheets.",
+       "失效的控制环节是例行质量控制巡检遗漏了夜班，三张未签字的检查表证明了这一点。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "整改承诺句包含哪四个必填要素？",
+     "o": [
+      "负责人、具体动作、截止日期、完成凭证",
+      "事故时间、损失金额、责任人、道歉声明",
+      "直接诱因、控制环节、证据、预算上限"
+     ],
+     "a": 0,
+     "why": [
+      "对，Owner + action + by date + verified by evidence。",
+      "那是事故通报要素，不是可验收的整改承诺。",
+      "前两项属于原因复盘，不含整改承诺。"
+     ],
+     "lines": [
+      [
+       "The Maintenance Lead will carry out a full sensor replacement on Assembly Line 3 by 18 May, verified by a signed test report from Maintenance.",
+       "维修主管将于 5 月 18 日前完成 3 号装配线的传感器全面更换，以维修部签字的测试报告为完成凭证。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "复盘原因：直接诱因 vs 失效的控制环节",
+     "ask": {
+      "t": "c",
+      "q": "“失效的控制环节是审批表未复核，审计日志可证。”哪句最准确？",
+      "o": [
+       "The control failure was that the approval form was not reviewed, evidenced by the audit log.",
+       "The control failure was that the approval form was not reviewed, evidence by the audit log.",
+       "The immediate trigger was the audit log, evidenced by the approval form."
+      ],
+      "a": 0,
+      "why": [
+       "对，用 evidenced by 引出依据。",
+       "evidence 是名词，此处须用过去分词 evidenced。",
+       "把依据和诱因颠倒了。"
+      ]
+     },
+     "body": [
+      "事故复盘不能只写表面故障，要分开写 <b>immediate trigger</b>（直接诱因）和 <b>control failure</b>（失效的控制环节）。",
+      "句型：<b>The immediate trigger was X, as shown by Y; the control failure was Z, evidenced by W.</b>",
+      "两处依据（Y 和 W）须写具体记录，如 fault log、unsigned inspection sheets、audit trail，不用空泛的 some reports。"
+     ],
+     "ex": [
+      [
+       "The immediate trigger was a power surge, as shown by the breaker log.",
+       "直接诱因是一次电涌，断路器日志显示了这一点。"
+      ],
+      [
+       "The control failure was an outdated checklist, evidenced by the May audit report.",
+       "失效的控制环节是过时的检查表，五月审计报告证明了这一点。"
+      ]
+     ],
+     "err": [
+      [
+       "evidence by the log",
+       "evidenced by the log",
+       "用过去分词 evidenced by 表示“由……证明”"
+      ],
+      [
+       "showed by the log",
+       "as shown by the log",
+       "用 as shown by 或 shown by，不用 showed"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "可验收的整改承诺",
+     "ask": {
+      "t": "f",
+      "q": "The Operations Lead will update the safety manual by 10 June, ___ by a signed distribution log.",
+      "a": [
+       "verified"
+      ],
+      "e": "verified by + 完成凭证。"
+     },
+     "body": [
+      "整改承诺必须可验收，句型：<b>[Owner] will [action] by [date], verified by [evidence].</b>",
+      "<b>Owner</b> 写明具体岗位或姓名（The Maintenance Lead），避免只写 someone 或 we。",
+      "<b>verified by</b> 后接可核查的交付物（a signed test report / seven daily logs），证明动作确实完成。"
+     ],
+     "ex": [
+      [
+       "The Plant Manager will carry out a safety drill by 25 May, verified by signed attendance sheets.",
+       "工厂经理将于 5 月 25 日前开展一次安全演练，以签字签到表为完成凭证。"
+      ],
+      [
+       "The IT Lead will patch the server by Friday, verified by an automated scan report.",
+       "IT 主管将于周五前为服务器打补丁，以自动扫描报告为完成凭证。"
+      ]
+     ],
+     "err": [
+      [
+       "verify by a signed report",
+       "verified by a signed report",
+       "用过去分词 verified by"
+      ],
+      [
+       "will fix it soon",
+       "will carry out the repair by 18 May, verified by a test log",
+       "整改承诺须写明具体日期和完成凭证"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "All contractors must ___ the plant's safety regulations.",
+      "o": [
+       "comply with",
+       "comply",
+       "comply to"
+      ],
+      "a": 0,
+      "why": [
+       "对，comply with + 规定。",
+       "comply 是不及物动词，不能直接接宾语。",
+       "介词用 with，不用 to。"
+      ]
+     },
+     "body": [
+      "<b>assembly line</b>（装配线）・<b>quality control</b>（质量控制）・<b>hazardous</b>（危险的：hazardous waste/conditions）。",
+      "<b>comply with</b>（遵守：comply with rules）・<b>carry out</b>（执行/开展：carry out an audit/inspection）・<b>keep track of</b>（跟踪记录：keep track of repairs）。",
+      "认读：conveyor belt（传送带）・protective gear（防护装备）・out of order（出故障）。"
+     ],
+     "ex": [
+      [
+       "The team will carry out an internal audit to ensure all shifts comply with the policy.",
+       "团队将开展内部审计，确保所有班次都遵守该制度。"
+      ],
+      [
+       "We use a digital log to keep track of every quality control check on the assembly line.",
+       "我们用电子日志跟踪记录装配线上的每一次质量控制检查。"
+      ]
+     ],
+     "err": [
+      [
+       "comply the policy",
+       "comply with the policy",
+       "comply 后必须加 with"
+      ],
+      [
+       "carry on an inspection",
+       "carry out an inspection",
+       "“执行检查/审计”用 carry out，carry on 是“继续”"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在复盘中，“温度计读数超标导致停机”属于？",
+     "o": [
+      "immediate trigger（直接诱因）",
+      "control failure（失效的控制环节）",
+      "verification evidence（完成凭证）"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是直接触发停机的事件。",
+      "控制环节指本应预防或拦截该事件的检查机制。",
+      "完成凭证用于验收整改承诺。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪条整改承诺符合“可验收”标准？",
+     "o": [
+      "The Safety Officer will carry out a line audit by 12 June, verified by a signed audit report.",
+      "Someone will check the line soon to make sure it is safe.",
+      "The Safety Officer will carry out a line audit because the sensor failed."
+     ],
+     "a": 0,
+     "why": [
+      "对，负责人、动作、期限、完成凭证四要素齐全。",
+      "缺少具体负责人、日期和完成凭证。",
+      "缺少截止日期和完成凭证。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The immediate trigger was a broken valve, as ___ by the pressure log.",
+     "a": [
+      "shown"
+     ],
+     "e": "as shown by + 依据。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The supervisor failed to keep ___ of night-shift checks.",
+     "a": [
+      "track"
+     ],
+     "e": "keep track of 表示“跟踪记录”。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The control failure was missed inspections, evidence by two blank logs.",
+     "ins": "改正这句话中的错误",
+     "a": [
+      "The control failure was missed inspections, evidenced by two blank logs."
+     ],
+     "need": [
+      {
+       "re": "evidenced by",
+       "label": "使用 evidenced by"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bevidence by\\b",
+       "hint": "此处须用过去分词 evidenced by，不用名词 evidence"
+      }
+     ],
+     "e": "evidence by → evidenced by。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The Maintenance Lead will carry out a valve check by 5 June, verify by a signed log.",
+     "ins": "改正这句话中的错误",
+     "a": [
+      "The Maintenance Lead will carry out a valve check by 5 June, verified by a signed log."
+     ],
+     "need": [
+      {
+       "re": "verified by",
+       "label": "使用 verified by"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bverify by\\b",
+       "hint": "此处须用过去分词 verified by，不用动词原形 verify"
+      }
+     ],
+     "e": "verify by → verified by。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "All shifts must comply with the quality control policy.",
+     "zh": "所有班次都必须遵守质量控制制度。",
+     "e": "注意 comply with 与 quality control。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "直接诱因是一次漏油，巡检日志显示了这一点。",
+     "a": [
+      "The immediate trigger was an oil leak, as shown by the inspection log.",
+      "The immediate trigger was a leaking oil pipe, as shown by the inspection log.",
+      "The immediate trigger was an oil leak, as shown in the inspection log."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he immediate trigger was",
+       "label": "写出直接诱因"
+      },
+      {
+       "re": "as shown (by|in)",
+       "label": "用 as shown by/in 标明依据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bshowed by\\b",
+       "hint": "用过去分词 shown，不说 showed by"
+      }
+     ],
+     "e": "The immediate trigger was X, as shown by Y。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "工厂复盘",
+     "q": "根据信息写一句整改承诺：负责人＝Quality Control Manager，动作＝carry out a shift audit，期限＝30 May，凭证＝signed audit checklist。",
+     "need": [
+      {
+       "re": "Quality Control Manager",
+       "label": "写明负责人"
+      },
+      {
+       "re": "will carry out",
+       "label": "写明动作"
+      },
+      {
+       "re": "by 30 May|by May 30",
+       "label": "写明期限"
+      },
+      {
+       "re": "verified by",
+       "label": "用 verified by 引出凭证"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bverify by\\b",
+       "hint": "用过去分词 verified by，不用 verify by"
+      },
+      {
+       "re": "\\bcarry on\\b",
+       "hint": "“执行审计”用 carry out，不用 carry on"
+      }
+     ],
+     "model": "The Quality Control Manager will carry out a shift audit by 30 May, verified by a signed audit checklist.",
+     "e": "四要素：负责人 + will carry out + by 日期 + verified by 凭证。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "This audit covers Assembly Line 3 and ___ the packaging wing.（复习 en.4.4.1）",
+     "a": [
+      "excludes"
+     ],
+     "e": "covers 与 excludes 并列，均为一般现在时第三人称单数。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪项把“控制环节失效”与“依据”正确配对？",
+     "o": [
+      "The control failure was unverified logins, evidenced by the access log.",
+      "The control failure was the access log, evidenced by unverified logins.",
+      "The control failure was hazardous oil, verified by a signed report."
+     ],
+     "a": 0,
+     "why": [
+      "对，未核验登录是失效的控制环节，访问日志是依据。",
+      "把失效环节和依据颠倒了。",
+      "verified by 用于整改承诺的完成凭证，不用于复盘原因依据。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "仓储安全",
+     "q": "写一句复盘说明：失效的控制环节是未佩戴防护检查被跳过，依据是两份空白的巡检记录（two blank inspection logs）。",
+     "need": [
+      {
+       "re": "[Tt]he control failure was",
+       "label": "写出失效的控制环节"
+      },
+      {
+       "re": "evidenced by|as shown by",
+       "label": "标明依据"
+      },
+      {
+       "re": "two blank inspection logs",
+       "label": "写出具体依据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bevidence by\\b",
+       "hint": "用过去分词 evidenced by，不用名词 evidence"
+      }
+     ],
+     "model": "The control failure was that protective gear checks were skipped, evidenced by two blank inspection logs.",
+     "e": "The control failure was Z, evidenced by W。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "团队未能跟踪记录装配线上的危险工况。",
+     "a": [
+      "The team failed to keep track of hazardous conditions on the assembly line.",
+      "The team did not keep track of hazardous conditions on the assembly line."
+     ],
+     "need": [
+      {
+       "re": "keep track of",
+       "label": "用 keep track of"
+      },
+      {
+       "re": "hazardous",
+       "label": "用 hazardous"
+      },
+      {
+       "re": "assembly line",
+       "label": "用 assembly line"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bkeep track about\\b",
+       "hint": "固定搭配是 keep track of，不用 about"
+      }
+     ],
+     "e": "keep track of + hazardous conditions + on the assembly line。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Supervisors must comply the safety rules and carry on weekly checks.",
+     "ins": "改正句中的两处搭配错误",
+     "a": [
+      "Supervisors must comply with the safety rules and carry out weekly checks."
+     ],
+     "need": [
+      {
+       "re": "comply with",
+       "label": "comply with"
+      },
+      {
+       "re": "carry out",
+       "label": "carry out"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcomply (the|to)\\b",
+       "hint": "comply 后接 with"
+      },
+      {
+       "re": "\\bcarry on\\b",
+       "hint": "“执行检查”用 carry out"
+      }
+     ],
+     "e": "comply with + 规则；carry out + 检查。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "如果一份整改承诺只写了“The IT team will fix the bug soon”，缺少哪两项关键信息？",
+     "o": [
+      "具体截止日期和完成凭证",
+      "直接诱因和控制环节",
+      "预算上限和审批人"
+     ],
+     "a": 0,
+     "why": [
+      "对，缺少 by + 具体日期 以及 verified by + 完成凭证。",
+      "那是原因复盘部分。",
+      "那是审批备忘录要素。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句最适合放进事故复盘备忘录的“原因分析”段落？",
+     "o": [
+      "The immediate trigger was an overheated motor, as shown by the sensor log; the control failure was missed weekly maintenance, evidenced by three blank service cards.",
+      "The immediate trigger was missed weekly maintenance, verified by three blank service cards.",
+      "We will fix the motor soon, as shown by the sensor log."
+     ],
+     "a": 0,
+     "why": [
+      "对，清晰区分直接诱因与控制失效，且各自标明依据。",
+      "把诱因与控制失效混淆，且误用 verified by。",
+      "混用了整改动作与复盘依据，且缺少期限与凭证。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "事故复盘备忘录",
+     "n": 3,
+     "prompt": "为仓库冷链停电事故写三条复盘要点：① 写明直接诱因及依据（The immediate trigger was ..., as shown by ...）② 写明失效的控制环节及依据（The control failure was ..., evidenced by ...）③ 写一条可验收的整改承诺（负责人 + will + 动作 + by 日期 + verified by 凭证），并至少用上本课两个核心词（assembly line・quality control・hazardous・comply with・carry out・keep track of）。",
+     "need": [
+      {
+       "re": "[Tt]he immediate trigger was.*(as shown by|as shown in)",
+       "label": "① 直接诱因及依据"
+      },
+      {
+       "re": "[Tt]he control failure was.*evidenced by",
+       "label": "② 失效的控制环节及依据"
+      },
+      {
+       "re": "will .* by .*verified by",
+       "label": "③ 可验收的整改承诺"
+      },
+      {
+       "re": "assembly line|quality control|hazardous|comply with|carry out|keep track of",
+       "label": "使用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bevidence by\\b",
+       "hint": "用过去分词 evidenced by"
+      },
+      {
+       "re": "\\bverify by\\b",
+       "hint": "用过去分词 verified by"
+      },
+      {
+       "re": "\\bcomply (the|to)\\b",
+       "hint": "comply 后必须加 with"
+      }
+     ],
+     "model": "①The immediate trigger was a failed backup generator, as shown by the 02:15 power log. ②The control failure was that staff did not keep track of monthly generator tests, evidenced by two unsigned quality control sheets. ③The Facilities Manager will carry out a full load test by 25 June, verified by a signed test report.",
+     "e": "三条分别考查直接诱因、控制失效与可验收整改承诺。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查项逐条核对并在原输入框修改后重新提交。",
+     "check": [
+      "① 直接诱因与失效的控制环节是否分开写，且各自有具体日志/表单依据？",
+      "② 整改承诺是否同时包含负责人、动作、by + 日期、verified by + 完成凭证？",
+      "③ evidenced by / verified by / comply with / carry out 搭配是否准确？"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "IT 故障复盘",
+     "q": "迁移：某次数据发布故障的直接诱因是错误配置（misconfigured script，依据：deployment log），请写一条包含直接诱因和依据的复盘句。",
+     "need": [
+      {
+       "re": "[Tt]he immediate trigger was",
+       "label": "写出直接诱因"
+      },
+      {
+       "re": "as shown (by|in)|evidenced by",
+       "label": "标明依据"
+      },
+      {
+       "re": "deployment log",
+       "label": "引用部署日志"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bevidence by\\b",
+       "hint": "用过去分词 evidenced by"
+      },
+      {
+       "re": "\\bshowed by\\b",
+       "hint": "用过去分词 shown"
+      }
+     ],
+     "model": "The immediate trigger was a misconfigured script, as shown by the deployment log.",
+     "e": "把复盘句型迁移到 IT 发布场景。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The plant failed to ___ the updated safety standard.",
+     "o": [
+      "comply with",
+      "comply",
+      "comply to"
+     ],
+     "a": 0,
+     "why": [
+      "对，comply with + 标准。",
+      "comply 后须接 with。",
+      "介词不用 to。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在事故复盘中，哪项最能作为 control failure 的依据？",
+     "o": [
+      "four unsigned quality control logs",
+      "the Operations Manager",
+      "by 15 July"
+     ],
+     "a": 0,
+     "why": [
+      "对，四份未签字的质量控制日志是具体可核查的证据。",
+      "那是负责人，不是依据。",
+      "那是截止日期。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "供应链整改",
+     "q": "写一条可验收的整改承诺：负责人＝Warehouse Lead，动作＝carry out a hazardous materials audit，期限＝10 July，凭证＝signed inspection report。",
+     "need": [
+      {
+       "re": "Warehouse Lead",
+       "label": "负责人"
+      },
+      {
+       "re": "will carry out",
+       "label": "动作"
+      },
+      {
+       "re": "by 10 July|by July 10",
+       "label": "期限"
+      },
+      {
+       "re": "verified by",
+       "label": "完成凭证"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bverify by\\b",
+       "hint": "用过去分词 verified by"
+      },
+      {
+       "re": "\\bcarry on\\b",
+       "hint": "“执行审计”用 carry out"
+      }
+     ],
+     "model": "The Warehouse Lead will carry out a hazardous materials audit by 10 July, verified by a signed inspection report.",
+     "e": "四要素齐全且用 verified by。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The immediate trigger was a jammed conveyor belt, showed by the fault log; the control failure was skipped checks, evidence by the shift sheet.",
+     "ins": "改正句中的两处语法错误",
+     "a": [
+      "The immediate trigger was a jammed conveyor belt, as shown by the fault log; the control failure was skipped checks, evidenced by the shift sheet.",
+      "The immediate trigger was a jammed conveyor belt, shown by the fault log; the control failure was skipped checks, evidenced by the shift sheet."
+     ],
+     "need": [
+      {
+       "re": "shown by",
+       "label": "使用 shown by"
+      },
+      {
+       "re": "evidenced by",
+       "label": "使用 evidenced by"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bshowed by\\b",
+       "hint": "用过去分词 shown，不用 showed"
+      },
+      {
+       "re": "\\bevidence by\\b",
+       "hint": "用过去分词 evidenced，不用名词 evidence"
+      }
+     ],
+     "e": "showed by → as shown by；evidence by → evidenced by。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "车间管理",
+     "q": "用 keep track of 和 assembly line 写一句商务英文，说明团队将跟踪记录装配线的维修情况。",
+     "need": [
+      {
+       "re": "keep track of",
+       "label": "用 keep track of"
+      },
+      {
+       "re": "assembly line",
+       "label": "用 assembly line"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bkeep track about\\b",
+       "hint": "搭配是 keep track of，不用 about"
+      }
+     ],
+     "model": "The team will keep track of all repairs on the assembly line.",
+     "e": "keep track of + 名词短语。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The safety team will ___ an unannounced inspection next week.",
+      "o": [
+       "carry out",
+       "carry on",
+       "comply with"
+      ],
+      "a": 0,
+      "why": [
+       "对，carry out an inspection 表示开展检查。",
+       "carry on 表示继续。",
+       "comply with 表示遵守，不与 inspection 搭配。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：突击安全检查"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：实验室事故复盘",
+      "q": "The control failure was an expired calibration record, ___ by the lab audit log.",
+      "a": [
+       "evidenced",
+       "shown"
+      ],
+      "e": "evidenced by / shown by 引出依据。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：IT 安全整改",
+      "q": "写一条可验收的整改承诺：负责人＝Security Lead，动作＝rotate all admin passwords，期限＝Friday，凭证＝system audit log。",
+      "need": [
+       {
+        "re": "Security Lead",
+        "label": "负责人"
+       },
+       {
+        "re": "will rotate",
+        "label": "动作"
+       },
+       {
+        "re": "by Friday",
+        "label": "期限"
+       },
+       {
+        "re": "verified by",
+        "label": "完成凭证"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bverify by\\b",
+        "hint": "用过去分词 verified by"
+       }
+      ],
+      "model": "The Security Lead will rotate all admin passwords by Friday, verified by the system audit log.",
+      "e": "负责人 + will + 动作 + by 日期 + verified by 凭证。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Leaking chemicals created ___ conditions near the loading bay.",
+      "o": [
+       "hazardous",
+       "compatible",
+       "reputable"
+      ],
+      "a": 0,
+      "why": [
+       "对，hazardous conditions 表示危险工况。",
+       "意为兼容的，不合语境。",
+       "意为有信誉的，不合语境。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：装卸区化学品泄漏"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：数据中心停机复盘",
+      "q": "The immediate trigger was a cooling fan failure, showed by the thermal log.",
+      "ins": "改正这句话中的错误",
+      "a": [
+       "The immediate trigger was a cooling fan failure, as shown by the thermal log.",
+       "The immediate trigger was a cooling fan failure, shown by the thermal log."
+      ],
+      "need": [
+       {
+        "re": "shown by",
+        "label": "使用 shown by"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bshowed by\\b",
+        "hint": "用过去分词 shown"
+       }
+      ],
+      "e": "showed by → as shown by。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：合规整改",
+      "q": "写一条可验收的整改承诺，说明 Compliance Officer 将在 30 August 前完成员工培训并留存签字记录（signed training records），需包含 comply with 或 carry out。",
+      "need": [
+       {
+        "re": "Compliance Officer",
+        "label": "负责人"
+       },
+       {
+        "re": "by 30 August|by August 30",
+        "label": "期限"
+       },
+       {
+        "re": "verified by",
+        "label": "完成凭证"
+       },
+       {
+        "re": "comply with|carry out",
+        "label": "使用核心词"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bverify by\\b",
+        "hint": "用过去分词 verified by"
+       },
+       {
+        "re": "\\bcomply (the|to)\\b",
+        "hint": "comply 后须接 with"
+       }
+      ],
+      "model": "The Compliance Officer will carry out staff training by 30 August, verified by signed training records.",
+      "e": "四要素齐全，搭配准确。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.4.6",
+   "title": "单元阅读：A Decision Memo on Replacing a Key Supplier",
+   "goal": "读懂一份关于更换核心供应商的决策备忘录，综合运用本单元的商务写作句型（审批请求与范围界定、方案取舍与综合建议、受阻升级、账单核对与复盘整改），并能起草简洁规范的决策备忘录核心段落。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "不新增句型；supply chain・reliable・verify 是新核心词；commence・stipulate・expedite 只要求读懂。本文是为本课编写的决策备忘录，重点复习第 1 课的审批请求与范围界定和第 2 课的方案取舍与综合建议，并在语篇和混合练习中回顾第 3–5 课的受阻升级、账单差异与复盘承诺。",
+   "read": {
+    "title": "A Decision Memo on Replacing a Key Supplier",
+    "lines": [
+     [
+      "To: Executive Committee | From: Procurement Operations | Date: 12 October",
+      "致：执行委员会 | 发件：采购运营部 | 日期：10 月 12 日"
+     ],
+     [
+      "We request approval to replace Northstar Metals with Veridian Alloys as our primary aluminum supplier at a cost of up to $145,000 by Friday, 16 October.",
+      "我们申请批准将主要铝材供应商由北星金属更换为维里迪安合金，预算上限为 145,000 美元，请于 10 月 16 日（周五）前批复。"
+     ],
+     [
+      "This request covers tooling transfer, initial safety stock, and quality testing, and excludes custom freight surcharges for urgent air shipments.",
+      "本次申请涵盖模具转移、首批安全库存及质量测试，不包含紧急空运的定制货运附加费。"
+     ],
+     [
+      "Over the past two quarters, recurring late deliveries from Northstar have disrupted our regional supply chain and forced three unplanned line stoppages.",
+      "过去两个季度，北星金属反复延迟交货，扰乱了我们的区域供应链，并导致三次计划外停线。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Our receiving records show 14% rejected lots in Q3, whereas Northstar's quarterly review lists only 4% under a narrower defect standard.",
+      "我方收货记录显示第三季度拒收批次达 14%，而北星金属的季度报告采用更窄的缺陷标准，仅列出 4%。"
+     ],
+     [
+      "We can release payment for the undisputed August balance while the September credit dispute is under review.",
+      "在九月抵扣争议核查期间，我们可以先放行八月无争议余款的付款。"
+     ],
+     [
+      "In evaluating alternatives, the trade-off is between Veridian's higher unit price and Northstar's lower upfront rate paired with frequent schedule delays.",
+      "评估备选方案时，核心取舍在于维里迪安更高的单价，与北星更低的前期报价但频繁延误工期之间的权衡。"
+     ],
+     [
+      "Although Veridian quotes 6% more per ton, independent plant audits confirm that its production output is far more reliable.",
+      "尽管维里迪安每吨报价高出 6%，但独立工厂审计证实其产出稳定可靠得多。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "On balance, we recommend transitioning to Veridian Alloys given its 99.2% on-time delivery rate and shorter lead times.",
+      "综合权衡后，鉴于维里迪安合金 99.2% 的准时交付率与更短的交货周期，我们建议切换至该供应商。"
+     ],
+     [
+      "Before full production can commence, our engineering team must verify Veridian's alloy strength on two pilot batches.",
+      "在全面投产开始之前，我们的工程团队必须在两个试产批次上核实维里迪安的合金强度。"
+     ],
+     [
+      "The final contract draft is currently blocked pending legal sign-off on the late-delivery clause.",
+      "最终合同草案目前受阻，正等待法务部门签批延迟交货条款。"
+     ],
+     [
+      "The draft agreements stipulate a 48-hour replacement window if any shipment fails incoming inspection.",
+      "合同草案规定，如有任何批次未通过来料检验，须在 48 小时内完成补发。"
+     ],
+     [
+      "Escalate to the General Counsel if the clause review remains unresolved by Wednesday at 5:00 p.m.",
+      "若条款审核在周三下午 5 点前仍未解决，请升级至总法律顾问处理。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "To expedite onboarding, Procurement will share updated technical drawings with Veridian immediately after executive sign-off.",
+      "为加快导入进度，采购部将在管理层签批后立即向维里迪安共享更新后的技术图纸。"
+     ],
+     [
+      "Our recent review showed that the immediate trigger of the August shortage was a furnace breakdown at Northstar, as shown by its incident notice; the control failure was relying on a single-source contract, evidenced by our zero backup allocation.",
+      "我们近期的复盘表明，八月短缺的直接诱因是北星金属的熔炉故障（见其事故通知）；失效的控制环节是依赖单一来源合同（见我们为零的备用配额）。"
+     ],
+     [
+      "To prevent a recurrence, the Sourcing Lead will qualify a secondary supplier by 30 November, confirmed by a signed audit report.",
+      "为防再发，寻源负责人将在 11 月 30 日前完成备用供应商认证，以签署的审计报告为完成凭证。"
+     ],
+     [
+      "Finance will also verify all invoice rates against the new contract schedule before releasing monthly payments.",
+      "财务部也将在放行月度付款前，对照新合同价目表核实全部发票单价。"
+     ],
+     [
+      "Once approved, the transition will restore a reliable supply chain before the peak holiday season begins.",
+      "一旦获批，本次切换将在假日旺季开始前恢复稳定可靠的供应链。"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "在商务决策备忘录语境中准确使用 supply chain、reliable、verify"
+    },
+    {
+     "id": "B",
+     "can": "用审批请求首句和 This request covers X and excludes Y 写明审批事项、预算上限、期限与范围边界（复习第 1 课）"
+    },
+    {
+     "id": "C",
+     "can": "用 The trade-off is between X and Y 和 On balance, we recommend X given Y 写明方案取舍与综合建议（复习第 2 课）"
+    }
+   ],
+   "core": [
+    "supply chain",
+    "reliable",
+    "verify"
+   ],
+   "gloss": [
+    "commence",
+    "stipulate",
+    "expedite"
+   ],
+   "points": [
+    "内容：申请 10 月 16 日前以不超过 145,000 美元预算将主要铝材供应商由北星金属换为维里迪安合金 → 界定涵盖项与排除项 → 核对第三季度拒收率差异并分批付款 → 权衡单价与交付可靠性 → 综合建议切换、先试产核验、写明合同受阻项与升级机制 → 复盘八月短缺并落实备用供应商整改。",
+    "词：supply chain（供应链：disrupt / restore our regional supply chain）・reliable（可靠的：reliable output / a reliable supply chain）・verify（核实：verify alloy strength / verify invoice rates against the contract）。认读：commence・stipulate・expedite。",
+    "复习要点 B（第 1 课）：We request approval to [动作] / for [事项] at a cost of up to [上限] by [期限]；This request covers X and excludes Y（covers 与 excludes 三单并列，不用 except）。",
+    "复习要点 C（第 2 课）：The trade-off is between X and Y（X、Y 平行且可核对）；On balance, we recommend X given Y（On balance 后加逗号，recommend 接名词或动名词，不接 to do）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The final contract draft is blocked ___ legal sign-off.（第 3 课）",
+     "o": [
+      "pending",
+      "pending for",
+      "pending to"
+     ],
+     "a": 0,
+     "why": [
+      "对，pending 本身是介词，直接接名词短语。",
+      "多余介词 for。",
+      "多余介词 to。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Our records show 14% rejected lots, ___ the supplier's report lists only 4%.（第 4 课）",
+     "a": [
+      "whereas"
+     ],
+     "e": "whereas 表对比，前加逗号，后面不再加 but。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "This request covers tooling transfer and ___ urgent air freight surcharges.（第 1 课）",
+     "o": [
+      "excludes",
+      "except",
+      "excluding"
+     ],
+     "a": 0,
+     "why": [
+      "对，与 covers 并列，用三单动词 excludes。",
+      "except 是介词，不能与 covers 并列作谓语。",
+      "此处需要并列谓语动词，不用分词。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份备忘录请求批准什么事项？预算上限和截止日期分别是多少？",
+     "o": [
+      "更换主要铝材供应商，上限 145,000 美元，10 月 16 日前批复",
+      "续签北星金属合同，上限 145,000 美元，下月底前批复",
+      "批准紧急空运附加费，上限 145,000 美元，10 月 16 日前批复"
+     ],
+     "a": 0,
+     "why": [
+      "对，首句写明更换为维里迪安合金、上限 145,000 美元、10 月 16 日周五前批复。",
+      "备忘录申请替换北星金属，而非续签。",
+      "紧急空运附加费被明确排除在本次申请之外（excludes）。"
+     ],
+     "lines": [
+      [
+       "To: Executive Committee | From: Procurement Operations | Date: 12 October",
+       "致：执行委员会 | 发件：采购运营部 | 日期：10 月 12 日"
+      ],
+      [
+       "We request approval to replace Northstar Metals with Veridian Alloys as our primary aluminum supplier at a cost of up to $145,000 by Friday, 16 October.",
+       "我们申请批准将主要铝材供应商由北星金属更换为维里迪安合金，预算上限为 145,000 美元，请于 10 月 16 日（周五）前批复。"
+      ],
+      [
+       "This request covers tooling transfer, initial safety stock, and quality testing, and excludes custom freight surcharges for urgent air shipments.",
+       "本次申请涵盖模具转移、首批安全库存及质量测试，不包含紧急空运的定制货运附加费。"
+      ],
+      [
+       "Over the past two quarters, recurring late deliveries from Northstar have disrupted our regional supply chain and forced three unplanned line stoppages.",
+       "过去两个季度，北星金属反复延迟交货，扰乱了我们的区域供应链，并导致三次计划外停线。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于八月和九月的款项，采购运营部建议怎么处理？",
+     "o": [
+      "先放行八月无争议余款，九月抵扣争议继续核查",
+      "暂扣八月和九月全部款项，直到审计结束",
+      "按北星金属 4% 的缺陷标准直接全额付款"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文写明 release payment for the undisputed August balance while the September credit dispute is under review。",
+      "八月无争议余款可以先放行，不必一并暂扣。",
+      "双方对第三季度拒收率存在争议，并未接受 4% 的口径。"
+     ],
+     "lines": [
+      [
+       "Our receiving records show 14% rejected lots in Q3, whereas Northstar's quarterly review lists only 4% under a narrower defect standard.",
+       "我方收货记录显示第三季度拒收批次达 14%，而北星金属的季度报告采用更窄的缺陷标准，仅列出 4%。"
+      ],
+      [
+       "We can release payment for the undisputed August balance while the September credit dispute is under review.",
+       "在九月抵扣争议核查期间，我们可以先放行八月无争议余款的付款。"
+      ],
+      [
+       "In evaluating alternatives, the trade-off is between Veridian's higher unit price and Northstar's lower upfront rate paired with frequent schedule delays.",
+       "评估备选方案时，核心取舍在于维里迪安更高的单价，与北星更低的前期报价但频繁延误工期之间的权衡。"
+      ],
+      [
+       "Although Veridian quotes 6% more per ton, independent plant audits confirm that its production output is far more reliable.",
+       "尽管维里迪安每吨报价高出 6%，但独立工厂审计证实其产出稳定可靠得多。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "最终合同草案目前为什么受阻？若周三下午 5 点前未解决怎么办？",
+     "o": [
+      "在等法务签批延迟交货条款；升级至总法律顾问",
+      "在等工程部完成试产；升级至执行委员会",
+      "在等供应商报价；自动取消更换计划"
+     ],
+     "a": 0,
+     "why": [
+      "对，blocked pending legal sign-off on the late-delivery clause，超时则 Escalate to the General Counsel。",
+      "工程部试产是全面投产前的条件，不是合同草案受阻的直接原因。",
+      "原文未提及等报价或取消计划。"
+     ],
+     "lines": [
+      [
+       "On balance, we recommend transitioning to Veridian Alloys given its 99.2% on-time delivery rate and shorter lead times.",
+       "综合权衡后，鉴于维里迪安合金 99.2% 的准时交付率与更短的交货周期，我们建议切换至该供应商。"
+      ],
+      [
+       "Before full production can commence, our engineering team must verify Veridian's alloy strength on two pilot batches.",
+       "在全面投产开始之前，我们的工程团队必须在两个试产批次上核实维里迪安的合金强度。"
+      ],
+      [
+       "The final contract draft is currently blocked pending legal sign-off on the late-delivery clause.",
+       "最终合同草案目前受阻，正等待法务部门签批延迟交货条款。"
+      ],
+      [
+       "The draft agreements stipulate a 48-hour replacement window if any shipment fails incoming inspection.",
+       "合同草案规定，如有任何批次未通过来料检验，须在 48 小时内完成补发。"
+      ],
+      [
+       "Escalate to the General Counsel if the clause review remains unresolved by Wednesday at 5:00 p.m.",
+       "若条款审核在周三下午 5 点前仍未解决，请升级至总法律顾问处理。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "复盘指出，八月短缺的直接诱因和失效的控制环节分别是什么？",
+     "o": [
+      "直接诱因是北星金属熔炉故障；控制失效是依赖单一来源合同",
+      "直接诱因是假日旺季需求暴涨；控制失效是财务未核对发票",
+      "直接诱因是技术图纸未共享；控制失效是缺少应急空运预算"
+     ],
+     "a": 0,
+     "why": [
+      "对，immediate trigger 是熔炉故障，control failure 是单一来源合同且备用配额为零。",
+      "假日旺季是未来节点，并非八月短缺的直接诱因。",
+      "这两项均非复盘中列出的直接诱因和控制失效。"
+     ],
+     "lines": [
+      [
+       "To expedite onboarding, Procurement will share updated technical drawings with Veridian immediately after executive sign-off.",
+       "为加快导入进度，采购部将在管理层签批后立即向维里迪安共享更新后的技术图纸。"
+      ],
+      [
+       "Our recent review showed that the immediate trigger of the August shortage was a furnace breakdown at Northstar, as shown by its incident notice; the control failure was relying on a single-source contract, evidenced by our zero backup allocation.",
+       "我们近期的复盘表明，八月短缺的直接诱因是北星金属的熔炉故障（见其事故通知）；失效的控制环节是依赖单一来源合同（见我们为零的备用配额）。"
+      ],
+      [
+       "To prevent a recurrence, the Sourcing Lead will qualify a secondary supplier by 30 November, confirmed by a signed audit report.",
+       "为防再发，寻源负责人将在 11 月 30 日前完成备用供应商认证，以签署的审计报告为完成凭证。"
+      ],
+      [
+       "Finance will also verify all invoice rates against the new contract schedule before releasing monthly payments.",
+       "财务部也将在放行月度付款前，对照新合同价目表核实全部发票单价。"
+      ],
+      [
+       "Once approved, the transition will restore a reliable supply chain before the peak holiday season begins.",
+       "一旦获批，本次切换将在假日旺季开始前恢复稳定可靠的供应链。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "首句 «We request approval to replace Northstar Metals ... at a cost of up to $145,000 by Friday, 16 October» 的写作结构有什么作用？",
+     "o": [
+      "第一句就交代批什么、最多花多少、何时前批，方便决策人迅速拍板",
+      "先铺垫两季度背景再提预算，让语气更委婉",
+      "把排除项写进首句，避免后面再写范围"
+     ],
+     "a": 0,
+     "why": [
+      "对，审批备忘录首句直接给事项、预算上限和决策期限。",
+      "备忘录把审批请求放在最前面，背景放在后面。",
+      "排除项在第二句用 This request covers ... and excludes ... 界定。"
+     ],
+     "lines": [
+      [
+       "We request approval to replace Northstar Metals with Veridian Alloys as our primary aluminum supplier at a cost of up to $145,000 by Friday, 16 October.",
+       "我们申请批准将主要铝材供应商由北星金属更换为维里迪安合金，预算上限为 145,000 美元，请于 10 月 16 日（周五）前批复。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«On balance, we recommend transitioning to Veridian Alloys given its 99.2% on-time delivery rate ...» 里为什么用 transitioning 而不是 to transition？",
+     "o": [
+      "recommend 后接动名词或名词短语，不接 to do",
+      "因为句首有 On balance",
+      "因为后面有 given"
+     ],
+     "a": 0,
+     "why": [
+      "对，recommend 后直接接名词或动名词（recommend transitioning）。",
+      "与 On balance 无关。",
+      "与 given 无关。"
+     ],
+     "lines": [
+      [
+       "On balance, we recommend transitioning to Veridian Alloys given its 99.2% on-time delivery rate and shorter lead times.",
+       "综合权衡后，鉴于维里迪安合金 99.2% 的准时交付率与更短的交货周期，我们建议切换至该供应商。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "复习要点 B：审批请求与范围界定",
+     "ask": {
+      "t": "c",
+      "q": "哪句的范围界定写得正确？",
+      "o": [
+       "This request covers pilot testing and excludes air freight.",
+       "This request covers pilot testing and except air freight.",
+       "This request cover pilot testing and exclude air freight."
+      ],
+      "a": 0,
+      "why": [
+       "对，covers 与 excludes 均为三单动词并列。",
+       "except 是介词，不能替代动词 excludes。",
+       "主语 This request 为单数，动词须用三单。"
+      ]
+     },
+     "body": [
+      "<b>审批请求首句</b>：We request approval to [动作] / for [事项] at a cost of up to [预算上限] by [决策期限]。",
+      "<b>范围界定</b>：This request covers X and excludes Y。covers 与 excludes 均为一般现在时第三人称单数。",
+      "决策备忘录把核心请求和边界放在第一段，再展开背景、对比与执行细节。"
+     ],
+     "ex": [
+      [
+       "We request approval to replace the vendor at a cost of up to $145,000 by Friday.",
+       "我们申请在周五前批准更换供应商，预算上限为 145,000 美元。"
+      ],
+      [
+       "This request covers tooling transfer and excludes urgent air surcharges.",
+       "本次申请涵盖模具转移，不包含紧急空运附加费。"
+      ]
+     ],
+     "err": [
+      [
+       "This request covers tooling transfer and except surcharges.",
+       "This request covers tooling transfer and excludes surcharges.",
+       "用动词 excludes，不用介词 except"
+      ],
+      [
+       "We request approval replacing the vendor by Friday.",
+       "We request approval to replace the vendor by Friday.",
+       "approval 后接 to do 或 for + 名词"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "复习要点 C：方案取舍与综合建议",
+     "ask": {
+      "t": "f",
+      "q": "On balance, we recommend ___ (switch) to Veridian given its reliable output.",
+      "a": [
+       "switching"
+      ],
+      "e": "recommend 后接动名词 switching。"
+     },
+     "body": [
+      "<b>方案取舍</b>：The trade-off is between X and Y。X 和 Y 用结构平行的名词短语或动名词短语，写出可核对的业务后果。",
+      "<b>综合建议</b>：On balance, we recommend X given Y。句首 On balance, 后加逗号；recommend 后接名词或动名词；given 后接支撑依据。",
+      "写对比时先摆出客观取舍，再用 On balance 收束到明确建议，论证更有说服力。"
+     ],
+     "ex": [
+      [
+       "The trade-off is between a higher unit price and frequent delivery delays.",
+       "取舍在于更高的单价与频繁的交货延误之间。"
+      ],
+      [
+       "On balance, we recommend transitioning to Veridian Alloys given its 99.2% on-time rate.",
+       "综合权衡后，鉴于其 99.2% 的准时率，我们建议切换至维里迪安合金。"
+      ]
+     ],
+     "err": [
+      [
+       "On balance, we recommend to transition to Veridian.",
+       "On balance, we recommend transitioning to Veridian.",
+       "recommend 后接动名词，不接 to do"
+      ],
+      [
+       "On balance we recommend Veridian given its high speed.",
+       "On balance, we recommend Veridian given its 99.2% on-time rate.",
+       "On balance 后加逗号，理由尽量给可核对的数据"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词与认读词",
+     "ask": {
+      "t": "c",
+      "q": "Before paying the invoice, Finance must ___ every unit rate against the contract.",
+      "o": [
+       "verify",
+       "reliable",
+       "supply chain"
+      ],
+      "a": 0,
+      "why": [
+       "对，verify 是动词“核实、核验”，直接接宾语。",
+       "reliable 是形容词，不能作谓语动词。",
+       "supply chain 是名词短语，不符合句法。"
+      ]
+     },
+     "body": [
+      "<b>supply chain</b>（供应链：disrupt / restore our regional supply chain）。",
+      "<b>reliable</b>（可靠的：a reliable supplier / reliable output）・<b>verify</b>（核实、查证：verify alloy strength / verify invoice rates against the contract）。",
+      "认读词：commence（开始、启动）・stipulate（明文规定）・expedite（加快、加急）。"
+     ],
+     "ex": [
+      [
+       "Late deliveries disrupted our regional supply chain in Q3.",
+       "延迟交货在第三季度扰乱了我们的区域供应链。"
+      ],
+      [
+       "Engineers must verify the alloy strength on two pilot batches.",
+       "工程师必须在两个试产批次上核实合金强度。"
+      ]
+     ],
+     "err": [
+      [
+       "Finance must verify about the invoice rates.",
+       "Finance must verify the invoice rates.",
+       "verify 是及物动词，直接接宾语，不加 about"
+      ],
+      [
+       "We need to restore our supplying chain.",
+       "We need to restore our supply chain.",
+       "固定搭配是 supply chain"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句符合审批请求首句的规范写法？",
+     "o": [
+      "We request approval to upgrade the ERP module at a cost of up to $60,000 by 20 November.",
+      "We request approval upgrading the ERP module around $60,000 soon.",
+      "We request approval for upgrade the ERP module with $60,000 until 20 November."
+     ],
+     "a": 0,
+     "why": [
+      "对，包含 approval to do、预算上限 up to 和明确截止日 by。",
+      "approval 后不接 doing，且 around / soon 不够精确。",
+      "for 后应接名词或动名词，期限前用 by 而非 until。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了 «On balance, we recommend X given Y»？",
+     "o": [
+      "On balance, we recommend consolidating orders given the 12% freight savings.",
+      "On balance, we recommend to consolidate orders given the 12% freight savings.",
+      "On balance, we recommend consolidating orders given that 12% freight savings."
+     ],
+     "a": 0,
+     "why": [
+      "对，recommend 后接动名词 consolidating，given 后接名词短语。",
+      "recommend 后不接 to do。",
+      "given that 后须接完整从句，接名词短语直接用 given。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "This request covers pilot testing and ___ (exclude) emergency air freight.",
+     "a": [
+      "excludes"
+     ],
+     "e": "主语 This request 为单数，与 covers 并列用三单 excludes。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Our engineering team must ___ (核实) the alloy strength before full production commences.",
+     "a": [
+      "verify"
+     ],
+     "e": "must 后接动词原形 verify。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "This request covers warehouse setup and except staff travel costs.",
+     "ins": "改正句子中的用词错误",
+     "a": [
+      "This request covers warehouse setup and excludes staff travel costs."
+     ],
+     "need": [
+      {
+       "re": "and excludes",
+       "label": "and excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "and except\\b",
+       "hint": "排除项用动词 excludes，不用介词 except。"
+      }
+     ],
+     "e": "将 except 改为与 covers 并列的三单动词 excludes。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "On balance, we recommend to switch to a more reliable vendor given its faster turnaround.",
+     "ins": "改正句子中的搭配错误",
+     "a": [
+      "On balance, we recommend switching to a more reliable vendor given its faster turnaround."
+     ],
+     "need": [
+      {
+       "re": "recommend switching",
+       "label": "recommend + 动名词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Rr]ecommend to\\b",
+       "hint": "recommend 后直接接动名词或名词，不接 to do。"
+      }
+     ],
+     "e": "recommend 后接动名词 switching。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The trade-off is between a higher unit price and frequent schedule delays.",
+     "zh": "取舍在于更高的单价与频繁的工期延误之间。",
+     "e": "注意 trade-off 的连字符及 between X and Y 的平行结构。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "独立工厂审计证实，该供应商的产出稳定可靠得多。",
+     "a": [
+      "Independent plant audits confirm that the supplier's output is far more reliable.",
+      "Independent plant audits confirm that this supplier's output is much more reliable.",
+      "Independent factory audits confirm that the supplier's production output is far more reliable."
+     ],
+     "need": [
+      {
+       "re": "[Rr]eliable",
+       "label": "用 reliable"
+      },
+      {
+       "re": "audit",
+       "label": "审计"
+      }
+     ],
+     "errs": [
+      {
+       "re": "supplying chain",
+       "hint": "固定搭配为 supply chain。"
+      }
+     ],
+     "e": "reliable 表达“稳定可靠的”，audit 为“审计”。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "审批备忘录",
+     "q": "写一句审批请求首句：申请批准更换包装供应商，预算上限 80,000 美元，请在 11 月 5 日前批复。",
+     "need": [
+      {
+       "re": "[Ww]e request approval (to|for)",
+       "label": "We request approval to / for"
+      },
+      {
+       "re": "up to \\$?80,000",
+       "label": "预算上限 up to $80,000"
+      },
+      {
+       "re": "by (November 5|5 November|Nov\\.? 5)",
+       "label": "截止期限 by 11 月 5 日"
+      }
+     ],
+     "errs": [
+      {
+       "re": "request approval [a-z]+ing\\b",
+       "hint": "approval 后接 to do 或 for + 名词，不直接接动名词。"
+      }
+     ],
+     "model": "We request approval to replace our packaging supplier at a cost of up to $80,000 by 5 November.",
+     "e": "首句齐备事项、预算上限（up to）和决策期限（by）。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The draft contract is blocked ___ (等待) legal sign-off on the penalty clause.（第 3 课）",
+     "a": [
+      "pending"
+     ],
+     "e": "blocked pending + 名词短语，不加介词。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "课文里 «The draft agreements stipulate a 48-hour replacement window» 中，stipulate 最接近哪个意思？",
+     "o": [
+      "在合同中明文规定",
+      "口头建议",
+      "临时取消"
+     ],
+     "a": 0,
+     "why": [
+      "对，stipulate 常用于合同或条款中，表示“明文规定”。",
+      "语气过轻，合同条款具有约束力。",
+      "意思相反。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "方案评估",
+     "q": "用 «The trade-off is between X and Y» 写一句方案取舍：在更低的单价与更可靠的供应链之间权衡（用上 reliable 和 supply chain）。",
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "The trade-off is between X and Y"
+      },
+      {
+       "re": "reliable",
+       "label": "用 reliable"
+      },
+      {
+       "re": "supply chain",
+       "label": "用 supply chain"
+      }
+     ],
+     "errs": [
+      {
+       "re": "supplying chain",
+       "hint": "固定搭配为 supply chain，不用 supplying chain。"
+      }
+     ],
+     "model": "The trade-off is between a lower unit price and a more reliable supply chain.",
+     "e": "between 后两项名词短语结构平行。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "财务部将在放行月度付款前，对照新合同核实全部发票单价。",
+     "a": [
+      "Finance will verify all invoice rates against the new contract before releasing monthly payments.",
+      "The finance team will verify all invoice rates against the new contract before releasing monthly payments.",
+      "Finance will verify all invoice prices against the new contract before releasing monthly payments."
+     ],
+     "need": [
+      {
+       "re": "verify",
+       "label": "用 verify"
+      },
+      {
+       "re": "invoice",
+       "label": "发票"
+      },
+      {
+       "re": "contract",
+       "label": "合同"
+      }
+     ],
+     "errs": [
+      {
+       "re": "verify (about|for|to)\\b",
+       "hint": "verify 是及物动词，直接接宾语，不加 about、for 或 to。"
+      }
+     ],
+     "e": "verify X against Y 表示“对照 Y 核实 X”。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Our records show 14% rejected lots, whereas the vendor report lists 4%, but we need an audit.",
+     "ins": "去掉多余连词，改为符合第 4 课句型的规范对比句（可保留前两分句）",
+     "a": [
+      "Our records show 14% rejected lots, whereas the vendor report lists 4%.",
+      "Our records show 14% rejected lots, whereas the vendor's report lists 4%."
+     ],
+     "need": [
+      {
+       "re": "whereas",
+       "label": "保留 whereas"
+      },
+      {
+       "re": "lists 4%",
+       "label": "保留对比数据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "whereas[^.?!]*,\\s*but\\b",
+       "hint": "whereas 已表对比，后面不再加 but。"
+      }
+     ],
+     "e": "whereas 与 but 不能连用。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "根据课文最后一段，寻源负责人（Sourcing Lead）承诺了哪项可验收的整改措施？",
+     "o": [
+      "11 月 30 日前完成备用供应商认证，以签署的审计报告为凭证",
+      "10 月 16 日前共享技术图纸，以邮件回执为凭证",
+      "年底前把铝材单价降低 6%，以新报价单为凭证"
+     ],
+     "a": 0,
+     "why": [
+      "对，明确了负责人、动作、期限（30 November）和完成凭证（signed audit report）。",
+      "共享技术图纸是采购部加快导入的动作，不是寻源负责人的整改承诺。",
+      "原文未提及年底前降价 6%。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句在商务备忘录中用得<b>不对</b>？",
+     "o": [
+      "On balance, we recommend to sign with Veridian given its reliable output.",
+      "This request covers pilot batches and excludes customs surcharges.",
+      "Escalate to the General Counsel if the review remains unresolved by Wednesday."
+     ],
+     "a": 0,
+     "why": [
+      "对，recommend 后应接动名词 signing，不能用 to sign。",
+      "正确，covers 与 excludes 三单并列。",
+      "正确，升级对象、条件与时点完整。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "供应商更换备忘录",
+     "n": 3,
+     "prompt": "起草一份更换关键供应商的决策备忘录核心段落（三部分）：① 写审批请求首句（事项、预算上限、截止日期）并用 This request covers ... and excludes ... 界定范围；② 用 The trade-off is between ... and ... 或 On balance, we recommend ... given ... 写出取舍或综合建议；③ 结合本课至少一个核心词（supply chain・reliable・verify）说明核验或目标。",
+     "need": [
+      {
+       "re": "[Ww]e request approval (to|for).+up to.+by\\b",
+       "label": "① 审批请求首句（事项＋上限＋期限）"
+      },
+      {
+       "re": "[Tt]his request covers .+ and excludes ",
+       "label": "① 范围界定（covers ... and excludes ...）"
+      },
+      {
+       "re": "([Tt]he trade-off is between .+ and .+|[Oo]n balance,\\s*we recommend .+ given )",
+       "label": "② 方案取舍或综合建议"
+      },
+      {
+       "re": "supply chain|reliable|verify",
+       "label": "③ 使用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "and except\\b",
+       "hint": "排除项用动词 excludes，不用介词 except。"
+      },
+      {
+       "re": "[Rr]ecommend to\\b",
+       "hint": "recommend 后接名词或动名词，不接 to do。"
+      },
+      {
+       "re": "[Oo]n balance\\s+(we|I|the)\\b",
+       "hint": "句首 On balance 后加逗号。"
+      },
+      {
+       "re": "verify (about|for|to)\\b",
+       "hint": "verify 直接接宾语，不加 about / for / to。"
+      },
+      {
+       "re": "supplying chain",
+       "hint": "固定搭配为 supply chain。"
+      }
+     ],
+     "model": "①We request approval to replace our backup battery supplier at a cost of up to $95,000 by 24 October. This request covers pilot testing and excludes air freight surcharges. ②On balance, we recommend transitioning to Apex Power given its 99% on-time rate. ③Engineering will verify two pilot batches to secure a reliable supply chain.",
+     "e": "三部分分别检查审批与范围、取舍或建议，以及核心词运用。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 首句是否同时包含事项、预算上限（up to）和决策期限（by）",
+      "① 范围句是否用 covers X and excludes Y（不用 except）",
+      "② recommend 后是否用名词或动名词，On balance 后是否加逗号",
+      "③ 核心词（supply chain / reliable / verify）搭配是否准确"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "设备采购决策",
+     "q": "迁移：写一句综合建议，向管理层推荐采购自动分拣机，理由是它能将错分率降到 0.5% 以下并加快发货。用 «On balance, we recommend ... given ...»。",
+     "need": [
+      {
+       "re": "[Oo]n balance,\\s*we recommend ",
+       "label": "On balance, we recommend"
+      },
+      {
+       "re": "given ",
+       "label": "given + 依据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Rr]ecommend to\\b",
+       "hint": "recommend 后接名词或动名词，不接 to do。"
+      },
+      {
+       "re": "[Oo]n balance\\s+(we|I|the)\\b",
+       "hint": "句首 On balance 后加逗号。"
+      }
+     ],
+     "model": "On balance, we recommend purchasing the automated sorter given its sub-0.5% error rate and faster dispatch times.",
+     "e": "recommend 后接动名词 purchasing，given 后接可核对的业务依据。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "哪句对本课核心词的搭配完全正确？",
+     "o": [
+      "Finance must verify the invoice rates to keep the supply chain reliable.",
+      "Finance must verify about the invoice rates to keep the supplying chain reliable.",
+      "Finance must reliable the invoice rates before verifying to the supply chain."
+     ],
+     "a": 0,
+     "why": [
+      "对，verify 直接接宾语，supply chain 与 reliable 词性和搭配均准确。",
+      "verify 不加 about，且应为 supply chain。",
+      "reliable 是形容词不能作动词，verify 不加 to。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪句正确界定了审批范围？",
+     "o": [
+      "This request covers software licensing and excludes on-site training.",
+      "This request covers software licensing and except on-site training.",
+      "This request cover software licensing and excludes on-site training."
+     ],
+     "a": 0,
+     "why": [
+      "对，covers 与 excludes 均为三单动词并列。",
+      "except 不是动词，应改为 excludes。",
+      "主语 This request 为单数，cover 应改为 covers。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "This request covers safety stock and except custom packaging fees.",
+     "ins": "改正这句话的语法错误",
+     "a": [
+      "This request covers safety stock and excludes custom packaging fees."
+     ],
+     "need": [
+      {
+       "re": "and excludes",
+       "label": "and excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "and except\\b",
+       "hint": "用三单动词 excludes，不用介词 except。"
+      }
+     ],
+     "e": "将 except 改为 excludes。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "仓储外包决策",
+     "q": "写一句方案取舍：核心取舍在于更高的月度仓储费与更短的区域配送时间之间。用 «The trade-off is between ... and ...»。",
+     "need": [
+      {
+       "re": "[Tt]he trade-off is between .+ and .+",
+       "label": "The trade-off is between X and Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "trade off is between",
+       "hint": "名词短语通常写作带连字符的 trade-off。"
+      }
+     ],
+     "model": "The trade-off is between higher monthly storage fees and shorter regional delivery times.",
+     "e": "between 后接两个平行的名词短语。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "供应链核查",
+     "q": "写一句工作安排：在切换供应商之前，质量团队必须核实试产批次，以确保供应链稳定可靠。用上 verify、reliable 和 supply chain。",
+     "need": [
+      {
+       "re": "verify",
+       "label": "用 verify"
+      },
+      {
+       "re": "reliable",
+       "label": "用 reliable"
+      },
+      {
+       "re": "supply chain",
+       "label": "用 supply chain"
+      }
+     ],
+     "errs": [
+      {
+       "re": "verify (about|for|to)\\b",
+       "hint": "verify 直接接宾语，不加 about / for / to。"
+      },
+      {
+       "re": "supplying chain",
+       "hint": "固定搭配为 supply chain。"
+      }
+     ],
+     "model": "Before switching suppliers, the quality team must verify the pilot batches to ensure a reliable supply chain.",
+     "e": "三个核心词均放在自然、准确的商务搭配中。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：季度采购例会",
+      "q": "Before approving the new vendor, the engineering team needs to ___ the test data from two pilot runs.",
+      "o": [
+       "verify",
+       "reliable",
+       "stipulate"
+      ],
+      "a": 0,
+      "why": [
+       "对，verify the test data 表示“核实测试数据”。",
+       "reliable 是形容词，不能放在 to 后作动词。",
+       "stipulate 表示“在合同中规定”，不与 test data 搭配。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：IT 预算审批",
+      "q": "This request covers cloud hosting and except hardware upgrades.",
+      "ins": "改正这句话",
+      "a": [
+       "This request covers cloud hosting and excludes hardware upgrades."
+      ],
+      "need": [
+       {
+        "re": "and excludes",
+        "label": "and excludes"
+       }
+      ],
+      "errs": [
+       {
+        "re": "and except\\b",
+        "hint": "用动词 excludes，不用 except。"
+       }
+      ],
+      "e": "covers 与 excludes 三单并列。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：物流承运商选择",
+      "q": "用 «On balance, we recommend ... given ...» 写一句建议：推荐签约 Baltic Freight，理由是其 98.5% 的准时率和更低的货损率。",
+      "need": [
+       {
+        "re": "[Oo]n balance,\\s*we recommend ",
+        "label": "On balance, we recommend"
+       },
+       {
+        "re": "given ",
+        "label": "given + 依据"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Rr]ecommend to\\b",
+        "hint": "recommend 后接名词或动名词，不接 to do。"
+       },
+       {
+        "re": "[Oo]n balance\\s+(we|I|the)\\b",
+        "hint": "句首 On balance 后加逗号。"
+       }
+      ],
+      "model": "On balance, we recommend signing with Baltic Freight given its 98.5% on-time rate and lower damage rate.",
+      "e": "recommend 后接动名词 signing，given 后接具体指标。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：年度风险复盘",
+      "q": "Relying on a single supplier left our regional ___ vulnerable to factory shutdowns.",
+      "o": [
+       "supply chain",
+       "reliable",
+       "verify"
+      ],
+      "a": 0,
+      "why": [
+       "对，our regional supply chain 表示“我们的区域供应链”。",
+       "reliable 是形容词，此处需要名词短语。",
+       "verify 是动词，不符合句法。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：工厂搬迁审批",
+      "q": "写一句审批请求首句：申请批准租用临时仓库，预算上限 35,000 美元，请在 12 月 1 日前批复。",
+      "need": [
+       {
+        "re": "[Ww]e request approval (to|for)",
+        "label": "We request approval to / for"
+       },
+       {
+        "re": "up to \\$?35,000",
+        "label": "预算上限"
+       },
+       {
+        "re": "by (December 1|1 December|Dec\\.? 1)",
+        "label": "截止期限"
+       }
+      ],
+      "errs": [
+       {
+        "re": "request approval [a-z]+ing\\b",
+        "hint": "approval 后接 to do 或 for + 名词，不直接接动名词。"
+       }
+      ],
+      "model": "We request approval to lease a temporary warehouse at a cost of up to $35,000 by 1 December.",
+      "e": "第一句写清事项、预算上限和截止日期。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：客服系统升级",
+      "q": "用 «The trade-off is between ... and ...» 写一句取舍：在更高的前期配置成本与更低的年度运维支出之间权衡。",
+      "need": [
+       {
+        "re": "[Tt]he trade-off is between .+ and .+",
+        "label": "The trade-off is between X and Y"
+       }
+      ],
+      "errs": [
+       {
+        "re": "trade off is between",
+        "hint": "名词短语通常写作带连字符的 trade-off。"
+       }
+      ],
+      "model": "The trade-off is between higher upfront setup costs and lower annual maintenance expenses.",
+      "e": "between X and Y 两项结构平行，后果可核对。"
+     }
+    ]
+   }
+  }
+ ]
+}

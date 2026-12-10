@@ -1,2284 +1,6092 @@
 {
  "id": "es.1.4",
  "title": "我的一天",
- "goal": "-ar/-er/-ir 现在时规则变位、自反动词、钟点与星期",
+ "goal": "能用规则 -ar、-er、-ir 动词的现在时和 no 介绍及问答日常安排，用自反动词和 acostarse 描述起居，用钟点、星期和频率副词说明活动何时发生、多久做一次，并读懂一篇日常作息短文。",
  "lessons": [
   {
    "id": "es.1.4.1",
-   "title": "-ar 动词现在时",
+   "title": "Hoy no trabajo",
+   "goal": "读懂同学的作息表和短讯，用规则 -ar 动词的现在时说谁学习、谁工作，并用 no 改写陈述、按表回答日常安排问题。",
+   "pre": [
+    "es.1.1.5：辨认是非问句的成对问号。",
+    "es.1.2.1–2：区分 tú 和 usted，从变位动词和上下文判断省略的主语。",
+    "es.1.2.4：按名词的性数使用定冠词。"
+   ],
+   "scope": "用 estudiar 和 trabajar 练习规则 -ar 动词的陈述式现在时六组词尾，用 no 写简单否定句，并从作息表确认答语。por la tarde 和 por la noche 按词组练习。其他规则动词、自反动词和具体钟点在后续课学习。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 estudiar、trabajar、hoy、tarde、noche 和 universidad 交代日常安排。"
+    },
+    {
+     "id": "B",
+     "can": "根据作息表中的人物给 estudiar 和 trabajar 加上相应的现在时词尾。"
+    },
+    {
+     "id": "C",
+     "can": "把日常活动陈述改成 no 加变位动词的否定句，并按作息表回答是非问句。"
+    }
+   ],
+   "core": [
+    "estudiar",
+    "trabajar",
+    "hoy",
+    "tarde",
+    "noche",
+    "universidad"
+   ],
+   "gloss": [
+    "lista",
+    "compañero",
+    "juntos"
+   ],
+   "points": [
+    "规则 -ar 动词去掉 -ar 后加词尾。yo 用 -o，tú 用 -as，él／ella／usted 用 -a，nosotros／nosotras 用 -amos，vosotros／vosotras 用 -áis，ellos／ellas／ustedes 用 -an。",
+    "从肯定句改成否定句时，把 no 放在变位动词前，词尾保留。«Hoy trabajo.» → «Hoy no trabajo.»",
+    "«¿Trabajas hoy?» 问的是 tú。替自己回答时用 yo 的形式，如 «Sí, trabajo.» 或 «No, no trabajo.»。第一个 No 回答问题，第二个 no 否定动词。",
+    "estudiar 表示学习，trabajar 表示工作。hoy 表示今天，por la tarde 表示下午，por la noche 表示晚上，en la universidad 表示在大学。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "上午工作，晚上做饭",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "同学问你 «¿Eres estudiante?»，你回答 «Sí, soy estudiante.»。soy 的主语是谁？",
+     "o": [
+      "问话的同学",
+      "回答的我",
+      "另一位同学"
+     ],
+     "a": 1,
+     "why": [
+      "问句里的 eres 指被问的人。",
+      "soy 对应 yo，这里省略了 yo。",
+      "答句在介绍回答者自己的身份。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "填入表示「你」的词：«¿Eres ___ Ana?»",
+     "a": [
+      "tú"
+     ],
+     "e": "表示「你」的人称代词写 tú。表示「你的」时写 tu。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一项给完整问句配齐了标点？",
+     "o": [
+      "Eres de Lima?",
+      "¿Eres de Lima.",
+      "¿Eres de Lima?"
+     ],
+     "a": 2,
+     "why": [
+      "句首还需要倒问号 ¿。",
+      "句末需要正问号 ?。",
+      "独立的是非问句以 ¿ 开头，以 ? 结尾。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "读今天的作息表。谁两项活动都有？",
+     "o": [
+      "只有莱奥",
+      "只有埃娃",
+      "埃娃和莱奥"
+     ],
+     "a": 0,
+     "why": [
+      "莱奥的学习和工作两栏都是 Sí。",
+      "埃娃今天学习，工作栏是 No。",
+      "两人都学习，只有莱奥工作。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Hablas español?",
-       "你说西语吗？"
+       "Lista de hoy",
+       "今天的安排表"
       ],
       [
-       "B",
-       "Sí, un poco. Estudio español por la noche.",
-       "说一点。我晚上学西语。"
+       "Nombre | Estudiar en la universidad | Trabajar",
+       "姓名｜在大学学习｜工作"
       ],
       [
-       "A",
-       "¿Y por la mañana?",
-       "那上午呢？"
+       "Eva | Sí | No",
+       "埃娃｜是｜否"
       ],
       [
-       "B",
-       "Trabajo en una oficina. Y mi madre cocina muy bien.",
-       "我在办公室上班。我妈妈做饭很好吃。"
+       "Leo | Sí | Sí",
+       "莱奥｜是｜是"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "埃娃下午有什么安排？",
+     "o": [
+      "在大学工作",
+      "在大学学习",
+      "上班前见莱奥"
      ],
-     "note": "hablas、estudio、trabajo、cocina：同一个动词，词尾一变，主语就变了。"
-    },
-    {
-     "t": "word",
-     "w": "hablar"
-    },
-    {
-     "t": "word",
-     "w": "trabajar"
-    },
-    {
-     "t": "word",
-     "w": "estudiar"
-    },
-    {
-     "t": "word",
-     "w": "llamar"
-    },
-    {
-     "t": "word",
-     "w": "necesitar"
-    },
-    {
-     "t": "word",
-     "w": "comprar"
-    },
-    {
-     "t": "key",
-     "title": "-ar 动词现在时：去掉 -ar，按人称加词尾",
-     "what": [
-      "hablar → habl- + <b>o, as, a, amos, áis, an</b>：",
-      "yo habl<b>o</b>　tú habl<b>as</b>　él / ella / usted habl<b>a</b>",
-      "nosotros habl<b>amos</b>　vosotros habl<b>áis</b>　ellos / ustedes habl<b>an</b>",
-      "西语大约 80% 的动词是 -ar 动词，这一套词尾用得最多。"
-     ],
+     "a": 1,
      "why": [
-      "词尾本身就告诉你主语是谁：hablo 一定是“我说”。所以西语<b>主语代词通常省略</b>：Trabajo en una oficina. 只有强调或对比时才加：Yo trabajo, ¿y tú?",
-      "现在时还能表示“此刻”（¿Qué miras?）和“很快就要做的事”（Mañana compro el pan）。"
+      "埃娃说今天不工作。",
+      "«Estudio en la universidad por la tarde» 交代了地点和时段。",
+      "短讯没有提到见面的安排。"
      ],
-     "zh": [
-      "中文动词不随人变：“我说、你说、他说”。西语一个动词有六种样子，第一周最需要的是把这六个词尾说顺口。"
+     "lines": [
+      [
+       "Leo: Hola, Eva. ¿Trabajas hoy?",
+       "莱奥：你好，埃娃。你今天工作吗？"
+      ],
+      [
+       "Eva: No, hoy no trabajo. Estudio en la universidad por la tarde.",
+       "埃娃：不，我今天不工作。我下午在大学学习。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "莱奥把工作安排在哪个时段？",
+     "o": [
+      "下午",
+      "白天和晚上",
+      "晚上"
+     ],
+     "a": 2,
+     "why": [
+      "莱奥下午在大学学习。",
+      "莱奥只提到晚上工作。",
+      "«Trabajo por la noche» 表示晚上工作。"
+     ],
+     "lines": [
+      [
+       "Eva: ¿Y tú? ¿Trabajas hoy?",
+       "埃娃：那你呢？你今天工作吗？"
+      ],
+      [
+       "Leo: Sí, trabajo por la noche. Por la tarde estudio en la universidad.",
+       "莱奥：对，我晚上工作。下午我在大学学习。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "最后，三个人约好一起做什么？",
+     "o": [
+      "下午一起学习",
+      "晚上一起学习",
+      "下午一起工作"
+     ],
+     "a": 0,
+     "why": [
+      "莱奥提议三个人一起学习，埃娃同意下午一起学。",
+      "埃娃在答话中确认的是下午。",
+      "«Estudiamos» 指学习。"
+     ],
+     "lines": [
+      [
+       "Leo: Mi compañero Dani también estudia en la universidad por la tarde. ¿Estudiamos juntos los tres?",
+       "莱奥：我同学达尼下午也在大学学习。我们三个人一起学吗？"
+      ],
+      [
+       "Eva: Sí, por la tarde.",
+       "埃娃：好，下午一起学。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "莱奥的 «¿Trabajas hoy?» 和埃娃的 «Hoy no trabajo» 里，两个动词分别对应谁？",
+     "o": [
+      "trabajas 对应 yo，trabajo 对应 tú",
+      "trabajas 对应 tú，trabajo 对应 yo",
+      "两处都对应 tú"
+     ],
+     "a": 1,
+     "why": [
+      "问句问对方，答句说自己。",
+      "trabajas 的 -as 对应 tú，trabajo 的 -o 对应 yo。",
+      "埃娃回答自己的安排，用 trabajo。"
+     ],
+     "lines": [
+      [
+       "Leo: ¿Trabajas hoy?",
+       "莱奥：你今天工作吗？"
+      ],
+      [
+       "Eva: No, hoy no trabajo.",
+       "埃娃：不，我今天不工作。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "埃娃的答句里，哪个 no 直接把「我工作」变成「我不工作」？",
+     "o": [
+      "开头单独回答的 «No»",
+      "两个 no 都直接修饰 trabajo",
+      "紧挨 trabajo 的那个 no"
+     ],
+     "a": 2,
+     "why": [
+      "开头的 «No» 单独回应问句。",
+      "开头的 «No» 回答问题，另一个 no 构成否定句。",
+      "«no trabajo» 合起来表示「我不工作」。"
+     ],
+     "lines": [
+      [
+       "No, hoy no trabajo.",
+       "不，我今天不工作。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "规则 -ar 动词的现在时",
+     "ask": {
+      "t": "f",
+      "q": "达尼的作息表写着下午学习。用 estudiar 补全 «Dani ___ por la tarde.»",
+      "a": [
+       "estudia"
+      ],
+      "e": "Dani 对应 él，去掉 -ar 后加 -a。"
+     },
+     "body": [
+      "去掉不定式末尾的 -ar，得到 estudi- 和 trabaj-，再按主语加词尾。",
+      "单数：yo 用 -o，tú 用 -as，él／ella／usted 用 -a。",
+      "复数：nosotros／nosotras 用 -amos，vosotros／vosotras 用 -áis，ellos／ellas／ustedes 用 -an。-áis 的 a 上有重音符号。",
+      "上下文能看出是谁时，可以省略主语。«Trabajo hoy.» 的 -o 已经表明说的是我。"
      ],
      "ex": [
       [
-       "Trabajo en una oficina.",
-       "我在办公室上班。"
+       "Dani estudia por la tarde.",
+       "达尼下午学习。"
       ],
       [
-       "¿Hablas inglés?",
-       "你说英语吗？"
-      ],
-      [
-       "Mi madre cocina muy bien.",
-       "我妈妈做饭很好吃。"
-      ],
-      [
-       "No hablamos chino.",
-       "我们不说中文。"
+       "Vosotras trabajáis por la noche.",
+       "你们晚上工作。"
       ]
-     ],
-     "err": [
-      [
-       "Yo habla español.",
-       "Hablo español.",
-       "yo → -o，主语可省"
-      ],
-      [
-       "Ellos no habla inglés.",
-       "Ellos no hablan inglés.",
-       "ellos → -an"
-      ],
-      [
-       "Yo no hablo no inglés.",
-       "No hablo inglés.",
-       "否定只在动词前加一个 no"
-      ]
-     ],
-     "sum": "<b>-o, -as, -a, -amos, -áis, -an</b>；主语一般省略，否定在动词前加 no。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "Yo ___ en un hospital.",
-       "o": [
-        "trabajo",
-        "trabajas",
-        "trabaja",
-        "trabajamos"
-       ],
-       "a": 0,
-       "e": "yo → 去掉 -ar 加 -o：trabajo。trabajas 是 tú，trabaja 是 él / ella，trabajamos 是 nosotros。"
-      },
-      {
-       "t": "c",
-       "q": "¿Tú ___ música?",
-       "o": [
-        "escucho",
-        "escuchas",
-        "escucha",
-        "escuchan"
-       ],
-       "a": 1,
-       "e": "tú → -as：escuchas。escucho 是 yo，escucha 是第三人称单数，escuchan 是复数。"
-      },
-      {
-       "t": "c",
-       "q": "Ellos no ___ inglés.",
-       "o": [
-        "habla",
-        "hablan",
-        "hablamos",
-        "hablas"
-       ],
-       "a": 1,
-       "e": "ellos → -an：hablan。habla 是单数，hablamos 是“我们”，hablas 是 tú。"
-      },
-      {
-       "t": "f",
-       "q": "Mi madre ___ (cocinar) muy bien.",
-       "a": [
-        "cocina"
-       ]
-      },
-      {
-       "t": "tr",
-       "zh": "我晚上学西语。",
-       "a": [
-        "Estudio español por la noche.",
-        "Por la noche estudio español.",
-        "Yo estudio español por la noche."
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "tomar"
-    },
-    {
-     "t": "word",
-     "w": "escuchar"
-    },
-    {
-     "t": "word",
-     "w": "mirar"
-    },
-    {
-     "t": "word",
-     "w": "cocinar"
-    },
-    {
-     "t": "word",
-     "w": "tomar un café",
-     "s": [
-      [
-       "",
-       "喝杯咖啡"
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 no 否定安排并回答问题",
+     "ask": {
+      "t": "c",
+      "q": "作息表上你今天的工作栏是 ×。朋友问 «¿Trabajas hoy?»，哪句可以作为完整答语？",
+      "o": [
+       "No, hoy no trabajas.",
+       "No, hoy no trabajo.",
+       "No, hoy no trabajar."
+      ],
+      "a": 1,
+      "why": [
+       "trabajas 是「你工作」，这里要回答自己的安排。",
+       "用 yo 的 trabajo，在它前面加 no。",
+       "回答自己的安排需要变位后的 trabajo。"
       ]
+     },
+     "body": [
+      "改陈述句时，在变位动词前加 no，保留原来的人称词尾。«Ella trabaja.» → «Ella no trabaja.»",
+      "别人用 tú 问你时，替自己回答要用 yo 的动词形式。«¿Trabajas?» → «Sí, trabajo.»",
+      "完整的否定回答可以先用 «No» 回应，再写 «no + 变位动词» 交代实际安排。时间已由问句说明时，答句可省略时间。"
      ],
-     "x": [
-      "¿Tomamos un café?",
-      "我们去喝杯咖啡吧？"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "por la mañana / tarde / noche",
-     "s": [
+     "ex": [
       [
-       "",
-       "在上午/下午/晚上"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "¿Hablas español?",
-     "s": [
+       "¿Estudias hoy? Sí, estudio.",
+       "你今天学习吗？对，我学习。"
+      ],
       [
-       "",
-       "你会说西语吗？"
+       "¿Trabajas hoy? No, hoy no trabajo.",
+       "你今天工作吗？不，我今天不工作。"
       ]
-     ],
-     "x": [
-      "¿Hablas español? — Un poco.",
-      "你会说西语吗？——会一点。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "speak",
-     "text": "¿Hablas español? Sí, un poco.",
-     "zh": "你说西语吗？说一点。",
-     "focus": "hablas 重音在 HA"
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "交代今天的活动、时段和地点",
+     "ask": {
+      "t": "c",
+      "q": "要说明学习地点在大学，选哪个词组？",
+      "o": [
+       "por la tarde",
+       "por la noche",
+       "en la universidad"
+      ],
+      "a": 2,
+      "why": [
+       "这个词组交代下午这个时段。",
+       "这个词组交代晚上这个时段。",
+       "en la universidad 表示在大学。"
+      ]
+     },
+     "body": [
+      "说学习用 estudiar，说工作用 trabajar。",
+      "hoy 表示今天，放在句首或句末都可以。por la tarde 表示下午，por la noche 表示晚上。",
+      "说在大学学习时，可以用 «estudiar en la universidad»。认读 lista（清单）、compañero（同伴、同学）和 juntos（一起）。"
+     ],
+     "ex": [
+      [
+       "Hoy estudio en la universidad.",
+       "我今天在大学学习。"
+      ],
+      [
+       "Trabajo por la tarde.",
+       "我下午工作。"
+      ]
+     ]
     },
     {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
      "t": "c",
-     "q": "Nosotros ___ español.",
+     "q": "作息表上莱奥的工作时段是 «por la noche»。中文怎么记？",
      "o": [
-      "estudio",
-      "estudian",
-      "estudiamos",
-      "estudiáis"
+      "今天",
+      "晚上",
+      "下午"
+     ],
+     "a": 1,
+     "why": [
+      "hoy 表示今天。",
+      "por la noche 表示晚上。",
+      "por la tarde 表示下午。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "给两位熟人看他们的作息表，两人今天都工作。补全 «Vosotros ___ hoy.»",
+     "o": [
+      "trabajan",
+      "trabajamos",
+      "trabajáis"
      ],
      "a": 2,
-     "e": "nosotros → -amos：estudiamos。estudiáis 是 vosotros，estudian 是 ellos。"
+     "why": [
+      "trabajan 对应 ellos、ellas 或 ustedes。",
+      "trabajamos 对应 nosotros 或 nosotras。",
+      "vosotros 对应 -áis。"
+     ]
     },
     {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
      "t": "f",
-     "q": "Yo ___ (necesitar) ayuda.",
+     "q": "作息表上我和搭档下午都学习。用 estudiar 补全 «Nosotros ___ por la tarde.»",
      "a": [
-      "necesito"
-     ]
+      "estudiamos"
+     ],
+     "e": "nosotros 对应 -amos，所以写 estudiamos。"
     },
     {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "对名单上的几位同事说「各位今天工作」。用 trabajar 补全 «Ustedes ___ hoy.»",
+     "a": [
+      "trabajan"
+     ],
+     "e": "ustedes 搭配 -an，所以写 trabajan。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "莱奥晚上工作一栏改为 ×。把 «Leo trabaja por la noche.» 改成否定句，保留晚上这个时段。",
+     "a": [
+      "Leo no trabaja por la noche.",
+      "No trabaja por la noche.",
+      "Por la noche Leo no trabaja.",
+      "Por la noche no trabaja Leo.",
+      "Por la noche no trabaja.",
+      "Leo por la noche no trabaja.",
+      "No trabaja Leo por la noche."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\s+[Tt]rabaja\\b",
+       "label": "用 no trabaja"
+      },
+      {
+       "re": "\\b[Nn]oche\\b",
+       "label": "保留晚上这个时段"
+      }
+     ],
+     "e": "Leo 对应 trabaja。把 no 放在 trabaja 前即可。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "作息表上你今天工作。改正短讯 «Yo trabaja hoy.»，保留「今天」的信息。",
+     "a": [
+      "Yo trabajo hoy.",
+      "Trabajo hoy.",
+      "Hoy trabajo.",
+      "Hoy trabajo yo.",
+      "Hoy yo trabajo.",
+      "Yo hoy trabajo.",
+      "Trabajo yo hoy."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]rabajo\\b",
+       "label": "用 yo 对应的 trabajo"
+      },
+      {
+       "re": "\\b[Hh]oy\\b",
+       "label": "保留今天"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Yy]o\\s+trabaja\\b",
+       "hint": "yo 的词尾是 -o，写 trabajo。"
+      }
+     ],
+     "e": "用 trabajo 说自己的工作安排，yo 可以省略。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "作息表上两位熟人今天的学习栏都是 ×。把 «Vosotras estudiáis hoy.» 改成否定句，保留 hoy。",
+     "a": [
+      "Vosotras no estudiáis hoy.",
+      "No estudiáis hoy.",
+      "Hoy no estudiáis.",
+      "Hoy vosotras no estudiáis.",
+      "Hoy no estudiáis vosotras.",
+      "Vosotras hoy no estudiáis.",
+      "No estudiáis vosotras hoy."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\s+[Ee]studi[áa]is\\b",
+       "label": "用 no estudiáis"
+      },
+      {
+       "re": "\\b[Hh]oy\\b",
+       "label": "保留今天"
+      }
+     ],
+     "e": "在 estudiáis 前加 no，保留词尾 -áis。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
      "t": "o",
-     "a": "Trabajo por la mañana.",
-     "zh": "我上午工作。"
+     "q": "将词块排成一句话，告诉同学「我晚上工作」。把时段放在动词后面。",
+     "p": [
+      "Trabajo",
+      " por la noche",
+      "."
+     ],
+     "a": "Trabajo por la noche.",
+     "e": "Trabajo 的 -o 表明主语是 yo。按题意把表示「晚上」的 por la noche 放在动词后面。"
     },
     {
-     "t": "dict",
-     "a": "Trabajo por la mañana."
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "同学短讯",
+     "q": "同学问 «¿Trabajas hoy?»。你的工作栏标了 ×。用 trabajar 写一句完整的否定答语。问句已经说明日期，答句可以省略 hoy。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\s+[Tt]rabajo\\b",
+       "label": "用第一人称写 no trabajo"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*(?:[Nn]o,\\s*)?(?:[Yy]o\\s+)?(?:[Hh]oy\\s*,?\\s*)?[Nn]o\\s+trabajar(?:\\s+[Hh]oy)?[.!]?\\s*$",
+       "hint": "回答自己的安排时，用变位后的 no trabajo。"
+      }
+     ],
+     "model": "No, hoy no trabajo.",
+     "e": "问句中的 trabajas 对应 tú，答句中的 trabajo 对应 yo。"
     },
     {
-     "t": "tr",
-     "zh": "我需要帮助。",
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "同一张工作表现在给一位需要用 usted 称呼的人看。把 «Tú trabajas hoy.» 改成适合对这位读者说的陈述句，保留 hoy。",
      "a": [
-      "Necesito ayuda."
+      "Usted trabaja hoy.",
+      "Trabaja hoy.",
+      "Hoy trabaja.",
+      "Hoy trabaja usted.",
+      "Hoy usted trabaja.",
+      "Usted hoy trabaja.",
+      "Trabaja usted hoy."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]rabaja\\b",
+       "label": "用 usted 对应的 trabaja"
+      },
+      {
+       "re": "\\b[Hh]oy\\b",
+       "label": "保留今天"
+      }
+     ],
+     "e": "usted 虽然指听话人，动词词尾用 -a。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "回看短讯，哪条安排与埃娃和莱奥的学习计划一致？",
+     "o": [
+      "Eva y Leo estudian por la tarde.",
+      "Eva y Leo estudian por la noche.",
+      "Eva y Leo no estudian hoy."
+     ],
+     "a": 0,
+     "why": [
+      "两人约好下午一起学习。",
+      "晚上是莱奥的工作时段。",
+      "今天两人的学习栏都是 Sí。"
      ]
     },
     {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "自习室登记表",
+     "q": "今天的学习栏里，你、你面前的一位伙伴和另一组同学都标了 ×。任选一个人或一组人，用 estudiar 和 no 写一句否定陈述。也可以替自己所在的小组写一句。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\s+(?:(?:lo|la|los|las)\\s+)?[Ee]studi(?:o|[áa]s|a|amos|[áa]is|an)\\b",
+       "label": "用 no 加 estudiar 的现在时形式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*(?:[Hh]oy\\s*,?\\s*)?[Nn]o\\s+estudiar(?:\\s+[Hh]oy)?[.!]?\\s*$",
+       "hint": "这里写完整陈述句。按所选的人称给 estudiar 加词尾。"
+      }
+     ],
+     "model": "Hoy no estudiamos.",
+     "e": "这句替自己所在的小组说明情况，所以用 estudiamos。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
      "t": "tr",
-     "zh": "我们喝杯咖啡吧。",
+     "zh": "她在大学学习。用 estudiar 和 universidad，主语可以省略。",
      "a": [
-      "Tomamos un café.",
-      "Vamos a tomar un café.",
-      "¿Tomamos un café?"
+      "Ella estudia en la universidad.",
+      "Estudia en la universidad.",
+      "En la universidad estudia ella.",
+      "En la universidad ella estudia.",
+      "En la universidad estudia.",
+      "Ella en la universidad estudia.",
+      "Estudia ella en la universidad."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]studia\\b",
+       "label": "用 ella 对应的 estudia"
+      },
+      {
+       "re": "\\b[Uu]niversidad\\b",
+       "label": "写出学习地点"
+      }
+     ],
+     "e": "estudia 对应 ella。在大学可以说 en la universidad。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "表上两位同事下午都工作。改正 «Ellos trabajar por la tarde.»，保留下午这个时段。",
+     "a": [
+      "Ellos trabajan por la tarde.",
+      "Trabajan por la tarde.",
+      "Por la tarde trabajan.",
+      "Por la tarde ellos trabajan.",
+      "Por la tarde trabajan ellos.",
+      "Ellos por la tarde trabajan.",
+      "Trabajan ellos por la tarde."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]rabajan\\b",
+       "label": "用 ellos 对应的 trabajan"
+      },
+      {
+       "re": "\\b[Tt]arde\\b",
+       "label": "保留下午这个时段"
+      }
+     ],
+     "e": "Ellos 对应 -an，把 trabajar 改成 trabajan。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句与作息表中埃娃的两项安排一致？",
+     "o": [
+      "Hoy Eva trabaja y estudia.",
+      "Hoy Eva no estudia y no trabaja.",
+      "Hoy Eva estudia y no trabaja."
+     ],
+     "a": 2,
+     "why": [
+      "这句说她也工作。表上的工作栏是 No。",
+      "这句把学习和工作都否定了。",
+      "这句保留了学习栏的 Sí 和工作栏的 No。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：-ar 动词：-o, -as, -a, -amos, -áis, -an；主语一般省略。",
-      "否定：no + 动词：No hablo inglés。",
-      "tomar 吃喝、乘坐；por la mañana / tarde / noche。"
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "你和一位搭档下午都工作。有人问你们 «¿Trabajáis por la tarde?»，由你替两人回答。选一句与表格一致的答语。",
+     "o": [
+      "Sí, trabajamos por la tarde.",
+      "Sí, trabajáis por la tarde.",
+      "No, no trabajamos por la tarde."
+     ],
+     "a": 0,
+     "why": [
+      "下午栏是 ✓，替自己和搭档回答用 trabajamos。",
+      "trabajáis 仍然是在说「你们」。",
+      "这句说你们下午不工作，与表格不符。"
      ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "搭档排班群",
+     "n": 3,
+     "prompt": "根据今天的表给搭档发三条独立短讯。① 写你本人在大学学习，用 estudiar 和 universidad。② 写你和搭档下午工作，用 trabajar 和 tarde。③ 对方又问 «¿Trabajas por la noche?»，你的晚上工作栏是 ×，用 no 和 trabajar 写完整答句，并写明晚上。",
+     "need": [
+      {
+       "re": "\\b[Ee]studio\\b",
+       "label": "① 用 estudio 说明自己的学习安排"
+      },
+      {
+       "re": "\\b[Uu]niversidad\\b",
+       "label": "① 交代地点在大学"
+      },
+      {
+       "re": "\\b[Tt]rabajamos\\b",
+       "label": "② 用 trabajamos 说你和搭档的安排"
+      },
+      {
+       "re": "\\b[Tt]arde\\b",
+       "label": "② 写出下午"
+      },
+      {
+       "re": "\\b[Nn]o\\s+[Tt]rabajo\\b",
+       "label": "③ 用 no trabajo 作否定回答"
+      },
+      {
+       "re": "\\b[Nn]oche\\b",
+       "label": "③ 写出晚上"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Yy]o\\s+(?:no\\s+)?(?:estudias|trabajas|estudiamos|trabajamos)\\b",
+       "hint": "用 yo 说自己的安排时，写 estudio 或 trabajo。"
+      },
+      {
+       "re": "\\b[Tt]rabajomos\\b",
+       "hint": "说「我们工作」时，trabaj- 后加 -amos，写 trabajamos。"
+      }
+     ],
+     "model": "Estudio en la universidad.\nPor la tarde trabajamos.\nNo, por la noche no trabajo.",
+     "e": "前两条按说话的人数选词尾，第三条在 trabajo 前加 no，并核对下午和晚上两栏。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照作息表和反馈，回到上一屏逐条修订后再提交。",
+     "check": [
+      "第一条写的是我在大学学习，动词用 estudio。",
+      "第二条写的是我和搭档下午工作，动词用 trabajamos。",
+      "第三条回答我晚上不工作，句中有 no trabajo。",
+      "三条短讯各自成句，下午和晚上与表中记录一致。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "家人聊天",
+     "q": "家人问你和妹妹 «¿Estudiáis hoy?»。你们俩今天的学习栏都是 ×。替两个人写一句完整的否定答语，用 estudiar。可以省略 hoy。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\s+[Ee]studiamos\\b",
+       "label": "用 no estudiamos 替两人回答"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Nn]o\\s+estudiomos\\b",
+       "hint": "nosotros 或 nosotras 的词尾是 -amos，写 no estudiamos。"
+      }
+     ],
+     "model": "No, hoy no estudiamos.",
+     "e": "问的是你们，替自己和妹妹回答时用 estudiamos。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "表上写 «Eva estudia por la tarde. Leo trabaja por la noche.»。两人的时段分别是什么？",
+     "o": [
+      "埃娃晚上，莱奥下午",
+      "埃娃下午，莱奥晚上",
+      "两人都是下午"
+     ],
+     "a": 1,
+     "why": [
+      "把 tarde 和 noche 对调了。",
+      "por la tarde 是下午，por la noche 是晚上。",
+      "莱奥的工作安排在晚上。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "给一位用 usted 称呼的人确认学习安排。补全 «Usted ___ en la universidad.»",
+     "o": [
+      "estudias",
+      "estudian",
+      "estudia"
+     ],
+     "a": 2,
+     "why": [
+      "-as 对应 tú。",
+      "-an 对应 ellos、ellas 或 ustedes。",
+      "usted 对应 -a，写 estudia。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "面包店排班短讯",
+     "q": "同事问 «¿Trabajas hoy?»。排班表上你这一栏是 ×。用 trabajar 写一句完整的否定答语，可以省略 hoy。",
+     "need": [
+      {
+       "re": "\\b[Nn]o\\s+[Tt]rabajo\\b",
+       "label": "用 no trabajo 回答自己今天不工作"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*(?:[Nn]o,\\s*)?(?:[Yy]o\\s+)?(?:[Hh]oy\\s*,?\\s*)?[Nn]o\\s+trabajar(?:\\s+[Hh]oy)?[.!]?\\s*$",
+       "hint": "替自己作答要用变位后的 trabajo。"
+      }
+     ],
+     "model": "Hoy no trabajo.",
+     "e": "今天不工作，用 no 加上第一人称的 trabajo。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "在西班牙，你对两位熟悉的同学核对表上的安排。改正 «Vosotros estudian por la noche.»，保留晚上这个时段。",
+     "a": [
+      "Vosotros estudiáis por la noche.",
+      "Estudiáis por la noche.",
+      "Por la noche estudiáis.",
+      "Por la noche vosotros estudiáis.",
+      "Por la noche estudiáis vosotros.",
+      "Vosotros por la noche estudiáis.",
+      "Estudiáis vosotros por la noche."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]studi[áa]is\\b",
+       "label": "用 vosotros 对应的 estudiáis"
+      },
+      {
+       "re": "\\b[Nn]oche\\b",
+       "label": "保留晚上这个时段"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Vv]osotros\\s+estudian\\b",
+       "hint": "vosotros 搭配 -áis，写 estudiáis。"
+      }
+     ],
+     "e": "对两位熟悉的同学用 vosotros 时，estudiar 变为 estudiáis。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "个人学习动态",
+     "q": "用 estudiar、hoy 和 universidad 写一句短讯，说明你今天在大学学习。",
+     "need": [
+      {
+       "re": "\\b[Ee]studio\\b",
+       "label": "用 estudio 表示自己学习"
+      },
+      {
+       "re": "\\b[Hh]oy\\b",
+       "label": "用 hoy 说明日期"
+      },
+      {
+       "re": "\\b[Uu]niversidad\\b",
+       "label": "用 universidad 交代地点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Yy]o\\s+estudia\\b",
+       "hint": "yo 搭配 estudio。"
+      }
+     ],
+     "model": "Hoy estudio en la universidad.",
+     "e": "hoy 交代日期，estudio 交代活动，en la universidad 交代地点。"
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：室友留下的便条",
+      "q": "室友写 «Hoy trabajo por la noche.»。她说的是什么安排？",
+      "o": [
+       "今天晚上工作",
+       "今天下午学习",
+       "今天晚上学习"
+      ],
+      "a": 0,
+      "why": [
+       "hoy 是今天，trabajo 是我工作，por la noche 是晚上。",
+       "下午学习可以说 «Estudio por la tarde.»。",
+       "trabajo 表示我工作。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：和一位熟人核对当天的打工安排",
+      "q": "用 trabajar 补全 «¿Tú ___ hoy?»",
+      "a": [
+       "trabajas"
+      ],
+      "e": "tú 对应 -as。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "新语境：更新自习室登记",
+      "q": "托马斯今天的学习栏改成 ×。把 «Tomás estudia hoy.» 改成否定句，保留 hoy。",
+      "a": [
+       "Tomás no estudia hoy.",
+       "No estudia hoy.",
+       "Hoy no estudia.",
+       "Hoy Tomás no estudia.",
+       "Hoy no estudia Tomás.",
+       "Tomás hoy no estudia.",
+       "No estudia Tomás hoy."
+      ],
+      "need": [
+       {
+        "re": "\\b[Nn]o\\s+[Ee]studia\\b",
+        "label": "用 no estudia 否定原句"
+       },
+       {
+        "re": "\\b[Hh]oy\\b",
+        "label": "保留今天"
+       }
+      ],
+      "e": "Tomás 对应 estudia。保留词尾，在动词前加 no。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "新语境：学习小组的共享日程",
+      "zh": "我们下午在大学学习。用 estudiar、tarde 和 universidad。",
+      "a": [
+       "Estudiamos en la universidad por la tarde.",
+       "Por la tarde estudiamos en la universidad.",
+       "Estudiamos por la tarde en la universidad.",
+       "Nosotras estudiamos en la universidad por la tarde.",
+       "Nosotros estudiamos en la universidad por la tarde.",
+       "Por la tarde estudiamos en la universidad nosotras.",
+       "Por la tarde estudiamos en la universidad nosotros.",
+       "En la universidad estudiamos por la tarde.",
+       "Estudiamos en la universidad a la tarde."
+      ],
+      "need": [
+       {
+        "re": "\\b[Ee]studiamos\\b",
+        "label": "用 estudiamos 表示我们学习"
+       },
+       {
+        "re": "\\b[Uu]niversidad\\b",
+        "label": "交代地点是大学"
+       },
+       {
+        "re": "\\b[Tt]arde\\b",
+        "label": "交代时段是下午"
+       }
+      ],
+      "e": "estudiamos 说明是谁在做什么，en la universidad 说明地点，por la tarde 说明时段。"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：给几位新同事确认排班",
+      "q": "用 trabajar 补全 «Ustedes ___ por la noche.»",
+      "a": [
+       "trabajan"
+      ],
+      "e": "ustedes 搭配 -an，写 trabajan。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：社团值班群",
+      "q": "朋友问你们 «¿Trabajáis hoy?»。你和搭档的今天值班栏都是 ×。替两人写一句完整的否定答语，用 trabajar。可以省略 hoy。",
+      "need": [
+       {
+        "re": "\\b[Nn]o\\s+[Tt]rabajamos\\b",
+        "label": "用 no trabajamos 替两人回答"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Nn]o\\s+trabajomos\\b",
+        "hint": "说「我们不工作」用 no trabajamos。"
+       }
+      ],
+      "model": "No, hoy no trabajamos.",
+      "e": "替自己的小组回答时用 trabajamos，把 no 放在动词前。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.4.2",
-   "title": "-er 与 -ir 动词",
+   "title": "Comemos juntos",
+   "goal": "读懂两组笔友的群聊，用规则 -er 和 -ir 动词的现在时说吃什么、喝什么、住在哪儿和写什么，并区分 nosotros、vosotros 的两组词尾。",
+   "pre": [
+    "认识 yo、tú、él、ella、usted、nosotros、vosotros、ellos、ellas、ustedes，知道动词词尾可以提示主语。",
+    "会读带重音符号的词，能区分主语 tú 和物主词 tu。"
+   ],
+   "scope": "B 按主语为 comer、beber 等规则 -er 动词补全陈述式现在时词尾。C 按主语为 vivir、escribir 等规则 -ir 动词补全词尾，重点比较 nosotros 和 vosotros 的两组形式。三项认读词用于理解笔友群聊。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 comer、beber、vivir、escribir、arroz、carta。"
+    },
+    {
+     "id": "B",
+     "can": "按主语补全规则 -er 动词的现在时，能在日常短句中选对词尾。"
+    },
+    {
+     "id": "C",
+     "can": "按主语补全规则 -ir 动词的现在时，能在 nosotros、vosotros 两个人称上区分 -ir 和 -er 的词尾。"
+    }
+   ],
+   "core": [
+    "comer",
+    "beber",
+    "vivir",
+    "escribir",
+    "arroz",
+    "carta"
+   ],
+   "gloss": [
+    "restaurante",
+    "juntos",
+    "papel"
+   ],
+   "points": [
+    "规则 -er 动词去掉 -er，加 -o、-es、-e、-emos、-éis、-en。以 comer 为例：como、comes、come、comemos、coméis、comen。",
+    "规则 -ir 动词去掉 -ir，加 -o、-es、-e、-imos、-ís、-en。以 vivir 为例：vivo、vives、vive、vivimos、vivís、viven。",
+    "两组词尾只在 nosotros 和 vosotros 有区别。对照 bebemos／escribimos、bebéis／escribís。usted 与 él／ella 同用单数词尾，ustedes 与 ellos／ellas 同用复数词尾。",
+    "用 comer arroz 说吃米饭，beber agua 说喝水，vivir en 加地点说住在哪儿，escribir una carta 说写一封信。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "你住在哪儿？",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "把「同学和我」换成一组主语代词，应选哪一组？",
+     "o": [
+      "nosotros／nosotras",
+      "ellos／ellas",
+      "vosotros／vosotras"
+     ],
+     "a": 0,
+     "why": [
+      "把说话人自己算在内，用第一人称复数。",
+      "这组代词指说话人和听话人之外的人。",
+      "这组代词指正在被直接称呼的多个人。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在西班牙，你直接对两位熟悉的女同学说话，哪一个代词表示「你们」？",
+     "o": [
+      "ellas",
+      "vosotras",
+      "nosotras"
+     ],
+     "a": 1,
+     "why": [
+      "ellas 用来谈论她们。",
+      "vosotras 可以用来直接称呼多位熟悉的女性。",
+      "nosotras 表示包括说话人在内的「我们」。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "补上表示「你」的主语代词。«___ eres de Lima.»",
+     "a": [
+      "Tú",
+      "tú"
+     ],
+     "e": "主语代词 tú 带重音符号。tu 表示「你的」，如 tu libro。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "安娜和莱奥住在哪儿？",
+     "o": [
+      "马德里",
+      "利马",
+      "瓦伦西亚"
+     ],
+     "a": 2,
+     "why": [
+      "安娜在这条消息里说的是 Valencia。",
+      "这条消息没有提到利马。",
+      "vivimos en Valencia 说明两人住在瓦伦西亚。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Dónde vives?",
-       "你住在哪儿？"
+       "Ana: ¡Hola, Eva y Luis! Leo y yo vivimos en Valencia.",
+       "安娜：埃娃、路易斯，你们好！莱奥和我住在瓦伦西亚。"
       ],
       [
-       "B",
-       "Vivo en Madrid. ¿Y vosotros?",
-       "我住在马德里。你们呢？"
-      ],
-      [
-       "A",
-       "Vivimos en Toledo. Comemos juntos los domingos.",
-       "我们住托莱多。我们周日一起吃饭。"
-      ],
-      [
-       "B",
-       "¿Qué lees? — Un libro de cocina. Aprendo a cocinar.",
-       "你在读什么？——一本菜谱。我在学做饭。"
+       "Ana: Comemos juntos en un restaurante.",
+       "安娜：我们一起在一家餐馆吃饭。"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "莱奥说两人都喝什么？",
+     "o": [
+      "水",
+      "牛奶",
+      "茶"
      ],
-     "note": "vivo、vivimos、comemos、lees：-er 和 -ir 动词。"
-    },
-    {
-     "t": "word",
-     "w": "comer"
-    },
-    {
-     "t": "word",
-     "w": "beber"
-    },
-    {
-     "t": "word",
-     "w": "leer"
-    },
-    {
-     "t": "word",
-     "w": "aprender"
-    },
-    {
-     "t": "word",
-     "w": "vivir"
-    },
-    {
-     "t": "word",
-     "w": "escribir"
-    },
-    {
-     "t": "key",
-     "title": "-er 和 -ir 动词：词尾几乎一样，只差两处",
-     "what": [
-      "comer：com<b>o</b>, com<b>es</b>, com<b>e</b>, com<b>emos</b>, com<b>éis</b>, com<b>en</b>",
-      "vivir：viv<b>o</b>, viv<b>es</b>, viv<b>e</b>, viv<b>imos</b>, viv<b>ís</b>, viv<b>en</b>",
-      "只在 <b>nosotros</b>（-emos / -imos）和 <b>vosotros</b>（-éis / -ís）不同；其余四个完全一样。",
-      "和 -ar 对比：-ar 用 a（hablas），-er / -ir 用 e（comes, vives）。"
-     ],
+     "a": 0,
      "why": [
-      "记法：把 -ar 的 a 换成 e，就得到 -er / -ir 的大部分词尾；nosotros、vosotros 保留不定式里的元音（com<b>e</b>mos、viv<b>i</b>mos）。"
+      "Los dos bebemos agua 表示两人都喝水。",
+      "消息里没有提到 leche。",
+      "消息说的是 agua。"
      ],
-     "zh": [
-      "中国学生最常把三类词尾混用：<s>vivemos</s>、<s>comamos</s>。先认准动词是 -ar、-er 还是 -ir，再选词尾。"
+     "lines": [
+      [
+       "Leo: Ana come arroz y yo como pollo.",
+       "莱奥：安娜吃米饭，我吃鸡肉。"
+      ],
+      [
+       "Leo: Los dos bebemos agua.",
+       "莱奥：我们俩都喝水。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "埃娃问瓦伦西亚的两位笔友什么？",
+     "o": [
+      "两人是否一起吃饭",
+      "两人是否也写信",
+      "两人住在哪里"
+     ],
+     "a": 1,
+     "why": [
+      "这条消息的话题是写信。",
+      "también 表示「也」，escribís cartas 指两位笔友写信。",
+      "安娜在开头已交代两人住在瓦伦西亚。"
+     ],
+     "lines": [
+      [
+       "Eva: Luis y yo vivimos en Madrid. Escribimos cartas en papel.",
+       "埃娃：路易斯和我住在马德里。我们在纸上写信。"
+      ],
+      [
+       "Eva: ¿Vosotros también escribís cartas?",
+       "埃娃：你们也写信吗？"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "安娜和莱奥怎样分工？",
+     "o": [
+      "安娜写信，莱奥写名字",
+      "两人都只写名字",
+      "莱奥写信，安娜写名字"
+     ],
+     "a": 2,
+     "why": [
+      "Leo escribe una carta 说明信由莱奥来写。",
+      "只有安娜说她写名字。",
+      "Leo 对应 escribe una carta，安娜用 yo escribo 说自己的分工。"
+     ],
+     "lines": [
+      [
+       "Ana: Sí. Leo escribe una carta y yo escribo los nombres.",
+       "安娜：写呀。莱奥写信，我写名字。"
+      ],
+      [
+       "Luis: ¡Gracias, Ana y Leo!",
+       "路易斯：谢谢你们，安娜、莱奥！"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Comemos juntos.» 和 «Vivimos en Valencia.» 的主语都是「我们」。两个动词的词尾依次是什么？",
+     "o": [
+      "-imos、-emos",
+      "-emos、-imos",
+      "-en、-en"
+     ],
+     "a": 1,
+     "why": [
+      "把词尾对应的动词调换了。",
+      "comer 是 -er 动词，用 -emos。vivir 是 -ir 动词，用 -imos。",
+      "-en 对应 ellos、ellas 或 ustedes。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "把 «Leo escribe» 改成 «Vosotros escribís»，词尾从 -e 变成了什么？",
+     "o": [
+      "-ís",
+      "-éis",
+      "-imos"
+     ],
+     "a": 0,
+     "why": [
+      "规则 -ir 动词的 vosotros 词尾是 -ís。",
+      "-éis 是规则 -er 动词的 vosotros 词尾。",
+      "-imos 是规则 -ir 动词的 nosotros 词尾。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "规则 -er 动词的现在时",
+     "ask": {
+      "t": "f",
+      "q": "只填词尾。«Nosotros beb___ agua.»",
+      "a": [
+       "emos"
+      ],
+      "e": "beber 去掉 -er，留下 beb-。nosotros 加 -emos。"
+     },
+     "body": [
+      "去掉不定式末尾的 -er，留下词干，如 comer → com-，beber → beb-。",
+      "yo 加 -o，tú 加 -es，él／ella／usted 加 -e。",
+      "nosotros／nosotras 加 -emos，vosotros／vosotras 加 -éis，ellos／ellas／ustedes 加 -en。-éis 的 é 带重音符号。"
      ],
      "ex": [
       [
-       "Comemos juntos los domingos.",
-       "我们周日一起吃饭。"
+       "Como arroz.",
+       "我吃米饭。"
       ],
       [
-       "¿Dónde vives? — Vivo en Tokio.",
-       "你住哪？——我住东京。"
-      ],
-      [
-       "Ella escribe un mensaje.",
-       "她在写一条消息。"
-      ],
-      [
-       "Aprendo a cocinar.",
-       "我在学做饭。"
+       "¿Bebéis agua?",
+       "你们喝水吗？"
       ]
-     ],
-     "err": [
-      [
-       "Nosotros vivemos aquí.",
-       "Nosotros vivimos aquí.",
-       "-ir → -imos"
-      ],
-      [
-       "Tú comas mucho.",
-       "Tú comes mucho.",
-       "-er 用 e"
-      ]
-     ],
-     "sum": "<b>-er：-o -es -e -emos -éis -en；-ir 只把 -emos / -éis 换成 -imos / -ís</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "Nosotros ___ en Kioto.",
-       "o": [
-        "vivo",
-        "vivimos",
-        "vivemos",
-        "viven"
-       ],
-       "a": 1,
-       "e": "-ir 动词的 nosotros 是 -imos：vivimos。-emos 是 -er 动词的词尾，vivir 不用。"
-      },
-      {
-       "t": "c",
-       "q": "¿Qué ___ tú? — Un libro.",
-       "o": [
-        "lees",
-        "lee",
-        "leo",
-        "leen"
-       ],
-       "a": 0,
-       "e": "tú → -es：lees（leer 是 -er 动词）。lee 是第三人称，leo 是 yo。"
-      },
-      {
-       "t": "c",
-       "q": "Ellos ___ mucho café.",
-       "o": [
-        "bebe",
-        "beben",
-        "bebemos",
-        "bebes"
-       ],
-       "a": 1,
-       "e": "ellos → -en：beben。bebe 是单数，bebemos 是“我们”。"
-      },
-      {
-       "t": "f",
-       "q": "Ella ___ (escribir) un mensaje.",
-       "a": [
-        "escribe"
-       ]
-      },
-      {
-       "t": "tr",
-       "zh": "你住在哪儿？",
-       "a": [
-        "¿Dónde vives?",
-        "¿Dónde vives tú?"
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "abrir"
-    },
-    {
-     "t": "word",
-     "w": "responder"
-    },
-    {
-     "t": "word",
-     "w": "creer"
-    },
-    {
-     "t": "word",
-     "w": "¿Dónde vives?",
-     "s": [
-      [
-       "",
-       "你住在哪里？"
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "规则 -ir 动词的现在时",
+     "ask": {
+      "t": "c",
+      "q": "补全 «Vosotras ___ en Madrid.»（vivir）。",
+      "o": [
+       "vivéis",
+       "vivimos",
+       "vivís"
+      ],
+      "a": 2,
+      "why": [
+       "这里套用了 -er 动词的词尾。",
+       "vivimos 对应 nosotros／nosotras。",
+       "vivir 去掉 -ir，vosotras 加 -ís。"
       ]
+     },
+     "body": [
+      "去掉不定式末尾的 -ir，如 vivir → viv-，escribir → escrib-。",
+      "yo 加 -o，tú 加 -es，él／ella／usted 加 -e，ellos／ellas／ustedes 加 -en。这四组和规则 -er 动词相同。",
+      "nosotros／nosotras 加 -imos，vosotros／vosotras 加 -ís。对照 comemos／vivimos、coméis／vivís，注意 -éis 和 -ís 的重音符号。"
      ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Creo que sí / no.",
-     "s": [
+     "ex": [
       [
-       "",
-       "我想是的 / 我想不是。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "aprender a + inf.",
-     "s": [
+       "Vivimos en Valencia y comemos juntos.",
+       "我们住在瓦伦西亚，一起吃饭。"
+      ],
       [
-       "",
-       "学做……"
+       "Escribís cartas y bebéis té en casa.",
+       "你们在家写信、喝茶。"
       ]
-     ],
-     "x": [
-      "Aprendo a cocinar.",
-      "我在学做饭。"
-     ],
-     "tt": "常用表达",
-     "sp": true
+     ]
     },
     {
-     "t": "speak",
-     "text": "Comemos juntos los domingos.",
-     "zh": "我们周日一起吃饭。",
-     "focus": "COmemos 重音在第二个音节：co-ME-mos"
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "说吃喝、住址和写信",
+     "ask": {
+      "t": "c",
+      "q": "你要告诉笔友自己在写一封信。补全 «Escribo una ___.»",
+      "o": [
+       "carta",
+       "arroz",
+       "restaurante"
+      ],
+      "a": 0,
+      "why": [
+       "una carta 是「一封信」。",
+       "arroz 是「米饭」，常和 comer 搭配。",
+       "restaurante 是「餐馆」，是吃饭的地点。"
+      ]
+     },
+     "body": [
+      "comer 表示「吃」，beber 表示「喝」。说自己吃米饭、喝水，可以用 como arroz、bebo agua。",
+      "vivir 表示「居住」。说住在哪儿，常用 vivir en 加地点。",
+      "escribir 表示「写」。una carta 是「一封信」，cartas 是复数形式。",
+      "群聊里的 restaurante 是「餐馆」，juntos 是「一起」，en papel 是「在纸上」。"
+     ],
+     "ex": [
+      [
+       "Bebo agua en casa.",
+       "我在家喝水。"
+      ],
+      [
+       "Vivimos en Madrid y escribimos cartas.",
+       "我们住在马德里，平时写信。"
+      ]
+     ]
     },
     {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
      "t": "c",
-     "q": "Nosotros ___ mucho en clase.",
+     "q": "补全 «Usted ___ agua.»（beber）。",
      "o": [
-      "aprendí",
-      "aprendemos",
-      "aprendéis",
-      "aprenden"
+      "bebes",
+      "beben",
+      "bebe"
+     ],
+     "a": 2,
+     "why": [
+      "bebes 对应 tú。",
+      "beben 是复数形式，可用于 ustedes。",
+      "单数敬称 usted 和 él／ella 一样用 -e。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "补全 «Vosotras ___ una carta.»（escribir）。",
+     "o": [
+      "escribís",
+      "escribéis",
+      "escribimos"
+     ],
+     "a": 0,
+     "why": [
+      "规则 -ir 动词的 vosotras 词尾是 -ís。",
+      "-éis 是规则 -er 动词的词尾。",
+      "-imos 对应 nosotros／nosotras。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "给 com- 补上 tú 的词尾。«Tú com___ arroz.»",
+     "a": [
+      "es"
+     ],
+     "e": "comer 的 tú 形式是 comes，词尾是 -es。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "给 viv- 补上 nosotros 的词尾。«Nosotros viv___ en Madrid.»",
+     "a": [
+      "imos"
+     ],
+     "e": "vivir 是规则 -ir 动词，nosotros 用 -imos。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Yo bebe agua.»",
+     "ins": "改正动词，保留原意。",
+     "a": [
+      "Yo bebo agua.",
+      "Bebo agua."
+     ],
+     "need": [
+      {
+       "re": "\\b[Bb]ebo\\b",
+       "label": "beber 的 yo 形式"
+      }
+     ],
+     "e": "yo 用 -o，写成 bebo。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Vosotras escribéis cartas en casa.»",
+     "ins": "改正动词，保留原意。主语代词可以省略。",
+     "a": [
+      "Vosotras escribís cartas en casa.",
+      "Escribís cartas en casa.",
+      "En casa escribís cartas.",
+      "En casa vosotras escribís cartas.",
+      "En casa escribís cartas vosotras."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]scrib[íi]s\\b",
+       "label": "escribir 的 vosotras 形式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]scrib[eé]is\\b",
+       "hint": "escribir 是规则 -ir 动词，vosotras 用 -ís。"
+      }
+     ],
+     "e": "词尾换成 -ís，写作 escribís。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "给 com- 补上 ustedes 的词尾。«Ustedes com___ en casa.»",
+     "a": [
+      "en"
+     ],
+     "e": "ustedes 和 ellos／ellas 都用 -en，完整形式是 comen。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "她吃米饭。",
+     "a": [
+      "Ella come arroz.",
+      "Come arroz."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc]ome\\b",
+       "label": "comer 的 ella 形式"
+      },
+      {
+       "re": "\\b[Aa]rroz\\b",
+       "label": "用 arroz 说米饭"
+      }
+     ],
+     "e": "ella 用 come，可以省略代词。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "饮食问卷",
+     "q": "为饮食问卷写一句话。任选一个人或一组人，用 beber 的现在时说明平时喝什么。",
+     "need": [
+      {
+       "re": "\\b[Bb]eb(?:o|e|[eé]s|emos|[eé]is|en|[ií]s)\\b",
+       "label": "使用 beber 的现在时形式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Bb]ebero\\b",
+       "hint": "先去掉不定式的 -er，再加主语对应的词尾。"
+      }
+     ],
+     "model": "Bebo agua.",
+     "e": "先定主语，再核对饮品是否写清楚。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "给 beb- 补上词尾。«Mis amigos y yo beb___ leche.»",
+     "a": [
+      "emos"
+     ],
+     "e": "Mis amigos y yo 相当于 nosotros。beber 是 -er 动词，用 -emos。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "「你们住在这里，也在这里吃饭。」对西班牙的熟人说这句话，用哪一项？",
+     "o": [
+      "Vivimos aquí y comemos aquí.",
+      "Vivís aquí y coméis aquí.",
+      "Viven aquí y come aquí."
      ],
      "a": 1,
-     "e": "-er 动词的 nosotros 是 -emos：aprendemos。aprendí 是过去时，aprenden 是 ellos。"
+     "why": [
+      "这句说的是「我们」。",
+      "vosotros 对应 vivir → vivís、comer → coméis。",
+      "viven 是第三人称复数形式，come 是单数形式。"
+     ]
     },
     {
-     "t": "o",
-     "a": "Aprendo a cocinar.",
-     "zh": "我在学做饭。"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "新邻居介绍卡",
+     "q": "在邻里介绍卡上写一句。用 vivir 的现在时说明自己、家人或一组人住在哪里。",
+     "need": [
+      {
+       "re": "\\b[Vv]iv(?:o|e|es|imos|[ií]s|en)\\b",
+       "label": "使用 vivir 的现在时形式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Vv]iv(?:emos|[eé]is)\\b",
+       "hint": "vivir 是 -ir 动词。第一人称复数用 vivimos，vosotros 的形式用 vivís。"
+      }
+     ],
+     "model": "Mi hermana y yo vivimos cerca del parque.",
+     "e": "地点可以是城市，也可以写成 cerca del parque 这样的相对位置。"
     },
     {
-     "t": "dict",
-     "a": "¿Dónde vives? Vivo en Madrid."
-    },
-    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
      "t": "tr",
-     "zh": "我在学做饭。",
+     "zh": "你们喝牛奶。",
+     "ins": "对西班牙的熟人说，用 vosotros 或 vosotras 对应的 beber 形式。",
      "a": [
-      "Aprendo a cocinar.",
-      "Estoy aprendiendo a cocinar."
+      "Bebéis leche.",
+      "Vosotros bebéis leche.",
+      "Vosotras bebéis leche."
+     ],
+     "need": [
+      {
+       "re": "\\b[Bb]eb[eé]is\\b",
+       "label": "beber 的 vosotros／vosotras 形式"
+      },
+      {
+       "re": "\\b[Ll]eche\\b",
+       "label": "用 leche 说牛奶"
+      }
+     ],
+     "e": "beber 属于 -er，vosotros／vosotras 用 -éis。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Nosotras comemos aquí.»",
+     "ins": "把动作换成 vivir，保留「我们」和「在这里」的信息。",
+     "a": [
+      "Nosotras vivimos aquí.",
+      "Vivimos aquí.",
+      "Aquí vivimos.",
+      "Aquí vivimos nosotras.",
+      "Aquí nosotras vivimos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Vv]ivimos\\b",
+       "label": "vivir 的 nosotras 形式"
+      },
+      {
+       "re": "\\b[Aa]qu[íi](?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "保留地点 aquí"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Vv]ivemos\\b",
+       "hint": "这里的 -ir 词尾是 -imos，写作 vivimos。"
+      }
+     ],
+     "e": "comemos 的 -emos 换成 vivir 对应的 -imos。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "看校报采访里的这两句。哪组信息与原话一致？",
+     "o": [
+      "说话人和妹妹喝水，朋友们写信",
+      "说话人和妹妹写信，朋友们喝水",
+      "说话人自己写信，妹妹和朋友们喝水"
+     ],
+     "a": 1,
+     "why": [
+      "两组人的动作对调了。",
+      "escribimos 对应说话人和妹妹，beben 对应朋友们。",
+      "第一句的主语包含妹妹。"
+     ],
+     "lines": [
+      [
+       "Mi hermana y yo escribimos cartas. Mis amigos beben agua.",
+       "妹妹和我写信。我的朋友们喝水。"
+      ]
      ]
     },
     {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "把 «Ustedes comen y escriben.» 换成用 vosotros 称呼，哪一句正确？",
+     "o": [
+      "Coméis y escribéis.",
+      "Comís y escribís.",
+      "Coméis y escribís."
+     ],
+     "a": 2,
+     "why": [
+      "escribir 属于 -ir，词尾应为 -ís。",
+      "用 vosotros 时，comer 的词尾是 -éis。",
+      "comer 用 -éis，escribir 用 -ís。两处都可以省略 vosotros。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给通信伙伴的三条短讯",
+     "n": 3,
+     "prompt": "给通信伙伴写三条独立短讯，每条可自己选主语。① 用 comer 说平时吃什么。② 用 vivir 说住在哪里。③ 用 escribir 和 carta 说谁写信，可以补充写给谁。",
+     "need": [
+      {
+       "re": "\\b[Cc]om(?:o|e|[eé]s|emos|[eé]is|en|[ií]s)\\b",
+       "label": "第 1 条用 comer 的现在时"
+      },
+      {
+       "re": "\\b[Vv]iv(?:o|e|es|imos|[ií]s|en)\\b",
+       "label": "第 2 条用 vivir 的现在时"
+      },
+      {
+       "re": "\\b[Ee]scrib(?:o|e|es|imos|[ií]s|en)\\b",
+       "label": "第 3 条用 escribir 的现在时"
+      },
+      {
+       "re": "\\b[Cc]artas?\\b",
+       "label": "第 3 条用 carta 或 cartas"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Cc]omero|[Vv]iviro|[Ee]scribiro)\\b",
+       "hint": "先去掉不定式词尾，再接 -o 等人称词尾。"
+      },
+      {
+       "re": "\\b(?:[Vv]iv(?:emos|[eé]is)|[Ee]scrib(?:emos|[eé]is))\\b",
+       "hint": "vivir 和 escribir 属于 -ir，第一人称复数用 -imos，vosotros 用 -ís。"
+      }
+     ],
+     "model": "Como arroz con pollo. Mi hermana y yo vivimos en Madrid. Escribo cartas a mi abuela."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈检查三条短讯，修改后再提交。",
+     "check": [
+      "每条短讯都能独立读懂，分别说清吃什么、住在哪里和谁写信。",
+      "每个动词词尾都与主语一致。省略代词时，读者仍能从词尾和语境判断主语。",
+      "用了 nosotros 或 vosotros 时，核对 comer 的 -emos／-éis 和 vivir、escribir 的 -imos／-ís。",
+      "说一封信用 una carta，说多封信用 cartas。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "野餐群留言",
+     "q": "给野餐群发一句消息。用 comer 和 beber 的现在时交代吃什么、喝什么。两个动作可以由同一个人或同一组人来做。",
+     "need": [
+      {
+       "re": "\\b[Cc]om(?:o|e|[eé]s|emos|[eé]is|en|[ií]s)\\b",
+       "label": "使用 comer 的现在时形式"
+      },
+      {
+       "re": "\\b[Bb]eb(?:o|e|[eé]s|emos|[eé]is|en|[ií]s)\\b",
+       "label": "使用 beber 的现在时形式"
+      }
+     ],
+     "model": "Comemos pan y bebemos agua.",
+     "e": "如果两个动作都由「我们」来做，两个规则 -er 动词都用 -emos。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "«Nora escribe una carta y bebe agua.» 哪项与原句一致？",
+     "o": [
+      "诺拉写信、喝水",
+      "诺拉吃米饭、喝水",
+      "诺拉写信、喝牛奶"
+     ],
+     "a": 0,
+     "why": [
+      "escribe una carta 是「写信」，bebe agua 是「喝水」。",
+      "原句里没有 come arroz。",
+      "agua 是水，leche 是牛奶。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "补全 «Mis amigos y yo ___ en casa.»（comer）。",
+     "o": [
+      "comen",
+      "comemos",
+      "coméis"
+     ],
+     "a": 1,
+     "why": [
+      "comen 对应第三人称复数。",
+      "Mis amigos y yo 包括说话人，comer 用 -emos。",
+      "coméis 对应 vosotros／vosotras。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "两组同学核对住址",
+     "q": "用一句话告诉两位西班牙同学，你和搭档住在马德里，他们两人住在瓦伦西亚。两个分句都用 vivir，直接用 vosotros 的形式对他们说，可省略代词。",
+     "need": [
+      {
+       "re": "\\b[Vv]ivimos\\b",
+       "label": "用 vivimos 说自己这一组"
+      },
+      {
+       "re": "\\b[Vv]iv[íi]s\\b",
+       "label": "用 vivís 直接对另一组说"
+      },
+      {
+       "re": "\\b[Mm]adrid\\b",
+       "label": "提到马德里"
+      },
+      {
+       "re": "\\b[Vv]alencia\\b",
+       "label": "提到瓦伦西亚"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Vv]iv(?:emos|[eé]is)\\b",
+       "hint": "vivir 是 -ir 动词，写作 vivimos 和 vivís。"
+      }
+     ],
+     "model": "Vivimos en Madrid y vivís en Valencia.",
+     "e": "核对地点。vivimos 对应马德里，vivís 对应瓦伦西亚。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
      "t": "tr",
-     "zh": "我想是的。",
+     "ev": "B",
+     "zh": "您喝茶。",
+     "ins": "用 beber 的 usted 形式和 té。主语代词可以省略。",
      "a": [
-      "Creo que sí."
-     ]
+      "Usted bebe té.",
+      "Bebe té."
+     ],
+     "need": [
+      {
+       "re": "\\b[Bb]ebe\\b",
+       "label": "beber 的 usted 形式"
+      },
+      {
+       "re": "\\b[Tt][ée](?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 té 说茶"
+      }
+     ],
+     "e": "usted 用 -e，beber 变成 bebe。"
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：-er / -ir 词尾 -o -es -e -en 一样，nosotros -emos / -imos、vosotros -éis / -ís 不同。",
-      "aprender a + 原形：学做某事；Creo que sí / no。"
-     ]
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "家庭午餐登记",
+     "q": "给家里的午餐登记表写一句话。用 comer 和 arroz 说谁吃米饭，主语自选。",
+     "need": [
+      {
+       "re": "\\b[Cc]om(?:o|e|[eé]s|emos|[eé]is|en|[ií]s)\\b",
+       "label": "使用 comer 的现在时形式"
+      },
+      {
+       "re": "\\b[Aa]rroz\\b",
+       "label": "用 arroz 说米饭"
+      }
+     ],
+     "model": "Mi hermano come arroz.",
+     "e": "用名字、称呼或上下文已知的人称交代谁吃米饭。"
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "校报给老师的纸质信",
+      "q": "编辑把一封信放进信封。补全上面的标签 «Una ___ para la profesora.»",
+      "o": [
+       "comer",
+       "carta",
+       "arroz"
+      ],
+      "a": 1,
+      "why": [
+       "comer 是动词「吃」。",
+       "una carta para la profesora 表示给女老师的一封信。",
+       "arroz 是「米饭」。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "健身房饮水区",
+      "q": "给 beb- 加上词尾。«¿Tú beb___ agua aquí?»",
+      "a": [
+       "es"
+      ],
+      "e": "tú 对应 -es，写作 bebes。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "朋友介绍河边住处",
+      "q": "«Vosotros vivéis cerca del río.»",
+      "ins": "改正 vivir 的现在时词尾，地点不变。",
+      "a": [
+       "Vosotros vivís cerca del río.",
+       "Vivís cerca del río.",
+       "Cerca del río vivís.",
+       "Cerca del río vivís vosotros."
+      ],
+      "need": [
+       {
+        "re": "\\b[Vv]iv[íi]s\\b",
+        "label": "vivir 的 vosotros 形式"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Vv]iv[eé]is\\b",
+        "hint": "vivir 是 -ir 动词，vosotros 的词尾是 -ís。"
+       }
+      ],
+      "e": "vosotros 加 -ís，写作 vivís。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "营地餐食记录",
+      "zh": "我们吃米饭。",
+      "a": [
+       "Comemos arroz.",
+       "Nosotros comemos arroz.",
+       "Nosotras comemos arroz."
+      ],
+      "need": [
+       {
+        "re": "\\b[Cc]omemos\\b",
+        "label": "用 comemos 表示我们吃"
+       },
+       {
+        "re": "\\b[Aa]rroz\\b",
+        "label": "用 arroz 说米饭"
+       }
+      ],
+      "e": "comer arroz 表示吃米饭。"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "两位客人的早餐记录",
+      "q": "补全动词。«Emma y Leo ___ (beber) leche.»",
+      "a": [
+       "beben"
+      ],
+      "e": "两个名字相当于 ellos，beber 的词尾是 -en。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "和两位熟人聊火车上的活动",
+      "q": "«Vosotros coméis y escribéis en el tren.»",
+      "ins": "改正动词词尾，保持原意。主语代词可以省略。",
+      "a": [
+       "Vosotros coméis y escribís en el tren.",
+       "Coméis y escribís en el tren."
+      ],
+      "need": [
+       {
+        "re": "\\b[Cc]om[eé]is\\b",
+        "label": "comer 的 vosotros 形式"
+       },
+       {
+        "re": "\\b[Ee]scrib[íi]s\\b",
+        "label": "escribir 的 vosotros 形式"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Ee]scrib[eé]is\\b",
+        "hint": "comer 用 -éis，escribir 用 -ís。"
+       }
+      ],
+      "e": "同一个主语 vosotros 对应两种词尾，coméis 的 é 和 escribís 的 í 都要写重音符号。"
+     }
+    ]
+   }
   },
   {
    "id": "es.1.4.3",
-   "title": "自反动词：起床、洗澡",
+   "title": "Me levanto a las siete",
+   "goal": "能描述自己和他人的起居，按人称把自反代词放在现在时动词前，并根据人物和给定钟点说出几点上床。",
+   "pre": [
+    "es.1.2.1 用 Me llamo… 和 ¿Cómo te llamas? 介绍姓名。",
+    "es.1.2.2 从变位形式判断省略的主语。",
+    "es.1.4.1 规则 -ar 动词的现在时词尾。"
+   ],
+   "scope": "B 练习 levantarse、ducharse 的现在时和六组自反代词。C 练习 me acuesto、te acuestas、se acuesta，钟点使用题中给出的整块表达。报时和 a la／a las 的选择在 es.1.4.4 学习。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在起居语境中用对 levantarse、ducharse、acostarse、desayunar、cenar、ropa。"
+    },
+    {
+     "id": "B",
+     "can": "按主语选用 me／te／se／nos／os／se，把代词放在 levantarse 或 ducharse 的现在时变位形式前。"
+    },
+    {
+     "id": "C",
+     "can": "根据人物选用 me acuesto、te acuestas 或 se acuesta，并说出给定的上床时间。"
+    }
+   ],
+   "core": [
+    "levantarse",
+    "ducharse",
+    "acostarse",
+    "desayunar",
+    "cenar",
+    "ropa"
+   ],
+   "gloss": [
+    "radio",
+    "baño",
+    "dormitorio"
+   ],
+   "points": [
+    "levantarse 是起床，ducharse 是淋浴，acostarse 是上床睡觉。desayunar 是吃早餐，cenar 是吃晚饭。ropa 表示衣服，说 «mi ropa» 或 «la ropa»。",
+    "yo 对应 me，tú 对应 te，él／ella／usted 对应 se，nosotros／nosotras 对应 nos，vosotros／vosotras 对应 os，ellos／ellas／ustedes 对应 se。主语省略时仍保留代词。",
+    "用现在时描述起居时，词典里的 -se 换成与主语一致的代词，放在变位动词前，如 «Me levanto»、«Nos duchamos»、«Se levantan»。",
+    "acostarse 在本课练习的单数形式中词干由 o 变为 ue。说自己用 «me acuesto»，对熟人说用 «te acuestas»，说他人或对 usted 说用 «se acuesta»。钟点可放句尾或句首，如 «Me acuesto a las diez» 和 «A las diez me acuesto»。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "早上的安排",
-     "lines": [
-      [
-       "",
-       "Todos los días me levanto a las siete.",
-       "我每天七点起床。"
-      ],
-      [
-       "",
-       "Primero me ducho, luego desayuno.",
-       "先洗澡，然后吃早饭。"
-      ],
-      [
-       "",
-       "Por la noche ceno con mi familia y me acuesto a las once.",
-       "晚上和家人吃晚饭，十一点睡觉。"
-      ]
-     ],
-     "note": "me levanto、me ducho、me acuesto：这些动作“落在自己身上”，动词前要带 me。"
-    },
-    {
-     "t": "word",
-     "w": "levantarse"
-    },
-    {
-     "t": "word",
-     "w": "ducharse"
-    },
-    {
-     "t": "word",
-     "w": "acostarse"
-    },
-    {
-     "t": "word",
-     "w": "desayunar"
-    },
-    {
-     "t": "word",
-     "w": "cenar"
-    },
-    {
-     "t": "word",
-     "w": "desayuno"
-    },
-    {
-     "t": "key",
-     "title": "自反动词：动作落在自己身上，前面带 me / te / se",
-     "what": [
-      "不定式带 <b>-se</b>：levantarse 起床、ducharse 洗澡、acostarse 睡觉、llamarse 名叫、vestirse 穿衣",
-      "变位时 se 跟着人称变，放在<b>动词前</b>：",
-      "<b>me</b> levanto　<b>te</b> levantas　<b>se</b> levanta　<b>nos</b> levantamos　<b>os</b> levantáis　<b>se</b> levantan",
-      "同一个动词，去掉 se 意思不同：levantar 举起（别的东西）/ levantarse 起床（把自己“举起来”）"
-     ],
-     "why": [
-      "西语用 me / te / se 标明“动作的对象就是主语自己”：我把我自己叫醒、把我自己洗干净。llamarse（我把自己叫作……）就是这一类，第一单元已经用过。"
-     ],
-     "zh": [
-      "中文“我起床”“我洗澡”没有“自己”，中国学生常漏掉代词：<s>Levanto a las siete.</s>（意思变成“我在七点举起了……”）"
-     ],
-     "ex": [
-      [
-       "Me levanto a las siete.",
-       "我七点起床。"
-      ],
-      [
-       "¿A qué hora te acuestas?",
-       "你几点睡觉？"
-      ],
-      [
-       "Nos duchamos por la mañana.",
-       "我们早上洗澡。"
-      ],
-      [
-       "Ella se levanta temprano.",
-       "她起得早。"
-      ]
-     ],
-     "err": [
-      [
-       "Levanto a las siete.",
-       "Me levanto a las siete.",
-       "缺 me"
-      ],
-      [
-       "Yo se levanta.",
-       "Yo me levanto.",
-       "代词和词尾都跟着 yo 变"
-      ]
-     ],
-     "sum": "<b>me / te / se / nos / os / se + 变位动词</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "Yo ___ a las siete.",
-       "o": [
-        "levanto",
-        "me levanto",
-        "se levanta",
-        "te levantas"
-       ],
-       "a": 1,
-       "e": "levantarse（起床）是自反动词，yo 要加 me：me levanto。只说 levanto 意思变成“举起（某物）”。"
-      },
-      {
-       "t": "c",
-       "q": "Nosotros ___ a las ocho.",
-       "o": [
-        "nos duchamos",
-        "se duchan",
-        "nos ducharnos",
-        "duchamos"
-       ],
-       "a": 0,
-       "e": "nosotros 的自反代词是 nos，动词变 -amos：nos duchamos。se 配 ellos，nos ducharnos 动词没变位。"
-      },
-      {
-       "t": "f",
-       "q": "Ella ___ (levantarse) temprano.",
-       "a": [
-        "se levanta"
-       ]
-      },
-      {
-       "t": "tr",
-       "zh": "我七点起床。",
-       "a": [
-        "Me levanto a las siete."
-       ]
-      }
-     ]
-    },
-    {
-     "t": "word",
-     "w": "almuerzo"
-    },
-    {
-     "t": "word",
-     "w": "cena"
-    },
-    {
-     "t": "key",
-     "title": "词干变化：acostarse → me acuesto",
-     "what": [
-      "有一批常用动词在<b>重读的词干</b>里变元音（nosotros、vosotros 不变）：",
-      "<b>o → ue</b>：acostarse → me ac<b>ue</b>sto, te ac<b>ue</b>stas… nos acostamos；poder → p<b>ue</b>do；dormir → d<b>ue</b>rmo",
-      "<b>e → ie</b>：querer → qu<b>ie</b>ro；empezar → emp<b>ie</b>zo；pensar → p<b>ie</b>nso",
-      "<b>e → i</b>：pedir → p<b>i</b>do；vestirse → me v<b>i</b>sto"
-     ],
-     "why": [
-      "只有重音落在词干上时才变（我、你、他、他们）；nosotros / vosotros 重音在词尾，词干不变。所以变位表是“靴子形”：上面四格变，中间两格不变。"
-     ],
-     "zh": [
-      "词干变化动词不能靠规则推出来，要随单词一起记。词典和本 App 的变位练习会标出（ue）（ie）（i）。"
-     ],
-     "ex": [
-      [
-       "Me acuesto a las once.",
-       "我十一点睡觉。"
-      ],
-      [
-       "¿Puedes venir? — Sí, puedo.",
-       "你能来吗？——能。"
-      ],
-      [
-       "Nosotros nos acostamos tarde.",
-       "我们睡得晚。（nosotros 不变）"
-      ]
-     ],
-     "err": [
-      [
-       "Me acosto a las once.",
-       "Me acuesto a las once.",
-       "o → ue"
-      ],
-      [
-       "Nosotros nos acuestamos.",
-       "Nosotros nos acostamos.",
-       "nosotros 不变"
-      ]
-     ],
-     "sum": "<b>“靴子形”</b>：yo、tú、él、ellos 变，nosotros、vosotros 不变。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "¿A qué hora ___ tú?",
-       "o": [
-        "te acuestas",
-        "me acuesto",
-        "se acuesta",
-        "acuestas"
-       ],
-       "a": 0,
-       "e": "tú 的自反代词是 te，动词变 -as：te acuestas。me 配 yo，se 配第三人称。"
-      },
-      {
-       "t": "c",
-       "q": "Nosotros ___ a las doce.",
-       "o": [
-        "nos acuestamos",
-        "nos acostamos"
-       ],
-       "a": 1,
-       "e": "acostarse 是 o → ue 的变干动词，但 nosotros 不变干：nos acostamos。nos acuestamos 是常见错误。"
-      }
-     ]
-    },
-    {
-     "t": "word",
-     "w": "todos los días",
-     "s": [
-      [
-       "",
-       "每天"
-      ]
-     ],
-     "x": [
-      "Me ducho todos los días.",
-      "我每天洗澡。"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "primero … luego …",
-     "s": [
-      [
-       "",
-       "先……然后……"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Buen provecho.",
-     "s": [
-      [
-       "",
-       "请慢用 / 祝你胃口好。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "speak",
-     "text": "Todos los días me levanto a las siete.",
-     "zh": "我每天七点起床。",
-     "focus": "me levanto 连读"
-    },
-    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
      "t": "c",
-     "q": "吃晚饭是？",
+     "q": "你和同伴一起说西语。以 nosotros 为主语，选出 hablar 的现在时形式。",
      "o": [
-      "desayunar",
-      "almorzar",
-      "cenar",
-      "comer"
+      "hablan",
+      "hablamos",
+      "habláis"
+     ],
+     "a": 1,
+     "why": [
+      "hablan 搭配 ellos、ellas 或 ustedes。",
+      "nosotros 的规则 -ar 词尾是 -amos。",
+      "habláis 搭配 vosotros 或 vosotras。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "用问名字的固定表达补空。«¿Cómo ___ llamas?»",
+     "a": [
+      "te"
+     ],
+     "e": "和熟人交换名字时，可以问 «¿Cómo te llamas?»。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«Vivimos aquí» 省略了哪一组主语？",
+     "o": [
+      "yo",
+      "ellos／ellas",
+      "nosotros／nosotras"
      ],
      "a": 2,
-     "e": "cenar = 吃晚饭。desayunar 早饭，almorzar 午饭，comer 吃（西班牙常指吃午饭）。"
+     "why": [
+      "yo 用 vivo。",
+      "ellos 或 ellas 用 viven。",
+      "vivimos 的词尾 -imos 对应 nosotros 或 nosotras。"
+     ]
     },
     {
-     "t": "o",
-     "a": "Me levanto a las siete.",
-     "zh": "我七点起床。"
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯起床后做什么？",
+     "o": [
+      "洗澡",
+      "吃早餐",
+      "听广播"
+     ],
+     "a": 0,
+     "why": [
+      "她说 «Luego me ducho»，接着去洗澡。",
+      "这段说的是早餐前的安排。",
+      "广播是这段对话的场合。"
+     ],
+     "lines": [
+      [
+       "Radio del colegio. Mi día en casa.",
+       "学校广播节目《我在家的一天》。"
+      ],
+      [
+       "Nora: Inés, ¿te levantas a las siete?",
+       "诺拉：伊内斯，你七点起床吗？"
+      ],
+      [
+       "Inés: Sí, me levanto a las siete. Luego me ducho.",
+       "伊内斯：对，我七点起床。然后我去洗澡。"
+      ]
+     ]
     },
     {
-     "t": "dict",
-     "a": "Primero me ducho, luego desayuno."
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "埃娃和谁一起吃早餐？",
+     "o": [
+      "诺拉",
+      "伊内斯",
+      "妈妈"
+     ],
+     "a": 1,
+     "why": [
+      "诺拉在节目里提问。",
+      "埃娃说 «Desayuno con Inés»。",
+      "这里的早餐同伴是伊内斯。"
+     ],
+     "lines": [
+      [
+       "Nora: Eva, ¿y tú?",
+       "诺拉：埃娃，你呢？"
+      ],
+      [
+       "Eva: Me levanto a las ocho. Mi ropa está en el dormitorio. Desayuno con Inés.",
+       "埃娃：我八点起床。我的衣服在卧室里。我和伊内斯一起吃早餐。"
+      ]
+     ]
     },
     {
-     "t": "tr",
-     "zh": "我们晚上和家人一起吃晚饭。",
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "谁十点上床？",
+     "o": [
+      "伊内斯",
+      "两姐妹都十点上床",
+      "埃娃"
+     ],
+     "a": 2,
+     "why": [
+      "埃娃说伊内斯十一点上床。",
+      "两姐妹一起吃晚饭，上床时间分别是十点和十一点。",
+      "说 «Yo me acuesto a las diez» 的是埃娃。"
+     ],
+     "lines": [
+      [
+       "Nora: ¿Cenáis juntas en casa?",
+       "诺拉：你们在家一起吃晚饭吗？"
+      ],
+      [
+       "Inés: Sí, cenamos juntas.",
+       "伊内斯：对，我们一起吃。"
+      ],
+      [
+       "Nora: ¿Y os acostáis a la misma hora?",
+       "诺拉：那你们上床的时间一样吗？"
+      ],
+      [
+       "Eva: Yo me acuesto a las diez. Inés se acuesta a las once.",
+       "埃娃：我十点上床。伊内斯十一点上床。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "诺拉和家人七点做什么？",
+     "o": [
+      "一起起床",
+      "一起吃晚饭",
+      "一起上床"
+     ],
+     "a": 0,
+     "why": [
+      "«En casa nos levantamos a las siete» 说的是家里人七点起床。",
+      "这句用的是 levantarse，说的是起床。",
+      "诺拉说自己十点上床。"
+     ],
+     "lines": [
+      [
+       "Inés: ¿Y tú, Nora? ¿Te acuestas a las diez?",
+       "伊内斯：诺拉，你呢？你十点上床吗？"
+      ],
+      [
+       "Nora: Sí. Y en casa nos levantamos a las siete.",
+       "诺拉：对。我们家七点起床。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对照问句和答句，哪一组代词跟着说话角度从「你」变成「我」？",
+     "o": [
+      "me → te",
+      "te → me",
+      "te → se"
+     ],
+     "a": 1,
+     "why": [
+      "顺序是先问对方，再由对方说自己。",
+      "问的是 tú，所以用 te。伊内斯答自己，所以用 me。",
+      "se 可跟 él、ella 或 usted 等主语搭配。"
+     ],
+     "lines": [
+      [
+       "¿Te levantas a las siete?",
+       "你七点起床吗？"
+      ],
+      [
+       "Sí, me levanto a las siete.",
+       "对，我七点起床。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对照这两句，«me acuesto» 换成哪一组词来描述伊内斯？",
+     "o": [
+      "te acuestas",
+      "se acuesta",
+      "me acuesta"
+     ],
+     "a": 1,
+     "why": [
+      "te acuestas 用于直接对熟人说「你上床」。",
+      "伊内斯相当于 ella，所以用 se acuesta。",
+      "说伊内斯自己上床，代词用 se，动词用 acuesta。"
+     ],
+     "lines": [
+      [
+       "Yo me acuesto a las diez.",
+       "我十点上床。"
+      ],
+      [
+       "Inés se acuesta a las once.",
+       "伊内斯十一点上床。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "起居动词前的自反代词",
+     "ask": {
+      "t": "f",
+      "q": "只填代词。«Nosotras ___ levantamos a las siete.»",
+      "a": [
+       "nos"
+      ],
+      "e": "nosotras 对应 nos。"
+     },
+     "body": [
+      "<b>单数</b>：yo → me，tú → te，él／ella／usted → se。",
+      "<b>复数</b>：nosotros／nosotras → nos，vosotros／vosotras → os，ellos／ellas／ustedes → se。",
+      "先按主语变位，再把对应的代词单独写在动词前。以 levantarse 为例，yo 用 «me levanto»，vosotras 用 «os levantáis»。",
+      "省略主语时仍保留代词。«Nos duchamos» 说的就是「我们洗澡」。"
+     ],
+     "ex": [
+      [
+       "Vosotras os levantáis a las siete.",
+       "你们七点起床。"
+      ],
+      [
+       "Mis padres se duchan en casa.",
+       "我父母在家洗澡。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "说几点上床",
+     "ask": {
+      "t": "c",
+      "q": "直接对熟人说「你十点上床」，选哪一句？",
+      "o": [
+       "Te acuestas a las diez.",
+       "Se acuesta a las diez.",
+       "Te acostas a las diez."
+      ],
+      "a": 0,
+      "why": [
+       "tú 对应 te，动词形式是 acuestas。",
+       "se acuesta 可用于 él、ella 或 usted。",
+       "tú 的标准形式是 acuestas，词干中有 ue。"
+      ]
+     },
+     "body": [
+      "在本课练习的三个单数形式里，<b>acostarse</b> 的词干元音由 o 变为 ue。",
+      "说自己用 «me acuesto»，对 tú 说用 «te acuestas»，说 él／ella 或对 usted 说用 «se acuesta»。",
+      "把题给的 «a las diez» 等钟点短语作为一组使用，放在句首或句尾都可以。"
+     ],
+     "ex": [
+      [
+       "A las diez me acuesto.",
+       "我十点上床。"
+      ],
+      [
+       "Mi hermana se acuesta a las once.",
+       "我姐姐十一点上床。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "起床、用餐和衣服",
+     "ask": {
+      "t": "c",
+      "q": "伊内斯吃完早餐后说了哪一句？",
+      "o": [
+       "Desayuno con Eva.",
+       "Ceno con Eva.",
+       "Me acuesto a las diez."
+      ],
+      "a": 0,
+      "why": [
+       "desayunar 表示吃早餐。",
+       "cenar 表示吃晚饭。",
+       "acostarse 表示上床睡觉。"
+      ]
+     },
+     "body": [
+      "<b>levantarse</b> 是起床，<b>ducharse</b> 是淋浴，<b>acostarse</b> 是上床睡觉。",
+      "<b>desayunar</b> 是吃早餐，<b>cenar</b> 是吃晚饭。«Desayuno con Eva» 表示我和埃娃一起吃早餐。",
+      "<b>ropa</b> 表示衣服，常用单数，如 «la ropa»、«mi ropa»。课文里的 radio、baño、dormitorio 分别是广播、浴室、卧室。"
+     ],
+     "ex": [
+      [
+       "Desayuno en casa y ceno con mi hermana.",
+       "我在家吃早餐，和姐姐一起吃晚饭。"
+      ],
+      [
+       "Mi ropa está en el baño.",
+       "我的衣服在浴室里。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两位女生的主语用 vosotras。给 «Vosotras ___ ducháis en casa» 选代词。",
+     "o": [
+      "nos",
+      "os",
+      "se"
+     ],
+     "a": 1,
+     "why": [
+      "nos 搭配 nosotros 或 nosotras。",
+      "vosotras 对应 os，完整形式是 «os ducháis»。",
+      "se 和 ustedes 搭配时，动词用 duchan。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "作息卡写着「晚上和妈妈一起吃饭」。选出对应的一句。",
+     "o": [
+      "Desayuno con mamá.",
+      "Me ducho en casa.",
+      "Ceno con mamá."
+     ],
+     "a": 2,
+     "why": [
+      "desayuno 指吃早餐。",
+      "me ducho 指我洗澡。",
+      "ceno 指我吃晚饭，con mamá 指和妈妈一起。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把起床的人改成 tú。«Yo me levanto a las siete» → «Tú ___ a las siete.»",
      "a": [
-      "Por la noche cenamos con la familia.",
-      "Cenamos con la familia por la noche.",
-      "Por la noche cenamos con nuestra familia.",
-      "Cenamos con nuestra familia por la noche."
+      "te levantas"
+     ],
+     "e": "主语改成 tú，me 换成 te，levanto 换成 levantas。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把称呼改成 ustedes。«Vosotros os ducháis en casa» → «Ustedes ___ en casa.»",
+     "a": [
+      "se duchan"
+     ],
+     "e": "ustedes 用 se，动词用第三人称复数 duchan。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "改正代词的位置。«Yo ducho me en casa.»",
+     "a": [
+      "Yo me ducho en casa.",
+      "Me ducho en casa.",
+      "En casa me ducho.",
+      "En casa yo me ducho.",
+      "Yo en casa me ducho.",
+      "En casa me ducho yo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm]e\\s+ducho\\b",
+       "label": "把 me 放在 ducho 前"
+      },
+      {
+       "re": "\\b[Ee]n\\s+casa\\b",
+       "label": "保留在家洗澡的信息"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Dd]ucho\\s+me\\s+en\\s+casa\\b",
+       "hint": "把 me 移到 ducho 前，写成 «me ducho en casa»。"
+      }
+     ],
+     "e": "用 «me ducho» 描述自己洗澡。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把词干元音改对。埃娃十点上床。«Eva se acosta a las diez.»",
+     "a": [
+      "Eva se acuesta a las diez.",
+      "Se acuesta a las diez.",
+      "A las diez Eva se acuesta.",
+      "A las diez se acuesta Eva.",
+      "A las diez se acuesta.",
+      "Se acuesta Eva a las diez."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]e\\s+acuesta\\b",
+       "label": "用 se acuesta"
+      },
+      {
+       "re": "\\b(?:[Dd]iez|10|22|[Vv]eintid[oó]s)\\b",
+       "label": "保留十点上床的信息"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]e\\s+acosta\\b",
+       "hint": "这里把词干的 o 写成 ue，成为 «se acuesta»。"
+      }
+     ],
+     "e": "埃娃相当于 ella，完整形式是 «se acuesta»。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "dict",
+     "a": "Te acuestas a las nueve.",
+     "zh": "你九点上床。",
+     "e": "按听到的顺序写出 te 和 acuestas，再写钟点。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "妈妈吃晚饭。用 cenar 的现在时。",
+     "a": [
+      "Mamá cena.",
+      "Mi mamá cena.",
+      "Mi madre cena.",
+      "Cena mamá.",
+      "Cena mi mamá.",
+      "Cena mi madre."
+     ],
+     "e": "主语是妈妈，cenar 的第三人称单数是 cena。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "夏令营的小组作息板",
+     "q": "选自己、同伴或整个小组，用 levantarse 或 ducharse 的现在时写一句起居记录。可自行加上地点或时间。",
+     "need": [
+      {
+       "re": "\\b(?:[Mm]e\\s+(?:levant|duch)o|[Tt]e\\s+(?:levant|duch)[aá]s|[Ss]e\\s+(?:levant|duch)an?|[Nn]os\\s+(?:levant|duch)amos|[Oo]s\\s+(?:levant|duch)[aá]is)\\b",
+       "label": "用与主语一致的代词和现在时词形描述起居"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Mm]e\\s+(?:levantarme|ducharme)|[Nn]os\\s+(?:levantarnos|ducharnos)|[Ss]e\\s+(?:levantarse|ducharse))\\b",
+       "hint": "用一个自反代词，放在变位后的动词前，例如 «nos levantamos»。"
+      }
+     ],
+     "model": "Nos levantamos a las ocho."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把说话对象改成 vosotros。«Nosotros nos levantamos a las ocho» → «Vosotros ___ a las ocho.»",
+     "a": [
+      "os levantáis",
+      "os levantais"
+     ],
+     "e": "vosotros 用 os，书面形式 levantáis 的 á 带重音符号。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "从家里的便条看，衣服在哪里？",
+     "o": [
+      "浴室",
+      "卧室",
+      "客厅"
+     ],
+     "a": 0,
+     "why": [
+      "«Tu ropa está en el baño» 告诉对方衣服在浴室。",
+      "卧室是 dormitorio。",
+      "客厅是 salón。"
+     ],
+     "lines": [
+      [
+       "Tu ropa está en el baño. Yo desayuno en la cocina.",
+       "你的衣服在浴室里。我在厨房吃早餐。"
+      ]
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：自反动词 me / te / se / nos / os / se + 动词：me levanto，te acuestas。",
-      "<b>重点</b>：词干变化 o → ue（acuesto, puedo）、e → ie（quiero）、e → i（pido），nosotros / vosotros 不变。",
-      "desayunar 早饭、almorzar 午饭、cenar 晚饭；primero … luego …"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "给家人转述作息",
+     "q": "替安娜转告家人，她十一点上床。用 acostarse 的现在时写一句陈述句。时间可用 «a las once»。",
+     "need": [
+      {
+       "re": "\\b[Ss]e\\s+acuesta\\b",
+       "label": "用 se acuesta 描述安娜"
+      },
+      {
+       "re": "\\b(?:[Oo]nce|11|23|[Vv]eintitr[eé]s)\\b",
+       "label": "说出十一点"
+      }
+     ],
+     "model": "Ana se acuesta a las once."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我在家吃早餐。用 desayunar 的现在时。",
+     "a": [
+      "Desayuno en casa.",
+      "Yo desayuno en casa.",
+      "En casa desayuno.",
+      "En casa yo desayuno.",
+      "Yo en casa desayuno.",
+      "En casa desayuno yo."
+     ],
+     "e": "说自己的早餐习惯，用 «desayuno en casa»。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "原话是 «Inés se acuesta a las once»。现在直接对伊内斯本人说这件事，用 tú 的形式，保留十一点。",
+     "a": [
+      "Te acuestas a las once.",
+      "Tú te acuestas a las once.",
+      "A las once te acuestas.",
+      "A las once tú te acuestas.",
+      "A las once te acuestas tú.",
+      "Inés, te acuestas a las once.",
+      "Inés, a las once te acuestas."
+     ],
+     "need": [
+      {
+       "re": "\\b[Tt]e\\s+acuestas\\b",
+       "label": "改成 tú 对应的 te acuestas"
+      },
+      {
+       "re": "\\b(?:[Oo]nce|11|23|[Vv]eintitr[eé]s)\\b",
+       "label": "保留十一点"
+      }
+     ],
+     "e": "直接对伊内斯说话时，«se acuesta» 改为 «te acuestas»。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "小组负责人当面问两位同伴 «Chicas, ¿se levantan a las siete?»。这里省略的主语是什么？",
+     "o": [
+      "nosotras",
+      "vosotras",
+      "ustedes"
+     ],
+     "a": 2,
+     "why": [
+      "nosotras 对应 «nos levantamos»。",
+      "vosotras 对应 «os levantáis»。",
+      "负责人直接对两人讲话，这里的 «se levantan» 对应 ustedes。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "调查员问 «¿Te acuestas a las diez?»。你十点上床，选一句以自己的口吻回答。",
+     "o": [
+      "Sí, te acuestas a las diez.",
+      "Sí, me acuesto a las diez.",
+      "Sí, se acuesta a las diez."
+     ],
+     "a": 1,
+     "why": [
+      "te acuestas 把动作说成听话人做的。",
+      "用 me acuesto 报告自己的上床时间。",
+      "se acuesta 用于 él、ella 或 usted。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "班级作息调查的三条短讯",
+     "n": 3,
+     "prompt": "给班级作息调查写三条独立短讯。① 任选人物，用 levantarse 或 ducharse 说一项起居活动。② 任选自己、一位熟人或一位第三者，用 me acuesto、te acuestas 或 se acuesta 说明该人物十点上床，可用 «a las diez»。③ 用 desayunar、cenar 或 ropa 写另一条起居信息。三条都用现在时。",
+     "need": [
+      {
+       "re": "\\b(?:[Mm]e\\s+(?:levant|duch)o|[Tt]e\\s+(?:levant|duch)[aá]s|[Ss]e\\s+(?:levant|duch)an?|[Nn]os\\s+(?:levant|duch)amos|[Oo]s\\s+(?:levant|duch)[aá]is)\\b",
+       "label": "① 用自反代词和现在时词形说起床或洗澡"
+      },
+      {
+       "re": "\\b(?:[Mm]e\\s+acuesto|[Tt]e\\s+acuestas|[Ss]e\\s+acuesta)\\b",
+       "label": "② 用题给的三个形式之一说明上床"
+      },
+      {
+       "re": "\\b(?:[Dd]iez|10|22|[Vv]eintid[oó]s)\\b",
+       "label": "② 写出十点"
+      },
+      {
+       "re": "\\b(?:(?:[Dd]esayun|[Cc]en)(?:o|[aá]s|a|amos|[aá]is|an)|[Rr]opas?)\\b",
+       "label": "③ 用 desayunar、cenar 或 ropa 写另一条信息"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Mm]e\\s+(?:levantarme|ducharme)|[Tt]e\\s+(?:levantarte|ducharte)|[Nn]os\\s+(?:levantarnos|ducharnos)|[Ss]e\\s+acostarse)\\b",
+       "hint": "用一个自反代词，放在现在时变位形式前，例如 «se acuesta»。"
+      },
+      {
+       "re": "\\b(?:[Mm]e\\s+acosto|[Tt]e\\s+acostas|[Ss]e\\s+acosta)\\b",
+       "hint": "核对本题给出的三种形式，词干写成 acuest-。"
+      }
+     ],
+     "model": "Nos levantamos a las siete.\nMi hermana se acuesta a las diez.\nDesayuno en casa."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "按顺序核对三条短讯，在原输入框里修订后重新提交。",
+     "check": [
+      "第一条的主语、代词和动词词尾搭配，代词在动词前。",
+      "第二条的 me acuesto、te acuestas 或 se acuesta 与人物一致，钟点确实是十点。",
+      "第三条用到了 desayunar、cenar 或 ropa，并给出一条独立的起居信息。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "室友核对住宿登记",
+     "q": "室友的作息卡写着十一点上床。直接对这位室友陈述这条信息，用 tú 对应的 acostarse 现在时形式。时间可用 «a las once»。",
+     "need": [
+      {
+       "re": "\\b[Tt]e\\s+acuestas\\b",
+       "label": "直接对室友用 te acuestas"
+      },
+      {
+       "re": "\\b(?:[Oo]nce|11|23|[Vv]eintitr[eé]s)\\b",
+       "label": "说出十一点"
+      }
+     ],
+     "model": "A las once te acuestas."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "给装着衬衫和裤子的箱子贴西语标签。选哪个词？",
+     "o": [
+      "baño",
+      "ropa",
+      "radio"
+     ],
+     "a": 1,
+     "why": [
+      "baño 指浴室。",
+      "ropa 概括衬衫、裤子等衣服。",
+      "radio 指广播或收音机。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "你和两位同伴一起说「我们在家洗澡」。选出对应的句子。",
+     "o": [
+      "Os ducháis en casa.",
+      "Se duchan en casa.",
+      "Nos duchamos en casa."
+     ],
+     "a": 2,
+     "why": [
+      "os ducháis 对应 vosotros 或 vosotras。",
+      "se duchan 对应 ellos、ellas 或 ustedes。",
+      "nos duchamos 对应 nosotros 或 nosotras。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "寄宿家庭的作息卡",
+     "q": "用 acostarse 的现在时写一条自己的作息。我晚上九点上床。时间可用 «a las nueve»。",
+     "need": [
+      {
+       "re": "\\b[Mm]e\\s+acuesto\\b",
+       "label": "说自己用 me acuesto"
+      },
+      {
+       "re": "\\b(?:[Nn]ueve|0?9|21|[Vv]einti[uú]n(?:a|o)?)\\b",
+       "label": "说出晚上九点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*(?:[Yy]o\\s+)?[Mm]e\\s+acosto\\b",
+       "hint": "说自己的现在作息时，用 «me acuesto»。"
+      }
+     ],
+     "model": "Me acuesto a las nueve."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "两位女生都去洗澡。改正 «Ellas duchan se» 里代词的位置。",
+     "a": [
+      "Ellas se duchan.",
+      "Se duchan.",
+      "Se duchan ellas."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]e\\s+duchan\\b",
+       "label": "把 se 放在第三人称复数 duchan 前"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*(?:[Ee]llas\\s+)?[Dd]uchan\\s+se\\s*[.!]?\\s*$",
+       "hint": "把 se 移到 duchan 前，写成 «se duchan»。"
+      }
+     ],
+     "e": "ellas 用 se，动词保留 duchan。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "给家人的便条",
+     "q": "用 ropa 和 baño 写一句便条，告诉家人你的衣服在浴室里。",
+     "need": [
+      {
+       "re": "\\b[Rr]opas?\\b",
+       "label": "用 ropa 表示衣服"
+      },
+      {
+       "re": "\\b[Bb]a[ñn]o\\b",
+       "label": "用 baño 交代衣服所在的地方"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Mm]i\\s+ropa\\s+est[aá]n\\b",
+       "hint": "mi ropa 是单数，搭配 está。"
+      }
+     ],
+     "model": "Mi ropa está en el baño."
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ctx": "亲子运动会的早餐时段",
+      "ev": "A",
+      "q": "活动单上是早上第一顿饭。选出「我和爸爸吃早餐」。",
+      "o": [
+       "Me levanto con papá.",
+       "Ceno con papá.",
+       "Desayuno con papá."
+      ],
+      "a": 2,
+      "why": [
+       "me levanto 表示我起床。",
+       "ceno 表示我吃晚饭。",
+       "desayuno 表示我吃早餐。"
+      ]
+     },
+     {
+      "t": "f",
+      "ctx": "合唱团成员互相核对晨间作息",
+      "ev": "B",
+      "q": "用 ducharse 的现在时补全。«Nosotras ___ en casa.»",
+      "a": [
+       "nos duchamos"
+      ],
+      "e": "nosotras 对应 nos，-ar 动词的词尾用 -amos。"
+     },
+     {
+      "t": "tr",
+      "ctx": "登记住客的作息",
+      "ev": "C",
+      "zh": "您十点上床吗？用 acostarse 的现在时，按 usted 称呼住客。",
+      "a": [
+       "¿Se acuesta a las diez?",
+       "¿Se acuesta usted a las diez?",
+       "¿Usted se acuesta a las diez?",
+       "¿A las diez se acuesta?",
+       "¿A las diez se acuesta usted?",
+       "¿A las diez usted se acuesta?"
+      ],
+      "need": [
+       {
+        "re": "\\b[Ss]e\\s+acuesta\\b",
+        "label": "用 usted 对应的 se acuesta"
+       },
+       {
+        "re": "\\b(?:[Dd]iez|10|22|[Vv]eintid[oó]s)\\b",
+        "label": "问的是十点"
+       }
+      ],
+      "e": "请住客确认自己的作息时，usted 用 «se acuesta»。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ctx": "给来家做客的朋友交代晚饭安排",
+      "ev": "A",
+      "zh": "我和妈妈一起吃晚饭。用 cenar 的现在时。",
+      "a": [
+       "Ceno con mamá.",
+       "Ceno con mi mamá.",
+       "Ceno con mi madre.",
+       "Yo ceno con mamá.",
+       "Yo ceno con mi mamá.",
+       "Yo ceno con mi madre.",
+       "Con mamá ceno.",
+       "Con mi mamá ceno.",
+       "Con mi madre ceno."
+      ],
+      "e": "«ceno con mamá» 说的是自己和妈妈一起吃晚饭。"
+     },
+     {
+      "t": "rw",
+      "ctx": "旅行家庭的起床记录",
+      "ev": "B",
+      "q": "把起床的人从 vosotras 改成 los niños，保留八点。«Vosotras os levantáis a las ocho.»",
+      "a": [
+       "Los niños se levantan a las ocho.",
+       "Se levantan a las ocho.",
+       "Se levantan los niños a las ocho.",
+       "A las ocho los niños se levantan.",
+       "A las ocho se levantan los niños.",
+       "A las ocho se levantan."
+      ],
+      "need": [
+       {
+        "re": "\\b[Ss]e\\s+levantan\\b",
+        "label": "用 los niños 对应的 se levantan"
+       },
+       {
+        "re": "\\b(?:[Oo]cho|0?8)\\b",
+        "label": "保留八点"
+       }
+      ],
+      "e": "los niños 相当于 ellos，所以用 «se levantan»。"
+     },
+     {
+      "t": "free",
+      "ctx": "留宿前发给主人的短讯",
+      "ev": "C",
+      "q": "你替弟弟向主人说明，他晚上十点上床。用 acostarse 的现在时写一句。时间可用 «a las diez»。",
+      "need": [
+       {
+        "re": "\\b[Ss]e\\s+acuesta\\b",
+        "label": "用 se acuesta 描述弟弟"
+       },
+       {
+        "re": "\\b(?:[Dd]iez|10|22|[Vv]eintid[oó]s)\\b",
+        "label": "说出晚上十点"
+       }
+      ],
+      "model": "Mi hermano se acuesta a las diez."
+     }
+    ]
+   }
   },
   {
    "id": "es.1.4.4",
-   "title": "钟点与时间",
+   "title": "Son las ocho y cuarto",
+   "goal": "看钟面读出整点、半点和一刻，并根据作息表用 «a la una» 或 «a las…» 写出一项活动发生的时间。",
+   "pre": [
+    "会读写 1–12、15 和 30。",
+    "认识 ser 的现在时形式 es、son，会用规则动词的现在时写简单句。"
+   ],
+   "scope": "句型 B 用 «Es la una» 或 «Son las…» 报钟点，练习整点、半点和一刻。句型 C 用 «a la una» 或 «a las…» 交代作息表上一项活动的时间。表里的 13:00 读作 «la una de la tarde»，时段明确时可简说 «la una»。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在报时、看钟和读日程时用对 hora、reloj、cuarto、minuto、abrir、llamar。"
+    },
+    {
+     "id": "B",
+     "can": "看钟面，用 «Es la una» 或 «Son las…» 读出整点、半点和一刻。"
+    },
+    {
+     "id": "C",
+     "can": "根据作息表，用 «a la una» 或 «a las…» 写一句话，说明一项活动几点发生。"
+    }
+   ],
+   "core": [
+    "hora",
+    "reloj",
+    "cuarto",
+    "minuto",
+    "abrir",
+    "llamar"
+   ],
+   "gloss": [
+    "panadería",
+    "radio",
+    "almuerzo"
+   ],
+   "points": [
+    "«¿Qué hora es?» 问现在几点。reloj 可以指钟或手表，minuto 表示分钟。报时里的 «y cuarto» 表示过了一刻，也就是十五分钟。",
+    "看钟面时，短针提示几点，长针指 12、6、3 分别表示整点、半点和一刻。先确定小时，再按需要加 «y media» 或 «y cuarto»。也可以说 «y treinta» 或 «y quince»。",
+    "直接报时，一点用 «Es la una»，其余钟点用 «Son las…»。加上半点或一刻时，仍按小时选 es 或 son，如 «Es la una y media»。",
+    "abrir 表示开门，llamar 表示打电话。把钟点接到活动句里，一点用 «a la una»，其余用 «a las…»，如 «La tienda abre a la una»、«Llamo a Ana a las ocho y cuarto»。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "几点了？",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "钟面上的数字 11 用西语怎么说？",
+     "o": [
+      "diez",
+      "once",
+      "doce"
+     ],
+     "a": 1,
+     "why": [
+      "diez 是 10。",
+      "once 是 11。",
+      "doce 是 12。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "数字 15 用西语写作 ___。",
+     "a": [
+      "quince"
+     ],
+     "e": "15 写作 quince。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "按主语补全 «Ella ___ de Lima.»。",
+     "o": [
+      "soy",
+      "son",
+      "es"
+     ],
+     "a": 2,
+     "why": [
+      "soy 和 yo 搭配。",
+      "son 和 ellos、ellas 或 ustedes 搭配。",
+      "主语是 ella，用 es。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "玛尔塔和路易斯走到面包店门口时，钟上是几点？",
+     "o": [
+      "八点",
+      "八点一刻",
+      "八点半"
+     ],
+     "a": 0,
+     "why": [
+      "路易斯看钟后说 «Son las ocho»。",
+      "八点一刻是下一屏告示上的开门时间。",
+      "路易斯报的是整点。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Qué hora es?",
-       "几点了？"
+       "Marta y Luis están delante de la panadería. La puerta está cerrada.",
+       "玛尔塔和路易斯在面包店门口。门关着。"
       ],
       [
-       "B",
-       "Son las ocho y media.",
-       "八点半。"
+       "Marta: ¿Qué hora es?",
+       "玛尔塔问现在几点。"
       ],
       [
-       "A",
-       "¿A qué hora empieza la clase?",
-       "几点上课？"
-      ],
-      [
-       "B",
-       "A las nueve en punto. Siempre llego antes.",
-       "九点整。我总是提前到。"
+       "Luis: Mira el reloj. Son las ocho.",
+       "路易斯说，看钟，是八点。"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据门上的告示，两人还要等多久？",
+     "o": [
+      "五分钟",
+      "十五分钟",
+      "半小时"
      ],
-     "note": "Es la una / Son las ocho；“几点了”和“在几点”说法不同。"
-    },
-    {
-     "t": "word",
-     "w": "hora"
-    },
-    {
-     "t": "word",
-     "w": "minuto"
-    },
-    {
-     "t": "word",
-     "w": "tarde"
-    },
-    {
-     "t": "word",
-     "w": "ahora"
-    },
-    {
-     "t": "word",
-     "w": "antes"
-    },
-    {
-     "t": "word",
-     "w": "después"
-    },
-    {
-     "t": "key",
-     "title": "说时间：Es la una，Son las dos；“在几点”用 a",
-     "what": [
-      "“现在几点”：<b>Es la una</b>（1 点用单数）；<b>Son las</b> dos / tres / … doce",
-      "加分钟用 <b>y</b>：Son las tres <b>y diez</b>；一刻 <b>y cuarto</b>；半 <b>y media</b>",
-      "差几分用 <b>menos</b>（下一个钟点减）：Son las cinco <b>menos cuarto</b> = 4:45",
-      "“<b>在</b>几点”用 <b>a</b>：La clase empieza <b>a</b> las nueve. ¿<b>A</b> qué hora…?",
-      "上午 / 下午 / 晚上：de la mañana / de la tarde / de la noche"
-     ],
+     "a": 1,
      "why": [
-      "钟点前的 la / las 其实是省略了 hora(s)：la (hora) una，las (horas) dos。所以 1 点是单数，其余是复数。"
+      "现在是八点，离开门还有十五分钟。",
+      "从八点到八点一刻正好十五分钟。",
+      "半小时后是八点半。"
      ],
-     "zh": [
-      "中文“四点四十五”，西语更常说“五点差一刻”：Son las cinco menos cuarto。",
-      "中文“在九点”有时省“在”，西语的 a 不能省：<s>La clase empieza las nueve.</s>"
+     "lines": [
+      [
+       "En la puerta: Abrimos a las ocho y cuarto.",
+       "门上写着：本店八点一刻开门。"
+      ],
+      [
+       "Marta: Quince minutos.",
+       "玛尔塔说，还要等十五分钟。"
+      ],
+      [
+       "Luis: Vale.",
+       "路易斯说，好。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "收音机报完时，两人看到什么？",
+     "o": [
+      "面包店的门开了",
+      "门上贴出了新的开门时间",
+      "店里的人开始关门"
+     ],
+     "a": 0,
+     "why": [
+      "«La puerta ya está abierta» 表示门已经开了。",
+      "收音机报的是当前钟点，店门口没有换告示。",
+      "门原先关着，这时已经开了。"
+     ],
+     "lines": [
+      [
+       "En la radio: Son las ocho y cuarto.",
+       "收音机里正在报时：现在是八点一刻。"
+      ],
+      [
+       "Luis: Mira, Marta. La puerta ya está abierta.",
+       "路易斯说，玛尔塔你看，门已经开了。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "玛尔塔打算几点给安娜打电话？",
+     "o": [
+      "八点一刻",
+      "九点",
+      "八点半"
+     ],
+     "a": 2,
+     "why": [
+      "八点一刻是店铺开门的时间。",
+      "九点可以说 «a las nueve»。",
+      "«a las ocho y media» 是在八点半。"
+     ],
+     "lines": [
+      [
+       "Marta: Compro pan para el almuerzo. Llamo a Ana a las ocho y media.",
+       "玛尔塔说，我买点面包当午餐，八点半给安娜打电话。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句把八点一刻写成开门时间？",
+     "o": [
+      "Son las ocho y cuarto.",
+      "Abrimos a las ocho y cuarto."
+     ],
+     "a": 1,
+     "why": [
+      "这句直接报出现在是八点一刻。",
+      "«a las ocho y cuarto» 说明 «abrimos» 这项活动几点发生。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "两个钟面的短针都在 8 和 9 之间。甲的长针指 3，乙的长针指 6。哪项配对正确？",
+     "o": [
+      "甲 «y media»，乙 «y cuarto»",
+      "甲 «y cuarto»，乙 «y media»",
+      "甲乙都用 «y cuarto»"
+     ],
+     "a": 1,
+     "why": [
+      "长针指 3 是过一刻，指 6 是过半小时。",
+      "甲是八点一刻，乙是八点半。",
+      "两个钟面显示的分钟数不同。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "看钟面报整点",
+     "ask": {
+      "t": "f",
+      "q": "🕐 长针指 12，短针指 1。补全报时句 «___ la una.»",
+      "a": [
+       "Es",
+       "es"
+      ],
+      "e": "一点用 «Es la una»。"
+     },
+     "body": [
+      "«¿Qué hora es?» 用来问现在几点。长针指 12 时，短针指的数字就是整点的小时数。",
+      "一点用 «Es la una»。钟点表达沿用阴性形式 una，与 la 搭配。",
+      "两点到十二点用 «Son las» 加小时数。"
+     ],
+     "ex": [
+      [
+       "Es la una.",
+       "现在一点。"
+      ],
+      [
+       "Son las nueve.",
+       "现在九点。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "读半点和一刻",
+     "ask": {
+      "t": "c",
+      "q": "🕣 长针指 6，短针在 8 和 9 之间。补全 «Son las ocho y ___.»",
+      "o": [
+       "cuarto",
+       "media",
+       "hora"
+      ],
+      "a": 1,
+      "why": [
+       "cuarto 对应长针指 3，也就是过十五分钟。",
+       "media 表示过了半小时。",
+       "hora 表示小时。八点半用 «y media»。"
+      ]
+     },
+     "body": [
+      "半点在小时数后加 «y media»，也可以说 «y treinta»。",
+      "过一刻加 «y cuarto»，也可以说 «y quince»。«Un cuarto de hora» 是十五分钟。",
+      "一点半和一点一刻仍以 «Es la una» 开头。其他小时仍以 «Son las» 开头。"
      ],
      "ex": [
       [
        "Es la una y media.",
-       "一点半。"
+       "现在一点半。"
       ],
       [
-       "Son las cinco menos cuarto.",
-       "四点四十五。"
-      ],
-      [
-       "¿A qué hora cenas? — A las nueve.",
-       "你几点吃晚饭？——九点。"
-      ],
-      [
-       "Son las diez de la noche.",
-       "晚上十点。"
+       "Son las ocho y cuarto.",
+       "现在八点一刻。"
       ]
-     ],
-     "err": [
-      [
-       "Son la una.",
-       "Es la una.",
-       "1 点用单数"
-      ],
-      [
-       "Es las dos.",
-       "Son las dos.",
-       ""
-      ],
-      [
-       "Empieza en las nueve.",
-       "Empieza a las nueve.",
-       "“在几点”用 a"
-      ]
-     ],
-     "sum": "<b>Es la una / Son las …；在几点用 a</b>；45 分说“下一点 menos cuarto”。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "2:30 怎么说？",
-       "o": [
-        "Son las dos y media.",
-        "Es la dos y media.",
-        "Son las dos y cuarto."
-       ],
-       "a": 0,
-       "e": "2 点以后用复数 son las：Son las dos y media（半 = media）。y cuarto 是一刻钟（2:15）。"
-      },
-      {
-       "t": "c",
-       "q": "1:00 怎么说？",
-       "o": [
-        "Son la una.",
-        "Es la una.",
-        "Es las una.",
-        "Son las uno."
-       ],
-       "a": 1,
-       "e": "1 点用单数 Es la una。只有一点钟是单数，la 和 una 都是阴性。"
-      },
-      {
-       "t": "c",
-       "q": "4:45 怎么说？",
-       "o": [
-        "Son las cuatro y cuarenta.",
-        "Son las cinco menos cuarto.",
-        "Son las cuatro menos cuarto."
-       ],
-       "a": 1,
-       "e": "4:45 习惯说“5 点差一刻”：Son las cinco menos cuarto。cuatro menos cuarto 是 3:45。"
-      },
-      {
-       "t": "c",
-       "q": "La clase empieza ___ las nueve.",
-       "o": [
-        "en",
-        "a",
-        "de",
-        "por"
-       ],
-       "a": 1,
-       "e": "在几点（发生某事）用 a：empieza a las nueve。en、de、por 都不用来说时刻。"
-      },
-      {
-       "t": "tr",
-       "zh": "你几点吃晚饭？",
-       "a": [
-        "¿A qué hora cenas?"
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "luego"
-    },
-    {
-     "t": "word",
-     "w": "siempre"
-    },
-    {
-     "t": "word",
-     "w": "nunca"
-    },
-    {
-     "t": "word",
-     "w": "a veces"
-    },
-    {
-     "t": "key",
-     "title": "频率：siempre、a veces、nunca",
-     "what": [
-      "<b>siempre</b> 总是　<b>a menudo</b> 经常　<b>a veces</b> 有时　<b>nunca</b> 从不",
-      "nunca 放动词前：<b>Nunca</b> bebo café.；放动词后要加 no：<b>No</b> bebo café <b>nunca</b>.（双重否定在西语里是正确的）"
-     ],
-     "why": [
-      "西语否定词（nunca, nada, nadie）放在动词后面时，动词前必须有 no —— 这种“双重否定”在西语里不是负负得正，而是加强否定。"
-     ],
-     "zh": [
-      "英语和中文都不允许双重否定，所以中国学生常常觉得 No bebo nunca 是错的，其实它非常常见。"
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "在活动句里写时间",
+     "ask": {
+      "t": "f",
+      "q": "作息表上写着「13:00｜店铺开门」。补全 «La tienda abre ___ una.»",
+      "a": [
+       "a la"
+      ],
+      "e": "一点钟发生的活动用 «a la una»。"
+     },
+     "body": [
+      "先从表里找到要说的活动，再找到同一行的时间。abrir 表示开门，llamar a Ana 表示给安娜打电话。",
+      "在活动句里，一点用 «a la una»，两点到十二点用 «a las» 加小时数。半点和一刻接在时间短语后面。",
+      "时间短语可放在活动后面，也可提到句首。"
      ],
      "ex": [
       [
-       "Siempre desayuno a las siete.",
-       "我总是七点吃早饭。"
+       "La tienda abre a la una.",
+       "店铺一点开门。"
       ],
       [
-       "A veces trabajo los sábados.",
-       "我有时周六上班。"
-      ],
-      [
-       "Nunca bebo café. = No bebo café nunca.",
-       "我从不喝咖啡。"
+       "A las cuatro y cuarto llamo a Ana.",
+       "我四点一刻给安娜打电话。"
       ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "🕑 长针指 12，短针指 2。哪句报时正确？",
+     "o": [
+      "Es la dos.",
+      "Son las dos y cuarto.",
+      "Son las dos."
      ],
-     "err": [
-      [
-       "Bebo nunca café.",
-       "Nunca bebo café. / No bebo nunca café.",
-       "放后面要加 no"
-      ]
+     "a": 2,
+     "why": [
+      "两点用 «Son las dos»。",
+      "两点一刻的长针指 3。",
+      "长针指 12，短针指 2，所以是两点整。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "墙上的钟显示十点。补全 «El ___ de la pared marca las diez.»",
+     "o": [
+      "minuto",
+      "reloj",
+      "cuarto"
      ],
-     "sum": "<b>nunca + 动词</b>，或 <b>no + 动词 + nunca</b>。",
-     "drill": [
+     "a": 1,
+     "why": [
+      "minuto 是计时单位。",
+      "reloj 指钟或手表。这里说的是墙上的钟。",
+      "cuarto 在报时中表示一刻。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "🕡 长针指 6，短针在 6 和 7 之间。把 «Son las seis.» 改成这只钟的读法，钟点用词写。",
+     "a": [
+      "Son las seis y media.",
+      "Son las seis y treinta.",
+      "Son las seis y treinta minutos."
+     ],
+     "e": "长针指 6，表示过半小时。在 «las seis» 后加 «y media» 或 «y treinta»。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "钟面长针指 3，短针刚过 2。把 «Son las dos.» 改成这只钟的读法，钟点用词写。",
+     "a": [
+      "Son las dos y cuarto.",
+      "Son las dos y un cuarto.",
+      "Son las dos y quince.",
+      "Son las dos y quince minutos."
+     ],
+     "e": "长针指 3，表示过十五分钟。两点一刻可以说 «Son las dos y cuarto»。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "作息表上写着「09:00｜开门」。只改 «Abrimos a la nueve.» 里的冠词。",
+     "a": [
+      "Abrimos a las nueve."
+     ],
+     "e": "九点用复数冠词 las，活动发生在九点说 «a las nueve»。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把营业表上的 13:00 改写成带 a 的钟点短语，填入 «La panadería abre ___.»。钟点用词写。",
+     "a": [
+      "a la una",
+      "a la una en punto",
+      "a la una de la tarde",
+      "a la una en punto de la tarde",
+      "a la una de la tarde en punto"
+     ],
+     "e": "13:00 是下午一点。用 «a la una»，需要说明时段时可加 «de la tarde»。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "🕐 长针指 12，短针指 1。把 «Son las tres.» 改成这只钟的读法，钟点用词写。",
+     "a": [
+      "Es la una.",
+      "Es la una en punto."
+     ],
+     "e": "一点整用 «Es la una»，也可加 «en punto» 强调整点。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "o",
+     "p": [
+      "La tienda",
+      " abre",
+      " a las seis",
+      "."
+     ],
+     "a": "La tienda abre a las seis.",
+     "e": "«La tienda abre» 表示商店开门，接上 «a las seis»，说明开门时间是六点。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "个人作息表",
+     "q": "你的作息表写着「07:30｜给安娜打电话」。给安娜写一句短讯，用 llamar 的现在时告诉她你几点打电话。钟点用词写。",
+     "need": [
       {
-       "t": "c",
-       "q": "“我从不喝咖啡”：",
-       "o": [
-        "Siempre bebo café.",
-        "Nunca bebo café.",
-        "A veces bebo café."
-       ],
-       "a": 1,
-       "e": "nunca = 从不，直接放在动词前就是否定。siempre 总是，a veces 有时。"
+       "re": "\\b[Ll]lam(?:o|[aá]s|a|amos|[aá]is|an)\\b",
+       "label": "用 llamar 的现在时"
       },
       {
-       "t": "f",
-       "q": "¿A qué ___ cenas?",
-       "a": [
-        "hora"
-       ]
+       "re": "\\b[Aa]\\s+las\\s+siete\\s+y\\s+(?:media|treinta)\\b",
+       "label": "写出在七点半"
       }
-     ]
-    },
-    {
-     "t": "word",
-     "w": "¿A qué hora …?",
-     "s": [
-      [
-       "",
-       "几点……？"
-      ]
      ],
-     "x": [
-      "¿A qué hora empieza la clase?",
-      "几点上课？"
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+la\\s+siete\\s+y\\s+(?:media|treinta)\\b",
+       "hint": "七点半用 «a las siete y media»，冠词用 las。"
+      }
      ],
-     "tt": "常用表达",
-     "sp": true
+     "model": "Te llamo a las siete y media."
     },
     {
-     "t": "word",
-     "w": "en punto",
-     "s": [
-      [
-       "",
-       "整点"
-      ]
-     ],
-     "x": [
-      "Son las tres en punto.",
-      "三点整。"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "Hasta luego.",
-     "s": [
-      [
-       "",
-       "回头见。"
-      ]
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "speak",
-     "text": "Son las cinco menos cuarto.",
-     "zh": "四点四十五。",
-     "focus": "menos cuarto 连读"
-    },
-    {
-     "t": "o",
-     "a": "Siempre desayuno a las siete.",
-     "zh": "我总是七点吃早饭。"
-    },
-    {
-     "t": "dict",
-     "a": "Son las ocho y media."
-    },
-    {
-     "t": "tr",
-     "zh": "我总是七点吃早饭。",
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "钟上显示四点半 «Son las cuatro y media.»。保留 y media，把这个钟点加进 «Llamamos a Luis.»，说明几点给路易斯打电话。",
      "a": [
-      "Siempre desayuno a las siete."
+      "Llamamos a Luis a las cuatro y media.",
+      "A las cuatro y media llamamos a Luis.",
+      "A las cuatro y media, llamamos a Luis.",
+      "Nosotros llamamos a Luis a las cuatro y media.",
+      "Nosotras llamamos a Luis a las cuatro y media."
+     ],
+     "e": "把报时句中的 «las cuatro y media» 接在 a 后面，再放进活动句。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "有人在商店门口说 «Es la una y media. La tienda abre a las dos.»。这两句是什么意思？",
+     "o": [
+      "现在一点半，商店两点开门。",
+      "现在两点，商店一点半开门。",
+      "现在一点半，商店一点半开门。"
+     ],
+     "a": 0,
+     "why": [
+      "«Es la una y media» 报现在的时间，«a las dos» 交代开门时间。",
+      "第一句报的是一点半。",
+      "第二句把开门时间写成两点。"
      ]
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：Es la una / Son las …；y 加分钟、menos 减分钟；“在几点” a las …",
-      "<b>重点</b>：siempre / a veces / nunca；no + 动词 + nunca 也对。",
-      "en punto 整点；¿A qué hora …?"
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "舞蹈教室外报时",
+     "q": "有人问现在几点。墙钟的长针指 3，短针刚过 1。先读出钟点，再用 es 或 son 写一句完整回答。钟点用词写。",
+     "need": [
+      {
+       "re": "\\b[Ee]s\\b",
+       "label": "一点钟用 es"
+      },
+      {
+       "re": "\\b[Ll]a\\s+una\\s+y\\s+(?:(?:un\\s+)?cuarto|quince)\\b",
+       "label": "读出一点一刻"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]on\\s+las\\s+una\\s+y\\s+(?:(?:un\\s+)?cuarto|quince)\\b",
+       "hint": "小时数是一，报时用 «Es la una y cuarto»。"
+      }
+     ],
+     "model": "Es la una y cuarto."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们两点一刻开门。（用 abrir 和 y cuarto，钟点用词写。）",
+     "a": [
+      "Abrimos a las dos y cuarto.",
+      "Nosotros abrimos a las dos y cuarto.",
+      "Nosotras abrimos a las dos y cuarto.",
+      "A las dos y cuarto abrimos.",
+      "A las dos y cuarto, abrimos.",
+      "A las dos y cuarto abrimos nosotros.",
+      "A las dos y cuarto abrimos nosotras.",
+      "A las dos y cuarto nosotros abrimos.",
+      "A las dos y cuarto nosotras abrimos."
+     ],
+     "e": "abrimos 表示我们开门。«a las dos y cuarto» 可以放在句尾或句首。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "作息表上写着「13:30｜给莱奥打电话」。只改短讯 «Llamo a Leo a las una y media.» 里用错的冠词。",
+     "a": [
+      "Llamo a Leo a la una y media."
+     ],
+     "e": "一点半的小时数仍是一，时间短语用 «a la una y media»。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "同伴看了看钟，说 «Tenemos quince minutos.»。这句话给了什么信息？",
+     "o": [
+      "现在是一点一刻。",
+      "我们有十五分钟。",
+      "我们有十五个钟。"
+     ],
+     "a": 1,
+     "why": [
+      "报一点一刻可以说 «Es la una y cuarto»。",
+      "quince minutos 表示十五分钟。",
+      "句子说的是时长，钟或手表用 reloj。"
      ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "安娜只问店铺几点开门。营业表上写着「12:15｜开门」。你该发哪条消息？",
+     "o": [
+      "Abrimos a las doce y cuarto.",
+      "Son las doce y cuarto.",
+      "Abrimos a las doce y media."
+     ],
+     "a": 0,
+     "why": [
+      "这句说明开门时间是十二点一刻。",
+      "这句报的是当前时间。",
+      "«y media» 是半点，表上是十二点一刻。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "发给活动室门外的同伴",
+     "n": 3,
+     "prompt": "给同伴写三条可单独发送的西语短讯。① 看钟面 🕐，长针指 12，短针指 1，用 es 或 son 报时。② 根据活动室的作息表「13:15｜abrir la sala」，用 abrir 的现在时说明开门时间。③ 根据作息表「13:30｜llamar a Ana」，用 llamar 的现在时说明打电话的时间。三个钟点都用词写。",
+     "need": [
+      {
+       "re": "\\b[Ee]s\\b[^.!?\\r\\n]*?\\bla\\s+una\\b(?!\\s+(?:y\\s+(?:(?:un\\s+)?cuarto|media|quince|treinta)\\b|menos\\b))",
+       "label": "① 报出现在是一点整"
+      },
+      {
+       "re": "(?=[^.!?\\r\\n]*\\b[Aa]br(?:o|[eé]s|e|imos|[ií]s|en)\\b)[^.!?\\r\\n]*\\b[Aa]\\s+la\\s+una\\s+y\\s+(?:(?:un\\s+)?cuarto|quince)\\b",
+       "label": "② 写出一点一刻开门"
+      },
+      {
+       "re": "(?=[^.!?\\r\\n]*\\b[Ll]lam(?:o|[aá]s|a|amos|[aá]is|an)\\b)[^.!?\\r\\n]*\\b[Aa]\\s+la\\s+una\\s+y\\s+(?:media|treinta)\\b",
+       "label": "③ 写出一点半打电话"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+las\\s+una\\s+y\\s+(?:(?:un\\s+)?cuarto|quince|media|treinta)\\b",
+       "hint": "一点一刻和一点半的小时都是一点，活动时间用 «a la una»。"
+      }
+     ],
+     "model": "① Es la una. ② La sala abre a la una y cuarto. ③ Llamo a Ana a la una y media."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "按顺序核对三条短讯，把需要调整的地方改好，再提交一次。",
+     "check": [
+      "第一条按钟面报出一点整，用 «Es la una»。",
+      "第二条写出开门时间，用 «a la una» 接一刻的读法。",
+      "第三条写出打电话的时间，用 «a la una» 接半点的读法。",
+      "每条单独读都清楚，后两条各有一项活动和对应的钟点。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "咖啡馆给客人的短讯",
+     "q": "咖啡馆的营业表写着「10:15｜开门」。给问营业时间的客人写一句西语回复。用 abrir 的现在时，钟点用词写。",
+     "need": [
+      {
+       "re": "\\b[Aa]br(?:o|[eé]s|e|imos|[ií]s|en)\\b",
+       "label": "用 abrir 的现在时"
+      },
+      {
+       "re": "\\b[Aa]\\s+las\\s+diez\\s+y\\s+(?:(?:un\\s+)?cuarto|quince)\\b",
+       "label": "写出在十点一刻"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+la\\s+diez\\s+y\\s+(?:(?:un\\s+)?cuarto|quince)\\b",
+       "hint": "十点一刻的冠词用 las，可以写 «a las diez y cuarto»。"
+      }
+     ],
+     "model": "Abrimos a las diez y cuarto."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "等车时，你想问同伴现在几点。补全 «¿Qué ___ es?»",
+     "o": [
+      "hora",
+      "reloj",
+      "cuarto"
+     ],
+     "a": 0,
+     "why": [
+      "«¿Qué hora es?» 用来问现在几点。",
+      "reloj 指钟或手表。",
+      "cuarto 在报时中表示一刻。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "🕔 长针指 12，短针指 5。哪句与钟面一致？",
+     "o": [
+      "Son las cinco y media.",
+      "Es la una.",
+      "Son las cinco."
+     ],
+     "a": 2,
+     "why": [
+      "五点半的长针指 6。",
+      "一点整的短针指 1。",
+      "长针指 12，短针指 5，表示五点整。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "店铺营业表",
+     "q": "店铺的营业表写着「13:00｜开门」。用 abrir 的现在时给同伴写一句话，说明几点开门。钟点用词写。",
+     "need": [
+      {
+       "re": "\\b[Aa]br(?:o|[eé]s|e|imos|[ií]s|en)\\b",
+       "label": "用 abrir 的现在时"
+      },
+      {
+       "re": "\\b[Aa]\\s+la\\s+una\\b(?!\\s+(?:y\\s+(?:(?:un\\s+)?cuarto|media|quince|treinta)\\b|menos\\b))",
+       "label": "写出在下午一点整"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+las\\s+una(?=\\s*(?:[.!?,\\r\\n]|$)|\\s+(?:en\\s+punto|de\\s+la\\s+tarde)\\b)",
+       "hint": "下午一点可以写 «a la una» 或 «a la una de la tarde»。"
+      }
+     ],
+     "model": "La tienda abre a la una."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "图书馆服务台报时",
+     "q": "🕦 长针指 6，短针在 11 和 12 之间。有人问现在几点。先读出钟点，再用 es 或 son 写一句完整回答。钟点用词写。",
+     "need": [
+      {
+       "re": "\\b[Ss]on\\b",
+       "label": "十一点钟用 son"
+      },
+      {
+       "re": "\\b[Ll]as\\s+once\\s+y\\s+(?:media|treinta)\\b",
+       "label": "读出十一点半"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]s\\s+las\\s+once\\s+y\\s+(?:media|treinta)\\b",
+       "hint": "十一点半的报时句以 «Son las once» 开头。"
+      }
+     ],
+     "model": "Son las once y media."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "A",
+     "zh": "我的钟在桌上。（用 reloj 和 estar。）",
+     "a": [
+      "Mi reloj está en la mesa.",
+      "Mi reloj está sobre la mesa.",
+      "Mi reloj está encima de la mesa.",
+      "En la mesa está mi reloj.",
+      "Sobre la mesa está mi reloj.",
+      "Encima de la mesa está mi reloj."
+     ],
+     "e": "«Mi reloj» 表示我的钟。用 está 说明它的位置，«en la mesa» 可以放在句末或句首。"
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "书店的营业告示",
+      "q": "告示要说明书店十点开门。补全 «La librería ___ a las diez.»",
+      "o": [
+       "llama",
+       "abre",
+       "mira"
+      ],
+      "a": 1,
+      "why": [
+       "llama 表示打电话。",
+       "abre 表示开门。",
+       "mira 表示看。"
+      ]
+     },
+     {
+      "t": "tr",
+      "ev": "B",
+      "ctx": "体育馆入口",
+      "zh": "🕧 长针指 6，短针在 12 和 1 之间。用 es 或 son 写一句完整的话，报出现在的时间。钟点用词写。",
+      "a": [
+       "Son las doce y media.",
+       "Son las doce y treinta.",
+       "Son las doce y treinta minutos."
+      ],
+      "e": "短针刚过 12，长针指 6，所以是十二点半。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "球赛前联系队友",
+      "q": "你的活动表写着「17:15｜给队友打电话」。用 llamar 的现在时给队友写一句短讯，告诉对方你几点打电话。钟点用词写。",
+      "need": [
+       {
+        "re": "\\b[Ll]lam(?:o|[aá]s|a|amos|[aá]is|an)\\b",
+        "label": "用 llamar 的现在时"
+       },
+       {
+        "re": "\\b[Aa]\\s+las\\s+cinco\\s+y\\s+(?:(?:un\\s+)?cuarto|quince)\\b",
+        "label": "写出在五点一刻"
+       }
+      ],
+      "model": "Te llamo a las cinco y cuarto."
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "车站候车",
+      "q": "朋友想找一样能看时间的东西。哪句问的是有没有钟或手表？",
+      "o": [
+       "¿Tienes un reloj?",
+       "¿Tienes un minuto?",
+       "¿Qué hora es?"
+      ],
+      "a": 0,
+      "why": [
+       "reloj 指钟或手表。",
+       "这句问对方有没有一分钟空闲。",
+       "这句问现在几点。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "烹饪教室的挂钟",
+      "q": "钟面长针指 3，短针刚过 7。把 «Son las siete y media.» 改成这只钟的读法，钟点用词写。",
+      "a": [
+       "Son las siete y cuarto.",
+       "Son las siete y un cuarto.",
+       "Son las siete y quince.",
+       "Son las siete y quince minutos."
+      ],
+      "e": "长针指 3，表示过一刻。七点一刻用 «Son las siete y cuarto» 或 «Son las siete y quince»。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "博物馆的周末营业表",
+      "q": "营业表写着「13:30｜博物馆开门」。用 abrir 的现在时给家人写一句西语短讯，告诉他们开门时间。钟点用词写。",
+      "need": [
+       {
+        "re": "\\b[Aa]br(?:o|[eé]s|e|imos|[ií]s|en)\\b",
+        "label": "用 abrir 的现在时"
+       },
+       {
+        "re": "\\b[Aa]\\s+la\\s+una\\s+y\\s+(?:media|treinta)\\b",
+        "label": "写出在一点半"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Aa]\\s+las\\s+una\\s+y\\s+(?:(?:un\\s+)?cuarto|media|quince|treinta)\\b",
+        "hint": "一点半用 «a la una y media»，冠词用 la。"
+       }
+      ],
+      "model": "El museo abre a la una y media."
+     }
+    ]
+   }
   },
   {
    "id": "es.1.4.5",
-   "title": "星期与一周",
+   "title": "Los miércoles leemos",
+   "goal": "读懂读书小组的日程和活动记录，用小写星期表达写出单次安排或每周安排，并用 siempre、a veces 或 nunca 概括活动频率。",
+   "pre": [
+    "es.1.2.4：定冠词 el、los 的单复数",
+    "es.1.4.1–es.1.4.2：规则动词的现在时和 no 的基本位置",
+    "es.1.4.4：用 a la／a las 表示活动的钟点"
+   ],
+   "scope": "用具体日期和每周重复标记练习 el／los 加小写星期名，用活动记录练习 siempre、a veces、nunca 与现在时的搭配。每周次数和现在完成时留到后续课。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 lunes、miércoles、sábado、siempre、a veces、nunca"
+    },
+    {
+     "id": "B",
+     "can": "根据具体日期或每周重复标记选写 el／los 加小写星期名"
+    },
+    {
+     "id": "C",
+     "can": "按照活动记录用 siempre、a veces 或 nunca 写现在时句子，正确处理 nunca 与 no 的位置"
+    }
+   ],
+   "core": [
+    "lunes",
+    "miércoles",
+    "sábado",
+    "siempre",
+    "a veces",
+    "nunca"
+   ],
+   "gloss": [
+    "fecha",
+    "semana",
+    "domingo"
+   ],
+   "points": [
+    "lunes、miércoles、sábado 分别是星期一、星期三、星期六。fecha 是日期，semana 是周，domingo 是星期日。",
+    "在本课的日程中，一个标明日期的星期一写作 «el lunes»，每周一写作 «los lunes»。lunes 和 miércoles 的单复数同形，sábado 的复数是 sábados。星期名在句中用小写，如 «El miércoles leo»。",
+    "记录里每次都做用 siempre，有些时候做用 a veces，一次也没做用 nunca。siempre 和 a veces 常在变位动词前，也可以放在句末。",
+    "nunca 在变位动词前时直接说 «Nunca compro libros»。把 nunca 放在动词后时，在动词前加 no，如 «No compro libros nunca»。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "intro",
-     "title": "周末愉快",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«libros» 前需要用哪个定冠词？",
+     "o": [
+      "el",
+      "los",
+      "las"
+     ],
+     "a": 1,
+     "why": [
+      "el 配阳性单数，如 el libro。",
+      "libros 是阳性复数，用 los。",
+      "las 配阴性复数。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Yo ___ un libro.（填 leer 的现在时）",
+     "a": [
+      "leo"
+     ],
+     "e": "leer 是规则 -er 动词，yo 的形式是 leo。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«La clase es ___ una.» 哪项可以补出上课的钟点？",
+     "o": [
+      "a las",
+      "es la",
+      "a la"
+     ],
+     "a": 2,
+     "why": [
+      "a las 用于两点及以上等其他钟点，如 a las dos。",
+      "Es la una 可单独用于报时。",
+      "表示活动在一点发生，用 a la una。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯发给阿娜的短讯约她哪天在花园读书？",
+     "o": [
+      "5 月 4 日，星期一",
+      "5 月 10 日，星期日",
+      "每周一"
+     ],
+     "a": 0,
+     "why": [
+      "日期栏和短讯都写的是 5 月 4 日。",
+      "短讯里写的是 lunes 4 de mayo。",
+      "这条短讯给出了一个具体日期。"
+     ],
      "lines": [
       [
-       "A",
-       "¿Qué día es hoy?",
-       "今天星期几？"
+       "Fecha · lunes 4 de mayo",
+       "日期 · 5 月 4 日，星期一"
       ],
       [
-       "B",
-       "Hoy es viernes.",
-       "今天星期五。"
-      ],
-      [
-       "A",
-       "¡Qué bien! Los sábados no trabajo.",
-       "太好了！我周六不上班。"
-      ],
-      [
-       "B",
-       "Yo sí. El sábado trabajo. ¡Buen fin de semana!",
-       "我上。这个周六我上班。周末愉快！"
+       "Hola, Ana. El lunes 4 de mayo leemos en el jardín. ¿Tienes un libro?",
+       "你好，阿娜。5 月 4 日星期一，我们在花园读书。你有书吗？"
       ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "阿娜想参加每周在图书馆举行的读书活动。她该选哪天？",
+     "o": [
+      "星期六",
+      "星期三",
+      "星期日"
      ],
-     "note": "el sábado（这个周六）和 los sábados（每个周六）：一个冠词，意思就不同。"
-    },
-    {
-     "t": "word",
-     "w": "lunes"
-    },
-    {
-     "t": "word",
-     "w": "martes"
-    },
-    {
-     "t": "word",
-     "w": "miércoles"
-    },
-    {
-     "t": "word",
-     "w": "jueves"
-    },
-    {
-     "t": "word",
-     "w": "viernes"
-    },
-    {
-     "t": "word",
-     "w": "sábado"
-    },
-    {
-     "t": "key",
-     "title": "el lunes = 这个周一，los lunes = 每个周一；不加 en",
-     "what": [
-      "星期名<b>小写</b>、都是<b>阳性</b>：el lunes … el domingo",
-      "“在周一”：直接 <b>el lunes</b>（不加介词 en）：El sábado trabajo.",
-      "“每周一”：<b>los lunes</b>：Los sábados no trabajo.",
-      "lunes 到 viernes 单复数同形（el / los lunes）；sábado、domingo 复数加 s。",
-      "问星期：¿Qué día es hoy? — Hoy es martes.（说今天星期几时不加冠词）"
-     ],
+     "a": 1,
      "why": [
-      "冠词在这里起了时间状语的作用：el = 那一个具体的周一；los = 所有的周一（习惯）。"
+      "星期六的活动在花园。",
+      "日程写着每周三在图书馆读书。",
+      "星期日这一条是伊内斯的个人安排。"
      ],
-     "zh": [
-      "中文“周六我上班”可以指这个周六也可以指每个周六；西语必须选 el 或 los。还有不少人照英语加介词：<s>en sábado</s>。"
+     "lines": [
+      [
+       "Club de lectura · Cada semana",
+       "读书小组 · 每周安排"
+      ],
+      [
+       "Los miércoles leemos en la biblioteca. Los sábados leemos en el jardín.",
+       "每周三我们在图书馆读书。每周六我们在花园读书。"
+      ],
+      [
+       "Inés · El domingo 10 de mayo leo en casa.",
+       "伊内斯 · 5 月 10 日星期日，我在家读书。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯四个星期六的记录里，哪项活动做了两次？",
+     "o": [
+      "读书",
+      "买书",
+      "听音乐"
+     ],
+     "a": 2,
+     "why": [
+      "四次读书栏都打了勾。",
+      "四次买书栏都打了叉。",
+      "9 日和 23 日的听音乐栏打了勾。"
+     ],
+     "lines": [
+      [
+       "Club de lectura · Inés · Sábados de mayo",
+       "读书小组 · 伊内斯 · 五月的星期六"
+      ],
+      [
+       "Fecha | Leo | Escucho música | Compro libros",
+       "日期 | 读书 | 听音乐 | 买书"
+      ],
+      [
+       "9 de mayo | ✓ | ✓ | ×",
+       "5 月 9 日 | ✓ | ✓ | ×"
+      ],
+      [
+       "16 de mayo | ✓ | × | ×",
+       "5 月 16 日 | ✓ | × | ×"
+      ],
+      [
+       "23 de mayo | ✓ | ✓ | ×",
+       "5 月 23 日 | ✓ | ✓ | ×"
+      ],
+      [
+       "30 de mayo | ✓ | × | ×",
+       "5 月 30 日 | ✓ | × | ×"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据伊内斯给小组发的总结，下面哪项说法符合她的记录？",
+     "o": [
+      "她每次都听音乐。",
+      "她在小组活动中从不买书。",
+      "她有两次没有读书。"
+     ],
+     "a": 1,
+     "why": [
+      "«A veces escucho música» 表示她有时听音乐。",
+      "«Nunca compro libros en el club» 表示她在小组活动中从不买书。",
+      "«Siempre leo» 表示她每次都读书。"
+     ],
+     "lines": [
+      [
+       "En el club siempre leo. A veces escucho música. Nunca compro libros en el club.",
+       "在小组活动中，我每次都读书。我有时听音乐。我在小组活动中从不买书。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "第二条为什么用 «Los miércoles»？",
+     "o": [
+      "活动都在下午。",
+      "读书的人有好几个。",
+      "日程标明每周三都有这项活动。"
+     ],
+     "a": 2,
+     "why": [
+      "星期表达本身没有交代钟点。",
+      "冠词的数取决于星期表达。",
+      "日程上的 «Cada semana» 表示这项活动每周重复。"
+     ],
+     "lines": [
+      [
+       "El lunes 4 de mayo leemos en el jardín.",
+       "5 月 4 日星期一，我们在花园读书。"
+      ],
+      [
+       "Los miércoles leemos en la biblioteca.",
+       "每周三我们在图书馆读书。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Siempre leo» 对应记录中的哪一组标记？",
+     "o": [
+      "✓ ✓ ✓ ✓",
+      "✓ × ✓ ×",
+      "× × × ×"
+     ],
+     "a": 0,
+     "why": [
+      "四次都有记录，用 siempre。",
+      "有两次做了，用 a veces。",
+      "一次也没做，用 nunca。"
+     ],
+     "lines": [
+      [
+       "Siempre leo. A veces escucho música.",
+       "我每次都读书。我有时听音乐。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "从日期选 el 或 los",
+     "ask": {
+      "t": "c",
+      "q": "同一活动固定在每周六举行。哪项可以放进 «___ leemos en el jardín»？",
+      "o": [
+       "El sábado",
+       "Los sábados",
+       "Los Sábados"
+      ],
+      "a": 1,
+      "why": [
+       "el sábado 在本课日程中指某个星期六。",
+       "每周六用 los sábados。",
+       "星期名在 los 后写小写。"
+      ]
+     },
+     "body": [
+      "日程点明某个日期时，用 <b>el + 星期名</b>，如 «el lunes 4 de mayo»。",
+      "日程标明每周重复时，用 <b>los + 复数星期名</b>。lunes、miércoles 的拼写保持一样，sábado 在复数时写成 sábados。",
+      "星期名在句中写小写。词组放在句首时，冠词写成 El 或 Los。"
      ],
      "ex": [
       [
-       "El sábado trabajo.",
-       "这个周六我上班。"
+       "El miércoles 6 de mayo leo en casa.",
+       "5 月 6 日星期三，我在家读书。"
       ],
       [
-       "Los sábados no trabajo.",
-       "我周六不上班。（每周）"
-      ],
-      [
-       "Hoy es miércoles.",
-       "今天星期三。"
-      ],
-      [
-       "Nos vemos el próximo lunes.",
-       "下周一见。"
+       "Los sábados leo en el jardín.",
+       "每周六我在花园读书。"
       ]
-     ],
-     "err": [
-      [
-       "En sábado trabajo.",
-       "El sábado trabajo.",
-       "不加 en"
-      ],
-      [
-       "Hoy es el martes.",
-       "Hoy es martes.",
-       "说今天星期几不加冠词"
-      ],
-      [
-       "Lunes",
-       "lunes",
-       "小写"
-      ]
-     ],
-     "sum": "<b>el + 星期 = 那一天；los + 星期 = 每周那天；不加 en</b>。",
-     "drill": [
-      {
-       "t": "c",
-       "q": "“每周五”：",
-       "o": [
-        "el viernes",
-        "los viernes",
-        "en viernes",
-        "viernes"
-       ],
-       "a": 1,
-       "e": "星期前加 los（复数）表示“每周的那一天”：los viernes。el viernes 是“这个周五”。"
-      },
-      {
-       "t": "c",
-       "q": "“周六我工作”（这个周六）：",
-       "o": [
-        "En sábado trabajo.",
-        "El sábado trabajo.",
-        "A sábado trabajo."
-       ],
-       "a": 1,
-       "e": "说具体某一天（这个周六）用 el + 星期，不加介词：El sábado trabajo。en、a 都是错的。"
-      },
-      {
-       "t": "c",
-       "q": "¿Qué día ___ hoy?",
-       "o": [
-        "es",
-        "está",
-        "hay",
-        "son"
-       ],
-       "a": 0,
-       "e": "问今天星期几：¿Qué día es hoy?，用 ser。estar 说位置、状态，hay 说存在。"
-      },
-      {
-       "t": "tr",
-       "zh": "我周日不工作。",
-       "a": [
-        "Los domingos no trabajo.",
-        "No trabajo los domingos."
-       ]
-      }
      ]
     },
     {
-     "t": "word",
-     "w": "domingo"
-    },
-    {
-     "t": "word",
-     "w": "fin de semana"
-    },
-    {
-     "t": "word",
-     "w": "hoy"
-    },
-    {
-     "t": "word",
-     "w": "semana"
-    },
-    {
-     "t": "word",
-     "w": "¿Qué día es hoy?",
-     "s": [
-      [
-       "",
-       "今天星期几？"
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "从记录选频率词",
+     "ask": {
+      "t": "c",
+      "q": "四次听音乐的记录是 ✓ × ✓ ×。«En el club ___ escucho música» 应填哪项？",
+      "o": [
+       "siempre",
+       "nunca",
+       "a veces"
+      ],
+      "a": 2,
+      "why": [
+       "siempre 对应每次都听。",
+       "nunca 对应一次也没听。",
+       "a veces 对应有时听。"
       ]
+     },
+     "body": [
+      "四次都打勾，用 <b>siempre</b>，表示每次都做。",
+      "有勾也有叉，用 <b>a veces</b>，表示有时做。a veces 分开写。",
+      "四次都打叉，用 <b>nunca</b>，表示从不做。"
      ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "el próximo …",
-     "s": [
+     "ex": [
       [
-       "",
-       "下一个……"
-      ]
-     ],
-     "x": [
-      "el próximo lunes",
-      "下周一"
-     ],
-     "tt": "常用表达",
-     "sp": true
-    },
-    {
-     "t": "word",
-     "w": "¡Buen fin de semana!",
-     "s": [
+       "Siempre leo en el club.",
+       "我每次都在小组活动中读书。"
+      ],
       [
-       "",
-       "周末愉快！"
+       "Escucho música a veces.",
+       "我有时听音乐。"
       ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "nunca 放在动词前或后",
+     "ask": {
+      "t": "f",
+      "q": "把 nunca 放在句末。«___ compro libros nunca.»（只填一个词）",
+      "a": [
+       "No"
+      ],
+      "e": "nunca 在动词后时，用 No compro libros nunca。"
+     },
+     "body": [
+      "<b>Nunca + 变位动词</b> 可以直接表达从不做某事，如 «Nunca compro»。",
+      "把 nunca 放到动词后时，在动词前加 <b>no</b>，如 «No compro nunca»。",
+      "两种写法都可以概括全是 × 的记录。"
      ],
-     "tt": "常用表达",
-     "sp": true
+     "ex": [
+      [
+       "Nunca compro libros en el club.",
+       "我在小组活动中从不买书。"
+      ],
+      [
+       "No compro libros nunca.",
+       "我从不买书。"
+      ]
+     ]
     },
     {
-     "t": "speak",
-     "text": "¡Buen fin de semana!",
-     "zh": "周末愉快！",
-     "focus": "buen fin 连读"
-    },
-    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
      "t": "c",
-     "q": "星期三是？",
+     "q": "「5 月 6 日星期三，仅此一次」应怎样补全 «Leo en casa ___ 6 de mayo»？",
      "o": [
-      "martes",
-      "miércoles",
-      "jueves",
-      "lunes"
+      "los miércoles",
+      "el Miércoles",
+      "el miércoles"
+     ],
+     "a": 2,
+     "why": [
+      "los miércoles 表示每周三。",
+      "星期名在句中用小写。",
+      "具体日期用 el miércoles。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "四次买书记录都是 ×。«Aquí ___ compro libros» 应填哪项？",
+     "o": [
+      "nunca",
+      "a veces",
+      "siempre"
+     ],
+     "a": 0,
+     "why": [
+      "一次也没买，用 nunca。",
+      "a veces 表示有时买。",
+      "siempre 表示每次都买。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "日程更新为「每周三在花园读书」。«___ leo en el jardín.»（填冠词和星期名）",
+     "a": [
+      "Los miércoles"
+     ],
+     "e": "每周三用 Los miércoles。句首的 Los 大写，miércoles 小写。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "听音乐的四次记录是 × ✓ × ✓。«En el club ___ escucho música.»（填频率词）",
+     "a": [
+      "a veces"
+     ],
+     "e": "四次里只做了两次，用分开写的 a veces。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Caminamos el sábado.» 日程改为每周六都散步。改写整句。",
+     "a": [
+      "Caminamos los sábados.",
+      "Los sábados caminamos.",
+      "Nosotros caminamos los sábados.",
+      "Nosotras caminamos los sábados.",
+      "Los sábados nosotros caminamos.",
+      "Los sábados nosotras caminamos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ll]os\\s+s[áa]bados\\b",
+       "label": "用 los sábados 表示每周六"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]l|[Ll]os)\\s+(?:Lunes|Mi[ée]rcoles|S[áa]bados?)\\b",
+       "hint": "星期名跟在冠词后时用小写。"
+      }
+     ],
+     "e": "把 el sábado 改成 los sábados，星期表达可以放在句首或句末。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Nunca compro libros.» 把 nunca 移到句末，保留原意。",
+     "a": [
+      "No compro libros nunca.",
+      "Yo no compro libros nunca.",
+      "Libros no compro nunca."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]o\\b[^.!?]*\\bcompro\\b[^.!?]*\\bnunca\\s*\\.?\\s*$",
+       "label": "动词前有 no，句末用 nunca"
+      }
+     ],
+     "e": "nunca 移到句末后，在 compro 前加 no。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "A veces leo en el jardín.",
+     "zh": "我有时在花园读书。",
+     "e": "a veces 分成两个词。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们每周一读书。用 lunes 和 leer。",
+     "a": [
+      "Leemos los lunes.",
+      "Los lunes leemos.",
+      "Leemos libros los lunes.",
+      "Los lunes leemos libros.",
+      "Nosotros leemos los lunes.",
+      "Nosotras leemos los lunes.",
+      "Los lunes nosotros leemos.",
+      "Los lunes nosotras leemos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ll]os\\s+lunes\\b",
+       "label": "用 los lunes 表示每周一"
+      },
+      {
+       "re": "\\b[Ll]eemos\\b",
+       "label": "用 leemos 表示我们读书"
+      }
+     ],
+     "e": "每周一用 los lunes。lunes 的词形保持一样。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "班级读书打卡",
+     "q": "你打卡四次，每次都读了书。用 siempre 和 leer 的现在时写一句总结。",
+     "need": [
+      {
+       "re": "\\b[Ss]iempre\\b",
+       "label": "用 siempre 表示每次都做"
+      },
+      {
+       "re": "\\b[Ll]e(?:o|es|e|emos|[ée]is|[ée]s|en)\\b",
+       "label": "用 leer 的现在时说读书"
+      }
+     ],
+     "model": "Siempre leo."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "把日程补充完整。«El lunes 4 de mayo leemos ___ una.»（5 月 4 日星期一，一点读书）",
+     "a": [
+      "a la"
+     ],
+     "e": "活动在一点开始，用 a la una。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Leo en casa a veces los sábados.» 说的是哪种安排？",
+     "o": [
+      "某个星期六必定在家看书。",
+      "有些星期六在家看书。",
+      "每周六都在家看书。"
      ],
      "a": 1,
-     "e": "miércoles = 星期三。martes 星期二，jueves 星期四，lunes 星期一。"
+     "why": [
+      "los sábados 指反复出现的星期六。",
+      "a veces 表示有时，los sábados 交代这种活动发生在哪些日子。",
+      "每次都在家读书可用 siempre。"
+     ]
     },
     {
-     "t": "f",
-     "q": "¡Buen fin de ___!",
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "电影小组",
+     "q": "你们聚了四次，其中两次看了电影。在小组聊天里用 a veces 和 ver 的现在时写一句话。",
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+veces\\b",
+       "label": "用 a veces 表示有时"
+      },
+      {
+       "re": "\\b[Vv](?:eo|es|e|emos|eis|en)\\b",
+       "label": "用 ver 的现在时说看电影"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]veces\\b",
+       "hint": "a veces 分成两个词。"
+      }
+     ],
+     "model": "A veces vemos una película."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们每周三一点看一部电影。用 miércoles 和 ver。",
      "a": [
-      "semana"
+      "Los miércoles vemos una película a la una.",
+      "Vemos una película a la una los miércoles.",
+      "Vemos una película los miércoles a la una.",
+      "Los miércoles a la una vemos una película.",
+      "Nosotros vemos una película a la una los miércoles.",
+      "Nosotras vemos una película a la una los miércoles."
+     ],
+     "e": "los miércoles 交代每周安排，a la una 交代钟点。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Siempre leo antes de dormir.» 四次睡前记录是 × ✓ × ×。把频率改成与记录一致，保留其余信息。",
+     "a": [
+      "A veces leo antes de dormir.",
+      "Leo a veces antes de dormir.",
+      "Leo antes de dormir a veces.",
+      "Yo a veces leo antes de dormir.",
+      "A veces yo leo antes de dormir."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+veces\\b",
+       "label": "用 a veces 对应偶尔做"
+      }
+     ],
+     "e": "只做了一次，用 a veces。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句话符合「每周六都在花园读书，其中有些周六也在家读书」？",
+     "o": [
+      "El sábado leo en el jardín. Nunca leo en casa.",
+      "Los sábados leo en el jardín y siempre leo en casa.",
+      "Los sábados leo en el jardín y a veces también leo en casa."
+     ],
+     "a": 2,
+     "why": [
+      "el sábado 指某个星期六，nunca 表示从不在家读。",
+      "siempre 表示每次都在家读。",
+      "los sábados 对应每周六，a veces 对应有些周六。"
      ]
     },
     {
-     "t": "o",
-     "a": "Hoy es martes.",
-     "zh": "今天星期二。"
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "发短讯前先核对记录。日程是「每周三聚会」，四次聚会都听了音乐。哪句能同时说清星期和频率？",
+     "o": [
+      "El miércoles siempre escuchamos música.",
+      "Los miércoles siempre escuchamos música.",
+      "Los miércoles a veces escuchamos música."
+     ],
+     "a": 1,
+     "why": [
+      "固定每周三聚会时，用 los miércoles。",
+      "los miércoles 对应每周三，siempre 对应四次都有。",
+      "a veces 表示有时，记录上四次都有。"
+     ]
     },
     {
-     "t": "dict",
-     "a": "Hoy es martes."
-    },
-    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
      "t": "write",
-     "prompt": "用西语写 5–6 句话描述你的一天和一周：几点起床、几点上班、什么时候吃饭、周末做什么。",
-     "hint": "检查：自反动词的代词；-ar / -er / -ir 词尾；a las + 钟点；los sábados。",
-     "focus": "present tense, reflexive verbs, time, days of the week",
-     "model": "Me levanto a las siete. Primero me ducho y luego desayuno. Trabajo de nueve a seis. Ceno a las ocho y me acuesto a las once. Los sábados no trabajo: por la mañana estudio español y por la tarde veo a mis amigos."
+     "ctx": "与新同学交换日程",
+     "n": 3,
+     "prompt": "给新同学写三条彼此独立的西语短讯，每条一句，用现在时。① 选一项活动，写进这个星期一（5 月 4 日）的日程，用 el lunes，日期数字可省略。② 选一项每周三固定做的活动，用 los miércoles。③ 从记录「听音乐 ✓ ✓ ✓ ✓」写一句总结，用 siempre。",
+     "need": [
+      {
+       "re": "\\b[Ee]l\\s+lunes\\b",
+       "label": "① 用 el lunes 写单次安排"
+      },
+      {
+       "re": "\\b[Ll]os\\s+mi[ée]rcoles\\b",
+       "label": "② 用 los miércoles 写每周安排"
+      },
+      {
+       "re": "\\b[Ss]iempre\\b",
+       "label": "③ 用 siempre 概括每次都听音乐"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]l|[Ll]os)\\s+(?:Lunes|Mi[ée]rcoles|S[áa]bados?)\\b",
+       "hint": "星期名跟在冠词后时用小写。"
+      }
+     ],
+     "model": "El lunes juego al fútbol.\nLos miércoles leo en casa.\nSiempre escucho música."
     },
     {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：el lunes 这个周一，los lunes 每周一；不加 en；星期名小写。",
-      "Hoy es martes.（不加冠词）· el próximo lunes · el fin de semana。"
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "按下面三项检查刚才的短讯，修改后再提交。",
+     "check": [
+      "第一条用 el lunes，指这个星期一。",
+      "第二条用 los miércoles，指每周三，两条的星期名都用小写。",
+      "第三条用 siempre 概括每次都听音乐，三条都写出了现在时的活动。"
      ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "合租厨房留言",
+     "q": "最近四个周六，你有两个周六在家做饭。给室友留一句话，用 los sábados、a veces 和 cocinar 的现在时总结这个安排。",
+     "need": [
+      {
+       "re": "\\b[Ll]os\\s+s[áa]bados\\b",
+       "label": "用 los sábados 交代观察的是每周六"
+      },
+      {
+       "re": "\\b[Aa]\\s+veces\\b",
+       "label": "用 a veces 交代只在其中一些周六做饭"
+      },
+      {
+       "re": "\\b[Cc]ocin(?:o|as|a|amos|[áa]is|an|[áa]s)\\b",
+       "label": "用 cocinar 的现在时说做饭"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]l|[Ll]os)\\s+(?:Lunes|Mi[ée]rcoles|S[áa]bados?)\\b",
+       "hint": "星期名跟在冠词后时用小写。"
+      },
+      {
+       "re": "\\b[Aa]veces\\b",
+       "hint": "a veces 分成两个词。"
+      }
+     ],
+     "model": "Los sábados a veces cocino."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "节目单里的 «miércoles» 是星期几？",
+     "o": [
+      "星期一",
+      "星期三",
+      "星期六"
+     ],
+     "a": 1,
+     "why": [
+      "星期一是 lunes。",
+      "miércoles 是星期三。",
+      "星期六是 sábado。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "日历只登记了 5 月 6 日星期三的一场电影。哪句可以用来提醒朋友？",
+     "o": [
+      "Los miércoles vemos una película.",
+      "El Miércoles 6 de mayo vemos una película.",
+      "El miércoles 6 de mayo vemos una película."
+     ],
+     "a": 2,
+     "why": [
+      "los miércoles 表示每周三。",
+      "句中的 miércoles 应当小写。",
+      "el miércoles 6 de mayo 指这个具体日期。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "图书角打卡",
+     "q": "四次图书角活动里，你一次书都没买。以自己的口吻用 nunca 和 comprar 的现在时写一句话，概括这条记录。",
+     "need": [
+      {
+       "re": "\\b[Nn]unca\\b",
+       "label": "用 nunca 表示从不做"
+      },
+      {
+       "re": "\\b[Cc]ompr(?:o|as|a|amos|[áa]is|an|[áa]s)\\b",
+       "label": "用 comprar 的现在时说买书"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*(?:[Yy]o[ \\t]+)?[Cc]ompro[ \\t]+(?:libros[ \\t]+)?nunca\\s*\\.?\\s*$",
+       "hint": "nunca 放在动词后时，在 compro 前加 no。"
+      },
+      {
+       "re": "\\b[Nn]o[ \\t]+nunca[ \\t]+[Cc]ompro\\b",
+       "hint": "nunca 放在 compro 前时，直接说 Nunca compro。"
+      }
+     ],
+     "model": "Nunca compro libros."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "打卡表写的是「每周三读书」。把 «Leo el Miércoles» 改成符合记录的完整句子。",
+     "a": [
+      "Leo los miércoles.",
+      "Los miércoles leo.",
+      "Leo los miercoles.",
+      "Los miercoles leo.",
+      "Yo leo los miércoles.",
+      "Los miércoles yo leo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ll]os\\s+mi[ée]rcoles\\b",
+       "label": "用小写的 los miércoles 表示每周三"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]l|[Ll]os)\\s+(?:Lunes|Mi[ée]rcoles|S[áa]bados?)\\b",
+       "hint": "星期名跟在冠词后时用小写。"
+      }
+     ],
+     "e": "每周三用 los miércoles，miércoles 保持小写。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "A",
+     "zh": "今天是星期六。用 sábado。",
+     "a": [
+      "Es sábado.",
+      "Hoy es sábado.",
+      "Es sábado hoy."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss][áa]bado\\b",
+       "label": "用 sábado 表示星期六"
+      }
+     ],
+     "e": "sábado 表示星期六。口头提醒也可以简短地说 «Es sábado»。"
     }
-   ]
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "游园活动的节目单",
+      "q": "中文节目单上写着「星期六」。西语日期栏应填哪个词？",
+      "o": [
+       "lunes",
+       "sábado",
+       "miércoles"
+      ],
+      "a": 1,
+      "why": [
+       "lunes 是星期一。",
+       "sábado 是星期六。",
+       "miércoles 是星期三。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "参观预约",
+      "q": "预约只登记这一次。«La visita es ___ lunes 18 de mayo.»（填冠词）",
+      "a": [
+       "el"
+      ],
+      "e": "日程点明一个具体日期，用 el lunes。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "乘车小调查",
+      "q": "你乘车四次，每次都听收音机。用 siempre 和 escuchar 的现在时写一句话，概括这条记录。",
+      "need": [
+       {
+        "re": "\\b[Ss]iempre\\b",
+        "label": "用 siempre 表示每次都做"
+       },
+       {
+        "re": "\\b[Ee]scuch(?:o|as|a|amos|[áa]is|an|[áa]s)\\b",
+        "label": "用 escuchar 的现在时说听收音机"
+       }
+      ],
+      "model": "Siempre escucho la radio."
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "家里的课程便签",
+      "q": "«Mi tía tiene clase el ___.»（星期三，只填星期名）",
+      "a": [
+       "miércoles"
+      ],
+      "e": "miércoles 表示星期三，重音符号写在 é 上。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "更新散步日程",
+      "q": "«Camino el lunes.» 日程改为「每周一散步」。改写整句。",
+      "a": [
+       "Los lunes camino.",
+       "Camino los lunes.",
+       "Yo camino los lunes.",
+       "Los lunes yo camino."
+      ],
+      "need": [
+       {
+        "re": "\\b[Ll]os\\s+lunes\\b",
+        "label": "用 los lunes 表示每周一"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b(?:[Ee]l|[Ll]os)\\s+(?:Lunes|Mi[ée]rcoles|S[áa]bados?)\\b",
+        "hint": "星期名跟在冠词后时用小写。"
+       }
+      ],
+      "e": "每周一用 los lunes，lunes 的词形保持一样。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "饮品记录",
+      "q": "四次饮品记录里，你一次咖啡都没喝。用 nunca 和 tomar 的现在时告诉朋友你从不喝咖啡。",
+      "need": [
+       {
+        "re": "\\b[Nn]unca\\b",
+        "label": "用 nunca 表示从不做"
+       },
+       {
+        "re": "\\b[Tt]om(?:o|as|a|amos|[áa]is|an|[áa]s)\\b",
+        "label": "用 tomar 的现在时说喝咖啡"
+       }
+      ],
+      "errs": [
+       {
+        "re": "^\\s*(?:[Yy]o[ \\t]+)?[Tt]omo[ \\t]+(?:caf[ée][ \\t]+)?nunca\\s*\\.?\\s*$",
+        "hint": "nunca 放在动词后时，在 tomo 前加 no。"
+       },
+       {
+        "re": "\\b[Nn]o[ \\t]+nunca[ \\t]+[Tt]omo\\b",
+        "hint": "nunca 放在 tomo 前时，直接说 Nunca tomo。"
+       }
+      ],
+      "model": "No tomo café nunca."
+     }
+    ]
+   }
   },
   {
    "id": "es.1.4.6",
    "title": "单元阅读：Un día de Marta",
-   "story": true,
+   "goal": "读懂玛尔塔从早上画画到傍晚送画的短文，学会用三个核心词，并能用现在时介绍起居习惯和活动钟点。",
+   "pre": [
+    "规则 -ar、-er、-ir 动词的现在时和 no 否定句",
+    "起居动词的自反代词",
+    "报时与活动钟点",
+    "星期表达和频率副词"
+   ],
+   "scope": "用一篇第一人称日常短文复习本单元第 1–5 课，重点练习起居动词的自反代词和活动钟点。dibujar、papel、jardín 用于表达，pájaro、gris、escalera 用于认读。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用 dibujar 说明画什么，用 papel 说明画画的材料，用 jardín 说明活动的地点。"
+    },
+    {
+     "id": "B",
+     "can": "按主语在 levantarse、ducharse 的现在时形式前选用相应的自反代词，描述起居。"
+    },
+    {
+     "id": "C",
+     "can": "用 a la una 或 a las 加其他钟点，说明一项活动发生的时间。"
+    }
+   ],
+   "core": [
+    "dibujar",
+    "papel",
+    "jardín"
+   ],
+   "gloss": [
+    "pájaro",
+    "gris",
+    "escalera"
+   ],
+   "points": [
+    "按起床、画画、吃饭、送画四个时段梳理玛尔塔的一天。她平时有时画花，这天画的是花园里的灰色小鸟。",
+    "dibujar 表示画画，可以说 dibujar un árbol。papel 表示纸，可以说 dibujar en papel。jardín 表示花园，在花园里说 en el jardín。",
+    "描述起居时先确定谁做，再搭配自反代词和动词词尾。说自己用 «Me levanto»，说玛尔塔用 «Se levanta»。省略主语时，自反代词仍放在变位动词前。",
+    "«Es la una y media» 回答现在几点。给活动加钟点时，一点用 «a la una»，其余钟点用 «a las…»。钟点可放在活动前，也可放在活动后。",
+    "文中的 «los jueves» 表示每周四，«siempre» 表示总是，«a veces» 表示有时。"
+   ],
+   "v": 2,
    "steps": [
     {
-     "t": "read",
-     "title": "Un día de Marta",
-     "note": "先关掉译文读一遍。短文只用学过的词和本单元的重点；读不懂的句子点 ▶ 听一遍，再打开译文核对。",
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "玛尔塔周日休息。Marta no ___ (trabajar) el domingo.",
+     "a": [
+      "trabaja"
+     ],
+     "e": "Marta 对应第三人称单数 trabaja，no 放在变位动词前。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Nosotros ___ en Lima y ___ agua.",
+     "o": [
+      "vivimos / bebemos",
+      "vivemos / bebimos",
+      "viven / beben"
+     ],
+     "a": 0,
+     "why": [
+      "vivir 用 -imos，beber 用 -emos。",
+      "两个现在时词尾的位置颠倒了。",
+      "这两个词形对应第三人称复数。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "过去四个星期四，有两次我听了音乐。哪句符合记录？",
+     "o": [
+      "Siempre escucho música los jueves.",
+      "A veces escucho música los jueves.",
+      "Nunca escucho música los jueves."
+     ],
+     "a": 1,
+     "why": [
+      "siempre 表示每次都做。",
+      "a veces 表示有些时候做，los jueves 表示每周四。",
+      "nunca 表示一次也没做。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "玛尔塔早上几点、在哪儿画画？",
+     "o": [
+      "六点，在花园里",
+      "九点，在厨房里",
+      "九点，在花园里"
+     ],
+     "a": 2,
+     "why": [
+      "六点是她起床的时间。",
+      "九点是画画的时间，地点是花园。",
+      "«A las nueve» 给出钟点，«en el jardín» 给出地点。"
+     ],
      "lines": [
       [
-       "Marta trabaja en una oficina en Madrid.",
-       "玛尔塔在马德里的一家办公室工作。"
+       "Me llamo Marta y vivo con mi padre.",
+       "我叫玛尔塔，和爸爸一起住。"
       ],
       [
-       "De lunes a viernes, se levanta a las siete.",
-       "周一到周五，她七点起床。"
+       "Los jueves me levanto a las seis.",
+       "每周四我六点起床。"
       ],
       [
-       "Primero se ducha y luego desayuna un café con leche y pan con tomate.",
-       "她先洗澡，然后早餐吃牛奶咖啡和番茄面包。"
+       "Me ducho y luego desayuno con él.",
+       "我洗个澡，然后和爸爸一起吃早饭。"
       ],
       [
-       "Trabaja de nueve a cinco y come con sus compañeros a las dos.",
-       "她从九点工作到五点，两点和同事一起吃午饭。"
+       "Siempre tengo papel y un lápiz.",
+       "我总是备着纸和一支铅笔。"
       ],
       [
-       "Por la tarde, estudia inglés en una academia.",
-       "下午她在一所培训学校学英语。"
-      ],
-      [
-       "Lee mucho y escribe un poco en inglés todos los días.",
-       "她每天读很多，也用英语写一点。"
-      ],
-      [
-       "Normalmente cena a las nueve y se acuesta a las once.",
-       "她通常九点吃晚饭，十一点睡觉。"
-      ],
-      [
-       "",
-       ""
-      ],
-      [
-       "Los sábados no trabaja.",
-       "周六她不上班。"
-      ],
-      [
-       "Se levanta tarde, compra fruta en el mercado y llama a su madre.",
-       "她起得晚，去市场买水果，再给妈妈打个电话。"
-      ],
-      [
-       "Los domingos, a veces cocina para sus amigos.",
-       "周日她有时给朋友们做饭。"
-      ],
-      [
-       "«El fin de semana es mi momento favorito», dice Marta.",
-       "“周末是我最喜欢的时候。”玛尔塔说。"
+       "A las nueve dibujo en el jardín.",
+       "九点我在花园里画画。"
       ]
      ]
     },
     {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "¿A qué hora se levanta Marta de lunes a viernes?",
+     "q": "玛尔塔有时画花，这天她画了什么？",
      "o": [
-      "A las nueve.",
-      "A las once.",
-      "A las siete."
+      "一只灰色的小鸟",
+      "一朵灰色的花",
+      "一棵小树"
      ],
-     "a": 2,
-     "e": "De lunes a viernes, se levanta a las siete：七点起床。",
-     "rdq": true
+     "a": 0,
+     "why": [
+      "她看见树上有一只灰色的小鸟，这天画的是那只鸟。",
+      "画花是她有时做的事。",
+      "树是小鸟停留的地方。"
+     ],
+     "lines": [
+      [
+       "En el jardín hay un árbol.",
+       "花园里有一棵树。"
+      ],
+      [
+       "Hoy hay un pájaro gris en el árbol.",
+       "今天树上有一只灰色的小鸟。"
+      ],
+      [
+       "A veces dibujo flores.",
+       "我有时画花。"
+      ],
+      [
+       "Hoy dibujo el pájaro.",
+       "今天我画这只小鸟。"
+      ],
+      [
+       "Mi padre mira mi dibujo.",
+       "爸爸看了看我的画。"
+      ]
+     ]
     },
     {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
      "t": "c",
-     "q": "¿Qué hace Marta por la tarde?",
+     "q": "午饭时，爸爸问起画。玛尔塔说画在哪里？",
      "o": [
-      "Cocina para sus amigos.",
-      "Trabaja en un hospital.",
-      "Estudia inglés."
-     ],
-     "a": 2,
-     "e": "Por la tarde, estudia inglés en una academia：下午学英语。给朋友做饭是周日。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "¿Qué hace los sábados?",
-     "o": [
-      "Estudia inglés.",
-      "Compra fruta y llama a su madre.",
-      "Trabaja en la oficina."
+      "在餐桌上",
+      "在沙发上",
+      "在花园里"
      ],
      "a": 1,
-     "e": "Los sábados no trabaja. Se levanta tarde, compra fruta en el mercado y llama a su madre。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "«Marta ___ a las siete.»（起床）",
-     "o": [
-      "levanta",
-      "se levantan",
-      "se levanta"
+     "why": [
+      "爸爸看了看餐桌，然后开口问。",
+      "玛尔塔回答 «En el sofá»。",
+      "花园是上午画画的地方。"
      ],
-     "a": 2,
-     "e": "自反动词带 se，主语 Marta 是第三人称单数。",
-     "rdq": true
-    },
-    {
-     "t": "c",
-     "q": "«Los domingos» 的意思是：",
-     "o": [
-      "上个周日",
-      "这个周日",
-      "每个周日"
-     ],
-     "a": 2,
-     "e": "los + 星期 = 每个……，不加 en。",
-     "rdq": true
-    },
-    {
-     "t": "tr",
-     "zh": "我每天七点起床。",
-     "a": [
-      "Me levanto a las siete todos los días.",
-      "Todos los días me levanto a las siete.",
-      "Me levanto todos los días a las siete."
-     ],
-     "rdq": true
-    },
-    {
-     "t": "sum",
-     "points": [
-      "<b>重点</b>：-ar / -er / -ir 现在时 —— trabaja、come、lee、escribe。",
-      "<b>重点</b>：自反动词 —— se levanta、se ducha、se acuesta（o → ue）。",
-      "时间：a las siete、de nueve a cinco；los sábados = 每个周六（不加 en）。",
-      "顺序与频率：primero … luego …；todos los días、a veces、normalmente。"
+     "lines": [
+      [
+       "Ahora es la una y media.",
+       "现在是一点半。"
+      ],
+      [
+       "Mi padre y yo comemos en la cocina.",
+       "我和爸爸在厨房吃饭。"
+      ],
+      [
+       "Mi padre mira la mesa.",
+       "爸爸看了看桌子。"
+      ],
+      [
+       "—¿Dónde está el dibujo, Marta?",
+       "——玛尔塔，画在哪儿？"
+      ],
+      [
+       "—En el sofá.",
+       "——在沙发上。"
+      ]
      ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "安娜看到画以后，认出了什么？",
+     "o": [
+      "自己的房间",
+      "玛尔塔的铅笔",
+      "花园里的那只小鸟"
+     ],
+     "a": 2,
+     "why": [
+      "安娜的话提到了花园。",
+      "安娜看的是纸上的画。",
+      "她认出画上的鸟来自花园。"
+     ],
+     "lines": [
+      [
+       "A las seis llega mi hermana Ana.",
+       "六点，我姐姐安娜到了。"
+      ],
+      [
+       "Bajo la escalera con el dibujo.",
+       "我拿着画走下楼梯。"
+      ],
+      [
+       "—Mira, Ana. Es para ti.",
+       "——安娜，你看。这是给你的。"
+      ],
+      [
+       "Ana mira el papel.",
+       "安娜看着那张纸。"
+      ],
+      [
+       "—¡Es el pájaro del jardín!",
+       "——是花园里的那只小鸟！"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "读 «Me ducho y luego desayuno con él»。谁洗澡，谁一起吃早饭？",
+     "o": [
+      "玛尔塔洗澡，玛尔塔和爸爸一起吃早饭",
+      "爸爸洗澡，爸爸和玛尔塔一起吃早饭",
+      "两人都洗澡，随后一起吃早饭"
+     ],
+     "a": 0,
+     "why": [
+      "«Me ducho» 是玛尔塔说自己洗澡，«con él» 说明她和爸爸一起吃早饭。",
+      "爸爸作主语时应是 «Se ducha»。",
+      "两个人作主语时可用 «Nos duchamos»。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句回答的是「安娜几点到」，而非「现在几点」？",
+     "o": [
+      "Ahora es la una y media.",
+      "A las seis llega mi hermana Ana.",
+      "Mi padre y yo comemos en la cocina."
+     ],
+     "a": 1,
+     "why": [
+      "«Es la una y media» 直接报告现在的钟点。",
+      "«A las seis» 说明 «llega mi hermana Ana» 这件事的发生时间。",
+      "«En la cocina» 说明吃饭的地点。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "按人称配起居动词",
+     "ask": {
+      "t": "f",
+      "q": "安娜说她自己的习惯。___ ducho por la noche.",
+      "a": [
+       "Me",
+       "me"
+      ],
+      "e": "安娜说自己，ducho 前用 me。"
+     },
+     "body": [
+      "说自己的动作，yo 配 me，如 «Me ducho»。对熟人说 tú 配 te，如 «Te duchas»。",
+      "说 él、ella 或 usted 时用 se。nosotros／nosotras 配 nos，vosotros／vosotras 配 os，ellos／ellas／ustedes 配 se。",
+      "说日常习惯时，把自反代词放在变位动词前。即使省略主语，代词和动词词尾也要与说的是谁保持一致。"
+     ],
+     "ex": [
+      [
+       "Me levanto temprano los jueves.",
+       "我每周四起得早。"
+      ],
+      [
+       "Mis hermanas se duchan por la tarde.",
+       "我的姐妹们下午洗澡。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "给一项活动加上钟点",
+     "ask": {
+      "t": "c",
+      "q": "日程上写着一点吃饭。Completa: Comemos ___ una.",
+      "o": [
+       "a la",
+       "a las",
+       "es la"
+      ],
+      "a": 0,
+      "why": [
+       "一点发生的活动用 «a la una»。",
+       "a las 用于两点、三点等钟点。",
+       "«Es la una» 用来直接报时。"
+      ]
+     },
+     "body": [
+      "直接报时用 «Es la una» 或 «Son las…»。给作息句加时间时，改用 «a la una» 或 «a las…»。",
+      "半点和一刻沿用对应小时的冠词，如 «a la una y media»、«a las seis y cuarto»。",
+      "活动钟点可放在句首，也可放在活动后。先确定说的是哪项活动，再把时间接上去。"
+     ],
+     "ex": [
+      [
+       "Comemos a la una y media.",
+       "我们一点半吃饭。"
+      ],
+      [
+       "A las seis y cuarto escribo en mi cuaderno.",
+       "六点一刻我在本子上写字。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "画画、纸和花园",
+     "ask": {
+      "t": "c",
+      "q": "哪一项表示「画一棵树」？",
+      "o": [
+       "dibujar un árbol",
+       "mirar un árbol",
+       "escribir en papel"
+      ],
+      "a": 0,
+      "why": [
+       "dibujar 表示画画，un árbol 是画的内容。",
+       "mirar 表示看。",
+       "这是在纸上写字。"
+      ]
+     },
+     "body": [
+      "dibujar 表示画画。可以单独说 «Dibujo»，也可以补上画的东西，如 «Dibujo un gato»。",
+      "papel 表示纸。«en papel» 说明用纸作画，«en el papel» 可以指在双方知道的那张纸上。",
+      "jardín 表示花园。在花园里说 «en el jardín»，注意 jardín 的 í 带重音符号。",
+      "文中的 pájaro 是小鸟，gris 是灰色，escalera 是楼梯。"
+     ],
+     "ex": [
+      [
+       "Dibujo un pájaro en papel.",
+       "我在纸上画一只小鸟。"
+      ],
+      [
+       "En el jardín hay un árbol.",
+       "花园里有一棵树。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "你想告诉画画搭档「我手边有纸」。选哪一句？",
+     "o": [
+      "Tengo un lápiz.",
+      "Tengo papel.",
+      "Tengo un dibujo."
+     ],
+     "a": 1,
+     "why": [
+      "这里说有一支铅笔。",
+      "papel 表示纸。",
+      "这里说有一幅画。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "餐馆一点开门。哪句可以发给约饭的朋友？",
+     "o": [
+      "El restaurante abre a las una.",
+      "El restaurante abre a la una.",
+      "El restaurante abre es la una."
+     ],
+     "a": 1,
+     "why": [
+      "一点用单数冠词 la。",
+      "用 «a la una» 接在 abre 后，说明开门的钟点。",
+      "«Es la una» 本身是报时句。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把 «Nosotros se levantamos temprano» 中的代词改对。Nosotros ___ levantamos temprano.",
+     "a": [
+      "nos"
+     ],
+     "e": "nosotros 对应 nos，动词 levantamos 的词尾保留。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把独立报时 «Son las ocho» 改成音乐课的活动时间。La clase de música es ___ ocho.",
+     "a": [
+      "a las"
+     ],
+     "e": "活动在八点，用 «a las ocho»。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Se levanta a las nueve.",
+     "ins": "改成对几个人说，用 ustedes，保留九点这个时间。",
+     "a": [
+      "Ustedes se levantan a las nueve.",
+      "Se levantan a las nueve.",
+      "A las nueve se levantan ustedes.",
+      "A las nueve ustedes se levantan.",
+      "A las nueve se levantan.",
+      "Se levantan ustedes a las nueve."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]e\\s+levantan\\b",
+       "label": "用 se levantan"
+      }
+     ],
+     "e": "ustedes 配 se，动词换成复数 levantan。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El restaurante abre. Son las dos.",
+     "ins": "把两条信息合成一句，说明餐馆两点开门。",
+     "a": [
+      "El restaurante abre a las dos.",
+      "A las dos abre el restaurante.",
+      "A las dos el restaurante abre.",
+      "Abre el restaurante a las dos.",
+      "Abre a las dos.",
+      "A las dos abre."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+las\\s+(?:[Dd]os\\b|0?2(?:[:.]00)?\\b)",
+       "label": "写出活动钟点 a las dos"
+      }
+     ],
+     "e": "把两点写成 «a las dos»，接在开门这项活动前或后。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Dibujo árboles en el papel.",
+     "ins": "把「在纸上」换成「在花园里」，保留画树这件事。",
+     "a": [
+      "Dibujo árboles en el jardín.",
+      "En el jardín dibujo árboles.",
+      "Yo dibujo árboles en el jardín.",
+      "En el jardín yo dibujo árboles.",
+      "Dibujo arboles en el jardin.",
+      "En el jardin dibujo arboles."
+     ],
+     "need": [
+      {
+       "re": "\\b[Jj]ard[ií]n(?:es)?\\b",
+       "label": "用 jardín 表示花园"
+      }
+     ],
+     "e": "用 «en el jardín» 说明画画的地点。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "说的是卢西亚。用 dibujar 写「她画一只猫」。",
+     "a": [
+      "Lucía dibuja un gato.",
+      "Lucia dibuja un gato.",
+      "Ella dibuja un gato.",
+      "Dibuja un gato."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]ibuj(?:o|a|[aá]s|amos|an|[aá][ií]s?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 dibujar 的现在时"
+      }
+     ],
+     "e": "卢西亚是第三人称单数，用 dibuja。上下文清楚时可省略主语。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "笔友短讯",
+     "q": "给笔友写一句，介绍你或一位家人的起床习惯。用 levantarse 的陈述式现在时。",
+     "need": [
+      {
+       "re": "\\b(?:[Mm]e\\s+levanto|[Tt]e\\s+levant(?:[aá]s|[aá][ií]s?)|[Ss]e\\s+levant(?:a|an)|[Nn]os\\s+levantamos|[Oo]s\\s+levant[aá]is)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用与人称配合的自反代词和起床动词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Mm]e|[Tt]e|[Ss]e|[Nn]os|[Oo]s)\\s+levantarse\\b",
+       "hint": "描述起床习惯时，用变位形式，如 «Me levanto» 或 «Se levanta»。"
+      }
+     ],
+     "model": "Me levanto temprano."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "La clase de piano es a las siete.",
+     "ins": "钢琴课改到一点。改写这条日程，保留课程名称，或在上下文清楚时省略它。",
+     "a": [
+      "La clase de piano es a la una.",
+      "A la una es la clase de piano.",
+      "A la una la clase de piano es.",
+      "Es a la una."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+(?:la\\s+(?:[Uu]na\\b|0?1(?:\\s*[:.h]\\s*00)?(?![0-9]|\\s*[:.h]\\s*[0-9]))|las\\s+(?:[Tt]rece\\b|(?:0?1|13)\\s*[:.h]\\s*00\\b|13(?![0-9]|\\s*[:.h]\\s*[0-9])))",
+       "label": "写出一点的活动钟点"
+      }
+     ],
+     "e": "按十二小时制说一点时，时间短语改为 «a la una»。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "朋友说 «Dibujo flores en el jardín»。他在哪儿画？",
+     "o": [
+      "在教室里",
+      "在厨房里",
+      "在花园里"
+     ],
+     "a": 2,
+     "why": [
+      "教室可以用 aula 表示。",
+      "厨房是 cocina。",
+      "«En el jardín» 表示在花园里。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "画画搭档留言",
+     "q": "搭档想避开你忙的时候。用 «a la／a las» 写一句，说明你或家人八点做什么。",
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+las\\s+(?:[Oo]cho\\b|[Vv]einte\\b|(?:0?8|20)(?:\\s*[:.h]\\s*00)?(?![0-9]|\\s*[:.h]\\s*[0-9]))",
+       "label": "给活动加上八点这个钟点"
+      }
+     ],
+     "model": "A las ocho escribo en mi cuaderno."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 dibujar 和 jardín 写「我们在花园里画画」。双方都知道是哪个花园。",
+     "a": [
+      "Dibujamos en el jardín.",
+      "En el jardín dibujamos.",
+      "Nosotros dibujamos en el jardín.",
+      "Nosotras dibujamos en el jardín.",
+      "En el jardín nosotros dibujamos.",
+      "En el jardín nosotras dibujamos.",
+      "Dibujamos en el jardin.",
+      "En el jardin dibujamos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]ibuj(?:o|a|[aá]s|amos|an|[aá][ií]s?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 dibujar 的现在时"
+      },
+      {
+       "re": "\\b[Jj]ard[ií]n(?:es)?\\b",
+       "label": "用 jardín 表示花园"
+      }
+     ],
+     "e": "我们用 dibujamos，熟悉的花园可说 «el jardín»。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Me ducho temprano.",
+     "ins": "改成说李雷和安娜两个人都早早洗澡。",
+     "a": [
+      "Li Lei y Ana se duchan temprano.",
+      "Ellos se duchan temprano.",
+      "Se duchan temprano.",
+      "Temprano se duchan Li Lei y Ana.",
+      "Li Lei y Ana temprano se duchan.",
+      "Temprano se duchan."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]e\\s+duchan\\b",
+       "label": "用 se duchan"
+      }
+     ],
+     "e": "说他们两人，用 se 配复数形式 duchan。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一项按课文顺序概括了玛尔塔的行动？",
+     "o": [
+      "给姐姐送画 → 在花园画画 → 和爸爸吃饭",
+      "在花园画画 → 和爸爸吃饭 → 给姐姐送画",
+      "和爸爸吃饭 → 给姐姐送画 → 在花园画画"
+     ],
+     "a": 1,
+     "why": [
+      "姐姐六点到时，玛尔塔已经画好了。",
+      "九点画画，一点半吃饭，六点把画送给姐姐。",
+      "吃饭时爸爸已经在问画在哪里。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "同伴问你自己几点洗澡。你一点洗澡，选哪句回复？",
+     "o": [
+      "Se ducha a la una.",
+      "Me ducho a las dos.",
+      "Me ducho a la una."
+     ],
+     "a": 2,
+     "why": [
+      "«Se ducha» 描述他人或对 usted 说话。",
+      "这里说的是两点。",
+      "«Me ducho» 说自己洗澡，«a la una» 说明是一点。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "约同学一起画画",
+     "n": 3,
+     "prompt": "给画画搭档写三条独立短讯。① 用 levantarse 的陈述式现在时介绍你或一位家人的起床习惯。② 用 «a la／a las» 说你或家人一点做什么。③ 用 papel 说一句你手边有哪些画画材料。",
+     "need": [
+      {
+       "re": "\\b(?:[Mm]e\\s+levanto|[Tt]e\\s+levant(?:[aá]s|[aá][ií]s?)|[Ss]e\\s+levant(?:a|an)|[Nn]os\\s+levantamos|[Oo]s\\s+levant[aá]is)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "① 用自反代词和变位形式描述起床"
+      },
+      {
+       "re": "\\b[Aa]\\s+(?:la\\s+(?:[Uu]na\\b|0?1(?:\\s*[:.h]\\s*00)?(?![0-9]|\\s*[:.h]\\s*[0-9]))|las\\s+(?:[Tt]rece\\b|(?:0?1|13)\\s*[:.h]\\s*00\\b|13(?![0-9]|\\s*[:.h]\\s*[0-9])))",
+       "label": "② 交代一点做的活动"
+      },
+      {
+       "re": "\\b[Pp]apel(?:es)?\\b",
+       "label": "③ 用 papel 交代画画材料"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Mm]e|[Tt]e|[Ss]e|[Nn]os|[Oo]s)\\s+levantarse\\b",
+       "hint": "起床动词要变位，如 «Me levanto» 或 «Se levanta»。"
+      }
+     ],
+     "model": "Me levanto temprano.\nComo a la una.\nTengo papel blanco."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "按反馈检查原来的三条短讯，在原输入框里改好再提交。",
+     "check": [
+      "① 自反代词放在变位动词前，两者都和人物相配。",
+      "② 活动和钟点在同一句里。用西语词写一点时，选 «a la una»。",
+      "③ papel 用来交代画画用的纸。",
+      "三条短讯各自表达了一条完整的信息。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "家庭群消息",
+     "q": "家人想知道你们在花园里做什么。用 jardín 回复一句，写你或家人的一项活动。",
+     "need": [
+      {
+       "re": "\\b[Jj]ard[ií]n(?:es)?\\b",
+       "label": "用 jardín 交代活动地点"
+      }
+     ],
+     "model": "En el jardín escuchamos música."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "组员说 «Necesito papel para dibujar»。他缺什么，又打算做什么？",
+     "o": [
+      "缺纸，打算画画",
+      "缺纸，打算读书",
+      "缺铅笔，打算画画"
+     ],
+     "a": 0,
+     "why": [
+      "papel 是纸，dibujar 是画画。",
+      "读书用 leer 表达。",
+      "铅笔是 lápiz。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "别人问 «¿A qué hora os levantáis?»。你代表全组回答「我们六点起床」，选哪句？",
+     "o": [
+      "Me levanto a las seis.",
+      "Se levantan a las seis.",
+      "Nos levantamos a las seis."
+     ],
+     "a": 2,
+     "why": [
+      "me levanto 说的是自己一个人。",
+      "se levantan 可用来描述他们。",
+      "我们用 nos，动词用 levantamos。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "A",
+     "zh": "我在纸上画一棵树。用 dibujar 和 papel。",
+     "a": [
+      "Dibujo un árbol en papel.",
+      "Dibujo un árbol en el papel.",
+      "Dibujo un árbol en un papel.",
+      "En papel dibujo un árbol.",
+      "En el papel dibujo un árbol.",
+      "Yo dibujo un árbol en papel.",
+      "Yo dibujo un árbol en el papel.",
+      "Dibujo un arbol en papel.",
+      "Dibujo un arbol en el papel."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]ibuj(?:o|a|[aá]s|amos|an|[aá][ií]s?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 dibujar 的现在时"
+      },
+      {
+       "re": "\\b[Pp]apel(?:es)?\\b",
+       "label": "用 papel 表示纸"
+      }
+     ],
+     "e": "«Dibujo un árbol» 说明画什么，«en papel» 说明用什么材料。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "班级作息墙",
+     "q": "写一句，介绍你或家人的洗澡习惯。用 ducharse 的陈述式现在时。",
+     "need": [
+      {
+       "re": "\\b(?:[Mm]e\\s+ducho|[Tt]e\\s+duch(?:[aá]s|[aá][ií]s?)|[Ss]e\\s+duch(?:a|an)|[Nn]os\\s+duchamos|[Oo]s\\s+duch[aá]is)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用与人称配合的自反代词和洗澡动词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Mm]e|[Tt]e|[Ss]e|[Nn]os|[Oo]s)\\s+ducharse\\b",
+       "hint": "描述洗澡习惯时，用变位形式，如 «Me ducho» 或 «Se ducha»。"
+      }
+     ],
+     "model": "Mi hermana se ducha por la noche."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "给室友留消息",
+     "q": "用 «a la／a las» 告诉室友你或家人七点做什么。",
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+las\\s+(?:[Ss]iete\\b|[Dd]iecinueve\\b|(?:0?7|19)(?:\\s*[:.h]\\s*00)?(?![0-9]|\\s*[:.h]\\s*[0-9]))",
+       "label": "给活动加上七点这个钟点"
+      }
+     ],
+     "model": "A las siete ceno con mi familia."
     }
-   ]
-  }
- ],
- "test": {
-  "n": 20,
-  "extra": [
-   {
-    "t": "c",
-    "q": "Mi hermano ___ en un banco.",
-    "o": [
-     "trabaja",
-     "trabajo",
-     "trabajan",
-     "trabajas"
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "海报小组准备材料",
+      "q": "有两支铅笔，还需要纸。Tengo dos lápices y necesito ___ para dibujar.",
+      "a": [
+       "papel",
+       "un papel",
+       "una hoja de papel"
+      ],
+      "need": [
+       {
+        "re": "\\b[Pp]apel(?:es)?\\b",
+        "label": "用 papel 表示纸"
+       }
+      ],
+      "e": "纸是 papel，一张纸也可以说 «una hoja de papel»。"
+     },
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "社区儿童活动介绍",
+      "zh": "孩子们每天画画。用 dibujar。",
+      "a": [
+       "Los niños dibujan todos los días.",
+       "Todos los días dibujan los niños.",
+       "Todos los días los niños dibujan.",
+       "Los niños dibujan cada día.",
+       "Cada día los niños dibujan.",
+       "Dibujan todos los días."
+      ],
+      "need": [
+       {
+        "re": "\\b[Dd]ibuj(?:o|a|[aá]s|amos|an|[aá][ií]s?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+        "label": "用 dibujar 的现在时"
+       }
+      ],
+      "e": "los niños 配 dibujan。«Todos los días» 和 «cada día» 都可以表示每天。"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "问来家里做客的同学",
+      "q": "¿Tú ___ duchas por la mañana?",
+      "a": [
+       "te"
+      ],
+      "e": "问熟人本人的洗澡习惯，用 «te duchas»。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "音乐课调课通知",
+      "q": "La clase de música es a las ocho.",
+      "ins": "课程改到七点。写出新的时间安排。",
+      "a": [
+       "La clase de música es a las siete.",
+       "A las siete es la clase de música.",
+       "A las siete la clase de música es.",
+       "Es a las siete la clase de música.",
+       "Es a las siete."
+      ],
+      "need": [
+       {
+        "re": "\\b[Aa]\\s+las\\s+(?:[Ss]iete\\b|[Dd]iecinueve\\b|(?:0?7|19)(?:\\s*[:.h]\\s*00)?(?![0-9]|\\s*[:.h]\\s*[0-9]))",
+        "label": "把上课时间改成七点"
+       }
+      ],
+      "e": "七点这项活动的时间写 «a las siete»。"
+     }
     ],
-    "a": 0,
-    "e": "mi hermano 是第三人称单数 → trabaja。"
-   },
-   {
-    "t": "c",
-    "q": "Vosotros ___ en Madrid.",
-    "o": [
-     "vivís",
-     "vivéis",
-     "viven",
-     "vivimos"
-    ],
-    "a": 0,
-    "e": "vosotros 的 -ir 动词词尾是 -ís：vivís。-éis 是 -er 动词的词尾（coméis）。"
-   },
-   {
-    "t": "c",
-    "q": "Yo ___ a las once.",
-    "o": [
-     "acuesto",
-     "me acuesto",
-     "se acuesta",
-     "me acosto"
-    ],
-    "a": 1,
-    "e": "acostarse 的 yo 要变干 o → ue，还要加 me：me acuesto。me acosto 没变干，se acuesta 是第三人称。"
-   },
-   {
-    "t": "c",
-    "q": "3:15 是？",
-    "o": [
-     "Son las tres y cuarto.",
-     "Son las tres y media.",
-     "Es las tres y cuarto.",
-     "Son las cuatro menos cuarto."
-    ],
-    "a": 0,
-    "e": "3:15 = 三点一刻：Son las tres y cuarto。y media 是 3:30，menos cuarto 是 3:45；三点要用复数 son。"
-   },
-   {
-    "t": "c",
-    "q": "“周日我休息”：",
-    "o": [
-     "En domingo descanso.",
-     "El domingo descanso.",
-     "Domingos descanso en.",
-     "A domingo descanso."
-    ],
-    "a": 1,
-    "e": "具体某一天用 el + 星期：El domingo descanso。不加 en、a。"
-   },
-   {
-    "t": "c",
-    "q": "¿Tú ___ el periódico?",
-    "o": [
-     "lees",
-     "leo",
-     "lee",
-     "leemos"
-    ],
-    "a": 0,
-    "e": "tú → -es：lees。leo 是 yo，lee 是第三人称，leemos 是“我们”。"
-   },
-   {
-    "t": "c",
-    "q": "“有时”是？",
-    "o": [
-     "siempre",
-     "nunca",
-     "a veces",
-     "ahora"
-    ],
-    "a": 2,
-    "e": "a veces = 有时。siempre 总是，nunca 从不，ahora 现在。"
-   },
-   {
-    "t": "f",
-    "q": "Nosotros ___ (comer) en casa.",
-    "a": [
-     "comemos"
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "给邻居发消息说猫在哪里",
+      "zh": "用 jardín 写「花园里有一只猫」。双方都知道是哪个花园。",
+      "a": [
+       "En el jardín hay un gato.",
+       "Hay un gato en el jardín.",
+       "En el jardin hay un gato.",
+       "Hay un gato en el jardin."
+      ],
+      "need": [
+       {
+        "re": "\\b[Jj]ard[ií]n(?:es)?\\b",
+        "label": "用 jardín 表示花园"
+       }
+      ],
+      "e": "用 hay 引入一只猫，用 «en el jardín» 交代地点。"
+     },
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "画室核对作品说明",
+      "q": "作品旁写着 «Dibujo una casa en papel»。这句话说明了什么？",
+      "o": [
+       "我在纸上画一座房子",
+       "我在房子里找纸",
+       "我在纸上写地址"
+      ],
+      "a": 0,
+      "why": [
+       "dibujo 说明动作，una casa 说明所画的内容，en papel 说明材料。",
+       "这句里没有找东西的动作。",
+       "写地址要用写字的动词。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "营地作息调查",
+      "q": "Yo me levanto tarde.",
+      "ins": "改成对西班牙的几位熟人说「你们起得晚」，用 vosotros 或 vosotras。",
+      "a": [
+       "Vosotros os levantáis tarde.",
+       "Vosotras os levantáis tarde.",
+       "Os levantáis tarde.",
+       "Tarde os levantáis.",
+       "Vosotros os levantais tarde.",
+       "Vosotras os levantais tarde.",
+       "Os levantais tarde."
+      ],
+      "need": [
+       {
+        "re": "\\b[Oo]s\\s+levant[aá]is\\b",
+        "label": "用 os levantáis"
+       }
+      ],
+      "e": "vosotros 和 vosotras 都用 os levantáis，主语可以省略。"
+     },
+     {
+      "t": "tr",
+      "ev": "C",
+      "ctx": "和朋友约午饭",
+      "zh": "用 comer 写「我们十二点吃饭」。",
+      "a": [
+       "Comemos a las doce.",
+       "A las doce comemos.",
+       "Nosotros comemos a las doce.",
+       "Nosotras comemos a las doce.",
+       "A las doce nosotros comemos.",
+       "A las doce nosotras comemos.",
+       "Comemos a las 12.",
+       "Comemos a las 12:00.",
+       "A las 12:00 comemos."
+      ],
+      "e": "用 comemos 说明我们吃饭，用 «a las doce» 接上活动钟点。"
+     }
     ]
    },
-   {
-    "t": "f",
-    "q": "¿A qué hora te ___ (levantarse)?",
-    "a": [
-     "levantas"
+   "read": {
+    "title": "Un día de Marta",
+    "lines": [
+     [
+      "Me llamo Marta y vivo con mi padre.",
+      "我叫玛尔塔，和爸爸一起住。"
+     ],
+     [
+      "Los jueves me levanto a las seis.",
+      "每周四我六点起床。"
+     ],
+     [
+      "Me ducho y luego desayuno con él.",
+      "我洗个澡，然后和爸爸一起吃早饭。"
+     ],
+     [
+      "Siempre tengo papel y un lápiz.",
+      "我总是备着纸和一支铅笔。"
+     ],
+     [
+      "A las nueve dibujo en el jardín.",
+      "九点我在花园里画画。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "En el jardín hay un árbol.",
+      "花园里有一棵树。"
+     ],
+     [
+      "Hoy hay un pájaro gris en el árbol.",
+      "今天树上有一只灰色的小鸟。"
+     ],
+     [
+      "A veces dibujo flores.",
+      "我有时画花。"
+     ],
+     [
+      "Hoy dibujo el pájaro.",
+      "今天我画这只小鸟。"
+     ],
+     [
+      "Mi padre mira mi dibujo.",
+      "爸爸看了看我的画。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Ahora es la una y media.",
+      "现在是一点半。"
+     ],
+     [
+      "Mi padre y yo comemos en la cocina.",
+      "我和爸爸在厨房吃饭。"
+     ],
+     [
+      "Mi padre mira la mesa.",
+      "爸爸看了看桌子。"
+     ],
+     [
+      "—¿Dónde está el dibujo, Marta?",
+      "——玛尔塔，画在哪儿？"
+     ],
+     [
+      "—En el sofá.",
+      "——在沙发上。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "A las seis llega mi hermana Ana.",
+      "六点，我姐姐安娜到了。"
+     ],
+     [
+      "Bajo la escalera con el dibujo.",
+      "我拿着画走下楼梯。"
+     ],
+     [
+      "—Mira, Ana. Es para ti.",
+      "——安娜，你看。这是给你的。"
+     ],
+     [
+      "Ana mira el papel.",
+      "安娜看着那张纸。"
+     ],
+     [
+      "—¡Es el pájaro del jardín!",
+      "——是花园里的那只小鸟！"
+     ]
     ]
-   },
-   {
-    "t": "o",
-    "a": "Me levanto a las siete y me ducho.",
-    "zh": "我七点起床，然后洗澡。"
    }
-  ]
- },
- "bank": [
-  {
-   "l": 1,
-   "t": "c",
-   "q": "¿___ vosotros a la profesora por la tarde?",
-   "o": [
-    "Llaman",
-    "Llamáis",
-    "Llamas"
-   ],
-   "e": "vosotros 用 -áis。-an 配第三人称复数，-as 配 tú。",
-   "a": 1
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "Mi hermana estudia y mis padres ___ en casa.",
-   "o": [
-    "trabaja",
-    "trabajamos",
-    "trabajan"
-   ],
-   "e": "父母是复数，用 -an。-amos 配我们，-a 配第三人称单数。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "—¿Tomáis café? —No, nosotros no ___ café.",
-   "o": [
-    "tomáis",
-    "toman",
-    "tomamos"
-   ],
-   "e": "答句主语是我们，用 -amos。-áis 配你们，-an 配第三人称复数。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "Mi padre cocina arroz. ¿Qué ___ tú en casa?",
-   "o": [
-    "cocino",
-    "cocina",
-    "cocinas"
-   ],
-   "e": "问的是 tú，用 -as。-o 配我，-a 配第三人称单数。",
-   "a": 2
-  },
-  {
-   "l": 1,
-   "t": "c",
-   "q": "¿Usted ___ este libro o ese?",
-   "o": [
-    "compra",
-    "compras",
-    "compran"
-   ],
-   "e": "usted 表示您，动词用 -a。-as 配 tú，-an 配复数。",
-   "a": 0
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "Por la mañana tú trabajas y yo ___ (estudiar).",
-   "a": [
-    "estudio"
-   ],
-   "e": "后半句主语是 yo，去掉 -ar 加 -o。别沿用前半句 tú 的词尾 -as。"
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "Mis hermanos no ___ (mirar) la película. Escuchan música.",
-   "a": [
-    "miran"
-   ],
-   "e": "主语 mis hermanos 是第三人称复数，mirar 要用 -an。no 已经放在动词前，空里只填变位后的动词。"
-  },
-  {
-   "l": 1,
-   "t": "f",
-   "q": "En casa, vosotros ___ (hablar) chino con vuestros padres.",
-   "a": [
-    "habláis"
-   ],
-   "e": "主语是 vosotros，hablar 的词尾用 -áis，á 上的重音符号要写出来。"
-  },
-  {
-   "l": 1,
-   "t": "tr",
-   "zh": "我下午给妈妈打电话，晚上和爸爸一起做饭。",
-   "a": [
-    "Por la tarde llamo a mi madre y por la noche cocino con mi padre.",
-    "Llamo a mi madre por la tarde y cocino con mi padre por la noche."
-   ],
-   "e": "两个动作都是我做的，用 llamo 和 cocino。给某人打电话用 llamar a，和某人一起做饭用 cocinar con。"
-  },
-  {
-   "l": 1,
-   "t": "tr",
-   "zh": "我和弟弟不在家做饭。我们买面包和奶酪。",
-   "a": [
-    "Mi hermano pequeño y yo no cocinamos en casa. Compramos pan y queso.",
-    "En casa, mi hermano pequeño y yo no cocinamos. Compramos pan y queso.",
-    "Mi hermano y yo no cocinamos en casa. Compramos pan y queso."
-   ],
-   "e": "我和弟弟合起来是我们，两个动词都用 -amos。只有做饭是否定的，把 no 放在 cocinamos 前。"
-  },
-  {
-   "l": 1,
-   "t": "o",
-   "a": "Mi profesora de español necesita un teléfono.",
-   "zh": "我的西语老师需要一部电话。",
-   "e": "de español 跟在 profesora 后面，说明她教什么。主语是一位老师，necesitar 用单数 necesita。"
-  },
-  {
-   "l": 1,
-   "t": "o",
-   "a": "Mi hermano mayor no estudia en la universidad.",
-   "zh": "我哥哥不在大学读书。",
-   "e": "mi hermano mayor 是第三人称单数，用 estudia。否定词 no 紧放在动词前，en la universidad 说明地点。"
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "¿Vosotros ___ la puerta o la ventana?",
-   "o": [
-    "abrís",
-    "abréis",
-    "abren"
-   ],
-   "e": "这里的你们用 -ís。-éis 配 -er，-en 配他们。",
-   "a": 0
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "¿Qué ___ vosotros con el arroz?",
-   "o": [
-    "bebís",
-    "bebéis",
-    "beben"
-   ],
-   "e": "beber 的你们用 -éis。-ís 配 -ir，-en 配他们。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "Tú escribes la carta y yo ___ a tu padre.",
-   "o": [
-    "respondemos",
-    "responde",
-    "respondo"
-   ],
-   "e": "后半句主语是 yo，用 -o。-e 配第三人称单数，-emos 配我们。",
-   "a": 2
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "Mis padres ___ en una casa pequeña. Mi hermana vive en la ciudad.",
-   "o": [
-    "viven",
-    "vive",
-    "vivís"
-   ],
-   "e": "父母是复数，用 viven。vive 配单数，vivís 配 vosotros。",
-   "a": 0
-  },
-  {
-   "l": 2,
-   "t": "c",
-   "q": "En clase, usted ___ agua, no café.",
-   "o": [
-    "beben",
-    "bebe",
-    "bebes"
-   ],
-   "e": "usted 用第三人称单数 -e。-es 配 tú，-en 配第三人称复数。",
-   "a": 1
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "Mi hermano y yo ___ (escribir) en español. Mis padres escriben en chino.",
-   "a": [
-    "escribimos"
-   ],
-   "e": "我和哥哥合起来是 nosotros。escribir 是 -ir 动词，词尾用 -imos。别套用 -er 动词的 -emos。"
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "Vosotros ___ (responder) a la profesora y ella escribe.",
-   "a": [
-    "respondéis"
-   ],
-   "e": "responder 是 -er 动词，vosotros 用 -éis。-ís 是 -ir 动词的对应词尾，重音符号也别漏。"
-  },
-  {
-   "l": 2,
-   "t": "f",
-   "q": "—¿Hay leche en casa? —___ (creer, yo) que no.",
-   "a": [
-    "Creo"
-   ],
-   "e": "yo 的词尾是 -o，所以用 creo。creo que no 表示我想没有，保留 que 才能接 no。"
-  },
-  {
-   "l": 2,
-   "t": "tr",
-   "zh": "你们（用 vosotros）读西语书，也用西语写信。",
-   "a": [
-    "Leéis libros en español y escribís cartas en español.",
-    "Vosotros leéis libros en español y también escribís cartas en español."
-   ],
-   "e": "这里同是 vosotros，leer 是 -er，用 leéis，escribir 是 -ir，用 escribís。两个词尾的元音容易混。"
-  },
-  {
-   "l": 2,
-   "t": "tr",
-   "zh": "你姐姐在厨房吃饭，还是在客厅吃？",
-   "a": [
-    "¿Tu hermana mayor come en la cocina o en el salón?",
-    "¿Come tu hermana mayor en la cocina o en el salón?",
-    "¿Tu hermana come en la cocina o en el salón?"
-   ],
-   "e": "吃饭的是你姐姐，用第三人称单数 come。comes 是直接问你吃不吃。两个地点用 o 连接，第二个地点前也保留 en。"
-  },
-  {
-   "l": 2,
-   "t": "o",
-   "a": "Nuestro hijo aprende a leer en español.",
-   "zh": "我们的儿子在学用西语阅读。",
-   "e": "主语是一个人，aprender 用 aprende。学做某事要用 aprender a 加动词原形，a 不能漏。"
-  },
-  {
-   "l": 2,
-   "t": "o",
-   "a": "No abrimos la ventana de tu dormitorio.",
-   "zh": "我们不开你卧室的窗。",
-   "e": "abrir 配 nosotros 用 -imos，主语可以省略，否定词放在 abrimos 前。de tu dormitorio 修饰 ventana。"
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "¿Vosotros ___ por la mañana o por la noche?",
-   "o": [
-    "os ducháis",
-    "nos duchamos",
-    "te duchas"
-   ],
-   "e": "vosotros 配 os 和 -áis。nos 配我们，te 配 tú。",
-   "a": 0
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Mis primos ___ y luego desayunan juntos.",
-   "o": [
-    "me levanto",
-    "se levantan",
-    "te levantas"
-   ],
-   "e": "表兄弟是第三人称复数，配 se 和 -an。te 配 tú，me 配 yo。",
-   "a": 1
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Yo desayuno primero. Tú ___ primero y luego desayunas.",
-   "o": [
-    "te vistes",
-    "se viste",
-    "te vestes"
-   ],
-   "e": "tú 配 te，词干 e 变 i。se viste 配第三人称单数。",
-   "a": 0
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "Mis abuelos cenan y luego ___.",
-   "o": [
-    "se acuesta",
-    "se acuestan",
-    "se acostan"
-   ],
-   "e": "复数用 -an，o 变 ue。acostan 没变干，acuesta 是单数。",
-   "a": 1
-  },
-  {
-   "l": 3,
-   "t": "c",
-   "q": "¿___ vosotros cocinar para la cena?",
-   "o": [
-    "Pueden",
-    "Podéis",
-    "Puedéis"
-   ],
-   "e": "vosotros 用 -éis，词干 o 不变。pueden 配他们。",
-   "a": 1
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "En mi casa, yo me ducho por la noche y mis hermanos ___ (ducharse) por la mañana.",
-   "a": [
-    "se duchan"
-   ],
-   "e": "后半句是兄弟们自己洗澡，代词用 se，动词用 duchan。别照搬前半句 yo 的 me。"
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "Mis abuelos duermen en el salón y nosotros ___ (dormir) en el dormitorio.",
-   "a": [
-    "dormimos"
-   ],
-   "e": "nosotros 的重音落在词尾，dormir 保留 o，用 dormimos。前半句的 duermen 配第三人称复数，才变成 ue。"
-  },
-  {
-   "l": 3,
-   "t": "f",
-   "q": "—¿Quieres agua? —No, ___ (querer, yo) un zumo.",
-   "a": [
-    "quiero"
-   ],
-   "e": "问句用 tú 的 quieres，答句换成 yo 的 quiero。两种人称都要把 e 变成 ie。"
-  },
-  {
-   "l": 3,
-   "t": "tr",
-   "zh": "我先吃早饭，然后穿衣服。",
-   "a": [
-    "Primero desayuno y luego me visto.",
-    "Desayuno primero y luego me visto."
-   ],
-   "e": "desayunar 直接变成 desayuno。穿衣服用 vestirse，主语是我，要加 me，并把词干 e 变成 i。"
-  },
-  {
-   "l": 3,
-   "t": "tr",
-   "zh": "你们（用 vosotros）起得早，但不在家吃早饭。",
-   "a": [
-    "Os levantáis temprano, pero no desayunáis en casa.",
-    "Vosotros os levantáis temprano, pero no desayunáis en casa."
-   ],
-   "e": "起床用 os levantáis，os 对应 vosotros。吃早饭用 desayunáis，直接在前面加 no，别再带 os。"
-  },
-  {
-   "l": 3,
-   "t": "o",
-   "a": "Mi madre pide un zumo para el almuerzo.",
-   "zh": "妈妈午饭时点一杯果汁。",
-   "e": "主语 mi madre 是第三人称单数，pedir 的 e 变成 i，写成 pide。almuerzo 是午饭，别和 cena 混淆。"
-  },
-  {
-   "l": 3,
-   "t": "o",
-   "a": "Mi hermano pequeño no se acuesta temprano.",
-   "zh": "我弟弟上床睡觉的时间不早。",
-   "e": "主语是第三人称单数，acostarse 用 se acuesta，词干 o 变 ue。否定时按 no、se、动词的顺序排列。"
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "Llamo a mi madre ___ una y cuarto de la tarde.",
-   "o": [
-    "a la",
-    "a los",
-    "a las"
-   ],
-   "e": "动作发生的时间用 a。一点用阴性单数 la，加了分钟也一样。",
-   "a": 0
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "—¿A qué hora abre la tienda? —Abre a las ___ de la mañana. (8:45)",
-   "o": [
-    "nueve menos cuarto",
-    "ocho menos cuarto",
-    "ocho y cuarto"
-   ],
-   "e": "8:45 是九点差一刻。后两项分别是 7:45 和 8:15。",
-   "a": 0
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "—¿Trabajas en casa? —Sí, ___, pero no todos los días.",
-   "o": [
-    "nunca",
-    "a veces",
-    "todos los días"
-   ],
-   "e": "Sí 与 nunca 矛盾，后面又排除了每天，只有 a veces 表示有时。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "Siempre desayuno en la oficina. ___ desayuno en casa.",
-   "o": [
-    "A veces",
-    "Nunca",
-    "Siempre"
-   ],
-   "e": "早餐总在办公室吃，在家就一次也没有，用 nunca。另两项都表示在家吃过。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "c",
-   "q": "Mi hermana nunca ___ a las seis. Se levanta siempre a las ocho.",
-   "o": [
-    "se levantan",
-    "se levanta",
-    "no se levanta"
-   ],
-   "e": "nunca 在动词前已表否定。姐姐是单数，用 se levanta。",
-   "a": 1
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "El almuerzo es a la una y ___ (13:30).",
-   "a": [
-    "media",
-    "treinta"
-   ],
-   "e": "13:30 是下午一点半。media 指半小时，也可以直接用 treinta 表示三十分。cuarto 只有十五分。"
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "Son las dos y diez ___ la tarde.",
-   "a": [
-    "de"
-   ],
-   "e": "几点几分后面用 de la tarde 说明是下午。por la tarde 用来泛指下午这个时段。"
-  },
-  {
-   "l": 4,
-   "t": "f",
-   "q": "Mis padres ___ cenan nunca a las ocho. Siempre cenan a las nueve.",
-   "a": [
-    "no"
-   ],
-   "e": "nunca 在 cenan 后，动词前要加 no，两者一起表示从不。把 nunca 移到动词前时才可以直接用它表否定。"
-  },
-  {
-   "l": 4,
-   "t": "tr",
-   "zh": "电影一点整开始。",
-   "a": [
-    "La película empieza a la una en punto.",
-    "A la una en punto empieza la película."
-   ],
-   "e": "开始时间用 a，一点用单数 la una，en punto 表示整点。es la una 用来报现在的钟点。"
-  },
-  {
-   "l": 4,
-   "t": "tr",
-   "zh": "我有时在家吃午饭，但从不在家吃晚饭。",
-   "a": [
-    "A veces almuerzo en casa, pero nunca ceno en casa.",
-    "Almuerzo a veces en casa, pero no ceno nunca en casa."
-   ],
-   "e": "a veces 是有时，nunca 是从不。nunca 在 ceno 前时可直接否定，放在 ceno 后时，动词前需要 no。"
-  },
-  {
-   "l": 4,
-   "t": "o",
-   "a": "Ahora son las seis y diez de la mañana.",
-   "zh": "现在是早上六点十分。",
-   "e": "六点用复数 son las seis，y diez 是加十分钟。de la mañana 跟在钟点后，说明是早上。"
-  },
-  {
-   "l": 4,
-   "t": "o",
-   "a": "En esta tienda, no compro nunca pan.",
-   "p": [
-    "En esta tienda,",
-    "no",
-    "compro",
-    "nunca",
-    "pan."
-   ],
-   "zh": "我从不在这家店买面包。",
-   "e": "nunca 放在 compro 后面时，no 要在动词前面。漏了 no，就不能在这个句子里用后置的 nunca。"
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "Llamo al médico ___ próximo jueves.",
-   "o": [
-    "la",
-    "los",
-    "el"
-   ],
-   "e": "下周四指具体一天，jueves 是阳性，用 el。los 表复数，la 表阴性。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "Todos ___ estudio con mi hermana.",
-   "o": [
-    "el miércoles",
-    "las miércoles",
-    "los miércoles"
-   ],
-   "e": "todos 配阳性复数 los。miércoles 复数不添词尾。",
-   "a": 2
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "Cenamos en casa de mi padre ___, pero el lunes cenamos en nuestra casa.",
-   "o": [
-    "las domingos",
-    "los domingos",
-    "los domingo"
-   ],
-   "e": "每周日用 los domingos，名词加 -s，冠词用阳性。",
-   "a": 1
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "—¿La clase es hoy? —No, hoy ___ y la clase es el martes.",
-   "o": [
-    "es los lunes",
-    "es lunes",
-    "son lunes"
-   ],
-   "e": "报今天的星期用单数 es，后面直接接星期名。los lunes 表示每周一。",
-   "a": 1
-  },
-  {
-   "l": 5,
-   "t": "c",
-   "q": "El ___ tiene dos días: sábado y domingo.",
-   "o": [
-    "fin de semana",
-    "domingo",
-    "viernes"
-   ],
-   "e": "fin de semana 是周末，包括周六和周日。另两项都只指一天。",
-   "a": 0
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "Este miércoles no hay clase, pero ___ próximo sí.",
-   "a": [
-    "el"
-   ],
-   "e": "el próximo 指下一个周三。前面已经说了 miércoles，后面可以省略星期名。冠词仍然用阳性单数 el。"
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "Todos los ___ (sábado), mi abuela cocina para la familia.",
-   "a": [
-    "sábados"
-   ],
-   "e": "todos los 表示每周都如此，sábado 要加 -s，原来的重音符号要保留。"
-  },
-  {
-   "l": 5,
-   "t": "f",
-   "q": "Hoy es jueves. Mañana es ___.",
-   "a": [
-    "viernes"
-   ],
-   "e": "jueves 是周四，后一日是 viernes。报明天是星期几时，星期名前直接用 es。"
-  },
-  {
-   "l": 5,
-   "t": "tr",
-   "zh": "这个星期四下午我和姐姐一起喝咖啡。",
-   "a": [
-    "El jueves por la tarde tomo café con mi hermana mayor.",
-    "Tomo café con mi hermana mayor el jueves por la tarde.",
-    "El jueves por la tarde tomo un café con mi hermana."
-   ],
-   "e": "具体的一次约定用 el jueves，每周四才用 los jueves。por la tarde 补充说明是在下午。"
-  },
-  {
-   "l": 5,
-   "t": "tr",
-   "zh": "我们每周二在家学西语，每周五和家人说西语。",
-   "a": [
-    "Los martes estudiamos español en casa y los viernes hablamos español con la familia.",
-    "Estudiamos español en casa los martes y hablamos español con nuestra familia los viernes."
-   ],
-   "e": "两件事都每周重复，用 los martes 和 los viernes。这两个星期名的单复数写法相同，靠冠词表示区别。"
-  },
-  {
-   "l": 5,
-   "t": "o",
-   "a": "El próximo domingo comemos con nuestros abuelos.",
-   "zh": "下周日我们和爷爷奶奶一起吃饭。",
-   "e": "el próximo domingo 指下一个周日，直接放句首，不加介词。换成 los domingos 就是每周日。"
-  },
-  {
-   "l": 5,
-   "t": "o",
-   "a": "Mi hermano mayor trabaja de lunes a viernes.",
-   "zh": "我哥哥从周一到周五上班。",
-   "e": "de lunes a viernes 表示从周一到周五，这种起止时间的表达中两个星期名前都省冠词。"
   }
  ]
 }
