@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
@@ -527,32 +528,30 @@ private fun Feedback(q: JsonObject, st: StepUi, onRetry: (() -> Unit)?) {
 }
 
 @Composable
-private fun Overlay(onDismiss: () -> Unit, content: @Composable () -> Unit) {
-    Box(Modifier.fillMaxSize().background(Color(0x99000000)).clickable(onClick = onDismiss), contentAlignment = Alignment.Center) {
-        Column(Modifier.padding(horizontal = up(12)).fillMaxWidth().pixelPanel().clickable(enabled = false) {}.padding(up(10))) { content() }
-    }
+private fun Overlay(onDismiss: () -> Unit, content: @Composable ColumnScope.(close: (() -> Unit) -> Unit) -> Unit) {
+    HydraulicSheet(onDismiss) { close -> content(close) }
 }
 
 @Composable
 private fun SkipDialog(bricks: List<Color>, onDismiss: () -> Unit, onSkip: () -> Unit, onLater: () -> Unit) {
-    Overlay(onDismiss) {
+    Overlay(onDismiss) { close ->
         Text("跳过这一课？", style = pixelStyle(16f))
         Spacer(Modifier.height(up(2)))
         Text("点下面这块砖，这一课照样砌上塔。", style = bodyStyle(13f, C.Sub))
         Spacer(Modifier.height(up(7)))
-        BrickButton(onSkip, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("跳过 · 直接砌上", style = pixelStyle(14f, Color.White, shadow = true)) }
+        BrickButton({ close(onSkip) }, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("跳过 · 直接砌上", style = pixelStyle(14f, Color.White, shadow = true)) }
         Spacer(Modifier.height(up(4)))
-        BrickButton(onLater, Modifier.fillMaxWidth().height(up(30)), colors = listOf(Color(0xFFE8D7B8), Color(0xFFD2BC96), Color(0xFFAE9672), Color(0xFF7E6A52))) {
+        BrickButton({ close(onLater) }, Modifier.fillMaxWidth().height(up(30)), colors = listOf(Color(0xFFE8D7B8), Color(0xFFD2BC96), Color(0xFFAE9672), Color(0xFF7E6A52))) {
             Text("以后再学 · 先留空位", style = pixelStyle(13f, C.Ink))
         }
         Spacer(Modifier.height(up(4)))
-        PixelButton(onDismiss, Modifier.fillMaxWidth().height(up(24)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }
+        PixelButton({ close {} }, Modifier.fillMaxWidth().height(up(24)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }
     }
 }
 
 @Composable
 private fun QuizResult(ok: Int, n: Int, pass: Boolean, bricks: List<Color>, onLay: () -> Unit, onLearn: () -> Unit, onHome: () -> Unit) {
-    Overlay({}) {
+    Overlay({}) { _ ->
         Text(if (pass) "小测通过！" else "还差一点", style = pixelStyle(17f, if (pass) C.Good else C.Bad))
         Spacer(Modifier.height(up(2)))
         Text("答对 $ok / $n 题" + if (pass) "，这块砖可以砌上了。" else "，要答对八成才算会了。", style = bodyStyle(14f))

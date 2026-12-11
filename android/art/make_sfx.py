@@ -54,4 +54,18 @@ for i in range(n):
     prev = prev + k * (rnd.uniform(-1, 1) - prev)
     out.append(prev * math.sin(math.pi * i / n))
 write('sfx_whoosh', out, 0.5)
+# hiss: hydraulic/pneumatic release - high-passed noise, quick attack, long tail
+n = int(0.34 * SR); lp = 0.0; out = []
+for i in range(n):
+    x = rnd.uniform(-1, 1); lp = lp + 0.35 * (x - lp)
+    out.append((x - lp) * min(1.0, i / 300) * (1 - i / n) ** 1.6)
+write('sfx_hiss', out, 0.45)
+# clunk: steel latch locking - two clicks over a low thump
+n = int(0.12 * SR); out = []
+for i in range(n):
+    t = i / SR
+    v = 0.8 * sq(110 * (1 - 0.4 * i / n), t) * env(i, n, r=0.4)
+    if i < 260 or 900 < i < 1100: v += 0.6 * sq(2400, t, 0.3)
+    out.append(v)
+write('sfx_clunk', out, 0.3)
 print('ok')

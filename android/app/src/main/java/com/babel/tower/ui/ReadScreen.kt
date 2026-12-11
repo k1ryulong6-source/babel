@@ -127,15 +127,10 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
 
 @Composable
 fun DropMenu(onClose: () -> Unit, items: List<Pair<String, () -> Unit>>) {
-    Box(
-        Modifier.fillMaxSize().background(Color(0x55000000)).clickable(remember { MutableInteractionSource() }, indication = null, onClick = onClose)
-            .windowInsetsPadding(WindowInsets.safeDrawing)
-    ) {
-        Column(Modifier.align(Alignment.TopEnd).padding(top = up(30), end = up(4)).width(up(120)).pixelPanel().padding(up(6))) {
-            items.forEach { (label, act) ->
-                PixelButton({ onClose(); act() }, Modifier.fillMaxWidth().height(up(22)).padding(bottom = up(1)), pal = Pal.Cream) {
-                    Text(label, style = pixelStyle(12f))
-                }
+    HydraulicSheet(onClose) { close ->
+        items.forEach { (label, act) ->
+            PixelButton({ close { act() } }, Modifier.fillMaxWidth().height(up(26)).padding(bottom = up(2)), pal = Pal.Cream) {
+                Text(label, style = pixelStyle(13f))
             }
         }
     }
@@ -145,8 +140,8 @@ fun DropMenu(onClose: () -> Unit, items: List<Pair<String, () -> Unit>>) {
 private fun ImportPanel(onCancel: () -> Unit, onSave: (String, String) -> Unit) {
     var title by remember { mutableStateOf("") }
     var text by remember { mutableStateOf("") }
-    Box(Modifier.fillMaxSize().background(Color(0x99000000)).windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
-        Column(Modifier.align(Alignment.Center).padding(up(6)).fillMaxWidth().pixelPanel().padding(up(9))) {
+    HydraulicSheet(onCancel) { close ->
+        run {
             Text("导入文章", style = pixelStyle(15f))
             Spacer(Modifier.height(up(4)))
             BasicTextField(title, { title = it }, singleLine = true, textStyle = bodyStyle(14f),
@@ -158,8 +153,8 @@ private fun ImportPanel(onCancel: () -> Unit, onSave: (String, String) -> Unit) 
                 decorationBox = { inner -> Box { if (text.isEmpty()) Text("把文章粘贴到这里", style = bodyStyle(14f, C.Dash)); inner() } })
             Spacer(Modifier.height(up(5)))
             Row(horizontalArrangement = Arrangement.spacedBy(up(4))) {
-                PixelButton(onCancel, Modifier.weight(1f).height(up(24)), pal = Pal.Cream) { Text("取消", style = pixelStyle(13f)) }
-                PixelButton({ onSave(title, text) }, Modifier.weight(1f).height(up(24)), enabled = text.isNotBlank()) { Text("开始读", style = pixelStyle(13f, Color.White, shadow = true)) }
+                PixelButton({ close {} }, Modifier.weight(1f).height(up(24)), pal = Pal.Cream) { Text("取消", style = pixelStyle(13f)) }
+                PixelButton({ close { onSave(title, text) } }, Modifier.weight(1f).height(up(24)), enabled = text.isNotBlank()) { Text("开始读", style = pixelStyle(13f, Color.White, shadow = true)) }
             }
         }
     }
@@ -223,15 +218,15 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
 private fun WordCard(model: AppModel, lang: String, word: String, e: DictEntry?, onClose: () -> Unit) {
     val sfx = LocalSfx.current
     val has = model.progress.hasCard(lang, word)
-    Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
-        Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(up(4)).pixelPanel().padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
+    HydraulicSheet(onClose, scrim = false) { close ->
+        run {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(word, style = pixelStyle(18f))
                 Spacer(Modifier.width(up(4)))
                 Text(e?.reading.orEmpty(), style = bodyStyle(13f, C.Sub), modifier = Modifier.weight(1f))
                 SpeakButton { model.speaker.say(word, lang) }
                 Spacer(Modifier.width(up(3)))
-                PixelButton(onClose, Modifier.size(up(20), up(18)), pal = Pal.Cream) { Text("×", style = pixelStyle(12f)) }
+                PixelButton({ close {} }, Modifier.size(up(20), up(18)), pal = Pal.Cream) { Text("×", style = pixelStyle(12f)) }
             }
             Spacer(Modifier.height(up(3)))
             if (e == null) Text("词库里没有这个词。", style = bodyStyle(14f, C.Sub))

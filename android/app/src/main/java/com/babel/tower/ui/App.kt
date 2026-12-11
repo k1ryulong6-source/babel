@@ -99,7 +99,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     var dir by remember { mutableStateOf(1) }
     val drawer = remember { Animatable(1f) }
 
-    /** Every page change is a drawer swap worked by the arm (see ArmDrawer). Sounds follow its keyframes. */
+    /** Every page change is a short slide; the machinery lives in the second-level menus (HydraulicSheet). */
     fun swap(d: Int, change: () -> Unit) {
         if (busy) return
         val old = stack.last()
@@ -109,14 +109,9 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
         dir = d
         leaving = old
         scope.launch {
+            model.sfx.play(Sound.Page)
             drawer.snapTo(0f)
-            val total = 1050
-            suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
-            to(Drawer.GRIP1); model.sfx.play(Sound.Tap)
-            to(Drawer.LET1); model.sfx.play(Sound.Whoosh, 0.7f)
-            to(Drawer.GRIP2); model.sfx.play(Sound.Tap)
-            to(Drawer.SEAT); model.sfx.play(Sound.Brick, 0.8f)
-            to(1f)
+            drawer.animateTo(1f, tween(280, easing = LinearEasing))
             leaving = null
             busy = false
         }
@@ -154,9 +149,8 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                     }
                 }
             }
-            val bricks = model.sceneBrick(model.progress.lang)
             val l = leaving
-            if (l != null) ArmDrawer(drawer.value, dir, bricks, old = { screen(l) }, new = { screen(stack.last()) })
+            if (l != null) PageSlide(drawer.value, dir, old = { screen(l) }, new = { screen(stack.last()) })
             else screen(stack.last())
         }
     }

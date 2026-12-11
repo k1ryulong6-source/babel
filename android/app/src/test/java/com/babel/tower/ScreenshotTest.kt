@@ -192,21 +192,20 @@ class ScreenshotTest {
         shot("16_done")
     }
 
-    @Test fun armLesson() {
+    @Test fun sheetMenu() {
         val m = model(); seed(m)
-        rule.mainClock.autoAdvance = false
-        rule.setContent { BabelApp(m) }
-        settle()
-        rule.onNodeWithText("砌砖").performClick()
-        frames("arm_lesson", 30, 40)
+        set(m) { HomeScreen(m, {}, { _, _ -> }, menuOpen = true) }
+        frames("sheet_menu", 28, 40)
+        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(width / 2f, 60f)) }
+        frames("sheet_menu_close", 12, 40)
     }
 
-    @Test fun armTab() {
-        val m = model(); seed(m)
-        rule.mainClock.autoAdvance = false
-        rule.setContent { BabelApp(m) }
+    @Test fun sheetSkip() {
+        val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
+        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }
+        until(10_000) { rule.onAllNodesWithText("跳过").fetchSemanticsNodes().isNotEmpty() }
         settle()
-        rule.onNodeWithText("课程").performClick()
-        frames("arm_tab", 30, 40)
+        rule.onNodeWithText("跳过").performClick()
+        frames("sheet_skip", 28, 40)
     }
 }

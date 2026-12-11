@@ -10,7 +10,7 @@ import com.babel.tower.R
 
 enum class Sound(val res: Int) {
     Tap(R.raw.sfx_tap), Page(R.raw.sfx_page), Correct(R.raw.sfx_correct), Wrong(R.raw.sfx_wrong),
-    Brick(R.raw.sfx_brick), Laid(R.raw.sfx_laid), Repair(R.raw.sfx_repair), Whoosh(R.raw.sfx_whoosh),
+    Brick(R.raw.sfx_brick), Laid(R.raw.sfx_laid), Repair(R.raw.sfx_repair), Whoosh(R.raw.sfx_whoosh), Hiss(R.raw.sfx_hiss), Clunk(R.raw.sfx_clunk),
 }
 
 /** Short 8-bit effects (synthesised by android/art/make_sfx.py). */

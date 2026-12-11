@@ -88,34 +88,24 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
 @Composable
 fun MenuPanel(model: AppModel, onClose: () -> Unit) {
     val p = model.progress
-    Box(
-        Modifier.fillMaxSize().background(Color(0x66000000))
-            .clickable(remember { MutableInteractionSource() }, indication = null, onClick = onClose)
-            .windowInsetsPadding(WindowInsets.safeDrawing),
-    ) {
-        Column(
-            Modifier.align(Alignment.TopEnd).padding(up(4)).width(up(132)).pixelPanel()
-                .clickable(remember { MutableInteractionSource() }, indication = null) {}
-                .padding(start = up(8), end = up(8), top = up(7), bottom = up(9)),
-        ) {
-            Text("语言", style = pixelStyle(12f, C.Sub))
-            Spacer(Modifier.height(up(3)))
-            Row(horizontalArrangement = Arrangement.spacedBy(up(3))) {
-                Langs.order.forEach { code ->
-                    val act = code == p.lang
-                    BrickButton(
-                        { p.setLanguage(code); onClose() }, Modifier.weight(1f).height(up(if (act) 26 else 22)),
-                        colors = model.sceneBrick(code),
-                    ) { Text(Langs.short(code), style = pixelStyle(13f, Color.White, shadow = true)) }
-                }
+    HydraulicSheet(onClose) { close ->
+        Text("语言", style = pixelStyle(12f, C.Sub))
+        Spacer(Modifier.height(up(3)))
+        Row(horizontalArrangement = Arrangement.spacedBy(up(3))) {
+            Langs.order.forEach { code ->
+                val act = code == p.lang
+                BrickButton(
+                    { p.setLanguage(code); close {} }, Modifier.weight(1f).height(up(if (act) 28 else 24)),
+                    colors = model.sceneBrick(code),
+                ) { Text(Langs.short(code), style = pixelStyle(13f, Color.White, shadow = true)) }
             }
-            Spacer(Modifier.height(up(6)))
-            Text("音效", style = pixelStyle(12f, C.Sub))
-            Spacer(Modifier.height(up(3)))
-            val on = model.sfx.enabled
-            PixelButton({ model.sfx.toggle() }, Modifier.fillMaxWidth().height(up(22)), pal = if (on) Pal.Green else Pal.Cream) {
-                Text(if (on) "开" else "关", style = pixelStyle(13f, if (on) Color.White else C.Ink, shadow = on))
-            }
+        }
+        Spacer(Modifier.height(up(6)))
+        Text("音效", style = pixelStyle(12f, C.Sub))
+        Spacer(Modifier.height(up(3)))
+        val on = model.sfx.enabled
+        PixelButton({ model.sfx.toggle() }, Modifier.fillMaxWidth().height(up(24)), pal = if (on) Pal.Green else Pal.Cream) {
+            Text(if (on) "开" else "关", style = pixelStyle(13f, if (on) Color.White else C.Ink, shadow = on))
         }
     }
 }
