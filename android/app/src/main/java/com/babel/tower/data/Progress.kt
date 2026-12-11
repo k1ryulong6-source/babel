@@ -33,6 +33,24 @@ class Progress(context: Context) {
         private set
     var cards by mutableStateOf(loadCards())
         private set
+    /** Lessons put off with 「以后再学」: they stay as empty slots until learned. */
+    var skipped by mutableStateOf(prefs.getStringSet("skipped", emptySet())!!.toSet())
+        private set
+
+    fun skip(lessonId: String) {
+        skipped = skipped + lessonId
+        prefs.edit().putStringSet("skipped", skipped).apply()
+    }
+
+    /** Adds words picked while reading; returns how many were new. */
+    fun addCards(newCards: List<ReviewCard>): Int {
+        val have = cards.map { it.lang + "|" + it.word }.toHashSet()
+        val fresh = newCards.filter { have.add(it.lang + "|" + it.word) }
+        if (fresh.isNotEmpty()) { cards = cards + fresh; saveCards() }
+        return fresh.size
+    }
+
+    fun hasCard(lang: String, word: String) = cards.any { it.lang == lang && it.word == word }
 
     fun today(): Long = LocalDate.now().toEpochDay()
 
@@ -47,6 +65,7 @@ class Progress(context: Context) {
 
     fun completeLesson(lessonId: String, newCards: List<ReviewCard>) {
         done = done + lessonId
+        if (lessonId in skipped) { skipped = skipped - lessonId; prefs.edit().putStringSet("skipped", skipped).apply() }
         val have = cards.map { it.lang + "|" + it.word }.toHashSet()
         cards = cards + newCards.filter { have.add(it.lang + "|" + it.word) }
         prefs.edit().putStringSet("done", done).apply()

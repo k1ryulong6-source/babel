@@ -2,24 +2,31 @@ package com.babel.tower
 
 import android.content.Context
 import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.click
 import androidx.test.core.app.ApplicationProvider
 import com.babel.tower.data.Lesson
-import com.babel.tower.data.ReviewCard
 import com.babel.tower.data.UnitInfo
 import com.babel.tower.ui.AppModel
+import com.babel.tower.ui.BabelApp
 import com.babel.tower.ui.CourseScreen
 import com.babel.tower.ui.DictScreen
 import com.babel.tower.ui.DoneScreen
 import com.babel.tower.ui.HomeScreen
 import com.babel.tower.ui.LessonScreen
+import com.babel.tower.ui.LocalSfx
 import com.babel.tower.ui.PixelRoot
+import com.babel.tower.ui.ReadScreen
+import com.babel.tower.ui.ReaderScreen
 import com.babel.tower.ui.ReviewScreen
 import com.github.takahirom.roborazzi.captureRoboImage
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 import org.junit.Test
@@ -28,7 +35,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
-/** Renders each screen on the JVM and writes PNGs to build/shots (no emulator needed). */
+/** Renders each screen on the JVM and writes PNGs (and animation frames) to build/shots. No emulator needed. */
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [34], qualifiers = "w400dp-h866dp-xxhdpi")
@@ -44,22 +51,45 @@ class ScreenshotTest {
         return m
     }
 
-    private fun seed(m: AppModel) {
+    /** Lays the first [n] lessons of the first ja unit; their words are due today. */
+    private fun seed(m: AppModel, n: Int = 3) {
         val today = m.progress.today()
         val u = m.units("ja").first()
         runBlocking {
-            val lessons = m.repo.loadUnit(u)!!.lessons
-            lessons.take(2).forEach { l ->
-                val cards = com.babel.tower.ui.cardsFor(m, u, l).map { it.copy(due = today) }
-                m.progress.completeLesson(l.id, cards)
+            m.repo.loadUnit(u)!!.lessons.take(n).forEach { l ->
+                m.progress.completeLesson(l.id, com.babel.tower.ui.cardsFor(m, u, l).map { it.copy(due = today) })
             }
         }
     }
 
+    private fun set(m: AppModel, content: @Composable () -> Unit) {
+        rule.mainClock.autoAdvance = false
+        rule.setContent { CompositionLocalProvider(LocalSfx provides m.sfx) { PixelRoot { content() } } }
+    }
+
+    private fun until(timeoutMs: Long, cond: () -> Boolean) {
+        val end = System.currentTimeMillis() + timeoutMs
+        while (!cond()) {
+            check(System.currentTimeMillis() < end) { "timed out" }
+            rule.mainClock.advanceTimeBy(100); Thread.sleep(20); rule.waitForIdle()
+        }
+    }
+
+    private fun settle(ms: Long = 600) {
+        repeat((ms / 100).toInt()) { rule.mainClock.advanceTimeBy(100); Thread.sleep(15); rule.waitForIdle() }
+    }
+
     private fun shot(name: String) {
-        rule.waitForIdle()
-        rule.mainClock.advanceTimeBy(1500)
+        settle()
         rule.onRoot().captureRoboImage("$out/$name.png")
+    }
+
+    private fun frames(name: String, n: Int, stepMs: Long) {
+        for (i in 0 until n) {
+            rule.mainClock.advanceTimeBy(stepMs)
+            rule.waitForIdle()
+            rule.onRoot().captureRoboImage("$out/frames/$name/%03d.png".format(i))
+        }
     }
 
     private fun unitAndLesson(m: AppModel, unitIdx: Int, lessonIdx: Int): Pair<UnitInfo, Lesson> = runBlocking {
@@ -69,68 +99,105 @@ class ScreenshotTest {
 
     @Test fun home() {
         val m = model(); seed(m)
-        rule.setContent { PixelRoot { HomeScreen(m, {}, { _, _ -> }) } }
-        shot("01_home_ja")
+        set(m) { HomeScreen(m, {}, { _, _ -> }) }
+        shot("01_home")
+        frames("home", 30, 100)
+    }
+
+    @Test fun homeMenu() {
+        val m = model(); seed(m)
+        set(m) { HomeScreen(m, {}, { _, _ -> }, menuOpen = true) }
+        shot("02_home_menu")
     }
 
     @Test fun homeOtherLangs() {
         val m = model("es")
-        rule.setContent { PixelRoot { HomeScreen(m, {}, { _, _ -> }) } }
-        shot("02_home_es")
+        set(m) { HomeScreen(m, {}, { _, _ -> }) }
+        shot("03_home_es")
         m.progress.setLanguage("en")
-        shot("03_home_en")
+        shot("04_home_en")
     }
 
     @Test fun course() {
         val m = model(); seed(m)
-        rule.setContent { PixelRoot { CourseScreen(m, {}, { _, _ -> }) } }
-        shot("04_course")
+        set(m) { CourseScreen(m, {}, { _, _ -> }) }
+        shot("05_course")
     }
 
     @Test fun lessonReading() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        rule.setContent { PixelRoot { LessonScreen(m, u, 2, {}, {}, startPage = 3) } }
-        rule.waitForIdle(); rule.mainClock.advanceTimeBy(500)
-        shot("05_lesson_reading")
+        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }
+        until(10_000) { rule.onAllNodesWithText("看译文").fetchSemanticsNodes().isNotEmpty() }
+        shot("06_lesson_reading")
         rule.onNodeWithText("看译文").performClick()
         rule.onNodeWithText("A").performClick()
-        shot("06_lesson_answered")
+        shot("07_lesson_answered")
     }
 
     @Test fun lessonTeach() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        rule.setContent { PixelRoot { LessonScreen(m, u, 2, {}, {}, startPage = 9) } }
-        shot("07_lesson_teach")
+        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 9) }
+        until(10_000) { rule.onAllNodesWithText("例句").fetchSemanticsNodes().isNotEmpty() }
+        shot("08_lesson_teach")
     }
 
     @Test fun lessonTranslate() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        rule.setContent { PixelRoot { LessonScreen(m, u, 2, {}, {}, startPage = 19) } }
-        rule.waitForIdle(); rule.mainClock.advanceTimeBy(500)
+        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 19) }
+        until(10_000) { rule.onAllNodesWithText("在这里输入").fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithText("在这里输入").performTextInput("資金が足りないので、会社は海外から撤退した。")
         rule.onNodeWithText("检查").performClick()
-        shot("08_lesson_feedback")
+        shot("09_lesson_feedback")
+        rule.onNodeWithText("跳过").performClick()
+        shot("10_skip")
     }
 
     @Test fun review() {
         val m = model(); seed(m)
-        rule.setContent { PixelRoot { ReviewScreen(m, {}) } }
-        shot("09_review")
+        set(m) { ReviewScreen(m, {}) }
+        shot("11_review")
         rule.onNodeWithText("看答案").performClick()
-        shot("10_review_answer")
+        shot("12_review_answer")
+    }
+
+    @Test fun reading() {
+        val m = model()
+        set(m) { ReadScreen(m, {}, {}, {}) }
+        until(10_000) { m.articles.of("ja").isNotEmpty() }
+        shot("13_read")
+    }
+
+    @Test fun reader() {
+        val m = model()
+        val a = m.articles.add("ja", "社内通知", "本社は、事業拡大に伴い、五月七日をもって新宿の新オフィスへ移転いたします。移転にあたり、旧オフィスは使用できなくなります。期間中はご不便をおかけしますが、ご了承ください。")
+        set(m) { ReaderScreen(m, a.id, {}) }
+        until(20_000) { rule.onAllNodesWithText("开词库…").fetchSemanticsNodes().isEmpty() }
+        settle()
+        rule.onNodeWithText(a.text, substring = true).performTouchInput { click(androidx.compose.ui.geometry.Offset(width * 0.62f, 30f)) }
+        shot("14_reader_word")
     }
 
     @Test fun dict() {
         val m = model()
-        rule.setContent { PixelRoot { DictScreen(m, {}, initial = "警") } }
-        rule.waitUntil(20_000) { rule.onAllNodesWithText("正在打开词库…").fetchSemanticsNodes().isEmpty() }
-        shot("11_dict")
+        set(m) { DictScreen(m, {}, initial = "警") }
+        until(20_000) { rule.onAllNodesWithText("正在打开词库…").fetchSemanticsNodes().isEmpty() }
+        shot("15_dict")
     }
 
     @Test fun done() {
-        val m = model(); val (u, l) = unitAndLesson(m, 0, 2)
-        rule.setContent { PixelRoot { DoneScreen(m, u, l, {}, animate = false) } }
-        rule.waitUntil(20_000) { l.id in m.progress.done }
-        shot("12_done")
+        val m = model(); seed(m, 2); val (u, l) = unitAndLesson(m, 0, 2)
+        set(m) { DoneScreen(m, u, l, {}) }
+        frames("build", 45, 100)
+        settle(1500)
+        shot("16_done")
+    }
+
+    @Test fun wipe() {
+        val m = model(); seed(m)
+        rule.mainClock.autoAdvance = false
+        rule.setContent { BabelApp(m) }
+        settle()
+        rule.onNodeWithText("砌砖").performClick()
+        frames("wipe", 14, 60)
     }
 }

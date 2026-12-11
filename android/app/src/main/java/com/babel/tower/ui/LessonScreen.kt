@@ -41,6 +41,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextOverflow
 import com.babel.tower.data.Lesson
+import com.babel.tower.data.Sound
 import com.babel.tower.data.UnitInfo
 import com.babel.tower.data.arr
 import com.babel.tower.data.int
@@ -110,7 +111,10 @@ private fun orderText(q: JsonObject, s: StepUi): String {
 fun needsAnswer(q: JsonObject?, s: StepUi) = q != null && !s.submitted
 
 @Composable
-fun LessonScreen(model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int = 0) {
+fun LessonScreen(
+    model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int = 0,
+    exitOnly: Boolean = false, onExitQuiz: () -> Unit = {}, onRestart: () -> Unit = {},
+) {
     var lesson by remember { mutableStateOf<Lesson?>(null) }
     LaunchedEffect(unit.id, index) { lesson = model.repo.loadUnit(unit)?.lessons?.getOrNull(index) }
     val l = lesson
@@ -119,14 +123,22 @@ fun LessonScreen(model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Uni
         if (l == null) {
             Text("正在搬砖…", style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
         } else {
-            LessonBody(model, unit, l, onClose, onFinish, startPage)
+            LessonBody(model, unit, l, onClose, onFinish, startPage, exitOnly, onExitQuiz, onRestart)
         }
     }
 }
 
 @Composable
-private fun LessonBody(model: AppModel, unit: UnitInfo, lesson: Lesson, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int) {
-    val steps = remember(lesson.id) { lesson.raw.arr("steps")?.mapNotNull { it as? JsonObject }.orEmpty() }
+private fun LessonBody(
+    model: AppModel, unit: UnitInfo, lesson: Lesson, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int,
+    exitOnly: Boolean, onExitQuiz: () -> Unit, onRestart: () -> Unit,
+) {
+    val sfx = LocalSfx.current
+    val steps = remember(lesson.id, exitOnly) {
+        val all = lesson.raw.arr("steps")?.mapNotNull { it as? JsonObject }.orEmpty()
+        if (!exitOnly) all else all.filter { it.s("sec") == "exit" }.ifEmpty { all.filter { questionOf(it) != null }.takeLast(5) }
+    }
+    var result by remember { mutableStateOf<Pair<Int, Int>?>(null) }
     val states = remember(lesson.id) { List(steps.size) { StepUi() } }
     var page by remember(lesson.id) { mutableIntStateOf(startPage.coerceIn(0, maxOf(0, steps.size - 1))) }
     var skipAsk by remember { mutableStateOf(false) }
@@ -148,8 +160,10 @@ private fun LessonBody(model: AppModel, unit: UnitInfo, lesson: Lesson, onClose:
             Text("${page + 1}/${steps.size}", style = pixelStyle(11f, Color.White, shadow = true))
         }
         Row(Modifier.fillMaxWidth().padding(horizontal = up(6), vertical = up(3)), verticalAlignment = Alignment.CenterVertically) {
-            Text(lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
-            Text("跳过", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true), modifier = Modifier.clickable { skipAsk = true }.padding(up(2)))
+            Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            if (!exitOnly) BrickButton({ skipAsk = true }, Modifier.height(up(18)), colors = model.sceneBrick(lang)) {
+                Text("跳过", style = pixelStyle(11f, Color.White, shadow = true))
+            }
         }
         key(page) {
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(6))) {
@@ -181,15 +195,20 @@ private fun LessonBody(model: AppModel, unit: UnitInfo, lesson: Lesson, onClose:
             val label = when {
                 waiting && isChoice -> "先选一个"
                 waiting -> "检查"
+                last && exitOnly -> "交卷"
                 last -> "砌上这块砖"
                 else -> "继续"
             }
             PixelButton(
                 {
                     when {
-                        waiting && q != null -> evaluate(q, st)
+                        waiting && q != null -> { evaluate(q, st); sfx?.play(if (st.correct == true) Sound.Correct else Sound.Wrong) }
+                        last && exitOnly -> {
+                            val qs = steps.indices.filter { questionOf(steps[it]) != null }
+                            result = qs.count { states[it].correct == true } to qs.size
+                        }
                         last -> onFinish(lesson)
-                        else -> page++
+                        else -> { page++; sfx?.play(Sound.Page) }
                     }
                 },
                 Modifier.weight(0.62f).height(up(28)), enabled = canCheck,
@@ -197,7 +216,16 @@ private fun LessonBody(model: AppModel, unit: UnitInfo, lesson: Lesson, onClose:
             ) { Text(label, style = pixelStyle(14f, Color.White, shadow = true)) }
         }
     }
-    if (skipAsk) SkipDialog(onDismiss = { skipAsk = false }, onSkip = { skipAsk = false; onFinish(lesson) }, onLater = { skipAsk = false; onClose() })
+    if (skipAsk) SkipDialog(
+        model.sceneBrick(lang),
+        onDismiss = { skipAsk = false },
+        onSkip = { skipAsk = false; onFinish(lesson) },
+        onLater = { skipAsk = false; model.progress.skip(lesson.id); onClose() },
+    )
+    result?.let { (ok, n) ->
+        val pass = n == 0 || ok * 5 >= n * 4
+        QuizResult(ok, n, pass, model.sceneBrick(lang), onLay = { onFinish(lesson) }, onLearn = onRestart, onHome = onClose)
+    }
 }
 
 @Composable
@@ -356,6 +384,7 @@ private fun InputBox(value: String, onChange: (String) -> Unit, enabled: Boolean
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
+    val sfx = LocalSfx.current
     val t = q.s("t")
     q.s("say")?.let { say ->
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = up(4))) {
@@ -403,7 +432,7 @@ private fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
                     else -> Pal.Cream
                 }
                 PixelButton(
-                    { if (!st.submitted) { st.choice = i; st.correct = i == ans; st.submitted = true } },
+                    { if (!st.submitted) { st.choice = i; st.correct = i == ans; st.submitted = true; sfx?.play(if (i == ans) Sound.Correct else Sound.Wrong) } },
                     Modifier.fillMaxWidth().heightIn(min = up(24)).padding(bottom = up(3)), pal = pal,
                     raised = !(st.submitted && (i == ans || i == st.choice)),
                 ) {
@@ -498,16 +527,42 @@ private fun Feedback(q: JsonObject, st: StepUi, onRetry: (() -> Unit)?) {
 }
 
 @Composable
-private fun SkipDialog(onDismiss: () -> Unit, onSkip: () -> Unit, onLater: () -> Unit) {
+private fun Overlay(onDismiss: () -> Unit, content: @Composable () -> Unit) {
     Box(Modifier.fillMaxSize().background(Color(0x99000000)).clickable(onClick = onDismiss), contentAlignment = Alignment.Center) {
-        Column(Modifier.padding(horizontal = up(12)).fillMaxWidth().pixelPanel().clickable(enabled = false) {}.padding(up(9))) {
-            ForemanSays { Text("这一课要跳过吗？", style = bodyStyle(15f, bold = true)) }
-            Spacer(Modifier.height(up(6)))
-            PixelButton(onSkip, Modifier.fillMaxWidth().height(up(26))) { Text("我已经会了，直接砌上", style = pixelStyle(13f, Color.White, shadow = true)) }
-            Spacer(Modifier.height(up(3)))
-            PixelButton(onLater, Modifier.fillMaxWidth().height(up(26)), pal = Pal.Cream) { Text("以后再学", style = pixelStyle(13f)) }
-            Spacer(Modifier.height(up(3)))
-            PixelButton(onDismiss, Modifier.fillMaxWidth().height(up(26)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }
+        Column(Modifier.padding(horizontal = up(12)).fillMaxWidth().pixelPanel().clickable(enabled = false) {}.padding(up(10))) { content() }
+    }
+}
+
+@Composable
+private fun SkipDialog(bricks: List<Color>, onDismiss: () -> Unit, onSkip: () -> Unit, onLater: () -> Unit) {
+    Overlay(onDismiss) {
+        Text("跳过这一课？", style = pixelStyle(16f))
+        Spacer(Modifier.height(up(2)))
+        Text("点下面这块砖，这一课照样砌上塔。", style = bodyStyle(13f, C.Sub))
+        Spacer(Modifier.height(up(7)))
+        BrickButton(onSkip, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("跳过 · 直接砌上", style = pixelStyle(14f, Color.White, shadow = true)) }
+        Spacer(Modifier.height(up(4)))
+        BrickButton(onLater, Modifier.fillMaxWidth().height(up(30)), colors = listOf(Color(0xFFE8D7B8), Color(0xFFD2BC96), Color(0xFFAE9672), Color(0xFF7E6A52))) {
+            Text("以后再学 · 先留空位", style = pixelStyle(13f, C.Ink))
+        }
+        Spacer(Modifier.height(up(4)))
+        PixelButton(onDismiss, Modifier.fillMaxWidth().height(up(24)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }
+    }
+}
+
+@Composable
+private fun QuizResult(ok: Int, n: Int, pass: Boolean, bricks: List<Color>, onLay: () -> Unit, onLearn: () -> Unit, onHome: () -> Unit) {
+    Overlay({}) {
+        Text(if (pass) "小测通过！" else "还差一点", style = pixelStyle(17f, if (pass) C.Good else C.Bad))
+        Spacer(Modifier.height(up(2)))
+        Text("答对 $ok / $n 题" + if (pass) "，这块砖可以砌上了。" else "，要答对八成才算会了。", style = bodyStyle(14f))
+        Spacer(Modifier.height(up(7)))
+        if (pass) {
+            BrickButton(onLay, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("砌上这块砖", style = pixelStyle(14f, Color.White, shadow = true)) }
+        } else {
+            BrickButton(onLearn, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("从头学这一课", style = pixelStyle(14f, Color.White, shadow = true)) }
+            Spacer(Modifier.height(up(4)))
+            PixelButton(onHome, Modifier.fillMaxWidth().height(up(24)), pal = Pal.Cream) { Text("回到塔下", style = pixelStyle(13f)) }
         }
     }
 }

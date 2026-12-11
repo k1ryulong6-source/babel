@@ -102,11 +102,15 @@ fun pixelStyle(dp: Float = 14f, color: Color = C.Ink, shadow: Boolean = false): 
     )
 }
 
-/** Body text (long Chinese explanations, sentences) stays in the system font. */
-fun bodyStyle(size: Float = 15f, color: Color = C.Ink, bold: Boolean = false) = TextStyle(
-    fontSize = size.sp, lineHeight = (size * 1.5f).sp, color = color,
-    fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal,
-)
+/** Body text uses the same pixel font (one typeface everywhere), with a looser line height. */
+@Composable
+fun bodyStyle(size: Float = 15f, color: Color = C.Ink, bold: Boolean = false): TextStyle {
+    val st = pixelStyle(size, if (bold && color == C.Ink) Color(0xFF2A1830) else color)
+    return st.copy(lineHeight = st.fontSize * 1.45f)
+}
+
+/** Sound effects, available to every composable (null in previews). */
+val LocalSfx = staticCompositionLocalOf<com.babel.tower.data.Sfx?> { null }
 
 /** Fills a w×h art-pixel rect whose corners are stepped by [cut] (one entry per row from the edge). */
 fun DrawScope.stepRect(x: Float, y: Float, w: Int, h: Int, u: Float, cut: IntArray, color: Color) {
@@ -181,13 +185,14 @@ fun PixelButton(
     content: @Composable BoxScope.() -> Unit,
 ) {
     val u = LocalU.current
+    val sfx = LocalSfx.current
     val src = remember { MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
     val sink = if (pressed || !raised) 2 else 0
     val p = if (enabled) pal else Pal.Gray
     Box(
         modifier
-            .clickable(src, indication = null, enabled = enabled, onClick = onClick)
+            .clickable(src, indication = null, enabled = enabled, onClick = { sfx?.play(com.babel.tower.data.Sound.Tap); onClick() })
             .drawBehind {
                 val w = (size.width / u).toInt()
                 val h = (size.height / u).toInt() - 2
@@ -254,10 +259,62 @@ fun ForemanPortrait(modifier: Modifier = Modifier) {
 
 /** Little pixel icons used on the hotbar and buttons. */
 object Icons {
+    val WALL = listOf("kkkkkkkk", "kYYkYYYk", "kkkkkkkk", "kYYYkYYk", "kkkkkkkk", "kYYkYYYk", "kkkkkkkk", "........")
+    val MENU = listOf("........", "kkkkkkkk", "kWWWWWWk", "kkkkkkkk", "kWWWWWWk", "kkkkkkkk", "kWWWWWWk", "kkkkkkkk")
     val TOWER = listOf("...kk...", "..kYYk..", ".kYYYYk.", ".kYkkYk.", ".kYYYYk.", "kYYkkYYk", "kYYYYYYk", "kkkkkkkk")
     val BOOK = listOf("kkkk.kkk", "kWWkkWWk", "kWWkkWWk", "kWWkkWWk", "kWWkkWWk", "kWWkkWWk", "kkkkkkkk", "........")
     val TROWEL = listOf("....kkk.", "...kWWWk", "..kWWWk.", ".kWWWk..", "..kkk...", ".kO.....", "kO......", "k.......")
     val GLASS = listOf(".kkkk...", "kWWWWk..", "kWWWWk..", "kWWWWk..", ".kkkkO..", ".....kO.", "......kO", ".......k")
     val SPEAK = listOf("...k....", "..kk.k..", "kkWk..k.", "kWWk.k.k", "kWWk.k.k", "kkWk..k.", "..kk.k..", "...k....")
     val pal = mapOf('k' to C.Out, 'Y' to Color(0xFFF09A6A), 'W' to Color.White, 'O' to Color(0xFFF28A2E))
+}
+
+
+/** A button drawn as one big brick (the app's main actions: lay a brick, skip choices, language). */
+@Composable
+fun BrickButton(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    colors: List<Color> = C.Brick,
+    enabled: Boolean = true,
+    content: @Composable BoxScope.() -> Unit,
+) {
+    val u = LocalU.current
+    val sfx = LocalSfx.current
+    val src = remember { MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val sink = if (pressed) 2 else 0
+    val col = if (enabled) colors else listOf(Color(0xFFE6DCCB), Color(0xFFD0C2AE), Color(0xFFB0A08C), Color(0xFF8A7A6A))
+    Box(
+        modifier
+            .clickable(src, indication = null, enabled = enabled, onClick = { sfx?.play(com.babel.tower.data.Sound.Brick); onClick() })
+            .drawBehind {
+                val w = (size.width / u).toInt()
+                val h = (size.height / u).toInt() - 3
+                if (w < 8 || h < 6) return@drawBehind
+                if (sink == 0) drawRect(C.Shadow, Offset(2 * u, (h) * u), Size((w - 2) * u, 3 * u))
+                translate(top = sink * u) {
+                    fun r(x: Int, y: Int, ww: Int, hh: Int, c: Color) = drawRect(c, Offset(x * u, y * u), Size(ww * u, hh * u))
+                    r(0, 0, w, h, C.Out)
+                    r(1, 1, w - 2, h - 2, col[1])
+                    r(1, 1, w - 2, 1, col[0])
+                    r(1, 2, 1, h - 4, col[0])
+                    r(1, h - 3, w - 2, 2, col[2])
+                    r(w - 3, 2, 2, h - 4, col[2])
+                    // pores in the clay, fixed pattern
+                    var k = 0
+                    var x = 5
+                    while (x < w - 6) {
+                        val y = 3 + (k * 7 % maxOf(1, h - 7))
+                        r(x, y, 1, 1, col[2]); if (k % 3 == 0) r(x + 1, y, 1, 1, col[0])
+                        x += 9 + (k % 3) * 4; k++
+                    }
+                    r(3, 3, 2, 1, Color.White)
+                }
+            }
+            .offset { IntOffset(0, (sink * u).toInt()) }
+            .padding(start = up(6), end = up(6), top = up(3), bottom = up(7)),
+        contentAlignment = Alignment.Center,
+        content = content,
+    )
 }

@@ -53,12 +53,12 @@ private fun DrawScope.dashedBox(w: Int, h: Int, u: Float, c: Color) {
 
 /** A brick of w×h art px in one of the learning states (laid / cracked / today's / empty slot). */
 @Composable
-fun Brick(state: BrickState, w: Int, h: Int, modifier: Modifier = Modifier, dash: Color = C.Dash, seed: Int = 0) {
+fun Brick(state: BrickState, w: Int, h: Int, modifier: Modifier = Modifier, dash: Color = C.Dash, seed: Int = 0, colors: List<Color> = C.Brick) {
     val u = LocalU.current
     Canvas(modifier.size(up(w + 1), up(h + 1))) {
         if (state == BrickState.Todo) { dashedBox(w, h, u, dash); return@Canvas }
         val col = when (state) {
-            BrickState.Done -> C.Brick
+            BrickState.Done -> colors
             BrickState.Cracked, BrickState.Wrong -> CRACKED
             else -> GLOW
         }
@@ -109,7 +109,7 @@ fun SpeakButton(onClick: () -> Unit) {
 }
 
 enum class Tab(val label: String, val icon: List<String>) {
-    Home("塔", Icons.TOWER), Course("课程", Icons.BOOK), Review("修补", Icons.TROWEL), Dict("词典", Icons.GLASS)
+    Home("塔", Icons.TOWER), Course("课程", Icons.WALL), Review("修补", Icons.TROWEL), Read("阅读", Icons.BOOK)
 }
 
 @Composable
@@ -159,7 +159,6 @@ fun rich(src: String, accent: Color = Color(0xFFB6503F)): AnnotatedString = buil
         if (bold > 0 || ital > 0 || under > 0) {
             withStyle(
                 SpanStyle(
-                    fontWeight = if (bold > 0) FontWeight.Bold else null,
                     color = if (bold > 0) accent else Color.Unspecified,
                     fontStyle = if (ital > 0) FontStyle.Italic else null,
                     textDecoration = if (under > 0) TextDecoration.Underline else null,

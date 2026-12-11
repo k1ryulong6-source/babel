@@ -1,7 +1,8 @@
 package com.babel.tower.ui
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -15,7 +16,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -26,125 +26,96 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.FilterQuality
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.imageResource
-import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.text.style.TextOverflow
-import com.babel.tower.R
 import com.babel.tower.data.Langs
 import com.babel.tower.data.Lesson
 import com.babel.tower.data.UnitInfo
-import com.babel.tower.data.s
-import com.babel.tower.data.stripHtml
 
-fun sceneRes(lang: String, done: Boolean = false) = when (lang) {
-    "es" -> if (done) R.drawable.scene_done_es else R.drawable.scene_home_es
-    "en" -> if (done) R.drawable.scene_done_en else R.drawable.scene_home_en
-    else -> if (done) R.drawable.scene_done_ja else R.drawable.scene_home_ja
-}
-
-/** Outdoor tower scene, width-filled and top-aligned so art coordinates stay put. */
+/** Home: just the living tower, one brick button and the hotbar. Everything else is one tap away. */
 @Composable
-fun TowerScene(lang: String, done: Boolean = false) {
-    Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(C.Sky, C.Grass)))) {
-        Image(
-            ImageBitmap.imageResource(sceneRes(lang, done)), null, Modifier.fillMaxWidth(),
-            contentScale = ContentScale.FillWidth, alignment = Alignment.TopCenter, filterQuality = FilterQuality.None,
-        )
-    }
-}
-
-/** "第六学期 · N2" → "第六学期 N2" (short form for the HUD). */
-fun shortStage(t: String) = t.replace(" · ", " ").replace("·", " ")
-
-@Composable
-fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit) {
+fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit, menuOpen: Boolean = false) {
     val p = model.progress
     val lang = p.lang
     val next = model.next(lang)
     var lesson by remember { mutableStateOf<Lesson?>(null) }
-    LaunchedEffect(next) {
-        lesson = next?.let { (u, i) -> model.repo.loadUnit(u)?.lessons?.getOrNull(i) }
-    }
+    LaunchedEffect(next) { lesson = next?.let { (u, i) -> model.repo.loadUnit(u)?.lessons?.getOrNull(i) } }
     val due = p.dueCards(lang).size
+    val unit = next?.first
+    val laid = unit?.let { u -> (0 until u.n).count { model.lessonId(u, it) in p.done } } ?: 6
+    val floor = unit?.let { model.units(lang).indexOf(it) + 1 } ?: model.units(lang).size
+    var menu by remember { mutableStateOf(menuOpen) }
 
     Box(Modifier.fillMaxSize()) {
-        TowerScene(lang)
+        TowerScene(lang, laid, cracks = due, onCracks = { onTab(Tab.Review) })
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            // HUD + language switch
             Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(4)), verticalAlignment = Alignment.Top) {
-                Column(Modifier.widthIn(max = up(118)).pixelPanel().padding(horizontal = up(6), vertical = up(4))) {
-                    val u = next?.first
-                    Text(u?.let { shortStage(it.stageTitle) } ?: Langs.long(lang), style = pixelStyle(11f, C.Sub), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    Text(u?.title ?: "全部砌完了", style = pixelStyle(14f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    if (u != null) {
-                        val laid = (0 until u.n).count { model.lessonId(u, it) in p.done }
-                        Text("本层 $laid/${u.n} 块 · 全塔 ${model.laidCount(lang)}/${model.totalCount(lang)}", style = pixelStyle(11f, C.Sub), maxLines = 1)
+                // small plaque: language + floor; tap = course tower
+                Row(
+                    Modifier.pixelPanel().clickable { onTab(Tab.Course) }.padding(start = up(5), end = up(7), top = up(4), bottom = up(6)),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Box(Modifier.size(up(13)).pixelNote(Pal.lang(lang).base, C.Out), contentAlignment = Alignment.Center) {
+                        Text(Langs.short(lang), style = pixelStyle(11f, Color.White))
                     }
+                    Spacer(Modifier.width(up(4)))
+                    Text("第 $floor 层  $laid/6", style = pixelStyle(13f))
                 }
                 Spacer(Modifier.weight(1f))
-                Langs.order.forEach { code ->
-                    val act = code == lang
-                    PixelButton(
-                        { p.setLanguage(code) },
-                        Modifier.padding(start = up(2)).size(up(20), up(if (act) 28 else 24)),
-                        pal = Pal.lang(code), raised = true,
-                    ) { Text(Langs.short(code), style = pixelStyle(12f, Color.White, shadow = true)) }
-                }
+                PixelButton({ menu = true }, Modifier.size(up(24), up(24)), pal = Pal.Cream) { Sprite(Icons.MENU, Icons.pal) }
             }
             Spacer(Modifier.weight(1f))
-
-            // dialogue with the foreman
-            Column(
-                Modifier.fillMaxWidth().padding(horizontal = up(4)).pixelPanel()
-                    .padding(start = up(7), end = up(7), top = up(7), bottom = up(8))
-            ) {
-                ForemanSays {
-                    val msg = when {
-                        next == null -> "这门语言的塔已经封顶了。去修补裂缝，或者换一门语言。"
-                        due > 0 -> "塔身上有 $due 道裂缝。先修补，再砌今天的新砖。"
-                        lesson != null -> lesson!!.raw.s("goal")?.let { stripHtml(it) } ?: "今天砌一块新砖。"
-                        else -> "今天砌一块新砖。"
+            if (next != null) {
+                BrickButton(
+                    { onLesson(next.first, next.second) },
+                    Modifier.align(Alignment.CenterHorizontally).width(up(150)).height(up(40)),
+                    colors = model.sceneBrick(lang),
+                ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("砌砖", style = pixelStyle(17f, Color.White, shadow = true))
+                        Text(lesson?.title ?: "", style = pixelStyle(11f, Color(0xFFFFEBD0), shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
-                    Text(msg, style = bodyStyle(14f), maxLines = 3, overflow = TextOverflow.Ellipsis)
-                }
-                if (next != null) {
-                    Spacer(Modifier.height(up(5)))
-                    Row(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalAlignment = Alignment.CenterVertically) {
-                        val (u, idx) = next
-                        val cracked = p.crackedLessons()
-                        for (i in 0 until u.n) {
-                            val id = model.lessonId(u, i)
-                            val st = when {
-                                id in cracked -> BrickState.Cracked
-                                id in p.done -> BrickState.Done
-                                i == idx -> BrickState.Next
-                                else -> BrickState.Todo
-                            }
-                            Brick(st, 18, 7, seed = i)
-                        }
-                    }
-                    Spacer(Modifier.height(up(5)))
-                    PixelButton({ onLesson(next.first, next.second) }, Modifier.fillMaxWidth().height(up(30))) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text("砌砖", style = pixelStyle(15f, Color.White, shadow = true))
-                            Spacer(Modifier.width(up(4)))
-                            Text(lesson?.title ?: "…", style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-                            Spacer(Modifier.width(up(4)))
-                            Text("约40分", style = pixelStyle(11f, Color(0xFFFFE3B0)))
-                        }
-                    }
-                }
-                Spacer(Modifier.height(up(3)))
-                PixelButton({ onTab(Tab.Review) }, Modifier.fillMaxWidth().height(up(24)), pal = if (due > 0) Pal.Yellow else Pal.Cream) {
-                    Text(if (due > 0) "修补裂缝 $due 张" else "今天没有裂缝 · 塔身完好", style = pixelStyle(12f))
                 }
             }
-            Spacer(Modifier.height(up(4)))
+            Spacer(Modifier.height(up(8)))
             Hotbar(Tab.Home, onTab, badge = due)
+        }
+        if (menu) MenuPanel(model, onClose = { menu = false })
+    }
+}
+
+/** Second-level menu: language and sound. */
+@Composable
+fun MenuPanel(model: AppModel, onClose: () -> Unit) {
+    val p = model.progress
+    Box(
+        Modifier.fillMaxSize().background(Color(0x66000000))
+            .clickable(remember { MutableInteractionSource() }, indication = null, onClick = onClose)
+            .windowInsetsPadding(WindowInsets.safeDrawing),
+    ) {
+        Column(
+            Modifier.align(Alignment.TopEnd).padding(up(4)).width(up(132)).pixelPanel()
+                .clickable(remember { MutableInteractionSource() }, indication = null) {}
+                .padding(start = up(8), end = up(8), top = up(7), bottom = up(9)),
+        ) {
+            Text("语言", style = pixelStyle(12f, C.Sub))
+            Spacer(Modifier.height(up(3)))
+            Row(horizontalArrangement = Arrangement.spacedBy(up(3))) {
+                Langs.order.forEach { code ->
+                    val act = code == p.lang
+                    BrickButton(
+                        { p.setLanguage(code); onClose() }, Modifier.weight(1f).height(up(if (act) 26 else 22)),
+                        colors = model.sceneBrick(code),
+                    ) { Text(Langs.short(code), style = pixelStyle(13f, Color.White, shadow = true)) }
+                }
+            }
+            Spacer(Modifier.height(up(6)))
+            Text("音效", style = pixelStyle(12f, C.Sub))
+            Spacer(Modifier.height(up(3)))
+            val on = model.sfx.enabled
+            PixelButton({ model.sfx.toggle() }, Modifier.fillMaxWidth().height(up(22)), pal = if (on) Pal.Green else Pal.Cream) {
+                Text(if (on) "开" else "关", style = pixelStyle(13f, if (on) Color.White else C.Ink, shadow = on))
+            }
         }
     }
 }

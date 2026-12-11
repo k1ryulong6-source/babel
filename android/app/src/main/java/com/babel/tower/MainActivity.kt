@@ -19,6 +19,6 @@ class MainActivity : ComponentActivity() {
 
     override fun onDestroy() {
         super.onDestroy()
-        if (isFinishing) model.speaker.shutdown()
+        if (isFinishing) { model.speaker.shutdown(); model.sfx.release() }
     }
 }

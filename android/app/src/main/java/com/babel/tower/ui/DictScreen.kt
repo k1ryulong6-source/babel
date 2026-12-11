@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -31,7 +32,7 @@ import com.babel.tower.data.Langs
 import kotlinx.coroutines.delay
 
 @Composable
-fun DictScreen(model: AppModel, onTab: (Tab) -> Unit, initial: String = "") {
+fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
     val lang = model.progress.lang
     var q by remember { mutableStateOf(initial) }
     var results by remember { mutableStateOf<List<DictEntry>?>(null) }
@@ -44,6 +45,8 @@ fun DictScreen(model: AppModel, onTab: (Tab) -> Unit, initial: String = "") {
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             Column(Modifier.fillMaxWidth().padding(up(4)).pixelPanel().padding(horizontal = up(8), vertical = up(6))) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
+                    PixelButton(onBack, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Text("←", style = pixelStyle(13f)) }
+                    Spacer(Modifier.width(up(4)))
                     Sprite(Icons.GLASS, Icons.pal)
                     Spacer(Modifier.width(up(3)))
                     Text("${Langs.long(lang)}词典", style = pixelStyle(15f))
@@ -63,7 +66,6 @@ fun DictScreen(model: AppModel, onTab: (Tab) -> Unit, initial: String = "") {
                 items(results.orEmpty(), key = { it.word }) { e -> Entry(e) { model.speaker.say(e.word, lang) } }
                 if (results == null) item { Text("正在打开词库…", style = pixelStyle(13f, Color.White, shadow = true), modifier = Modifier.padding(up(8))) }
             }
-            Hotbar(Tab.Dict, onTab, badge = model.progress.dueCards(lang).size)
         }
     }
 }
