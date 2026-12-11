@@ -198,6 +198,6 @@ class ScreenshotTest {
         rule.setContent { BabelApp(m) }
         settle()
         rule.onNodeWithText("砌砖").performClick()
-        frames("wipe", 14, 60)
+        frames("wipe", 20, 40)
     }
 }

@@ -19,6 +19,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import com.babel.tower.data.Sound
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
@@ -102,9 +103,10 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
         scope.launch {
             model.sfx.play(Sound.Whoosh)
             wipe.snapTo(0f)
-            wipe.animateTo(1f, tween(380, easing = LinearEasing))
+            wipe.animateTo(1f, tween(320, easing = LinearEasing))
             change()
-            wipe.animateTo(2f, tween(420, easing = LinearEasing))
+            delay(90)
+            wipe.animateTo(2f, tween(320, easing = LinearEasing))
             wipe.snapTo(0f)
             busy = false
         }
@@ -152,36 +154,41 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     }
 }
 
+/**
+ * Scene change: dark pixel tiles close in from the edges as a stepped diamond, then open from the centre.
+ * Tiles grow in four hard steps, so it reads as pixel art rather than a smooth fade.
+ */
 @Composable
 private fun BrickWipe(p: Float, bricks: List<Color>) {
     if (p <= 0f || p >= 2f) return
     val u = LocalU.current
     Canvas(Modifier.fillMaxSize()) {
-        val bw = 16 * u; val bh = 8 * u
-        val cols = (size.width / bw).toInt() + 2
-        val rows = (size.height / bh).toInt() + 1
-        for (r in 0 until rows) {
-            val fromBottom = rows - 1 - r
-            for (c in 0 until cols) {
-                val jit = ((c * 37 + r * 91) % 7) / 7f
-                val x = c * bw - (if (r % 2 == 1) bw / 2 else 0f)
-                val y0 = r * bh
-                val y = if (p <= 1f) {
-                    val t0 = fromBottom.toFloat() / rows * 0.62f + jit * 0.12f
-                    val l = ((p - t0) / 0.26f).coerceIn(0f, 1f)
-                    if (l <= 0f) continue
-                    y0 - (1 - l) * (1 - l) * 40 * u
-                } else {
-                    val t1 = fromBottom.toFloat() / rows * 0.5f + jit * 0.15f
-                    val l = ((p - 1f - t1) / 0.35f).coerceIn(0f, 1f)
-                    y0 + l * l * size.height
-                }
-                val yy = (y / u).toInt() * u
-                drawRect(C.Out, Offset(x, yy), Size(bw, bh))
-                drawRect(bricks[1], Offset(x + u, yy + u), Size(bw - 2 * u, bh - 2 * u))
-                drawRect(bricks[0], Offset(x + u, yy + u), Size(bw - 2 * u, u))
-                drawRect(bricks[2], Offset(x + u, yy + bh - 2 * u), Size(bw - 2 * u, u))
-            }
+        val tile = 10 * u
+        val cols = (size.width / tile).toInt() + 1
+        val rows = (size.height / tile).toInt() + 1
+        val cx = (cols - 1) / 2f
+        val cy = (rows - 1) / 2f
+        val maxD = cx + cy
+        val dark = Color(0xFF2A1830)
+        for (r in 0 until rows) for (c in 0 until cols) {
+            val d = (kotlin.math.abs(c - cx) + kotlin.math.abs(r - cy)) / maxD   // 0 centre .. 1 corners
+            val t = if (p <= 1f) ((p - (1f - d) * 0.7f) / 0.3f) else (1f - ((p - 1f) - d * 0.7f) / 0.3f)
+            val step = (t.coerceIn(0f, 1f) * 4).toInt()      // 0..4 hard steps
+            if (step == 0) continue
+            val w = ((tile / u) * step / 4f).toInt().coerceAtLeast(1) * u
+            val x = c * tile + (tile - w) / 2
+            val y = r * tile + (tile - w) / 2
+            drawRect(dark, Offset(x, y), Size(w, w))
+        }
+        // when fully closed, a single glowing brick in the middle
+        if (p in 0.92f..1.12f) {
+            val bw = 32 * u; val bh = 14 * u
+            val x = ((size.width - bw) / 2 / u).toInt() * u
+            val y = ((size.height - bh) / 2 / u).toInt() * u
+            drawRect(Color.White, Offset(x - u, y - u), Size(bw + 2 * u, bh + 2 * u))
+            drawRect(C.Gold, Offset(x, y), Size(bw, bh))
+            drawRect(Color.White, Offset(x, y), Size(bw, 2 * u))
+            drawRect(Color(0xFFF2A93A), Offset(x, y + bh - 2 * u), Size(bw, 2 * u))
         }
     }
 }
