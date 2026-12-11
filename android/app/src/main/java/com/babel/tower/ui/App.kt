@@ -94,46 +94,41 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     LaunchedEffect(Unit) { model.load() }
     val stack = remember { mutableStateListOf(start) }
     val scope = rememberCoroutineScope()
-    val wipe = remember { Animatable(0f) }
     var busy by remember { mutableStateOf(false) }
     var leaving by remember { mutableStateOf<Route?>(null) }
-    var pushDir by remember { mutableStateOf(1) }
-    val push = remember { Animatable(1f) }
+    var dir by remember { mutableStateOf(1) }
+    val drawer = remember { Animatable(1f) }
 
-    /** Scene change with the brick-wall wipe: a wall builds up over the screen, then crumbles away. */
-    fun nav(change: () -> Unit) {
+    /** Every page change is a drawer swap worked by the arm (see ArmDrawer). Sounds follow its keyframes. */
+    fun swap(d: Int, change: () -> Unit) {
         if (busy) return
-        busy = true
-        scope.launch {
-            model.sfx.play(Sound.Whoosh)
-            wipe.snapTo(0f)
-            wipe.animateTo(1f, tween(560, easing = LinearEasing))
-            model.sfx.play(Sound.Brick)
-            change()
-            delay(120)
-            wipe.animateTo(2f, tween(520, easing = LinearEasing))
-            wipe.snapTo(0f)
-            busy = false
-        }
-    }
-    fun go(r: Route) = nav { stack.add(r) }
-    fun back() = nav { if (stack.size > 1) stack.removeAt(stack.lastIndex) }
-    fun replace(r: Route) = nav { stack.removeAt(stack.lastIndex); stack.add(r) }
-    fun home() = nav { stack.clear(); stack.add(Route.Main(Tab.Home)) }
-    fun tab(t: Tab) {
         val old = stack.last()
-        if (busy || old == Route.Main(t)) return
+        change()
+        if (stack.last() == old) return
         busy = true
-        pushDir = if (old is Route.Main && t.ordinal < old.tab.ordinal) -1 else 1
+        dir = d
         leaving = old
-        stack.clear(); stack.add(Route.Main(t))
         scope.launch {
-            model.sfx.play(Sound.Whoosh, 0.7f)
-            push.snapTo(0f)
-            push.animateTo(1f, tween(700, easing = LinearEasing))
+            drawer.snapTo(0f)
+            val total = 1050
+            suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
+            to(Drawer.GRIP1); model.sfx.play(Sound.Tap)
+            to(Drawer.LET1); model.sfx.play(Sound.Whoosh, 0.7f)
+            to(Drawer.GRIP2); model.sfx.play(Sound.Tap)
+            to(Drawer.SEAT); model.sfx.play(Sound.Brick, 0.8f)
+            to(1f)
             leaving = null
             busy = false
         }
+    }
+    fun go(r: Route) = swap(1) { stack.add(r) }
+    fun back() = swap(-1) { if (stack.size > 1) stack.removeAt(stack.lastIndex) }
+    fun replace(r: Route) = swap(1) { stack.removeAt(stack.lastIndex); stack.add(r) }
+    fun home() = swap(-1) { stack.clear(); stack.add(Route.Main(Tab.Home)) }
+    fun tab(t: Tab) {
+        val old = stack.last()
+        if (old == Route.Main(t)) return
+        swap(if (old is Route.Main && t.ordinal < old.tab.ordinal) -1 else 1) { stack.clear(); stack.add(Route.Main(t)) }
     }
     BackHandler(stack.size > 1) { back() }
 
@@ -161,9 +156,8 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
             }
             val bricks = model.sceneBrick(model.progress.lang)
             val l = leaving
-            if (l != null) ForkliftPush(push.value, pushDir, bricks, old = { screen(l) }, new = { screen(stack.last()) })
+            if (l != null) ArmDrawer(drawer.value, dir, bricks, old = { screen(l) }, new = { screen(stack.last()) })
             else screen(stack.last())
-            CraneWipe(wipe.value, bricks)
         }
     }
 }

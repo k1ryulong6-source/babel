@@ -192,21 +192,21 @@ class ScreenshotTest {
         shot("16_done")
     }
 
-    @Test fun wipe() {
+    @Test fun armLesson() {
         val m = model(); seed(m)
         rule.mainClock.autoAdvance = false
         rule.setContent { BabelApp(m) }
         settle()
         rule.onNodeWithText("砌砖").performClick()
-        frames("wipe", 32, 40)
+        frames("arm_lesson", 30, 40)
     }
 
-    @Test fun forklift() {
+    @Test fun armTab() {
         val m = model(); seed(m)
         rule.mainClock.autoAdvance = false
         rule.setContent { BabelApp(m) }
         settle()
         rule.onNodeWithText("课程").performClick()
-        frames("forklift", 20, 40)
+        frames("arm_tab", 30, 40)
     }
 }

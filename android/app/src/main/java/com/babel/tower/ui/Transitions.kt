@@ -13,7 +13,14 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.unit.IntOffset
+import kotlin.math.PI
+import kotlin.math.acos
+import kotlin.math.atan2
+import kotlin.math.cos
 import kotlin.math.floor
+import kotlin.math.hypot
+import kotlin.math.sin
+import kotlin.math.sqrt
 
 private val STEEL = Color(0xFF8E96A8)
 private val STEEL_D = Color(0xFF4A4E6E)
@@ -43,176 +50,201 @@ private fun DrawScope.brickWall(x0: Float, y0: Float, x1: Float, y1: Float, u: F
     }
 }
 
-/** Yellow steel girder with hazard stripes along the top of the screen. */
-private fun DrawScope.girder(x0: Float, y: Float, w: Float, u: Float) {
-    val h = 10 * u
-    drawRect(HAZ, Offset(x0, 0f), Size(w, y + h))
-    drawRect(YEL, Offset(x0, y + u), Size(w, h - 2 * u))
-    drawRect(YEL_D, Offset(x0, y + h - 3 * u), Size(w, 2 * u))
-    // hazard stripes above the lattice
-    var hx = x0
-    while (hx < x0 + w) {
-        for (k in 0 until 4) { drawRect(YEL, Offset(hx + k * u, k * u + u), Size(4 * u, u)) }
-        hx += 10 * u
+
+private val YEL_L = Color(0xFFFFE27A)
+private val CAB = Color(0xFF1A1428)
+
+/** Pixel-grid helpers: everything snaps to the art-pixel grid so rotated parts still read as pixel art. */
+private class Px(val d: DrawScope, val u: Float) {
+    fun q(v: Float) = floor(v / u) * u
+    fun box(c: Color, x: Float, y: Float, w: Float, h: Float) = d.drawRect(c, Offset(q(x), q(y)), Size(w, h))
+    /** Stamp a square of side s (device px) along a segment. */
+    fun line(x0: Float, y0: Float, x1: Float, y1: Float, s: Float, c: Color) {
+        val n = maxOf(1, (hypot(x1 - x0, y1 - y0) / u).toInt())
+        for (k in 0..n) {
+            val t = k / n.toFloat()
+            box(c, x0 + (x1 - x0) * t - s / 2, y0 + (y1 - y0) * t - s / 2, s, s)
+        }
     }
-    // lattice diagonals
-    var x = x0
-    while (x < x0 + w) {
-        for (k in 0 until 6) drawRect(HAZ, Offset(x + k * u, y + (2 + k) * u * 0.9f), Size(u, u))
-        drawRect(HAZ, Offset(x, y + 2 * u), Size(u, 6 * u))
-        x += 8 * u
+    /** Filled pixel disc of radius r art px. */
+    fun disc(cx: Float, cy: Float, r: Int, c: Color) {
+        for (dy in -r..r) {
+            val h = sqrt((r * r - dy * dy).toFloat()).toInt()
+            box(c, cx - h * u, cy + dy * u, (2 * h + 1) * u, u)
+        }
+    }
+    /** A chunky yellow arm link with outline, highlight and shade. */
+    fun link(ax: Float, ay: Float, bx: Float, by: Float, t: Int) {
+        val len = hypot(bx - ax, by - ay).coerceAtLeast(1f)
+        val nx = -(by - ay) / len; val ny = (bx - ax) / len
+        line(ax, ay, bx, by, (t + 2) * u, HAZ)
+        line(ax, ay, bx, by, t * u, YEL)
+        val o = (t / 2f - 2f) * u
+        line(ax + nx * o, ay + ny * o, bx + nx * o, by + ny * o, 2 * u, YEL_D)
+        line(ax - nx * o, ay - ny * o, bx - nx * o, by - ny * o, 2 * u, YEL_L)
+        // hazard chevrons near the far end
+        for (k in 0 until 3) {
+            val f = 1f - (0.12f + k * 0.07f)
+            val cx = ax + (bx - ax) * f; val cy = ay + (by - ay) * f
+            line(cx + nx * (t / 2f - 1) * u, cy + ny * (t / 2f - 1) * u, cx - nx * (t / 2f - 1) * u, cy - ny * (t / 2f - 1) * u, 2 * u, HAZ)
+        }
+    }
+    fun joint(cx: Float, cy: Float, r: Int) {
+        disc(cx, cy, r + 1, HAZ); disc(cx, cy, r, STEEL); disc(cx, cy, r - 3, STEEL_D)
+        box(Color.White.copy(alpha = 0.6f), cx - (r - 2) * u, cy - (r - 1) * u, 2 * u, u)
+    }
+}
+
+private fun lerp(a: Float, b: Float, t: Float) = a + (b - a) * t
+private fun seg(p: Float, a: Float, b: Float) = ((p - a) / (b - a)).coerceIn(0f, 1f)
+private fun smooth(t: Float) = t * t * (3 - 2 * t)
+private fun backOut(t: Float): Float { val s = 1.9f; val x = t - 1; return x * x * ((s + 1) * x + s) + 1 }
+
+/** Drawer timeline (p 0..1). Keyframes shared by the page offsets and the arm. */
+object Drawer {
+    const val GRIP1 = 0.15f; const val PULL1 = 0.20f; const val LET1 = 0.45f
+    const val GRIP2 = 0.62f; const val PULL2 = 0.66f; const val SEAT = 0.88f
+    const val HA = 0.12f; const val HB = 0.88f      // handle x (fraction of width) at both ends of a pull
+
+    /** Old page offset (fraction of width, left = negative) for dir = 1. */
+    fun oldX(p: Float): Float = when {
+        p < PULL1 -> 0f
+        p < LET1 -> -(HB - HA) * smooth(seg(p, PULL1, LET1))
+        else -> { val t = seg(p, LET1, 0.56f); lerp(-(HB - HA), -1.15f, 1 - (1 - t) * (1 - t)) }
+    }
+    /** New page offset for dir = 1: springs out of the cabinet, then the arm drags it home. */
+    fun newX(p: Float): Float = when {
+        p < LET1 -> 1.2f
+        p < PULL2 -> lerp(1.05f, HB - HA, backOut(seg(p, LET1, 0.58f)))
+        p < SEAT -> (HB - HA) * (1 - smooth(seg(p, PULL2, SEAT)))
+        else -> 0f
     }
 }
 
 /**
- * Enter/leave a lesson: a crane girder swings in, the hook lowers a whole brick-wall panel over the screen
- * (it lands with a small bounce and dust), then hoists it away to reveal the next page. p: 0..1 cover, 1..2 reveal.
+ * Drawer transition: pages are drawers in a steel cabinet. A big industrial arm rises from a pedestal in the
+ * middle of the screen, grips the handle on the current page and shoves that drawer shut; the next drawer
+ * springs out, the arm grabs its handle and pulls it home, then folds away. dir = 1 pages travel right→left.
  */
 @Composable
-fun CraneWipe(p: Float, bricks: List<Color>) {
-    if (p <= 0f || p >= 2f) return
-    val u = LocalU.current
-    Canvas(Modifier.fillMaxSize()) {
-        val W = size.width; val H = size.height
-        fun q(v: Float) = floor(v / u) * u
-        // girder slides in from the right (0..0.18) and out to the left (1.8..2)
-        val gx = when {
-            p < 0.18f -> W * (1 - p / 0.18f)
-            p > 1.8f -> -W * ((p - 1.8f) / 0.2f)
-            else -> 0f
-        }
-        // panel: top edge from -H to 0 (0.18..0.82, accelerating), bounce, hold, hoist (1.05..1.75)
-        val rest = 46 * u     // panel top when landed (girder band above it)
-        val top = when {
-            p < 0.18f -> -H
-            p < 0.82f -> { val t = (p - 0.18f) / 0.64f; -H + (H + rest) * t * t }
-            p < 0.88f -> rest - 4 * u
-            p < 1.05f -> rest
-            p < 1.75f -> { val t = (p - 1.05f) / 0.7f; rest - (H + rest) * t * t }
-            else -> -H
-        }.let(::q)
-        val beamY = 26 * u
-        // a sky band behind the girder while covered, so the machinery reads
-        val bandA = when { p < 0.2f -> 0f; p < 0.82f -> (p - 0.2f) / 0.62f; p < 1.05f -> 1f; p < 1.75f -> 1f - (p - 1.05f) / 0.7f; else -> 0f }
-        if (bandA > 0f) drawRect(C.Sky.copy(alpha = bandA), Offset(0f, 0f), Size(W, rest))
-        if (top > -H) {
-            brickWall(0f, top, W, top + H, u, bricks)
-            drawRect(HAZ, Offset(0f, top - 6 * u), Size(W, 7 * u))
-            drawRect(STEEL, Offset(0f, top - 5 * u), Size(W, 4 * u))
-            drawRect(Color.White.copy(alpha = 0.5f), Offset(0f, top - 5 * u), Size(W, u))
-            val hookX = q(W / 2)
-            val hookY = q(top - 20 * u)
-            for (lx in listOf(W * 0.2f, W * 0.8f)) {
-                val x0 = q(lx); val y0 = top - 6 * u
-                val steps = 18
-                for (k in 0..steps) {
-                    val t = k / steps.toFloat()
-                    drawRect(if (k % 2 == 0) STEEL_D else STEEL, Offset(q(x0 + (hookX - x0) * t), q(y0 + (hookY + 8 * u - y0) * t)), Size(2 * u, 2 * u))
-                }
-                drawRect(HAZ, Offset(x0 - u, y0 - 2 * u), Size(4 * u, 3 * u))
-            }
-            if (hookY > beamY) {
-                drawRect(HAZ, Offset(hookX - u, beamY), Size(u, hookY - beamY))
-                drawRect(HAZ, Offset(hookX + u, beamY), Size(u, hookY - beamY))
-            }
-            drawRect(HAZ, Offset(hookX - 6 * u, hookY - 2 * u), Size(13 * u, 10 * u))
-            drawRect(YEL, Offset(hookX - 5 * u, hookY - u), Size(11 * u, 8 * u))
-            for (k in 0 until 4) drawRect(HAZ, Offset(hookX - 5 * u + k * 3 * u, hookY - u), Size(u, 8 * u))
-            drawRect(STEEL_D, Offset(hookX - u, hookY + 7 * u), Size(3 * u, 3 * u))
-        }
-        // dust when the panel lands
-        if (p in 0.8f..1.02f) {
-            val t = (p - 0.8f) / 0.22f
-            for (i in 0 until 14) {
-                val dx = (i - 7) * 14 * u * (0.4f + t)
-                val y = H - (3 + (i % 3) * 3) * u - t * 10 * u
-                drawRect(Color(0xCCF4E2B8), Offset(q(W / 2 + dx * 3.2f), q(y)), Size(3 * u, 3 * u))
-            }
-        }
-        // girder + trolley on top
-        girder(gx, 6 * u, W, u)
-        // trolley riding under the girder
-        drawRect(HAZ, Offset(gx + q(W / 2) - 9 * u, 16 * u), Size(19 * u, 10 * u))
-        drawRect(STEEL, Offset(gx + q(W / 2) - 8 * u, 17 * u), Size(17 * u, 8 * u))
-        drawRect(HAZ, Offset(gx + q(W / 2) - 6 * u, 24 * u), Size(3 * u, 3 * u)); drawRect(HAZ, Offset(gx + q(W / 2) + 4 * u, 24 * u), Size(3 * u, 3 * u))
-    }
-}
-
-private val FORK = listOf(
-    "....kkkkkkkkkk..........kk......",
-    "....kgggggggggk.........kgk.....",
-    "....kgk.....kgk.........kgk.....",
-    "....kgk.....kgk.........kgk.....",
-    "....kgk..kk.kgk.........kgk.....",
-    "....kgk.kSSk.kgk........kgk.....",
-    "....kgk.kSSk.kgk........kgk.....",
-    "....kgk.kBBk.kgk........kgk.....",
-    ".kkkkkkkkBBkkkkkkkkkk...kgk.....",
-    "kyYYYYYYYYYYYYYYYYYYYk..kgk.....",
-    "kYYYYYYYYYYYYYYYYYYYYYkkkgk.....",
-    "kYkkkYYYYYYYYYYYYYYYYYYkkgkkkkkk",
-    "kYkrkYYYYYYYYYYYYYYYYYYkkgkddddd",
-    "kYkkkYYYYYYYYYYYYYYYYYYkkgkkkkkk",
-    "kyyyyyyyyyyyyyyyyyyyyyyk.kk.....",
-    "kkkkkkkkkkkkkkkkkkkkkkkk........",
-)
-private val WHEEL = listOf(
-    listOf("..kkkkk..", ".kDDDDDk.", "kDDhhhDDk", "kDDhDhDDk", ".kDDDDDk.", "..kkkkk.."),
-    listOf("..kkkkk..", ".kDDDDDk.", "kDDhDhDDk", "kDDhhhDDk", ".kDDDDDk.", "..kkkkk.."),
-)
-private val FORK_PAL = mapOf(
-    'k' to HAZ, 'Y' to YEL, 'y' to YEL_D, 'g' to STEEL, 'd' to STEEL_D, 'D' to Color(0xFF3A3448), 'h' to Color(0xFFC9D0DC),
-    'r' to Color(0xFFE2584E), 'S' to Color(0xFFFFD2A6), 'B' to Color(0xFF3E6FC8),
-)
-
-/**
- * Tab change: a forklift drives across pushing a tall stack of bricks; the old page is shoved off ahead of the
- * stack and the new page follows behind the forklift. dir = 1 drives left→right, -1 right→left.
- */
-@Composable
-fun ForkliftPush(p: Float, dir: Int, bricks: List<Color>, old: @Composable () -> Unit, new: @Composable () -> Unit) {
+fun ArmDrawer(p: Float, dir: Int, bricks: List<Color>, old: @Composable () -> Unit, new: @Composable () -> Unit) {
     val u = LocalU.current
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val W = constraints.maxWidth.toFloat()
-        val S = 3 * u                       // forklift sprite scale (device px per sprite px)
-        val slabW = 44 * u
-        val forkW = 32 * S
-        val G = slabW + forkW
-        val pos = floor(p * (W + G) / (2 * u)) * (2 * u)
-        val oldX = if (dir > 0) pos else -pos
-        val newX = if (dir > 0) pos - G - W else W - pos + G
-        Box(Modifier.fillMaxSize().offset { IntOffset(newX.toInt(), 0) }) { new() }
-        Box(Modifier.fillMaxSize().offset { IntOffset(oldX.toInt(), 0) }) { old() }
+        val step = 2 * u
+        fun snap(v: Float) = floor(v / step) * step
+        val ox = snap(Drawer.oldX(p) * W) * dir
+        val nx = snap(Drawer.newX(p) * W) * dir
+        // cabinet interior behind the drawers
         Canvas(Modifier.fillMaxSize()) {
             val H = size.height
+            brickWall(0f, 0f, W, H, u, bricks)
+            drawRect(CAB.copy(alpha = 0.78f), Offset.Zero, size)
+            val g = Px(this, u)
+            for (fy in listOf(0.06f, 0.5f, 0.94f)) {
+                val y = g.q(H * fy)
+                g.box(HAZ, 0f, y - 3 * u, W, 7 * u); g.box(STEEL_D, 0f, y - 2 * u, W, 5 * u); g.box(STEEL, 0f, y - 2 * u, W, u)
+                var x = 6 * u
+                while (x < W) { g.box(STEEL, x, y, u, u); x += 18 * u }
+            }
+        }
+        if (Drawer.newX(p) < 1.1f) Box(Modifier.fillMaxSize().offset { IntOffset(nx.toInt(), 0) }) { new() }
+        if (Drawer.oldX(p) > -1.1f) Box(Modifier.fillMaxSize().offset { IntOffset(ox.toInt(), 0) }) { old() }
+        Canvas(Modifier.fillMaxSize()) {
+            val H = size.height
+            val g = Px(this, u)
             val draw: DrawScope.() -> Unit = {
-                // in left→right coordinates: slab right edge at pos, forklift behind it
-                val sx = pos - slabW
-                drawRect(HAZ, Offset(sx - u, 0f), Size(slabW + 2 * u, H))
-                // a stack of strapped brick cubes on pallets, floor to ceiling
-                val cube = 40 * u
-                var cy = H - 12 * u
-                var n = 0
-                while (cy > -cube) {
-                    val top = cy - cube
-                    brickWall(sx, top, sx + slabW, cy - 5 * u, u, bricks, bw = 11, bh = 6)
-                    drawRect(Color(0xFF6A3E26), Offset(sx - u, cy - 5 * u), Size(slabW + 2 * u, 5 * u))
-                    drawRect(Color(0xFFC98A4E), Offset(sx, cy - 4 * u), Size(slabW, 2 * u))
-                    for (k in 0 until 3) drawRect(Color(0xFF6A3E26), Offset(sx + (4 + k * 17) * u, cy - 2 * u), Size(4 * u, 2 * u))
-                    for (bx in listOf(sx + 9 * u, sx + slabW - 11 * u)) {
-                        drawRect(STEEL, Offset(bx, top), Size(2 * u, cube - 5 * u))
-                        drawRect(Color.White.copy(alpha = 0.4f), Offset(bx, top), Size(u, cube - 5 * u))
-                    }
-                    cy = top; n++
+                val hy = g.q(H * 0.46f)
+                /** Drawer front strip + handle on a page whose left edge is at px (left→right coordinates). */
+                fun face(px: Float, edgeRight: Boolean, handleFrac: Float) {
+                    val ex = if (edgeRight) px + W - 9 * u else px
+                    g.box(Color.Black.copy(alpha = 0.35f), if (edgeRight) ex + 9 * u else ex - 4 * u, 0f, 4 * u, H)
+                    g.box(HAZ, ex, 0f, 9 * u, H); g.box(STEEL, ex + u, 0f, 7 * u, H); g.box(Color.White.copy(alpha = 0.45f), ex + u, 0f, u, H)
+                    var ry = 10 * u
+                    while (ry < H) { g.box(STEEL_D, ex + 4 * u, ry, u, u); ry += 22 * u }
+                    val hx = px + W * handleFrac
+                    // handle: two brackets and a fat bar
+                    g.box(HAZ, hx - 18 * u, hy - 9 * u, 36 * u, 18 * u)
+                    g.box(STEEL_D, hx - 17 * u, hy - 8 * u, 34 * u, 16 * u)
+                    g.box(STEEL, hx - 16 * u, hy - 7 * u, 32 * u, 4 * u)
+                    for (bx in listOf(hx - 14 * u, hx + 10 * u)) { g.box(HAZ, bx, hy - 3 * u, 5 * u, 9 * u); g.box(STEEL, bx + u, hy - 2 * u, 3 * u, 7 * u) }
+                    g.box(HAZ, hx - 13 * u, hy + 3 * u, 26 * u, 5 * u); g.box(YEL, hx - 12 * u, hy + 4 * u, 24 * u, 3 * u)
                 }
-                val fx = sx - forkW + 6 * S
-                val fy = H - 7 * u - 21 * S
-                FORK.forEachIndexed { j, row -> row.forEachIndexed { i, ch -> FORK_PAL[ch]?.let { drawRect(it, Offset(fx + i * S, fy + j * S), Size(S, S)) } } }
-                val wf = WHEEL[((pos / (4 * u)).toInt()) % 2]
-                for (wx in listOf(1, 16)) wf.forEachIndexed { j, row -> row.forEachIndexed { i, ch -> FORK_PAL[ch]?.let { drawRect(it, Offset(fx + (wx + i) * S, fy + (15 + j) * S), Size(S, S)) } } }
-                // exhaust puffs
-                val puff = ((pos / (6 * u)).toInt()) % 3
-                drawRect(Color(0xAAD8D0C8), Offset(fx - (3 + puff * 3) * S, fy + (8 - puff) * S), Size(2 * S, 2 * S))
+                val oX = snap(Drawer.oldX(p) * W); val nX = snap(Drawer.newX(p) * W)
+                if (Drawer.oldX(p) > -1.1f) face(oX, true, Drawer.HB)
+                if (Drawer.newX(p) < 1.1f) face(nX, false, Drawer.HA)
+
+                // ---- the arm ----
+                val sx = g.q(W / 2)
+                val rise = when { p < 0.12f -> 1 - smooth(seg(p, 0f, 0.12f)); p > 0.9f -> smooth(seg(p, 0.9f, 1f)); else -> 0f }
+                val baseY = H + rise * 150 * u
+                val shY = baseY - 40 * u
+                val restX = sx; val restY = shY - 110 * u
+                val hYgrip = hy + 4 * u
+                // claw target (left→right coords)
+                val (tx, ty) = when {
+                    p < Drawer.GRIP1 -> { val t = smooth(seg(p, 0.04f, Drawer.GRIP1)); lerp(restX, W * Drawer.HB, t) to lerp(restY, hYgrip, t) }
+                    p < Drawer.PULL1 -> W * Drawer.HB to hYgrip
+                    p < Drawer.LET1 -> (W * Drawer.HB + snap(Drawer.oldX(p) * W)) to hYgrip
+                    p < Drawer.GRIP2 -> { val t = smooth(seg(p, Drawer.LET1, Drawer.GRIP2)); lerp(W * Drawer.HA, W * Drawer.HB, t) to (hYgrip - 26 * u * sin(t * PI.toFloat())) }
+                    p < Drawer.PULL2 -> W * Drawer.HB to hYgrip
+                    p < Drawer.SEAT -> (W * Drawer.HA + snap(Drawer.newX(p) * W)) to hYgrip
+                    else -> { val t = smooth(seg(p, Drawer.SEAT, 1f)); lerp(W * Drawer.HA, restX, t) to lerp(hYgrip, restY, t) }
+                }
+                val gripping = (p in Drawer.PULL1 - 0.02f..Drawer.LET1) || (p in Drawer.PULL2 - 0.02f..Drawer.SEAT)
+                // IK: shoulder -> elbow -> wrist (wrist sits below the claw tips)
+                val L1 = 120 * u; val L2 = 104 * u
+                val wx = tx; val wy = ty + 20 * u
+                var dx = wx - sx; var dy = wy - shY
+                val d = hypot(dx, dy).coerceIn(L1 - L2 + 2 * u, L1 + L2 - 2 * u)
+                val a = atan2(dy, dx)
+                val b = acos(((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)).coerceIn(-1f, 1f))
+                val ea = a - b
+                val ex = sx + L1 * cos(ea); val ey = shY + L1 * sin(ea)
+                val fa = atan2(wy - ey, wx - ex)
+                val wxx = ex + L2 * cos(fa); val wyy = ey + L2 * sin(fa)
+                // pedestal
+                g.box(HAZ, sx - 34 * u, baseY - 16 * u, 68 * u, 40 * u)
+                g.box(STEEL_D, sx - 33 * u, baseY - 15 * u, 66 * u, 40 * u)
+                var hx = sx - 33 * u; var k = 0
+                while (hx < sx + 33 * u) { g.box(if (k % 2 == 0) YEL else HAZ, hx, baseY - 15 * u, 6 * u, 5 * u); hx += 6 * u; k++ }
+                g.box(HAZ, sx - 20 * u, baseY - 34 * u, 40 * u, 20 * u)
+                g.box(YEL_D, sx - 19 * u, baseY - 33 * u, 38 * u, 18 * u)
+                g.box(YEL, sx - 19 * u, baseY - 33 * u, 38 * u, 4 * u)
+                for (rx in listOf(-15, -6, 3, 12)) g.box(HAZ, sx + rx * u, baseY - 24 * u, 2 * u, 2 * u)
+                // hydraulic cylinder alongside the upper arm
+                val pm = 0.45f
+                val cx0 = sx + 14 * u * cos(ea + 1.4f); val cy0 = shY + 14 * u * sin(ea + 1.4f)
+                val cx1 = sx + L1 * pm * cos(ea) + 9 * u * cos(ea + 1.57f); val cy1 = shY + L1 * pm * sin(ea) + 9 * u * sin(ea + 1.57f)
+                g.line(cx0, cy0, cx1, cy1, 7 * u, HAZ); g.line(cx0, cy0, lerp(cx0, cx1, 0.6f), lerp(cy0, cy1, 0.6f), 5 * u, STEEL_D)
+                g.line(lerp(cx0, cx1, 0.6f), lerp(cy0, cy1, 0.6f), cx1, cy1, 3 * u, Color(0xFFDDE2EA))
+                g.link(sx, shY, ex, ey, 18)
+                g.joint(sx, shY, 11)
+                g.link(ex, ey, wxx, wyy, 13)
+                g.joint(ex, ey, 9)
+                // cable loop between joints
+                val mx = (sx + ex) / 2 - 16 * u; val my = (shY + ey) / 2
+                g.line(sx - 6 * u, shY, mx, my, 2 * u, Color(0xFF2A2A3A)); g.line(mx, my, ex - 4 * u, ey, 2 * u, Color(0xFF2A2A3A))
+                // wrist + claw
+                val f = atan2(ty - wyy, tx - wxx)
+                val fx = cos(f); val fy = sin(f); val qx = -fy; val qy = fx
+                g.joint(wxx, wyy, 7)
+                val bx0 = wxx + fx * 6 * u; val by0 = wyy + fy * 6 * u
+                g.line(wxx, wyy, bx0, by0, 12 * u, HAZ); g.line(wxx, wyy, bx0, by0, 10 * u, STEEL)
+                val open = if (gripping) 3f else 8f
+                for (s in listOf(-1f, 1f)) {
+                    val r0x = bx0 + qx * s * 4 * u; val r0y = by0 + qy * s * 4 * u
+                    val mx2 = r0x + fx * 8 * u + qx * s * open * u; val my2 = r0y + fy * 8 * u + qy * s * open * u
+                    val tx2 = r0x + fx * 18 * u + qx * s * (open - 4) * u; val ty2 = r0y + fy * 18 * u + qy * s * (open - 4) * u
+                    g.line(r0x, r0y, mx2, my2, 6 * u, HAZ); g.line(mx2, my2, tx2, ty2, 6 * u, HAZ)
+                    g.line(r0x, r0y, mx2, my2, 4 * u, STEEL); g.line(mx2, my2, tx2, ty2, 4 * u, STEEL)
+                    g.box(YEL, tx2 - u, ty2 - u, 2 * u, 2 * u)
+                }
+                // warning lamp on the turret blinks while the arm moves
+                val lampOn = ((p * 24).toInt() % 2 == 0)
+                g.box(HAZ, sx - 4 * u, baseY - 40 * u, 8 * u, 7 * u)
+                g.box(if (lampOn) Color(0xFFFF8A3C) else Color(0xFF8A3A20), sx - 3 * u, baseY - 39 * u, 6 * u, 5 * u)
+                if (lampOn) g.box(Color(0x55FFB060), sx - 8 * u, baseY - 44 * u, 16 * u, 4 * u)
             }
             if (dir > 0) draw() else scale(-1f, 1f, pivot = Offset(size.width / 2, 0f)) { draw() }
         }
