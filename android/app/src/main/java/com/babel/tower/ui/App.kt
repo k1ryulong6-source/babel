@@ -99,7 +99,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     var dir by remember { mutableStateOf(1) }
     val drawer = remember { Animatable(1f) }
 
-    /** Every page change is a short slide; the machinery lives in the second-level menus (HydraulicSheet). */
+    /** Every page change is punched out by the pneumatic ram (see PageSlide). */
     fun swap(d: Int, change: () -> Unit) {
         if (busy) return
         val old = stack.last()
@@ -109,9 +109,14 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
         dir = d
         leaving = old
         scope.launch {
-            model.sfx.play(Sound.Page)
             drawer.snapTo(0f)
-            drawer.animateTo(1f, tween(280, easing = LinearEasing))
+            val total = 580
+            suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
+            model.sfx.play(Sound.Clunk, 0.5f)
+            to(Ram.FIRE); model.sfx.play(Sound.Whoosh, 0.6f)
+            to(Ram.HIT); model.sfx.play(Sound.Clunk)
+            to(Ram.HIT + 0.06f); model.sfx.play(Sound.Hiss, 0.6f)
+            to(1f)
             leaving = null
             busy = false
         }

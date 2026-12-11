@@ -200,6 +200,24 @@ class ScreenshotTest {
         frames("sheet_menu_close", 12, 40)
     }
 
+    @Test fun ramTab() {
+        val m = model(); seed(m)
+        rule.mainClock.autoAdvance = false
+        rule.setContent { BabelApp(m) }
+        settle()
+        rule.onNodeWithText("课程").performClick()
+        frames("ram_tab", 20, 40)
+    }
+
+    @Test fun ramLesson() {
+        val m = model(); seed(m)
+        rule.mainClock.autoAdvance = false
+        rule.setContent { BabelApp(m) }
+        settle()
+        rule.onNodeWithText("砌砖").performClick()
+        frames("ram_lesson", 20, 40)
+    }
+
     @Test fun sheetSkip() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
         set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }

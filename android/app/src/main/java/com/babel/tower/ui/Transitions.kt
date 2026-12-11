@@ -37,6 +37,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.unit.IntOffset
@@ -217,17 +218,133 @@ fun HydraulicSheet(
     }
 }
 
-/** Page change: a short pixel-snapped slide. dir = 1 the new page comes in from the right. */
+/** Page-change timeline (p 0..1), shared with App for the sound cues. */
+object Ram {
+    const val IN = 0.14f      // housing clamps onto the screen edge
+    const val FIRE = 0.24f    // rods fire
+    const val HIT = 0.40f     // rods at full stroke, page flies on by itself
+    const val BACK = 0.64f    // rods retracted
+    const val OUT = 0.78f     // housing leaves
+    const val STROKE = 0.46f  // full rod stroke, fraction of width
+}
+
+private fun seg01(p: Float, a: Float, b: Float) = ((p - a) / (b - a)).coerceIn(0f, 1f)
+
+/**
+ * Page change: a pneumatic ram clamps onto the screen edge, fires telescoping rods into the push plate of the
+ * current page and punches it off the screen; the next page is waiting underneath. The rods retract with a hiss
+ * and the ram unclamps. dir = 1 the ram sits on the right and the page flies left; -1 mirrors it.
+ */
 @Composable
 fun PageSlide(p: Float, dir: Int, old: @Composable () -> Unit, new: @Composable () -> Unit) {
     val u = LocalU.current
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val W = constraints.maxWidth.toFloat()
-        val e = 1 - (1 - p) * (1 - p)
         val step = 2 * u
-        val ox = floor(-dir * W * e / step) * step
-        val nx = floor(dir * W * (1 - e) / step) * step
-        Box(Modifier.fillMaxSize().offset { IntOffset(ox.toInt(), 0) }) { old() }
-        Box(Modifier.fillMaxSize().offset { IntOffset(nx.toInt(), 0) }) { new() }
+        // rod extension (fraction of width): ease-in burst, small overshoot, then retract
+        val ext = when {
+            p < Ram.FIRE -> -0.02f * seg01(p, Ram.IN, Ram.FIRE)          // charge: rods pull back a hair
+            p < Ram.HIT -> { val t = seg01(p, Ram.FIRE, Ram.HIT); Ram.STROKE * t * t }
+            p < Ram.HIT + 0.05f -> Ram.STROKE + 0.03f * kotlin.math.sin(seg01(p, Ram.HIT, Ram.HIT + 0.05f) * 3.1416f)
+            p < Ram.BACK -> { val t = seg01(p, Ram.HIT + 0.05f, Ram.BACK); Ram.STROKE * (1 - t) * (1 - t) }
+            else -> 0f
+        }
+        // page: carried by the rods, then keeps flying with the speed it had at full stroke
+        val pageX = when {
+            p < Ram.FIRE -> 0f
+            p < Ram.HIT -> Ram.STROKE * seg01(p, Ram.FIRE, Ram.HIT).let { it * it }
+            else -> Ram.STROKE + (2 * Ram.STROKE / (Ram.HIT - Ram.FIRE)) * (p - Ram.HIT)
+        }.coerceAtMost(1.2f)
+        val ox = floor(-dir * pageX * W / step) * step
+        Box(Modifier.fillMaxSize()) { new() }
+        Canvas(Modifier.fillMaxSize()) {
+            // the waiting page is in the shade until the old one is gone
+            val a = 0.45f * (1 - (pageX / 1.0f).coerceIn(0f, 1f))
+            if (a > 0f) drawRect(Color.Black.copy(alpha = a), Offset.Zero, size)
+        }
+        if (pageX < 1.15f) Box(Modifier.fillMaxSize().offset { IntOffset(ox.toInt(), 0) }) { old() }
+        Canvas(Modifier.fillMaxSize()) {
+            val H = size.height
+            val draw: DrawScope.() -> Unit = {
+                // in "ram on the right" coordinates
+                val plateX = W - floor(pageX * W / step) * step       // old page's right edge
+                val clamp = when { p < Ram.IN -> seg01(p, 0f, Ram.IN); p > Ram.OUT -> 1 - seg01(p, Ram.OUT, 1f); else -> 1f }
+                val housW = 26 * u
+                val hx = W - floor(housW * clamp / u) * u - (if (p in Ram.IN..Ram.FIRE) u * ((p * 60).toInt() % 2) else 0f)
+                val rodY = listOf(0.30f, 0.68f).map { floor(H * it / u) * u }
+                // push plate on the page edge while it is being shoved
+                if (pageX < 1.15f && p < Ram.HIT + 0.3f) {
+                    px(Color.Black.copy(alpha = 0.35f), plateX, 0f, 5 * u, H, u)
+                    px(HAZ, plateX - 7 * u, 0f, 7 * u, H, u)
+                    px(STEEL, plateX - 6 * u, 0f, 5 * u, H, u)
+                    px(Color.White.copy(alpha = 0.5f), plateX - 6 * u, 0f, u, H, u)
+                    var ry = 8 * u
+                    while (ry < H) { px(STEEL_DD, plateX - 4 * u, ry, 2 * u, 2 * u, u); ry += 20 * u }
+                    for (y in rodY) {   // striker pads
+                        px(HAZ, plateX - 3 * u, y - 10 * u, 6 * u, 21 * u, u)
+                        px(YEL, plateX - 2 * u, y - 9 * u, 4 * u, 19 * u, u)
+                        for (k in 0 until 4) px(HAZ, plateX - 2 * u, y - 8 * u + k * 5 * u, 4 * u, 2 * u, u)
+                    }
+                }
+                if (clamp > 0f) {
+                    // telescoping rods: three stages, thinner toward the head
+                    val len = (ext * W).coerceAtLeast(0f)
+                    for (y in rodY) {
+                        val head = hx - floor(len / u) * u
+                        val stages = listOf(12, 9, 6)
+                        stages.forEachIndexed { i, th ->
+                            val sx = hx - floor(len * (i + 1) / 3f / u) * u
+                            val ex = hx - floor(len * i / 3f / u) * u
+                            if (ex > sx) {
+                                px(HAZ, sx, y - (th / 2 + 1) * u, ex - sx, (th + 2) * u, u)
+                                px(CHROME, sx, y - (th / 2) * u, ex - sx, th * u, u)
+                                px(Color.White, sx, y - (th / 2) * u, ex - sx, u, u)
+                                px(STEEL, sx, y + (th / 2 - 1) * u, ex - sx, u, u)
+                                px(HAZ, sx, y - (th / 2 + 1) * u, u, (th + 2) * u, u)   // stage collar
+                            }
+                        }
+                        // ram head
+                        if (len > 2 * u) {
+                            px(HAZ, head - 6 * u, y - 10 * u, 8 * u, 21 * u, u)
+                            px(STEEL_D, head - 5 * u, y - 9 * u, 6 * u, 19 * u, u)
+                            px(STEEL, head - 5 * u, y - 9 * u, 2 * u, 19 * u, u)
+                        }
+                        // spark burst at impact
+                        if (p in Ram.HIT..Ram.HIT + 0.08f) {
+                            val t = seg01(p, Ram.HIT, Ram.HIT + 0.08f)
+                            for (k in 0 until 6) {
+                                val ang = -1.2f + k * 0.48f
+                                val r = (4 + 14 * t) * u
+                                px(Color(0xFFFFE27A).copy(alpha = 1 - t), head - 6 * u + cos(ang + 3.14f) * r, y + sin(ang) * r, 2 * u, 2 * u, u)
+                            }
+                        }
+                        // exhaust steam from the cylinder while retracting
+                        if (p in Ram.HIT + 0.05f..Ram.BACK + 0.1f) {
+                            val t = (p * 9f) % 1f
+                            px(Color.White.copy(alpha = 0.7f * (1 - t)), hx - (3 + 5 * t) * u, y - (12 + 8 * t) * u, 3 * u, 3 * u, u)
+                            px(Color.White.copy(alpha = 0.5f * (1 - t)), hx - (1 + 3 * t) * u, y + (12 + 6 * t) * u, 2 * u, 2 * u, u)
+                        }
+                    }
+                    // housing clamped on the edge: a steel column with two cylinders
+                    px(HAZ, hx, 0f, housW + 4 * u, H, u)
+                    px(STEEL_D, hx + u, 0f, housW + 4 * u, H, u)
+                    px(STEEL, hx + u, 0f, 2 * u, H, u)
+                    var sy = -((p * 40).toInt() % 2) * u
+                    var k = 0
+                    while (sy < H) { px(if (k % 2 == 0) YEL else HAZ, hx + 4 * u, sy, 3 * u, 6 * u, u); sy += 6 * u; k++ }
+                    for (y in rodY) {
+                        px(HAZ, hx - 3 * u, y - 12 * u, housW + 2 * u, 25 * u, u)
+                        px(YEL, hx - 2 * u, y - 11 * u, housW, 23 * u, u)
+                        px(YEL_D, hx - 2 * u, y + 8 * u, housW, 4 * u, u)
+                        px(Color(0xFFFFE27A), hx - 2 * u, y - 11 * u, housW, 2 * u, u)
+                        for (b in listOf(-8, 6)) px(HAZ, hx + 2 * u, y + b * u, 2 * u, 2 * u, u)
+                        // pressure lamp: red while charged, green after firing
+                        val lamp = if (p < Ram.FIRE) Color(0xFFE2584E) else Color(0xFF6CCB5F)
+                        px(HAZ, hx + 9 * u, y - 4 * u, 7 * u, 7 * u, u); px(lamp, hx + 10 * u, y - 3 * u, 5 * u, 5 * u, u)
+                    }
+                }
+            }
+            if (dir > 0) draw() else scale(-1f, 1f, pivot = Offset(size.width / 2, 0f)) { draw() }
+        }
     }
 }
