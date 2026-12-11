@@ -99,7 +99,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     var dir by remember { mutableStateOf(1) }
     val drawer = remember { Animatable(1f) }
 
-    /** Every page change is punched out by the pneumatic ram (see PageSlide). */
+    /** Every page change goes through the hydraulic blast doors (see GateSwap). */
     fun swap(d: Int, change: () -> Unit) {
         if (busy) return
         val old = stack.last()
@@ -110,12 +110,13 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
         leaving = old
         scope.launch {
             drawer.snapTo(0f)
-            val total = 580
+            val total = 900
             suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
-            model.sfx.play(Sound.Clunk, 0.5f)
-            to(Ram.FIRE); model.sfx.play(Sound.Whoosh, 0.6f)
-            to(Ram.HIT); model.sfx.play(Sound.Clunk)
-            to(Ram.HIT + 0.06f); model.sfx.play(Sound.Hiss, 0.6f)
+            model.sfx.play(Sound.Hiss, 0.5f)
+            to(Gate.SHUT); model.sfx.play(Sound.Clunk); model.sfx.play(Sound.Brick, 0.6f)
+            to(Gate.LOCK); model.sfx.play(Sound.Hiss, 0.8f)
+            to(Gate.LOCK + 0.1f); model.sfx.play(Sound.Tap, 0.7f)
+            to(Gate.OPEN); model.sfx.play(Sound.Hiss, 0.5f)
             to(1f)
             leaving = null
             busy = false
@@ -155,7 +156,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                 }
             }
             val l = leaving
-            if (l != null) PageSlide(drawer.value, dir, old = { screen(l) }, new = { screen(stack.last()) })
+            if (l != null) GateSwap(drawer.value, old = { screen(l) }, new = { screen(stack.last()) })
             else screen(stack.last())
         }
     }

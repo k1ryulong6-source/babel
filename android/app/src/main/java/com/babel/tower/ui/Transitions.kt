@@ -219,132 +219,143 @@ fun HydraulicSheet(
 }
 
 /** Page-change timeline (p 0..1), shared with App for the sound cues. */
-object Ram {
-    const val IN = 0.14f      // housing clamps onto the screen edge
-    const val FIRE = 0.24f    // rods fire
-    const val HIT = 0.40f     // rods at full stroke, page flies on by itself
-    const val BACK = 0.64f    // rods retracted
-    const val OUT = 0.78f     // housing leaves
-    const val STROKE = 0.46f  // full rod stroke, fraction of width
+object Gate {
+    const val SHUT = 0.28f    // the two doors meet
+    const val LOCK = 0.36f    // recoil done, lock wheels start turning
+    const val SWAP = 0.50f    // page swapped behind the closed doors
+    const val OPEN = 0.58f    // doors start to part
 }
 
 private fun seg01(p: Float, a: Float, b: Float) = ((p - a) / (b - a)).coerceIn(0f, 1f)
 
+private val DOOR = Color(0xFF575A75)
+private val DOOR_D = Color(0xFF44465E)
+private val DOOR_L = Color(0xFF6C7090)
+private val GREEN = Color(0xFF6CCB5F)
+private val RED = Color(0xFFE2584E)
+
 /**
- * Page change: a pneumatic ram clamps onto the screen edge, fires telescoping rods into the push plate of the
- * current page and punches it off the screen; the next page is waiting underneath. The rods retract with a hiss
- * and the ram unclamps. dir = 1 the ram sits on the right and the page flies left; -1 mirrors it.
+ * Page change: hydraulic blast doors. Two steel doors are driven in from the top and bottom by chrome rams and
+ * slam shut with a clang, the lock wheels spin, the lamp turns from red to green and steam jets out of the seam;
+ * the page is swapped behind them and the doors slowly part again.
  */
 @Composable
-fun PageSlide(p: Float, dir: Int, old: @Composable () -> Unit, new: @Composable () -> Unit) {
+fun GateSwap(p: Float, old: @Composable () -> Unit, new: @Composable () -> Unit) {
     val u = LocalU.current
-    BoxWithConstraints(Modifier.fillMaxSize()) {
-        val W = constraints.maxWidth.toFloat()
-        val step = 2 * u
-        // rod extension (fraction of width): ease-in burst, small overshoot, then retract
-        val ext = when {
-            p < Ram.FIRE -> -0.02f * seg01(p, Ram.IN, Ram.FIRE)          // charge: rods pull back a hair
-            p < Ram.HIT -> { val t = seg01(p, Ram.FIRE, Ram.HIT); Ram.STROKE * t * t }
-            p < Ram.HIT + 0.05f -> Ram.STROKE + 0.03f * kotlin.math.sin(seg01(p, Ram.HIT, Ram.HIT + 0.05f) * 3.1416f)
-            p < Ram.BACK -> { val t = seg01(p, Ram.HIT + 0.05f, Ram.BACK); Ram.STROKE * (1 - t) * (1 - t) }
-            else -> 0f
-        }
-        // page: carried by the rods, then keeps flying with the speed it had at full stroke
-        val pageX = when {
-            p < Ram.FIRE -> 0f
-            p < Ram.HIT -> Ram.STROKE * seg01(p, Ram.FIRE, Ram.HIT).let { it * it }
-            else -> Ram.STROKE + (2 * Ram.STROKE / (Ram.HIT - Ram.FIRE)) * (p - Ram.HIT)
-        }.coerceAtMost(1.2f)
-        val ox = floor(-dir * pageX * W / step) * step
-        Box(Modifier.fillMaxSize()) { new() }
+    Box(Modifier.fillMaxSize()) {
+        if (p < Gate.SWAP) old() else new()
         Canvas(Modifier.fillMaxSize()) {
-            // the waiting page is in the shade until the old one is gone
-            val a = 0.45f * (1 - (pageX / 1.0f).coerceIn(0f, 1f))
-            if (a > 0f) drawRect(Color.Black.copy(alpha = a), Offset.Zero, size)
-        }
-        if (pageX < 1.15f) Box(Modifier.fillMaxSize().offset { IntOffset(ox.toInt(), 0) }) { old() }
-        Canvas(Modifier.fillMaxSize()) {
-            val H = size.height
-            val draw: DrawScope.() -> Unit = {
-                // in "ram on the right" coordinates
-                val plateX = W - floor(pageX * W / step) * step       // old page's right edge
-                val clamp = when { p < Ram.IN -> seg01(p, 0f, Ram.IN); p > Ram.OUT -> 1 - seg01(p, Ram.OUT, 1f); else -> 1f }
-                val housW = 26 * u
-                val hx = W - floor(housW * clamp / u) * u - (if (p in Ram.IN..Ram.FIRE) u * ((p * 60).toInt() % 2) else 0f)
-                val rodY = listOf(0.30f, 0.68f).map { floor(H * it / u) * u }
-                // push plate on the page edge while it is being shoved
-                if (pageX < 1.15f && p < Ram.HIT + 0.3f) {
-                    px(Color.Black.copy(alpha = 0.35f), plateX, 0f, 5 * u, H, u)
-                    px(HAZ, plateX - 7 * u, 0f, 7 * u, H, u)
-                    px(STEEL, plateX - 6 * u, 0f, 5 * u, H, u)
-                    px(Color.White.copy(alpha = 0.5f), plateX - 6 * u, 0f, u, H, u)
-                    var ry = 8 * u
-                    while (ry < H) { px(STEEL_DD, plateX - 4 * u, ry, 2 * u, 2 * u, u); ry += 20 * u }
-                    for (y in rodY) {   // striker pads
-                        px(HAZ, plateX - 3 * u, y - 10 * u, 6 * u, 21 * u, u)
-                        px(YEL, plateX - 2 * u, y - 9 * u, 4 * u, 19 * u, u)
-                        for (k in 0 until 4) px(HAZ, plateX - 2 * u, y - 8 * u + k * 5 * u, 4 * u, 2 * u, u)
-                    }
+            val W = size.width; val H = size.height
+            fun q(v: Float) = floor(v / u) * u
+            // closed fraction: fast ease-in slam, small recoil, hold, slow ease-in-out opening
+            val c = when {
+                p < Gate.SHUT -> seg01(p, 0f, Gate.SHUT).let { it * it }
+                p < Gate.LOCK -> 1f - 0.035f * sin(seg01(p, Gate.SHUT, Gate.LOCK) * 3.1416f)
+                p < Gate.OPEN -> 1f
+                else -> 1f - seg01(p, Gate.OPEN, 1f).let { it * it * (3 - 2 * it) }
+            }
+            if (c <= 0f) return@Canvas
+            val shake = if (p in Gate.SHUT..Gate.SHUT + 0.05f) (if (((p * 200).toInt()) % 2 == 0) u else -u) else 0f
+            val half = q(H / 2)
+            val edgeTop = q(half * c) + shake           // bottom edge of the top door
+            val edgeBot = H - q((H - half) * c) + shake // top edge of the bottom door
+            val spin = when {
+                p < Gate.LOCK -> 0f
+                p < Gate.SWAP -> seg01(p, Gate.LOCK, Gate.SWAP)
+                p < Gate.OPEN -> 1f
+                else -> 1f - seg01(p, Gate.OPEN, 0.8f)
+            }
+            val locked = p >= Gate.LOCK + 0.1f && p < 0.9f
+
+            /** One door. [edge] is its leading edge; [down] = true for the top door (it extends upward from edge). */
+            fun door(edge: Float, down: Boolean) {
+                val top = if (down) -4 * u else edge
+                val bot = if (down) edge else H + 4 * u
+                // shadow cast onto the page
+                if (down) px(Color.Black.copy(alpha = 0.3f), 0f, edge, W, 4 * u, u) else px(Color.Black.copy(alpha = 0.3f), 0f, edge - 4 * u, W, 4 * u, u)
+                px(DOOR, 0f, top, W, bot - top, u)
+                // horizontal panel seams counted from the leading edge so they travel with the door
+                var k = 1
+                while (true) {
+                    val y = if (down) edge - (14 + 26 * k) * u else edge + (14 + 26 * k) * u
+                    if (y < top - 26 * u || y > bot + 26 * u) break
+                    px(DOOR_D, 0f, y, W, u, u); px(DOOR_L, 0f, y + u, W, u, u)
+                    for (rx in listOf(10f * u, W - 11 * u)) px(DOOR_D, rx, y - 4 * u, u, u, u)
+                    k++
                 }
-                if (clamp > 0f) {
-                    // telescoping rods: three stages, thinner toward the head
-                    val len = (ext * W).coerceAtLeast(0f)
-                    for (y in rodY) {
-                        val head = hx - floor(len / u) * u
-                        val stages = listOf(12, 9, 6)
-                        stages.forEachIndexed { i, th ->
-                            val sx = hx - floor(len * (i + 1) / 3f / u) * u
-                            val ex = hx - floor(len * i / 3f / u) * u
-                            if (ex > sx) {
-                                px(HAZ, sx, y - (th / 2 + 1) * u, ex - sx, (th + 2) * u, u)
-                                px(CHROME, sx, y - (th / 2) * u, ex - sx, th * u, u)
-                                px(Color.White, sx, y - (th / 2) * u, ex - sx, u, u)
-                                px(STEEL, sx, y + (th / 2 - 1) * u, ex - sx, u, u)
-                                px(HAZ, sx, y - (th / 2 + 1) * u, u, (th + 2) * u, u)   // stage collar
-                            }
-                        }
-                        // ram head
-                        if (len > 2 * u) {
-                            px(HAZ, head - 6 * u, y - 10 * u, 8 * u, 21 * u, u)
-                            px(STEEL_D, head - 5 * u, y - 9 * u, 6 * u, 19 * u, u)
-                            px(STEEL, head - 5 * u, y - 9 * u, 2 * u, 19 * u, u)
-                        }
-                        // spark burst at impact
-                        if (p in Ram.HIT..Ram.HIT + 0.08f) {
-                            val t = seg01(p, Ram.HIT, Ram.HIT + 0.08f)
-                            for (k in 0 until 6) {
-                                val ang = -1.2f + k * 0.48f
-                                val r = (4 + 14 * t) * u
-                                px(Color(0xFFFFE27A).copy(alpha = 1 - t), head - 6 * u + cos(ang + 3.14f) * r, y + sin(ang) * r, 2 * u, 2 * u, u)
-                            }
-                        }
-                        // exhaust steam from the cylinder while retracting
-                        if (p in Ram.HIT + 0.05f..Ram.BACK + 0.1f) {
-                            val t = (p * 9f) % 1f
-                            px(Color.White.copy(alpha = 0.7f * (1 - t)), hx - (3 + 5 * t) * u, y - (12 + 8 * t) * u, 3 * u, 3 * u, u)
-                            px(Color.White.copy(alpha = 0.5f * (1 - t)), hx - (1 + 3 * t) * u, y + (12 + 6 * t) * u, 2 * u, 2 * u, u)
-                        }
-                    }
-                    // housing clamped on the edge: a steel column with two cylinders
-                    px(HAZ, hx, 0f, housW + 4 * u, H, u)
-                    px(STEEL_D, hx + u, 0f, housW + 4 * u, H, u)
-                    px(STEEL, hx + u, 0f, 2 * u, H, u)
-                    var sy = -((p * 40).toInt() % 2) * u
-                    var k = 0
-                    while (sy < H) { px(if (k % 2 == 0) YEL else HAZ, hx + 4 * u, sy, 3 * u, 6 * u, u); sy += 6 * u; k++ }
-                    for (y in rodY) {
-                        px(HAZ, hx - 3 * u, y - 12 * u, housW + 2 * u, 25 * u, u)
-                        px(YEL, hx - 2 * u, y - 11 * u, housW, 23 * u, u)
-                        px(YEL_D, hx - 2 * u, y + 8 * u, housW, 4 * u, u)
-                        px(Color(0xFFFFE27A), hx - 2 * u, y - 11 * u, housW, 2 * u, u)
-                        for (b in listOf(-8, 6)) px(HAZ, hx + 2 * u, y + b * u, 2 * u, 2 * u, u)
-                        // pressure lamp: red while charged, green after firing
-                        val lamp = if (p < Ram.FIRE) Color(0xFFE2584E) else Color(0xFF6CCB5F)
-                        px(HAZ, hx + 9 * u, y - 4 * u, 7 * u, 7 * u, u); px(lamp, hx + 10 * u, y - 3 * u, 5 * u, 5 * u, u)
-                    }
+                // side rams: chrome rods running down each door edge
+                for (rx in listOf(3f * u, W - 7 * u)) {
+                    px(HAZ, rx - u, top, 5 * u, bot - top, u)
+                    px(CHROME, rx, top, 3 * u, bot - top, u)
+                    px(Color.White, rx, top, u, bot - top, u)
+                    // rod end clamp near the leading edge
+                    val cy = if (down) edge - 22 * u else edge + 14 * u
+                    px(HAZ, rx - 2 * u, cy, 7 * u, 8 * u, u); px(STEEL, rx - u, cy + u, 5 * u, 6 * u, u)
+                }
+                // leading edge: steel lip + hazard stripe + interlocking teeth
+                val lip = if (down) edge - 14 * u else edge
+                px(HAZ, 0f, lip, W, 14 * u, u)
+                px(DOOR_D, 0f, lip + u, W, 12 * u, u)
+                val sy = if (down) lip + 2 * u else lip + 6 * u
+                var x = -6f * u; var j = 0
+                while (x < W) {
+                    for (r in 0 until 6) px(if (j % 2 == 0) YEL else HAZ, x + r * u, sy + r * u, 6 * u, u, u)
+                    x += 6 * u; j++
+                }
+                val ty = if (down) lip + 9 * u else lip + u
+                var tx = if (down) 4f * u else 16f * u
+                while (tx < W) { px(STEEL_DD, tx, ty, 8 * u, 4 * u, u); px(DOOR_L, tx, ty, 8 * u, u, u); tx += 24 * u }
+                // lock wheel
+                val wy = if (down) lip - 11 * u else lip + 25 * u
+                val wx = q(W / 2)
+                for (dy in -10..10) {
+                    val hw = sqrt((100 - dy * dy).toFloat()).toInt()
+                    px(HAZ, wx - hw * u, wy + dy * u, (2 * hw + 1) * u, u, u)
+                }
+                for (dy in -9..9) {
+                    val hw = sqrt((81 - dy * dy).toFloat()).toInt()
+                    px(STEEL, wx - hw * u, wy + dy * u, (2 * hw + 1) * u, u, u)
+                }
+                for (dy in -6..6) {
+                    val hw = sqrt((36 - dy * dy).toFloat()).toInt()
+                    px(DOOR_D, wx - hw * u, wy + dy * u, (2 * hw + 1) * u, u, u)
+                }
+                val ang = spin * 1.5708f + (if (down) 0f else 0.7854f)
+                for (s in 0 until 4) {
+                    val a = ang + s * 1.5708f
+                    for (r in 1..8) px(CHROME, wx + cos(a) * r * u, wy + sin(a) * r * u, u, u, u)
+                }
+                px(HAZ, wx - u, wy - u, 3 * u, 3 * u, u)
+                if (down) {
+                    val lamp = if (locked) GREEN else RED
+                    px(HAZ, wx - 2 * u, wy - 3 * u, 5 * u, 5 * u, u); px(lamp, wx - u, wy - 2 * u, 3 * u, 3 * u, u)
+                    if (locked) px(GREEN.copy(alpha = 0.35f), wx - 5 * u, wy - 6 * u, 11 * u, 2 * u, u)
                 }
             }
-            if (dir > 0) draw() else scale(-1f, 1f, pivot = Offset(size.width / 2, 0f)) { draw() }
+            door(edgeTop, true)
+            door(edgeBot, false)
+            // latch bolts across the seam once locked
+            if (p > Gate.LOCK && c > 0.98f) {
+                val e = seg01(p, Gate.LOCK, Gate.LOCK + 0.08f) * (1 - seg01(p, Gate.OPEN - 0.04f, Gate.OPEN))
+                for (bx in listOf(W * 0.25f, W * 0.75f)) {
+                    val by = edgeTop - 4 * u
+                    val len = 8 * u * e
+                    px(HAZ, q(bx) - 3 * u, by, 7 * u, len + 2 * u, u); px(STEEL, q(bx) - 2 * u, by, 5 * u, len + u, u)
+                }
+            }
+            // steam jetting from the seam
+            if (p in Gate.SHUT..Gate.OPEN + 0.08f) {
+                val t = seg01(p, Gate.SHUT, Gate.OPEN + 0.08f)
+                val seam = (edgeTop + edgeBot) / 2
+                for (i in 0 until 9) {
+                    val bx = W * (0.08f + i * 0.105f)
+                    val ph = ((t * 3 + i * 0.37f) % 1f)
+                    val dirY = if (i % 2 == 0) -1 else 1
+                    val a = (1 - ph) * (1 - t * 0.6f)
+                    px(Color.White.copy(alpha = 0.8f * a), bx + (ph * 6 - 3) * u, seam + dirY * (2 + ph * 14) * u, 3 * u, 3 * u, u)
+                    px(Color.White.copy(alpha = 0.5f * a), bx + (ph * 9) * u, seam + dirY * (4 + ph * 20) * u, 2 * u, 2 * u, u)
+                }
+            }
         }
     }
 }
