@@ -80,7 +80,7 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
     fun openWord(start: Int, end: Int, base: String, why: String) {
         val surface = a.text.substring(start, end)
         pick = Pick.Word(start until end, surface, null, false)
-        sfx?.play(Sound.Tap)
+        sfx?.play(Sound.WordPick)
         scope.launch {
             val e = model.dict.find(lang, surface, base, why)
             val cur = pick
@@ -135,7 +135,7 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
                                 // Long press: start from the phrase (or word) under the finger, drag to stretch it.
                                 val anchor = m.phraseAt(off)?.let { it.start until it.end } ?: m.nearTok(off)?.let { it.start until it.end } ?: return@awaitEachGesture
                                 haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-                                sfx?.play(Sound.Tap)
+                                sfx?.play(Sound.PhraseMark)
                                 pick = null
                                 dragSel = anchor
                                 while (true) {
@@ -267,7 +267,7 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
                     val e = exact?.let { model.dict.phraseEntry(lang, it) }
                     model.progress.addCards(listOf(ReviewCard(e?.word ?: text, lang, "阅读", e?.reading.orEmpty(), e?.meaning ?: zh.orEmpty(),
                         a.text.substring(sentence.first, sentence.last + 1), "", 0, model.progress.today() + 1)))
-                    sfx?.play(Sound.Repair)
+                    sfx?.play(Sound.WordSave)
                 },
                 Modifier.weight(1f).height(up(26)), colors = model.sceneBrick(lang), enabled = !has && zh != null,
             ) { Text(if (has) "已在修补清单" else "加入修补清单", style = pixelStyle(13f, if (has || zh == null) C.Sub else Color.White, shadow = !has && zh != null)) }
@@ -311,7 +311,7 @@ private fun WordCard(model: AppModel, lang: String, surface: String, e: DictEntr
                 BrickButton(
                     {
                         model.progress.addCards(listOf(ReviewCard(e.word, lang, "阅读", e.reading, e.meaning, e.examples.firstOrNull()?.first.orEmpty(), e.examples.firstOrNull()?.second.orEmpty(), 0, model.progress.today() + 1)))
-                        sfx?.play(Sound.Repair)
+                        sfx?.play(Sound.WordSave)
                     },
                     Modifier.fillMaxWidth().height(up(28)), colors = model.sceneBrick(lang), enabled = !has,
                 ) { Text(if (has) "已在修补清单里" else "加入修补清单", style = pixelStyle(13f, if (has) C.Sub else Color.White, shadow = !has)) }

@@ -102,11 +102,19 @@ fun MenuPanel(model: AppModel, onClose: () -> Unit, onLanguage: (String) -> Unit
             }
         }
         Spacer(Modifier.height(up(6)))
-        Text("音效", style = pixelStyle(12f, C.Sub))
+        Text("声音", style = pixelStyle(12f, C.Sub))
         Spacer(Modifier.height(up(3)))
-        val on = model.sfx.enabled
-        PixelButton({ model.sfx.toggle() }, Modifier.fillMaxWidth().height(up(24)), pal = if (on) Pal.Green else Pal.Cream) {
-            Text(if (on) "开" else "关", style = pixelStyle(13f, if (on) Color.White else C.Ink, shadow = on))
+        Row(horizontalArrangement = Arrangement.spacedBy(up(3))) {
+            val on = model.sfx.enabled
+            PixelButton({ model.sfx.toggle(); model.sfx.play(if (model.sfx.enabled) com.babel.tower.data.Sound.ToggleOn else com.babel.tower.data.Sound.ToggleOff) },
+                Modifier.weight(1f).height(up(24)), pal = if (on) Pal.Green else Pal.Cream) {
+                Text("音效", style = pixelStyle(13f, if (on) Color.White else C.Ink, shadow = on))
+            }
+            val mu = model.music.enabled
+            PixelButton({ model.music.toggle(); model.sfx.play(if (model.music.enabled) com.babel.tower.data.Sound.ToggleOn else com.babel.tower.data.Sound.ToggleOff) },
+                Modifier.weight(1f).height(up(24)), pal = if (mu) Pal.Green else Pal.Cream) {
+                Text("音乐", style = pixelStyle(13f, if (mu) Color.White else C.Ink, shadow = mu))
+            }
         }
     }
 }

@@ -158,8 +158,13 @@ private fun LessonBody(
     val reacted = remember(lesson.id) { HashSet<Int>() }
     var mood by remember { mutableIntStateOf(0) }
     var moodKey by remember { mutableIntStateOf(0) }
+    var streak by remember { mutableIntStateOf(0) }
     LaunchedEffect(page, st.submitted) {
-        if (q != null && st.submitted && reacted.add(page)) { mood = if (st.correct == true) 1 else 2; moodKey++ }
+        if (q != null && st.submitted && reacted.add(page)) {
+            mood = if (st.correct == true) 1 else 2; moodKey++
+            streak = if (st.correct == true) streak + 1 else 0
+            if (streak == 3) sfx?.play(Sound.Combo3) else if (streak == 5) sfx?.play(Sound.Combo5)
+        }
     }
     val tick by rememberTick()
     val progress = (page + if (q == null || st.submitted) 1 else 0).toFloat() / steps.size
@@ -227,7 +232,7 @@ private fun LessonBody(
                             result = qs.count { states[it].correct == true } to qs.size
                         }
                         last -> onFinish(lesson)
-                        else -> { page++; sfx?.play(Sound.Page) }
+                        else -> { page++; sfx?.play(Sound.Step) }
                     }
                 },
                 Modifier.weight(0.7f).height(up(28)), enabled = canCheck,

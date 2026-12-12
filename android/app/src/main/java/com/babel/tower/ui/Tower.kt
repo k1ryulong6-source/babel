@@ -167,7 +167,7 @@ fun TowerView(
     var target = max(0f, 124f - floorTopW(rigFloor))
     if (floorTopW(focus) + td.fh + target > 372f) target = 372f - td.fh - floorTopW(focus)
     val cam = remember(lang) { Animatable(target) }
-    LaunchedEffect(target) { if (cam.value != target) { sfx?.play(Sound.Whoosh, 0.4f); cam.animateTo(target, tween(900)) } }
+    LaunchedEffect(target) { if (cam.value != target) { sfx?.play(Sound.Whoosh, 0.35f); cam.animateTo(target, tween(900)) } }
 
     val bg = drawable("bg_$lang")
     val base = drawable("base_$lang")
@@ -194,15 +194,19 @@ fun TowerView(
             build.hook = lt.hook.toFloat()
             delay(350)
             build.phase = 1
+            sfx?.play(Sound.CraneLower, 0.7f)
             while (build.hook < depth) { build.hook += 2f; delay(30) }
             build.phase = 2
             for (i in chunk.indices) {
                 build.revealed = i + 1
-                if (i % 3 == 0) sfx?.play(Sound.Brick, 0.6f)
+                if (i % 3 == 0) sfx?.play(Sound.Lay, 0.7f)
                 delay(45)
             }
             build.phase = 3
             sfx?.play(Sound.Laid)
+            if (towerFloors(model, lang, done + model.lessonId(model.units(lang)[build.floor], build.lesson)).getOrNull(build.floor)?.all { it } == true) {
+                delay(500); sfx?.play(Sound.FloorDone)
+            }
             delay(1000)
             build.phase = 4
             while (build.hook > lt.hook) { build.hook -= 3f; delay(25) }
@@ -215,14 +219,16 @@ fun TowerView(
         if (onCracks != null && cracks > 0 && ax in (alertBox[0] - 8)..(alertBox[0] + 22) && ay in (alertBox[1] - 8)..(alertBox[1] + 22)) { onCracks(); return }
         val hit = actors.values.filter { ax in (it.x - 8)..(it.x + 8) && ay in (it.feet - 18)..(it.feet + 3) }.minByOrNull { kotlin.math.abs(it.x - ax) } ?: return
         react = hit.id to tick
-        sfx?.play(Sound.Tap)
+        sfx?.play(Sound.Jump, 0.8f)
         if (hit.id == "pet") {
+            sfx?.play(Sound.Bird, 0.6f)
             val (t, zh) = PET_CALL[lang] ?: return
             bubble = Bubble(t, zh, hit.id, tick + 22)
         } else {
             val list = PHRASES[lang] ?: return
             val (t, zh) = list[((tick / 3 + hit.id.hashCode()) % list.size).toInt().let { if (it < 0) it + list.size else it }]
             bubble = Bubble(t, zh, hit.id, tick + 30)
+            sfx?.play(Sound.Hello, 0.7f)
             model.speaker.say(t, lang)
         }
     }

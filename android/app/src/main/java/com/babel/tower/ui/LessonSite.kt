@@ -70,7 +70,7 @@ fun LessonSite(
     var freshAt by remember { mutableLongStateOf(-100L) }
     var freshFrom by remember { mutableStateOf(0) }
     LaunchedEffect(shown) {
-        if (shown > prevShown) { freshFrom = prevShown; freshAt = tick; sfx?.play(Sound.Brick, 0.5f) }
+        if (shown > prevShown) { freshFrom = prevShown; freshAt = tick; sfx?.play(Sound.Lay, 0.6f) }
         prevShown = shown
     }
     var moodAt by remember { mutableLongStateOf(-100L) }
@@ -95,7 +95,7 @@ fun LessonSite(
                 val (t, zh) = list[((tick / 3) % list.size).toInt()]
                 talk = Triple(t, zh, tick + 30)
                 talker = if (x > td.cx + 20) Offset(bossX, bossFeet) else Offset((front + 6f).coerceAtMost(td.cx + td.r - 20f), foot)
-                moodAt = tick; sfx?.play(Sound.Tap)
+                moodAt = tick; sfx?.play(Sound.Hello, 0.7f)
                 model.speaker.say(t, lang)
             }
         }) {

@@ -87,18 +87,16 @@ fun HydraulicSheet(
     var closing by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) {
         base.animateTo(1f, tween(110, easing = LinearEasing))
-        sfx?.play(Sound.Hiss, 0.8f)
-        launch { snapshotFlow { ext.value >= 0.97f }.first { it }; sfx?.play(Sound.Clunk) }
+        sfx?.play(Sound.LiftUp, 0.9f)
         ext.animateTo(1f, spring(dampingRatio = 0.38f, stiffness = 240f))
     }
     val close: (() -> Unit) -> Unit = { after ->
         if (!closing) {
             closing = true
             scope.launch {
-                sfx?.play(Sound.Hiss, 0.5f)
+                sfx?.play(Sound.LiftDown, 0.9f)
                 ext.animateTo(0f, tween(210, easing = FastOutLinearInEasing))
                 base.animateTo(0f, tween(90, easing = LinearEasing))
-                sfx?.play(Sound.Clunk, 0.6f)
                 onClose(); after()
             }
         }

@@ -17,6 +17,9 @@ class MainActivity : ComponentActivity() {
         setContent { BabelApp(model) }
     }
 
+    override fun onStart() { super.onStart(); if (::model.isInitialized) model.music.resume() }
+    override fun onStop() { super.onStop(); model.music.pause() }
+
     override fun onDestroy() {
         super.onDestroy()
         if (isFinishing) { model.speaker.shutdown(); model.sfx.release() }

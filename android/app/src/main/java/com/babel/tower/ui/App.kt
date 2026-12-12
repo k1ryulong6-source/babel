@@ -49,6 +49,7 @@ class AppModel(context: Context) {
     val dict = Dictionary(context)
     val speaker: Speaker = Speaker(context)
     val sfx = com.babel.tower.data.Sfx(context)
+    val music = com.babel.tower.data.Music(context)
     val articles = com.babel.tower.data.Articles(context)
     /** Colours of a language's brick buttons: Japanese vermilion, Spanish terracotta, English navy. */
     fun sceneBrick(lang: String) = when (lang) {
@@ -117,12 +118,13 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
             drawer.snapTo(0f)
             val total = if (fast) 620 else 900
             suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
-            model.sfx.play(Sound.Hiss, 0.5f)
-            to(Gate.SHUT); model.sfx.play(Sound.Clunk); model.sfx.play(Sound.Brick, 0.6f)
-            to(Gate.LOCK); model.sfx.play(Sound.Hiss, 0.8f)
-            to(Gate.LOCK + 0.1f); model.sfx.play(Sound.Tap, 0.7f)
+            model.sfx.play(Sound.DoorClose, 0.8f)
+            to(Gate.SHUT); model.sfx.play(Sound.Clunk)
+            to(Gate.LOCK); model.sfx.play(Sound.Hiss, 0.7f)
+            to(Gate.LOCK + 0.1f); model.sfx.play(Sound.Unlock, 0.8f)
             to(Gate.SWAP); if (deferred) change()
-            to(Gate.OPEN); model.sfx.play(Sound.Hiss, 0.5f)
+            to(Gate.OPEN); model.sfx.play(Sound.DoorOpen, 0.8f)
+            if (deferred) model.sfx.play(Sound.lang(model.progress.lang), 0.9f)
             to(1f)
             leaving = null
             busy = false
@@ -140,6 +142,18 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     /** Switching language swaps the whole tower behind the doors too. */
     fun language(code: String) { if (code != model.progress.lang) swap(1, deferred = true) { model.progress.setLanguage(code) } }
     BackHandler(stack.size > 1) { back() }
+    // music follows the screen: the language's own tune and street sounds at the tower, quieter in lessons
+    val here = stack.last()
+    val lang = model.progress.lang
+    LaunchedEffect(here, lang) {
+        when {
+            here is Route.Main && (here.tab == Tab.Home || here.tab == Tab.Course) -> model.music.play("home_$lang", if (here.tab == Tab.Home) "day_$lang" else "")
+            here is Route.LessonR -> model.music.play("lesson", quiet = true)
+            here is Route.DoneR -> model.music.play("celebrate")
+            here is Route.Main && here.tab == Tab.Review -> model.music.play("review")
+            else -> model.music.play("reading", quiet = true)
+        }
+    }
 
     CompositionLocalProvider(LocalSfx provides model.sfx) {
         PixelRoot {

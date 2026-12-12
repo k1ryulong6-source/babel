@@ -128,7 +128,11 @@ fun ReviewScreen(model: AppModel, onTab: (Tab) -> Unit) {
                         }
                     } else {
                         listOf(Triple("忘了", Pal.Red, 0), Triple("模糊", Pal.Yellow, 1), Triple("记得", Pal.Green, 2)).forEach { (label, pal, g) ->
-                            PixelButton({ p.grade(card, g); pos++; revealed = false }, Modifier.weight(1f).height(up(40)), pal = pal) {
+                            PixelButton({
+                                p.grade(card, g); pos++; revealed = false
+                                model.sfx.play(if (g == 0) com.babel.tower.data.Sound.Crack else com.babel.tower.data.Sound.Repair)
+                                if (p.dueCards(model.progress.lang).isEmpty()) model.sfx.play(com.babel.tower.data.Sound.RepairAll)
+                            }, Modifier.weight(1f).height(up(40)), pal = pal) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                     Text(label, style = pixelStyle(14f, pal.text, shadow = pal.text == Color.White))
                                     val days = when (g) { 0 -> 1; 1 -> com.babel.tower.data.Progress.INTERVALS[card.level]; else -> com.babel.tower.data.Progress.INTERVALS[(card.level + 1).coerceAtMost(4)] }

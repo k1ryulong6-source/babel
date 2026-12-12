@@ -83,6 +83,7 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
         if (uri != null) runCatching {
             val text = ctx.contentResolver.openInputStream(uri)!!.use { it.readBytes().decodeToString() }
             val name = uri.lastPathSegment?.substringAfterLast('/')?.substringBeforeLast('.') ?: ""
+            model.sfx.play(Sound.Imported)
             onOpen(model.articles.add(lang, name, text).id)
         }
     }
@@ -121,7 +122,7 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
             "从文件导入（.txt）" to { picker.launch(arrayOf("text/*")) },
             "粘贴导入" to { importing = true },
         ))
-        if (importing) ImportPanel(onCancel = { importing = false }, onSave = { t, x -> importing = false; onOpen(model.articles.add(lang, t, x).id) })
+        if (importing) ImportPanel(onCancel = { importing = false }, onSave = { t, x -> importing = false; model.sfx.play(Sound.Imported); onOpen(model.articles.add(lang, t, x).id) })
     }
 }
 
