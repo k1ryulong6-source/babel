@@ -62,13 +62,13 @@ import kotlinx.coroutines.launch
 import kotlinx.serialization.json.JsonObject
 
 /** Sample text so the shelf is never empty: the reading passages of the next lesson. */
-suspend fun sampleArticle(model: AppModel, lang: String): Pair<String, String>? {
+suspend fun sampleArticle(model: AppModel, lang: String): Triple<String, String, List<Pair<String, String>>>? {
     val (u, i) = model.next(lang) ?: return null
     val l = model.repo.loadUnit(u)?.lessons?.getOrNull(i) ?: return null
     val lines = l.raw.arr("steps")?.mapNotNull { it as? JsonObject }?.filter { it.s("sec") == "input" }
-        ?.flatMap { it["lines"].rows() }?.mapNotNull { it.firstOrNull()?.let(::stripHtml) }.orEmpty()
+        ?.flatMap { it["lines"].rows() }?.mapNotNull { r -> r.firstOrNull()?.let { stripHtml(it) to stripHtml(r.getOrElse(1) { "" }) } }.orEmpty()
     if (lines.isEmpty()) return null
-    return "示例：${l.title}" to lines.joinToString(if (lang == "ja") "" else " ")
+    return Triple("示例：${l.title}", lines.joinToString(if (lang == "ja") "" else " ") { it.first }, lines.filter { it.second.isNotBlank() })
 }
 
 /** 阅读: shelf of imported articles; the dictionary lives in this page's menu. */
@@ -87,7 +87,7 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
         }
     }
     LaunchedEffect(lang, list.isEmpty()) {
-        if (list.isEmpty()) sampleArticle(model, lang)?.let { (t, x) -> model.articles.add(lang, t, x) }
+        if (list.isEmpty()) sampleArticle(model, lang)?.let { (t, x, p) -> model.articles.add(lang, t, x, p) }
     }
 
     Box(Modifier.fillMaxSize()) {
@@ -160,98 +160,3 @@ private fun ImportPanel(onCancel: () -> Unit, onSave: (String, String) -> Unit) 
     }
 }
 
-/** Reader: tap any word to look it up; picked words go to the repair list. */
-@Composable
-fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
-    val a: Article = model.articles.get(articleId) ?: run { onBack(); return }
-    val lang = a.lang
-    var ready by remember { mutableStateOf(false) }
-    LaunchedEffect(lang) { model.dict.entries(lang); ready = true }
-    var pick by remember { mutableStateOf<Pair<IntRange, DictEntry?>?>(null) }
-    var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
-    val sfx = LocalSfx.current
-    val accent = Color(0xFFB6503F)
-
-    Box(Modifier.fillMaxSize()) {
-        RoomBackground()
-        Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(6), top = up(4), bottom = up(3)), verticalAlignment = Alignment.CenterVertically) {
-                PixelButton(onBack, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Text("←", style = pixelStyle(13f)) }
-                Spacer(Modifier.width(up(4)))
-                Text(a.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
-                if (!ready) Text("开词库…", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true))
-            }
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(6))) {
-                Column(Modifier.fillMaxWidth().pixelPanel().padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
-                    val text = buildAnnotatedString {
-                        append(a.text)
-                        pick?.let { (r, _) -> addStyle(SpanStyle(background = C.Gold, color = accent), r.first, r.last + 1) }
-                    }
-                    Text(
-                        text, style = bodyStyle(16f).copy(lineHeight = bodyStyle(16f).fontSize * 1.7f),
-                        onTextLayout = { layout = it },
-                        modifier = Modifier.pointerInput(ready) {
-                            detectTapGestures { pos ->
-                                val l = layout ?: return@detectTapGestures
-                                if (!ready) return@detectTapGestures
-                                val off = l.getOffsetForPosition(pos)
-                                val hit = model.dict.wordAt(lang, a.text, off) ?: model.dict.wordAt(lang, a.text, off - 1)
-                                pick = hit
-                                if (hit != null) sfx?.play(Sound.Tap)
-                            }
-                        },
-                    )
-                }
-                Spacer(Modifier.height(up(6)))
-                Text("点任意一个词查意思", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true), modifier = Modifier.align(Alignment.CenterHorizontally))
-                Spacer(Modifier.height(up(60)))
-            }
-        }
-        pick?.let { (r, e) ->
-            val word = e?.word ?: a.text.substring(r.first, r.last + 1)
-            WordCard(model, lang, word, e, onClose = { pick = null })
-        }
-    }
-}
-
-@Composable
-private fun WordCard(model: AppModel, lang: String, word: String, e: DictEntry?, onClose: () -> Unit) {
-    val sfx = LocalSfx.current
-    val has = model.progress.hasCard(lang, word)
-    HydraulicSheet(onClose, scrim = false) { close ->
-        run {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(word, style = pixelStyle(18f))
-                Spacer(Modifier.width(up(4)))
-                Text(e?.reading.orEmpty(), style = bodyStyle(13f, C.Sub), modifier = Modifier.weight(1f))
-                SpeakButton { model.speaker.say(word, lang) }
-                Spacer(Modifier.width(up(3)))
-                PixelButton({ close {} }, Modifier.size(up(20), up(18)), pal = Pal.Cream) { Text("×", style = pixelStyle(12f)) }
-            }
-            Spacer(Modifier.height(up(3)))
-            if (e == null) Text("词库里没有这个词。", style = bodyStyle(14f, C.Sub))
-            else {
-                e.senses.take(3).forEach { (pos, zh) ->
-                    Row(Modifier.padding(top = up(1))) {
-                        if (pos.isNotBlank()) { Tag(pos, Color(0xFF4F7BD8)); Spacer(Modifier.width(up(3))) }
-                        Text(zh, style = bodyStyle(14f))
-                    }
-                }
-                e.examples.firstOrNull()?.let { (x, zh) ->
-                    Spacer(Modifier.height(up(3)))
-                    Column(Modifier.fillMaxWidth().pixelNote().padding(up(4))) {
-                        Text(x, style = bodyStyle(13f)); if (zh.isNotBlank()) Text(zh, style = bodyStyle(12f, C.Sub))
-                    }
-                }
-                Spacer(Modifier.height(up(5)))
-                BrickButton(
-                    {
-                        model.progress.addCards(listOf(ReviewCard(e.word, lang, "阅读", e.reading, e.meaning, e.examples.firstOrNull()?.first.orEmpty(), e.examples.firstOrNull()?.second.orEmpty(), 0, model.progress.today() + 1)))
-                        sfx?.play(Sound.Repair)
-                    },
-                    Modifier.fillMaxWidth().height(up(28)), colors = model.sceneBrick(lang), enabled = !has,
-                ) { Text(if (has) "已在修补清单里" else "加入修补清单", style = pixelStyle(13f, if (has) C.Sub else Color.White, shadow = !has)) }
-            }
-        }
-    }
-}

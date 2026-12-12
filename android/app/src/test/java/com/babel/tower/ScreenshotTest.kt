@@ -208,14 +208,75 @@ class ScreenshotTest {
         shot("13_read")
     }
 
+    /** Centre of character [i] of the text node containing [text], in node coordinates. */
+    private fun charPos(text: String, i: Int): androidx.compose.ui.geometry.Offset {
+        val node = rule.onNodeWithText(text, substring = true).fetchSemanticsNode()
+        val out = ArrayList<androidx.compose.ui.text.TextLayoutResult>()
+        node.config[androidx.compose.ui.semantics.SemanticsActions.GetTextLayoutResult].action!!.invoke(out)
+        return out[0].getBoundingBox(i).center
+    }
+
+    private fun openReader(m: AppModel, lang: String, title: String, text: String, pairs: List<Pair<String, String>> = emptyList()): String {
+        m.progress.setLanguage(lang)
+        val a = m.articles.add(lang, title, text, pairs)
+        set(m) { ReaderScreen(m, a.id, {}) }
+        until(30_000) { rule.onAllNodesWithText("开词库…").fetchSemanticsNodes().isEmpty() }
+        settle()
+        return a.text
+    }
+
+    private fun tapAt(text: String, i: Int) {
+        val p = charPos(text, i)
+        rule.onNodeWithText(text, substring = true).performTouchInput { click(p) }
+        settle(1500)
+    }
+
+    private fun longDrag(text: String, from: Int, to: Int) {
+        val a = charPos(text, from); val b = charPos(text, to)
+        val n = rule.onNodeWithText(text, substring = true)
+        n.performTouchInput { down(a) }
+        rule.mainClock.advanceTimeBy(700); rule.waitForIdle()
+        n.performTouchInput { moveTo(b) }
+        rule.mainClock.advanceTimeBy(100); rule.waitForIdle()
+        n.performTouchInput { up() }
+        settle(1500)
+    }
+
     @Test fun reader() {
         val m = model()
-        val a = m.articles.add("ja", "社内通知", "本社は、事業拡大に伴い、五月七日をもって新宿の新オフィスへ移転いたします。移転にあたり、旧オフィスは使用できなくなります。期間中はご不便をおかけしますが、ご了承ください。")
-        set(m) { ReaderScreen(m, a.id, {}) }
-        until(20_000) { rule.onAllNodesWithText("开词库…").fetchSemanticsNodes().isEmpty() }
-        settle()
-        rule.onNodeWithText(a.text, substring = true).performTouchInput { click(androidx.compose.ui.geometry.Offset(width * 0.62f, 30f)) }
+        val t = openReader(m, "ja", "社内通知", "本社は、事業拡大に伴い、五月七日をもって新宿の新オフィスへ移転いたします。移転にあたり、旧オフィスは使用できなくなります。期間中はご不便をおかけしますが、ご了承ください。")
+        tapAt(t, t.indexOf("できなく") + 1)
         shot("14_reader_word")
+    }
+
+    @Test fun readerJaLong() {
+        val m = model()
+        val (title, x, pairs) = runBlocking { com.babel.tower.ui.sampleArticle(m, "ja")!! }
+        val t = openReader(m, "ja", title, x, pairs)
+        val s = pairs[1].first
+        val i = t.indexOf(s)
+        longDrag(t, i + 1, i + s.length - 2)
+        shot("14b_reader_ja_sentence")
+    }
+
+    @Test fun readerEn() {
+        val m = model("en")
+        val t = openReader(m, "en", "Office notice", "We are looking forward to meeting you. According to the manager, the team carried out the survey last week, and the results were better than we expected. Please take a seat and fill in the form.")
+        tapAt(t, t.indexOf("carried") + 2)
+        shot("14c_reader_en_word")
+        rule.onNodeWithText("×").performClick(); settle(800)
+        longDrag(t, t.indexOf("looking") + 2, t.indexOf("looking") + 2)
+        shot("14d_reader_en_phrase")
+        rule.onNodeWithText("×").performClick(); settle(800)
+        longDrag(t, t.indexOf("the results"), t.indexOf("expected") + 3)
+        shot("14e_reader_en_clause")
+    }
+
+    @Test fun readerEs() {
+        val m = model("es")
+        val t = openReader(m, "es", "Carta", "Ayer fuimos al mercado y compramos unas naranjas muy dulces. Mi hermana se levantó temprano porque tenía que trabajar. Por favor, dímelo cuanto antes.")
+        tapAt(t, t.indexOf("levantó") + 2)
+        shot("14f_reader_es_word")
     }
 
     @Test fun dict() {

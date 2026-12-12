@@ -38,7 +38,13 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
     var results by remember { mutableStateOf<List<DictEntry>?>(null) }
     LaunchedEffect(q, lang) {
         delay(150)
-        results = model.dict.search(lang, q)
+        val hits = model.dict.search(lang, q)
+        val w = q.trim()
+        results = if (w.isEmpty() || hits.any { it.word.equals(w, true) }) hits else {
+            model.dict.prepare(lang)
+            val more = model.dict.find(lang, w)
+            if (more != null && hits.none { it.word == more.word }) listOf(more) + hits else hits
+        }
     }
     Box(Modifier.fillMaxSize()) {
         RoomBackground()
