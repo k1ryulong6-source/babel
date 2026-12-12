@@ -103,7 +103,7 @@ private class Actor(val id: String, var x: Float = 0f, var feet: Float = 0f, var
 
 private class Bubble(val text: String, val zh: String, val actor: String, val until: Long)
 
-private val PHRASES = mapOf(
+internal val PHRASES = mapOf(
     "ja" to listOf("がんばって！" to "加油！", "いい天気だね" to "天气真好啊", "あと少し！" to "就差一点了！", "お疲れさま！" to "辛苦啦！",
         "レンガ、もう一個！" to "再来一块砖！", "今日も積もう" to "今天也来砌吧", "すごいね！" to "真厉害！", "ちょっと休憩" to "歇一会儿"),
     "es" to listOf("¡Ánimo!" to "加油！", "¡Qué calor!" to "好热啊！", "¡Un ladrillo más!" to "再来一块砖！", "¡Muy bien!" to "很好！",

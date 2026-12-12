@@ -172,6 +172,7 @@ class ScreenshotTest {
         shot("06_lesson_reading")
         rule.onNodeWithText("看译文").performClick()
         rule.onNodeWithText("A").performClick()
+        frames("lesson_cheer", 24, 100)
         shot("07_lesson_answered")
     }
 
@@ -327,5 +328,17 @@ class ScreenshotTest {
         settle()
         rule.onNodeWithText("跳过").performClick()
         frames("sheet_skip", 28, 40)
+    }
+
+    @Test fun gateLang() {
+        val m = model(); seed(m)
+        lay(m, "es", mapOf(0 to all6, 1 to listOf(0, 1)))
+        rule.mainClock.autoAdvance = false
+        rule.setContent { BabelApp(m) }
+        settle()
+        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(width - 60f, 60f)) }
+        settle(800)
+        rule.onNodeWithText(com.babel.tower.data.Langs.short("es")).performClick()
+        frames("gate_lang", 40, 40)
     }
 }

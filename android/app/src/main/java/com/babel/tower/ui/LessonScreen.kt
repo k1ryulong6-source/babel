@@ -39,6 +39,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextOverflow
 import com.babel.tower.data.Lesson
@@ -119,8 +121,7 @@ fun LessonScreen(
     var lesson by remember { mutableStateOf<Lesson?>(null) }
     LaunchedEffect(unit.id, index) { lesson = model.repo.loadUnit(unit)?.lessons?.getOrNull(index) }
     val l = lesson
-    Box(Modifier.fillMaxSize()) {
-        RoomBackground()
+    Box(Modifier.fillMaxSize().plankWall()) {
         if (l == null) {
             Text("正在搬砖…", style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
         } else {
@@ -151,25 +152,39 @@ private fun LessonBody(
     val st = states[page]
     val q = questionOf(step)
 
-    Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding().padding(bottom = up(3))) {
-        // top bar: close, step bricks, counter
-        Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(6), top = up(4)), verticalAlignment = Alignment.CenterVertically) {
-            PixelButton(onClose, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Text("×", style = pixelStyle(14f)) }
-            Spacer(Modifier.width(up(4)))
-            StepBricks(steps, states, page, Modifier.weight(1f).height(up(8)))
-            Spacer(Modifier.width(up(4)))
-            Text("${page + 1}/${steps.size}", style = pixelStyle(11f, Color.White, shadow = true))
-        }
-        Row(Modifier.fillMaxWidth().padding(horizontal = up(6), vertical = up(3)), verticalAlignment = Alignment.CenterVertically) {
-            Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
-            if (!exitOnly) BrickButton({ skipAsk = true }, Modifier.height(up(18)), colors = model.sceneBrick(lang)) {
+    val units = model.units(lang)
+    val floorIdx = units.indexOfFirst { it.id == unit.id }.coerceAtLeast(0)
+    val slot = (lesson.id.substringAfterLast('.').toIntOrNull()?.minus(1) ?: 0).coerceIn(0, 5)
+    val reacted = remember(lesson.id) { HashSet<Int>() }
+    var mood by remember { mutableIntStateOf(0) }
+    var moodKey by remember { mutableIntStateOf(0) }
+    LaunchedEffect(page, st.submitted) {
+        if (q != null && st.submitted && reacted.add(page)) { mood = if (st.correct == true) 1 else 2; moodKey++ }
+    }
+    val tick by rememberTick()
+    val progress = (page + if (q == null || st.submitted) 1 else 0).toFloat() / steps.size
+
+    Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
+        // the storey this lesson builds, with the close button, the lesson's sign and the skip brick
+        Box(Modifier.fillMaxWidth()) {
+            LessonSite(model, lang, floorIdx, slot, model.progress.done, progress, mood, moodKey)
+            PixelButton(onClose, Modifier.padding(start = up(3), top = up(3)).size(up(20), up(20)), pal = Pal.Cream) { Text("×", style = pixelStyle(13f)) }
+            Box(Modifier.align(Alignment.TopCenter).padding(top = up(3)).widthIn(max = up(112)).woodSign().padding(start = up(6), end = up(6), top = up(3), bottom = up(4))) {
+                Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(11f, Color(0xFFFFF3D6), shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+            }
+            if (!exitOnly) BrickButton({ skipAsk = true }, Modifier.align(Alignment.TopEnd).padding(end = up(3), top = up(3)).height(up(18)), colors = model.sceneBrick(lang)) {
                 Text("跳过", style = pixelStyle(11f, Color.White, shadow = true))
             }
         }
+        Box(
+            Modifier.fillMaxWidth().height(up(13)).stepBeam(steps.size, page, { i ->
+                val s = states[i]; when { s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 }
+            }, tick),
+        )
         key(page) {
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(6))) {
-                Column(Modifier.fillMaxWidth().pixelPanel().padding(start = up(8), end = up(8), top = up(7), bottom = up(9))) {
-                    StepHeader(step)
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(5))) {
+                Spacer(Modifier.height(up(5)))
+                SectionWindow(step, page, steps.size) {
                     StepContent(step, st, states, steps, lang, model)
                 }
                 if (q != null && st.submitted) {
@@ -179,10 +194,13 @@ private fun LessonBody(
                 Spacer(Modifier.height(up(6)))
             }
         }
-        // bottom: back + main action
-        Row(Modifier.fillMaxWidth().padding(horizontal = up(6)), horizontalArrangement = Arrangement.spacedBy(up(4))) {
-            PixelButton({ if (page > 0) page-- }, Modifier.weight(0.38f).height(up(28)), pal = Pal.Cream, enabled = page > 0) {
-                Text("上一步", style = pixelStyle(13f, if (page > 0) C.Ink else Color(0xFF8A7A6A)))
+        // bottom: a steel toolbar with back + main action
+        Row(
+            Modifier.fillMaxWidth().stepBeam(0, -1, { 0 }, 0L).padding(start = up(5), end = up(5), top = up(5), bottom = up(4)),
+            horizontalArrangement = Arrangement.spacedBy(up(4)),
+        ) {
+            PixelButton({ if (page > 0) page-- }, Modifier.weight(0.3f).height(up(28)), pal = Pal.Cream, enabled = page > 0) {
+                Text("◀", style = pixelStyle(13f, if (page > 0) C.Ink else Color(0xFF8A7A6A)))
             }
             val last = page == steps.size - 1
             val waiting = needsAnswer(q, st)
@@ -212,7 +230,7 @@ private fun LessonBody(
                         else -> { page++; sfx?.play(Sound.Page) }
                     }
                 },
-                Modifier.weight(0.62f).height(up(28)), enabled = canCheck,
+                Modifier.weight(0.7f).height(up(28)), enabled = canCheck,
                 pal = if (!waiting && st.correct == false) Pal.Orange else if (last && !waiting) Pal.Green else Pal.Orange,
             ) { Text(label, style = pixelStyle(14f, Color.White, shadow = true)) }
         }
@@ -229,51 +247,40 @@ private fun LessonBody(
     }
 }
 
-@Composable
-private fun StepBricks(steps: List<JsonObject>, states: List<StepUi>, page: Int, modifier: Modifier) {
-    val u = LocalU.current
-    Canvas(modifier) {
-        val n = steps.size
-        val wArt = (size.width / u).toInt()
-        val bw = maxOf(2, wArt / n - 1)
-        for (i in 0 until n) {
-            val x = i * (bw + 1) * u
-            val s = states[i]
-            val col = when {
-                i == page -> listOf(Color.White, C.Gold)
-                s.correct == false -> listOf(Color(0xFF5A2A3A), Color(0xFF86394A))
-                i < page || s.submitted -> listOf(C.Out, C.Brick[1])
-                else -> null
-            }
-            if (col == null) {
-                drawRect(Color(0x66FFFFFF), Offset(x, 3 * u), Size(bw * u, 2 * u))
-            } else {
-                drawRect(col[0], Offset(x, 0f), Size(bw * u, 7 * u))
-                drawRect(col[1], Offset(x + u, u), Size((bw - 2).coerceAtLeast(1) * u, 5 * u))
-            }
-        }
+private data class Sec(val label: String, val color: Color, val light: Color, val dark: Color)
+
+private fun sectionOf(step: JsonObject): Sec {
+    val act = step.s("act") ?: when (step.s("t")) { "teach" -> "理解"; else -> "练习" }
+    return when (step.s("sec")) {
+        "retrieve" -> Sec(act, Color(0xFF4F7BD8), Color(0xFF86A8F0), Color(0xFF2E54A8))
+        "input" -> Sec(act, Color(0xFF4FA85A), Color(0xFF8FE08A), Color(0xFF2E7A3E))
+        "notice" -> Sec(act, Color(0xFFE8922E), Color(0xFFFFC46A), Color(0xFFB0641A))
+        "practice" -> Sec(act, Color(0xFFD9504A), Color(0xFFFF8A7A), Color(0xFF9A2E34))
+        "output" -> Sec(act, Color(0xFF8A5AC8), Color(0xFFB892F0), Color(0xFF5E3A96))
+        else -> Sec(act, Color(0xFF9A6038), Color(0xFFC98A4E), Color(0xFF6A3E22))
     }
 }
 
+/** The step in a framed window of its section's colour, with a name tab and the scene line. */
 @Composable
-private fun StepHeader(step: JsonObject) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        val act = step.s("act") ?: when (step.s("t")) { "teach" -> "理解"; else -> "练习" }
-        val (bg, fg) = when (step.s("sec")) {
-            "retrieve" -> Color(0xFF4F7BD8) to Color.White
-            "input" -> Color(0xFF56B85C) to Color.White
-            "notice" -> Color(0xFFF2A23A) to Color.White
-            "practice" -> Color(0xFFE2584E) to Color.White
-            "output" -> Color(0xFF8A5AC8) to Color.White
-            else -> Color(0xFF9A6038) to Color.White
+private fun SectionWindow(step: JsonObject, page: Int, total: Int, content: @Composable ColumnScope.() -> Unit) {
+    val sec = sectionOf(step)
+    Column {
+        Row(Modifier.padding(start = up(6)).offset(y = up(2)), verticalAlignment = Alignment.Bottom) {
+            Box(Modifier.kTab(sec.color, sec.light).padding(start = up(5), end = up(5), top = up(2), bottom = up(4))) {
+                Text(sec.label, style = pixelStyle(12f, Color.White, shadow = true))
+            }
+            Spacer(Modifier.weight(1f))
+            Text("${page + 1} / $total", style = pixelStyle(10f, Color(0xFF6A3E22)), modifier = Modifier.padding(end = up(6), bottom = up(3)))
         }
-        Tag(act, bg, textColor = fg)
-        step.s("ctx")?.let {
-            Spacer(Modifier.width(up(3)))
-            Text("情境：$it", style = bodyStyle(12f, C.Sub), maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Column(Modifier.fillMaxWidth().kWindow(sec.color, sec.light, sec.dark).padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
+            step.s("ctx")?.let {
+                Text("情境：$it", style = bodyStyle(12f, C.Sub), maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Spacer(Modifier.height(up(3)))
+            }
+            content()
         }
     }
-    Spacer(Modifier.height(up(5)))
 }
 
 @Composable
@@ -438,7 +445,9 @@ private fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
                     raised = !(st.submitted && (i == ans || i == st.choice)),
                 ) {
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Text("ABCDEF".getOrElse(i) { ' ' }.toString(), style = pixelStyle(12f, if (pal == Pal.Cream) C.Sub else Color.White))
+                        Box(Modifier.size(up(12)).pixelNote(if (pal == Pal.Cream) Pal.lang(lang).base else Color.White.copy(alpha = 0.25f), C.Out), contentAlignment = Alignment.Center) {
+                            Text("ABCDEF".getOrElse(i) { ' ' }.toString(), style = pixelStyle(11f, Color.White, shadow = true))
+                        }
                         Spacer(Modifier.width(up(4)))
                         Text(rich(o), style = bodyStyle(15f, if (pal == Pal.Cream) C.Ink else Color.White), modifier = Modifier.weight(1f))
                         if (st.submitted && i == ans) Text("✓", style = pixelStyle(13f, Color.White))
@@ -536,8 +545,6 @@ private fun Overlay(onDismiss: () -> Unit, content: @Composable ColumnScope.(clo
 private fun SkipDialog(bricks: List<Color>, onDismiss: () -> Unit, onSkip: () -> Unit, onLater: () -> Unit) {
     Overlay(onDismiss) { close ->
         Text("跳过这一课？", style = pixelStyle(16f))
-        Spacer(Modifier.height(up(2)))
-        Text("点下面这块砖，这一课照样砌上塔。", style = bodyStyle(13f, C.Sub))
         Spacer(Modifier.height(up(7)))
         BrickButton({ close(onSkip) }, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("跳过", style = pixelStyle(14f, Color.White, shadow = true)) }
         Spacer(Modifier.height(up(4)))
