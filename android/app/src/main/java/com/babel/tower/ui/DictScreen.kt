@@ -56,37 +56,35 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
             if (more != null && hits.none { it.word == more.word }) listOf(more) + hits else hits
         }
     }
-    // the archive room: shelves and the card-catalogue chest above, the cards spread on the reading desk below
-    BoxWithConstraints(Modifier.fillMaxSize()) {
-        val k = maxWidth.value / 390f      // dp per art px
-        RoomBackdrop("r_archive_$lang", tile = "r_desk")
-        Row(Modifier.fillMaxWidth().windowInsetsPadding(WindowInsets.safeDrawing).padding(start = up(4), end = up(4), top = up(5)), verticalAlignment = Alignment.CenterVertically) {
-            PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
-            Spacer(Modifier.weight(1f))
-            WoodTitle("${Langs.long(lang)}词典", sub = results?.let { if (q.isBlank()) "藏书阁" else "${it.size} 条" })
-            Spacer(Modifier.weight(1f))
-            Spacer(Modifier.width(up(26)))
-        }
-        // the search drawer label, sitting on the desk's edge
-        Row(
-            Modifier.offset(y = (262 * k).dp).fillMaxWidth().padding(horizontal = up(8)).frame("wood").padding(start = up(5), end = up(5), top = up(4), bottom = up(6)),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Row(Modifier.fillMaxWidth().pixelNote(Color(0xFFFFFBF0), C.Out).padding(horizontal = up(3), vertical = up(2)), verticalAlignment = Alignment.CenterVertically) {
-                PxIcon("search")
-                Spacer(Modifier.width(up(3)))
-                BasicTextField(
-                    q, { q = it }, singleLine = true, textStyle = bodyStyle(16f), modifier = Modifier.weight(1f),
-                    decorationBox = { inner -> Box { if (q.isEmpty()) Text("原文、读音或中文意思", style = bodyStyle(16f, C.Dash)); inner() } },
-                )
+    // the archive stands where the tower would, in the same land; the cards are looked up in a panel below it
+    val world = rememberWorld()
+    remember(world, lang) { world.place = "archive"; world.site = true; world.set(stageFor(model, lang, model.progress.done)); world.look(-140.0); 0 }
+    Box(Modifier.fillMaxSize()) {
+        TowerScene(world)
+        Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding().padding(bottom = up(3))) {
+            Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
+                PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
+                Spacer(Modifier.weight(1f))
+                WoodTitle("${Langs.long(lang)}藏书楼", sub = results?.let { if (q.isBlank()) "词典" else "${it.size} 条" })
+                Spacer(Modifier.weight(1f))
+                Spacer(Modifier.width(up(26)))
             }
-        }
-        LazyColumn(
-            Modifier.fillMaxSize().padding(top = (306 * k).dp).windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom)).imePadding(),
-            contentPadding = PaddingValues(start = up(6), end = up(6), top = up(4), bottom = up(6)),
-        ) {
-            items(results.orEmpty(), key = { it.word }) { e -> Entry(e) { model.speaker.say(e.word, lang) } }
-            if (results == null) item { Text("正在打开词库…", style = pixelStyle(13f, Color.White, shadow = true), modifier = Modifier.padding(up(8))) }
+            Spacer(Modifier.height(up(118)))
+            Column(Modifier.weight(1f).padding(horizontal = up(4)).frame("cream").padding(start = up(6), end = up(6), top = up(6), bottom = up(4))) {
+                Row(Modifier.fillMaxWidth().pixelNote(Color.White, C.Out).padding(horizontal = up(3), vertical = up(3)), verticalAlignment = Alignment.CenterVertically) {
+                    PxIcon("search")
+                    Spacer(Modifier.width(up(3)))
+                    BasicTextField(
+                        q, { q = it }, singleLine = true, textStyle = bodyStyle(16f), modifier = Modifier.weight(1f),
+                        decorationBox = { inner -> Box { if (q.isEmpty()) Text("原文、读音或中文意思", style = bodyStyle(16f, C.Dash)); inner() } },
+                    )
+                }
+                Spacer(Modifier.height(up(4)))
+                LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = up(3))) {
+                    items(results.orEmpty(), key = { it.word }) { e -> Entry(e) { model.speaker.say(e.word, lang) } }
+                    if (results == null) item { Text("正在打开词库…", style = pixelStyle(13f, C.Sub), modifier = Modifier.padding(up(8))) }
+                }
+            }
         }
     }
 }
@@ -94,7 +92,7 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
 /** One entry as an index card from the catalogue: headword over a red rule, senses, an example. */
 @Composable
 private fun Entry(e: DictEntry, onSpeak: () -> Unit) {
-    Column(Modifier.fillMaxWidth().padding(bottom = up(5)).frame("paper").padding(start = up(9), end = up(8), top = up(6), bottom = up(8))) {
+    Column(Modifier.fillMaxWidth().padding(bottom = up(4)).frame("white").padding(start = up(8), end = up(7), top = up(5), bottom = up(7))) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(e.word, style = if (e.word.length <= 10) pixelStyle(18f) else bodyStyle(18f, bold = true))
             Spacer(Modifier.width(up(4)))
@@ -102,7 +100,7 @@ private fun Entry(e: DictEntry, onSpeak: () -> Unit) {
             SpeakButton(onSpeak)
         }
         Spacer(Modifier.height(up(2)))
-        Box(Modifier.fillMaxWidth().height(up(1)).background(Color(0xFFE59A92)))
+        Box(Modifier.fillMaxWidth().height(up(1)).background(C.PaperEdge))
         Spacer(Modifier.height(up(2)))
         e.senses.take(4).forEachIndexed { i, (pos, zh) ->
             Row(Modifier.padding(top = up(2)), verticalAlignment = Alignment.Top) {

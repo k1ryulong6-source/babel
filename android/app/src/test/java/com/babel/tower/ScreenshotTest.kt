@@ -4,6 +4,8 @@ import android.content.Context
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
@@ -193,7 +195,7 @@ class ScreenshotTest {
         rule.onNodeWithText("在这里输入").performTextInput("資金が足りないので、会社は海外から撤退した。")
         rule.onNodeWithText("检查").performClick()
         shot("09_lesson_feedback")
-        rule.onNodeWithText("跳过").performClick()
+        rule.onNodeWithContentDescription("跳过").performClick()
         shot("10_skip")
     }
 
@@ -364,9 +366,9 @@ class ScreenshotTest {
     @Test fun sheetSkip() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
         set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }
-        until(10_000) { rule.onAllNodesWithText("跳过").fetchSemanticsNodes().isNotEmpty() }
+        until(10_000) { rule.onAllNodesWithContentDescription("跳过").fetchSemanticsNodes().isNotEmpty() }
         settle()
-        rule.onNodeWithText("跳过").performClick()
+        rule.onNodeWithContentDescription("跳过").performClick()
         frames("sheet_skip", 28, 40)
     }
 

@@ -136,15 +136,17 @@ fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit) {
     }
 
     val s = session
-    // the camera moves down to the fire mouth while working
-    val y0 by animateFloatAsState(if (s == null) 0f else 262f, tween(700), label = "kiln")
+    // the kiln stands where the tower would, in the same land; while working the view moves down to its fire
+    val world = rememberWorld()
+    remember(world, lang) { world.place = "kiln"; world.site = true; world.set(stageFor(model, lang, p.done)); 0 }
+    LaunchedEffect(s == null) { world.look(if (s == null) 0.0 else -196.0) }
     BoxWithConstraints(Modifier.fillMaxSize()) {
-        val k = maxWidth.value / 390f       // dp per art px
-        RoomBackdrop("r_kiln_$lang", y0 = y0, fire = MOUTH)
+        val k = maxWidth.value / 195f       // dp per world unit
+        TowerScene(world)
         if (s == null) {
-            // labels in the scene: what waits on the rack and in the barrow
-            if (newLeft > 0) SceneSign("新砖 × $newLeft", CLAY_BRICK[1], C.Ink, Modifier.offset((10 * k).dp, ((196 - y0) * k).dp))
-            if (due.isNotEmpty()) SceneSign("裂砖 × ${due.size}", model.sceneBrick(lang)[1], Color.White, Modifier.offset((276 * k).dp, ((372 - y0) * k).dp))
+            // signs in the scene: what waits on the drying shelves and in the barrow
+            if (newLeft > 0) SceneSign("新砖 $newLeft", Modifier.offset((12 * k).dp, (236 * k).dp))
+            if (due.isNotEmpty()) SceneSign("裂砖 ${due.size}", Modifier.offset((128 * k).dp, (262 * k).dp))
         }
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             if (s == null) {
@@ -182,15 +184,14 @@ fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit) {
     }
 }
 
-/** A little sign hanging in the scene. */
+/** A little wooden sign in the scene (like the stage signs on the course page). */
 @Composable
-private fun SceneSign(text: String, fill: Color, ink: Color, modifier: Modifier) {
-    Box(modifier.pixelNote(fill, C.Out).padding(horizontal = up(4), vertical = up(2))) {
-        Text(text, style = pixelStyle(12f, ink, shadow = ink == Color.White))
+private fun SceneSign(text: String, modifier: Modifier) {
+    Box(modifier.frame("wood").padding(start = up(5), end = up(5), top = up(2), bottom = up(4))) {
+        Text(text, style = pixelStyle(11f, Color.White, shadow = true))
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ColumnScope.Overview(
     model: AppModel, lang: String, book: String, words: List<String>, known: Set<String>, today: Int, target: Int, due: Int,
@@ -198,41 +199,34 @@ private fun ColumnScope.Overview(
 ) {
     val newLeft = if (today >= target) 0 else minOf(10, target - today)
     val repairs = minOf(due, REPAIR_CAP)
-    Spacer(Modifier.height(up(5)))
-    Box(Modifier.align(Alignment.CenterHorizontally).clickable(onClick = onBook)) {
-        WoodTitle("砖窑", sub = "${bookName(lang, book)} · 已学 ${words.count { it in known }} / ${words.size}  ▾")
+    Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
+        PixelButton(onBook, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("book") }
+        Spacer(Modifier.weight(1f))
+        WoodTitle("砖窑", sub = "${bookName(lang, book)} · ${words.count { it in known }}/${words.size}")
+        Spacer(Modifier.weight(1f))
+        Spacer(Modifier.width(up(26)))
     }
     Spacer(Modifier.weight(1f))
-    // today's job, one card: the cracked bricks to patch, then the clay bricks to fire
-    Column(Modifier.fillMaxWidth().padding(horizontal = up(5)).frame("cream").padding(start = up(9), end = up(9), top = up(7), bottom = up(9))) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text("今天的活", style = pixelStyle(15f), modifier = Modifier.weight(1f))
-            Text("每天 $target 个新词 ▾", style = pixelStyle(11f, C.Sub), modifier = Modifier.clickable(onClick = onBook).padding(up(2)))
-        }
-        Spacer(Modifier.height(up(4)))
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalArrangement = Arrangement.spacedBy(up(2))) {
-            val bc = model.sceneBrick(lang)
-            for (i in 0 until repairs) Brick(BrickState.Cracked, 12, 7, seed = i)
-            for (i in 0 until today.coerceAtMost(30)) Brick(BrickState.Done, 12, 7, seed = i, colors = bc)
-            for (i in 0 until newLeft) Brick(BrickState.Done, 12, 7, seed = i, colors = CLAY_BRICK)
-        }
-        Spacer(Modifier.height(up(4)))
-        Text(
-            when {
-                repairs > 0 && newLeft > 0 -> "先补 $repairs 块裂砖，再烧 $newLeft 块新砖"
-                repairs > 0 -> "补 $repairs 块裂砖（今天的新词已经学完）"
-                newLeft > 0 -> "烧 $newLeft 块新砖"
-                else -> "今天的活干完了，烧好 $today 块新砖"
-            } + if (due > REPAIR_CAP) "\n还有 ${due - REPAIR_CAP} 块裂砖，下一轮再补" else "",
-            style = bodyStyle(13f, C.Sub),
-        )
-        Spacer(Modifier.height(up(6)))
-        val idle = repairs == 0 && newLeft == 0
-        BrickButton(if (idle) onExtra else onStart, Modifier.fillMaxWidth().heightIn(min = up(34)), frame = "orange", enabled = !idle || words.any { it !in known }) {
-            Text(if (idle) "再烧 5 块新砖" else "开工", style = pixelStyle(17f, Color.White, shadow = true))
+    val idle = repairs == 0 && newLeft == 0
+    BrickButton(
+        if (idle) onExtra else onStart,
+        Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(36)),
+        frame = "orange", enabled = !idle || words.any { it !in known },
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(if (idle) "再烧 5 块" else "开工", style = pixelStyle(17f, Color.White, shadow = true))
+            Text(
+                when {
+                    repairs > 0 && newLeft > 0 -> "补 $repairs 块裂砖 · 烧 $newLeft 块新砖"
+                    repairs > 0 -> "补 $repairs 块裂砖"
+                    newLeft > 0 -> "烧 $newLeft 块新砖"
+                    else -> "今天烧好 $today 块了"
+                },
+                style = pixelStyle(11f, Color(0xFFFFEBD0), shadow = true),
+            )
         }
     }
-    Spacer(Modifier.height(up(3)))
+    Spacer(Modifier.height(up(6)))
 }
 
 @Composable
@@ -272,27 +266,23 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
         else -> -1
     }
     // header: close, what is being done, progress over the whole job
-    Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(3)), verticalAlignment = Alignment.CenterVertically) {
-        PixelButton(onEnd, Modifier.size(up(24), up(25)), pal = Pal.Cream) { PxIcon("x") }
-        Spacer(Modifier.width(up(4)))
-        val (label, col) = when (s.phase) {
-            P_REPAIR -> "补裂砖" to model.sceneBrick(lang)[1]
-            P_STUDY -> "认新砖" to CLAY_BRICK[3]
-            P_QUIZ -> "烧新砖" to Color(0xFFE8922E)
-            else -> "收工" to C.Good
-        }
-        Box(Modifier.pixelNote(col, C.Out).padding(horizontal = up(5), vertical = up(2))) { Text(label, style = pixelStyle(13f, Color.White, shadow = true)) }
+    Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
+        PixelButton(onEnd, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("x") }
         Spacer(Modifier.weight(1f))
-        Text("${s.doneWords.size} / $total", style = pixelStyle(13f, Color.White, shadow = true))
+        val label = when (s.phase) { P_REPAIR -> "补裂砖"; P_STUDY -> "认新砖"; P_QUIZ -> "烧新砖"; else -> "收工" }
+        WoodTitle(label, sub = "${s.doneWords.size} / $total")
+        Spacer(Modifier.weight(1f))
+        Spacer(Modifier.width(up(26)))
     }
-    Spacer(Modifier.height(up(3)))
+    Spacer(Modifier.height(up(4)))
     StepRail(total, cur, lang, { i -> val w = s.items[i].word; when { w in s.doneWords -> 1; w in s.missedWords -> 2; else -> 0 } })
     // the fire mouth shows through here
-    Spacer(Modifier.height(up(64)))
-    Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(5))) {
+    Spacer(Modifier.height(up(62)))
+    Column(Modifier.weight(1f).padding(horizontal = up(4)).frame("cream").padding(start = up(6), end = up(6), top = up(6), bottom = up(6))) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = up(3))) {
         when (s.phase) {
             P_OVER -> {
-                Column(Modifier.fillMaxWidth().frame("cream").padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
+                Column(Modifier.fillMaxWidth()) {
                     Text("收工！", style = pixelStyle(18f, C.Good))
                     Spacer(Modifier.height(up(2)))
                     val newN = s.news.size - s.known.size
@@ -317,7 +307,7 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
                 val repair = q.item.card != null
                 WordCard(model, lang, q.item, clay = !repair, cracked = repair && !(answered && s.choice == q.right), reveal = answered, showWord = !q.byWord)
                 Spacer(Modifier.height(up(5)))
-                Text(if (q.byWord) "选出这个意思的词" else "选出它的意思", style = pixelStyle(12f, Color.White, shadow = true))
+                Text(if (q.byWord) "选出这个意思的词" else "选出它的意思", style = pixelStyle(12f, C.Sub))
                 Spacer(Modifier.height(up(3)))
                 q.opts.forEachIndexed { i, o ->
                     val pal = when { !answered -> Pal.Cream; i == q.right -> Pal.Green; i == s.choice -> Pal.Red; else -> Pal.Cream }
@@ -338,11 +328,12 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
                 }
             }
         }
-        Spacer(Modifier.height(up(5)))
+        Spacer(Modifier.height(up(3)))
     }
-    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(horizontal = up(5), vertical = up(3)), horizontalArrangement = Arrangement.spacedBy(up(4))) {
+    }
+    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(5), end = up(5), top = up(4), bottom = up(2)), horizontalArrangement = Arrangement.spacedBy(up(4))) {
         when (s.phase) {
-            P_OVER -> BrickButton(onEnd, Modifier.weight(1f).heightIn(min = up(30)), colors = model.sceneBrick(lang)) { Text("好", style = pixelStyle(15f, Color.White, shadow = true)) }
+            P_OVER -> BrickButton(onEnd, Modifier.weight(1f).heightIn(min = up(32)), frame = "orange") { Text("收工", style = pixelStyle(17f, Color.White, shadow = true)) }
             P_STUDY -> {
                 PixelButton({
                     // already known: no quiz, first look again in a week
@@ -350,18 +341,18 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
                     val today = p.today()
                     p.addCards(listOf(ReviewCard(w.word, lang, "book:${s.book}", w.reading, w.meaning, w.ex, w.exZh, 2, today + 7, today)))
                     studyNext()
-                }, Modifier.weight(0.4f).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream) { Text("早就认识", style = pixelStyle(12f)) }
-                PixelButton({ sfx?.play(Sound.Step); studyNext() }, Modifier.weight(0.6f).heightIn(min = up(30))) {
-                    Text(if (s.pos < s.news.size - 1) "记住了" else "送进窑里烧", style = pixelStyle(14f, Color.White, shadow = true))
+                }, Modifier.weight(0.38f).fillMaxHeight().heightIn(min = up(32)), pal = Pal.Cream) { Text("早就认识", style = pixelStyle(12f)) }
+                BrickButton({ sfx?.play(Sound.Step); studyNext() }, Modifier.weight(0.62f).heightIn(min = up(32)), frame = "orange") {
+                    Text(if (s.pos < s.news.size - 1) "记住了" else "送进窑里烧", style = pixelStyle(15f, Color.White, shadow = true))
                 }
             }
             else -> {
                 val answered = s.choice >= 0
                 val ok = answered && s.quiz?.let { s.choice == it.right } == true
-                PixelButton({ nextQuiz() }, Modifier.weight(1f).heightIn(min = up(30)), enabled = answered, pal = if (answered && !ok) Pal.Cream else Pal.Orange) {
+                BrickButton({ nextQuiz() }, Modifier.weight(1f).heightIn(min = up(32)), enabled = answered, frame = "orange") {
                     Text(
                         when { !answered -> "选一个"; ok && s.phase == P_REPAIR -> "补好了 · 继续"; ok -> "烧好了 · 继续"; else -> "等会儿再考 · 继续" },
-                        style = pixelStyle(14f, if (answered && !ok) C.Ink else Color.White, shadow = !(answered && !ok)),
+                        style = pixelStyle(15f, Color.White, shadow = true),
                     )
                 }
             }
@@ -384,7 +375,7 @@ private fun WordCard(model: AppModel, lang: String, w: WItem, clay: Boolean, cra
         }
         if (reveal) {
             Spacer(Modifier.height(up(4)))
-            Column(Modifier.fillMaxWidth().frame("cream").padding(start = up(9), end = up(9), top = up(7), bottom = up(9))) {
+            Column(Modifier.fillMaxWidth().padding(horizontal = up(2))) {
                 Text(w.meaning.ifBlank { "（词库里没有这个词的释义）" }, style = bodyStyle(16f, bold = true))
                 if (w.ex.isNotBlank()) {
                     Spacer(Modifier.height(up(4)))

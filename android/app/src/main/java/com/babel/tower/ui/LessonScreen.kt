@@ -46,6 +46,8 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import com.babel.tower.data.Lesson
 import com.babel.tower.data.Sound
@@ -131,7 +133,7 @@ fun LessonScreen(
     val top = WindowInsets.safeDrawing.getTop(LocalDensity.current)
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val wu = constraints.maxWidth / 195f
-        LaunchedEffect(top, wu) { world.anchor = 46.0 + top / wu; world.focus() }
+        LaunchedEffect(top, wu) { world.anchor = 66.0 + top / wu; world.focus() }
         TowerScene(world)
         if (l == null) {
             Text("正在搬砖…", style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
@@ -183,37 +185,36 @@ private fun LessonBody(
 
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
         // close, the lesson's sign and the skip brick over the sky; the storey shows through below them
-        Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(3)), verticalAlignment = Alignment.Top) {
-            PixelButton(onClose, Modifier.size(up(24), up(25)), pal = Pal.Cream) { PxIcon("x", Modifier.offset(y = up(-1))) }
+        Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
+            PixelButton(onClose, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("x") }
             Spacer(Modifier.width(up(4)))
             Box(Modifier.weight(1f), contentAlignment = Alignment.TopCenter) {
-                Box(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(4), bottom = up(6))) {
-                    Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(12f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Column(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(3), bottom = up(5)), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text("${page + 1} / ${steps.size}", style = pixelStyle(11f, Color(0xFFFFE6B8), shadow = true))
                 }
             }
             Spacer(Modifier.width(up(4)))
-            if (!exitOnly) BrickButton({ skipAsk = true }, Modifier.heightIn(min = up(24)), colors = model.sceneBrick(lang)) {
-                Text("跳过", style = pixelStyle(12f, Color.White, shadow = true))
-            } else Spacer(Modifier.width(up(24)))
+            if (!exitOnly) PixelButton({ skipAsk = true }, Modifier.size(up(26), up(27)).semantics { contentDescription = "跳过" }, pal = Pal.Cream) { PxIcon("skip") }
+            else Spacer(Modifier.width(up(26)))
         }
         Spacer(Modifier.height(up(3)))
         StepRail(steps.size, page, lang, { i -> val s = states[i]; when { s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 } })
-        // the storey being built shows here; the mentor stands at its foot and says what this page is about
-        Spacer(Modifier.height(up(30)))
-        key(page, st.submitted) {
+        // the storey being built shows here; the foreman on it says what this page is about, and reacts
+        LaunchedEffect(page, st.submitted) {
             val answered = q != null && st.submitted
             val ok = st.correct == true
             val line = when {
-                answered && (q?.s("t") == "free" || q?.s("t") == "write") -> mentorLine(lang, ok, page).first to (if (ok) "要点都写到了！" else "对照下面的要点再看看。")
+                answered && (q?.s("t") == "free" || q?.s("t") == "write") -> mentorLine(lang, ok, page).first to (if (ok) "要点都写到了！" else "对照要点再看看。")
                 answered -> mentorLine(lang, ok, page)
                 step.s("t") == "teach" -> (step.s("title") ?: sectionOf(step).label) to ""
                 else -> promptFor(q) to ""
             }
-            MentorSays(lang, if (!answered) "idle" else if (ok) "happy" else "worry", line, Modifier.padding(horizontal = up(4)))
+            world.foremanSays(line.first, line.second)
         }
-        Spacer(Modifier.height(up(2)))
+        Spacer(Modifier.height(up(70)))
         key(page) {
-            Column(Modifier.weight(1f).padding(horizontal = up(3)).frame("paper").padding(start = up(5), end = up(5), top = up(5), bottom = up(5))) {
+            Column(Modifier.weight(1f).padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(5))) {
                 Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = up(5))) {
                     Spacer(Modifier.height(up(2)))
                     SectionWindow(step, page, steps.size) {
@@ -229,10 +230,10 @@ private fun LessonBody(
         }
         // bottom: a steel toolbar with back + main action
         Row(
-            Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(4), end = up(4), top = up(3), bottom = up(3)),
+            Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(5), end = up(5), top = up(4), bottom = up(3)),
             horizontalArrangement = Arrangement.spacedBy(up(4)),
         ) {
-            PixelButton({ if (page > 0) page-- }, Modifier.width(up(34)).fillMaxHeight().heightIn(min = up(28)), pal = Pal.Cream, enabled = page > 0) {
+            PixelButton({ if (page > 0) page-- }, Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = page > 0) {
                 PxIcon("back")
             }
             val last = page == steps.size - 1
@@ -251,7 +252,7 @@ private fun LessonBody(
                 last -> "砌上这块砖"
                 else -> "继续"
             }
-            PixelButton(
+            BrickButton(
                 {
                     when {
                         waiting && q != null -> { evaluate(q, st); sfx?.play(if (st.correct == true) Sound.Correct else Sound.Wrong) }
@@ -263,9 +264,8 @@ private fun LessonBody(
                         else -> { page++; sfx?.play(Sound.Step) }
                     }
                 },
-                Modifier.weight(1f).heightIn(min = up(28)), enabled = canCheck,
-                pal = if (!waiting && st.correct == false) Pal.Orange else if (last && !waiting) Pal.Green else Pal.Orange,
-            ) { Text(label, style = pixelStyle(14f, Color.White, shadow = true)) }
+                Modifier.weight(1f).heightIn(min = up(32)), enabled = canCheck, frame = if (last && !waiting) "green" else "orange",
+            ) { Text(label, style = pixelStyle(16f, Color.White, shadow = true)) }
         }
     }
     if (skipAsk) SkipDialog(

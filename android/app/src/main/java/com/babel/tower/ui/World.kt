@@ -34,7 +34,7 @@ class Stage(val lang: String, val n: Int, val done: List<Set<Int>>, val cur: Int
 
 /** Something the Compose layer shows on top of the scene, in world units (195 wide). */
 class Overlay(val kind: Int, val a: String, val b: String, val x: Float, val y: Float, val t: Double) {
-    companion object { const val SIGN = 0; const val SAY = 1; const val PLUS = 2 }
+    companion object { const val SIGN = 0; const val SAY = 1; const val PLUS = 2; const val HOLD = 3 }
 }
 
 private fun h5(v: Double) = floor(v * 2 + 0.5) / 2
@@ -128,6 +128,13 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
      */
     var anchor = 150.0
     var site = false
+    /**
+     * What stands in the middle of the scene: the tower (home, lessons) or another building in the same land —
+     * "kiln" (words page) or "archive" (dictionary), drawn from p_<place>_<lang>. Set before [set].
+     */
+    var place = "tower"
+    /** Place mode: moves the view down (negative) or up, eased (world units). */
+    fun look(c: Double) { camT = c }
     /** the lesson in progress on the current storey: (slot, fraction of its course laid so far) */
     var build: Pair<Int, Double>? = null
     private var worry = 0.0
@@ -146,7 +153,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     private class Actor(
         val k: String, val role: String = "", val o: Pose = Pose(), var x: Double = 0.0, var dir: Int = 1, val sp: Double = 0.0,
         var st: String = "", var t: Double = 0.0, val f: Int = 0, val pet: String? = null,
-    ) { var y = 0.0; var r: React? = null; var lf = -1; var ln = -1L }
+    ) { var y = 0.0; var r: React? = null; var lf = -1; var ln = -1L; var lo = 118.0; var hi = 172.0 }
     private val actors = ArrayList<Actor>()
     private class Bird(var x: Double, var y: Double, var v: Double, var vy: Double = 0.0)
     private val birds = ArrayList<Bird>()
@@ -171,7 +178,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
 
     fun set(s: Stage) {
         st = s; done = s.copyDone(); cracks = s.copyCracks(); cur = s.cur.coerceIn(1, max(1, s.n))
-        cam = camFor(cur); camT = cam; cast()
+        cam = if (place == "tower") camFor(cur) else 0.0; camT = cam; cast()
     }
 
     /** Updates progress without restarting the scene (same language). */
@@ -185,7 +192,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     }
 
     /** Puts the camera straight on the current storey (after [anchor] changed). */
-    fun focus() { camT = camFor(cur); cam = camT }
+    fun focus() { if (place == "tower") { camT = camFor(cur); cam = camT } }
 
     private fun stackTop(tiers: Int) = G - 16 - 11.0 * tiers
     private fun gb() = stackTop(st.tiers) + 1
@@ -198,6 +205,23 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     private fun cast() {
         actors.clear()
         val C = CAST[st.lang] ?: CAST.getValue("ja")
+        if (place != "tower") {
+            // a few people about the place: one busy at it, one strolling, the pet, passers-by
+            if (place == "kiln") {
+                val (r, o) = C.ramp[0]
+                actors.add(Actor("ground", r, o, x = 40.0, dir = 1, sp = .006, st = "walk", t = 1500.0).apply { lo = 14.0; hi = 70.0 })
+                actors.add(Actor("ground", C.mason, Pose(tool = "brick"), x = 150.0, dir = -1, sp = .005, st = "walk", t = 3200.0).apply { lo = 138.0; hi = 180.0 })
+            } else {
+                val (r, o) = C.ramp[1]
+                actors.add(Actor("ground", r, o, x = 150.0, dir = -1, sp = .005, st = "walk", t = 2500.0).apply { lo = 132.0; hi = 182.0 })
+                actors.add(Actor("ground", C.sit.first, Pose(tool = C.sit.second), x = 40.0, dir = 1, sp = .004, st = "walk", t = 900.0).apply { lo = 14.0; hi = 60.0 })
+            }
+            actors.add(Actor("pet", pet = C.pet, x = 60.0, dir = 1, sp = .012, st = "sit", t = 1800.0))
+            C.walk.forEachIndexed { i, r -> actors.add(Actor("visit", r, x = if (i > 0) 210.0 else -14.0, dir = if (i > 0) -1 else 1, sp = if (i > 0) .017 else .009, st = "walk", t = 9e9)) }
+            birds.clear()
+            for (i in 0..2) birds.add(Bird(30.0 + i * 13, 74.0 + (i % 2) * 8, .011 + i * .001))
+            return
+        }
         var n = 0
         for (f in 1..st.n) if (cnt(f) >= 6) {
             val R = rad(f)
@@ -365,7 +389,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             a.lf = fr
         } else if (a.k == "ramp" || a.k == "ground") {
             val R = if (a.k == "ramp") rad(a.f) else 0.0
-            val lo = if (a.k == "ramp") CX - R + 9 else 118.0; val hi = if (a.k == "ramp") CX + R - 9 else 172.0
+            val lo = if (a.k == "ramp") CX - R + 9 else a.lo; val hi = if (a.k == "ramp") CX + R - 9 else a.hi
             if (a.st == "walk") {
                 if (blocked(a)) a.dir = -a.dir
                 a.x += a.dir * a.sp * dt; leg = fr % 4; bob = fr % 2; tw = fr % (if (tool == "parasol") 5 else 4)
@@ -668,10 +692,12 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         if (target !== bm) { target = bm; g = Canvas(bm) }
         val wh = bm.height / 2.0
         val dt = if (lastNow < 0) 0.0 else min(50.0, t - lastNow)
+        // the view of a place eases by real time (it may be drawn rarely); it starts where it should be
+        val camDt = if (place == "tower") dt else if (lastNow < 0) 1e9 else t - lastNow
         lastNow = t; now = t
         val due = timers.filter { it.first <= t }
         if (due.isNotEmpty()) { timers.removeAll(due.toSet()); due.forEach { it.second() } }
-        if (dragY == null || !dragMoved) cam += (camT - cam) * min(1.0, dt / 140)
+        if (dragY == null || !dragMoved) cam += (camT - cam) * min(1.0, camDt / 140)
         if (abs(camT - cam) < .3) cam = camT
         val m = Matrix(); m.setScale(2f, 2f)
         if (shake > 0) m.postTranslate(0f, if (floor(now / 40).toInt() % 2 == 1) 2f else -2f)
@@ -680,7 +706,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         if (cheer > 0) cheer -= dt
         if (worry > 0) worry -= dt
         stepRepair()
-        overlays.removeAll { now - it.t > (if (it.kind == Overlay.SAY) 2300 else if (it.kind == Overlay.PLUS) 1200 else 2400) }
+        overlays.removeAll { it.kind != Overlay.HOLD && now - it.t > (if (it.kind == Overlay.SAY) 2300 else if (it.kind == Overlay.PLUS) 1200 else 2400) }
         if (trip != null) { drawTrip(wh); stepParts(dt); return }
         drawSky(st.lang, 0.0)
         for (b in birds) {
@@ -690,7 +716,8 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             r.forEachIndexed { j, row -> row.forEachIndexed { i, ch -> BC[ch]?.let { fpx(b.x + i / 2.0, b.y + j / 2.0 + sin(now / 400 + b.y) * 2, 1.0, 1.0, it) } } }
         }
         ground(st.lang, 0.0, wh)
-        val T = drawTower()
+        val T = if (place == "tower") drawTower() else null
+        if (T == null) drawPlace(dt)
         for (a in actors) if (!isGround(a)) drawActor(a, dt, wh)
         // ground level: people, pets and props sorted by where their feet touch the ground
         val gy = G - 34 + h5(cam)
@@ -703,10 +730,39 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             if (k == 1) { val p = o as IntArray; draw(props, p[0], p[1], p[2], p[3], p[0] / 2.0, gy + p[1] / 2.0, p[2] / 2.0, p[3] / 2.0) }
             else drawActor(o as Actor, dt, wh)
         }
-        drawCrane(T)
+        if (T != null) drawCrane(T)
         if (st.lang == "ja") { petT -= dt; if (petT < 0) { petT = 420.0; parts.add(Part(rnd.nextDouble() * 210, -4.0, -.008, .016, 0.0, 9000.0, if (rnd.nextDouble() < .5) hc("#FFB2CC") else hc("#FFE0EA"), spr = "petal", sway = true)) } }
         if (st.lang == "en") { petT -= dt; if (petT < 0) { petT = 900.0; parts.add(Part(rnd.nextDouble() * 210, -4.0, -.014, .02, 0.0, 8000.0, if (rnd.nextDouble() < .5) hc("#E8A23A") else hc("#B8C45A"), spr = "petal", sway = true)) } }
         stepParts(dt)
+    }
+
+    /** The place's building, standing on the ground where the tower would, with smoke / firelight for the kiln. */
+    private var smokeT = 0.0
+    private fun drawPlace(dt: Double) {
+        val top = h5(G + 8 - 150 + cam)
+        draw(img("p_${place}_${st.lang}"), 0.0, top, 195.0, 150.0)
+        if (place == "kiln") {
+            // flicker in the fire mouth, sparks and chimney smoke
+            val r = Random(floor(now / 110).toLong())
+            for (i in 0 until 18) {
+                val x = 98.0 - 13 + r.nextDouble() * 26; val h = 2 + r.nextInt(7)
+                for (j in 0 until h) fpx(x, top + 136 - j - r.nextInt(2) * .5, 1.0, 1.0, if (j < h / 3) hc("#FFF0B0") else if (j < h * 2 / 3) hc("#FFC24E") else hc("#F78A36"))
+            }
+            smokeT -= dt
+            if (smokeT < 0) {
+                smokeT = 380.0
+                parts.add(Part(122.0 + rnd.nextDouble() * 6, top + 2, .004 + rnd.nextDouble() * .004, -.012, 0.0, 2600.0, hc("#E8DCEA"), s = 3.0, s2 = 2.5))
+                if (rnd.nextDouble() < .5) parts.add(Part(96.0 + rnd.nextDouble() * 6, top + 110, (rnd.nextDouble() - .5) * .01, -.02, .00001, 900.0, hc("#FFD45A"), s = 1.0))
+            }
+        }
+    }
+
+    /** The foreman (the mason on the storey) says something; it stays until replaced. */
+    fun foremanSays(a: String, b: String) {
+        overlays.removeAll { it.kind == Overlay.HOLD || it.kind == Overlay.SAY }
+        val m = actors.firstOrNull { it.k == "mason" } ?: return
+        actorPos(m)
+        overlays.add(Overlay(Overlay.HOLD, a, b, m.x.toFloat(), (m.y - 30).toFloat(), now))
     }
 
     // ---------- laying, travelling ----------
@@ -880,6 +936,11 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             return
         }
         for (bd2 in birds) if (hypot(bd2.x - x, bd2.y - y) < 14) { birds.forEach { it.vy = -.05; it.v = .05 }; onSound("bird"); return }
+        if (place != "tower") {
+            val top = G + 8 - 150 + cam
+            if (y > top + 40 && y < top + 150 && abs(x - CX) < 60) { onSound("ui_brick"); sign(if (place == "kiln") "砖窑" else "藏书楼", if (place == "kiln") "新词在这里烧成砖" else "查词的地方") }
+            return
+        }
         val M = topFloor()
         for (f in 1..M) {
             val t = topOf(f)

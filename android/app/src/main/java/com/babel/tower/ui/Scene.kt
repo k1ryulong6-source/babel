@@ -138,7 +138,7 @@ fun TowerScene(world: TowerWorld, modifier: Modifier = Modifier) {
                         if (o.b.isNotEmpty()) Text(o.b, style = signStyle(12f), textAlign = TextAlign.Center)
                     }
                 }
-                Overlay.SAY -> {
+                Overlay.SAY, Overlay.HOLD -> {
                     val pop = if (age < 180) (0.4 + 0.68 * (age / 108).coerceAtMost(1.0)).let { if (age > 108) 1.08 - 0.08 * ((age - 108) / 72) else it } else 1.0
                     Column(
                         Modifier.layout { m, c ->
@@ -150,7 +150,7 @@ fun TowerScene(world: TowerWorld, modifier: Modifier = Modifier) {
                         }.widthIn(max = up(135)).frame("cream").padding(start = up(6), end = up(6), top = up(4), bottom = up(5)),
                     ) {
                         Text(o.a, style = pixelStyle(13f))
-                        Text(o.b, style = pixelStyle(11f, C.Sub))
+                        if (o.b.isNotEmpty()) Text(o.b, style = pixelStyle(11f, C.Sub))
                     }
                 }
                 Overlay.PLUS -> {

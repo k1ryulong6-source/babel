@@ -520,6 +520,7 @@ object People {
             "menu" -> for (y in intArrayOf(-7, -1, 5)) { g.r(-8, y, 16, 4, I); g.r(-8, y, 16, 1, hx("#9484B0")) }
             "x" -> for (s in intArrayOf(1, -1)) { g.l(-6 * s, -6, 6 * s, 6, hx("#F0584E"), 4); g.l(-6 * s - 1, -7, -2 * s - 1, -3, hx("#FF9A90"), 1) }
             "back" -> { g.l(-7, 0, 0, -7, hx("#3E8AE0"), 4); g.l(-7, 0, 0, 7, hx("#2E6FC0"), 4); g.r(-6, -2, 14, 4, hx("#3E8AE0")); g.r(-5, -2, 13, 1, hx("#A4D0FA")) }
+            "skip" -> for (ox in intArrayOf(-7, 1)) for (i in 0 until 7) { g.r(ox + i, -7 + i, 2, 15 - 2 * i, hx("#3E8AE0")); if (i < 6) g.p(ox + i, -7 + i, hx("#A4D0FA")) }
             "search" -> {
                 g.l(3, 3, 8, 8, hx("#8E5A36"), 3); g.l(3, 3, 8, 8, hx("#C98A4E"), 1)
                 g.e(-2.0, -2.0, 7.0, 7.0, hx("#5A4A72")); g.e(-2.0, -2.0, 5.0, 5.0, hx("#BFE6F6")); g.r(-5, -5, 3, 2, W); g.r(-5, -3, 1, 2, W)
