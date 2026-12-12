@@ -520,6 +520,10 @@ object People {
             "menu" -> for (y in intArrayOf(-7, -1, 5)) { g.r(-8, y, 16, 4, I); g.r(-8, y, 16, 1, hx("#9484B0")) }
             "x" -> for (s in intArrayOf(1, -1)) { g.l(-6 * s, -6, 6 * s, 6, hx("#F0584E"), 4); g.l(-6 * s - 1, -7, -2 * s - 1, -3, hx("#FF9A90"), 1) }
             "back" -> { g.l(-7, 0, 0, -7, hx("#3E8AE0"), 4); g.l(-7, 0, 0, 7, hx("#2E6FC0"), 4); g.r(-6, -2, 14, 4, hx("#3E8AE0")); g.r(-5, -2, 13, 1, hx("#A4D0FA")) }
+            "search" -> {
+                g.l(3, 3, 8, 8, hx("#8E5A36"), 3); g.l(3, 3, 8, 8, hx("#C98A4E"), 1)
+                g.e(-2.0, -2.0, 7.0, 7.0, hx("#5A4A72")); g.e(-2.0, -2.0, 5.0, 5.0, hx("#BFE6F6")); g.r(-5, -5, 3, 2, W); g.r(-5, -3, 1, 2, W)
+            }
             "tower" -> {
                 for ((y, w, c) in listOf(Triple(3, 9, R), Triple(-3, 7, hx("#F6A24E")), Triple(-8, 5, R))) {
                     g.r(-w, y, w * 2, 6, c); g.r(-w, y, w * 2, 1, lt(c, .5)); g.r(w - 3, y + 1, 3, 5, dk(c, .22)); g.r(-w - 1, y - 1, w * 2 + 2, 2, hx("#FFF0C8")); g.r(-w - 1, y, w * 2 + 2, 1, hx("#E0B070"))

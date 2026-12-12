@@ -201,10 +201,15 @@ class ScreenshotTest {
         val m = model(); seed(m)
         set(m) { WordsScreen(m, {}) }
         until(20_000) { rule.onAllNodesWithText("N5 入门", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        settle(1500)
         shot("11_words")
-        rule.onNodeWithText("修补裂缝", substring = true).performClick()
+        rule.onNodeWithText("开工").performClick()
         settle(1500)
         shot("12_repair_quiz")
+        rule.onAllNodesWithText("选出", substring = true).fetchSemanticsNodes()
+        rule.onAllNodes(androidx.compose.ui.test.hasClickAction())[2].performClick()
+        settle(600)
+        shot("12a_repair_answered")
     }
 
     @Test fun wordsLearn() {
@@ -212,11 +217,11 @@ class ScreenshotTest {
         set(m) { WordsScreen(m, {}) }
         until(20_000) { rule.onAllNodesWithText("N5 入门", substring = true).fetchSemanticsNodes().isNotEmpty() }
         settle(1500)
-        rule.onNodeWithText("背新词").performClick()
+        rule.onNodeWithText("开工").performClick()
         settle(1500)
         shot("12b_words_study")
         repeat(9) { rule.onNodeWithText("记住了").performClick(); settle(200) }
-        rule.onNodeWithText("开始小测").performClick()
+        rule.onNodeWithText("送进窑里烧").performClick()
         settle(800)
         shot("12c_words_quiz")
     }

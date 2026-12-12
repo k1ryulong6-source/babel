@@ -196,18 +196,31 @@ private fun LessonBody(
                 Text("跳过", style = pixelStyle(12f, Color.White, shadow = true))
             } else Spacer(Modifier.width(up(24)))
         }
-        Spacer(Modifier.height(up(60)))
+        Spacer(Modifier.height(up(3)))
         StepRail(steps.size, page, lang, { i -> val s = states[i]; when { s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 } })
+        // the storey being built shows here; the mentor stands at its foot and says what this page is about
+        Spacer(Modifier.height(up(30)))
+        key(page, st.submitted) {
+            val answered = q != null && st.submitted
+            val ok = st.correct == true
+            val line = when {
+                answered && (q?.s("t") == "free" || q?.s("t") == "write") -> mentorLine(lang, ok, page).first to (if (ok) "要点都写到了！" else "对照下面的要点再看看。")
+                answered -> mentorLine(lang, ok, page)
+                step.s("t") == "teach" -> (step.s("title") ?: sectionOf(step).label) to ""
+                else -> promptFor(q) to ""
+            }
+            MentorSays(lang, if (!answered) "idle" else if (ok) "happy" else "worry", line, Modifier.padding(horizontal = up(4)))
+        }
         Spacer(Modifier.height(up(2)))
         key(page) {
-            Column(Modifier.weight(1f).padding(horizontal = up(3)).frame("cream").padding(start = up(4), end = up(4), top = up(4), bottom = up(5))) {
-                Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = up(4))) {
-                    Spacer(Modifier.height(up(3)))
+            Column(Modifier.weight(1f).padding(horizontal = up(3)).frame("paper").padding(start = up(5), end = up(5), top = up(5), bottom = up(5))) {
+                Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = up(5))) {
+                    Spacer(Modifier.height(up(2)))
                     SectionWindow(step, page, steps.size) {
                         StepContent(step, st, states, steps, lang, model)
                     }
                     if (q != null && st.submitted) {
-                        Spacer(Modifier.height(up(6)))
+                        Spacer(Modifier.height(up(4)))
                         Feedback(q, st, lang, page, onRetry = if (q.s("t") in INPUT && st.correct != true) ({ st.submitted = false; st.hint = null }) else null)
                     }
                     Spacer(Modifier.height(up(6)))
@@ -219,7 +232,7 @@ private fun LessonBody(
             Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(4), end = up(4), top = up(3), bottom = up(3)),
             horizontalArrangement = Arrangement.spacedBy(up(4)),
         ) {
-            PixelButton({ if (page > 0) page-- }, Modifier.weight(0.3f).fillMaxHeight().heightIn(min = up(28)), pal = Pal.Cream, enabled = page > 0) {
+            PixelButton({ if (page > 0) page-- }, Modifier.width(up(34)).fillMaxHeight().heightIn(min = up(28)), pal = Pal.Cream, enabled = page > 0) {
                 PxIcon("back")
             }
             val last = page == steps.size - 1
@@ -232,7 +245,7 @@ private fun LessonBody(
                 else -> st.text.isNotBlank()
             }
             val label = when {
-                waiting && isChoice -> "先选一个"
+                waiting && isChoice -> "选一个答案"
                 waiting -> "检查"
                 last && exitOnly -> "交卷"
                 last -> "砌上这块砖"
@@ -250,7 +263,7 @@ private fun LessonBody(
                         else -> { page++; sfx?.play(Sound.Step) }
                     }
                 },
-                Modifier.weight(0.7f).heightIn(min = up(28)), enabled = canCheck,
+                Modifier.weight(1f).heightIn(min = up(28)), enabled = canCheck,
                 pal = if (!waiting && st.correct == false) Pal.Orange else if (last && !waiting) Pal.Green else Pal.Orange,
             ) { Text(label, style = pixelStyle(14f, Color.White, shadow = true)) }
         }
@@ -290,14 +303,12 @@ private fun SectionWindow(step: JsonObject, page: Int, total: Int, content: @Com
             Box(Modifier.pixelNote(sec.color, C.Out).padding(start = up(4), end = up(4), top = up(1), bottom = up(1))) {
                 Text(sec.label, style = pixelStyle(12f, Color.White, shadow = true))
             }
-            Spacer(Modifier.weight(1f))
-            Text("${page + 1} / $total", style = pixelStyle(11f, C.Sub))
+            step.s("ctx")?.let {
+                Spacer(Modifier.width(up(4)))
+                Text(it, style = pixelStyle(11f, C.Sub), maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            }
         }
-        Spacer(Modifier.height(up(4)))
-        step.s("ctx")?.let {
-            Text("情境：$it", style = bodyStyle(12f, C.Sub))
-            Spacer(Modifier.height(up(3)))
-        }
+        Spacer(Modifier.height(up(5)))
         content()
     }
 }
@@ -309,12 +320,12 @@ private fun Lines(lines: List<List<String>>, st: StepUi, lang: String, model: Ap
             val target = row.getOrElse(0) { "" }
             val zh = row.getOrElse(1) { "" }
             Row(Modifier.padding(vertical = up(1)), verticalAlignment = Alignment.Top) {
-                Column(Modifier.weight(1f)) {
-                    Text(rich(target), style = bodyStyle(16f))
-                    if (st.showZh && zh.isNotBlank()) Text(rich(zh), style = bodyStyle(13f, C.Sub))
-                }
-                Spacer(Modifier.width(up(3)))
                 SpeakButton { model.speaker.say(target, lang) }
+                Spacer(Modifier.width(up(4)))
+                Column(Modifier.weight(1f).padding(top = up(1))) {
+                    Text(rich(target), style = bodyStyle(16f))
+                    if (st.showZh && zh.isNotBlank()) Text(rich(zh), style = bodyStyle(12f, C.Sub))
+                }
             }
         }
         if (lines.any { it.size > 1 && it[1].isNotBlank() }) {
@@ -333,45 +344,40 @@ private fun StepContent(step: JsonObject, st: StepUi, states: List<StepUi>, step
     step["lines"].rows().takeIf { it.isNotEmpty() }?.let { Lines(it, st, lang, model) }
     when (t) {
         "teach" -> {
-            step.s("title")?.let {
-                MentorSays(lang, "idle", null, talk = true) { Text(it, style = pixelStyle(15f)) }
-                Spacer(Modifier.height(up(4)))
-            }
-            step["body"].strList().forEach { Text(rich(it), style = bodyStyle(15f), modifier = Modifier.padding(bottom = up(3))) }
+            step["body"].strList().forEach { Text(rich(it), style = bodyStyle(15f), modifier = Modifier.padding(bottom = up(4))) }
             val ex = step["ex"].rows() + step["ex2"].rows()
             if (ex.isNotEmpty()) {
                 Spacer(Modifier.height(up(2)))
-                Column(Modifier.fillMaxWidth().pixelNote().padding(horizontal = up(5), vertical = up(4))) {
-                    Text("例句", style = pixelStyle(11f, C.Sub))
-                    ex.forEach { row ->
-                        Row(Modifier.padding(vertical = up(1)), verticalAlignment = Alignment.Top) {
-                            Column(Modifier.weight(1f)) {
-                                Text(rich(row.getOrElse(0) { "" }), style = bodyStyle(15f))
-                                row.getOrNull(1)?.takeIf { it.isNotBlank() }?.let { Text(rich(it), style = bodyStyle(13f, C.Sub)) }
-                            }
-                            SpeakButton { model.speaker.say(row.getOrElse(0) { "" }, lang) }
+                Heading("例句")
+                ex.forEach { row ->
+                    Row(Modifier.padding(vertical = up(2)), verticalAlignment = Alignment.Top) {
+                        SpeakButton { model.speaker.say(row.getOrElse(0) { "" }, lang) }
+                        Spacer(Modifier.width(up(4)))
+                        Column(Modifier.weight(1f).padding(top = up(1))) {
+                            Text(rich(row.getOrElse(0) { "" }), style = bodyStyle(16f))
+                            row.getOrNull(1)?.takeIf { it.isNotBlank() }?.let { Text(rich(it), style = bodyStyle(12f, C.Sub)) }
                         }
                     }
                 }
             }
             val errs = step["err"].rows()
             if (errs.isNotEmpty()) {
-                Spacer(Modifier.height(up(4)))
-                Text("常见错误", style = pixelStyle(11f, C.Sub))
+                Spacer(Modifier.height(up(5)))
+                Heading("常见错误")
                 errs.forEach { e ->
-                    Column(Modifier.padding(vertical = up(1))) {
-                        Text("✗ " + stripHtml(e.getOrElse(0) { "" }), style = bodyStyle(14f, C.Bad))
-                        Text("✓ " + stripHtml(e.getOrElse(1) { "" }), style = bodyStyle(14f, C.Good))
+                    Column(Modifier.fillMaxWidth().padding(vertical = up(2))) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text("✗ " + stripHtml(e.getOrElse(0) { "" }), style = bodyStyle(15f, C.Bad))
+                            Text("  →  ", style = pixelStyle(12f, C.Dash))
+                            Text("✓ " + stripHtml(e.getOrElse(1) { "" }), style = bodyStyle(15f, C.Good))
+                        }
                         e.getOrNull(2)?.takeIf { it.isNotBlank() }?.let { Text(it, style = bodyStyle(12f, C.Sub)) }
                     }
                 }
             }
             step.obj("ask")?.let { ask ->
-                Spacer(Modifier.height(up(6)))
-                Box(Modifier.fillMaxWidth().height(up(1)).background(C.PaperEdge))
                 Spacer(Modifier.height(up(5)))
-                Text("马上试试", style = pixelStyle(11f, C.Sub))
-                Spacer(Modifier.height(up(2)))
+                Heading("马上试试")
                 Question(ask, st, lang, model)
             }
         }
@@ -516,14 +522,16 @@ private fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetry
     Column(Modifier.fillMaxWidth()) {
         val line = if (t == "free" || t == "write") (if (ok) mentorLine(lang, true, page).first to "要点都写到了！" else mentorLine(lang, false, page).first to "对照下面的要点再看看。")
         else mentorLine(lang, ok, page)
-        MentorSays(lang, if (ok) "happy" else "worry", line) {
+        Column(Modifier.fillMaxWidth().pixelNote(if (ok) Color(0xFFE2F4D8) else Color(0xFFFBE0D8), if (ok) Color(0xFF8CC47E) else Color(0xFFE59A8A)).padding(horizontal = up(5), vertical = up(4))) {
+            val label = if (t == "free" || t == "write") line.second else if (ok) "答对了" else if (t == "c") "选错了" else "还不对"
+            Text(if (ok) "✓ $label" else "✗ $label", style = pixelStyle(13f, if (ok) C.Good else C.Bad))
             if (t == "c") {
                 val why = q["why"].strList()
                 val ans = q.int("a") ?: 0
                 why.getOrNull(st.choice)?.let { Spacer(Modifier.height(up(2))); Text(rich(it), style = bodyStyle(14f)) }
-                if (!ok) why.getOrNull(ans)?.let { Text(rich("正确：$it"), style = bodyStyle(14f, C.Good)) }
+                if (!ok) why.getOrNull(ans)?.let { Spacer(Modifier.height(up(2))); Text(rich("正确：$it"), style = bodyStyle(14f, C.Good)) }
             }
-            st.hint?.let { Text(it, style = bodyStyle(14f, C.Bad)) }
+            st.hint?.let { Spacer(Modifier.height(up(2))); Text(it, style = bodyStyle(14f, C.Bad)) }
         }
         val needs = regexes(q, "need", "label")
         if (needs.isNotEmpty() && t != "c" && t != "f") {
@@ -587,4 +595,26 @@ private fun QuizResult(ok: Int, n: Int, pass: Boolean, bricks: List<Color>, onLa
             PixelButton(onHome, Modifier.fillMaxWidth().heightIn(min = up(26)), pal = Pal.Cream) { Text("回到塔下", style = pixelStyle(13f)) }
         }
     }
+}
+
+/** A small grey heading inside the page, with a rule after it. */
+@Composable
+private fun Heading(text: String) {
+    Row(Modifier.fillMaxWidth().padding(bottom = up(2)), verticalAlignment = Alignment.CenterVertically) {
+        Text(text, style = pixelStyle(11f, C.Sub))
+        Spacer(Modifier.width(up(3)))
+        Box(Modifier.weight(1f).height(up(1)).background(C.PaperEdge))
+    }
+}
+
+/** What the mentor says over a question before it is answered. */
+private fun promptFor(q: JsonObject?): String = when (q?.s("t")) {
+    "c" -> "选一个。"
+    "f" -> "把空填上。"
+    "tr" -> "翻译一下。"
+    "dict" -> "听写，写下来。"
+    "o" -> "排一排顺序。"
+    "write", "free" -> "写几句看看。"
+    "rw" -> "改写一下。"
+    else -> "读一读。"
 }

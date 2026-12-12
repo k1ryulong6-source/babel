@@ -27,6 +27,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.IntOffset
@@ -194,8 +195,8 @@ fun StepRail(n: Int, cur: Int, lang: String, state: (Int) -> Int, modifier: Modi
  * learned or repaired; [cracked] draws a crack across it.
  */
 @Composable
-fun BrickSlab(lang: String, modifier: Modifier = Modifier, cracked: Boolean = false, content: @Composable BoxScope.() -> Unit) {
-    val br = (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
+fun BrickSlab(lang: String, modifier: Modifier = Modifier, cracked: Boolean = false, colors: List<Color>? = null, content: @Composable BoxScope.() -> Unit) {
+    val br = colors ?: (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
     val mortar = Color(duskGrade(0xFFF6E2B0.toInt())); val dark = Color(duskGrade(0xFF4A2C40.toInt()))
     val uu = LocalU.current
     Box(modifier) {
@@ -229,9 +230,61 @@ fun BrickSlab(lang: String, modifier: Modifier = Modifier, cracked: Boolean = fa
                     while (yy < H - 3) { r(cx + zig[i % zig.size], yy, 1.5f, 1.5f, dark); r(cx + zig[i % zig.size] + 1.5f, yy, .5f, 1f, Color(0xFFFFE6C8)); yy += 1.5f; i++ }
                 }
             }
-            // a dark vignette so white lettering stays readable
-            r(1f, 1f, W - 2f, H - 2f, Color(0x22000000))
+            // a dark vignette so white lettering stays readable (not on pale clay, which carries dark lettering)
+            if (colors == null) r(1f, 1f, W - 2f, H - 2f, Color(0x22000000))
         }
         content()
     }
 }
+
+/**
+ * A room of its own behind a page (r_kiln_<lang>, r_archive_<lang>): drawn 390 art px wide across the screen,
+ * its art row [y0] at the top. [tile] repeats under the picture when the screen is taller. [fire] = the kiln's
+ * mouth (art x, y of its centre, half width): flickering flames and sparks drift up from it.
+ */
+@Composable
+fun RoomBackdrop(name: String, modifier: Modifier = Modifier, y0: Float = 0f, tile: String? = null, fire: Triple<Float, Float, Float>? = null) {
+    val img = drawable(name)
+    val tl = tile?.let { drawable(it) }
+    val t = if (fire != null) rememberMillis() else 0L
+    val fillC = remember(img) { val px = img.asAndroidBitmap(); Color(px.getPixel(px.width / 2, px.height - 1)) }
+    Canvas(modifier.fillMaxSize()) {
+        val k = size.width / 390f
+        fun sy(y: Float) = ((y - y0) * k).roundToInt()
+        drawRect(fillC)
+        drawImage(img, dstOffset = IntOffset(0, sy(0f)), dstSize = IntSize(size.width.roundToInt(), (img.height * k).roundToInt()), filterQuality = FilterQuality.None)
+        if (tl != null) {
+            var y = img.height.toFloat()
+            while (sy(y) < size.height) {
+                drawImage(tl, dstOffset = IntOffset(0, sy(y)), dstSize = IntSize(size.width.roundToInt(), (tl.height * k).roundToInt()), filterQuality = FilterQuality.None)
+                y += tl.height
+            }
+        }
+        if (fire != null) {
+            val (fx, fy, fw) = fire
+            fun px(x: Float, y: Float, c: Color, s: Float = 1f) = drawRect(c, Offset((floor(x) * k), ((floor(y) - y0) * k)), Size(s * k, s * k))
+            // flames licking up inside the mouth
+            val fr = (t / 110).toInt()
+            val r = java.util.Random(fr.toLong())
+            for (i in 0 until 26) {
+                val x = fx - fw + r.nextFloat() * fw * 2
+                val h = 6 + r.nextInt(16)
+                val base = fy + 30
+                for (j in 0 until h step 2) px(x, base - j - r.nextInt(3), if (j < h / 3) Color(0xFFFFF0B0) else if (j < h * 2 / 3) Color(0xFFFFC24E) else Color(0xFFF78A36))
+            }
+            // sparks: each lives 2.4 s, drifting up and sideways from the mouth
+            for (i in 0 until 14) {
+                val life = 2400L
+                val ph = (t + i * 977L) % life
+                val a = ph / life.toFloat()
+                val rr = java.util.Random((t + i * 977L) / life * 31 + i)
+                val x = fx - fw * .6f + rr.nextFloat() * fw * 1.2f + kotlin.math.sin(a * 6f + i) * 4
+                val y = fy - fw * .9f - a * 120
+                if (a < .85f) px(x, y, if (a < .4f) Color(0xFFFFF0B0) else Color(0xFFFFB347))
+            }
+        }
+    }
+}
+
+/** Unfired clay, for a new word's brick (dark lettering). */
+val CLAY_BRICK = listOf(0xFFFBE6BE, 0xFFEDCB94, 0xFFD3A86E, 0xFFA87C52).map { Color(duskGrade(it.toInt())) }
