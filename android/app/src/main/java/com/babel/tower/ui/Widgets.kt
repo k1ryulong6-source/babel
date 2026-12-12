@@ -17,6 +17,12 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -108,29 +114,40 @@ fun SpeakButton(onClick: () -> Unit) {
     }
 }
 
-enum class Tab(val label: String, val icon: List<String>) {
-    Home("塔", Icons.TOWER), Course("课程", Icons.WALL), Review("修补", Icons.TROWEL), Read("阅读", Icons.BOOK)
+enum class Tab(val label: String, val icon: List<String>, val ic: String) {
+    Home("塔", Icons.TOWER, "tower"), Course("课程", Icons.WALL, "book"), Review("修补", Icons.TROWEL, "hammer"), Read("阅读", Icons.BOOK, "scroll")
 }
 
 @Composable
 fun Hotbar(current: Tab, onTab: (Tab) -> Unit, badge: Int = 0) {
-    Row(Modifier.fillMaxWidth().padding(horizontal = up(4)), horizontalArrangement = Arrangement.spacedBy(up(1))) {
+    Row(Modifier.fillMaxWidth().padding(horizontal = up(3)), horizontalArrangement = Arrangement.spacedBy(up(2))) {
         Tab.entries.forEach { t ->
             val sel = t == current
-            PixelButton({ onTab(t) }, Modifier.weight(1f).height(up(26)), pal = if (sel) Pal.Orange else Pal.Cream) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Sprite(t.icon, Icons.pal)
-                    Spacer(Modifier.width(up(2)))
-                    Text(t.label, style = pixelStyle(12f, if (sel) Color.White else C.Ink, shadow = sel), maxLines = 1)
-                    if (t == Tab.Review && badge > 0) {
-                        Spacer(Modifier.width(up(1)))
-                        Box(Modifier.pixelNote(Color(0xFFE2584E), C.Out).padding(horizontal = up(2))) {
-                            Text("$badge", style = pixelStyle(10f, Color.White))
+            PixelButton({ onTab(t) }, Modifier.weight(1f).height(up(32)), pal = if (sel) Pal.Orange else Pal.Cream) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Box {
+                        PxIcon(t.ic)
+                        if (t == Tab.Review && badge > 0) {
+                            Box(Modifier.align(Alignment.TopEnd).offset(x = up(7), y = up(-3)).pixelNote(Color(0xFFF07A2E), C.Out).padding(horizontal = up(2))) {
+                                Text("$badge", style = pixelStyle(10f, Color.White, shadow = true))
+                            }
                         }
                     }
+                    Text(t.label, style = pixelStyle(12f, if (sel) Color.White else C.Ink, shadow = sel), maxLines = 1)
                 }
             }
         }
+    }
+}
+
+/** One of the 24 px v8 UI icons (see People.icon), at the frame scale. */
+@Composable
+fun PxIcon(name: String, modifier: Modifier = Modifier) {
+    val k = frameScale()
+    val bm = remember(name) { People.icon(name).asImageBitmap() }
+    val d = with(LocalDensity.current) { (24 * k).toDp() }
+    Canvas(modifier.size(d)) {
+        drawImage(bm, dstOffset = IntOffset.Zero, dstSize = IntSize((24 * k).toInt(), (24 * k).toInt()), filterQuality = FilterQuality.None)
     }
 }
 

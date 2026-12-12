@@ -155,12 +155,12 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
         }
     }
 
-    CompositionLocalProvider(LocalSfx provides model.sfx) {
+    CompositionLocalProvider(LocalSfx provides model.sfx, LocalLang provides model.progress.lang) {
         PixelRoot {
             val body: @Composable (Route) -> Unit = { r ->
                     when (r) {
                         is Route.Main -> when (r.tab) {
-                            Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) }, onLanguage = ::language)
+                            Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Course -> CourseScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Review -> ReviewScreen(model, onTab = ::tab)
                             Tab.Read -> ReadScreen(model, onTab = ::tab, onOpen = { go(Route.ReaderR(it)) }, onDict = { go(Route.DictR) })
@@ -181,7 +181,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
             fun content(r: Route) = contents.getOrPut(r) { movableContentOf { body(r) } }
             val l = leaving
             val top = stack.last()
-            if (l != null) GateSwap(drawer.value, old = content(l), new = content(top))
+            if (l != null) GateSwap(drawer.value, lang = model.progress.lang, label = routeLabel(top), old = content(l), new = content(top))
             else content(top)()
             SideEffect { if (l == null) contents.keys.retainAll(stack.toSet()) }
         }
@@ -195,4 +195,13 @@ fun PixelRoot(content: @Composable () -> Unit) {
         val u = max(1, constraints.maxWidth / 195).toFloat()
         CompositionLocalProvider(LocalU provides u) { content() }
     }
+}
+
+/** What the gate's hanging plaque says: where the page change goes. */
+fun routeLabel(r: Route): String = when (r) {
+    is Route.Main -> when (r.tab) { Tab.Home -> "回到塔下"; Tab.Course -> "课程"; Tab.Review -> "修补"; Tab.Read -> "阅读" }
+    is Route.LessonR -> r.unit.title
+    is Route.DoneR -> "砌砖"
+    is Route.ReaderR -> "阅读"
+    Route.DictR -> "词典"
 }

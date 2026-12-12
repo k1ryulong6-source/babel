@@ -21,9 +21,13 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.graphics.drawscope.inset
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
@@ -59,19 +63,19 @@ object C {
     val Brick = listOf(Color(0xFFF09A6A), Color(0xFFDB7148), Color(0xFFB6503F), Color(0xFF86394A))
 }
 
-data class BtnPal(val base: Color, val light: Color, val dark: Color, val text: Color = Color.White)
+data class BtnPal(val base: Color, val light: Color, val dark: Color, val text: Color = Color.White, val frame: String = "")
 
 object Pal {
-    val Orange = BtnPal(Color(0xFFF28A2E), Color(0xFFFFC15E), Color(0xFFC25A1E))
-    val Cream = BtnPal(Color(0xFFFFF3D6), Color(0xFFFFFFFF), Color(0xFFE9CFA2), C.Ink)
-    val Red = BtnPal(Color(0xFFF27A6A), Color(0xFFFFAA9A), Color(0xFFB8483A))
-    val Green = BtnPal(Color(0xFF6CCB6A), Color(0xFFA8EE96), Color(0xFF3E9A4E))
-    val Yellow = BtnPal(Color(0xFFFFC93C), Color(0xFFFFE98A), Color(0xFFD0981E), C.Ink)
-    val Gray = BtnPal(Color(0xFFD8CBB8), Color(0xFFEDE3D3), Color(0xFFB0A08C), Color(0xFF8A7A6A))
+    val Orange = BtnPal(Color(0xFFF28A2E), Color(0xFFFFC15E), Color(0xFFC25A1E), frame = "orange")
+    val Cream = BtnPal(Color(0xFFFFF3D6), Color(0xFFFFFFFF), Color(0xFFE9CFA2), C.Ink, frame = "cream")
+    val Red = BtnPal(Color(0xFFF27A6A), Color(0xFFFFAA9A), Color(0xFFB8483A), frame = "bad")
+    val Green = BtnPal(Color(0xFF6CCB6A), Color(0xFFA8EE96), Color(0xFF3E9A4E), frame = "green")
+    val Yellow = BtnPal(Color(0xFFFFC93C), Color(0xFFFFE98A), Color(0xFFD0981E), C.Ink, frame = "gold")
+    val Gray = BtnPal(Color(0xFFD8CBB8), Color(0xFFEDE3D3), Color(0xFFB0A08C), Color(0xFF8A7A6A), frame = "paper")
     fun lang(code: String) = when (code) {
-        "ja" -> BtnPal(Color(0xFFE2584E), Color(0xFFFF8A7A), Color(0xFFA8323A))
-        "es" -> BtnPal(Color(0xFFF2A23A), Color(0xFFFFCB6E), Color(0xFFC2741E))
-        else -> BtnPal(Color(0xFF4F7BD8), Color(0xFF86A8F0), Color(0xFF2E54A8))
+        "ja" -> BtnPal(Color(0xFFE2584E), Color(0xFFFF8A7A), Color(0xFFA8323A), frame = "ja")
+        "es" -> BtnPal(Color(0xFFF2A23A), Color(0xFFFFCB6E), Color(0xFFC2741E), frame = "es")
+        else -> BtnPal(Color(0xFF4F7BD8), Color(0xFF86A8F0), Color(0xFF2E54A8), frame = "en")
     }
 }
 
@@ -112,6 +116,36 @@ fun bodyStyle(size: Float = 15f, color: Color = C.Ink, bold: Boolean = false): T
 /** Sound effects, available to every composable (null in previews). */
 val LocalSfx = staticCompositionLocalOf<com.babel.tower.data.Sfx?> { null }
 
+/** Device px per source px of the v8 UI frames (drawn at 390 px per screen width): a whole number. */
+@Composable
+fun frameScale(): Float = max(1f, (LocalU.current / 2f).roundToInt().toFloat())
+
+/**
+ * Nine-slice frame from the v8 mockup's UI set (res/drawable-nodpi/ui_<name>.png, 36x40, 12 px borders; "pop" has
+ * a 24 px wooden header). Corners stay crisp at [k] device px per source px; edges and centre stretch.
+ */
+fun DrawScope.nine(img: ImageBitmap, k: Float, top: Int = 12, side: Int = 12, bottom: Int = 12, alpha: Float = 1f) {
+    val W = size.width.roundToInt(); val H = size.height.roundToInt()
+    val sw = img.width; val sh = img.height
+    val l = (side * k).roundToInt(); val r = (side * k).roundToInt(); val t = (top * k).roundToInt(); val b = (bottom * k).roundToInt()
+    if (W < l + r || H < t + b) return
+    val sx = intArrayOf(0, side, sw - side, sw); val sy = intArrayOf(0, top, sh - bottom, sh)
+    val dx = intArrayOf(0, l, W - r, W); val dy = intArrayOf(0, t, H - b, H)
+    for (j in 0 until 3) for (i in 0 until 3) {
+        val w = sx[i + 1] - sx[i]; val h = sy[j + 1] - sy[j]
+        val dw = dx[i + 1] - dx[i]; val dh = dy[j + 1] - dy[j]
+        if (w <= 0 || h <= 0 || dw <= 0 || dh <= 0) continue
+        drawImage(img, IntOffset(sx[i], sy[j]), IntSize(w, h), IntOffset(dx[i], dy[j]), IntSize(dw, dh), alpha = alpha, filterQuality = FilterQuality.None)
+    }
+}
+
+/** A panel / bubble drawn with one of the v8 frames. */
+fun Modifier.frame(name: String, alpha: Float = 1f): Modifier = composed {
+    val img = drawable("ui_$name")
+    val k = frameScale()
+    drawBehind { nine(img, k, top = if (name == "pop") 24 else 12, alpha = alpha) }
+}
+
 /** Fills a w×h art-pixel rect whose corners are stepped by [cut] (one entry per row from the edge). */
 fun DrawScope.stepRect(x: Float, y: Float, w: Int, h: Int, u: Float, cut: IntArray, color: Color) {
     if (w <= 0 || h <= 0) return
@@ -139,6 +173,7 @@ fun Modifier.pixelPanel(
     shadow: Boolean = true,
 ): Modifier = composed {
     val u = LocalU.current
+    if (fill == C.Paper && ring == C.Out) return@composed Modifier.frame(if (shadow) "cream" else "paper")
     drawBehind {
         val w = (size.width / u).toInt()
         val h = (size.height / u).toInt()
@@ -190,6 +225,8 @@ fun PixelButton(
     val pressed by src.collectIsPressedAsState()
     val sink = if (pressed || !raised) 2 else 0
     val p = if (enabled) pal else Pal.Gray
+    val img = if (p.frame.isNotEmpty()) drawable("ui_${p.frame}") else null
+    val k = frameScale()
     Box(
         modifier
             .clickable(src, indication = null, enabled = enabled, onClick = { sfx?.play(com.babel.tower.data.Sound.Tap); onClick() })
@@ -197,6 +234,14 @@ fun PixelButton(
                 val w = (size.width / u).toInt()
                 val h = (size.height / u).toInt() - 2
                 if (w < 8 || h < 8) return@drawBehind
+                if (img != null) {
+                    translate(top = sink * u) {
+                        val hh = size.height - 2 * u
+                        inset(0f, 0f, 0f, size.height - hh) { nine(img, k, alpha = if (enabled) 1f else 0.7f) }
+                        if (pressed) drawRect(Color.Black.copy(alpha = 0.06f), Offset(k, k), Size(size.width - 2 * k, hh - 2 * k))
+                    }
+                    return@drawBehind
+                }
                 if (sink == 0) drawRect(C.Shadow, Offset(u, h * u), Size((w - 2) * u, 2 * u))
                 translate(top = sink * u) { buttonBody(w, h, u, p) }
             }
@@ -277,6 +322,7 @@ fun BrickButton(
     modifier: Modifier = Modifier,
     colors: List<Color> = C.Brick,
     enabled: Boolean = true,
+    frame: String? = null,
     content: @Composable BoxScope.() -> Unit,
 ) {
     val u = LocalU.current
@@ -285,6 +331,16 @@ fun BrickButton(
     val pressed by src.collectIsPressedAsState()
     val sink = if (pressed) 2 else 0
     val col = if (enabled) colors else listOf(Color(0xFFE6DCCB), Color(0xFFD0C2AE), Color(0xFFB0A08C), Color(0xFF8A7A6A))
+    val fname = when {
+        !enabled -> "paper"
+        frame != null -> frame
+        else -> when (colors.getOrNull(1)?.value) {
+            Color(0xFFD23C36).value -> "ja"; Color(0xFFE0874E).value -> "es"; Color(0xFF4F70B8).value -> "en"
+            Color(0xFFD2BC96).value -> "wood"; else -> "orange"
+        }
+    }
+    val img = drawable("ui_$fname")
+    val k = frameScale()
     Box(
         modifier
             .clickable(src, indication = null, enabled = enabled, onClick = { sfx?.play(com.babel.tower.data.Sound.Brick); onClick() })
@@ -292,6 +348,14 @@ fun BrickButton(
                 val w = (size.width / u).toInt()
                 val h = (size.height / u).toInt() - 3
                 if (w < 8 || h < 6) return@drawBehind
+                if (true) {
+                    translate(top = sink * u) {
+                        val hh = size.height - 2 * u
+                        inset(0f, 0f, 0f, size.height - hh) { nine(img, k) }
+                        if (pressed) drawRect(Color.Black.copy(alpha = 0.06f), Offset(k, k), Size(size.width - 2 * k, hh - 2 * k))
+                    }
+                    return@drawBehind
+                }
                 if (sink == 0) drawRect(C.Shadow, Offset(2 * u, (h) * u), Size((w - 2) * u, 3 * u))
                 translate(top = sink * u) {
                     fun r(x: Int, y: Int, ww: Int, hh: Int, c: Color) = drawRect(c, Offset(x * u, y * u), Size(ww * u, hh * u))

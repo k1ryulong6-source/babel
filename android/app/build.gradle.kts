@@ -12,8 +12,8 @@ android {
         applicationId = "com.babel.tower"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "0.3"
+        versionCode = 4
+        versionName = "0.4"
         // phones only: the on-device translator ships a native library per ABI
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }

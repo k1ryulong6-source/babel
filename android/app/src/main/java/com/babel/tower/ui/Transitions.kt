@@ -11,14 +11,12 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -30,48 +28,57 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.text.drawText
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import com.babel.tower.data.Sound
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
-import kotlin.math.cos
+import kotlin.math.abs
+import kotlin.math.ceil
 import kotlin.math.floor
-import kotlin.math.hypot
-import kotlin.math.sin
+import kotlin.math.max
+import kotlin.math.roundToInt
 import kotlin.math.sqrt
 
-private val STEEL = Color(0xFF8E96A8)
-private val STEEL_D = Color(0xFF4A4E6E)
-private val STEEL_DD = Color(0xFF34324E)
-private val CHROME = Color(0xFFDDE2EA)
-private val YEL = Color(0xFFF2C230)
-private val YEL_D = Color(0xFFC8901E)
-private val HAZ = Color(0xFF2A1830)
+// v8 materials: wood, brass, outline (graded to dusk like the scene)
+private fun dc(hex: Long) = Color(duskGrade(hex.toInt()))
+private val WD = listOf(0xFFFFE0A8, 0xFFF2C27E, 0xFFD9A066, 0xFFB9814E, 0xFF8E5A36, 0xFF6A3E2C).map { dc(it) }
+private val BRASS = listOf(0xFFFFF1A8, 0xFFFFD45A, 0xFFE0A436, 0xFFA8702A).map { dc(it) }
+private val OL = dc(0xFF4A2A48)
+private val ROPE = listOf(dc(0xFFE8C890), dc(0xFFC89A5E), dc(0xFFFFF0C8))
 
-private fun DrawScope.px(c: Color, x: Float, y: Float, w: Float, h: Float, u: Float) {
-    drawRect(c, Offset(floor(x / u) * u, floor(y / u) * u), Size(w, h))
-}
-
-private fun DrawScope.stamp(x0: Float, y0: Float, x1: Float, y1: Float, s: Float, c: Color, u: Float) {
-    val n = maxOf(1, (hypot(x1 - x0, y1 - y0) / u).toInt())
-    for (k in 0..n) { val t = k / n.toFloat(); px(c, x0 + (x1 - x0) * t - s / 2, y0 + (y1 - y0) * t - s / 2, s, s, u) }
+/**
+ * Draws in world units (195 per screen width) snapped to the 390-wide art grid, like the tower scene.
+ * [u] = device px per world unit.
+ */
+private class WorldPen(val ds: DrawScope, val u: Float) {
+    private fun s(v: Float) = (v * 2).roundToInt() * u / 2
+    fun r(x: Float, y: Float, w: Float, h: Float, c: Color) {
+        if (w <= 0 || h <= 0) return
+        val x0 = s(x); val y0 = s(y); val x1 = s(x + w); val y1 = s(y + h)
+        ds.drawRect(c, Offset(x0, y0), Size(max(x1 - x0, u / 2), max(y1 - y0, u / 2)))
+    }
+    fun img(b: ImageBitmap, x: Float, y: Float, w: Float, h: Float) {
+        val x0 = s(x).roundToInt(); val y0 = s(y).roundToInt()
+        ds.drawImage(b, dstOffset = IntOffset(x0, y0), dstSize = IntSize(s(x + w).roundToInt() - x0, s(y + h).roundToInt() - y0), filterQuality = FilterQuality.None)
+    }
 }
 
 /**
- * Second-level menus pop up from the bottom on a hydraulic lift: a steel base slides in, two pistons shoot the
- * panel up with a hiss, it overshoots and bounces on the rods, then locks with a clunk. Closing lets the
- * pressure out and the panel sinks back into the base. The pistons stay visible under the open panel.
- * [content] gets `close(after)`: runs the retract animation, then [onClose], then `after`.
+ * Second-level menus rise from the bottom on a wooden scissor lift (v8): the brick plinth slides in, the
+ * scissor arms push the panel up (it overshoots and settles), the wooden beam carries it; closing lowers it again.
+ * [content] gets `close(after)`: runs the lowering, then [onClose], then `after`.
  */
 @Composable
 fun HydraulicSheet(
@@ -88,7 +95,7 @@ fun HydraulicSheet(
     LaunchedEffect(Unit) {
         base.animateTo(1f, tween(110, easing = LinearEasing))
         sfx?.play(Sound.LiftUp, 0.9f)
-        ext.animateTo(1f, spring(dampingRatio = 0.38f, stiffness = 240f))
+        ext.animateTo(1f, spring(dampingRatio = 0.42f, stiffness = 260f))
     }
     val close: (() -> Unit) -> Unit = { after ->
         if (!closing) {
@@ -103,255 +110,187 @@ fun HydraulicSheet(
     }
     BackHandler { close {} }
     val shown = (base.value * 0.4f + ext.value.coerceIn(0f, 1f) * 0.6f)
+    val brick = TowerWorld.BR[LocalLang.current] ?: TowerWorld.BR.getValue("ja")
     Box(Modifier.fillMaxSize()) {
         if (scrim) Box(
-            Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.45f * shown))
+            Modifier.fillMaxSize().background(Color(0xFF2A1830).copy(alpha = 0.45f * shown))
                 .clickable(remember { MutableInteractionSource() }, indication = null) { close {} }
         )
         Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
             var panelH by remember { mutableIntStateOf(0) }
-            val baseH = 15 * u
-            val gap = 42 * u
+            val baseH = 22 * u
+            val gap = 40 * u
             val baseShift = (1 - base.value) * (baseH + 6 * u)
             val e = ext.value
             val lift = floor((baseH - baseShift + (-(panelH + 8 * u)) * (1 - e) + gap * e) / u) * u
-            val barrel = 17 * u
-            // pistons, behind the panel
+            // scissor arms and guide posts, behind the panel
             Canvas(Modifier.fillMaxSize()) {
-                val H = size.height; val W = size.width
-                val baseTop = H - baseH + baseShift
-                val panelBottom = H - lift
-                val barrelTop = baseTop - barrel
-                // scissor lever between the pistons: X arms of fixed length, narrowing as the panel rises
-                if (panelBottom < baseTop - 2 * u) {
-                    val h = baseTop - panelBottom
-                    val L = 84 * u
-                    val dx = sqrt((L * L - h * h).coerceAtLeast(64 * u * u))
-                    val mid = W / 2
-                    for (s in listOf(-1f, 1f)) {
-                        val x0 = mid - s * dx / 2; val x1 = mid + s * dx / 2
-                        stamp(x0, baseTop, x1, panelBottom + 2 * u, 7 * u, HAZ, u)
-                        stamp(x0, baseTop, x1, panelBottom + 2 * u, 5 * u, if (s < 0) YEL else YEL_D, u)
+                val wu = size.width / 195f
+                val pen = WorldPen(this, wu)
+                val H = size.height / wu
+                val pb = (size.height - lift) / wu           // panel bottom, world units
+                val plinth = H - baseH / wu + baseShift / wu
+                val h = H - pb
+                if (h > 3) {
+                    val L = 78f
+                    val sh = h / 2
+                    val wd = if (sh < L) sqrt(L * L - sh * sh) else 0f
+                    val xl = 97.5f - wd / 2; val xr = 97.5f + wd / 2
+                    fun arm(x0: Float, y0: Float, x1: Float, y1: Float, back: Boolean) {
+                        val n = ceil(max(abs(x1 - x0), abs(y1 - y0)) * 2).toInt().coerceAtLeast(1)
+                        for ((o, t, c) in listOf(Triple(-3f, 6f, OL), Triple(-2.5f, 5f, if (back) WD[3] else WD[2]), Triple(-2.5f, 1.5f, if (back) WD[2] else WD[1]), Triple(1.5f, 1f, WD[4])))
+                            for (i in 0..n) { val k = i / n.toFloat(); pen.r(x0 + (x1 - x0) * k + o, y0 + (y1 - y0) * k + o, t, t, c) }
                     }
-                    px(HAZ, mid - 3 * u, (baseTop + panelBottom) / 2 - 2 * u, 7 * u, 6 * u, u)
-                    px(STEEL, mid - 2 * u, (baseTop + panelBottom) / 2 - u, 5 * u, 4 * u, u)
-                }
-                for (fx in listOf(0.2f, 0.8f)) {
-                    val cx = floor(W * fx / u) * u
-                    // rod (chrome) from barrel up to the panel
-                    if (panelBottom < barrelTop) {
-                        px(HAZ, cx - 3 * u, panelBottom, 7 * u, barrelTop - panelBottom, u)
-                        px(CHROME, cx - 2 * u, panelBottom, 5 * u, barrelTop - panelBottom, u)
-                        px(Color.White, cx - 2 * u, panelBottom, u, barrelTop - panelBottom, u)
-                        px(STEEL, cx + 2 * u, panelBottom, u, barrelTop - panelBottom, u)
-                        // clevis bracket bolted under the panel
-                        px(HAZ, cx - 8 * u, panelBottom - 2 * u, 17 * u, 7 * u, u)
-                        px(YEL, cx - 7 * u, panelBottom - u, 15 * u, 5 * u, u)
-                        px(YEL_D, cx - 7 * u, panelBottom + 3 * u, 15 * u, u, u)
-                        px(STEEL_D, cx - u, panelBottom + u, 3 * u, 3 * u, u)
-                    }
-                    // barrel
-                    px(HAZ, cx - 7 * u, barrelTop - u, 15 * u, barrel + u, u)
-                    px(STEEL_D, cx - 6 * u, barrelTop, 13 * u, barrel, u)
-                    px(STEEL, cx - 5 * u, barrelTop, 3 * u, barrel, u)
-                    px(YEL, cx - 6 * u, barrelTop, 13 * u, 3 * u, u)
-                    px(HAZ, cx - 6 * u, barrelTop + 3 * u, 13 * u, u, u)
-                    px(YEL_D, cx - 6 * u, barrelTop + barrel - 4 * u, 13 * u, 2 * u, u)
-                    // steam puffs while the pressure moves
-                    val moving = (e in 0.02f..0.85f) || (closing && e > 0.05f)
-                    if (moving) {
-                        val t = (e * 7f) % 1f
-                        for (s in listOf(-1, 1)) {
-                            val sx = cx + s * (8 + 6 * t) * u
-                            val sy = barrelTop + 2 * u - t * 10 * u
-                            px(Color.White.copy(alpha = 0.75f * (1 - t)), sx - u, sy, 3 * u, 3 * u, u)
-                            px(Color.White.copy(alpha = 0.5f * (1 - t)), sx + s * 3 * u, sy - 3 * u, 2 * u, 2 * u, u)
+                    for (k in 0 until 2) {
+                        val y0 = pb + k * sh; val y1 = y0 + sh
+                        arm(xr, y0, xl, y1, true); arm(xl, y0, xr, y1, false)
+                        for ((x, y) in listOf(xl to y0, xr to y0, xl to y1, xr to y1, 97.5f to (y0 + y1) / 2)) {
+                            pen.r(x - 3.5f, y - 3.5f, 7f, 7f, OL); pen.r(x - 3f, y - 3f, 6f, 6f, BRASS[2]); pen.r(x - 3f, y - 3f, 4f, 4f, BRASS[1])
+                            pen.r(x - 2.5f, y - 2.5f, 1.5f, 1.5f, BRASS[0]); pen.r(x - .5f, y - .5f, 1.5f, 1.5f, BRASS[3])
                         }
                     }
+                    // wooden guide posts with rope lashings
+                    for (cx in listOf(22f, 164f)) {
+                        if (pb < plinth) {
+                            val l = plinth - pb
+                            pen.r(cx, pb, 8f, l, OL); pen.r(cx + .5f, pb, 7f, l, WD[2]); pen.r(cx + 1, pb, 1.5f, l, WD[1]); pen.r(cx + 6, pb, 1f, l, WD[4])
+                            var y = pb + 10
+                            while (y < plinth) {
+                                pen.r(cx - .5f, y, 9f, 4f, OL); pen.r(cx, y + .5f, 8f, 3f, ROPE[0]); pen.r(cx, y + .5f, 8f, 1f, ROPE[2])
+                                pen.r(cx + 2, y + .5f, 1f, 3f, ROPE[1]); pen.r(cx + 5, y + .5f, 1f, 3f, ROPE[1]); y += 26
+                            }
+                        }
+                    }
+                    // platform beam under the panel
+                    pen.r(6f, pb - 2, 183f, 8f, OL); pen.r(6.5f, pb - 1.5f, 182f, 7f, WD[2]); pen.r(6.5f, pb - 1.5f, 182f, 1.5f, WD[1]); pen.r(6.5f, pb + 4, 182f, 1.5f, WD[4])
+                    var x = 14f
+                    while (x < 186) { pen.r(x, pb + 1, 2f, 2f, BRASS[3]); pen.r(x, pb + 1, 1.5f, 1.5f, BRASS[1]); x += 14 }
                 }
             }
             Column(
                 Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = up(4))
                     .onSizeChanged { panelH = it.height }
                     .graphicsLayer { translationY = -lift }
-                    .pixelPanel()
+                    .frame("pop")
                     .clickable(remember { MutableInteractionSource() }, indication = null) {}
-                    .padding(start = up(9), end = up(9), top = up(8), bottom = up(10)),
+                    .padding(start = up(9), end = up(9), top = up(16), bottom = up(10)),
             ) { content(close) }
-            // the base the lift stands on, in front of the panel's lowered position
+            // the brick plinth the lift stands on, in front of the panel's lowered position
             Canvas(Modifier.fillMaxSize()) {
-                val H = size.height; val W = size.width
-                val top = H - baseH + baseShift
-                val deep = H + 60 * u
-                px(HAZ, 0f, top, W, deep - top, u)
-                px(STEEL_D, 0f, top + u, W, deep - top, u)
-                px(STEEL, 0f, top + u, W, u, u)
-                // hazard band
-                var x = -6f * u; var k = 0
-                while (x < W) {
-                    for (r in 0 until 4) px(if (k % 2 == 0) YEL else HAZ, x + r * u, top + (3 + r) * u, 6 * u, u, u)
-                    x += 6 * u; k++
+                val wu = size.width / 195f
+                val pen = WorldPen(this, wu)
+                val H = size.height / wu
+                val top = H - baseH / wu + baseShift / wu
+                val l = H + 40 - top
+                pen.r(4f, top - 1, 187f, l + 1, OL); pen.r(5f, top, 185f, l, dc(0xFFF4E2C0))
+                var y = top + 1; var row = 0
+                while (y < H + 40) {
+                    var x = 5f - (row % 2) * 8
+                    while (x < 190) {
+                        val X = max(5f, x); val w = minOf(x + 15, 190f) - X
+                        if (w > 0) { pen.r(X, y, w, 6f, brick[1].toColor()); pen.r(X, y, w, 1f, brick[0].toColor()); pen.r(X, y + 5, w, 1f, brick[2].toColor()) }
+                        x += 16
+                    }
+                    y += 7; row++
                 }
-                px(HAZ, 0f, top + 7 * u, W, u, u)
-                var rx = 5f * u
-                while (rx < W) { px(STEEL, rx, top + 10 * u, u, u, u); rx += 16 * u }
-                // pump with a pressure gauge in the middle; hoses to both barrels
-                val cx = floor(W / 2 / u) * u
-                for (fx in listOf(0.2f, 0.8f)) {
-                    val bx = floor(W * fx / u) * u
-                    val hy = top - 3 * u
-                    val (a, b) = if (bx < cx) bx + 7 * u to cx - 11 * u else cx + 11 * u to bx - 7 * u
-                    px(HAZ, a, hy - u, b - a, 4 * u, u); px(Color(0xFF2E2A3C), a, hy, b - a, 2 * u, u)
-                }
-                px(HAZ, cx - 12 * u, top - 12 * u, 25 * u, 13 * u, u)
-                px(YEL, cx - 11 * u, top - 11 * u, 23 * u, 11 * u, u)
-                px(YEL_D, cx - 11 * u, top - 3 * u, 23 * u, 2 * u, u)
-                px(HAZ, cx - 5 * u, top - 10 * u, 11 * u, 9 * u, u)
-                px(Color(0xFFF4EEDC), cx - 4 * u, top - 9 * u, 9 * u, 7 * u, u)
-                val ang = -2.6f + 2.2f * e.coerceIn(0f, 1.3f)
-                for (r in 0..3) px(Color(0xFFE2584E), cx + cos(ang) * r * u, top - 4 * u + sin(ang) * r * u, u, u, u)
-                px(HAZ, cx, top - 4 * u, u, u, u)
             }
         }
     }
 }
 
+private fun Int.toColor() = Color(this)
+
 /** Page-change timeline (p 0..1), shared with App for the sound cues. */
 object Gate {
-    const val SHUT = 0.28f    // the two doors meet
-    const val LOCK = 0.36f    // recoil done, lock wheels start turning
-    const val SWAP = 0.50f    // page swapped behind the closed doors
-    const val OPEN = 0.58f    // doors start to part
+    const val SHUT = 0.28f    // the two leaves meet
+    const val LOCK = 0.36f    // bounce done, the lamp turns green
+    const val SWAP = 0.50f    // page swapped behind the closed gate
+    const val OPEN = 0.58f    // leaves start to part
 }
 
 private fun seg01(p: Float, a: Float, b: Float) = ((p - a) / (b - a)).coerceIn(0f, 1f)
 
-private val DOOR = Color(0xFF575A75)
-private val DOOR_D = Color(0xFF44465E)
-private val DOOR_L = Color(0xFF6C7090)
-private val GREEN = Color(0xFF6CCB5F)
-private val RED = Color(0xFFE2584E)
-
 /**
- * Page change: hydraulic blast doors. Two steel doors are driven in from the top and bottom by chrome rams and
- * slam shut with a clang, the lock wheels spin, the lamp turns from red to green and steam jets out of the seam;
- * the page is swapped behind them and the doors slowly part again.
+ * Page change (v8): two wooden gate leaves on ropes close from top and bottom: planks, Z-braces and brass strap
+ * hinges, a lip of the language's bricks along the seam and a brass medallion split between them. A plaque with
+ * the destination hangs from the top leaf (pixel font); dust puffs out of the seam when they meet, the lamp turns
+ * green, the page is swapped behind them and they part again.
  */
 @Composable
-fun GateSwap(p: Float, old: @Composable () -> Unit, new: @Composable () -> Unit) {
-    val u = LocalU.current
+fun GateSwap(p: Float, lang: String, label: String, old: @Composable () -> Unit, new: @Composable () -> Unit) {
+    val top = drawable("w_gate_t_$lang")
+    val bot = drawable("w_gate_b_$lang")
+    val tm = rememberTextMeasurer()
+    val style = pixelStyle(17f, C.Ink)
     Box(Modifier.fillMaxSize()) {
         if (p < Gate.SWAP) old() else new()
         Canvas(Modifier.fillMaxSize()) {
-            val W = size.width; val H = size.height
-            fun q(v: Float) = floor(v / u) * u
-            // closed fraction: fast ease-in slam, small recoil, hold, slow ease-in-out opening
             val c = when {
                 p < Gate.SHUT -> seg01(p, 0f, Gate.SHUT).let { it * it }
-                p < Gate.LOCK -> 1f - 0.035f * sin(seg01(p, Gate.SHUT, Gate.LOCK) * 3.1416f)
                 p < Gate.OPEN -> 1f
                 else -> 1f - seg01(p, Gate.OPEN, 1f).let { it * it * (3 - 2 * it) }
             }
             if (c <= 0f) return@Canvas
-            val shake = if (p in Gate.SHUT..Gate.SHUT + 0.05f) (if (((p * 200).toInt()) % 2 == 0) u else -u) else 0f
-            val half = q(H / 2)
-            val edgeTop = q(half * c) + shake           // bottom edge of the top door
-            val edgeBot = H - q((H - half) * c) + shake // top edge of the bottom door
-            val spin = when {
-                p < Gate.LOCK -> 0f
-                p < Gate.SWAP -> seg01(p, Gate.LOCK, Gate.SWAP)
-                p < Gate.OPEN -> 1f
-                else -> 1f - seg01(p, Gate.OPEN, 0.8f)
+            val wu = size.width / 195f
+            val pen = WorldPen(this, wu)
+            val Hw = size.height / wu
+            val half = floor(Hw / 2 - 6)
+            val dy = when {
+                p in Gate.SHUT..(Gate.SHUT + 0.045f) -> 2f
+                p in (Gate.SHUT + 0.045f)..(Gate.SHUT + 0.085f) -> -1f
+                else -> 0f
             }
-            val locked = p >= Gate.LOCK + 0.1f && p < 0.9f
-
-            /** One door. [edge] is its leading edge; [down] = true for the top door (it extends upward from edge). */
-            fun door(edge: Float, down: Boolean) {
-                val top = if (down) -4 * u else edge
-                val bot = if (down) edge else H + 4 * u
-                // shadow cast onto the page
-                if (down) px(Color.Black.copy(alpha = 0.3f), 0f, edge, W, 4 * u, u) else px(Color.Black.copy(alpha = 0.3f), 0f, edge - 4 * u, W, 4 * u, u)
-                px(DOOR, 0f, top, W, bot - top, u)
-                // horizontal panel seams counted from the leading edge so they travel with the door
-                var k = 1
-                while (true) {
-                    val y = if (down) edge - (14 + 26 * k) * u else edge + (14 + 26 * k) * u
-                    if (y < top - 26 * u || y > bot + 26 * u) break
-                    px(DOOR_D, 0f, y, W, u, u); px(DOOR_L, 0f, y + u, W, u, u)
-                    for (rx in listOf(10f * u, W - 11 * u)) px(DOOR_D, rx, y - 4 * u, u, u, u)
-                    k++
-                }
-                // side rams: chrome rods running down each door edge
-                for (rx in listOf(3f * u, W - 7 * u)) {
-                    px(HAZ, rx - u, top, 5 * u, bot - top, u)
-                    px(CHROME, rx, top, 3 * u, bot - top, u)
-                    px(Color.White, rx, top, u, bot - top, u)
-                    // rod end clamp near the leading edge
-                    val cy = if (down) edge - 22 * u else edge + 14 * u
-                    px(HAZ, rx - 2 * u, cy, 7 * u, 8 * u, u); px(STEEL, rx - u, cy + u, 5 * u, 6 * u, u)
-                }
-                // leading edge: steel lip + hazard stripe + interlocking teeth
-                val lip = if (down) edge - 14 * u else edge
-                px(HAZ, 0f, lip, W, 14 * u, u)
-                px(DOOR_D, 0f, lip + u, W, 12 * u, u)
-                val sy = if (down) lip + 2 * u else lip + 6 * u
-                var x = -6f * u; var j = 0
-                while (x < W) {
-                    for (r in 0 until 6) px(if (j % 2 == 0) YEL else HAZ, x + r * u, sy + r * u, 6 * u, u, u)
-                    x += 6 * u; j++
-                }
-                val ty = if (down) lip + 9 * u else lip + u
-                var tx = if (down) 4f * u else 16f * u
-                while (tx < W) { px(STEEL_DD, tx, ty, 8 * u, 4 * u, u); px(DOOR_L, tx, ty, 8 * u, u, u); tx += 24 * u }
-                // lock wheel
-                val wy = if (down) lip - 11 * u else lip + 25 * u
-                val wx = q(W / 2)
-                for (dy in -10..10) {
-                    val hw = sqrt((100 - dy * dy).toFloat()).toInt()
-                    px(HAZ, wx - hw * u, wy + dy * u, (2 * hw + 1) * u, u, u)
-                }
-                for (dy in -9..9) {
-                    val hw = sqrt((81 - dy * dy).toFloat()).toInt()
-                    px(STEEL, wx - hw * u, wy + dy * u, (2 * hw + 1) * u, u, u)
-                }
-                for (dy in -6..6) {
-                    val hw = sqrt((36 - dy * dy).toFloat()).toInt()
-                    px(DOOR_D, wx - hw * u, wy + dy * u, (2 * hw + 1) * u, u, u)
-                }
-                val ang = spin * 1.5708f + (if (down) 0f else 0.7854f)
-                for (s in 0 until 4) {
-                    val a = ang + s * 1.5708f
-                    for (r in 1..8) px(CHROME, wx + cos(a) * r * u, wy + sin(a) * r * u, u, u, u)
-                }
-                px(HAZ, wx - u, wy - u, 3 * u, 3 * u, u)
-                if (down) {
-                    val lamp = if (locked) GREEN else RED
-                    px(HAZ, wx - 2 * u, wy - 3 * u, 5 * u, 5 * u, u); px(lamp, wx - u, wy - 2 * u, 3 * u, 3 * u, u)
-                    if (locked) px(GREEN.copy(alpha = 0.35f), wx - 5 * u, wy - 6 * u, 11 * u, 2 * u, u)
-                }
+            val off = ((half + 10) * (1 - c)).roundToInt().toFloat()
+            // ropes the leaves hang from
+            for (x in listOf(22f, 169f)) {
+                val y1 = half + 6 - 217 - off + 217 - 2
+                var y = 0f
+                while (y < minOf(y1, Hw)) { pen.r(x - .5f, y + dy, 4f, 2f, OL); pen.r(x, y + dy, 3f, 2f, if ((y / 2).toInt() % 2 == 1) ROPE[0] else ROPE[1]); y += 2 }
+                var y2 = half + off + 2
+                while (y2 < Hw) { pen.r(x - .5f, y2 + dy, 4f, 2f, OL); pen.r(x, y2 + dy, 3f, 2f, if ((y2 / 2).toInt() % 2 == 1) ROPE[0] else ROPE[1]); y2 += 2 }
             }
-            door(edgeTop, true)
-            door(edgeBot, false)
-            // latch bolts across the seam once locked
-            if (p > Gate.LOCK && c > 0.98f) {
-                val e = seg01(p, Gate.LOCK, Gate.LOCK + 0.08f) * (1 - seg01(p, Gate.OPEN - 0.04f, Gate.OPEN))
-                for (bx in listOf(W * 0.25f, W * 0.75f)) {
-                    val by = edgeTop - 4 * u
-                    val len = 8 * u * e
-                    px(HAZ, q(bx) - 3 * u, by, 7 * u, len + 2 * u, u); px(STEEL, q(bx) - 2 * u, by, 5 * u, len + u, u)
-                }
+            // bottom leaf (top edge at the seam), repeated downward for tall screens
+            var by = half + off + dy
+            pen.img(bot, 0f, by, 195f, 217f)
+            if (by + 217 < Hw) pen.img(bot, 0f, by + 217 - 40, 195f, 217f)
+            // top leaf (bottom edge 6 px past the seam), repeated upward
+            val ty = half + 6 - 217 - off + dy
+            if (ty > 0) pen.img(top, 0f, ty - 217 + 50, 195f, 217f)
+            pen.img(top, 0f, ty, 195f, 217f)
+            // the destination plaque
+            if (label.isNotEmpty()) {
+                val lay = tm.measure(label, style)
+                val tw = lay.size.width / wu + 20
+                val px = floor(97.5f - tw / 2)
+                val py = ty + 128
+                for (cx in listOf(px + 8, px + tw - 10)) { var y = py - 28; while (y < py) { pen.r(cx - .5f, y, 3f, 3f, OL); pen.r(cx, y + .5f, 2f, 2f, BRASS[1]); y += 3 } }
+                val ph = lay.size.height / wu + 8
+                pen.r(px - 1, py - 1, tw + 2, ph + 2, OL); pen.r(px, py, tw, ph, dc(0xFFFFF3D6)); pen.r(px, py, tw, 1.5f, Color.White)
+                pen.r(px, py + ph - 3, tw, 3f, dc(0xFFE9CFA2)); pen.r(px + 2, py + 2, 2f, 2f, BRASS[2]); pen.r(px + tw - 4, py + 2, 2f, 2f, BRASS[2])
+                drawText(lay, topLeft = Offset(((px + 10) * wu).roundToInt().toFloat(), ((py + 3) * wu).roundToInt().toFloat()))
             }
-            // steam jetting from the seam
-            if (p in Gate.SHUT..Gate.OPEN + 0.08f) {
-                val t = seg01(p, Gate.SHUT, Gate.OPEN + 0.08f)
-                val seam = (edgeTop + edgeBot) / 2
-                for (i in 0 until 9) {
-                    val bx = W * (0.08f + i * 0.105f)
-                    val ph = ((t * 3 + i * 0.37f) % 1f)
-                    val dirY = if (i % 2 == 0) -1 else 1
-                    val a = (1 - ph) * (1 - t * 0.6f)
-                    px(Color.White.copy(alpha = 0.8f * a), bx + (ph * 6 - 3) * u, seam + dirY * (2 + ph * 14) * u, 3 * u, 3 * u, u)
-                    px(Color.White.copy(alpha = 0.5f * a), bx + (ph * 9) * u, seam + dirY * (4 + ph * 20) * u, 2 * u, 2 * u, u)
+            if (c > 0.98f) {
+                val green = p >= Gate.LOCK
+                val Y = half - 17 + dy
+                pen.r(93f, Y - 1, 10f, 10f, OL)
+                pen.r(94f, Y, 8f, 8f, if (green) Color(0xFF5CE07A) else Color(0xFFFF5A50))
+                pen.r(95f, Y + 1, 3f, 2f, if (green) Color(0xFFC8FFD0) else Color(0xFFFFC8C0))
+                pen.r(94f, Y + 6.5f, 8f, 1.5f, if (green) Color(0xFF2E9A54) else Color(0xFFB8283E))
+            }
+            // dust out of the seam when the leaves meet
+            if (p in Gate.SHUT..(Gate.SHUT + 0.2f)) {
+                val t = seg01(p, Gate.SHUT, Gate.SHUT + 0.2f)
+                val rnd = java.util.Random(5)
+                repeat(26) {
+                    val x0 = 10 + rnd.nextFloat() * 175; val y0 = half + 6 + rnd.nextFloat() * 4 - 2
+                    val vx = (rnd.nextFloat() - .5f) * 60; val vy = (rnd.nextFloat() - .5f) * 90
+                    val s = if (rnd.nextFloat() < .4f) 2f else 1f
+                    val life = 1 - t
+                    if (life > 0) {
+                        val x = x0 + vx * t * .5f; val y = y0 + vy * t * .5f
+                        val col = if (life > .5f) dc(0xFFFFF8E8) else dc(0xFFEAD6B4)
+                        pen.r(x + .5f, y, s * 1.5f, s * 1.5f + 1, col); pen.r(x, y + .5f, s * 1.5f + 1, s * 1.5f, col)
+                    }
                 }
             }
         }

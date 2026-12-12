@@ -137,7 +137,7 @@ class ScreenshotTest {
         settle(1500)
         shot("20_tower_tall")
         // tap the foreman on the plank: he jumps and says something
-        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(149f * width / 195f, 136f * width / 195f)) }
+        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(172f * width / 195f, 146f * width / 195f)) }
         frames("tap", 16, 100)
     }
 
@@ -336,9 +336,11 @@ class ScreenshotTest {
         rule.mainClock.autoAdvance = false
         rule.setContent { BabelApp(m) }
         settle()
-        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(width - 60f, 60f)) }
+        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(18f * width / 195f, 20f * width / 195f)) }
         settle(800)
         rule.onNodeWithText(com.babel.tower.data.Langs.short("es")).performClick()
-        frames("gate_lang", 40, 40)
+        frames("trip_lang", 70, 50)
+        settle(1500)
+        shot("23_after_trip")
     }
 }

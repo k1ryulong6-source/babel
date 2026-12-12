@@ -26,6 +26,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import kotlinx.coroutines.delay
 import com.babel.tower.data.Lesson
 import com.babel.tower.data.ReviewCard
 import com.babel.tower.data.UnitInfo
@@ -54,18 +55,24 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
     val laidBefore = (0 until unit.n).count { model.lessonId(unit, it) in before }
     var words by remember { mutableStateOf<List<String>>(emptyList()) }
     var finished by remember { mutableStateOf(!animate) }
-    val anim = remember { BuildAnim(floorIdx, slot) }
+    val world = rememberWorld()
+    val stage = remember { stageFor(model, unit.lang, if (animate) before else before + lesson.id, focus = unit) }
+    remember(world) { world.set(stage); world.onLaid = { finished = true }; 0 }
     LaunchedEffect(lesson.id) {
         val cards = cardsFor(model, unit, lesson)
         words = cards.map { it.word }
         if (lesson.id !in model.progress.done) model.progress.completeLesson(lesson.id, cards)
     }
+    LaunchedEffect(Unit) {
+        if (!animate) return@LaunchedEffect
+        delay(600)
+        if (!world.startLay(stage.cur, slot)) finished = true
+    }
     val laid = laidBefore + 1
-    val floor = model.units(unit.lang).indexOf(unit) + 1
+    val floor = stage.cur
 
     Box(Modifier.fillMaxSize()) {
-        if (finished) TowerView(model, unit.lang, model.progress.done)
-        else TowerView(model, unit.lang, before, build = anim, onBuilt = { finished = true })
+        TowerScene(world, speak = { s, l -> model.speaker.say(s, l) })
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(6))) {
             Spacer(Modifier.weight(1f))
             AnimatedVisibility(finished, enter = slideInVertically(tween(260)) { it }) {
