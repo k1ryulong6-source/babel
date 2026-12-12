@@ -50,15 +50,17 @@ val LocalLang = staticCompositionLocalOf { "ja" }
 fun stageFor(model: AppModel, lang: String, done: Set<String>, focus: UnitInfo? = null): Stage {
     val info = model.index?.langs?.get(lang) ?: return Stage(lang, 8, emptyList(), 1, 0, emptyList())
     if (info.stages.isEmpty()) return Stage(lang, 8, emptyList(), 1, 0, emptyList())
-    // next unit with a lesson not laid in [done]
-    val next = focus ?: info.units.firstOrNull { u -> (0 until u.n).any { model.lessonId(u, it) !in done } }
+    // the unit the next lesson builds (carries on from the last lesson laid)
+    val next = focus ?: model.next(lang, done)?.first
     var si = if (next == null) info.stages.lastIndex else info.stages.indexOfFirst { s -> s.units.any { it.id == next.id } }
     if (si < 0) si = 0
     val stg = info.stages[si]
     val units = stg.units.take(10)
     val doneList = units.map { u -> (0 until u.n).filter { model.lessonId(u, it) in done }.toSet() }
     val cur = next?.let { n -> units.indexOfFirst { it.id == n.id } }?.takeIf { it >= 0 }?.plus(1) ?: units.size
-    return Stage(lang, units.size, doneList, cur, si, units.map { it.title })
+    val cracks = model.progress.crackedLessons(lang)
+    val cracked = units.map { u -> (0 until u.n).filter { model.lessonId(u, it) in cracks && model.lessonId(u, it) in done }.toSet() }
+    return Stage(lang, units.size, doneList, cur, si, units.map { it.title }, cracked)
 }
 
 @Composable
@@ -72,12 +74,11 @@ fun rememberWorld(): TowerWorld {
  * routes taps / drags to it and lays its signs, speech bubbles and "+1"s on top in the pixel font.
  */
 @Composable
-fun TowerScene(world: TowerWorld, modifier: Modifier = Modifier, speak: ((String, String) -> Unit)? = null) {
+fun TowerScene(world: TowerWorld, modifier: Modifier = Modifier) {
     val sfx = LocalSfx.current
     var t by remember { mutableDoubleStateOf(world.now) }
     LaunchedEffect(world) {
         world.onSound = { name -> Sound.entries.firstOrNull { it.key == name }?.let { sfx?.play(it, 0.8f) } }
-        if (speak != null) world.onSpeak = speak
         val base = world.now
         val start = withFrameMillis { it }
         while (true) withFrameMillis { t = base + (it - start).toDouble() }

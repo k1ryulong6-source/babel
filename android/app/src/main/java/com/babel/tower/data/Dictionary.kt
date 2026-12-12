@@ -41,6 +41,10 @@ class Dictionary(context: Context) {
     private val byWord = HashMap<String, Map<String, DictEntry>>()
     private val full = FullDict(assets)
     private val phraseLists = HashMap<String, List<PhraseDef>>()
+    private val bookLists = HashMap<String, Map<String, List<String>>>()
+
+    /** The word books of a language (words.json "books"): book id → words in learning order. */
+    suspend fun books(lang: String): Map<String, List<String>> { entries(lang); return bookLists[lang].orEmpty() }
 
     private class PhraseDef(val parts: List<String>, val base: String, val zh: String, val verb: Boolean, val col: Boolean)
 
@@ -258,6 +262,7 @@ class Dictionary(context: Context) {
     private fun load(lang: String): List<DictEntry> = runCatching {
         val text = assets.open(path(lang)).use { it.readBytes().toString(Charsets.UTF_8) }
         val root = Json.parseToJsonElement(text) as JsonObject
+        (root.obj("books"))?.let { b -> bookLists[lang] = b.mapValues { (_, v) -> v.strList() } }
         val e = root.obj("e") ?: return emptyList()
         e.mapNotNull { (word, v) ->
             val a = v as? JsonArray ?: return@mapNotNull null

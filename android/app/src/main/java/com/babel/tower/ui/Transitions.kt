@@ -170,7 +170,8 @@ fun HydraulicSheet(
             Column(
                 Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = up(4))
                     .onSizeChanged { panelH = it.height }
-                    .graphicsLayer { translationY = -lift }
+                    // hidden until measured: the first frame has no height yet and would show the panel in place
+                    .graphicsLayer { translationY = -lift; alpha = if (panelH == 0) 0f else 1f }
                     .frame("pop")
                     .clickable(remember { MutableInteractionSource() }, indication = null) {}
                     .padding(start = up(9), end = up(9), top = up(16), bottom = up(10)),

@@ -23,7 +23,7 @@ import com.babel.tower.ui.LocalSfx
 import com.babel.tower.ui.PixelRoot
 import com.babel.tower.ui.ReadScreen
 import com.babel.tower.ui.ReaderScreen
-import com.babel.tower.ui.ReviewScreen
+import com.babel.tower.ui.WordsScreen
 import com.github.takahirom.roborazzi.captureRoboImage
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -163,6 +163,9 @@ class ScreenshotTest {
         val m = model(); seed(m)
         set(m) { CourseScreen(m, {}, { _, _ -> }) }
         shot("05_course")
+        rule.onNodeWithText(m.units("ja")[0].title, substring = true).performClick()
+        settle(1200)
+        shot("05b_course_floor")
     }
 
     @Test fun lessonReading() {
@@ -196,10 +199,42 @@ class ScreenshotTest {
 
     @Test fun review() {
         val m = model(); seed(m)
-        set(m) { ReviewScreen(m, {}) }
-        shot("11_review")
-        rule.onNodeWithText("看答案").performClick()
-        shot("12_review_answer")
+        set(m) { WordsScreen(m, {}) }
+        until(20_000) { rule.onAllNodesWithText("N5 入门", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        shot("11_words")
+        rule.onNodeWithText("修补裂缝", substring = true).performClick()
+        settle(1500)
+        shot("12_repair_quiz")
+    }
+
+    @Test fun wordsLearn() {
+        val m = model()
+        set(m) { WordsScreen(m, {}) }
+        until(20_000) { rule.onAllNodesWithText("N5 入门", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        settle(1500)
+        rule.onNodeWithText("背新词").performClick()
+        settle(1500)
+        shot("12b_words_study")
+        repeat(9) { rule.onNodeWithText("记住了").performClick(); settle(200) }
+        rule.onNodeWithText("开始小测").performClick()
+        settle(800)
+        shot("12c_words_quiz")
+    }
+
+    @Test fun doneRepair() {
+        val m = model(); seed(m, 3); val (u, l) = unitAndLesson(m, 0, 1)
+        set(m) { DoneScreen(m, u, l, {}) }
+        frames("repair", 40, 100)
+        settle(1500)
+        shot("24_done_repair")
+    }
+
+    @Test fun jumpAhead() {
+        val m = model()
+        lay(m, "ja", mapOf(20 to listOf(0, 1, 2)))
+        set(m) { HomeScreen(m, {}, { _, _ -> }) }
+        settle(1500)
+        shot("25_jump_ahead")
     }
 
     @Test fun reading() {

@@ -7,6 +7,7 @@ import kotlin.math.cos
 import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.pow
 import kotlin.math.roundToInt
 import kotlin.math.sin
 import kotlin.math.sqrt
@@ -380,6 +381,135 @@ object People {
         return g.out()
     }
 
+    private val mc = HashMap<String, Bitmap>()
+
+    /**
+     * The lesson mentor of each language (port of people.js mentor()): a big bust, 136×128, feet line at y=122.
+     * ja: the master carpenter in a happi with a hachimaki; es: the flamenco teacher with roses; en: the guardsman
+     * conductor. mood: idle / talk / happy / worry; fr: animation frame (6 = blink).
+     */
+    fun mentor(lang: String, mood: String, fr: Int): Bitmap = mc.getOrPut("$lang$mood$fr") {
+        val g = Grid(136, 128, 66, 122); val br = fr % 2; val dy = br * 2
+        val (T, H) = when (lang) { "ja" -> hx("#3E6BBE") to hx("#6A6480"); "es" -> hx("#EE4148") to hx("#33202C"); else -> hx("#484E74") to hx("#A8693C") }
+        val T1 = lt(T, .28); val T2 = dk(T, .22); val T3 = dk(T, .42); val H1 = lt(H, .28); val H2 = dk(H, .3)
+        fun bdy(x: Double, y: Double) = (x / 43).pow(2) + ((y - 6) / 40).pow(2) <= 1
+        for (y in -36 until 2) for (x in -43..43) if (bdy(x.toDouble(), y.toDouble())) {
+            val d = x + y * .15
+            g.p(x, y + dy, if (d < -30) lt(T, .42) else if (d < -21) T1 else if (d > 31) T3 else if (d > 21) T2 else T)
+        }
+        for (sg in intArrayOf(-1, 1)) for (y in -12 until 2) g.p(sg * (27 + jr(y * .12)), y + dy, T3)
+        if (lang == "ja") {
+            for (i in 0 until 32) {
+                val a = -15 + i * .52; val b = 12 - i * .52
+                g.r(a, -34 + i + dy, 6, 1, WHITE); g.r(a + 6, -34 + i + dy, 1, 1, hx("#B8C4E4")); g.r(b, -34 + i + dy, 6, 1, WHITE); g.r(b - 1, -34 + i + dy, 1, 1, hx("#B8C4E4"))
+            }
+            for (j in 0 until 12) g.r(-8 + j * .5, -36 + j + dy, 17 - j, 1, if (j < 4) SKIN2 else SKIN)
+            g.r(-35, -14 + dy, 13, 13, WHITE); g.r(-33, -12 + dy, 9, 9, T); g.r(-31, -10 + dy, 5, 5, WHITE)
+            for (x in -42 until 43) if (bdy(x.toDouble(), -1.0)) g.p(x, -1 + dy, if ((x + 80) % 6 < 3) WHITE else T2)
+        }
+        if (lang == "es") {
+            var j = -14
+            while (j < 2) {
+                var i = -40
+                while (i < 42) {
+                    val x = i + (if (j % 16 != 0) 5 else 0)
+                    if (bdy(x.toDouble(), j.toDouble()) && bdy(x + 4.0, j.toDouble())) { g.r(x + 1, j + dy, 2, 4, WHITE); g.r(x, j + 1 + dy, 4, 2, WHITE) }
+                    i += 11
+                }
+                j += 8
+            }
+            g.e(0, -30 + dy, 21, 7, SKIN)
+            for (i in -19 until 20) if (abs(i) < 18) g.p(i, -24 + dy, SKIN2)
+            for (i in -30 until 31) {
+                val y = -27 + abs(i) * .12 + sin(i * .9) * 1.6 + dy
+                g.r(i, y, 1, 5, if (i % 4 != 0) WHITE else hx("#FFD0D0")); g.r(i, y + 5, 1, 2, if (i % 3 != 0) hx("#FF8A8A") else T2)
+            }
+            g.e(0, -19 + dy, 3, 3, GOLD); g.p(-1, -20 + dy, WHITE)
+        }
+        if (lang == "en") {
+            for (j in 0 until 34) g.r(-13 + j * .18, -35 + j + dy, 26 - j * .36, 1, if (j % 9 == 8) hx("#E8ECF6") else WHITE)
+            for (i in 0 until 32) {
+                g.r(-20 + i * .52, -35 + i + dy, 8, 1, T1); g.r(-12 + i * .52, -35 + i + dy, 1, 1, T3); g.r(13 - i * .52, -35 + i + dy, 8, 1, T2); g.r(12 - i * .52, -35 + i + dy, 1, 1, T3)
+            }
+            for (i in 0 until 9) {
+                val c = if (i < 3) hx("#FF7A78") else hx("#EE4148")
+                g.r(-10, -31 + abs(i - 4) * .2 + i - 3 + dy, 9 - abs(i - 4) * .3, 1, c); g.r(2, -31 + i - 3 + dy, 9 - abs(i - 4) * .3, 1, c)
+            }
+            g.r(-2, -32 + dy, 5, 6, hx("#B8283E")); g.r(0, -16 + dy, 2, 2, GOLD); g.r(0, -8 + dy, 2, 2, GOLD); g.r(22, -18 + dy, 9, 6, WHITE); g.r(22, -18 + dy, 9, 1, hx("#EE4148"))
+        }
+        // head
+        val hy = -64 + (if (mood == "talk") 0 else dy) + (if (mood == "worry") 2 else 0)
+        if (lang == "es") {
+            g.e(0, hy - 2, 36, 34) { x, _ -> if (x < -.6) lt(H, .12) else H }
+            for (sg in intArrayOf(-1, 1)) g.e(sg * 28, hy + 16, 12, 17) { x, _ -> if (x * sg > .2) H2 else H }
+        }
+        for (sg in intArrayOf(-1, 1)) { g.e(sg * 32, hy + 5, 6, 8, if (sg < 0) SKIN else SKIN2); g.e(sg * 32, hy + 6, 3, 4.6, SKIN3) }
+        g.e(0, hy, 32, 30) { x, y -> if (x * .75 + y * .66 > .82) SKIN3 else if (x * .75 + y * .6 > .62) SKIN2 else SKIN }
+        g.e(-12, hy - 10, 9, 5, mix(SKIN, WHITE, .35))
+        val ey = hy + 5; val bl = fr == 6
+        for (sg in intArrayOf(-1, 1)) {
+            val x = sg * 13
+            for (i in -5..5) for (j in -2..2) if ((i / 5.2).pow(2) + (j / 2.4).pow(2) <= 1) g.p(sg * 21 + i, ey + 10 + j, if ((i + j) % 3 == 0) hx("#FFB4A0") else BLUSH)
+            if (mood == "happy") { for (i in -6..6) { val y = ey + 1 - jr(sqrt(1 - (i / 6.6).pow(2)) * 5) + 3; g.r(x + i, y, 1, 3, EYE) } }
+            else if (bl) g.r(x - 5, ey + 3, 11, 2, EYE)
+            else {
+                g.e(x, ey, 4.6, 7, EYE); g.e(x, ey + 3, 3, 3, hx("#8A4A5E")); g.e(x - 1.5, ey - 3, 1.8, 2.2, WHITE); g.r(x + 1, ey + 3, 2, 2, hx("#FFD0C0")); g.r(x - 5, ey - 7, 10, 2, EYE)
+                if (lang == "es") g.l(x + sg * 5, ey - 6, x + sg * 8, ey - 9, EYE, 2)
+            }
+            if (mood == "worry") g.l(x - 5, ey - (if (sg < 0) 11 else 15), x + 5, ey - (if (sg < 0) 15 else 11), H, 2)
+        }
+        g.r(-1, ey + 7, 3, 1, SKIN3)
+        val my = hy + 17
+        when {
+            mood == "happy" -> for (j in 0 until 8) { val w = jr(8 * sqrt(1 - (j / 8.4).pow(2))); g.r(-w, my + j, w * 2 + 1, 1, if (j == 0) hx("#8A2A3A") else if (j < 2) WHITE else if (j > 4) hx("#FF8A8A") else hx("#C23A48")) }
+            mood == "worry" -> for (i in -5..5) g.r(i, my + 2 + jr((i / 5.0).pow(2) * 2), 1, 2, hx("#8A2A3A"))
+            mood == "talk" && br == 1 -> { g.e(0, my + 2, 5, 4, hx("#A8303E")); g.r(-2, my + 4, 5, 2, hx("#FF8A8A")) }
+            else -> for (i in -6..6) g.r(i, my + 2 - jr((i / 6.0).pow(2) * 2), 1, 2, if (i > -5 && i < 5) hx("#A84A50") else SKIN3)
+        }
+        if (lang == "ja") {
+            for (x in -31..31) {
+                val t = jr(sqrt(1 - (x / 32.4).pow(2)) * 30)
+                var y = -t - 1
+                while (y < -13 + abs(x) / 5.0) { g.p(x, hy + y, if ((x * 3 + y * 2 + 300) % 11 == 0) H1 else if (x < -8 && y < -t + 9) H1 else if (x > 18) H2 else H); y++ }
+            }
+            g.e(1, hy - 32, 8, 6) { x, y -> if (x + y < -.5) H1 else H }; g.r(-6, hy - 29, 15, 2, hx("#EE4148")); g.l(-3, hy - 35, 3, hy - 37, H1, 2)
+            for (y in 0 until 9) for (x in -32..32) if ((x / 33.0).pow(2) + ((y - 18) / 31.0).pow(2) <= 1)
+                g.p(x, hy - 18 + y, if (y == 0) WHITE else if (y == 8) hx("#B8C4E0") else if (x > 17) hx("#D4DCEE") else if ((x + y * 2 + 90) % 17 == 0) hx("#E8EEF8") else WHITE)
+            g.e(0, hy - 14, 4.4, 4, hx("#EE4148")); g.p(-2, hy - 16, hx("#FF9A90")); g.e(33, hy - 14, 5, 4.4, WHITE)
+            g.l(36, hy - 11, 44, hy - 1 + br * 2, WHITE, 4); g.l(37, hy - 14, 47, hy - 9 + br * 2, hx("#E8EEF8"), 4)
+            for (sg in intArrayOf(-1, 1)) { g.l(sg * 2, my - 3, sg * 13, my + 1, H, 3); g.l(sg * 2, my - 4, sg * 11, my - 2, H1); if (mood != "worry") g.l(sg * 8, ey - 12, sg * 19, ey - 11, H, 3) }
+        }
+        if (lang == "es") {
+            for (x in -31..31) {
+                val t = jr(sqrt(1 - (x / 32.4).pow(2)) * 30); val e = -13 + (if (x < 4) (x + 29) / 4.0 else (29 - x) / 2.6) - 6
+                var y = -t - 1
+                while (y < e) { val q = abs(((x - 4) * 1.1) - (y + 30) * .2); g.p(x, hy + y, if (jr(q) % 7 == 3 && y > -t + 3) H1 else if (y < -t + 6 && x < 6) lt(H, .18) else H); y++ }
+            }
+            g.l(4, hy - 31, 4, hy - 20, H2)
+            fun rose(x: Int, y: Int, r: Double) {
+                g.e(x, y, r, r * .9) { a, b -> if (a + b < -.6) hx("#FF8A92") else if (a + b > .7) hx("#C22A40") else hx("#FF4F62") }
+                var a = 0.0; while (a < 11) { g.p(x + cos(a) * a * r / 15, y + sin(a) * a * r / 15, hx("#B8283E")); a += .35 }
+            }
+            g.e(-12, hy - 25, 7, 4, hx("#5DB054")); g.e(-33, hy - 17, 5, 6, hx("#4A9A4C")); rose(-24, hy - 25, 11.0); rose(-31, hy - 13, 6.5)
+            for (sg in intArrayOf(-1, 1)) { g.e(sg * 33, hy + 17, 5.4, 6, GOLD); g.e(sg * 33, hy + 17, 3, 3.6, if (sg < 0) SKIN2 else H); g.p(sg * 33 - 3, hy + 13, WHITE); g.l(sg * 8, ey - 11, sg * 18, ey - 12, H, 2) }
+            if (mood == "idle") for (i in -4..4) g.r(i, my + 1, 1, 3, hx("#E23A48"))
+        }
+        if (lang == "en") {
+            for (sg in intArrayOf(-1, 1)) for (y in -14 until 9) g.r(if (sg < 0) -32 else 28 - (if (y > 0) 0 else 2), hy + y, if (sg < 0) 4 + (if (y > 0) 0 else 2) else 5 + (if (y > 0) 0 else 2), 1, if (y % 4 != 0) H else H1)
+            g.e(0, hy - 24, 28, 20) { x, y -> if (y > .55) hx("#2E3250") else if (x + y * .6 < -.72) hx("#7A82AC") else if (x > .6) hx("#343A5C") else hx("#484E74") }
+            g.e(-11, hy - 34, 7, 3.6, hx("#8E96C0"))
+            for (x in -28..28) g.r(x, hy - 18 + jr((x / 28.0).pow(2) * -1), 1, 6, if (x < -18) hx("#FF8078") else if (x > 16) hx("#B8283E") else hx("#EE4148"))
+            g.r(17, hy - 22, 6, 11, hx("#C22A40")); g.r(17, hy - 22, 2, 11, hx("#FF8078"))
+            for (x in -39..39) { val y = -12 - jr((x / 39.0).pow(2) * 3); g.r(x, hy + y, 1, 5, hx("#343A5C")); g.p(x, hy + y, hx("#8E96C0")); g.p(x, hy + y + 4, hx("#22263E")) }
+            for (sg in intArrayOf(-1, 1)) {
+                for (i in 0 until 14) { val y = my - 3 + jr(sin(i / 13.0 * 2.6) * 2.4) - (if (i > 10) i - 10 else 0); g.r(sg * i, y, 1, if (i > 11) 2 else 4, if (i % 4 == 2) H1 else H) }
+                g.l(sg * 8, ey - 11, sg * 18, ey - 11, H, 2)
+            }
+        }
+        if (mood == "worry") for (j in 0 until 9) { val w = if (j < 3) 1 else if (j < 7) 2 else 1; g.r(38 - w, hy - 16 + j, w * 2, 1, if (j < 4) hx("#C4F0FC") else hx("#7FD4F0")) }
+        g.out()
+    }
+
     private val ic = HashMap<String, Bitmap>()
 
     /** 24x24 UI icons (menu, tower, book, hammer, scroll, crack, x, back), same outline style, not dusk-graded. */
@@ -410,6 +540,16 @@ object People {
             "scroll" -> {
                 g.r(-9, -8, 15, 17, W); g.r(6, -3, 4, 12, hx("#DCE2F2")); g.r(-7, -6, 11, 3, hx("#EE6A4A")); g.r(-7, -1, 5, 5, hx("#8CC8F0")); g.r(-7, 2, 5, 2, hx("#6CC06A"))
                 for (i in 0 until 3) g.r(0, -1 + i * 2, 4, 1, hx("#8A94B4")); for (i in 0 until 2) g.r(-7, 5 + i * 2, 11, 1, hx("#8A94B4"))
+            }
+            "speak" -> {
+                g.r(-9, -3, 5, 7, hx("#FFF0C8")); g.r(-9, -3, 5, 1, W)
+                for (i in 0 until 6) g.r(-4 + i, -3 - i, 1, 7 + i * 2, if (i == 0) hx("#E0B070") else hx("#FFE0A0"))
+                for ((r, c) in listOf(4 to W, 7 to W)) for (k in -r..r) { val y = k; val x = jr(sqrt((r * r - k * k).toDouble())); if (abs(k) < r) g.p(3 + x, y, c) }
+            }
+            "cards" -> {
+                g.r(-9, -6, 13, 16, hx("#7FA0DC")); g.r(-9, -6, 13, 1, hx("#B8CCF0"))
+                g.r(-3, -9, 13, 16, W); g.r(-3, -9, 13, 1, hx("#FFF6DC")); g.r(-3, 6, 13, 1, hx("#D8CCC0"))
+                g.r(0, -6, 7, 3, hx("#EE6A4A")); g.r(0, -1, 7, 1, hx("#8A94B4")); g.r(0, 2, 5, 1, hx("#8A94B4"))
             }
             "crack" -> {
                 for ((x, y, w) in listOf(Triple(-10, -7, 9), Triple(0, -7, 10), Triple(-10, -1, 5), Triple(-4, -1, 9), Triple(6, -1, 4), Triple(-10, 5, 9), Triple(0, 5, 10))) {

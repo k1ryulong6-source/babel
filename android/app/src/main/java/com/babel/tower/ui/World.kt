@@ -26,8 +26,10 @@ import kotlin.random.Random
  * per storey, [cur] = 1-based storey the next lesson builds, [tiers] = stages finished before (stone tiers under the
  * storeys, so the tower keeps rising from stage to stage).
  */
-class Stage(val lang: String, val n: Int, val done: List<Set<Int>>, val cur: Int, val tiers: Int, val titles: List<String>) {
+class Stage(val lang: String, val n: Int, val done: List<Set<Int>>, val cur: Int, val tiers: Int, val titles: List<String>,
+            val cracked: List<Set<Int>> = emptyList()) {
     fun copyDone(): Array<MutableSet<Int>> = Array(n) { done.getOrElse(it) { emptySet() }.toMutableSet() }
+    fun copyCracks(): Array<MutableSet<Int>> = Array(n) { cracked.getOrElse(it) { emptySet() }.toMutableSet() }
 }
 
 /** Something the Compose layer shows on top of the scene, in world units (195 wide). */
@@ -59,7 +61,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             "ja" to listOf("#F09A6A", "#DB7148", "#B6503F", "#86394A"), "es" to listOf("#FFE3A6", "#F4C26C", "#D2934A", "#8E5A48"),
             "en" to listOf("#DDE3EA", "#B9C3D0", "#8792A8", "#565E7C"),
         ).mapValues { (_, v) -> v.map(::hc) }
-        private val FILL = mapOf("ja" to hc("#8ED47A"), "es" to hc("#F5D58E"), "en" to hc("#82D074"))
+        val FILL = mapOf("ja" to hc("#8ED47A"), "es" to hc("#F5D58E"), "en" to hc("#82D074"))
         private val PROPS = mapOf(
             "ja" to listOf(intArrayOf(5, 19, 65, 81, 99), intArrayOf(312, 48, 34, 53, 100), intArrayOf(70, 98, 34, 19, 117), intArrayOf(290, 101, 21, 16, 116), intArrayOf(314, 0, 76, 101, 101)),
             "en" to listOf(intArrayOf(17, 26, 40, 78, 103), intArrayOf(59, 73, 24, 33, 105), intArrayOf(308, 0, 39, 104, 102), intArrayOf(320, 8, 70, 92, 100)),
@@ -118,6 +120,19 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     // ---------- state ----------
     var st: Stage = Stage("ja", 8, emptyList(), 1, 0, emptyList()); private set
     private var done: Array<MutableSet<Int>> = arrayOf()
+    /** lesson slots per storey whose words are due: drawn as cracks in their course */
+    private var cracks: Array<MutableSet<Int>> = arrayOf()
+    /**
+     * Where the storey being built sits on screen (world units from the top). Home: 150, camera clamped at the
+     * ground. [site] = the lesson screen's close-up: the camera follows the storey wherever it is, no dragging.
+     */
+    var anchor = 150.0
+    var site = false
+    /** the lesson in progress on the current storey: (slot, fraction of its course laid so far) */
+    var build: Pair<Int, Double>? = null
+    private var worry = 0.0
+    private class Repair(val t: Double, val f: Int, val les: Int, val ci: Int) { var fixed = false; var lastPuff = 0.0 }
+    private var repair: Repair? = null
     private var cur = 1
     var cam = 0.0; private set
     private var camT = 0.0
@@ -147,34 +162,37 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     private var sayI = 0
 
     var onSound: (String) -> Unit = {}
-    var onSpeak: (String, String) -> Unit = { _, _ -> }
     /** the lay animation ended (crane back home) */
     var onLaid: () -> Unit = {}
     /** the trip reached the point where the new language's land is on screen */
     var onSwap: (String) -> Unit = {}
 
-    val busy get() = anim != null || trip != null
+    val busy get() = anim != null || trip != null || repair != null
 
     fun set(s: Stage) {
-        st = s; done = s.copyDone(); cur = s.cur.coerceIn(1, max(1, s.n))
+        st = s; done = s.copyDone(); cracks = s.copyCracks(); cur = s.cur.coerceIn(1, max(1, s.n))
         cam = camFor(cur); camT = cam; cast()
     }
 
     /** Updates progress without restarting the scene (same language). */
     fun update(s: Stage) {
-        if (anim != null || trip != null) return
+        if (busy) return
         if (s.lang != st.lang || s.n != st.n || s.tiers != st.tiers) { set(s); return }
         val changed = (0 until s.n).any { done.getOrNull(it) != s.done.getOrElse(it) { emptySet() } } || s.cur != cur
         st = s
+        cracks = s.copyCracks()
         if (changed) { done = s.copyDone(); cur = s.cur.coerceIn(1, max(1, s.n)); camT = camFor(cur); cast() }
     }
+
+    /** Puts the camera straight on the current storey (after [anchor] changed). */
+    fun focus() { camT = camFor(cur); cam = camT }
 
     private fun stackTop(tiers: Int) = G - 16 - 11.0 * tiers
     private fun gb() = stackTop(st.tiers) + 1
     private fun topOf(f: Int) = h5(gb() - FH * f + cam)
     private fun cnt(f: Int) = done.getOrNull(f - 1)?.size ?: 0
     private fun topFloor(): Int { var m = cur; done.forEachIndexed { i, d -> if (d.isNotEmpty()) m = max(m, i + 1) }; return min(max(1, m), max(1, st.n)) }
-    private fun camFor(f: Int) = max(0.0, 150 - (gb() - FH * f))
+    private fun camFor(f: Int) = (anchor - (gb() - FH * f)).let { if (site) it else max(0.0, it) }
     private fun maxCam() = camFor(topFloor()) + 10
 
     private fun cast() {
@@ -374,6 +392,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             a.lf = fr
         } else if (a.k == "mason") {
             if (cheer > 0) { front = true; happy = true; aa = 6f to -13f; bb = -5f to -13f; dy = -(fr % 2) * 2.0 }
+            else if (worry > 0) { front = true; aa = 2f to -14f; nod = 1; tool = null; if (fr % 5 == 0 && fr != a.lf) emit(a.x + 5, a.y - 26, "sweat", hc("#7FD4F0"), .01, -.01, 400.0); a.lf = fr }
             else {
                 var t = (now + a.t) % MLEN
                 for (kf in MASON) {
@@ -384,6 +403,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         } else if (a.k == "ham") {
             val c = floor(now / 150).toInt() % 14
             if (cheer > 0) { front = true; happy = true; aa = 6f to -13f; bb = -5f to -13f; dy = -((fr + 1) % 2) * 2.0 }
+            else if (worry > 0) { front = true; aa = 3f to -6f; bb = -3f to -5f; dir = -1 }
             else if (c < 10) { val up = c % 2; tool = "hammer"; tw = up; aa = if (up == 1) 4f to -9f else 4f to -3f; nod = if (up == 1) 0 else 1; if (up == 0 && c != a.lf) puff(a.x + dir * 8, a.y - 2, 2, hc("#FFE27A"), .7) }
             else { aa = 3f to -6f; bb = -3f to -5f; dir = if (c < 12) 1 else -1 }
             a.lf = c
@@ -486,6 +506,13 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
                         for ((e, s) in listOf(x0 to -1, x1 to 1)) if (abs(e - CX) < rad(f)) stack(if (s < 0) e - 2 else e - 12, yy - 5, 14.0, 1, pal)
                     }
                 }
+                val bd = build
+                if (bd != null && f == cur && an == null && k < 6 && bd.first !in (done.getOrNull(f - 1) ?: emptySet<Int>()) && bd.second > 0) {
+                    // this lesson's course, laid from the middle outwards as the lesson goes on
+                    val wd = bd.second.coerceIn(0.0, 1.0) * (rad(f) + 4)
+                    val x0 = max(0.0, h5(CX - wd)); val x1 = min(195.0, h5(CX + wd)); val yy = y + FH - 6 * (k + 1)
+                    if (x1 > x0) draw(img("w_floors_$l"), (390 + x0 * 2).toInt(), ((CELL * (f - 1) + CTOP + FH - 6 * (k + 1)) * 2).toInt(), ((x1 - x0) * 2).toInt(), 12, x0, yy, x1 - x0, 6.0)
+                }
                 val c = if (an != null && an.f == f && an.land > 0) an.k + 1 else k
                 if (f == cur && c < 6 && an == null && trip == null && floor(now / 420).toInt() % 2 == 1) {
                     val yy = y + FH - 6 * (c + 1); val r = rad(f)
@@ -494,6 +521,19 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
                     while (x < CX + r - 3) { fpx(x, yy, 4.0, 1.0, gold); fpx(x, yy + 5.5, 4.0, 1.0, gold); x += 4 }
                     fpx(CX - r + 2, yy, 1.0, 12.0, gold); fpx(CX + r - 2.5, yy, 1.0, 12.0, gold)
                 }
+            }
+            drawCracks(f, y)
+            val rp = repair
+            if (rp != null && rp.f == f && rp.ci >= 0) {
+                // the course under repair: a blinking gold frame, then a white flash when it is whole again
+                val e = now - rp.t; val cy = y + FH - 6 * (rp.ci + 1); val r = rad(f)
+                if (e < 2000 && floor(now / 210).toInt() % 2 == 0) {
+                    val gold = hc("#FFE98A")
+                    var x = CX - r + 2
+                    while (x < CX + r - 2) { fpx(x, cy - .5, 4.0, 1.0, gold); fpx(x, cy + 6, 4.0, 1.0, gold); x += 3 }
+                    fpx(CX - r + 1.5, cy - .5, 1.0, 14.0, gold); fpx(CX + r - 2, cy - .5, 1.0, 14.0, gold)
+                }
+                if (e in 2000.0..2600.0) { val a = ((1 - (e - 2000) / 600) * .85 * 255).toInt(); R_(CX - r, cy, 2 * r, 6.0, (a shl 24) or 0xFFF6D0) }
             }
             val fl = flash
             if (fl != null && fl.first == f) {
@@ -509,6 +549,38 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         }
         draw(img("w_base_$l"), 0.0, h5(G - 16 + cam), 195.0, 24.0)
         return TowerGeo(M, by, xl, xr)
+    }
+
+    private fun crackY(f: Int, s: Int): Double? {
+        val ci = (done.getOrNull(f - 1) ?: return null).sorted().indexOf(s)
+        return if (ci < 0) null else topOf(f) + FH - 6 * (ci + 1)
+    }
+    private fun crackXs(f: Int, s: Int): List<Double> {
+        val R = rad(f); val h = Math.floorMod(f * 7919 + s * 131 + st.tiers * 17, 997)
+        return listOf(h5(CX - R * .62 + h % 19), h5(CX + R * .12 + (h / 19) % 17))
+    }
+    private val CRACK = listOf(0, 1, 1, 0, -1, 0, 1, 1, 0, 0, 1, 1)
+
+    /** Cracked lessons: dark zigzag cracks through their course of bricks; a crack under repair closes from the top. */
+    private fun drawCracks(f: Int, y: Double) {
+        val cr = cracks.getOrNull(f - 1) ?: return
+        if (cr.isEmpty()) return
+        val dark = hc("#3A1A3E"); val lite = hc("#FFE6C8"); val mortar = hc("#F6E2B0")
+        val rp = repair
+        for (s in cr) {
+            val cy = crackY(f, s) ?: continue
+            val k = if (rp != null && rp.f == f && rp.les == s) ((now - rp.t - 700) / 1300).coerceIn(0.0, 1.0) else 0.0
+            val from = (k * 12).toInt()
+            for ((n, x) in crackXs(f, s).withIndex()) {
+                for (j in 0 until 12) {
+                    val xx = x + CRACK[(j + n * 5) % 12] / 2.0
+                    if (j < from) { fpx(xx, cy + j / 2.0, 2.0, 1.0, mortar); continue }
+                    fpx(xx - .5, cy + j / 2.0, 3.0, 1.0, dark); fpx(xx + 1, cy + j / 2.0, 1.0, 1.0, lite)
+                    if (j == 4 && from <= 4) { fpx(xx - 2, cy + 2, 3.0, 1.0, dark); fpx(xx - 3, cy + 2.5, 2.0, 1.0, dark); fpx(xx - 3.5, cy + 3, 1.0, 1.0, dark) }
+                    if (j == 8 && from <= 8) { fpx(xx + 1.5, cy + 4, 2.0, 1.0, dark); fpx(xx + 2.5, cy + 4.5, 1.0, 1.0, dark) }
+                }
+            }
+        }
     }
 
     private fun drawCrane(T: TowerGeo) {
@@ -606,6 +678,8 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         g.setMatrix(m)
         if (shake > 0) shake -= dt
         if (cheer > 0) cheer -= dt
+        if (worry > 0) worry -= dt
+        stepRepair()
         overlays.removeAll { now - it.t > (if (it.kind == Overlay.SAY) 2300 else if (it.kind == Overlay.PLUS) 1200 else 2400) }
         if (trip != null) { drawTrip(wh); stepParts(dt); return }
         drawSky(st.lang, 0.0)
@@ -643,6 +717,46 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         if (done.getOrNull(f - 1)?.contains(les) == true) { cheer = 1500.0; onSound("npc_cheer"); return false }
         anim = Anim(now, f, les, k, CX + (if (k % 2 == 1) -14 else 14))
         return true
+    }
+
+    /** Repair the crack of lesson [les] in storey [f]: the mortar closes it from the top, sparkles. False if not cracked. */
+    fun startRepair(f: Int, les: Int): Boolean {
+        if (cracks.getOrNull(f - 1)?.contains(les) != true) return false
+        camT = camFor(f)
+        repair = Repair(now, f, les, (done.getOrNull(f - 1) ?: return false).sorted().indexOf(les))
+        return true
+    }
+
+    private fun stepRepair() {
+        val r = repair ?: return
+        val e = now - r.t
+        val cy = crackY(r.f, r.les)
+        if (e in 700.0..2000.0 && cy != null && now - r.lastPuff > 170) {
+            r.lastPuff = now
+            val j = ((e - 700) / 1300 * 6)
+            for (x in crackXs(r.f, r.les)) puff(x + 1, cy + j, 2, hc("#FFF3D6"), .5)
+            onSound("trowel")
+        }
+        if (e > 2000 && !r.fixed) {
+            r.fixed = true
+            cracks.getOrNull(r.f - 1)?.remove(r.les)
+            onSound("repair"); cheer = 1600.0
+            if (cy != null) {
+                flash = null
+                for (i in 0 until 10) emit(CX + (rnd.nextDouble() - .5) * 2 * rad(r.f), cy - 2 + rnd.nextDouble() * 4, "star", hc("#FFE98A"), (rnd.nextDouble() - .5) * .03, -.02 - rnd.nextDouble() * .02, 700 + rnd.nextDouble() * 400)
+            }
+            sign("修好了", "第 ${r.f} 层 · " + st.titles.getOrElse(r.f - 1) { "" })
+        }
+        if (e > 3200) { repair = null; onLaid() }
+    }
+
+    /** A lesson step was answered: the builders cheer (right) or scratch their heads (wrong). */
+    fun react(ok: Boolean) {
+        if (ok) {
+            cheer = 1200.0; worry = 0.0
+            val y = topOf(cur) + FH - 6 * (cnt(cur) + 1)
+            for (i in 0 until 6) emit(CX + (rnd.nextDouble() - .5) * 70, y - 3, "star", hc("#FFE98A"), (rnd.nextDouble() - .5) * .03, -.025, 650.0)
+        } else { worry = 1700.0; cheer = 0.0 }
     }
 
     private fun landed(a: Anim) {
@@ -686,7 +800,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
 
     private fun swapLang() {
         val t = trip ?: return
-        st = t.to; done = t.to.copyDone(); cur = t.to.cur.coerceIn(1, max(1, t.to.n))
+        st = t.to; done = t.to.copyDone(); cracks = t.to.copyCracks(); cur = t.to.cur.coerceIn(1, max(1, t.to.n))
         cam = camFor(cur); camT = cam; cast()
         onSwap(t.to.lang)
     }
@@ -742,7 +856,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         val y0 = dragY ?: return
         val d = y - y0
         if (abs(d) > 4) dragMoved = true
-        if (dragMoved && anim == null && trip == null) { overlays.removeAll { it.kind == Overlay.SAY }; cam = (dragCam + d).coerceIn(0.0, maxCam()); camT = cam }
+        if (dragMoved && !site && !busy) { overlays.removeAll { it.kind == Overlay.SAY }; cam = (dragCam + d).coerceIn(0.0, maxCam()); camT = cam }
     }
     /** Returns true if this was a tap (not a drag). */
     fun up(x: Double, y: Double): Boolean {
@@ -762,8 +876,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             overlays.removeAll { it.kind == Overlay.SAY }
             overlays.add(Overlay(Overlay.SAY, s, zh, b.x.toFloat(), (b.y - 30).toFloat(), now))
             onSound(if (pet != null) "npc_jump" else "npc_hello")
-            if (pet == null) onSpeak(s, st.lang)
-            if (b.o.load > 0) timers.add(now + 250 to { onSound("npc_drop") })
+                if (b.o.load > 0) timers.add(now + 250 to { onSound("npc_drop") })
             return
         }
         for (bd2 in birds) if (hypot(bd2.x - x, bd2.y - y) < 14) { birds.forEach { it.vy = -.05; it.v = .05 }; onSound("bird"); return }

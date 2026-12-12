@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -48,7 +49,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
     val unit = next?.first
     var menu by remember { mutableStateOf(menuOpen) }
     val world = rememberWorld()
-    val stage = remember(lang, p.done, model.index) { stageFor(model, lang, p.done) }
+    val stage = remember(lang, p.done, p.cards, p.last, model.index) { stageFor(model, lang, p.done) }
     remember(world) { world.set(stage); world.onSwap = { p.setLanguage(it) }; 0 }
     LaunchedEffect(stage) { world.update(stage) }
     val floor = unit?.let { u -> stage.titles.indexOf(u.title).takeIf { it >= 0 }?.plus(1) } ?: stage.cur
@@ -58,7 +59,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
     }
 
     Box(Modifier.fillMaxSize()) {
-        TowerScene(world, speak = { s, l -> model.speaker.say(s, l) })
+        TowerScene(world)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
                 PixelButton({ menu = true }, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("menu") }
@@ -74,7 +75,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
             if (next != null) {
                 BrickButton(
                     { if (!world.busy) onLesson(next.first, next.second) },
-                    Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().height(up(36)),
+                    Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(36)),
                     frame = "orange",
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -101,7 +102,7 @@ fun MenuPanel(model: AppModel, onClose: () -> Unit, onLanguage: (String) -> Unit
             Langs.order.forEach { code ->
                 val act = code == p.lang
                 BrickButton(
-                    { close { onLanguage(code) } }, Modifier.weight(1f).height(up(if (act) 28 else 24)),
+                    { close { onLanguage(code) } }, Modifier.weight(1f).heightIn(min = up(if (act) 28 else 26)),
                     colors = model.sceneBrick(code),
                 ) { Text(Langs.short(code), style = pixelStyle(13f, Color.White, shadow = true)) }
             }
@@ -112,12 +113,12 @@ fun MenuPanel(model: AppModel, onClose: () -> Unit, onLanguage: (String) -> Unit
         Row(horizontalArrangement = Arrangement.spacedBy(up(3))) {
             val on = model.sfx.enabled
             PixelButton({ model.sfx.toggle(); model.sfx.play(if (model.sfx.enabled) com.babel.tower.data.Sound.ToggleOn else com.babel.tower.data.Sound.ToggleOff) },
-                Modifier.weight(1f).height(up(24)), pal = if (on) Pal.Green else Pal.Cream) {
+                Modifier.weight(1f).heightIn(min = up(26)), pal = if (on) Pal.Green else Pal.Cream) {
                 Text("音效", style = pixelStyle(13f, if (on) Color.White else C.Ink, shadow = on))
             }
             val mu = model.music.enabled
             PixelButton({ model.music.toggle(); model.sfx.play(if (model.music.enabled) com.babel.tower.data.Sound.ToggleOn else com.babel.tower.data.Sound.ToggleOff) },
-                Modifier.weight(1f).height(up(24)), pal = if (mu) Pal.Green else Pal.Cream) {
+                Modifier.weight(1f).heightIn(min = up(26)), pal = if (mu) Pal.Green else Pal.Cream) {
                 Text("音乐", style = pixelStyle(13f, if (mu) Color.White else C.Ink, shadow = mu))
             }
         }

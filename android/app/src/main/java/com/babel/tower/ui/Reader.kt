@@ -96,12 +96,16 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
     }
 
     Box(Modifier.fillMaxSize()) {
-        RoomBackground()
+        DuskBackdrop(model.progress.lang)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(6), top = up(4), bottom = up(3)), verticalAlignment = Alignment.CenterVertically) {
-                PixelButton(onBack, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Text("←", style = pixelStyle(13f)) }
+                PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
                 Spacer(Modifier.width(up(4)))
-                Text(a.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                Box(Modifier.weight(1f)) {
+                    Box(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(4), bottom = up(6))) {
+                        Text(a.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }
+                }
                 if (map == null) Text("开词库…", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true))
             }
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(6))) {
@@ -259,7 +263,7 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
         Spacer(Modifier.height(up(4)))
         Row {
             if (sentence != r) {
-                PixelButton({ onExpand(sentence) }, Modifier.weight(1f).height(up(26)), pal = Pal.Cream) { Text("选整句", style = pixelStyle(13f)) }
+                PixelButton({ onExpand(sentence) }, Modifier.weight(1f).heightIn(min = up(28)), pal = Pal.Cream) { Text("选整句", style = pixelStyle(13f)) }
                 Spacer(Modifier.width(up(3)))
             }
             if (short) BrickButton(
@@ -269,7 +273,7 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
                         a.text.substring(sentence.first, sentence.last + 1), "", 0, model.progress.today() + 1)))
                     sfx?.play(Sound.WordSave)
                 },
-                Modifier.weight(1f).height(up(26)), colors = model.sceneBrick(lang), enabled = !has && zh != null,
+                Modifier.weight(1f).heightIn(min = up(28)), colors = model.sceneBrick(lang), enabled = !has && zh != null,
             ) { Text(if (has) "已在修补清单" else "加入修补清单", style = pixelStyle(13f, if (has || zh == null) C.Sub else Color.White, shadow = !has && zh != null)) }
         }
     }

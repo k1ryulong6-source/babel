@@ -91,8 +91,11 @@ fun up(n: Number): Dp = with(LocalDensity.current) { (n.toFloat() * LocalU.curre
 /** A pixel-font size that lands on a whole multiple of the font's 12px grid, close to [dp]. */
 @Composable
 fun pixelSize(dp: Float): TextUnit {
+    // sized on the art-pixel grid (u device px per art px, 2 art px = one 1/390 of the width), not on the
+    // screen density: text keeps the same proportion to the frames and buttons on every phone
     val d = LocalDensity.current
-    val k = max(1, (dp * d.density / 12f).roundToInt())
+    val u = LocalU.current
+    val k = max(1, kotlin.math.floor(dp * u / 24f + 0.72f).toInt())
     return (12f * k / (d.density * d.fontScale)).sp
 }
 

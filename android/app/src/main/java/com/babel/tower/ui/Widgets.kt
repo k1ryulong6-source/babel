@@ -4,10 +4,14 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -87,18 +91,6 @@ fun Brick(state: BrickState, w: Int, h: Int, modifier: Modifier = Modifier, dash
     }
 }
 
-/** Interior of the tower (warm brick wall + wooden floor) behind the lesson / repair / dictionary screens. */
-@Composable
-fun RoomBackground() {
-    Box(Modifier.fillMaxSize().background(C.Floor)) {
-        Image(
-            ImageBitmap.imageResource(R.drawable.room_wall), null,
-            Modifier.fillMaxSize(), contentScale = ContentScale.Crop, alignment = Alignment.BottomCenter,
-            filterQuality = FilterQuality.None,
-        )
-    }
-}
-
 @Composable
 fun Tag(text: String, color: Color = Color(0xFF56B85C), light: Color = Color(0xFF8FE08A), textColor: Color = Color.White) {
     Box(Modifier.pixelNote(color, C.Out).padding(horizontal = up(4), vertical = up(1))) {
@@ -109,21 +101,23 @@ fun Tag(text: String, color: Color = Color(0xFF56B85C), light: Color = Color(0xF
 /** Small round speaker button. */
 @Composable
 fun SpeakButton(onClick: () -> Unit) {
-    PixelButton(onClick, Modifier.size(up(20), up(18)), pal = Pal.lang("ja")) {
-        Sprite(Icons.SPEAK, mapOf('k' to Color.White, 'W' to Color.White))
-    }
+    val sfx = LocalSfx.current
+    Box(
+        Modifier.size(up(19), up(18)).frame("cream").clickable(remember { MutableInteractionSource() }, indication = null) { sfx?.play(com.babel.tower.data.Sound.Tap); onClick() },
+        contentAlignment = Alignment.Center,
+    ) { PxIcon("speak", Modifier.offset(y = up(-0.5f))) }
 }
 
 enum class Tab(val label: String, val icon: List<String>, val ic: String) {
-    Home("塔", Icons.TOWER, "tower"), Course("课程", Icons.WALL, "book"), Review("修补", Icons.TROWEL, "hammer"), Read("阅读", Icons.BOOK, "scroll")
+    Home("塔", Icons.TOWER, "tower"), Course("课程", Icons.WALL, "book"), Review("单词", Icons.TROWEL, "cards"), Read("阅读", Icons.BOOK, "scroll")
 }
 
 @Composable
 fun Hotbar(current: Tab, onTab: (Tab) -> Unit, badge: Int = 0) {
-    Row(Modifier.fillMaxWidth().padding(horizontal = up(3)), horizontalArrangement = Arrangement.spacedBy(up(2))) {
+    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(horizontal = up(3)), horizontalArrangement = Arrangement.spacedBy(up(2))) {
         Tab.entries.forEach { t ->
             val sel = t == current
-            PixelButton({ onTab(t) }, Modifier.weight(1f).height(up(32)), pal = if (sel) Pal.Orange else Pal.Cream) {
+            PixelButton({ onTab(t) }, Modifier.weight(1f).fillMaxHeight().heightIn(min = up(32)), pal = if (sel) Pal.Orange else Pal.Cream) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Box {
                         PxIcon(t.ic)
@@ -148,20 +142,6 @@ fun PxIcon(name: String, modifier: Modifier = Modifier) {
     val d = with(LocalDensity.current) { (24 * k).toDp() }
     Canvas(modifier.size(d)) {
         drawImage(bm, dstOffset = IntOffset.Zero, dstSize = IntSize((24 * k).toInt(), (24 * k).toInt()), filterQuality = FilterQuality.None)
-    }
-}
-
-/** Foreman speaking: portrait + name + content. */
-@Composable
-fun ForemanSays(modifier: Modifier = Modifier, name: String = "老石匠", content: @Composable () -> Unit) {
-    Row(modifier) {
-        ForemanPortrait()
-        Spacer(Modifier.width(up(5)))
-        Column(Modifier.weight(1f)) {
-            Text(name, style = pixelStyle(12f, C.Sub))
-            Spacer(Modifier.height(up(1)))
-            content()
-        }
     }
 }
 

@@ -67,18 +67,18 @@ class AppModel(context: Context) {
 
     fun lessonId(u: UnitInfo, i: Int) = "${u.id}.${i + 1}"
 
-    /** First lesson of the language (in course order) not laid yet; put-off lessons come last. */
-    fun next(lang: String = progress.lang): Pair<UnitInfo, Int>? {
-        var later: Pair<UnitInfo, Int>? = null
-        for (u in units(lang)) {
-            for (i in 0 until u.n) {
-                val id = lessonId(u, i)
-                if (id in progress.done) continue
-                if (id in progress.skipped) { if (later == null) later = u to i; continue }
-                return u to i
-            }
-        }
-        return later
+    /**
+     * The lesson 「砌砖」 builds next: the first one not laid after the last lesson laid (so a learner who jumps
+     * ahead keeps building up there), then any earlier gap; put-off lessons come last.
+     */
+    fun next(lang: String = progress.lang, done: Set<String> = progress.done): Pair<UnitInfo, Int>? {
+        val all = units(lang).flatMap { u -> (0 until u.n).map { u to it } }
+        val lastId = progress.last[lang]
+        val start = all.indexOfFirst { lessonId(it.first, it.second) == lastId }.coerceAtLeast(0)
+        fun open(i: Int) = lessonId(all[i].first, all[i].second).let { it !in done && it !in progress.skipped }
+        (start until all.size).firstOrNull(::open)?.let { return all[it] }
+        (0 until start).firstOrNull(::open)?.let { return all[it] }
+        return all.firstOrNull { lessonId(it.first, it.second) !in done }
     }
 
     fun laidCount(lang: String = progress.lang) = units(lang).sumOf { u -> (0 until u.n).count { lessonId(u, it) in progress.done } }
@@ -162,7 +162,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                         is Route.Main -> when (r.tab) {
                             Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Course -> CourseScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
-                            Tab.Review -> ReviewScreen(model, onTab = ::tab)
+                            Tab.Review -> WordsScreen(model, onTab = ::tab)
                             Tab.Read -> ReadScreen(model, onTab = ::tab, onOpen = { go(Route.ReaderR(it)) }, onDict = { go(Route.DictR) })
                         }
                         is Route.LessonR -> LessonScreen(
@@ -199,7 +199,7 @@ fun PixelRoot(content: @Composable () -> Unit) {
 
 /** What the gate's hanging plaque says: where the page change goes. */
 fun routeLabel(r: Route): String = when (r) {
-    is Route.Main -> when (r.tab) { Tab.Home -> "回到塔下"; Tab.Course -> "课程"; Tab.Review -> "修补"; Tab.Read -> "阅读" }
+    is Route.Main -> when (r.tab) { Tab.Home -> "回到塔下"; Tab.Course -> "课程"; Tab.Review -> "单词"; Tab.Read -> "阅读" }
     is Route.LessonR -> r.unit.title
     is Route.DoneR -> "砌砖"
     is Route.ReaderR -> "阅读"

@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -47,18 +48,16 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
         }
     }
     Box(Modifier.fillMaxSize()) {
-        RoomBackground()
+        DuskBackdrop(lang)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            Column(Modifier.fillMaxWidth().padding(up(4)).pixelPanel().padding(horizontal = up(8), vertical = up(6))) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    PixelButton(onBack, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Text("←", style = pixelStyle(13f)) }
-                    Spacer(Modifier.width(up(4)))
-                    Sprite(Icons.GLASS, Icons.pal)
-                    Spacer(Modifier.width(up(3)))
-                    Text("${Langs.long(lang)}词典", style = pixelStyle(15f))
-                    Spacer(Modifier.weight(1f))
-                    results?.let { Text(if (q.isBlank()) "输入单词或中文" else "${it.size} 条", style = pixelStyle(11f, C.Sub)) }
-                }
+            Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(5)), verticalAlignment = Alignment.CenterVertically) {
+                PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
+                Spacer(Modifier.weight(1f))
+                WoodTitle("${Langs.long(lang)}词典", sub = results?.let { if (q.isBlank()) "输入单词或中文" else "${it.size} 条" })
+                Spacer(Modifier.weight(1f))
+                Spacer(Modifier.width(up(26)))
+            }
+            Column(Modifier.fillMaxWidth().padding(up(4)).frame("cream").padding(horizontal = up(8), vertical = up(6))) {
                 Spacer(Modifier.height(up(4)))
                 BasicTextField(
                     q, { q = it }, singleLine = true, textStyle = bodyStyle(16f),
@@ -78,7 +77,7 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
 
 @Composable
 private fun Entry(e: DictEntry, onSpeak: () -> Unit) {
-    Column(Modifier.fillMaxWidth().padding(bottom = up(5)).pixelPanel(shadow = false).padding(horizontal = up(8), vertical = up(6))) {
+    Column(Modifier.fillMaxWidth().padding(bottom = up(5)).frame("cream").padding(horizontal = up(8), vertical = up(6))) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(e.word, style = if (e.word.length <= 10) pixelStyle(17f) else bodyStyle(17f, bold = true))
             Spacer(Modifier.width(up(4)))

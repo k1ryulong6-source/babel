@@ -92,21 +92,19 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
     }
 
     Box(Modifier.fillMaxSize()) {
-        RoomBackground()
+        DuskBackdrop(lang)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            Row(Modifier.fillMaxWidth().padding(up(4)).pixelPanel().padding(start = up(8), end = up(6), top = up(5), bottom = up(7)), verticalAlignment = Alignment.CenterVertically) {
-                Sprite(Icons.BOOK, Icons.pal)
-                Spacer(Modifier.width(up(3)))
-                Text("${Langs.long(lang)}阅读", style = pixelStyle(16f))
+            Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(5), bottom = up(4)), verticalAlignment = Alignment.CenterVertically) {
+                PixelButton({ menu = true }, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("menu") }
                 Spacer(Modifier.weight(1f))
-                PixelButton({ importing = true }, Modifier.height(up(22)), pal = Pal.Orange) { Text("＋导入", style = pixelStyle(12f, Color.White, shadow = true)) }
-                Spacer(Modifier.width(up(3)))
-                PixelButton({ menu = true }, Modifier.size(up(22), up(22)), pal = Pal.Cream) { Sprite(Icons.MENU, Icons.pal) }
+                WoodTitle("${Langs.long(lang)}阅读", sub = "${list.size} 篇")
+                Spacer(Modifier.weight(1f))
+                PixelButton({ importing = true }, Modifier.heightIn(min = up(27)), pal = Pal.Orange) { Text("＋导入", style = pixelStyle(12f, Color.White, shadow = true)) }
             }
             LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(horizontal = up(4), vertical = up(3))) {
                 items(list, key = { it.id }) { a ->
                     Column(
-                        Modifier.fillMaxWidth().padding(bottom = up(5)).pixelPanel(shadow = false).clickable { onOpen(a.id) }
+                        Modifier.fillMaxWidth().padding(bottom = up(5)).frame("cream").clickable { onOpen(a.id) }
                             .padding(start = up(8), end = up(8), top = up(6), bottom = up(8))
                     ) {
                         Text(a.title, style = pixelStyle(14f), maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -130,7 +128,7 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
 fun DropMenu(onClose: () -> Unit, items: List<Pair<String, () -> Unit>>) {
     HydraulicSheet(onClose) { close ->
         items.forEach { (label, act) ->
-            PixelButton({ close { act() } }, Modifier.fillMaxWidth().height(up(26)).padding(bottom = up(2)), pal = Pal.Cream) {
+            PixelButton({ close { act() } }, Modifier.fillMaxWidth().heightIn(min = up(28)).padding(bottom = up(2)), pal = Pal.Cream) {
                 Text(label, style = pixelStyle(13f))
             }
         }
@@ -154,8 +152,8 @@ private fun ImportPanel(onCancel: () -> Unit, onSave: (String, String) -> Unit) 
                 decorationBox = { inner -> Box { if (text.isEmpty()) Text("把文章粘贴到这里", style = bodyStyle(14f, C.Dash)); inner() } })
             Spacer(Modifier.height(up(5)))
             Row(horizontalArrangement = Arrangement.spacedBy(up(4))) {
-                PixelButton({ close {} }, Modifier.weight(1f).height(up(24)), pal = Pal.Cream) { Text("取消", style = pixelStyle(13f)) }
-                PixelButton({ close { onSave(title, text) } }, Modifier.weight(1f).height(up(24)), enabled = text.isNotBlank()) { Text("开始读", style = pixelStyle(13f, Color.White, shadow = true)) }
+                PixelButton({ close {} }, Modifier.weight(1f).heightIn(min = up(26)), pal = Pal.Cream) { Text("取消", style = pixelStyle(13f)) }
+                PixelButton({ close { onSave(title, text) } }, Modifier.weight(1f).heightIn(min = up(26)), enabled = text.isNotBlank()) { Text("开始读", style = pixelStyle(13f, Color.White, shadow = true)) }
             }
         }
     }

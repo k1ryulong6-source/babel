@@ -1,7 +1,8 @@
 package com.babel.tower.ui
 
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -12,17 +13,22 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -30,137 +36,149 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
-import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.imageResource
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.text.style.TextOverflow
-import com.babel.tower.R
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import com.babel.tower.data.Langs
+import com.babel.tower.data.Lesson
+import com.babel.tower.data.StageInfo
 import com.babel.tower.data.UnitInfo
-import kotlin.math.asin
+import kotlin.math.roundToInt
 
-private sealed interface Floor {
-    data class Stage(val title: String, val laid: Int, val total: Int) : Floor
-    data class Level(val u: UnitInfo, val no: Int) : Floor
+private const val FH = 38
+private const val CTOP = 18
+
+/** Where each lesson stands: 0 todo, 1 laid, 2 cracked, 3 next, 4 put off. */
+private fun lessonState(model: AppModel, u: UnitInfo, i: Int, cracked: Set<String>, next: Pair<UnitInfo, Int>?): Int {
+    val id = model.lessonId(u, i)
+    return when {
+        id in cracked && id in model.progress.done -> 2
+        id in model.progress.done -> 1
+        next?.first == u && next.second == i -> 3
+        id in model.progress.skipped -> 4
+        else -> 0
+    }
 }
 
-private const val TW = 168   // tower width in art px
-private const val FLOOR_H = 46
-
-/** Course map: the tower in cross-section, first unit at the bottom. Each floor is a unit, each lesson a brick in it. */
+/**
+ * 课程: the whole tower of the language as a map, in the home scene's art — each semester a section of
+ * storeys (finished facades, scaffolds with the courses laid so far) on a stone tier with its sign, the base
+ * with the door at the bottom. Tap a storey for its six lessons.
+ */
 @Composable
 fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit) {
     val p = model.progress
     val lang = p.lang
+    val info = model.index?.langs?.get(lang)
+    val stages = info?.stages.orEmpty()
     val units = model.units(lang)
     val next = model.next(lang)
-    val cracked = p.crackedLessons()
-    val floors = buildList<Floor> {
-        var last = ""
-        units.forEachIndexed { i, u ->
-            if (u.stageTitle != last) {
-                last = u.stageTitle
-                val su = units.filter { it.stageTitle == last }
-                add(Floor.Stage(last, su.sumOf { s -> (0 until s.n).count { model.lessonId(s, it) in p.done } }, su.sumOf { it.n }))
-            }
-            add(Floor.Level(u, i + 1))
-        }
-    }
+    val cracked = p.crackedLessons(lang)
+    var open by remember { mutableStateOf<UnitInfo?>(null) }
     val state = rememberLazyListState()
-    LaunchedEffect(units.size) {
-        val i = floors.indexOfFirst { it is Floor.Level && it.u == next?.first }
-        if (i > 0) state.scrollToItem(maxOf(0, i - 1))
-    }
-    val curIdx = units.indexOf(next?.first)
-    val tick by rememberTick(5)
+    // items, bottom first: base, then per stage its storeys and its sign
+    val curStage = stages.indexOfFirst { s -> s.units.any { it == next?.first } }.coerceAtLeast(0)
+    LaunchedEffect(stages.size) { if (curStage > 0) state.scrollToItem(1 + curStage * 2) }
 
     Box(Modifier.fillMaxSize()) {
-        Image(
-            drawable("bg_$lang"), null, Modifier.fillMaxSize(),
-            contentScale = ContentScale.Crop, alignment = Alignment.BottomCenter, filterQuality = FilterQuality.None,
-        )
+        DuskBackdrop(lang)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            Row(Modifier.fillMaxWidth().padding(up(4)).pixelPanel().padding(start = up(8), end = up(8), top = up(5), bottom = up(7)), verticalAlignment = Alignment.CenterVertically) {
-                Text("${Langs.long(lang)}之塔", style = pixelStyle(16f))
-                Spacer(Modifier.weight(1f))
-                Text("${model.laidCount(lang)} / ${model.totalCount(lang)} 块", style = pixelStyle(12f, C.Sub))
-            }
+            WoodTitle("${Langs.long(lang)}之塔", Modifier.align(Alignment.CenterHorizontally).padding(top = up(5), bottom = up(3)),
+                sub = "已砌 ${model.laidCount(lang)} / ${model.totalCount(lang)} 块")
             LazyColumn(
                 Modifier.weight(1f).fillMaxWidth(), state = state, reverseLayout = true,
-                contentPadding = PaddingValues(top = up(30), bottom = up(4)), horizontalAlignment = Alignment.CenterHorizontally,
+                contentPadding = PaddingValues(top = up(24), bottom = up(4)), horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                items(floors) { f ->
-                    when (f) {
-                        is Floor.Stage -> StageBand(f)
-                        is Floor.Level -> {
-                            val idx = f.no - 1
-                            FloorRow(model, f.u, f.no, cracked, next, built = (0 until f.u.n).any { model.lessonId(f.u, it) in p.done } || idx == curIdx, current = idx == curIdx, tick = tick, onLesson = onLesson)
-                        }
-                    }
+                item { TowerBase(lang) }
+                stages.forEachIndexed { si, sg ->
+                    item { StageBlock(model, lang, sg, units, cracked, next, onOpen = { open = it }) }
+                    item { StageSign(model, sg, si) }
                 }
             }
             Spacer(Modifier.height(up(3)))
             Hotbar(Tab.Course, onTab, badge = p.dueCards(lang).size)
         }
+        open?.let { u -> FloorSheet(model, u, units.indexOf(u) + 1, cracked, next, onClose = { open = null }, onLesson = onLesson) }
     }
 }
 
-@Composable
-private fun StageBand(s: Floor.Stage) {
-    Box(Modifier.width(up(TW + 12)).padding(vertical = up(1)).pixelNote(Color(0xFFD9443F), C.Out).padding(horizontal = up(6), vertical = up(3)), contentAlignment = Alignment.Center) {
-        Text("${s.title}  ${s.laid}/${s.total}", style = pixelStyle(12f, Color(0xFFFFE27A)), maxLines = 1, overflow = TextOverflow.Ellipsis)
-    }
+private class Pen(val ds: DrawScope, val u: Float, val ox: Float) {
+    fun img(b: ImageBitmap, sx: Int, sy: Int, sw: Int, sh: Int, x: Float, y: Float, w: Float, h: Float, alpha: Float = 1f) = ds.drawImage(
+        b, IntOffset(sx, sy), IntSize(sw, sh), IntOffset((ox + x * u).roundToInt(), (y * u).roundToInt()), IntSize((w * u).roundToInt(), (h * u).roundToInt()),
+        alpha = alpha, filterQuality = FilterQuality.None,
+    )
+    fun r(x: Float, y: Float, w: Float, h: Float, c: Color) = ds.drawRect(c, Offset(ox + x * u, y * u), Size(w * u, h * u))
 }
 
 @Composable
-private fun FloorRow(
-    model: AppModel, u: UnitInfo, no: Int, cracked: Set<String>, next: Pair<UnitInfo, Int>?,
-    built: Boolean, current: Boolean, tick: Long, onLesson: (UnitInfo, Int) -> Unit,
-) {
-    val bc = model.sceneBrick(u.lang)
+private fun TowerBase(lang: String) {
+    val ground = drawable("w_ground_$lang"); val base = drawable("w_base_$lang"); val props = drawable("w_props_$lang")
     val uu = LocalU.current
-    Box(Modifier.width(up(TW + 16)).height(up(FLOOR_H))) {
-        // masonry of the floor, shaded like a round tower; future floors are only a dashed outline
+    Canvas(Modifier.fillMaxWidth().height(up(70))) {
+        val pen = Pen(this, uu, (size.width - 195 * uu) / 2)
+        pen.img(ground, 0, 0, 390, 140, 0f, 0f, 195f, 70f)
+        pen.img(props, 0, 0, 390, 140, 0f, 0f, 195f, 70f)
+        pen.img(base, 0, 0, 390, 48, 0f, 18f, 195f, 24f)
+    }
+}
+
+@Composable
+private fun StageSign(model: AppModel, sg: StageInfo, si: Int) {
+    val tier = drawable("w_tier_${model.progress.lang}")
+    val uu = LocalU.current
+    val laid = sg.units.sumOf { u -> (0 until u.n).count { model.lessonId(u, it) in model.progress.done } }
+    val total = sg.units.sumOf { it.n }
+    Box(Modifier.fillMaxWidth().height(up(26)), contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
-            val ox = 8
-            fun r(x: Int, y: Int, w: Int, h: Int, c: Color) = drawRect(c, Offset(x * uu, y * uu), Size(w * uu, h * uu))
-            if (!built) {
-                // not built yet: a faint ghost of the floor with scaffold poles
-                drawImage(
-                    floorBitmap(bc, no % 3), dstOffset = androidx.compose.ui.unit.IntOffset((ox * uu).toInt(), 0),
-                    dstSize = androidx.compose.ui.unit.IntSize((TW * uu).toInt(), (FLOOR_H * uu).toInt()), alpha = 0.22f, filterQuality = FilterQuality.None,
-                )
-                for (y in 0 until FLOOR_H step 2) { r(ox - 2, y, 1, 1, Color(0xCCFFF3D6)); r(ox + TW + 1, y, 1, 1, Color(0xCCFFF3D6)) }
-                return@Canvas
-            }
-            r(ox - 1, 0, TW + 2, FLOOR_H, C.Out)
-            drawImage(
-                floorBitmap(bc, no % 3), dstOffset = androidx.compose.ui.unit.IntOffset((ox * uu).toInt(), 0),
-                dstSize = androidx.compose.ui.unit.IntSize((TW * uu).toInt(), (FLOOR_H * uu).toInt()), filterQuality = FilterQuality.None,
-            )
-            if (current) {
-                // scaffold poles beside the floor being built
-                for (y in 0 until FLOOR_H) { r(1, y, 2, 1, Color(0xFFD9A066)); r(TW + 13, y, 2, 1, Color(0xFFA86E3E)) }
-                r(0, 6, 4, 2, Color(0xFFF2D79A)); r(TW + 12, 6, 4, 2, Color(0xFFF2D79A))
+            val pen = Pen(this, uu, (size.width - 195 * uu) / 2)
+            pen.img(tier, 0, 0, 390, 24, 0f, 14f, 195f, 12f)
+        }
+        Row(Modifier.align(Alignment.TopCenter).widthIn(max = up(170)).frame("wood").padding(start = up(6), end = up(6), top = up(2), bottom = up(4)), verticalAlignment = Alignment.CenterVertically) {
+            Text(sg.title, style = pixelStyle(11f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+            Spacer(Modifier.width(up(4)))
+            Text("$laid/$total", style = pixelStyle(11f, Color(0xFFFFE6B8), shadow = true))
+        }
+    }
+}
+
+/** One semester: its storeys drawn top-down (so each storey's eaves overlap the one above, as on the home tower). */
+@Composable
+private fun StageBlock(model: AppModel, lang: String, sg: StageInfo, all: List<UnitInfo>, cracked: Set<String>, next: Pair<UnitInfo, Int>?, onOpen: (UnitInfo) -> Unit) {
+    val floors = drawable("w_floors_$lang")
+    val uu = LocalU.current
+    val us = sg.units.take(10)
+    val n = us.size
+    val cnt = us.map { u -> (0 until u.n).count { model.lessonId(u, it) in model.progress.done } }
+    val reached = us.indexOfFirst { it == next?.first }.let { if (it >= 0) it else if (cnt.any { c -> c > 0 }) n - 1 else -1 }
+    val br = (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
+    Box(Modifier.fillMaxWidth().height(up(n * FH + CTOP))) {
+        Canvas(Modifier.fillMaxSize()) {
+            val pen = Pen(this, uu, (size.width - 195 * uu) / 2)
+            for (f in n downTo 1) {
+                val y = (CTOP + (n - f) * FH).toFloat()
+                val k = cnt[f - 1]
+                val ghost = k == 0 && f - 1 > reached
+                if (k >= 6) pen.img(floors, 0, 120 * (f - 1), 390, 120, 0f, y - CTOP, 195f, 60f)
+                else {
+                    pen.img(floors, 780, 120 * (f - 1), 390, 120, 0f, y - CTOP, 195f, 60f, alpha = if (ghost) .6f else 1f)
+                    if (k > 0) pen.img(floors, 390, ((60 * (f - 1) + CTOP + FH - 6 * k) * 2), 390, 12 * k, 0f, y + FH - 6 * k, 195f, 6f * k)
+                }
             }
         }
-        Column(Modifier.fillMaxSize().padding(start = up(14), end = up(14), top = up(4)), horizontalAlignment = Alignment.CenterHorizontally) {
-            Box(Modifier.pixelNote(if (built) C.Paper else Color(0x66FFF3D6), C.Out).padding(horizontal = up(4), vertical = up(1))) {
-                Text("$no  ${u.title}", style = pixelStyle(11f, if (built) C.Ink else C.Ink.copy(alpha = 0.6f)), maxLines = 1, overflow = TextOverflow.Ellipsis)
-            }
-            Spacer(Modifier.height(up(4)))
-            Row(horizontalArrangement = Arrangement.spacedBy(up(2))) {
-                for (i in 0 until u.n) {
-                    val id = model.lessonId(u, i)
-                    val st = when {
-                        id in cracked -> BrickState.Cracked
-                        id in model.progress.done -> BrickState.Done
-                        next?.first == u && next.second == i -> if (tick % 2 == 0L) BrickState.Next else BrickState.Todo
-                        else -> BrickState.Todo
-                    }
-                    Clickable({ onLesson(u, i) }) {
-                        Box(if (built) Modifier.pixelNote(Color(0x55000000), Color(0x77000000)) else Modifier) {
-                            Brick(st, 22, 14, dash = Color(0xFFFFF3D6), seed = no * 7 + i, colors = bc)
+        Column(Modifier.fillMaxSize().padding(top = up(CTOP))) {
+            for (f in n downTo 1) {
+                val u = us[f - 1]
+                val no = all.indexOf(u) + 1
+                Box(
+                    Modifier.fillMaxWidth().height(up(FH)).clickable(remember { MutableInteractionSource() }, indication = null) { onOpen(u) },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Column(Modifier.widthIn(max = up(120)).pixelNote(C.Paper.copy(alpha = .92f), C.Out).padding(start = up(4), end = up(4), top = up(2), bottom = up(3)), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("$no  ${u.title}", style = pixelStyle(11f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Spacer(Modifier.height(up(2)))
+                        Row(horizontalArrangement = Arrangement.spacedBy(up(1))) {
+                            for (i in 0 until u.n) MiniBrick(lessonState(model, u, i, cracked, next), br)
                         }
                     }
                 }
@@ -169,32 +187,46 @@ private fun FloorRow(
     }
 }
 
-private val floorCache = HashMap<String, ImageBitmap>()
-
-/** Masonry of one floor (TW×FLOOR_H art px), shaded like the round tower; cached per colour set and bond offset. */
-private fun floorBitmap(bc: List<Color>, variant: Int): ImageBitmap = floorCache.getOrPut("${bc[1].value}-$variant") {
-    val mortar = listOf(0xFFF7D2A8, 0xFFE6AE86, 0xFFB07668, 0xFF6E3A50).map { it.toInt() }
-    val stone = listOf(0xFFFFF1D2, 0xFFF2D7A6, 0xFFCDA678, 0xFF93705E).map { it.toInt() }
-    val brick = bc.map { android.graphics.Color.argb(255, (it.red * 255).toInt(), (it.green * 255).toInt(), (it.blue * 255).toInt()) }
-    val px = IntArray(TW * FLOOR_H)
-    fun sx(x: Int) = asin(((x + 0.5f) / TW * 2 - 1).coerceIn(-0.999f, 0.999f)) * 60f
-    for (x in 0 until TW) {
-        val uq = (x + 0.5f) / TW * 2 - 1
-        val band = when { uq < -0.62f -> 0; uq < 0.28f -> 1; uq < 0.72f -> 2; else -> 3 }
-        for (y in 0 until FLOOR_H - 4) {
-            val course = y / 4; val row = y % 4
-            val off = (course % 2) * 4.5f + variant * 3
-            val bi = kotlin.math.floor((sx(x) + off) / 9f).toInt()
-            val bp = kotlin.math.floor((sx(x - 1) + off) / 9f).toInt()
-            val h = Math.floorMod(bi * 7919 + course * 104729 + variant * 31, 17)
-            val b = if (h == 0 && band < 3) band + 1 else if (h == 1 && band > 0) band - 1 else band
-            px[y * TW + x] = if (row == 3 || bi != bp) mortar[band] else if (row == 0 && b > 0 && band < 2) brick[b - 1] else brick[b]
+@Composable
+private fun MiniBrick(st: Int, br: List<Color>) {
+    val t = rememberMillis()
+    Canvas(Modifier.size(up(9), up(5))) {
+        val u = size.width / 9
+        fun r(x: Float, y: Float, w: Float, h: Float, c: Color) = drawRect(c, Offset(x * u, y * u), Size(w * u, h * u))
+        when (st) {
+            1, 2 -> {
+                r(0f, 0f, 9f, 5f, C.Out); r(.5f, .5f, 8f, 4f, br[1]); r(.5f, .5f, 8f, .5f, br[0]); r(.5f, 4f, 8f, .5f, br[2])
+                if (st == 2) { r(4f, .5f, .5f, 1.5f, C.Out); r(3.5f, 2f, .5f, 1f, C.Out); r(4f, 3f, .5f, 1.5f, C.Out) }
+            }
+            3 -> { r(0f, 0f, 9f, 5f, if ((t / 420) % 2 == 0L) C.Gold else Color(0xFFF2A93A)); r(.5f, .5f, 8f, 4f, Color(0x88FFFFFF)) }
+            4 -> { r(0f, 0f, 9f, 5f, Color(0xFF8A7A6A)); r(.5f, .5f, 8f, 4f, Color(0xFFD8CBB8)) }
+            else -> { r(0f, 0f, 9f, 5f, Color(0xFFB8A48C)); r(.5f, .5f, 8f, 4f, Color(0xFFF2E6D0)) }
         }
-        px[(FLOOR_H - 4) * TW + x] = stone[maxOf(0, band - 1)]
-        px[(FLOOR_H - 3) * TW + x] = stone[band]
-        px[(FLOOR_H - 2) * TW + x] = stone[minOf(3, band + 1)]
-        px[(FLOOR_H - 1) * TW + x] = mortar[3]
     }
-    val bmp = android.graphics.Bitmap.createBitmap(px, TW, FLOOR_H, android.graphics.Bitmap.Config.ARGB_8888)
-    bmp.asImageBitmap()
+}
+
+/** The six lessons of a storey on the lift: laid, cracked (learn it again to repair), next, put off, to do. */
+@Composable
+private fun FloorSheet(model: AppModel, u: UnitInfo, no: Int, cracked: Set<String>, next: Pair<UnitInfo, Int>?, onClose: () -> Unit, onLesson: (UnitInfo, Int) -> Unit) {
+    var lessons by remember(u) { mutableStateOf<List<Lesson>>(emptyList()) }
+    LaunchedEffect(u) { lessons = model.repo.loadUnit(u)?.lessons.orEmpty() }
+    val br = (TowerWorld.BR[u.lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
+    HydraulicSheet(onClose) { close ->
+        Text("第 $no 层 · ${u.title}", style = pixelStyle(15f))
+        if (u.goal.isNotBlank()) { Spacer(Modifier.height(up(2))); Text(u.goal, style = bodyStyle(12f, C.Sub), maxLines = 3, overflow = TextOverflow.Ellipsis) }
+        Spacer(Modifier.height(up(5)))
+        for (i in 0 until u.n) {
+            val st = lessonState(model, u, i, cracked, next)
+            val title = lessons.getOrNull(i)?.title ?: "第 ${i + 1} 课"
+            PixelButton({ close { onLesson(u, i) } }, Modifier.fillMaxWidth().heightIn(min = up(26)).padding(bottom = up(2)), pal = if (st == 3) Pal.Orange else Pal.Cream) {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    MiniBrick(st, br)
+                    Spacer(Modifier.width(up(4)))
+                    Text(title, style = pixelStyle(13f, if (st == 3) Color.White else C.Ink, shadow = st == 3), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                    Text(when (st) { 1 -> "已砌"; 2 -> "裂缝·去修补"; 3 -> "下一块"; 4 -> "以后再学"; else -> "" },
+                        style = pixelStyle(11f, when (st) { 2 -> C.Bad; 3 -> Color.White; else -> C.Sub }))
+                }
+            }
+        }
+    }
 }
