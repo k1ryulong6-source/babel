@@ -15,7 +15,8 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.key
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.movableContentOf
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -49,10 +50,12 @@ class AppModel(context: Context) {
     val speaker: Speaker = Speaker(context)
     val sfx = com.babel.tower.data.Sfx(context)
     val articles = com.babel.tower.data.Articles(context)
-    private val scene by lazy { SceneData.get(context) }
-
-    /** Brick colours of a language's tower (ja red brick, es sandstone, en blue-grey stone). */
-    fun sceneBrick(lang: String) = scene.brick[lang] ?: C.Brick
+    /** Colours of a language's brick buttons: Japanese vermilion, Spanish terracotta, English navy. */
+    fun sceneBrick(lang: String) = when (lang) {
+        "ja" -> listOf(Color(0xFFF2584A), Color(0xFFD23C36), Color(0xFFA82A2C), Color(0xFF7A1E26))
+        "es" -> listOf(Color(0xFFF7B27A), Color(0xFFE0874E), Color(0xFFB8633A), Color(0xFF86402E))
+        else -> listOf(Color(0xFF7FA0DC), Color(0xFF4F70B8), Color(0xFF3A5494), Color(0xFF283A68))
+    }
     var index by mutableStateOf<CourseIndex?>(null)
 
     suspend fun load() {
@@ -140,8 +143,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
 
     CompositionLocalProvider(LocalSfx provides model.sfx) {
         PixelRoot {
-            val screen: @Composable (Route) -> Unit = { r ->
-                key(r) {
+            val body: @Composable (Route) -> Unit = { r ->
                     when (r) {
                         is Route.Main -> when (r.tab) {
                             Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) }, onLanguage = ::language)
@@ -158,11 +160,16 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                         is Route.ReaderR -> ReaderScreen(model, r.id, onBack = { back() })
                         Route.DictR -> DictScreen(model, onBack = { back() })
                     }
-                }
             }
+            // one movable content per route, so a screen keeps its state while it moves between the transition's
+            // slots and the plain slot (otherwise e.g. the brick screen restarts its crane on 「回到塔下」)
+            val contents = remember { HashMap<Route, @Composable () -> Unit>() }
+            fun content(r: Route) = contents.getOrPut(r) { movableContentOf { body(r) } }
             val l = leaving
-            if (l != null) GateSwap(drawer.value, old = { screen(l) }, new = { screen(stack.last()) })
-            else screen(stack.last())
+            val top = stack.last()
+            if (l != null) GateSwap(drawer.value, old = content(l), new = content(top))
+            else content(top)()
+            SideEffect { if (l == null) contents.keys.retainAll(stack.toSet()) }
         }
     }
 }

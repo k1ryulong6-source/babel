@@ -62,6 +62,13 @@ class ScreenshotTest {
         }
     }
 
+    /** mark lessons done without cards: floors = map of unit index -> lesson indices */
+    private fun lay(m: AppModel, lang: String, floors: Map<Int, List<Int>>) {
+        val us = m.units(lang)
+        floors.forEach { (u, ks) -> ks.forEach { k -> m.progress.completeLesson(m.lessonId(us[u], k), emptyList()) } }
+    }
+    private val all6 = listOf(0, 1, 2, 3, 4, 5)
+
     private fun set(m: AppModel, content: @Composable () -> Unit) {
         rule.mainClock.autoAdvance = false
         rule.setContent { CompositionLocalProvider(LocalSfx provides m.sfx) { PixelRoot { content() } } }
@@ -112,10 +119,44 @@ class ScreenshotTest {
 
     @Test fun homeOtherLangs() {
         val m = model("es")
+        lay(m, "es", (0 until 3).associateWith { all6 } + (3 to listOf(0, 1)))
+        lay(m, "en", (0 until 5).associateWith { all6 } + (5 to listOf(0, 1, 2, 3)))
         set(m) { HomeScreen(m, {}, { _, _ -> }) }
         shot("03_home_es")
+        frames("home_es", 20, 100)
         m.progress.setLanguage("en")
+        settle(1500)
         shot("04_home_en")
+        frames("home_en", 20, 100)
+    }
+
+    @Test fun towerTall() {
+        val m = model()
+        lay(m, "ja", (0 until 9).associateWith { all6 } + (9 to listOf(0, 1)))
+        set(m) { HomeScreen(m, {}, { _, _ -> }) }
+        settle(1500)
+        shot("20_tower_tall")
+        // tap the foreman on the plank: he jumps and says something
+        rule.onRoot().performTouchInput { click(androidx.compose.ui.geometry.Offset(149f * width / 195f, 136f * width / 195f)) }
+        frames("tap", 16, 100)
+    }
+
+    @Test fun towerGap() {
+        val m = model()
+        lay(m, "ja", mapOf(0 to listOf(0, 1), 1 to listOf(2), 2 to listOf(0, 5)))
+        set(m) { HomeScreen(m, {}, { _, _ -> }) }
+        settle(1500)
+        shot("21_tower_gap")
+    }
+
+    @Test fun doneCap() {
+        val m = model()
+        lay(m, "ja", mapOf(0 to listOf(0, 1, 2, 3, 4)))
+        val (u, l) = unitAndLesson(m, 0, 5)
+        set(m) { DoneScreen(m, u, l, {}) }
+        frames("build_cap", 60, 100)
+        settle(1500)
+        shot("22_done_cap")
     }
 
     @Test fun course() {

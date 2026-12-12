@@ -48,10 +48,13 @@ suspend fun cardsFor(model: AppModel, unit: UnitInfo, lesson: Lesson): List<Revi
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Unit, animate: Boolean = true) {
-    val laidBefore = remember { (0 until unit.n).count { model.lessonId(unit, it) in model.progress.done && model.lessonId(unit, it) != lesson.id } }
+    val before = remember { model.progress.done - lesson.id }
+    val floorIdx = model.units(unit.lang).indexOf(unit)
+    val slot = lesson.id.substringAfterLast('.').toIntOrNull()?.minus(1)?.coerceIn(0, 5) ?: 0
+    val laidBefore = (0 until unit.n).count { model.lessonId(unit, it) in before }
     var words by remember { mutableStateOf<List<String>>(emptyList()) }
     var finished by remember { mutableStateOf(!animate) }
-    val anim = remember { BuildAnim() }
+    val anim = remember { BuildAnim(floorIdx, slot) }
     LaunchedEffect(lesson.id) {
         val cards = cardsFor(model, unit, lesson)
         words = cards.map { it.word }
@@ -61,8 +64,8 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
     val floor = model.units(unit.lang).indexOf(unit) + 1
 
     Box(Modifier.fillMaxSize()) {
-        if (finished) TowerScene(unit.lang, laid, showToday = false)
-        else TowerScene(unit.lang, laidBefore, build = anim, onBuilt = { finished = true }, showToday = false)
+        if (finished) TowerView(model, unit.lang, model.progress.done)
+        else TowerView(model, unit.lang, before, build = anim, onBuilt = { finished = true })
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(6))) {
             Spacer(Modifier.weight(1f))
             AnimatedVisibility(finished, enter = slideInVertically(tween(260)) { it }) {

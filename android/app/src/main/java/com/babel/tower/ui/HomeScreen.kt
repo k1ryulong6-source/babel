@@ -47,7 +47,8 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
     var menu by remember { mutableStateOf(menuOpen) }
 
     Box(Modifier.fillMaxSize()) {
-        TowerScene(lang, laid, cracks = due, onCracks = { onTab(Tab.Review) })
+        val today = next?.let { (u, i) -> model.units(lang).indexOf(u) to i }
+        TowerView(model, lang, p.done, today = today, cracks = due, onCracks = { onTab(Tab.Review) })
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(4)), verticalAlignment = Alignment.Top) {
                 // small plaque: language + floor; tap = course tower

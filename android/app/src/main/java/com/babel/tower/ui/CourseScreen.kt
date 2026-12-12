@@ -76,7 +76,7 @@ fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int
 
     Box(Modifier.fillMaxSize()) {
         Image(
-            ImageBitmap.imageResource(R.drawable.scene_bg), null, Modifier.fillMaxSize(),
+            drawable("bg_$lang"), null, Modifier.fillMaxSize(),
             contentScale = ContentScale.Crop, alignment = Alignment.BottomCenter, filterQuality = FilterQuality.None,
         )
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
@@ -94,7 +94,7 @@ fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int
                         is Floor.Stage -> StageBand(f)
                         is Floor.Level -> {
                             val idx = f.no - 1
-                            FloorRow(model, f.u, f.no, cracked, next, built = curIdx < 0 || idx <= curIdx, current = idx == curIdx, tick = tick, onLesson = onLesson)
+                            FloorRow(model, f.u, f.no, cracked, next, built = (0 until f.u.n).any { model.lessonId(f.u, it) in p.done } || idx == curIdx, current = idx == curIdx, tick = tick, onLesson = onLesson)
                         }
                     }
                 }
