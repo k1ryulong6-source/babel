@@ -100,22 +100,25 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     val drawer = remember { Animatable(1f) }
 
     /** Every page change goes through the hydraulic blast doors (see GateSwap). */
-    fun swap(d: Int, change: () -> Unit) {
+    fun swap(d: Int, deferred: Boolean = false, fast: Boolean = false, change: () -> Unit) {
         if (busy) return
         val old = stack.last()
-        change()
-        if (stack.last() == old) return
+        if (!deferred) {
+            change()
+            if (stack.last() == old) return
+        }
         busy = true
         dir = d
         leaving = old
         scope.launch {
             drawer.snapTo(0f)
-            val total = 900
+            val total = if (fast) 620 else 900
             suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
             model.sfx.play(Sound.Hiss, 0.5f)
             to(Gate.SHUT); model.sfx.play(Sound.Clunk); model.sfx.play(Sound.Brick, 0.6f)
             to(Gate.LOCK); model.sfx.play(Sound.Hiss, 0.8f)
             to(Gate.LOCK + 0.1f); model.sfx.play(Sound.Tap, 0.7f)
+            to(Gate.SWAP); if (deferred) change()
             to(Gate.OPEN); model.sfx.play(Sound.Hiss, 0.5f)
             to(1f)
             leaving = null
@@ -129,8 +132,10 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     fun tab(t: Tab) {
         val old = stack.last()
         if (old == Route.Main(t)) return
-        swap(if (old is Route.Main && t.ordinal < old.tab.ordinal) -1 else 1) { stack.clear(); stack.add(Route.Main(t)) }
+        swap(if (old is Route.Main && t.ordinal < old.tab.ordinal) -1 else 1, fast = true) { stack.clear(); stack.add(Route.Main(t)) }
     }
+    /** Switching language swaps the whole tower behind the doors too. */
+    fun language(code: String) { if (code != model.progress.lang) swap(1, deferred = true) { model.progress.setLanguage(code) } }
     BackHandler(stack.size > 1) { back() }
 
     CompositionLocalProvider(LocalSfx provides model.sfx) {
@@ -139,7 +144,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                 key(r) {
                     when (r) {
                         is Route.Main -> when (r.tab) {
-                            Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
+                            Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) }, onLanguage = ::language)
                             Tab.Course -> CourseScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Review -> ReviewScreen(model, onTab = ::tab)
                             Tab.Read -> ReadScreen(model, onTab = ::tab, onOpen = { go(Route.ReaderR(it)) }, onDict = { go(Route.DictR) })

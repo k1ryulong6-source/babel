@@ -539,10 +539,10 @@ private fun SkipDialog(bricks: List<Color>, onDismiss: () -> Unit, onSkip: () ->
         Spacer(Modifier.height(up(2)))
         Text("点下面这块砖，这一课照样砌上塔。", style = bodyStyle(13f, C.Sub))
         Spacer(Modifier.height(up(7)))
-        BrickButton({ close(onSkip) }, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("跳过 · 直接砌上", style = pixelStyle(14f, Color.White, shadow = true)) }
+        BrickButton({ close(onSkip) }, Modifier.fillMaxWidth().height(up(30)), colors = bricks) { Text("跳过", style = pixelStyle(14f, Color.White, shadow = true)) }
         Spacer(Modifier.height(up(4)))
         BrickButton({ close(onLater) }, Modifier.fillMaxWidth().height(up(30)), colors = listOf(Color(0xFFE8D7B8), Color(0xFFD2BC96), Color(0xFFAE9672), Color(0xFF7E6A52))) {
-            Text("以后再学 · 先留空位", style = pixelStyle(13f, C.Ink))
+            Text("以后再学", style = pixelStyle(13f, C.Ink))
         }
         Spacer(Modifier.height(up(4)))
         PixelButton({ close {} }, Modifier.fillMaxWidth().height(up(24)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }

@@ -34,7 +34,7 @@ import com.babel.tower.data.UnitInfo
 
 /** Home: just the living tower, one brick button and the hotbar. Everything else is one tap away. */
 @Composable
-fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit, menuOpen: Boolean = false) {
+fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit, menuOpen: Boolean = false, onLanguage: (String) -> Unit = { model.progress.setLanguage(it) }) {
     val p = model.progress
     val lang = p.lang
     val next = model.next(lang)
@@ -80,13 +80,13 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
             Spacer(Modifier.height(up(8)))
             Hotbar(Tab.Home, onTab, badge = due)
         }
-        if (menu) MenuPanel(model, onClose = { menu = false })
+        if (menu) MenuPanel(model, onClose = { menu = false }, onLanguage = onLanguage)
     }
 }
 
 /** Second-level menu: language and sound. */
 @Composable
-fun MenuPanel(model: AppModel, onClose: () -> Unit) {
+fun MenuPanel(model: AppModel, onClose: () -> Unit, onLanguage: (String) -> Unit) {
     val p = model.progress
     HydraulicSheet(onClose) { close ->
         Text("语言", style = pixelStyle(12f, C.Sub))
@@ -95,7 +95,7 @@ fun MenuPanel(model: AppModel, onClose: () -> Unit) {
             Langs.order.forEach { code ->
                 val act = code == p.lang
                 BrickButton(
-                    { p.setLanguage(code); close {} }, Modifier.weight(1f).height(up(if (act) 28 else 24)),
+                    { close { onLanguage(code) } }, Modifier.weight(1f).height(up(if (act) 28 else 24)),
                     colors = model.sceneBrick(code),
                 ) { Text(Langs.short(code), style = pixelStyle(13f, Color.White, shadow = true)) }
             }
