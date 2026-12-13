@@ -321,8 +321,225 @@ def archive(lang):
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'app', 'src', 'main', 'res', 'drawable-nodpi')
     for lang in ('ja', 'es', 'en'):
+        room, _ = kiln_room(lang)
+        Image.fromarray(room).save(os.path.join(out, f'k_room_{lang}.png'), optimize=True)
         Image.fromarray(kiln(lang)).save(os.path.join(out, f'p_kiln_{lang}.png'), optimize=True)
         Image.fromarray(archive(lang)).save(os.path.join(out, f'p_archive_{lang}.png'), optimize=True)
+    Image.fromarray(bench()).save(os.path.join(out, 'k_bench.png'), optimize=True)
+    for n, a in frames().items():
+        Image.fromarray(a).save(os.path.join(out, f'ui_{n}.png'), optimize=True)
+
+
+
+# ------------------------------------------------------------------------------------------------- kiln room (v0.6b)
+NIGHT = ['#1E2048', '#2A2C62', '#3A3C7E', '#525498']
+WALLB = ['#E8946A', '#C8704E', '#A8543E', '#7A3A36']          # firelit wall brick
+STONEW = ['#E8DCC8', '#C8B8A0', '#A08C78', '#6E5E54']
+IRON = ['#9AA0B8', '#6E7490', '#4A4E68', '#2E3048']
+COPPER = ['#FFD8A0', '#E8A060', '#C07040', '#8A4A34']
+LANT = ['#FFF6C8', '#FFE27A', '#F2A93A']
+
+
+def kiln_room(lang):
+    """Inside the kiln shed at night: firelit brick wall, the furnace with an open iron door and copper hood, drying
+    shelves of clay bricks, a window onto the night, stacked fired bricks and a barrow of cracked ones. The floor line
+    is at FLOOR; people walk there (drawn by the app). Crisp v8-style shading, no fog."""
+    W, H = 390, 420
+    FLOOR = 360
+    S = P(W, H)
+    rnd = np.random.RandomState(3)
+    # back wall: running-bond bricks, a few odd ones, mortar lines
+    S.r(0, 0, W, FLOOR, '#5A2E34')
+    for row, y in enumerate(range(0, FLOOR, 7)):
+        off = (row % 2) * 9
+        for x in range(-off, W, 18):
+            c = WALLB[1] if rnd.rand() < .72 else (WALLB[2] if rnd.rand() < .7 else WALLB[0])
+            S.r(x + 1, y + 1, 16, 5, c)
+            S.r(x + 1, y + 1, 16, 1, WALLB[0] if c != WALLB[0] else '#FFC8A0')
+            S.r(x + 1, y + 5, 16, 1, WALLB[2] if c != WALLB[2] else WALLB[3])
+    # timber frame: top beam and two posts
+    S.box(-2, 0, W + 4, 26, WD[2], WD[0], WD[4])
+    for x in range(10, W, 46):
+        S.box(x, 6, 10, 10, WD[3], WD[1], WD[4]); S.p(x + 4, 10, BRASS[1])
+    for px in (118, 266):
+        S.box(px, 24, 8, FLOOR - 24, WD[2], WD[0], WD[4])
+        S.r(px + 6, 25, 1, FLOOR - 26, WD[3])
+    # window onto the night (left), with moon and stars
+    wx, wy, ww, wh = 22, 52, 70, 56
+    S.box(wx - 5, wy - 5, ww + 10, wh + 10, WD[2], WD[0], WD[4])
+    for y in range(wh):
+        S.r(wx, wy + y, ww, 1, NIGHT[min(3, y * 4 // wh)])
+    S.disc(wx + 50, wy + 16, 8, 8, '#FFF6D8'); S.disc(wx + 53, wy + 14, 7, 7, NIGHT[1])
+    for sx, sy in ((8, 8), (24, 20), (36, 6), (14, 36), (62, 40), (44, 30)):
+        S.p(wx + sx, wy + sy, '#FFF6D8')
+    S.r(wx + ww // 2 - 1, wy, 3, wh, WD[3]); S.r(wx, wy + wh // 2 - 1, ww, 3, WD[3])
+    S.box(wx - 8, wy + wh + 4, ww + 16, 6, WD[1], WD[0], WD[3])
+    # a pot of flowers on the sill
+    S.box(wx + 6, wy + wh - 6, 12, 10, '#C8704E', '#E8946A', '#7A3A36')
+    for k, c in enumerate(('#FF6F91', '#FFE27A', '#FF6F91')):
+        S.disc(wx + 9 + k * 3, wy + wh - 10 - (k % 2) * 2, 2, 2, c)
+    # drying shelves (left, under the window): clay bricks
+    for k, py in enumerate((180, 232, 284, 336)):
+        S.box(10, py, 100, 6, WD[1], WD[0], WD[3])
+        x = 16
+        while x < 98:
+            n = 1 + (x // 13 + k) % 3
+            for j in range(n):
+                S.box(x, py - 7 - j * 6, 14, 7, CLAY[1], CLAY[0], CLAY[2])
+            x += 16
+    for px in (8, 104):
+        S.box(px, 170, 7, FLOOR - 170, WD[3], WD[1], WD[4])
+    # ---- the furnace (centre): stone surround, arched mouth, open iron door, copper hood and flue
+    cx = 192
+    # flue
+    S.box(cx - 16, 0, 32, 70, COPPER[1], COPPER[0], COPPER[3])
+    for y in range(6, 70, 12):
+        S.r(cx - 15, y, 30, 1, COPPER[2])
+        for x in (cx - 12, cx + 10):
+            S.p(x, y + 3, COPPER[0])
+    # hood
+    for k in range(40):
+        y = 70 + k
+        w = 40 + k * 2
+        S.r(cx - w // 2 - 1, y, w + 2, 1, OL)
+        S.r(cx - w // 2, y, w, 1, COPPER[1] if k % 10 else COPPER[2])
+        S.p(cx - w // 2, y, COPPER[0]); S.p(cx + w // 2 - 1, y, COPPER[3])
+    S.box(cx - 64, 108, 128, 8, COPPER[2], COPPER[0], COPPER[3])
+    for x in range(cx - 58, cx + 60, 12):
+        S.p(x, 111, COPPER[0])
+    # stone surround
+    sx0, sx1, sy0 = cx - 70, cx + 70, 116
+    S.box(sx0, sy0, sx1 - sx0, FLOOR - sy0, STONEW[1], STONEW[0], STONEW[2])
+    for row, y in enumerate(range(sy0 + 2, FLOOR - 2, 9)):
+        off = (row % 2) * 11
+        for x in range(sx0 + 1 - off, sx1 - 1, 22):
+            a, b = max(sx0 + 1, x), min(sx1 - 1, x + 21)
+            if b > a:
+                S.r(a, y, b - a, 8, STONEW[1]); S.r(a, y, b - a, 1, STONEW[0]); S.r(a, y + 7, b - a, 1, STONEW[2])
+                S.r(b - 1, y, 1, 8, STONEW[3])
+    # mouth
+    mw, mtop, mbot = 92, 176, FLOOR - 18
+    acy = mtop + mw // 2
+    def inside(x, y, r):
+        dx = x - cx + .5
+        return abs(dx) <= r and not (y < acy and dx * dx + (y - acy) ** 2 > r * r)
+    for y in range(mtop - 12, mbot + 1):
+        for x in range(cx - mw // 2 - 12, cx + mw // 2 + 12):
+            if inside(x, y, mw / 2 + 11):
+                S.p(x, y, OL)
+    for y in range(mtop - 11, mbot + 1):
+        for x in range(cx - mw // 2 - 11, cx + mw // 2 + 11):
+            if inside(x, y, mw / 2 + 10):
+                ang = math.atan2(y - acy, x - cx + .5)
+                seg = int((ang + math.pi) / math.pi * 13) if y < acy else (y // 8)
+                S.p(x, y, IRON[1] if seg % 2 else IRON[2])
+                if y < acy and inside(x, y, mw / 2 + 10) and not inside(x, y, mw / 2 + 8):
+                    S.p(x, y, IRON[0])
+    for y in range(mtop, mbot):
+        for x in range(cx - mw // 2, cx + mw // 2):
+            if inside(x, y, mw / 2 - 1):
+                v = (y - mtop) / (mbot - mtop)
+                fl = .5 + .5 * math.sin(x * .5) * math.cos(x * .19 + 2)
+                heat = v * 1.35 + fl * .4 - .35
+                i = 5 - int(min(5, max(0, heat * 5 + B4[y % 4][x % 4] - .5)))
+                S.p(x, y, FIRE[i])
+            elif inside(x, y, mw / 2):
+                S.p(x, y, OL)
+    # a tray of bricks being fired, on the grate
+    S.box(cx - 36, mbot - 16, 72, 6, IRON[2], IRON[1], IRON[3])
+    for k in range(5):
+        S.box(cx - 32 + k * 13, mbot - 25, 12, 9, '#F07A4E', '#FFB080', '#B8483A')
+    S.r(cx - 40, mbot - 1, 80, 2, OL)
+    # hearth step
+    S.box(cx - 74, FLOOR - 8, 148, 8, STONEW[0], '#FFFFFF', STONEW[2])
+    # open iron door hinged on the right
+    dx0 = cx + mw // 2 + 14
+    S.box(dx0, mtop + 10, 26, mbot - mtop - 10, IRON[1], IRON[0], IRON[3])
+    for y in range(mtop + 18, mbot - 4, 14):
+        S.r(dx0 + 2, y, 22, 2, IRON[2]); S.p(dx0 + 4, y, IRON[0]); S.p(dx0 + 20, y, IRON[0])
+    S.box(dx0 + 4, (mtop + mbot) // 2 - 4, 8, 8, BRASS[2], BRASS[0], BRASS[3])
+    # temperature dial on the surround
+    S.disc(cx - 52, 140, 9, 9, OL); S.disc(cx - 52, 140, 8, 8, '#FFF8EA'); S.r(cx - 52, 134, 1, 6, '#E8483F'); S.disc(cx - 52, 140, 2, 2, OL)
+    # ---- right: stacked fired bricks, a barrow of cracked ones, tools on pegs
+    for row in range(9):
+        y = FLOOR - 10 - row * 8
+        for k in range(5 - row // 3):
+            S.box(284 + (row % 2) * 7 + k * 16 + (row // 3) * 4, y, 16, 8, BR[lang][1], BR[lang][0], BR[lang][2])
+    S.box(280, FLOOR - 4, 100, 4, WD[2], WD[0], WD[4])
+    # pegs with a trowel and tongs
+    S.r(300, 40, 60, 5, WD[3]); S.r(300, 40, 60, 1, WD[1])
+    S.r(312, 45, 2, 30, WD[4]); S.box(306, 74, 14, 8, IRON[0], '#FFFFFF', IRON[2])
+    S.r(336, 45, 2, 40, IRON[2]); S.r(342, 45, 2, 40, IRON[2]); S.r(334, 84, 4, 4, IRON[2]); S.r(342, 84, 4, 4, IRON[2])
+    # lanterns
+    for lx in (150, 236):
+        S.r(lx + 4, 26, 1, 16, OL)
+        S.box(lx, 42, 10, 14, LANT[1], LANT[0], LANT[2])
+        S.r(lx - 1, 40, 12, 3, OL); S.r(lx - 1, 55, 12, 3, OL)
+    # floor: big stone flags, warm near the fire
+    S.r(0, FLOOR, W, H - FLOOR, '#6E4A44')
+    for row, y in enumerate(range(FLOOR + 1, H, 14)):
+        off = (row % 2) * 30
+        for x in range(-off, W, 60):
+            d = abs(x + 30 - cx) / 200
+            c = ['#D8A47E', '#C28C6E', '#A87862'][min(2, int(d * 3 + row * .25))]
+            S.r(x + 1, y, 58, 13, c); S.r(x + 1, y, 58, 1, '#F0C8A0' if c == '#D8A47E' else '#D8A47E')
+            S.r(x + 1, y + 12, 58, 1, '#8A5E52')
+    S.r(0, FLOOR, W, 2, OL)
+    # warm light on the wall around the furnace: two crisp bands, no fog
+    a = S.a.astype(float)
+    for y in range(0, FLOOR):
+        for x in range(W):
+            d = math.hypot((x - cx) / 1.4, y - (mtop + 40))
+            if 150 < d < 165 and a[y, x, 3] and B4[y % 4][x % 4] < .5:
+                pass
+            if d > 165:
+                a[y, x, :3] *= .82
+            elif d > 150:
+                a[y, x, :3] *= .91 if B4[y % 4][x % 4] < .5 else .82
+    return a.clip(0, 255).astype(np.uint8), FLOOR
+
+
+def bench(W=390, H=96):
+    """The workbench top the word tile lies on: thick planks, nail heads, tileable vertically."""
+    S = P(W, H)
+    ramp = ['#F2C68A', '#E0A866', '#C98A4E', '#A8703E', '#7A4632']
+    for i, y in enumerate(range(0, H, 24)):
+        c = ramp[1] if i % 2 else ramp[2]
+        S.r(0, y, W, 24, c)
+        S.r(0, y, W, 1, ramp[0]); S.r(0, y + 22, W, 2, ramp[4])
+        rnd = np.random.RandomState(i + 5)
+        for _ in range(9):
+            gx = int(rnd.randint(0, W - 40)); gy = y + 4 + int(rnd.randint(0, 15))
+            S.r(gx, gy, 16 + int(rnd.randint(0, 40)), 1, ramp[3])
+        jx = int(rnd.randint(60, 160)) + i * 37 % 100
+        for x in (jx, jx + 190):
+            if x < W:
+                S.r(x, y, 2, 22, ramp[4]); S.r(x + 2, y + 1, 1, 21, ramp[0])
+                S.r(x - 5, y + 4, 2, 2, IRON[2]); S.r(x - 5, y + 16, 2, 2, IRON[2]); S.r(x + 5, y + 4, 2, 2, IRON[2]); S.r(x + 5, y + 16, 2, 2, IRON[2])
+    return S.a
+
+
+def frames():
+    """Nine-slice frames (36x40, 12 px borders) for the words page: the clay tablet the word is stamped on, and the
+    answer tiles (plain, right, wrong)."""
+    def frame(face, hi, rim, rim_dk, inner=None):
+        S = P(36, 40)
+        S.r(2, 0, 32, 40, OL); S.r(0, 2, 36, 36, OL); S.r(1, 1, 34, 38, OL)
+        S.r(2, 2, 32, 36, rim)                              # the thick base the face sits on
+        S.r(2, 33, 32, 5, rim_dk); S.r(2, 32, 32, 1, rim)
+        S.r(2, 2, 32, 29, face)
+        S.r(2, 2, 32, 2, hi); S.r(2, 4, 2, 26, hi)
+        S.r(32, 4, 2, 27, rim)
+        S.p(2, 2, OL); S.p(33, 2, OL); S.p(2, 37, OL); S.p(33, 37, OL)
+        if inner:
+            S.r(6, 7, 24, 1, inner); S.r(6, 29, 24, 1, inner); S.r(6, 7, 1, 23, inner); S.r(29, 7, 1, 23, inner)
+        return S.a
+    return {
+        'clay': frame('#F6DAA8', '#FFF2D2', '#D4A06C', '#A8703E', inner='#E4BC86'),
+        'tile': frame('#FFF6E2', '#FFFFFF', '#E8946A', '#B8543E'),
+        'tile_ok': frame('#A6E68A', '#D8FFC0', '#4FA85A', '#2E7A3E'),
+        'tile_bad': frame('#FFC2B2', '#FFE6DC', '#D9504A', '#9A2E34'),
+    }
 
 
 if __name__ == '__main__':

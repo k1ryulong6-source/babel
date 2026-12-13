@@ -153,7 +153,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     private class Actor(
         val k: String, val role: String = "", val o: Pose = Pose(), var x: Double = 0.0, var dir: Int = 1, val sp: Double = 0.0,
         var st: String = "", var t: Double = 0.0, val f: Int = 0, val pet: String? = null,
-    ) { var y = 0.0; var r: React? = null; var lf = -1; var ln = -1L; var lo = 118.0; var hi = 172.0 }
+    ) { var y = 0.0; var r: React? = null; var lf = -1; var ln = -1L; var lo = 118.0; var hi = 172.0; var fy: Double? = null }
     private val actors = ArrayList<Actor>()
     private class Bird(var x: Double, var y: Double, var v: Double, var vy: Double = 0.0)
     private val birds = ArrayList<Bird>()
@@ -205,6 +205,16 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     private fun cast() {
         actors.clear()
         val C = CAST[st.lang] ?: CAST.getValue("ja")
+        if (place == "kilnroom") {
+            // inside the kiln shed: one carries bricks between the shelves and the furnace, one tends the stack,
+            // the pet dozes by the fire
+            val (r, o) = C.ramp[0]
+            actors.add(Actor("ground", r, o, x = 40.0, dir = 1, sp = .006, st = "walk", t = 1500.0).apply { lo = 16.0; hi = 66.0; fy = 190.0 })
+            actors.add(Actor("ground", C.mason, Pose(tool = "brick"), x = 160.0, dir = -1, sp = .005, st = "walk", t = 3200.0).apply { lo = 140.0; hi = 182.0; fy = 191.0 })
+            actors.add(Actor("pet", pet = C.pet, x = 128.0, dir = -1, sp = .01, st = "sit", t = 4000.0).apply { lo = 120.0; hi = 136.0; fy = 193.0 })
+            birds.clear()
+            return
+        }
         if (place != "tower") {
             // a few people about the place: one busy at it, one strolling, the pet, passers-by
             if (place == "kiln") {
@@ -306,6 +316,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
 
     // ---------- actors ----------
     private fun actorPos(a: Actor) {
+        a.fy?.let { a.y = it + cam; return }
         val f = cur; val M = topFloor(); val R = rad(f); val inner = f < M; val k = cnt(f)
         val y = if (inner) topOf(f) + FH - 3 else topOf(f) + FH - 6 * k
         when (a.k) {
@@ -357,7 +368,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             else if (a.st == "walk") {
                 if (blocked(a)) a.dir = -a.dir
                 a.x += a.dir * a.sp * dt; f = "w" + (fr % 2)
-                if (a.x > 178) a.dir = -1; if (a.x < 16) a.dir = 1
+                if (a.x > (if (a.fy != null) a.hi else 178.0)) a.dir = -1; if (a.x < (if (a.fy != null) a.lo else 16.0)) a.dir = 1
                 if (a.t < 0) { a.st = "sit"; a.t = 1800 + rnd.nextDouble() * 2600 }
             } else if (a.t < 0) { a.st = "walk"; a.t = 1600 + rnd.nextDouble() * 2600; a.dir = if (rnd.nextDouble() < .5) -1 else 1 }
             R_(a.x - 6, a.y + .5, 13.0, 1.0, SHADOW)
@@ -708,6 +719,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         stepRepair()
         overlays.removeAll { it.kind != Overlay.HOLD && now - it.t > (if (it.kind == Overlay.SAY) 2300 else if (it.kind == Overlay.PLUS) 1200 else 2400) }
         if (trip != null) { drawTrip(wh); stepParts(dt); return }
+        if (place == "kilnroom") { drawRoom(dt, wh); stepParts(dt); return }
         drawSky(st.lang, 0.0)
         for (b in birds) {
             b.x += b.v * dt; b.y += b.vy * dt
@@ -755,6 +767,29 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
                 if (rnd.nextDouble() < .5) parts.add(Part(96.0 + rnd.nextDouble() * 6, top + 110, (rnd.nextDouble() - .5) * .01, -.02, .00001, 900.0, hc("#FFD45A"), s = 1.0))
             }
         }
+    }
+
+    /** Inside the kiln shed: the room, the workbench below it, the fire, and the people on the floor. */
+    private fun drawRoom(dt: Double, wh: Double) {
+        val l = st.lang
+        val top = h5(cam)
+        draw(img("k_room_$l"), 0.0, top, 195.0, 210.0)
+        var y = top + 210
+        val bench = img("k_bench")
+        while (y < wh) { draw(bench, 0.0, y, 195.0, 48.0); y += 48 }
+        // flames licking up inside the mouth, sparks rising into the hood
+        val r = Random(floor(now / 110).toLong())
+        for (i in 0 until 22) {
+            val x = 74.0 + r.nextDouble() * 44; val h = 4 + r.nextInt(16)
+            for (j in 0 until h) fpx(x, top + 158 - j - r.nextInt(2) * .5, 1.0, 1.0, if (j < h / 3) hc("#FFF6C8") else if (j < h * 2 / 3) hc("#FFC24E") else hc("#F78A36"))
+        }
+        smokeT -= dt
+        if (smokeT < 0) {
+            smokeT = 260.0
+            parts.add(Part(82.0 + rnd.nextDouble() * 28, top + 120, (rnd.nextDouble() - .5) * .008, -.03, .00002, 1300.0, hc(if (rnd.nextDouble() < .5) "#FFE27A" else "#FFB347"), s = 1.0))
+        }
+        val items = actors.sortedBy { actorPos(it); it.y }
+        for (a in items) drawActor(a, dt, wh)
     }
 
     /** The foreman (the mason on the storey) says something; it stays until replaced. */
@@ -937,7 +972,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         }
         for (bd2 in birds) if (hypot(bd2.x - x, bd2.y - y) < 14) { birds.forEach { it.vy = -.05; it.v = .05 }; onSound("bird"); return }
         if (place != "tower") {
-            val top = G + 8 - 150 + cam
+            val top = if (place == "kilnroom") cam - 20 else G + 8 - 150 + cam
             if (y > top + 40 && y < top + 150 && abs(x - CX) < 60) { onSound("ui_brick"); sign(if (place == "kiln") "砖窑" else "藏书楼", if (place == "kiln") "新词在这里烧成砖" else "查词的地方") }
             return
         }
