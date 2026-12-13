@@ -58,14 +58,14 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
     }
     // the archive stands where the tower would, in the same land; the cards are looked up in a panel below it
     val world = rememberWorld()
-    remember(world, lang) { world.place = "archive"; world.site = true; world.set(stageFor(model, lang, model.progress.done)); world.look(-140.0); 0 }
+    remember(world, lang) { world.place = "studyroom"; world.site = true; world.set(stageFor(model, lang, model.progress.done)); world.look(-64.0); 0 }
     Box(Modifier.fillMaxSize()) {
         TowerScene(world)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding().padding(bottom = up(3))) {
             Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
                 PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
                 Spacer(Modifier.weight(1f))
-                WoodTitle("${Langs.long(lang)}藏书楼", sub = results?.let { if (q.isBlank()) "词典" else "${it.size} 条" })
+                WoodTitle("${Langs.long(lang)}词典", sub = results?.let { if (q.isBlank()) "词典" else "${it.size} 条" })
                 Spacer(Modifier.weight(1f))
                 Spacer(Modifier.width(up(26)))
             }

@@ -95,8 +95,12 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
         else { pick = Pick.Span(r); sfx?.play(Sound.Page) }
     }
 
+    // reading at the window of the reading room
+    val world = rememberWorld()
+    remember(world) { world.place = "studyroom"; world.site = true; world.set(stageFor(model, model.progress.lang, model.progress.done)); 0 }
+    LaunchedEffect(Unit) { world.look(-8.0) }
     Box(Modifier.fillMaxSize()) {
-        DuskBackdrop(model.progress.lang)
+        TowerScene(world)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(6), top = up(4), bottom = up(3)), verticalAlignment = Alignment.CenterVertically) {
                 PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }

@@ -215,6 +215,15 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             birds.clear()
             return
         }
+        if (place == "studyroom") {
+            // the reading room: someone wanders with a book, someone browses the shelves, the pet naps on its cushion
+            val (r, _) = C.ramp[1]
+            actors.add(Actor("ground", C.sit.first, Pose(tool = "book"), x = 30.0, dir = 1, sp = .004, st = "walk", t = 1200.0).apply { lo = 14.0; hi = 70.0; fy = 222.0 })
+            actors.add(Actor("ground", r, Pose(tool = "book"), x = 150.0, dir = -1, sp = .005, st = "walk", t = 2600.0).apply { lo = 118.0; hi = 176.0; fy = 223.0 })
+            actors.add(Actor("pet", pet = C.pet, x = 88.0, dir = 1, sp = .01, st = "sit", t = 5000.0).apply { lo = 84.0; hi = 92.0; fy = 217.0 })
+            birds.clear()
+            return
+        }
         if (place != "tower") {
             // a few people about the place: one busy at it, one strolling, the pet, passers-by
             if (place == "kiln") {
@@ -719,7 +728,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         stepRepair()
         overlays.removeAll { it.kind != Overlay.HOLD && now - it.t > (if (it.kind == Overlay.SAY) 2300 else if (it.kind == Overlay.PLUS) 1200 else 2400) }
         if (trip != null) { drawTrip(wh); stepParts(dt); return }
-        if (place == "kilnroom") { drawRoom(dt, wh); stepParts(dt); return }
+        if (place == "kilnroom" || place == "studyroom") { drawRoom(dt, wh); stepParts(dt); return }
         drawSky(st.lang, 0.0)
         for (b in birds) {
             b.x += b.v * dt; b.y += b.vy * dt
@@ -773,10 +782,25 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     private fun drawRoom(dt: Double, wh: Double) {
         val l = st.lang
         val top = h5(cam)
-        draw(img("k_room_$l"), 0.0, top, 195.0, 210.0)
-        var y = top + 210
-        val bench = img("k_bench")
+        val study = place == "studyroom"
+        val rh = if (study) 240.0 else 210.0
+        draw(img(if (study) "s_room_$l" else "k_room_$l"), 0.0, top, 195.0, rh)
+        var y = top + rh
+        val bench = img(if (study) "s_desk" else "k_bench")
         while (y < wh) { draw(bench, 0.0, y, 195.0, 48.0); y += 48 }
+        if (study) {
+            // dust drifting in the sunbeam, steam off the tea on the desk
+            smokeT -= dt
+            if (smokeT < 0) {
+                smokeT = 300.0
+                val yy = 40 + rnd.nextDouble() * 160
+                parts.add(Part(20 + (yy - 20) * .6 + rnd.nextDouble() * 50, top + yy, .002 + rnd.nextDouble() * .003, -.002, 0.0, 4200.0, hc("#FFFBE0"), s = 1.0))
+                if (rnd.nextDouble() < .6) parts.add(Part(50.5 + rnd.nextDouble() * 2, top + 178, (rnd.nextDouble() - .5) * .004, -.008, 0.0, 1600.0, hc("#FFFFFF"), s = 1.0))
+            }
+            val items = actors.sortedBy { actorPos(it); it.y }
+            for (a in items) drawActor(a, dt, wh)
+            return
+        }
         // flames licking up inside the mouth, sparks rising into the hood
         val r = Random(floor(now / 110).toLong())
         for (i in 0 until 22) {
@@ -972,8 +996,8 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         }
         for (bd2 in birds) if (hypot(bd2.x - x, bd2.y - y) < 14) { birds.forEach { it.vy = -.05; it.v = .05 }; onSound("bird"); return }
         if (place != "tower") {
-            val top = if (place == "kilnroom") cam - 20 else G + 8 - 150 + cam
-            if (y > top + 40 && y < top + 150 && abs(x - CX) < 60) { onSound("ui_brick"); sign(if (place == "kiln") "砖窑" else "藏书楼", if (place == "kiln") "新词在这里烧成砖" else "查词的地方") }
+            val top = if (place == "kilnroom" || place == "studyroom") cam - 20 else G + 8 - 150 + cam
+            if (y > top + 40 && y < top + 150 && abs(x - CX) < 60) { onSound("ui_brick"); sign(if (place == "kiln" || place == "kilnroom") "砖窑" else "书房", if (place == "kiln" || place == "kilnroom") "新词在这里烧成砖" else "读文章、查词的地方") }
             return
         }
         val M = topFloor()

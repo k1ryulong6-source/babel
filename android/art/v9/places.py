@@ -323,9 +323,12 @@ def main():
     for lang in ('ja', 'es', 'en'):
         room, _ = kiln_room(lang)
         Image.fromarray(room).save(os.path.join(out, f'k_room_{lang}.png'), optimize=True)
+        room, _ = study_room(lang)
+        Image.fromarray(room).save(os.path.join(out, f's_room_{lang}.png'), optimize=True)
         Image.fromarray(kiln(lang)).save(os.path.join(out, f'p_kiln_{lang}.png'), optimize=True)
         Image.fromarray(archive(lang)).save(os.path.join(out, f'p_archive_{lang}.png'), optimize=True)
     Image.fromarray(bench()).save(os.path.join(out, 'k_bench.png'), optimize=True)
+    Image.fromarray(desk()).save(os.path.join(out, 's_desk.png'), optimize=True)
     for n, a in frames().items():
         Image.fromarray(a).save(os.path.join(out, f'ui_{n}.png'), optimize=True)
 
@@ -357,6 +360,21 @@ def kiln_room(lang):
             S.r(x + 1, y + 1, 16, 5, c)
             S.r(x + 1, y + 1, 16, 1, WALLB[0] if c != WALLB[0] else '#FFC8A0')
             S.r(x + 1, y + 5, 16, 1, WALLB[2] if c != WALLB[2] else WALLB[3])
+    # wear on the wall: chipped corners, a few scorched bricks, soot rising over the furnace
+    for _ in range(70):
+        x, y = int(rnd.randint(0, W)), int(rnd.randint(1, FLOOR // 7)) * 7 - 6
+        S.p(x, y, WALLB[3]); S.p(x + 1, y, WALLB[2])
+    for _ in range(26):
+        row = int(rnd.randint(0, FLOOR // 7)); off = (row % 2) * 9
+        x = int(rnd.randint(0, W // 18)) * 18 - off
+        S.r(x + 3, row * 7 + 2, 3 + int(rnd.randint(0, 5)), 2, WALLB[2] if rnd.rand() < .6 else '#F2AA80')
+    sa = S.a.astype(float)
+    for y in range(0, 130):
+        for x in range(150, 236):
+            t = (1 - abs(x - 192.5) / 44) * (1 - y / 130) * .55
+            if t > 0 and B4[y % 4][x % 4] < t * 1.6:
+                sa[y, x, :3] *= .74
+    S.a[:] = sa.clip(0, 255).astype(np.uint8)
     # timber frame: top beam and two posts
     S.box(-2, 0, W + 4, 26, WD[2], WD[0], WD[4])
     for x in range(10, W, 46):
@@ -378,6 +396,36 @@ def kiln_room(lang):
     S.box(wx + 6, wy + wh - 6, 12, 10, '#C8704E', '#E8946A', '#7A3A36')
     for k, c in enumerate(('#FF6F91', '#FFE27A', '#FF6F91')):
         S.disc(wx + 9 + k * 3, wy + wh - 10 - (k % 2) * 2, 2, 2, c)
+    # a red curtain gathered at the left of the window, glints on the panes
+    for y in range(wy - 6, wy + wh + 2):
+        k = (y - wy + 6) / (wh + 8)
+        w = int(9 + 7 * math.sin(k * math.pi) ** 2) if k < .55 else int(7 + 10 * (k - .55))
+        for i in range(w):
+            c = ['#FF8A78', '#E8483F', '#B8323E'][(i + (y // 6)) % 3 if i < w - 1 else 2]
+            S.p(wx - 6 + i, y, c)
+        S.p(wx - 6 + w, y, OL)
+    S.r(wx - 6, wy + 26, 14, 3, BRASS[1]); S.r(wx - 6, wy + 28, 14, 1, BRASS[3])
+    for gx, gy in ((wx + 40, wy + 4), (wx + 6, wy + 32), (wx + 44, wy + 34)):
+        for k in range(5):
+            S.p(gx + k, gy + k, NIGHT[3])
+    S.r(wx - 10, -2, ww + 20, 4, BRASS[2])
+    # cobweb in the corner under the beam
+    for k in range(12):
+        S.p(W - 4 - k, 26 + k // 2, '#C8B8C8'); S.p(W - 4 - k // 2, 26 + k, '#C8B8C8')
+    for k in range(4, 12, 4):
+        for i in range(k):
+            S.p(W - 4 - k + i // 2, 26 + k // 2 + i // 2, '#B0A0B8')
+    # a notice pinned to the wall: today's firing, with a red seal
+    S.box(298, 100, 34, 40, '#FFF8EA', '#FFFFFF', '#E2D4C0')
+    for k in range(5):
+        S.r(303, 108 + k * 6, 18 - (k % 3) * 4, 1, '#8A7A8E')
+    S.disc(324, 131, 4, 4, '#E8483F'); S.p(323, 130, '#FF8A78')
+    S.r(314, 98, 3, 3, BRASS[2])
+    # a hank of rope and a straw bundle hanging on the post
+    for k in range(14):
+        a2 = k / 14 * math.tau
+        S.disc(282 + math.cos(a2) * 7, 168 + math.sin(a2) * 9, 1.4, 1.4, '#D9A066' if k % 2 else '#B9814E')
+    S.r(280, 156, 3, 4, WD[4])
     # drying shelves (left, under the window): clay bricks
     for k, py in enumerate((180, 232, 284, 336)):
         S.box(10, py, 100, 6, WD[1], WD[0], WD[3])
@@ -485,6 +533,39 @@ def kiln_room(lang):
             S.r(x + 1, y, 58, 13, c); S.r(x + 1, y, 58, 1, '#F0C8A0' if c == '#D8A47E' else '#D8A47E')
             S.r(x + 1, y + 12, 58, 1, '#8A5E52')
     S.r(0, FLOOR, W, 2, OL)
+    # rivets round the iron arch
+    for k in range(15):
+        ang = math.pi + k / 14 * math.pi
+        rx, ry = cx + math.cos(ang) * (mw / 2 + 5), acy + math.sin(ang) * (mw / 2 + 5)
+        S.p(int(rx), int(ry), IRON[0]); S.p(int(rx) + 1, int(ry) + 1, IRON[3])
+    for y in range(acy, mbot, 10):
+        for x in (cx - mw // 2 - 6, cx + mw // 2 + 5):
+            S.p(x, y, IRON[0]); S.p(x + 1, y + 1, IRON[3])
+    # embers spilled on the hearth step
+    for k in range(14):
+        x = cx - 40 + int(rnd.randint(0, 80)); y = FLOOR - 7 + int(rnd.randint(0, 3))
+        S.p(x, y, FIRE[1] if k % 3 == 0 else FIRE[3]); S.p(x + 1, y, FIRE[4])
+    # a water bucket by the shelves: staves, iron hoops, water on top
+    bx, by = 88, FLOOR - 22
+    S.box(bx, by, 20, 22, '#C98A4E', '#E0A866', '#7A4632')
+    for x in range(bx + 4, bx + 18, 4):
+        S.r(x, by + 2, 1, 18, '#A8703E')
+    S.r(bx, by + 5, 20, 2, IRON[2]); S.r(bx, by + 16, 20, 2, IRON[2]); S.r(bx + 1, by + 5, 18, 1, IRON[1])
+    S.r(bx + 2, by + 1, 16, 2, '#5FB4D4'); S.r(bx + 4, by + 1, 6, 1, '#BFEFFA')
+    S.r(bx - 2, by - 6, 1, 7, IRON[2]); S.r(bx + 21, by - 6, 1, 7, IRON[2]); S.r(bx - 2, by - 7, 24, 1, IRON[2])
+    # a broom leaning on the right post
+    for k in range(70):
+        S.r(262 + k * 14 // 70, FLOOR - 92 + k, 2, 1, '#B07844')
+    for i in range(9):
+        for k in range(16):
+            S.p(270 + i + k // 5, FLOOR - 18 + k, '#F4D68E' if (i + k // 3) % 3 else '#D2A35A')
+    S.r(270, FLOOR - 21, 11, 3, '#E8483F')
+    # straw scattered on the floor
+    for _ in range(40):
+        x = int(rnd.randint(0, W)); y = FLOOR + 3 + int(rnd.randint(0, H - FLOOR - 6))
+        d = 1 if rnd.rand() < .5 else -1
+        for k in range(3):
+            S.p(x + k, y + (k * d if rnd.rand() < .5 else 0), '#F4D68E' if k else '#D2A35A')
     # warm light on the wall around the furnace: two crisp bands, no fog
     a = S.a.astype(float)
     for y in range(0, FLOOR):
@@ -539,7 +620,328 @@ def frames():
         'tile': frame('#FFF6E2', '#FFFFFF', '#E8946A', '#B8543E'),
         'tile_ok': frame('#A6E68A', '#D8FFC0', '#4FA85A', '#2E7A3E'),
         'tile_bad': frame('#FFC2B2', '#FFE6DC', '#D9504A', '#9A2E34'),
+        'book': book_frame(),
     }
+
+
+def book_frame():
+    """A clothbound book lying on the table: a blue spine with gold bands on the left, cream pages with their edges
+    showing along the bottom and right."""
+    S = P(36, 40)
+    S.r(1, 0, 34, 40, OL); S.r(0, 1, 36, 38, OL)
+    S.r(1, 1, 34, 38, '#3E6BBE')                         # the cover, showing round the pages
+    S.r(1, 1, 34, 1, '#6E92D8')
+    S.r(10, 3, 23, 30, '#FFF8EA')                       # the page block
+    S.r(10, 3, 23, 1, '#FFFFFF')
+    for y in (33, 35):
+        S.r(10, y, 24, 1, '#E8DCC8'); S.r(10, y + 1, 24, 1, '#FFF8EA')
+    for x in (33,):
+        S.r(x, 3, 1, 32, '#E8DCC8')
+    S.r(2, 1, 7, 38, '#2E4E98')                         # spine
+    S.r(2, 1, 1, 38, '#6E92D8')
+    for y in (4, 34):
+        S.r(2, y, 7, 2, '#FFD45A'); S.r(2, y + 1, 7, 1, '#E0A436')
+    S.r(1, 37, 34, 2, '#24407E')
+    return S.a
+
+
+# ------------------------------------------------------------------------------------------------ study room (v0.6c)
+SAGE = ['#E4EDCF', '#C8D8AE', '#A9C08E', '#86A276']           # morning-lit plaster
+WAL = ['#C98A5A', '#A86A44', '#86503A', '#623A30']            # walnut
+SKYM = ['#CFEFFF', '#E6F6FF', '#FFF4D8', '#FFE6B0']           # morning sky, top to horizon
+SUN = '#FFF6D2'
+
+
+def study_room(lang):
+    """The reading room in the morning: tall walnut bookcases packed with books, a big arched window letting a beam of
+    sunlight across the floor, a reading desk with a lamp and an open book, the card catalogue, a rug, plants. Each
+    language hangs its own thing on the wall. 390x480, floor line at FLOOR."""
+    W, H = 390, 480
+    FLOOR = 420
+    S = P(W, H)
+    rnd = np.random.RandomState(11)
+    # plaster wall with a soft vertical texture, walnut wainscot below
+    S.r(0, 0, W, FLOOR, SAGE[1])
+    for _ in range(500):
+        x, y = int(rnd.randint(0, W)), int(rnd.randint(0, FLOOR))
+        S.r(x, y, 1 + int(rnd.randint(0, 3)), 1, SAGE[0] if rnd.rand() < .5 else SAGE[2])
+    wy0 = FLOOR - 74
+    S.box(-2, wy0, W + 4, 74, WAL[1], WAL[0], WAL[3])
+    for x in range(6, W, 48):
+        S.box(x, wy0 + 10, 40, 54, WAL[2], WAL[1], WAL[3]); S.r(x + 3, wy0 + 13, 34, 1, WAL[1])
+    S.box(-2, wy0 - 4, W + 4, 6, WAL[0], '#FFD8A8', WAL[2])
+    # ceiling beam with hanging plants
+    S.box(-2, 0, W + 4, 18, WAL[2], WAL[1], WAL[3])
+    for x in range(14, W, 52):
+        S.p(x, 8, BRASS[1]); S.p(x + 1, 9, BRASS[3])
+    def hanging_plant(x, y):
+        S.r(x + 5, 18, 1, y - 18, '#8A7A6A')
+        S.box(x, y, 12, 9, '#E8946A', '#F7B48A', '#A8543E')
+        for k in range(9):
+            lx = x + 1 + k * 1.3; ly = y + 4 + (k * 7 % 5) * 3
+            S.r(int(lx), int(ly), 2, 3 + k % 3, '#4FA85A' if k % 2 else '#7CC46A')
+        S.disc(x + 6, y - 1, 6, 3, '#4FA85A'); S.disc(x + 4, y - 2, 3, 2, '#8AD47A')
+    # ---- the arched window (left), morning sky, a branch with leaves
+    wx, wy, ww, wh = 20, 40, 112, 190
+    acy = wy + ww // 2
+    def inw(x, y, r):
+        dx = x - (wx + ww / 2) + .5
+        return abs(dx) <= r and y <= wy + wh and not (y < acy and dx * dx + (y - acy) ** 2 > r * r)
+    for y in range(wy - 8, wy + wh + 8):
+        for x in range(wx - 8, wx + ww + 8):
+            if inw(x, y, ww / 2 + 7):
+                S.p(x, y, OL)
+            if inw(x, y, ww / 2 + 6):
+                S.p(x, y, WAL[1] if inw(x, y, ww / 2 + 3) else WAL[0])
+    for y in range(wy - 2, wy + wh):
+        for x in range(wx, wx + ww):
+            if inw(x, y, ww / 2 - 1):
+                v = (y - wy) / wh
+                c = SKYM[min(3, int(v * 4 + B4[y % 4][x % 4] * .9 - .2))] if v > 0 else SKYM[0]
+                S.p(x, y, c)
+    # far hills and a sun low on the horizon
+    for x in range(wx, wx + ww):
+        hh = int(14 + 6 * math.sin(x * .07) + 4 * math.sin(x * .19 + 1))
+        for y in range(wy + wh - hh, wy + wh):
+            if inw(x, y, ww / 2 - 1):
+                S.p(x, y, '#A9D08E' if y < wy + wh - hh + 2 else '#86B878')
+    S.disc(wx + 78, wy + wh - 30, 9, 9, SUN); S.disc(wx + 78, wy + wh - 30, 6, 6, '#FFFFFF')
+    # a branch reaching in from the top right
+    for k in range(60):
+        bx = wx + ww - 4 - k; by = wy + 30 + int(k * .35 + 3 * math.sin(k * .2))
+        if inw(bx, by, ww / 2 - 1):
+            S.r(bx, by, 1, 2, '#6A4A3E')
+        if k % 9 == 4 and k < 56:
+            for (ox, oy, rr) in ((0, -5, 5), (-4, 3, 4), (4, 4, 4), (-1, 0, 4)):
+                if inw(bx + ox, by + oy, ww / 2 - 4):
+                    S.disc(bx + ox, by + oy, rr, rr * .8, '#4F9E56')
+            for (ox, oy, rr) in ((-1, -6, 3), (-4, 2, 2.4), (3, 3, 2.4)):
+                if inw(bx + ox, by + oy, ww / 2 - 4):
+                    S.disc(bx + ox, by + oy, rr, rr * .8, '#7CC46A')
+            S.p(bx - 2, by - 8, '#C8F0A8'); S.p(bx - 5, by + 1, '#C8F0A8')
+    # mullions
+    mx = wx + ww // 2
+    for y in range(wy - 6, wy + wh):
+        if inw(mx, y, ww / 2):
+            S.r(mx - 1, y, 3, 1, WAL[2]); S.p(mx - 1, y, WAL[1])
+    for yy in (wy + 70, wy + 130):
+        S.r(wx, yy, ww, 3, WAL[2]); S.r(wx, yy, ww, 1, WAL[1])
+    # glints
+    for gx, gy in ((wx + 16, wy + 82), (wx + 70, wy + 140), (wx + 20, wy + 146)):
+        for k in range(7):
+            S.p(gx + k, gy - k, '#FFFFFF')
+    # sill
+    S.box(wx - 12, wy + wh + 2, ww + 24, 8, WAL[0], '#FFD8A8', WAL[2])
+    # a cork board of word cards pinned under the window
+    kx, ky = 26, 252
+    S.box(kx, ky, 104, 70, WAL[1], WAL[0], WAL[3])
+    S.r(kx + 4, ky + 4, 96, 62, '#D9A86E')
+    for _ in range(160):
+        S.p(kx + 4 + int(rnd.randint(0, 96)), ky + 4 + int(rnd.randint(0, 62)), '#C8945A' if rnd.rand() < .6 else '#E8BC86')
+    for (x, y, w, h, c, pin) in ((8, 8, 26, 18, '#FFF8EA', '#E8483F'), (40, 6, 24, 20, '#FFF2A8', '#4F7BD8'), (70, 10, 24, 16, '#FFFFFF', '#4FA85A'),
+                                  (12, 34, 22, 22, '#D8F0FF', '#F2A93A'), (42, 34, 28, 18, '#FFF8EA', '#E86A9A'), (76, 32, 18, 24, '#FFE0E8', '#E8483F')):
+        S.r(kx + x + 1, ky + y + 1, w, h, '#8A5E40')
+        S.r(kx + x, ky + y, w, h, c)
+        for k in range(2):
+            S.r(kx + x + 3, ky + y + 6 + k * 5, w - 6 - k * 4, 1, '#8A7A8E')
+        S.r(kx + x + w // 2 - 1, ky + y - 1, 3, 3, pin); S.p(kx + x + w // 2 - 1, ky + y - 1, '#FFFFFF')
+    # ---- reading desk under the window: lamp, open book, stack of books, ink, a cup of tea
+    dx0, dy = 12, FLOOR - 52
+    S.box(dx0, dy, 140, 10, WAL[1], WAL[0], WAL[3])
+    S.box(dx0 + 4, dy + 9, 10, FLOOR - dy - 9, WAL[2], WAL[1], WAL[3]); S.box(dx0 + 126, dy + 9, 10, FLOOR - dy - 9, WAL[2], WAL[1], WAL[3])
+    S.box(dx0 + 14, dy + 9, 112, 14, WAL[2], WAL[1], WAL[3]); S.box(dx0 + 62, dy + 13, 16, 6, BRASS[2], BRASS[0], BRASS[3])
+    # banker's lamp
+    lx = dx0 + 22
+    S.box(lx + 6, dy - 26, 3, 26, BRASS[2], BRASS[0], BRASS[3]); S.box(lx, dy - 3, 16, 4, BRASS[2], BRASS[0], BRASS[3])
+    for k in range(9):
+        S.r(lx - 4 + k // 2, dy - 34 + k, 24 - k, 1, OL)
+        S.r(lx - 3 + k // 2, dy - 34 + k, 22 - k, 1, '#4FA85A' if k > 1 else '#8AD47A')
+    S.r(lx - 1, dy - 26, 18, 1, '#FFF6C8')
+    # open book
+    bx = dx0 + 50
+    for side in (0, 1):
+        S.box(bx + side * 22, dy - 6, 23, 7, '#FFF8EA', '#FFFFFF', '#E2D4C0')
+        for k in range(3):
+            S.r(bx + side * 22 + 4, dy - 4 + k * 2 - 1, 14, 1, '#B8A8B8')
+    S.r(bx + 22, dy - 7, 1, 8, '#C8B8A0'); S.r(bx + 10, dy - 6, 1, 10, '#E8483F')
+    # stack of books
+    for k, (c, w) in enumerate((('#4F7BD8', 30), ('#E8483F', 26), ('#F2A93A', 28))):
+        S.box(dx0 + 102 + (k % 2) * 2, dy - 7 - k * 7, w, 8, c, None, None); S.r(dx0 + 103 + (k % 2) * 2, dy - 6 - k * 7, w - 2, 1, '#FFFFFF')
+        S.r(dx0 + 104 + (k % 2) * 2 + w - 8, dy - 5 - k * 7, 3, 4, BRASS[1])
+    # cup with steam left for the app; ink pot and quill
+    S.box(dx0 + 84, dy - 9, 10, 10, '#FFFFFF', None, '#D8D4E4'); S.r(dx0 + 94, dy - 7, 2, 4, OL); S.r(dx0 + 85, dy - 8, 8, 1, '#A8703E')
+    S.box(dx0 + 4, dy - 8, 9, 9, '#3E4A72', '#6E82B0', OL)
+    for k in range(14):
+        S.p(dx0 + 9 + k // 2, dy - 9 - k, '#FFFFFF' if k > 4 else '#C8C8D8')
+    # ---- the card catalogue (centre), many little brass-handled drawers
+    cx0, cy0 = 158, FLOOR - 112
+    S.box(cx0, cy0, 56, 112, WAL[1], WAL[0], WAL[3])
+    S.box(cx0 - 3, cy0 - 6, 62, 8, WAL[0], '#FFD8A8', WAL[2])
+    for r_ in range(6):
+        for c_ in range(3):
+            x, y = cx0 + 4 + c_ * 16, cy0 + 6 + r_ * 17
+            S.box(x, y, 16, 15, WAL[2], WAL[1], WAL[3])
+            S.r(x + 5, y + 4, 6, 4, '#FFF8EA'); S.r(x + 6, y + 9, 4, 2, BRASS[1]); S.p(x + 6, y + 10, BRASS[3])
+    # one drawer pulled out with cards in it
+    S.box(cx0 + 20, cy0 + 40, 18, 9, WAL[1], WAL[0], WAL[3])
+    for k in range(5):
+        S.r(cx0 + 23 + k * 3, cy0 + 36 + (k % 2), 2, 5, '#FFF8EA')
+    # a globe on top
+    S.disc(cx0 + 28, cy0 - 20, 11, 11, OL); S.disc(cx0 + 28, cy0 - 20, 10, 10, '#5FB4D4')
+    for (gx, gy, rx, ry) in ((-4, -4, 4, 3), (3, 2, 4, 5), (-5, 5, 2, 2)):
+        S.disc(cx0 + 28 + gx, cy0 - 20 + gy, rx, ry, '#7CC46A')
+    S.r(cx0 + 22, cy0 - 26, 3, 2, '#FFFFFF')
+    for k in range(26):
+        a2 = math.pi * .75 + k / 25 * math.pi * 1.1
+        S.p(int(cx0 + 28 + math.cos(a2) * 13), int(cy0 - 20 + math.sin(a2) * 13), BRASS[2])
+    S.box(cx0 + 22, cy0 - 7, 12, 3, BRASS[2], BRASS[0], BRASS[3])
+    # ---- the language's own thing on the wall, above the catalogue
+    if lang == 'ja':
+        # hanging scroll with an ink stroke and a red seal
+        S.r(cx0 + 4, 24, 48, 4, WAL[3]); S.r(cx0 + 27, 18, 2, 6, '#8A7A6A')
+        S.box(cx0 + 8, 28, 40, 120, '#FFF8EA', '#FFFFFF', '#E2D4C0')
+        S.r(cx0 + 8, 28, 40, 10, '#6E82B0'); S.r(cx0 + 8, 138, 40, 10, '#6E82B0')
+        for k in range(40):
+            t = k / 40
+            S.r(int(cx0 + 24 + 6 * math.sin(t * 5)), int(48 + t * 70), 3 - int(t * 2), 2, '#2E2A3E')
+        S.r(cx0 + 18, 60, 14, 2, '#2E2A3E'); S.r(cx0 + 34, 92, 6, 2, '#2E2A3E')
+        S.r(cx0 + 36, 120, 5, 5, '#E8483F')
+        S.r(cx0 + 4, 148, 48, 4, WAL[3])
+    elif lang == 'es':
+        # a panel of blue-and-white azulejos
+        S.box(cx0 - 2, 40, 60, 92, '#FFFFFF', None, None)
+        for r_ in range(5):
+            for c_ in range(3):
+                x, y = cx0 + 1 + c_ * 18, 43 + r_ * 17
+                S.r(x, y, 17, 16, '#F6FAFF')
+                S.disc(x + 8.5, y + 8, 5, 5, '#3E6BBE'); S.disc(x + 8.5, y + 8, 2.5, 2.5, '#FFD45A')
+                for q in ((0, 0), (16, 0), (0, 15), (16, 15)):
+                    S.r(x + q[0] - (q[0] > 0), y + q[1] - (q[1] > 0), 2, 2, '#3E6BBE')
+                S.r(x + 7, y + 1, 3, 2, '#8AB0E8'); S.r(x + 7, y + 13, 3, 2, '#8AB0E8')
+    else:
+        # a framed old map and a wall clock
+        S.box(cx0, 36, 56, 44, BRASS[2], BRASS[0], BRASS[3])
+        S.r(cx0 + 4, 40, 48, 36, '#F6E6C0')
+        for (gx, gy, rx, ry) in ((16, 14, 8, 6), (34, 22, 10, 7), (24, 30, 5, 3)):
+            S.disc(cx0 + 4 + gx, 40 + gy, rx, ry, '#C8B07A')
+        for k in range(12):
+            S.p(cx0 + 10 + k * 3, 50 + int(4 * math.sin(k)), '#E8483F')
+        S.disc(cx0 + 28, 112, 15, 15, OL); S.disc(cx0 + 28, 112, 14, 14, WAL[1]); S.disc(cx0 + 28, 112, 11, 11, '#FFF8EA')
+        S.r(cx0 + 28, 103, 1, 9, OL); S.r(cx0 + 28, 112, 6, 1, OL); S.disc(cx0 + 28, 112, 1.5, 1.5, '#E8483F')
+    hanging_plant(200, 40)
+    # ---- tall bookcases (right) with a rolling ladder
+    bx0, bx1, by0 = 226, W + 2, 24
+    S.box(bx0, by0, bx1 - bx0, FLOOR - by0, WAL[2], WAL[1], WAL[3])
+    S.box(bx0 - 4, by0 - 4, bx1 - bx0 + 8, 10, WAL[1], WAL[0], WAL[3])
+    shelves = list(range(by0 + 6, FLOOR - 10, 56))
+    for k, sy in enumerate(shelves):
+        top, bot = sy, sy + 46
+        S.r(bx0 + 5, top, bx1 - bx0 - 10, bot - top, WAL[3])
+        S.r(bx0 + 5, top, bx1 - bx0 - 10, 2, '#4A2A28')
+        x = bx0 + 7
+        while x < bx1 - 10:
+            r = rnd.rand()
+            if r < .06:                                # a small gap with a pot or bookend
+                if rnd.rand() < .5:
+                    S.box(x + 1, bot - 9, 9, 9, '#E8946A', '#F7B48A', '#A8543E'); S.disc(x + 5, bot - 12, 5, 4, '#4FA85A'); S.disc(x + 4, bot - 13, 2, 2, '#8AD47A')
+                else:
+                    S.box(x + 1, bot - 12, 8, 12, BRASS[2], BRASS[0], BRASS[3])
+                x += 12
+                continue
+            if r < .12 and x < bx1 - 30:               # a few lying flat
+                for j in range(3):
+                    c = BOOKS[int(rnd.randint(0, len(BOOKS)))]
+                    S.box(x, bot - 6 - j * 5, 22 - j * 2, 6, c, None, None); S.r(x + 1, bot - 5 - j * 5, 20 - j * 2, 1, '#FFFFFF')
+                x += 24
+                continue
+            w = 4 + int(rnd.randint(0, 4)); h = 26 + int(rnd.randint(0, 16))
+            c = BOOKS[int(rnd.randint(0, len(BOOKS)))]
+            if rnd.rand() < .25:
+                c = ['#6A4A6E', '#3E4A72', '#86503A', '#2E6A5A'][int(rnd.randint(0, 4))]
+            S.r(x, bot - h, w + 1, h, OL)
+            S.r(x + 1, bot - h + 1, w - 1, h - 1, c)
+            S.r(x + 1, bot - h + 1, 1, h - 1, '#FFFFFF' if c in BOOKS[:3] else hx_l(c))
+            if rnd.rand() < .6:
+                S.r(x + 1, bot - h + 5, w - 1, 1, BRASS[1]); S.r(x + 1, bot - 6, w - 1, 1, BRASS[1])
+            if rnd.rand() < .3:
+                S.r(x + 2, bot - h + 10, max(1, w - 3), 6, '#FFF8EA')
+            x += w + 1
+        S.box(bx0 + 3, bot, bx1 - bx0 - 6, 6, WAL[1], WAL[0], WAL[3])
+    S.box(bx0, by0, 6, FLOOR - by0, WAL[1], WAL[0], WAL[3])
+    # ladder: rail near the top, leaning to the floor
+    S.r(bx0, by0 + 8, bx1 - bx0, 2, BRASS[2]); S.r(bx0, by0 + 8, bx1 - bx0, 1, BRASS[0])
+    for side in (0, 18):
+        for k in range(FLOOR - by0 - 12):
+            x = 300 + side + k * 22 // (FLOOR - by0)
+            S.r(x, by0 + 10 + k, 3, 1, WAL[1]); S.p(x, by0 + 10 + k, WAL[0]); S.p(x + 2, by0 + 10 + k, WAL[3])
+    for y in range(by0 + 30, FLOOR - 4, 22):
+        k = y - by0 - 10
+        x = 300 + k * 22 // (FLOOR - by0)
+        S.r(x + 3, y, 15, 3, WAL[1]); S.r(x + 3, y, 15, 1, WAL[0])
+    S.disc(302 + 22, FLOOR - 2, 3, 3, BRASS[2]); S.disc(320 + 22, FLOOR - 2, 3, 3, BRASS[2])
+    # ---- floor: oak planks in herringbone-ish courses, a red rug
+    S.r(0, FLOOR, W, H - FLOOR, '#C98A5A')
+    for row, y in enumerate(range(FLOOR + 1, H, 10)):
+        off = (row * 23) % 60
+        for x in range(-off, W, 60):
+            c = ['#E8B47E', '#D9A066', '#C98A5A'][(x // 60 + row) % 3]
+            S.r(x + 1, y, 58, 9, c); S.r(x + 1, y, 58, 1, '#F6CC98'); S.r(x + 1, y + 8, 58, 1, '#A8703E')
+    S.r(0, FLOOR, W, 2, OL)
+    rx0, ry0, rw, rh = 60, FLOOR + 22, 270, 34
+    S.box(rx0, ry0, rw, rh, '#C8404A', '#E8686A', '#8A2A3A')
+    S.r(rx0 + 5, ry0 + 5, rw - 10, rh - 10, '#E8B060')
+    S.r(rx0 + 7, ry0 + 7, rw - 14, rh - 14, '#C8404A')
+    for k in range(rx0 + 20, rx0 + rw - 20, 22):
+        for d in range(5):
+            S.p(k + d, ry0 + 17 - d, '#FFD45A'); S.p(k + d, ry0 + 17 + d, '#FFD45A'); S.p(k + 10 - d, ry0 + 17 - d, '#FFD45A'); S.p(k + 10 - d, ry0 + 17 + d, '#FFD45A')
+    for x in range(rx0 - 2, rx0 + rw + 2, 3):
+        S.r(x, ry0 - 2, 1, 2, '#F6E6C0'); S.r(x, ry0 + rh, 1, 2, '#F6E6C0')
+    # a cushion for the pet by the desk
+    S.disc(176, FLOOR + 10, 16, 5, OL); S.disc(176, FLOOR + 10, 15, 4, '#8A5AC8'); S.disc(172, FLOOR + 8, 7, 2, '#B48AE8')
+    # ---- the sunbeam: a slanted shaft from the window across the floor, lighter by dithering
+    a = S.a.astype(float)
+    sun = np.array([255, 248, 214.])
+    for y in range(wy + 20, H):
+        for x in range(W):
+            # shaft bounded by two lines leaving the window going down-right
+            u0 = wx + 10 + (y - wy) * .55; u1 = wx + ww - 10 + (y - wy) * .75
+            if u0 <= x <= u1 and a[y, x, 3]:
+                if inw(x, y, ww / 2 + 7):
+                    continue
+                edge = min(x - u0, u1 - x)
+                t = .2 if edge > 8 else (.2 if B4[y % 4][x % 4] < edge / 8 else 0)
+                if t:
+                    a[y, x, :3] += (sun - a[y, x, :3]) * t
+    # corners a touch darker (crisp, two steps)
+    for y in range(H):
+        for x in range(W):
+            d = max(abs(x - 150) / 260, abs(y - 260) / 300)
+            if d > .82:
+                a[y, x, :3] *= .9 if d < .9 or B4[y % 4][x % 4] < .5 else .84
+    return a.clip(0, 255).astype(np.uint8), FLOOR
+
+
+def hx_l(c):
+    r, g, b = (int(c[i:i + 2], 16) for i in (1, 3, 5))
+    return '#%02X%02X%02X' % tuple(int(v + (255 - v) * .35) for v in (r, g, b))
+
+
+def desk(W=390, H=96):
+    """Below the reading room: the green leather top of the big library table, tileable vertically."""
+    S = P(W, H)
+    S.r(0, 0, W, H, '#3E7A5A')
+    rnd = np.random.RandomState(4)
+    for _ in range(260):
+        x, y = int(rnd.randint(0, W)), int(rnd.randint(0, H))
+        S.r(x, y, 1 + int(rnd.randint(0, 2)), 1, '#4A8A66' if rnd.rand() < .6 else '#346A4E')
+    for y in range(0, H, 48):
+        S.r(0, y, W, 1, '#5E9A76')
+    # tooled gold line along both edges
+    for x in (8, W - 10):
+        S.r(x, 0, 2, H, '#C8A048'); S.r(x, 0, 1, H, '#F2D27A')
+    for y in range(0, H, 12):
+        S.p(4, y + 4, '#C8A048'); S.p(W - 5, y + 4, '#C8A048')
+    return S.a
 
 
 if __name__ == '__main__':

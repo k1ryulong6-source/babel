@@ -185,7 +185,7 @@ object People {
         // behind the body
         if (o.tool == "parasol") {
             val cx = -7; val cy = -37 + by
-            g.l(3, -20 + by, cx, cy + 2, hx("#A06A44"))
+            g.l(3, -18 + by, cx, cy + 2, hx("#A06A44"))
             for (x in -17..17) {
                 val h = jr(9 * sqrt(1 - (x / 17.6) * (x / 17.6)))
                 val seg = ((x + 17 + tw * 3) % 14 + 14) % 14
@@ -198,10 +198,10 @@ object People {
         }
         if (o.load > 0) {
             val s = intArrayOf(0, 1, 0, -1)[tw % 4]
-            g.r(-16, -8 + by, 12, 2, hx("#B07844")); g.l(-7, -24 + by, -7, -8 + by, hx("#8A5A3A"), 2); g.l(-15, -9 + by, -7, -20 + by, hx("#8A5A3A"))
+            g.r(-16, -6 + by, 12, 2, hx("#B07844")); g.l(-7, -22 + by, -7, -6 + by, hx("#8A5A3A"), 2); g.l(-15, -7 + by, -7, -18 + by, hx("#8A5A3A"))
             val b = if (o.bc != 0) o.bc else hx("#DB7148")
             for (i in 0 until o.load) {
-                val y = -12 - i * 4 + by; val x = -16 + (if (i > 1) s else 0)
+                val y = -10 - i * 4 + by; val x = -16 + (if (i > 1) s else 0)
                 for (q in intArrayOf(0, 5)) {
                     g.r(x + q, y, 5, 4, b); g.r(x + q, y, 5, 1, if (o.bl != 0) o.bl else lt(b)); g.r(x + q, y + 3, 5, 1, dk(b, .35))
                     g.p(x + q + 4, y + 1, dk(b, .2)); g.p(x + q + 4, y + 2, dk(b, .2))
@@ -213,39 +213,39 @@ object People {
         when {
             R.cut == "dress" -> {
                 val w = if (o.spin) 11.0 else 9.0
-                for (j in 0 until 13) {
-                    val hw = 3.5 + j * (w - 3.5) / 12
-                    val sway = if (j > 7) intArrayOf(0, 1, 0, -1)[tw % 4] else 0
-                    val fl = j == 6 || j == 7 || j >= 11
+                for (j in 0 until 11) {
+                    val hw = 3.5 + j * (w - 3.5) / 10
+                    val sway = if (j > 6) intArrayOf(0, 1, 0, -1)[tw % 4] else 0
+                    val fl = j == 5 || j == 6 || j >= 9
                     var i = -floor(hw).toInt()
                     while (i <= hw) {
                         val e = i / hw
                         val wave = fl && ((i + 40 + tw) % 4 < 2)
                         var c: Int? = if (fl) (if (wave) lt(T, .55) else T1) else if (e < -.45) T1 else if (e > .5) T2 else T
                         if (!fl && (i + j * 2 + 60) % 7 == 0 && j % 3 == 1) c = WHITE
-                        if (j == 12 && !wave) c = null
-                        if (c != null) g.p(i + sway, -13 + j, c)
+                        if (j == 10 && !wave) c = null
+                        if (c != null) g.p(i + sway, -11 + j, c)
                         i++
                     }
                 }
                 g.r(-3, 0, 3, 1, EYE); g.r(2, 0, 3, 1, EYE)
             }
             R.cut == "kimono" -> {
-                for (j in 0 until 9) { val a = -5; val b = 5 + (if (j > 5) 1 else 0); for (i in a..b) g.p(i, -9 + j, if (i < -3) T1 else if (i > 3) T2 else T) }
-                g.l(1, -9, -1, -1, T2)
-                R.pat?.let { pt -> for ((x, y) in listOf(-3 to -3, 3 to -5, 2 to -2, -2 to -7)) { g.p(x, y, pt); g.p(x + 1, y, pt); g.p(x, y - 1, pt) } }
+                for (j in 0 until 7) { val a = -5; val b = 5 + (if (j > 4) 1 else 0); for (i in a..b) g.p(i, -7 + j, if (i < -3) T1 else if (i > 3) T2 else T) }
+                g.l(1, -7, -1, -1, T2)
+                R.pat?.let { pt -> for ((x, y) in listOf(-3 to -3, 3 to -5, 2 to -2, -2 to -6)) { g.p(x, y, pt); g.p(x + 1, y, pt); g.p(x, y - 1, pt) } }
                 val f = listOf(intArrayOf(-4, 2), intArrayOf(-3, 1), intArrayOf(-2, 0), intArrayOf(-3, 3)).getOrElse(leg) { intArrayOf(-4, 2) }
                 for (x in f) { g.r(x, 0, 3, 1, WHITE); g.p(x + 3, 0, hx("#C0504A")) }
             }
             sit -> {
                 val s = if (o.sit == 1) 1 else 0
-                g.r(-4, -8, 9, 4, L); g.r(-4, -5, 9, 1, L2); g.r(5, -8, 4, 6 + s, L); g.r(8, -8, 1, 6 + s, L2); g.r(1, -5, 3, 5 - s, L2)
+                g.r(-4, -6, 9, 4, L); g.r(-4, -3, 9, 1, L2); g.r(5, -6, 4, 4 + s, L); g.r(8, -6, 1, 4 + s, L2); g.r(1, -3, 3, 3 - s, L2)
                 shoe(5, -1 + s); shoe(1, 1 - s)
             }
             else -> {
                 val F = arrayOf(intArrayOf(-4, 0, 1, 0), intArrayOf(-6, -1, 3, 0), intArrayOf(-3, 0, -1, -1), intArrayOf(-2, 0, 4, -1))[leg.coerceIn(0, 3)]
                 val (ax, ay, bx, bye) = F.toList()
-                g.r(ax, -8, 4, 7 + ay, L2); g.r(bx, -8, 4, 7 + bye, L); g.r(bx, -8, 1, 7 + bye, lt(L, .2)); shoe(ax, ay); shoe(bx, bye)
+                g.r(ax, -6, 4, 5 + ay, L2); g.r(bx, -6, 4, 5 + bye, L); g.r(bx, -6, 1, 5 + bye, lt(L, .2)); shoe(ax, ay); shoe(bx, bye)
             }
         }
         // back arm
@@ -254,19 +254,19 @@ object People {
             g.l(x0, y0, mx, my, c, 3); g.l(mx, my, x1, y1, c, 3); g.l(x0 + 1, y0 + 1, x1 + 1, y1 + 1, c2)
             g.r(x1 - 1, y1 - 1, 3, 3, SKIN); g.p(x1 + 1, y1 + 1, hand)
         }
-        fun h2(h: Pair<Float, Float>) = (h.first * 2.0) to (h.second * 2.0 + by)
+        fun h2(h: Pair<Float, Float>) = (h.first * 2.0) to (h.second * 2.0 + by + 2)
         val B = h2(o.b ?: (-3.2f to -4.6f))
-        limb(-4.0, -14.0 + by, B.first, B.second, T2, T3, SKIN3)
+        limb(-4.0, -12.0 + by, B.first, B.second, T2, T3, SKIN3)
         // torso
-        val ty = -16 + by
-        for (j in 0 until 9) for (i in -5..5) { if (j == 0 && abs(i) > 4) continue; g.p(i, ty + j, if (i < -2) T1 else if (i > 3) T2 else T) }
-        g.r(-4, ty, 9, 1, T3)
+        val ty = -14 + by
+        for (j in 0 until 9) for (i in -5..5) { if (j == 0 && abs(i) > 3) continue; if (j == 1 && abs(i) > 4) continue; g.p(i, ty + j, if (i < -2) T1 else if (i > 3) T2 else T) }
+        g.r(-3, ty, 7, 1, T3)
         when (R.cut) {
             "happi" -> { g.r(-1, ty + 1, 3, 3, SKIN2); g.l(-2, ty + 1, 1, ty + 7, WHITE, 1); g.l(-1, ty + 1, 2, ty + 7, WHITE); g.l(4, ty + 1, 2, ty + 7, WHITE); g.r(-5, ty + 6, 11, 2, hx("#2A3F78")); g.r(-5, ty + 6, 11, 1, hx("#5A7AC0")); g.r(-4, ty + 2, 2, 2, WHITE) }
             "wrap" -> { g.l(-2, ty + 1, 2, ty + 5, lt(T, .6)); g.l(4, ty + 1, 1, ty + 5, lt(T, .6)); g.r(-5, ty + 6, 11, 2, R.sash); g.r(-5, ty + 7, 11, 1, dk(R.sash, .2)) }
             "kimono" -> { g.l(-2, ty + 1, 2, ty + 4, WHITE); g.l(4, ty + 1, 1, ty + 4, WHITE); g.r(-5, ty + 5, 11, 4, R.sash); g.r(-5, ty + 8, 11, 1, dk(R.sash, .25)); g.r(-5, ty + 5, 11, 1, lt(R.sash, .4)); g.r(-7, ty + 5, 2, 3, R.sash); R.pat?.let { g.p(-3, ty + 3, it) } }
             "shirt" -> { g.l(1, ty + 3, 1, ty + 7, T2); g.p(1, ty + 4, dk(T, .4)); g.p(1, ty + 6, dk(T, .4)); g.r(-5, ty + 8, 11, 1, hx("#7A4A36")); g.p(1, ty + 8, GOLD) }
-            "apron" -> { g.r(-2, ty + 3, 7, 6, WHITE); g.r(-2, ty + 8, 7, 1, hx("#D8D4E4")); g.r(-3, -8, 8, 4, WHITE); g.r(-3, -5, 8, 1, hx("#D8D4E4")); g.l(-3, ty + 1, -2, ty + 3, WHITE) }
+            "apron" -> { g.r(-2, ty + 3, 7, 6, WHITE); g.r(-2, ty + 8, 7, 1, hx("#D8D4E4")); g.r(-3, -6, 8, 3, WHITE); g.r(-3, -4, 8, 1, hx("#D8D4E4")); g.l(-3, ty + 1, -2, ty + 3, WHITE) }
             "dress" -> { g.r(-1, ty + 1, 4, 2, SKIN); g.r(-5, ty + 1, 3, 2, lt(T, .5)) }
             "jacket" -> { g.l(0, ty + 1, 2, ty + 6, hx("#F6EEDC"), 2); g.l(-1, ty + 2, 0, ty + 7, GOLD); g.r(-5, ty + 7, 11, 1, hx("#E8483F")) }
             "vest" -> { g.r(-5, ty + 1, 4, 8, R.vest); g.r(-5, ty + 1, 2, 8, lt(R.vest, .25)); g.r(3, ty + 1, 3, 8, dk(R.vest, .2)); g.p(-1, ty + 4, GOLD); g.p(-1, ty + 6, GOLD) }
@@ -274,49 +274,54 @@ object People {
             "suit" -> { g.r(0, ty + 1, 3, 5, WHITE); g.r(1, ty + 1, 1, 4, R.tie); g.p(1, ty + 5, R.tie); g.l(-1, ty + 1, 1, ty + 7, T1); g.p(2, ty + 7, GOLD) }
         }
         R.scarf?.let { sc -> g.r(-4, ty, 9, 2, sc); g.r(-4, ty, 9, 1, lt(sc, .3)); g.r(2, ty + 2, 2, 2, dk(sc, .2)) }
-        // head: round, three-quarter view (face turned toward the facing side)
-        val hy = -28 + by + o.nod * 2
+        // head: big and round (chibi), three-quarter view (face turned toward the facing side), chubby cheeks low down
+        val hy = -29 + by + o.nod * 2
         val F = o.front
         val H = R.hair
         val H1 = H?.let { lt(it, .26) }; val H2c = H?.let { dk(it, .3) }
-        val HW = if (F) arrayOf(intArrayOf(-4, 8), intArrayOf(-6, 12), intArrayOf(-7, 14), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-7, 14), intArrayOf(-6, 12), intArrayOf(-4, 8))
-        else arrayOf(intArrayOf(-4, 8), intArrayOf(-6, 12), intArrayOf(-7, 14), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-7, 15), intArrayOf(-7, 14), intArrayOf(-5, 12), intArrayOf(-3, 8))
+        val HW = if (F) arrayOf(intArrayOf(-4, 8), intArrayOf(-6, 12), intArrayOf(-7, 14), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-9, 18), intArrayOf(-9, 18), intArrayOf(-9, 18), intArrayOf(-9, 18), intArrayOf(-8, 16), intArrayOf(-7, 14), intArrayOf(-5, 10))
+        else arrayOf(intArrayOf(-4, 8), intArrayOf(-6, 12), intArrayOf(-7, 14), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 16), intArrayOf(-8, 17), intArrayOf(-8, 17), intArrayOf(-8, 17), intArrayOf(-8, 16), intArrayOf(-7, 15), intArrayOf(-6, 13), intArrayOf(-4, 9))
         HW.forEachIndexed { j, (x, n) ->
             for (i in 0 until n) {
                 val X = x + i
                 var c = SKIN
-                if (j >= 10 && (if (F) abs(X + .5) > 3 else X < 1)) c = SKIN2
-                if (!F && X < -5 && j > 5) c = SKIN2
+                if (j >= 13 && (if (F) abs(X + .5) > 3 else X < 1)) c = SKIN2
+                if (j == 15) c = SKIN2
+                if (!F && X < -5 && j > 6) c = SKIN2
+                if (j in 3..5 && X in (if (F) -6..-4 else -3..-1)) c = lt(SKIN, .5)   // a soft shine on the forehead
                 g.p(X, hy + j, c)
             }
         }
-        fun ear(x: Int, s: Int) { g.r(x, hy + 6, 2, 3, SKIN); g.p(x + (if (s < 0) 0 else 1), hy + 7, SKIN3); g.p(x + (if (s < 0) 1 else 0), hy + 9, SKIN2) }
-        if (F) { ear(-10, -1); ear(8, 1) } else ear(-6, -1)
+        fun ear(x: Int, s: Int) { g.r(x, hy + 8, 2, 3, SKIN); g.p(x + (if (s < 0) 0 else 1), hy + 9, SKIN3); g.p(x + (if (s < 0) 1 else 0), hy + 11, SKIN2) }
+        if (F) { ear(-11, -1); ear(9, 1) } else ear(-7, -1)
         if (H != null) {
             for (j in 0 until 4) { val (x, n) = HW[j]; g.r(x, hy + j, n, 1, H) }
             if (F) {
-                val fr = intArrayOf(2, 2, 1, 2, 1, 1, 2, 1, 0, 1, 2, 1, 2, 2, 2, 2)
+                // a soft fringe of little tufts, with side locks framing the cheeks
+                val fr = intArrayOf(3, 3, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 3, 3)
                 for (i in 0 until 16) for (k in 0 until fr[i]) g.p(-8 + i, hy + 4 + k, H)
-                g.r(-8, hy + 4, 2, 6, H); g.r(6, hy + 4, 2, 6, H); g.r(-8, hy + 9, 1, 2, H2c); g.r(7, hy + 9, 1, 2, H2c)
+                g.r(-9, hy + 4, 2, 8, H); g.r(7, hy + 4, 2, 8, H); g.r(-9, hy + 10, 1, 3, H2c); g.r(8, hy + 10, 1, 3, H2c)
             } else {
-                val fr = intArrayOf(0, 0, 0, 0, 0, 0, 2, 2, 1, 2, 1, 1, 2, 1, 0, 0)
+                val fr = intArrayOf(0, 0, 0, 0, 0, 0, 3, 2, 2, 3, 1, 2, 3, 2, 1, 0)
                 for (i in 0 until 16) for (k in 0 until fr[i]) g.p(-8 + i, hy + 4 + k, H)
-                for (j in 4 until 11) { val w = if (j < 9) 4 else if (j < 10) 3 else 2; g.r(-8, hy + j, w, 1, if (j > 8) H2c else H) }
-                g.r(-4, hy + 4, 2, 2, H); g.p(-4, hy + 6, H)
+                for (j in 4 until 13) { val w = if (j < 10) 5 else if (j < 12) 4 else 3; g.r(-8, hy + j, w, 1, if (j > 10) H2c else H) }
+                g.r(-3, hy + 4, 2, 3, H); g.p(-3, hy + 7, H)
             }
-            g.r(-4, hy + 1, 5, 1, H1); g.r(-6, hy + 2, 2, 1, H1); g.p(2, hy + 1, H1); g.r(-5, hy + 2, 1, 1, lt(H, .5))
-            g.r(-8, hy + 3, 1, 7, H2c)
+            g.r(-4, hy + 1, 5, 1, H1); g.r(-6, hy + 2, 2, 1, H1); g.p(2, hy + 1, H1); g.r(-5, hy + 2, 1, 1, lt(H, .5)); g.r(-1, hy + 1, 2, 1, lt(H, .55))
+            g.r(-8, hy + 3, 1, 8, H2c)
         }
-        val e1 = if (F) -4 else -1; val e2 = if (F) 2 else 4; val ey = hy + 6
+        // big glossy eyes set low on the face: 2x4, two catch-lights and a lighter iris at the bottom
+        val e1 = if (F) -5 else -1; val e2 = if (F) 3 else 5; val ey = hy + 8
+        val IRIS = hx("#7A4A86")
         if (o.happy) { for (x in intArrayOf(e1, e2)) { g.p(x - 1, ey + 2, EYE); g.r(x, ey + 1, 2, 1, EYE); g.p(x + 2, ey + 2, EYE) } }
-        else if (o.blink) for (x in intArrayOf(e1, e2)) g.r(x, ey + 2, 2, 1, SKIN3)
-        else for (x in intArrayOf(e1, e2)) { g.r(x, ey, 2, 3, EYE); g.p(x + 1, ey, WHITE); g.p(x, ey + 2, hx("#6E3E66")) }
-        val bl = if (F) listOf(-6 to ey + 3, 4 to ey + 3) else listOf(-3 to ey + 3, 6 to ey + 3)
-        for ((x, y) in bl) g.r(x, y, 2, 1, BLUSH)
-        val mx = if (F) -1 else 2; val my = hy + 10
-        if (o.mouth || o.happy) { g.r(mx, my, 2, 2, hx("#B83A48")); g.p(mx, my + 1, hx("#FF8A8A")) } else g.r(mx, my, 2, 1, SKIN3)
-        if (R.old && H != null) { g.r(e1 - 1, ey - 2, 3, 1, H); g.r(e2 - 1, ey - 2, 3, 1, H); g.p(e1, ey + 3, SKIN2); g.p(e2 + 1, ey + 3, SKIN2) }
-        if (R.hat == "topknot" && H != null) { g.r(mx - 2, hy + 9, 6, 1, H); g.r(mx - 1, hy + 12, 4, 3, H); g.p(mx, hy + 15, H) }
+        else if (o.blink) for (x in intArrayOf(e1, e2)) { g.r(x, ey + 3, 2, 1, EYE); g.p(x - 1, ey + 2, SKIN3) }
+        else for (x in intArrayOf(e1, e2)) { g.r(x, ey, 2, 4, EYE); g.p(x + 1, ey, WHITE); g.p(x + 1, ey + 1, WHITE); g.p(x, ey + 3, IRIS); g.p(x + 1, ey + 3, lt(IRIS, .3)); g.p(x - 1, ey, EYE) }
+        val bl = if (F) listOf(-8 to ey + 4, 4 to ey + 4) else listOf(-4 to ey + 4, 6 to ey + 4)
+        for ((x, y) in bl) { g.r(x, y, 3, 1, BLUSH); g.p(x + 1, y + 1, lt(BLUSH, .4)) }
+        val mx = if (F) -1 else 2; val my = hy + 13
+        if (o.mouth || o.happy) { g.r(mx, my, 2, 2, hx("#B83A48")); g.p(mx + 1, my + 1, hx("#FF8A8A")) } else { g.p(mx, my, SKIN3); g.p(mx + 1, my + 1, SKIN3); g.p(mx + 2, my, SKIN3) }
+        if (R.old && H != null) { g.r(e1 - 1, ey - 2, 3, 1, H); g.r(e2 - 1, ey - 2, 3, 1, H) }
+        if (R.hat == "topknot" && H != null) { g.r(mx - 2, my - 1, 7, 1, H); g.r(mx - 1, my + 1, 4, 3, H); g.p(mx, my + 4, H) }
         // headgear
         fun sph(cx: Number, cy: Number, rx: Number, ry: Number, c: Int) = g.e(cx, cy, rx, ry) { x, y -> if (x + y < -.75) lt(c, .4) else if (x + y > .7) dk(c, .28) else c }
         val Hh = H ?: SKIN
@@ -330,7 +335,7 @@ object People {
                 g.r(-11, hy + 4, 22, 1, hx("#B98644"))
             }
             "bun" -> { sph(-7, hy - 2, 4, 4, Hh); sph(0, hy - 1, 6, 3, Hh); g.r(-3, hy + 2, 6, 1, H1 ?: Hh); g.l(-11, hy - 5, -3, hy, GOLD); sph(-1, hy - 2, 2, 2, hx("#FF6F91")); g.p(-1, hy - 2, hx("#FFE27A")); g.r(2, hy, 2, 3, hx("#FFC0D4")) }
-            "bunW" -> { sph(-6, hy - 3, 4, 3.4, Hh); g.p(-7, hy - 5, WHITE); g.r(e1 - 1, ey - 1, 4, 1, hx("#8A7AA8")); g.r(e2 - 1, ey - 1, 4, 1, hx("#8A7AA8")) }
+            "bunW" -> { sph(-6, hy - 3, 4, 3.4, Hh); g.p(-7, hy - 5, WHITE); for (x in intArrayOf(e1, e2)) { val gl = hx("#B8A8D0"); g.r(x - 1, ey - 1, 4, 1, gl); g.p(x - 1, ey + 1, gl); g.p(x + 2, ey + 1, gl); g.p(x - 1, ey + 2, gl); g.p(x + 2, ey + 2, gl); g.r(x - 1, ey + 4, 4, 1, gl) } }
             "bald" -> { g.r(-4, hy - 1, 8, 1, SKIN); g.r(-4, hy + 1, 4, 1, hx("#FFF4E4")); g.r(-5, hy + 2, 2, 1, hx("#FFF4E4")); g.p(1, hy + 3, SKIN3); g.p(3, hy + 3, SKIN3) }
             "topknot" -> { g.r(-3, hy - 4, 4, 4, Hh); g.r(-3, hy - 4, 1, 4, WHITE); g.r(-3, hy - 1, 4, 1, hx("#EE4148")) }
             "straw" -> {
@@ -355,7 +360,7 @@ object People {
                 for (j in 0 until 15) { val w = if (j < 1) 5 else if (j < 3) 7 else 8; for (i in -w until w) g.p(i, hy - 10 + j, if ((i * 7 + j * 5 + 90) % 9 == 0) hx("#6C6488") else if (i < -3) hx("#4A4464") else if (i > 4) hx("#26223A") else hx("#36304E")) }
                 g.r(6, hy + 5, 1, 6, GOLD); g.r(4, hy + 11, 3, 1, GOLD)
             }
-            "bowler" -> { g.r(-10, hy + 3, 21, 2, hx("#2E3250")); g.r(-10, hy + 3, 18, 1, hx("#6E76A0")); sph(-.5, hy, 7, 4.6, hx("#484E74")); g.r(-7, hy + 2, 14, 1, hx("#EE4148")); g.r(mx - 2, hy + 9, 3, 1, Hh); g.r(mx + 1, hy + 9, 3, 1, Hh) }
+            "bowler" -> { g.r(-10, hy + 3, 21, 2, hx("#2E3250")); g.r(-10, hy + 3, 18, 1, hx("#6E76A0")); sph(-.5, hy, 7, 4.6, hx("#484E74")); g.r(-7, hy + 2, 14, 1, hx("#EE4148")); g.r(mx - 2, my - 1, 3, 1, Hh); g.r(mx + 2, my - 1, 3, 1, Hh) }
             "bonnet" -> { sph(-7, hy + 5, 4, 6, Hh); for (j in 0 until 4) g.r(-7 + (if (j < 1) 2 else 0), hy - 2 + j, 14 - (if (j < 1) 4 else 0), 1, if (j < 2) WHITE else hx("#F4E8D8")); g.r(-8, hy + 2, 16, 1, hx("#EE8A9C")); sph(3, hy, 2, 2, hx("#FF8FA8")) }
             "cap" -> { for (j in 0 until 5) g.r(-7 + (if (j < 1) 2 else 0), hy - 1 + j, 14 - (if (j < 1) 4 else 0), 1, if (j < 1) hx("#FF9A88") else hx("#EE4A44")); g.r(5, hy + 3, 6, 2, hx("#B8323E")); g.r(-2, hy - 1, 2, 5, WHITE) }
         }
@@ -368,10 +373,11 @@ object People {
             "umbrella" -> { g.l(ax + 1, ay, ax + 1, 0, hx("#33335A"), 2); g.r(ax, ay + 2, 4, 9, hx("#484E74")); g.r(ax, ay + 2, 1, 9, hx("#7A82AC")); g.r(ax + 1, 1, 1, 1, GOLD) }
             "guitar" -> { sph(0, -9 + by, 6.4, 5, hx("#E4924A")); sph(5, -11 + by, 4.4, 3.8, hx("#E4924A")); g.e(3, -10 + by, 1.6, 1.6, hx("#5A2E22")); g.l(8, -13 + by, 19, -19 + by, hx("#8A5638"), 2); g.r(18, -22 + by, 4, 4, hx("#5A2E22")); g.p(19, -23 + by, GOLD); g.p(21, -20 + by, GOLD); g.l(1, -9 + by, 18, -18 + by, hx("#FFF0CC")) }
         }
-        limb(4.0, -14.0 + by, ax, ay, T, T2, SKIN2)
+        limb(4.0, -12.0 + by, ax, ay, T, T2, SKIN2)
         when (o.tool) {
             "trowel" -> { g.l(ax + 1, ay, ax + 4, ay, wood, 2); g.r(ax + 5, ay, 8, 2, hx("#D4DCEA")); g.r(ax + 5, ay, 7, 1, WHITE); g.p(ax + 13, ay + 1, hx("#9AA6BE")); if (tw != 0) { g.r(ax + 6, ay - 2, 5, 2, hx("#F4EEE2")); g.r(ax + 7, ay - 3, 3, 1, WHITE) } }
             "hammer" -> { val d = if (tw != 0) (6 to -6) else (8 to 2); g.l(ax, ay, ax + d.first, ay + d.second, wood, 2); g.l(ax, ay, ax + d.first, ay + d.second, wl); g.r(ax + d.first - 2, ay + d.second - 3, 6, 5, hx("#9AA4BC")); g.r(ax + d.first - 2, ay + d.second - 3, 6, 1, WHITE); g.r(ax + d.first - 2, ay + d.second + 1, 6, 1, hx("#66708C")) }
+            "book" -> { val c = hx("#4F7BD8"); g.r(ax - 2, ay - 6, 8, 7, OUT_TO); g.r(ax - 1, ay - 5, 6, 5, c); g.r(ax - 1, ay - 5, 1, 5, lt(c, .4)); g.r(ax + 1, ay - 5, 4, 1, hx("#FFF8EA")); g.r(ax + 2, ay - 3, 2, 1, GOLD) }
             "brick" -> { val b = if (o.bc != 0) o.bc else hx("#DB7148"); g.r(ax - 3, ay - 5, 11, 6, b); g.r(ax - 3, ay - 5, 11, 1, if (o.bl != 0) o.bl else lt(b)); g.r(ax - 3, ay, 11, 1, dk(b, .35)); g.p(ax, ay - 3, dk(b, .2)); g.p(ax + 4, ay - 2, dk(b, .2)) }
             "tea" -> { g.r(ax, ay - 4, 6, 4, WHITE); g.r(ax + 1, ay, 4, 1, hx("#D8D4E4")); g.r(ax + 1, ay - 4, 4, 1, hx("#8CC05E")); g.p(ax + 5, ay - 2, hx("#B8C4E0")); for (k in 0 until 3) g.p(ax + 2 + ((k + tw) % 2) * 2, ay - 7 - k * 2, WHITE) }
             "fan" -> { for (a in -5..5) g.l(ax, ay, ax + cos(a * .24 - .6) * 9, ay + sin(a * .24 - .6) * 9, if (a % 2 != 0) hx("#FFD65C") else hx("#EE4148")) }
@@ -571,7 +577,7 @@ object People {
         val g = Grid(56, 42, 24, 34)
         val S = fr[0] == 's'
         val n = fr == "sit1" || fr == "w1"
-        fun eye(x: Int, y: Int) { if (happy) { g.p(x - 1, y + 1, EYE); g.p(x, y, EYE); g.p(x + 1, y + 1, EYE) } else { g.r(x, y, 2, 2, EYE); g.p(x, y, WHITE) } }
+        fun eye(x: Int, y: Int) { if (happy) { g.p(x - 1, y + 1, EYE); g.p(x, y, EYE); g.p(x + 1, y + 1, EYE) } else { g.r(x, y - 1, 2, 3, EYE); g.p(x + 1, y - 1, WHITE); g.p(x, y + 1, hx("#6E4A7A")) } }
         fun ball(cx: Number, cy: Number, rx: Number, ry: Number, c: Int) = g.e(cx, cy, rx, ry) { x, y -> if (x + y * 1.3 < -.8) lt(c, .5) else if (y > .55) dk(c, .18) else c }
         when (kind) {
             "cat" -> {

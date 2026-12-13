@@ -91,8 +91,12 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
         if (list.isEmpty()) sampleArticle(model, lang)?.let { (t, x, p) -> model.articles.add(lang, t, x, p) }
     }
 
+    // the reading room in the morning; the articles lie on the library table below it as books
+    val world = rememberWorld()
+    remember(world, lang) { world.place = "studyroom"; world.site = true; world.set(stageFor(model, lang, model.progress.done)); 0 }
+    LaunchedEffect(Unit) { world.look(-6.0) }
     Box(Modifier.fillMaxSize()) {
-        DuskBackdrop(lang)
+        TowerScene(world)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(4), top = up(5), bottom = up(4)), verticalAlignment = Alignment.CenterVertically) {
                 PixelButton({ menu = true }, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("menu") }
@@ -101,11 +105,12 @@ fun ReadScreen(model: AppModel, onTab: (Tab) -> Unit, onOpen: (String) -> Unit, 
                 Spacer(Modifier.weight(1f))
                 PixelButton({ importing = true }, Modifier.heightIn(min = up(27)), pal = Pal.Orange) { Text("＋导入", style = pixelStyle(12f, Color.White, shadow = true)) }
             }
-            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(horizontal = up(4), vertical = up(3))) {
+            Spacer(Modifier.height(up(196)))
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(horizontal = up(6), vertical = up(3))) {
                 items(list, key = { it.id }) { a ->
                     Column(
-                        Modifier.fillMaxWidth().padding(bottom = up(5)).frame("cream").clickable { onOpen(a.id) }
-                            .padding(start = up(8), end = up(8), top = up(6), bottom = up(8))
+                        Modifier.fillMaxWidth().padding(bottom = up(4)).frame("book").clickable { onOpen(a.id) }
+                            .padding(start = up(12), end = up(8), top = up(5), bottom = up(9))
                     ) {
                         Text(a.title, style = pixelStyle(14f), maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Spacer(Modifier.height(up(2)))
