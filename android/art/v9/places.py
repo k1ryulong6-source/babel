@@ -621,27 +621,29 @@ def frames():
         'tile_ok': frame('#A6E68A', '#D8FFC0', '#4FA85A', '#2E7A3E'),
         'tile_bad': frame('#FFC2B2', '#FFE6DC', '#D9504A', '#9A2E34'),
         'book': book_frame(),
+        'book_g': book_frame('#3E9A6A', '#2E7A52', '#7CC49A', '#24603E'),
+        'book_r': book_frame('#D2504A', '#A83A3A', '#F08A7A', '#862A2E'),
     }
 
 
-def book_frame():
+def book_frame(cover='#3E6BBE', spine='#2E4E98', light='#6E92D8', dark='#24407E'):
     """A clothbound book lying on the table: a blue spine with gold bands on the left, cream pages with their edges
     showing along the bottom and right."""
     S = P(36, 40)
     S.r(1, 0, 34, 40, OL); S.r(0, 1, 36, 38, OL)
-    S.r(1, 1, 34, 38, '#3E6BBE')                         # the cover, showing round the pages
-    S.r(1, 1, 34, 1, '#6E92D8')
+    S.r(1, 1, 34, 38, cover)                         # the cover, showing round the pages
+    S.r(1, 1, 34, 1, light)
     S.r(10, 3, 23, 30, '#FFF8EA')                       # the page block
     S.r(10, 3, 23, 1, '#FFFFFF')
     for y in (33, 35):
         S.r(10, y, 24, 1, '#E8DCC8'); S.r(10, y + 1, 24, 1, '#FFF8EA')
     for x in (33,):
         S.r(x, 3, 1, 32, '#E8DCC8')
-    S.r(2, 1, 7, 38, '#2E4E98')                         # spine
-    S.r(2, 1, 1, 38, '#6E92D8')
+    S.r(2, 1, 7, 38, spine)                         # spine
+    S.r(2, 1, 1, 38, light)
     for y in (4, 34):
         S.r(2, y, 7, 2, '#FFD45A'); S.r(2, y + 1, 7, 1, '#E0A436')
-    S.r(1, 37, 34, 2, '#24407E')
+    S.r(1, 37, 34, 2, dark)
     return S.a
 
 

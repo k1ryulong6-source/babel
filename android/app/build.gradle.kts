@@ -12,8 +12,8 @@ android {
         applicationId = "com.babel.tower"
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "0.5"
+        versionCode = 6
+        versionName = "0.6"
         // phones only: the on-device translator ships a native library per ABI
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }
@@ -40,7 +40,7 @@ android {
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
-            all { it.systemProperty("roborazzi.test.record", "true"); it.systemProperty("shots.dir", project.layout.buildDirectory.dir("shots").get().asFile.absolutePath) }
+            all { it.systemProperty("roborazzi.test.record", "true"); it.systemProperty("shots.dir", project.layout.buildDirectory.dir("shots").get().asFile.absolutePath); System.getProperty("web.check")?.let { v -> it.systemProperty("web.check", v) }; it.testLogging.showStandardStreams = System.getProperty("web.check") == "true" }
         }
     }
 }
@@ -67,6 +67,8 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("androidx.datastore:datastore-preferences:1.1.1")
     implementation("com.google.mlkit:translate:17.0.3")
+    implementation("org.jsoup:jsoup:1.18.3")
+    implementation("com.tom-roush:pdfbox-android:2.0.27.0")
 
     // JVM screenshot tests (Robolectric native graphics + Roborazzi), no emulator needed
     testImplementation("junit:junit:4.13.2")

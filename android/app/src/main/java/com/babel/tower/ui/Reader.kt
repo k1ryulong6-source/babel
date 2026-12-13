@@ -6,6 +6,9 @@ import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.waitForUpOrCancellation
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
@@ -66,6 +69,37 @@ private val ColTint = Color(0x5556B85C)
 @Composable
 fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
     val a: Article = model.articles.get(articleId) ?: run { onBack(); return }
+    ReaderView(model, a, onBack)
+}
+
+/** One section of a book: read like an article, remembering how far down the learner got, with the next section at the end. */
+@Composable
+fun ChapterScreen(model: AppModel, bookId: String, i: Int, onBack: () -> Unit, onGo: (Int) -> Unit) {
+    val b = model.books.get(bookId) ?: run { onBack(); return }
+    val text = remember(bookId, i) { model.books.text(bookId, i) } ?: run { onBack(); return }
+    val ch = b.chapters.getOrNull(i) ?: run { onBack(); return }
+    val a = remember(bookId, i) { Article("$bookId#$i", b.lang, if (b.chapters.size > 1) ch.title else b.title, text, b.created) }
+    val scroll = rememberScrollState(if (b.at == i) b.scroll else 0)
+    LaunchedEffect(bookId, i) { model.books.mark(bookId, i, scroll.value) }
+    androidx.compose.runtime.DisposableEffect(bookId, i) { onDispose { model.books.mark(bookId, i, scroll.value) } }
+    ReaderView(model, a, onBack, scroll, sub = if (b.chapters.size > 1) "${b.title} · ${i + 1}/${b.chapters.size}" else null) {
+        if (b.chapters.size > 1) Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(up(4))) {
+            if (i > 0) PixelButton({ onGo(i - 1) }, Modifier.weight(0.4f).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream) { Text("上一章", style = pixelStyle(13f)) }
+            if (i < b.chapters.size - 1) BrickButton({ onGo(i + 1) }, Modifier.weight(0.6f).heightIn(min = up(30)), frame = "orange") {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text("下一章", style = pixelStyle(14f, Color.White, shadow = true))
+                    Text(b.chapters[i + 1].title, style = pixelStyle(10f, Color(0xFFFFE8C8)), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+            } else Box(Modifier.weight(0.6f).frame("cream").padding(up(6)), contentAlignment = Alignment.Center) { Text("读完了这本书", style = pixelStyle(13f, C.Good)) }
+        }
+    }
+}
+
+@Composable
+private fun ReaderView(
+    model: AppModel, a: Article, onBack: () -> Unit, scroll: androidx.compose.foundation.ScrollState = rememberScrollState(),
+    sub: String? = null, footer: (@Composable () -> Unit)? = null,
+) {
     val lang = a.lang
     var map by remember { mutableStateOf<TextMap?>(null) }
     LaunchedEffect(lang, a.text) { model.dict.prepare(lang); map = model.dict.textMap(lang, a.text) }
@@ -106,13 +140,14 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
                 PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
                 Spacer(Modifier.width(up(4)))
                 Box(Modifier.weight(1f)) {
-                    Box(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(4), bottom = up(6))) {
+                    Column(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(4), bottom = up(6))) {
                         Text(a.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        if (sub != null) Text(sub, style = pixelStyle(10f, Color(0xFFFFE3B0)), maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
                 if (map == null) Text("开词库…", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true))
             }
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(6))) {
+            Column(Modifier.weight(1f).verticalScroll(scroll).padding(horizontal = up(6))) {
                 Column(Modifier.fillMaxWidth().pixelPanel().padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
                     val m = map
                     val sel = dragSel ?: pick?.range
@@ -163,6 +198,7 @@ fun ReaderScreen(model: AppModel, articleId: String, onBack: () -> Unit) {
                 }
                 Spacer(Modifier.height(up(6)))
                 Text("点词查意思 · 长按拖动选短语或句子", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true), modifier = Modifier.align(Alignment.CenterHorizontally))
+                if (footer != null) { Spacer(Modifier.height(up(6))); footer() }
                 Spacer(Modifier.height(up(120)))
             }
         }

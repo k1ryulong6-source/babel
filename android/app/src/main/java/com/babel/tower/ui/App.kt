@@ -51,6 +51,9 @@ class AppModel(context: Context) {
     val sfx = com.babel.tower.data.Sfx(context)
     val music = com.babel.tower.data.Music(context)
     val articles = com.babel.tower.data.Articles(context)
+    val books = com.babel.tower.data.Books(context)
+    /** A link or file shared to the app from elsewhere, waiting to be imported on the reading page. */
+    var incoming by mutableStateOf<Incoming?>(null)
     /** Colours of a language's brick buttons: Japanese vermilion, Spanish terracotta, English navy. */
     fun sceneBrick(lang: String) = when (lang) {
         "ja" -> listOf(Color(0xFFF2584A), Color(0xFFD23C36), Color(0xFFA82A2C), Color(0xFF7A1E26))
@@ -90,6 +93,8 @@ sealed interface Route {
     data class LessonR(val unit: UnitInfo, val index: Int) : Route
     data class DoneR(val unit: UnitInfo, val lesson: Lesson) : Route
     data class ReaderR(val id: String) : Route
+    data class BookR(val id: String) : Route
+    data class ChapterR(val id: String, val i: Int) : Route
     data object DictR : Route
 }
 
@@ -142,6 +147,8 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     /** Switching language swaps the whole tower behind the doors too. */
     fun language(code: String) { if (code != model.progress.lang) swap(1, deferred = true) { model.progress.setLanguage(code) } }
     BackHandler(stack.size > 1) { back() }
+    // something shared to the app (a link, an epub) goes to the reading page, which imports it
+    LaunchedEffect(model.incoming) { if (model.incoming != null && stack.last() != Route.Main(Tab.Read)) tab(Tab.Read) }
     // music follows the screen: the language's own tune and street sounds at the tower, quieter in lessons
     val here = stack.last()
     val lang = model.progress.lang
@@ -163,7 +170,7 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                             Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Course -> CourseScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Review -> WordsScreen(model, onTab = ::tab)
-                            Tab.Read -> ReadScreen(model, onTab = ::tab, onOpen = { go(Route.ReaderR(it)) }, onDict = { go(Route.DictR) })
+                            Tab.Read -> ReadScreen(model, onTab = ::tab, onOpen = { go(Route.ReaderR(it)) }, onBook = { go(Route.BookR(it)) }, onChapter = { id, i -> go(Route.ChapterR(id, i)) }, onDict = { go(Route.DictR) })
                         }
                         is Route.LessonR -> LessonScreen(
                             model, r.unit, r.index,
@@ -172,6 +179,8 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                         )
                         is Route.DoneR -> DoneScreen(model, r.unit, r.lesson, onBack = { home() })
                         is Route.ReaderR -> ReaderScreen(model, r.id, onBack = { back() })
+                        is Route.BookR -> BookScreen(model, r.id, onBack = { back() }, onChapter = { i -> go(Route.ChapterR(r.id, i)) })
+                        is Route.ChapterR -> ChapterScreen(model, r.id, r.i, onBack = { back() }, onGo = { i -> replace(Route.ChapterR(r.id, i)) })
                         Route.DictR -> DictScreen(model, onBack = { back() })
                     }
             }
@@ -202,6 +211,12 @@ fun routeLabel(r: Route): String = when (r) {
     is Route.Main -> when (r.tab) { Tab.Home -> "回到塔下"; Tab.Course -> "课程"; Tab.Review -> "单词"; Tab.Read -> "阅读" }
     is Route.LessonR -> r.unit.title
     is Route.DoneR -> "砌砖"
-    is Route.ReaderR -> "阅读"
+    is Route.ReaderR, is Route.ChapterR -> "阅读"
+    is Route.BookR -> "书房"
     Route.DictR -> "词典"
+}
+
+sealed interface Incoming {
+    data class Link(val url: String) : Incoming
+    data class File(val uri: android.net.Uri, val name: String) : Incoming
 }

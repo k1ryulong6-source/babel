@@ -8,6 +8,7 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.click
@@ -246,9 +247,48 @@ class ScreenshotTest {
 
     @Test fun reading() {
         val m = model()
-        set(m) { ReadScreen(m, {}, {}, {}) }
+        set(m) { ReadScreen(m, {}, {}, {}, { _, _ -> }, {}) }
         until(10_000) { m.articles.of("ja").isNotEmpty() }
         shot("13_read")
+    }
+
+    private fun shelve(m: AppModel): com.babel.tower.data.Book {
+        val ch = (1..12).map { com.babel.tower.data.Section("第${it}章 " + listOf("吾輩は猫である", "書生", "教師の家", "迷亭", "寒月君", "鼻子").let { t -> t[it % t.size] }, "吾輩は猫である。名前はまだ無い。\n\nどこで生れたかとんと見当がつかぬ。何でも薄暗いじめじめした所でニャーニャー泣いていた事だけは記憶している。吾輩はここで始めて人間というものを見た。しかもあとで聞くとそれは書生という人間中で一番獰悪な種族であったそうだ。\n\nこの書生というのは時々我々を捕えて煮て食うという話である。しかしその当時は何という考もなかったから別段恐しいとも思わなかった。ただ彼の掌に載せられてスーと持ち上げられた時何だかフワフワした感じがあったばかりである。") }
+        val b = m.books.add("ja", com.babel.tower.data.Parsed("吾輩は猫である", ch), "book")
+        m.books.mark(b.id, 0); m.books.mark(b.id, 1); m.books.mark(b.id, 2)
+        m.books.add("ja", com.babel.tower.data.Parsed("駅前に新しい図書館がオープン", listOf(com.babel.tower.data.Section("駅前に新しい図書館がオープン", "市は駅前に新しい図書館を開きました。")), "https://www3.nhk.or.jp/news/easy/k10014.html"), "web")
+        return m.books.get(b.id)!!
+    }
+
+    @Test fun shelf() {
+        val m = model()
+        m.articles.add("ja", "社内通知", "本社は、事業拡大に伴い、五月七日をもって新宿の新オフィスへ移転いたします。")
+        shelve(m)
+        set(m) { ReadScreen(m, {}, {}, {}, { _, _ -> }, {}) }
+        settle()
+        shot("13b_shelf")
+        rule.onNodeWithText("＋添书").performClick(); settle(1200)
+        shot("13c_add")
+        rule.onNodeWithText("网页链接").performClick(); settle(1200)
+        shot("13d_link")
+    }
+
+    @Test fun bookToc() {
+        val m = model()
+        val b = shelve(m)
+        set(m) { com.babel.tower.ui.BookScreen(m, b.id, {}, {}) }
+        settle(1200)
+        shot("13e_toc")
+    }
+
+    @Test fun chapter() {
+        val m = model()
+        val b = shelve(m)
+        set(m) { com.babel.tower.ui.ChapterScreen(m, b.id, 2, {}, {}) }
+        until(30_000) { rule.onAllNodesWithText("开词库…").fetchSemanticsNodes().isEmpty() }
+        settle()
+        rule.onNodeWithText("下一章").performScrollTo(); settle()
+        shot("13f_chapter")
     }
 
     /** Centre of character [i] of the text node containing [text], in node coordinates. */
