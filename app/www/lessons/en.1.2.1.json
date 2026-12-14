@@ -1,0 +1,1025 @@
+{
+ "id": "en.1.2.1",
+ "lang": "en",
+ "unit": "英语 1.2 · 辅音与拼读",
+ "title": "bag 不是 back",
+ "subtitle": "清辅音和浊辅音；-s 的三种读法",
+ "minutes": 35,
+ "keyId": "en.1.2.1.k1",
+ "points": [
+  "清浊辅音口型一样，<b>浊音声带振动，前面的元音更长</b>：<span class=\"es\">bag ≠ back</span>。",
+  "-s 的三种读法：清辅音后 /s/（<span class=\"es\">books</span>），浊辅音和元音后 /z/（<span class=\"es\">cards, keys</span>），s/z/sh/ch/x 后 /ɪz/（<span class=\"es\">watches</span>）。",
+  "<span class=\"es\">of course</span> 当然；<span class=\"es\">come back</span> 回来；<span class=\"es\">give up</span> 放弃。"
+ ],
+ "sections": [
+  {
+   "id": "warm",
+   "name": "开场检索",
+   "short": "检索",
+   "min": 4,
+   "intro": "先别看书，凭记忆写出前几课学过的东西。想不起来也没关系，想的这一下就是在记。",
+   "screens": [
+    {
+     "id": "w1",
+     "t": "f",
+     "src": "上一课 · 元音组合",
+     "ins": "填一个词",
+     "q": "Thank you ___ your help.",
+     "zh": "谢谢你的帮助。",
+     "a": [
+      "for"
+     ],
+     "e": "thank you for 后接感谢的原因，介词用 <b>for</b>。"
+    },
+    {
+     "id": "w2",
+     "t": "dict",
+     "src": "上一课 · 元音组合",
+     "ins": "听写：听录音，写下整句",
+     "a": "I'm looking for a good book.",
+     "zh": "我在找一本好书。",
+     "e": "look for 是寻找；book、good 里的 oo 读短音 /ʊ/。"
+    },
+    {
+     "id": "w3",
+     "t": "f",
+     "src": "3 课前 · 长元音",
+     "ins": "填一个词",
+     "q": "Please be here ___ time.",
+     "zh": "请准时到这里。",
+     "a": [
+      "on"
+     ],
+     "e": "<b>on time</b> 准时；in time 是来得及。"
+    },
+    {
+     "id": "w4",
+     "t": "tr",
+     "src": "3 课前 · 长元音",
+     "ins": "翻译成英语",
+     "zh": "我们回家吧。",
+     "a": [
+      "Let's go home.",
+      "Let us go home."
+     ],
+     "e": "go home 里的 home 是副词，前面不加 to。"
+    },
+    {
+     "id": "w5",
+     "t": "f",
+     "src": "上一单元 · 字母名",
+     "ins": "填一个词",
+     "q": "How do you ___ your name? — M-I-A.",
+     "zh": "你的名字怎么拼？——M-I-A。",
+     "a": [
+      "spell"
+     ],
+     "e": "问拼写用 <b>spell</b>，回答时按字母名一个个念。"
+    },
+    {
+     "id": "w6",
+     "t": "tr",
+     "src": "上一单元 · 字母名",
+     "ins": "翻译成英语",
+     "zh": "这个词是什么意思？",
+     "a": [
+      "What does this word mean?"
+     ],
+     "e": "问意思用 What does … mean?，does 后的 mean 用原形。"
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "name": "读一读",
+   "short": "输入",
+   "min": 7,
+   "intro": "先读懂一个小故事，不用管发音规则。读的时候留意：bag 和 back 听起来哪里不一样？",
+   "screens": [
+    {
+     "id": "r1",
+     "t": "read",
+     "title": "The Bag in the Van",
+     "note": "萨姆把包落在了公交车上，打电话到一家卖包的小店。先整篇听一遍，再逐句读；点句子看中文。",
+     "lines": [
+      [
+       "",
+       "Mia is a young woman. She works at a small shop that sells bags.",
+       "米娅是个年轻女子，在一家卖包的小店工作。"
+      ],
+      [
+       "",
+       "After work, she drives a white van through the city.",
+       "下班后，她开着一辆白色面包车穿过城市。"
+      ],
+      [
+       "",
+       "One day, a child calls the shop. His name is Sam.",
+       "一天，一个孩子给店里打电话。他叫萨姆。"
+      ],
+      [
+       "Sam",
+       "Hello? I left my bag on the bus. Is it at your shop?",
+       "喂？我把包落在公交车上了。在你们店里吗？"
+      ],
+      [
+       "Mia",
+       "A bag or a backpack? We have a lot of bags here.",
+       "是手提包还是双肩包？我们这里包可多了。"
+      ],
+      [
+       "Sam",
+       "A blue bag. My books and my cards are in it.",
+       "一个蓝色的包。我的书和卡片都在里面。"
+      ],
+      [
+       "Mia",
+       "I see two blue bags. One has three books, two pens and some keys.",
+       "我看到两个蓝色的包。一个里面有三本书、两支笔和几把钥匙。"
+      ],
+      [
+       "Sam",
+       "No keys. Mine has books, cards and a picture of my dog.",
+       "没有钥匙。我的包里有书、卡片和一张我家狗的照片。"
+      ],
+      [
+       "Mia",
+       "Wait. I'm going down to the van. There may be one more bag in the back.",
+       "等一下。我下去看看车里。后面可能还有一个包。"
+      ],
+      [
+       "",
+       "She comes back five minutes later.",
+       "五分钟后她回来了。"
+      ],
+      [
+       "Mia",
+       "Good news! It's in the van, with your books, your cards and the dog picture.",
+       "好消息！在车里，你的书、卡片和小狗照片都在。"
+      ],
+      [
+       "Sam",
+       "Oh, thank you! I almost gave up.",
+       "啊，谢谢你！我都快放弃了。"
+      ],
+      [
+       "Mia",
+       "Of course. You should come and get it after school.",
+       "不客气。你放学后应该过来取。"
+      ],
+      [
+       "Sam",
+       "I'll come over at four. My mom watches my sister, so I can come by myself.",
+       "我四点过去。妈妈在照看妹妹，所以我可以自己来。"
+      ],
+      [
+       "",
+       "At four, Sam comes in. He picks up his bag and smiles.",
+       "四点，萨姆进门了。他拿起包，笑了。"
+      ],
+      [
+       "Sam",
+       "This is the best bag in the world!",
+       "这是世界上最好的包！"
+      ],
+      [
+       "Mia",
+       "Life is better with your own bag, right?",
+       "有自己的包，生活就是好一点，对吧？"
+      ]
+     ]
+    },
+    {
+     "id": "r2",
+     "t": "c",
+     "q": "Why does Sam call the shop?",
+     "o": [
+      "He left his bag on the bus.",
+      "He wants to buy a new bag.",
+      "He lost his dog."
+     ],
+     "a": 0,
+     "why": [
+      "Sam 一开口就说：I left my bag on the bus。",
+      "他没说要买包，是来找自己的包。",
+      "狗只出现在包里的照片上。"
+     ],
+     "rd": true,
+     "ins": "理解：选出正确答案"
+    },
+    {
+     "id": "r3",
+     "t": "c",
+     "q": "Where is Sam's bag?",
+     "o": [
+      "In the back of the van",
+      "On a shelf in the shop",
+      "On the bus"
+     ],
+     "a": 0,
+     "why": [
+      "Mia 去车里找回来说：It's in the van。back 就是车的后部。",
+      "店里那个蓝包里有钥匙，不是他的。",
+      "包是落在公交车上，后来被送到店里的车上。"
+     ],
+     "rd": true,
+     "ins": "理解：选出正确答案"
+    },
+    {
+     "id": "r4",
+     "t": "c",
+     "q": "How does Mia know it is Sam's bag?",
+     "o": [
+      "It has a picture of a dog.",
+      "It has some keys in it.",
+      "Sam's name is on it."
+     ],
+     "a": 0,
+     "why": [
+      "Sam 说他的包里有小狗照片，而且没有钥匙。",
+      "有钥匙的是另一个蓝包。",
+      "故事里没提包上写名字。"
+     ],
+     "rd": true,
+     "ins": "理解：选出正确答案"
+    },
+    {
+     "id": "r5",
+     "t": "match",
+     "ins": "故事里的词（一）",
+     "pairs": [
+      [
+       "woman",
+       "女人"
+      ],
+      [
+       "child",
+       "孩子"
+      ],
+      [
+       "work",
+       "工作"
+      ],
+      [
+       "call",
+       "打电话"
+      ],
+      [
+       "through",
+       "穿过"
+      ],
+      [
+       "world",
+       "世界"
+      ]
+     ],
+     "e": "woman 的复数是 women /ˈwɪmɪn/，child 的复数是 children。"
+    },
+    {
+     "id": "r6",
+     "t": "match",
+     "ins": "故事里的词（二）",
+     "pairs": [
+      [
+       "come back",
+       "回来"
+      ],
+      [
+       "give up",
+       "放弃"
+      ],
+      [
+       "of course",
+       "当然"
+      ],
+      [
+       "down",
+       "向下"
+      ],
+      [
+       "may",
+       "可能"
+      ],
+      [
+       "should",
+       "应该"
+      ]
+     ],
+     "e": "give up 后面接动名词：give up smoking。"
+    },
+    {
+     "id": "r7",
+     "t": "match",
+     "ins": "故事里的词（三）",
+     "pairs": [
+      [
+       "after",
+       "在……之后"
+      ],
+      [
+       "over",
+       "过来；结束"
+      ],
+      [
+       "life",
+       "生活"
+      ]
+     ],
+     "e": "come over 是“过来（到某人那里）”；The meeting is over 是“会开完了”。"
+    }
+   ]
+  },
+  {
+   "id": "notice",
+   "name": "找规律",
+   "short": "发现",
+   "min": 4,
+   "intro": "先自己猜，再看答案。猜错了也比直接看规则记得牢。",
+   "screens": [
+    {
+     "id": "d1",
+     "t": "c",
+     "ins": "Mia 问：A bag or a backpack? 听两个词",
+     "say": "bag. back. bag. back.",
+     "lines": [
+      [
+       "A <mark>bag</mark> or a <mark>back</mark>pack?",
+       "是手提包还是双肩包？"
+      ]
+     ],
+     "q": "bag 和 back 的区别主要在哪里？",
+     "o": [
+      "结尾的 g 声带振动，前面的 a 也读得更长",
+      "两个词的元音完全不同",
+      "bag 的重音在后面"
+     ],
+     "a": 0,
+     "why": [
+      "对：口型一样，g 振动声带、k 不振动；g 前的 /æ/ 拉得更长。",
+      "元音都是 /æ/，只是长短不同。",
+      "单音节词没有重音位置的问题。"
+     ],
+     "reveal": "英语辅音大多成对，口型一样，只差<b>声带振不振动</b>：/k/–/g/、/p/–/b/、/t/–/d/、/f/–/v/、/s/–/z/。"
+    },
+    {
+     "id": "d2",
+     "t": "c",
+     "ins": "故事里的三个复数和三单，听结尾",
+     "say": "books. cards. watches.",
+     "lines": [
+      [
+       "My <mark>books</mark> and my <mark>cards</mark> are in it.",
+       "我的书和卡片都在里面。"
+      ],
+      [
+       "My mom <mark>watches</mark> my sister.",
+       "妈妈在照看妹妹。"
+      ]
+     ],
+     "q": "books、cards、watches 结尾的 s 读音一样吗？",
+     "o": [
+      "不一样：/s/、/z/、/ɪz/",
+      "都读 /s/",
+      "都读 /z/"
+     ],
+     "a": 0,
+     "why": [
+      "对：k 后读 /s/，d 后读 /z/，ch 后多一个音节读 /ɪz/。",
+      "只有清辅音后才读 /s/，cards 的 d 是浊音。",
+      "books 的 k 是清音，后面跟清音 /s/。"
+     ],
+     "reveal": "-s 跟着前一个音走：清音后 /s/，浊音和元音后 /z/，s/z/sh/ch/x 后加一个音节 /ɪz/。"
+    }
+   ]
+  },
+  {
+   "id": "teach",
+   "name": "讲透",
+   "short": "讲解",
+   "min": 8,
+   "intro": "把刚才发现的规律讲清楚。每屏读完先猜答案，再看解析。哪屏没懂就点“没懂”。",
+   "screens": [
+    {
+     "id": "t1",
+     "t": "teach",
+     "title": "清辅音和浊辅音：bag 不是 back",
+     "body": [
+      "英语辅音大多<b>成对</b>：口型完全一样，区别在<b>声带振不振动</b>。",
+      "摸着喉咙读 /s/ 和 /z/：/z/ 能感到“嗡嗡”的振动。"
+     ],
+     "table": [
+      [
+       "清（不振动）",
+       "浊（振动）",
+       "例子"
+      ],
+      [
+       "/p/",
+       "/b/",
+       "pie — buy"
+      ],
+      [
+       "/t/",
+       "/d/",
+       "neat — need"
+      ],
+      [
+       "/k/",
+       "/g/",
+       "back — bag, coat — goat"
+      ],
+      [
+       "/f/",
+       "/v/",
+       "fan — van"
+      ],
+      [
+       "/s/",
+       "/z/",
+       "ice — eyes"
+      ]
+     ],
+     "ex": [
+      [
+       "back — bag",
+       "后面 — 包"
+      ],
+      [
+       "fan — van",
+       "风扇 — 面包车"
+      ],
+      [
+       "Put the bag in the van.",
+       "把包放进面包车。"
+      ]
+     ],
+     "ask": {
+      "t": "c",
+      "ins": "听录音，选出听到的词",
+      "say": "van",
+      "q": "🔊",
+      "o": [
+       "van",
+       "fan"
+      ],
+      "a": 0,
+      "why": [
+       "对：/v/ 上齿咬下唇并振动。",
+       "fan 的 /f/ 只有气流，声带不振动。"
+      ]
+     },
+     "recall": {
+      "t": "c",
+      "q": "下列哪一对是清浊辅音配对？",
+      "o": [
+       "/k/–/g/",
+       "/m/–/n/",
+       "/l/–/r/"
+      ],
+      "a": 0,
+      "why": [
+       "口型一样，只差振动。",
+       "/m/、/n/ 都是浊音，口型不同。",
+       "/l/、/r/ 舌位不同，也都是浊音。"
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "t": "teach",
+     "title": "还有一个线索：浊辅音前的元音更长",
+     "body": [
+      "母语者常常靠<b>元音长短</b>来分辨：bag 的 /æ/ 比 back 拉得长，need 的 /iː/ 比 neat 长。",
+      "词尾的 /g/ /d/ /z/ 即使轻得听不清，前面拉长的元音也会告诉对方你说的是哪个词。"
+     ],
+     "steps": [
+      [
+       "① 先看结尾",
+       "bag：g 是浊音"
+      ],
+      [
+       "② 拉长元音",
+       "b-a-a-g"
+      ],
+      [
+       "③ 结尾轻轻振动",
+       "喉咙“嗡”一下收住"
+      ]
+     ],
+     "ask": {
+      "t": "c",
+      "ins": "听录音，选出听到的词",
+      "say": "need",
+      "q": "🔊",
+      "o": [
+       "need",
+       "neat"
+      ],
+      "a": 0,
+      "why": [
+       "对：元音拉长，结尾是浊音 /d/。",
+       "neat 的元音短，结尾 /t/ 干脆收住。"
+      ]
+     }
+    },
+    {
+     "id": "t3",
+     "t": "teach",
+     "title": "和中文比：普通话的 b、d、g 其实是清音",
+     "body": [
+      "普通话的 b/d/g 是<b>不送气的清音</b>，声带并不振动。中国学生读 bag 时，结尾 g 常常不振动，听起来就成了 back。",
+      "练习时把元音拉长，再让喉咙在结尾振一下。"
+     ],
+     "ask": {
+      "t": "f",
+      "ins": "填一个词",
+      "q": "Put the bag in the ___ of the van.",
+      "zh": "把包放到面包车后面。",
+      "a": [
+       "back"
+      ],
+      "e": "in the back 是在后部。写成 bag 就是清浊弄反了。"
+     }
+    },
+    {
+     "id": "t4",
+     "t": "teach",
+     "title": "-s 的三种读法：/s/、/z/、/ɪz/",
+     "body": [
+      "复数、三单、所有格的 -s 都按前一个音来读："
+     ],
+     "table": [
+      [
+       "前一个音",
+       "读法",
+       "例子"
+      ],
+      [
+       "清辅音 p t k f",
+       "/s/",
+       "books, cups, likes"
+      ],
+      [
+       "浊辅音或元音",
+       "/z/",
+       "cards, keys, plays"
+      ],
+      [
+       "s z sh ch x ge",
+       "/ɪz/",
+       "buses, watches, boxes"
+      ]
+     ],
+     "ex": [
+      [
+       "books /s/ · cards /z/ · watches /ɪz/",
+       "三种读法"
+      ],
+      [
+       "He likes dogs and watches cats.",
+       "他喜欢狗，还看猫。"
+      ]
+     ],
+     "ask": {
+      "t": "c",
+      "ins": "keys 结尾的 s 读什么？",
+      "q": "keys",
+      "o": [
+       "/z/",
+       "/s/",
+       "/ɪz/"
+      ],
+      "a": 0,
+      "why": [
+       "对：key 以元音结尾，后面读 /z/。",
+       "/s/ 只跟在清辅音后面。",
+       "/ɪz/ 只跟在 s、sh、ch、x 这类咝音后面。"
+      ]
+     },
+     "recall": {
+      "t": "c",
+      "q": "哪个词的 -s 读 /ɪz/？",
+      "o": [
+       "boxes",
+       "cups",
+       "plays"
+      ],
+      "a": 0,
+      "why": [
+       "box 以 /ks/ 结尾，加 es 读 /ɪz/。",
+       "cups 清辅音结尾读 /s/。",
+       "plays 元音结尾读 /z/。"
+      ]
+     }
+    },
+    {
+     "id": "t5",
+     "t": "teach",
+     "title": "最常犯的三个错",
+     "errs": [
+      [
+       "bag 读成 back",
+       "bag：元音拉长，g 振动",
+       "词尾浊辅音别清化"
+      ],
+      [
+       "dogs 读成 /dɒgs/",
+       "dogs /dɒgz/",
+       "浊音后读 /z/"
+      ],
+      [
+       "watches 读成 /wɒtʃs/",
+       "watches /ˈwɒtʃɪz/",
+       "ch 后多一个音节"
+      ]
+     ],
+     "ask": {
+      "t": "c",
+      "ins": "Sam 说 My mom watches my sister。watches 有几个音节？",
+      "q": "watches",
+      "o": [
+       "两个",
+       "一个",
+       "三个"
+      ],
+      "a": 0,
+      "why": [
+       "对：watch + /ɪz/，多出一个音节。",
+       "ch 后面直接加 s 读不出来，所以要加 /ɪ/。",
+       "只多一个 /ɪz/，不是两个。"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "name": "从认到用",
+   "short": "练习",
+   "min": 10,
+   "intro": "先认，再改写，最后自己说。越往后提示越少。",
+   "screens": [
+    {
+     "id": "p1",
+     "t": "c",
+     "q": "🔊",
+     "o": [
+      "goat",
+      "coat",
+      "got"
+     ],
+     "a": 0,
+     "why": [
+      "对：浊音 /g/，声带振动，元音也更长。",
+      "coat 的 /k/ 是清音。",
+      "got 的元音是短 /ɒ/，不是 /əʊ/。"
+     ],
+     "lv": "认",
+     "say": "goat",
+     "ins": "听录音，选出听到的词"
+    },
+    {
+     "id": "p2",
+     "t": "c",
+     "q": "哪个词结尾的 s 和 cards 一样读 /z/？",
+     "o": [
+      "pens",
+      "books",
+      "minutes"
+     ],
+     "a": 0,
+     "why": [
+      "对：n 是浊辅音，后面读 /z/。",
+      "books 的 k 是清音，读 /s/。",
+      "minutes 的 t 是清音，读 /s/。"
+     ],
+     "lv": "认",
+     "ins": "选出正确答案"
+    },
+    {
+     "id": "p3",
+     "t": "c",
+     "q": "—Can I come in? —___",
+     "o": [
+      "Of course.",
+      "Give up.",
+      "Come back."
+     ],
+     "a": 0,
+     "why": [
+      "对：of course 表示当然可以。",
+      "give up 是放弃。",
+      "come back 是回来，答非所问。"
+     ],
+     "lv": "认",
+     "opt": true,
+     "ins": "选出最自然的回答"
+    },
+    {
+     "id": "p4",
+     "t": "f",
+     "lv": "改",
+     "ins": "填出动词（注意 -s 的读音）",
+     "q": "My mom ___ my sister after school.",
+     "zh": "放学后妈妈照看妹妹。",
+     "a": [
+      "watches"
+     ],
+     "e": "三单 watch 以 ch 结尾，加 es，读 /ɪz/。"
+    },
+    {
+     "id": "p5",
+     "t": "f",
+     "lv": "改",
+     "ins": "填一个词",
+     "q": "She ___ at a small shop that sells bags.",
+     "zh": "她在一家卖包的小店工作。",
+     "a": [
+      "works"
+     ],
+     "e": "三单 works，k 后面读 /s/。"
+    },
+    {
+     "id": "p6",
+     "t": "rw",
+     "lv": "改",
+     "ins": "改成复数，写出整句",
+     "q": "I have a key and a box.",
+     "a": [
+      "I have two keys and two boxes.",
+      "I have keys and boxes."
+     ],
+     "e": "keys 读 /z/，boxes 读 /ɪz/。"
+    },
+    {
+     "id": "p7",
+     "t": "o",
+     "lv": "改",
+     "ins": "连词成句",
+     "zh": "五分钟后她回来了。",
+     "a": "She comes back five minutes later.",
+     "p": [
+      "She",
+      "comes back",
+      "five",
+      "minutes",
+      "later."
+     ],
+     "e": "comes 读 /z/，minutes 读 /s/。"
+    },
+    {
+     "id": "p8",
+     "t": "dict",
+     "lv": "改",
+     "ins": "听写：听录音，写下整句",
+     "a": "He picks up his bag and smiles.",
+     "zh": "他拿起包，笑了。",
+     "e": "picks 读 /s/，smiles 读 /z/；bag 的元音要听出是拉长的。"
+    },
+    {
+     "id": "p9",
+     "t": "f",
+     "lv": "改",
+     "opt": true,
+     "ins": "复习故事里的词",
+     "q": "Don't give ___. You can do it!",
+     "zh": "别放弃，你能行！",
+     "a": [
+      "up"
+     ],
+     "e": "give up 放弃。"
+    },
+    {
+     "id": "p10",
+     "t": "tr",
+     "lv": "用",
+     "ins": "翻译成英语",
+     "zh": "一个孩子给店里打了电话。",
+     "a": [
+      "A child called the shop.",
+      "A child calls the shop."
+     ],
+     "e": "call 直接接对象，不加 to。"
+    },
+    {
+     "id": "p11",
+     "t": "tr",
+     "lv": "用",
+     "ins": "翻译成英语",
+     "zh": "下班后，她开车穿过城市。",
+     "a": [
+      "After work, she drives through the city.",
+      "She drives through the city after work."
+     ],
+     "e": "after work 前后都不加冠词；drives 读 /z/。"
+    },
+    {
+     "id": "p12",
+     "t": "free",
+     "lv": "用",
+     "ins": "用英语回答，写一两句完整的话",
+     "q": "What's in your bag?",
+     "model": "My books, two pens and my keys are in my bag.",
+     "check": [
+      "至少用了两个复数词",
+      "读出来时分清 /s/、/z/、/ɪz/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "output",
+   "name": "说出来",
+   "short": "输出",
+   "min": 5,
+   "intro": "把今天学的用起来：写一段，说一段。",
+   "screens": [
+    {
+     "id": "o1",
+     "t": "write",
+     "ins": "写作",
+     "prompt": "用英语写 3–4 句话，说说你的包里有什么。至少用 3 个复数词，写完大声读，分清 /s/、/z/、/ɪz/。",
+     "need": {
+      "re": "[a-z]+(?:s|es)\\b",
+      "n": 3,
+      "label": "复数词"
+     },
+     "model": "My bag is black. There are two books, three pens and my keys in it. I also have two small boxes of tea. Of course, my phone is in it too.",
+     "check": [
+      "至少 3 个复数词",
+      "books、cups 读 /s/；pens、keys 读 /z/；boxes 读 /ɪz/"
+     ]
+    },
+    {
+     "id": "o2",
+     "t": "speak",
+     "ins": "口语",
+     "prompt": "把这句话读三遍，录下来再听：Put the bag in the back of the van.",
+     "model": "Put the bag in the back of the van.",
+     "check": [
+      "bag 的元音拉长，g 振动",
+      "back 短促收住",
+      "van 的 /v/ 上齿咬下唇并振动"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exit",
+   "name": "出口小测",
+   "short": "小测",
+   "min": 4,
+   "intro": "5 道题，没有选项，没有提示。成绩决定这一课多快再复习。",
+   "screens": [
+    {
+     "id": "e1",
+     "t": "dict",
+     "exit": true,
+     "ins": "听写：听录音，写下整句",
+     "a": "Put the bag in the back of the van.",
+     "zh": "把包放到面包车后面。",
+     "e": "bag 和 back 别写反。"
+    },
+    {
+     "id": "e2",
+     "t": "tr",
+     "exit": true,
+     "ins": "翻译成英语",
+     "zh": "别放弃！",
+     "a": [
+      "Don't give up!",
+      "Do not give up!"
+     ],
+     "e": "give up 放弃。"
+    },
+    {
+     "id": "e3",
+     "t": "f",
+     "exit": true,
+     "ins": "填出动词",
+     "q": "He ___ TV after work. (watch)",
+     "a": [
+      "watches"
+     ],
+     "e": "三单 watch 加 es，读 /ɪz/。"
+    },
+    {
+     "id": "e4",
+     "t": "tr",
+     "exit": true,
+     "ins": "翻译成英语",
+     "zh": "你当然可以回来。",
+     "a": [
+      "Of course you can come back."
+     ],
+     "e": "of course 放句首。"
+    },
+    {
+     "id": "e5",
+     "t": "tr",
+     "exit": true,
+     "ins": "翻译成英语",
+     "zh": "她的包里有三本书和几张卡片。",
+     "a": [
+      "There are three books and some cards in her bag.",
+      "Her bag has three books and some cards in it.",
+      "She has three books and some cards in her bag."
+     ],
+     "e": "books /s/，cards /z/。"
+    }
+   ]
+  }
+ ],
+ "bank": [
+  {
+   "id": "b1",
+   "t": "f",
+   "ins": "填一个词",
+   "q": "There may be one more bag in the ___ of the van.",
+   "a": [
+    "back"
+   ],
+   "e": "in the back 后部。"
+  },
+  {
+   "id": "b2",
+   "t": "c",
+   "ins": "听录音，选出听到的词",
+   "say": "bag",
+   "q": "🔊",
+   "o": [
+    "bag",
+    "back"
+   ],
+   "a": 0,
+   "why": [
+    "对：元音长，g 振动。",
+    "back 元音短，k 不振动。"
+   ]
+  },
+  {
+   "id": "b3",
+   "t": "f",
+   "ins": "填出动词",
+   "q": "She ___ the shop every day. (call)",
+   "a": [
+    "calls"
+   ],
+   "e": "calls 读 /z/。"
+  },
+  {
+   "id": "b4",
+   "t": "tr",
+   "ins": "翻译成英语",
+   "zh": "他放学后回来。",
+   "a": [
+    "He comes back after school."
+   ],
+   "e": "comes 读 /z/。"
+  },
+  {
+   "id": "b5",
+   "t": "c",
+   "ins": "选出正确答案",
+   "q": "buses 结尾读什么？",
+   "o": [
+    "/ɪz/",
+    "/s/",
+    "/z/"
+   ],
+   "a": 0,
+   "why": [
+    "s 后加 es 读 /ɪz/。",
+    "/s/ 跟在清辅音后。",
+    "/z/ 跟在浊辅音或元音后。"
+   ]
+  },
+  {
+   "id": "b6",
+   "t": "dict",
+   "ins": "听写",
+   "a": "The woman works after school.",
+   "e": "works 读 /s/。"
+  },
+  {
+   "id": "b7",
+   "t": "rw",
+   "ins": "改成复数，写出整句",
+   "q": "The child has a dog.",
+   "a": [
+    "The children have dogs."
+   ],
+   "e": "children 不规则；dogs 读 /z/。"
+  },
+  {
+   "id": "b8",
+   "t": "tr",
+   "ins": "翻译成英语",
+   "zh": "你应该给她打电话。",
+   "a": [
+    "You should call her."
+   ],
+   "e": "should 后接原形 call。"
+  }
+ ]
+}

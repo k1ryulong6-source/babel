@@ -1,0 +1,1456 @@
+{
+ "unit": "es.4.5",
+ "scorer": "A",
+ "lessons": [
+  {
+   "id": "es.4.5.1",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 10,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 51,
+   "issues": [
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "scope 和 points 把省略 haber 写成可直接保留分词并让它与名词配合，混淆了主动复合时态和被动结构。",
+     "fix": "两处均改为「被动或结果状态标题可只保留分词，分词与所描述的名词性数一致。La reforma ha sido aprobada → Aprobada la reforma，省去的是整组 ha sido。El Gobierno ha aprobado la reforma 中，haber 后的 aprobado 保持不变」。[RAE《一致关系》](https://www.rae.es/dpd/concordancia)",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "should",
+     "problem": "第三项 why 只把未完成过去时解释成过去的背景或习惯，遗漏了它可从过去视角表达既定安排。",
+     "fix": "第三项 why 改为「negociaba 可以在过去的叙述中交代当时的安排，例如 El sindicato negociaba el lunes, pero se aplazó la reunión。本题从现在说明接下来的计划，用 va a negociar」。",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "«En prensa no usamos el pasado en portada» 把标题偏好讲成禁用过去时的通则。",
+     "fix": "改为 «En portada solemos usar el presente para contar hechos recientes. Pon: “El Gobierno aprueba la reforma del transporte”»。中文改为「头版报道近期事件时，我们常用现在时」。[西语报刊标题语料研究](https://www.scielo.org.mx/scielo.php?pid=S0185-30822012000100008&script=sci_arttext)",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "must",
+     "problem": "数字版标题把「烧毁两百公顷」扩大成「摧毁北方那片森林」。课文还把省略 haber 泛化成标题规则。",
+     "fix": "正文写 «el fuego destruyó doscientas hectáreas de bosque»，数字版标题写 «Un incendio destruye doscientas hectáreas de bosque en el norte»。索菲亚的讲解改成 «Aquí podemos omitir fueron y conservar evacuados»。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "should",
+     "problem": "«prioridad del alcalde» 译成「市长的首要任务」，加上了原文没有明确表达的最高优先级。",
+     "fix": "该例的中文改成「改善服务，市长的优先事项」，n2 和 n4 出现同例时沿用此译法。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "must",
+     "problem": "题目把「删掉 dijo que」讲成直接引语的压缩方式。dijo que 引出间接引语，直接引用须保留原话。«destacar una frase directa» 也不自然。",
+     "fix": "马特奥改说 «¿Y si queremos citar al alcalde textualmente en portada sin escribir “declaró”?»。第一项和 why 改为「保留市长原话，用冒号和引号引出，省去引述动词 declaró」，答案示例用 «El alcalde: “No habrá subida de tarifas”»。[FundéuRAE《新闻中的引语》](https://www.fundeu.es/recomendacion/estilo-directo-e-indirecto-521/)",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "must",
+     "problem": "本屏所给的标题及索菲亚的说明无法独立确定事件发生在昨天，why 却援引本屏未给出的 «aprobó ayer»。",
+     "fix": "在标题前补入 «Mateo: El artículo dice que el Gobierno aprobó ayer la reforma del transporte público»，并附中文「报道说政府昨天通过了公共交通改革」。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "should",
+     "problem": "lines 中 «Con la coma evitamos el verbo es» 提前给出了辨别任务的关键解释，第三项 why 又无依据地称两种形式是正式报刊「最常用」的标题写法。",
+     "fix": "lines 只保留两条标题及译文。第三项 why 改为「这两种省略都可见于书面新闻标题」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "讲解把删掉 ayer 说成为避免时态冲突，把过去时标题放进错误示例，ask.why 又绝对排除未完成过去时叙述单次事件。",
+     "fix": "body 改为「报道近期已发生事件时，标题常用现在时。按本课的精简写法可省去 ayer，保留时间常可使报道更明确」。把含 aprobó 的 err 移到风格对比。ask.q 明确要求「改成陈述式现在时标题」，第一项 why 改为「inauguraba 是未完成过去时，没有完成本题要求的现在时改写」。[西语报刊标题语料研究](https://www.scielo.org.mx/scielo.php?pid=S0185-30822012000100008&script=sci_arttext)",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "第一条 body 重复了把 ser、estar、haber 并列删去的错误规则。例句实际来自被动态，«ha sido» 中与 reforma 一致的是 aprobada。",
+     "fix": "第一条 body 改成「被动标题可把 La reforma fue aprobada 或 La reforma ha sido aprobada 压缩为 Aprobada la reforma。省去 fue 或 ha sido 后，aprobada 仍与 la reforma 保持阴性单数一致」。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "ask.why 把本题空格的答案泛化为「pedir 后应接不定式」，容易使学习者误判 pedir que 加虚拟式。",
+     "fix": "前两项 why 改为「本句用 pedir a alguien + 不定式，应填 resumir」和「publica 是变位形式。改用从句时可说 La editora le pidió a Mateo que resumiera la noticia en una sola línea」。",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "must",
+     "problem": "第二项 why 暗示 bajaba 不能与 ayer 共用，并把未完成过去时在新闻中的作用说得过窄。",
+     "fix": "题干改为「用陈述式现在时写标题，并省去 ayer」。第二项 why 改为「bajaba 是未完成过去时。这里报道一次已经完成的降息，本题要求改用 baja」。",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 和 need 漏收 «Inaugura el alcalde el nuevo parque»，a 也漏收 «El alcalde inaugura nuevo parque»。need 只查 parque，会收 «El alcalde inaugura un parque»，遗漏原文的「新」及特指信息。",
+     "fix": "把以上两条合格标题加入 a，并增加其带句号的变体。把两个 need 改成整句匹配 `(?i)^(?:(?:el\\s+)?alcalde\\s+inaugura|inaugura\\s+(?:el\\s+)?alcalde)\\s+(?:el\\s+)?nuevo\\s+parque\\.?$`。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "指令只要求省略 fue，但 a 有两条同时删掉 en el Congreso。a 漏收 «Aprobada en el Congreso la ley de vivienda»，need 会放过删掉地点的答法。",
+     "fix": "指令改成「省略 fue，保留法律名称和通过地点」。删掉 a 中不含地点的两条，加入 «Aprobada en el Congreso la ley de vivienda» 和 «En el Congreso, aprobada la ley de vivienda» 及句号变体。新增 need `(?i)\\ben\\s+el\\s+Congreso\\b`。",
+     "done": true
+    },
+    {
+     "step": "p7",
+     "severity": "should",
+     "problem": "听写的是独立标题，a 却以句号结尾，与本课教的标题格式不一致。",
+     "fix": "把 a 改为 «El sindicato, a negociar el lunes tras la huelga»。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 漏收 «La prensa local ha publicado esta noticia en la portada» 和 «En portada publicó la prensa local esta noticia»。need 把否定句 «La prensa local no publicó esta noticia en portada» 判作合格。",
+     "fix": "题干补充「请用 prensa、publicar 和 portada」。a 增收上述两句，并组合 la／esta／esa noticia、publicó／ha publicado、en portada／en la portada 及地点前置。若保留 need，增加必达条件「肯定陈述当地报刊已经把这条新闻刊登在头版」，至少排除 `(?i)\\bno\\s+(?:ha\\s+publicado|public[oó]|publica)\\b`。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "不定式白名单漏收 «Restringir el tráfico del centro este verano, objetivo del Ayuntamiento»。errs 又会把 «Limitar la circulación en el centro este verano, el plan que quiere poner en marcha el Ayuntamiento» 中合法的定语从句判错。第二条 need 只出现 centro 即可通过。",
+     "fix": "第一条 need 接受句首不定式加目标名词短语，加入 restr[ií]ngir 对应的书写形式 restringir 及 «el plan»。另设必达项，分别检查交通、市中心和夏季，例如 `(?i)\\b(?:tr[áa]fico|circulaci[óo]n|veh[íi]culos|coches)\\b`、`(?i)\\b(?:centro|casco\\s+hist[óo]rico)\\b`、`(?i)\\bverano\\b`。把 quiere 等错误提示限定到标题的主谓位置，如 `(?i)^\\s*(?:el\\s+)?ayuntamiento\\s+(?:va\\s+a|quiere|planea)\\b`。e 的第二条示范也补上 este verano。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "题干问直接标题与哪句正文对应，a 却用间接引语解释直接引语的省略，«no subirán los impuestos» 也没有保留原话中 «subiremos» 的施事。",
+     "fix": "把第二项改为 «La ministra declaró: «No subiremos los impuestos».»，对应 why 改为「两句逐字保留原话，标题省去 declaró，保留冒号与引号」。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "need 漏收 «Un incendio reduce a cenizas un bosque del sur»，却会收 «Un incendio afecta al sur»，丢失了被烧毁的森林和毁坏程度。",
+     "fix": "加入 `(?i)\\breduce\\s+a\\s+cenizas\\b` 和 `(?i)\\b(?:calcina|destruye|arrasa|devora|consume)\\b` 等毁坏谓语，移除单独的 afecta。把受灾对象和地点分成两个必达项，如 `(?i)\\b(?:bosque|masa\\s+forestal)\\b` 与 `(?i)\\bsur\\b`，收录所列漏判标题。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏收 «La redacción pide que se resuma cada noticia en un titular breve» 和 «La redacción pide que resumáis cada noticia en un titular breve»，need 还漏收 resumáis。",
+     "fix": "把两句及其 corto 变体加入 a。动词 need 改为 `(?i)\\bresum(?:ir|a|as|amos|[áa]is|an)\\b`，并把「每条新闻」和「简短标题」列为必达内容。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "a 漏收 «Canceladas por la huelga todas las salidas de tren»。need 只验证 canceladas 和 salidas，会放过丢掉「全部」「火车」或「因罢工」的答案。errs 也漏抓单数 cancelada。",
+     "fix": "加入所列变体及句号形式。把名词 need 换成 `(?i)\\btodas\\s+las\\s+salidas\\s+de\\s+tren\\b`，增加 `(?i)\\bpor\\s+la\\s+huelga\\b`，将两条分词错误合为 `(?i)\\bcancelad(?:o|os|a)\\b`。",
+     "done": true
+    },
+    {
+     "step": "o1",
+     "severity": "must",
+     "problem": "原句主动语态中没有 ha sido 可直接省去。选项 en el Parlamento 还把原句的施事降成了地点。",
+     "fix": "三项均用 por el Parlamento。题干改问「哪条先改成被动，再省略助动词，同时保留议会这一施事」。第二项 why 写 «La propuesta fiscal ha sido rechazada por el Parlamento → Rechazada la propuesta fiscal por el Parlamento»。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "三条 need 搜全篇，第一条用过去时也能借用第三条的 publica 通过。开放动词表漏收 «Dimite el ministro» 和 «Restablecido el servicio de trenes»。errs 还会错杀 «Aprobada el área de bajas emisiones»،el área 是阴性。",
+     "fix": "prompt 要求以 ①、②、③ 分行作答，并把对应 need 限在同一行，例如用 `(?m)^①[^\\n]*`、`(?m)^②[^\\n]*`、`(?m)^③[^\\n]*` 开头。①核对主句是否用陈述式现在时报道已发生事件，②核对被动分词标题或题干指定的不定式结构，③核对核心词词元和留言功能。加入所列三个合格答案作为判键样例。删除「阴性分词 + el」的全局 errs，用具体名词验证性数，例如 `(?im)^②\\s*aprobada\\s+el\\s+proyecto\\b`。把 ③ 示范的 publicar la portada 改为 cerrar la edición。",
+     "done": true
+    },
+    {
+     "step": "o3",
+     "severity": "must",
+     "problem": "②的自查项延续「省略 ser/haber」的泛化，未区分完整被动助动词和主动复合时态。",
+     "fix": "②改为「分词标题可从被动句省去整组助动词，例如 ha sido。保留的分词与所描述的名词性数一致。写计划时可用主语 + 逗号 + a + 不定式，或用句首不定式表达目标」。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "model 把说话人从经济部发言人换成经济部。need 允许用 precios 代替 inflación，放过改动原话或删掉 en otoño 的答案，还不要求引号成对。",
+     "fix": "model 改为 «El portavoz del Ministerio de Economía: «La inflación bajará en otoño»»，接受 La portavoz 和 Portavoz de Economía。说话人 need 用 `(?i)^\\s*(?:(?:el|la)\\s+)?portavoz\\s+d(?:el\\s+ministerio\\s+de|e)\\s+econom[íi]a\\s*:`，引语只收 «La inflación bajará en otoño»、双引号及弯双引号的成对写法，可用 `(?i):\\s*(?:«la\\s+inflaci[óo]n\\s+bajar[áa]\\s+en\\s+otoño»|\"la\\s+inflaci[óo]n\\s+bajar[áa]\\s+en\\s+otoño\"|“la\\s+inflaci[óo]n\\s+bajar[áa]\\s+en\\s+otoño”)\\s*\\.?$`。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "A 的出口证据只考 portada，e5 只检查 titular、resumir。redacción 仅作干扰项，prensa、publicar 没有出口证据。",
+     "fix": "e1 改成一屏组合选词 «El equipo de ___ prepara la ___ del diario. Mañana la ___ local va a ___ el reportaje»，正确组合为 «redacción／portada／prensa／publicar»，逐项解释搭配。保留 e5 检查 titular 和 resumir。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "e3 只查被动省略，出口没有核对 ev.C 写明的不定式标题。e2 的解析又把「删去 ayer」说成普遍禁令。",
+     "fix": "e2 改成双标题选择，题干给出「昨日西班牙队赢得决赛」和「俱乐部计划下周重开体育馆」，分别要求现在时标题（省去 ayer）和不定式标题。正确组合写 «La selección española gana la final»／«El club, a reabrir el pabellón la próxima semana»。干扰项分别错用过去时和漏掉 a，why 对应两项明确要求。e3 保留分词省略产出。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "need 接受 «Rescatadas tres turistas en la montaña»，把原文明确的阳性复数改成了阴性复数，且与判分标签 rescatados 不符。",
+     "fix": "首条 need 改为 `(?i)\\brescatados\\b`，人数与地点分别用 `(?i)\\b(?:tres|3)\\s+turistas\\b` 和 `(?i)\\bmonta[ñn]a\\b`。将分词错误改为 `(?i)\\brescatad(?:o|a|as)\\b`，提示保留原文的阳性复数。收录 «Rescatados en la montaña tres turistas»。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "a 和 need 漏收 «Abre en el museo una exposición de arte contemporáneo»。现有 need 会放过删掉 de arte contemporáneo 的标题。",
+     "fix": "加入所列写法、两条无冠词标题的句号变体，以及 «El museo abre al público una exposición de arte contemporáneo»。用整句 a 核对，或者分别检查 `(?i)\\babre\\b`、`(?i)\\bmuseo\\b`、`(?i)\\bexposici[óo]n\\s+de\\s+arte\\s+contempor[áa]neo\\b`。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "need 漏收 «Conviene que un buen titular resuma lo esencial de la noticia»，却允许 «El titular debe resumir tres páginas»。model 把写好一条新闻标题变成了概括最重要的那条新闻。",
+     "fix": "中文改为「一个好标题应该概括这条新闻最重要的信息」。model 写 «Un buen titular debe resumir lo esencial de la noticia.»，收录上述 Conviene que 变体及 «Es fundamental que un buen titular resuma lo más importante de la información»。把「好标题」「有必要概括」「新闻的重点」分成三项核对，建议表达补入 `(?i)\\b(?:conviene\\s+que|es\\s+(?:fundamental|necesario)\\s+que)\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "need 漏收 «Dotar a la ciudad de dos nuevas bibliotecas este año, objetivo del Ayuntamiento»，却接受 «El Ayuntamiento, a abrir bibliotecas»。e 的变体也删掉了 este año。",
+     "fix": "收录 Dotar a la ciudad 的标题及 «El Ayuntamiento, a poner en marcha dos nuevas bibliotecas este año»。除不定式结构外，核对市政主体、两座新图书馆和今年，加入 `(?i)\\b(?:dos|2)\\s+(?:nuevas\\s+bibliotecas|bibliotecas\\s+nuevas)\\b` 与 `(?i)\\beste\\s+año\\b`。e 保留 este año。",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "must",
+     "problem": "«resumir／portada» 在数字媒体语境下也能组成有意义的句子，equipo de portada 可以指负责网站首页的团队。why 以该搭配不通顺排除它。",
+     "fix": "第一项换成 «resumen／portada»，why 改为「antes de 后此处要接动词原形，resumen 是名词」。保留 «publicar／redacción» 为唯一答案。[RTVE 编辑委员会关于数字首页岗位的报告](https://extra.rtve.es/infirtve/Informe-mayo-2014.pdf#page=8)",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "a 漏收 «Firmados entre ambos países dos acuerdos comerciales»。need 会接收只剩 «Firmados acuerdos» 的答案。",
+     "fix": "加入所列写法及句号变体。新增信息条件 `(?i)\\b(?:dos|2)\\s+acuerdos\\s+comerciales\\b` 和 `(?i)\\bentre\\s+ambos\\s+pa[ií]ses\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "中文概念复述没有在新语境检索 B 的标题改写能力。need 让只有「现在时，简短」的答案通过。",
+     "fix": "改为天文新闻改写题，题干给 «El observatorio detectó ayer un nuevo cometa»，要求用陈述式现在时写标题并省去 ayer。a 收 «El observatorio detecta un nuevo cometa»、«Observatorio detecta un nuevo cometa»、«Detecta el observatorio un nuevo cometa» 及句号变体，保留 ev B。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.4.5.2",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 10,
+    "5": 6,
+    "6": 5,
+    "7": 0
+   },
+   "total": 56,
+   "issues": [
+    {
+     "step": "r1",
+     "severity": "must",
+     "problem": "题干只问「最地道」，«El Ayuntamiento aprobó el plan» 本身可作新闻标题，用句号和泛称「标题通常不用简单过去时」来排除容易造成歧义。",
+     "fix": "题干明确要求「按上一课的练习要求，用陈述式现在时写新闻标题并省去 ayer」。第一项 why 改为「aprobó 是简单过去时，本题要求改用 aprueba」。",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "must",
+     "problem": "第三项 why 说「没有 si que 这种搭配」，没有区分本题的陈述引语和真实存在的强调结构 sí que。",
+     "fix": "第三项 why 改为「本题转述陈述句，用 dijo que。带重音的 sí que 可以加强肯定，例如 Dijo que el proyecto sí que empezaría en julio」。[RAE《sí》](https://www.rae.es/dpd/s%C3%AD)",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "should",
+     "problem": "前文写在 120 所学校分别安装太阳能板，«la nueva instalación» 容易让人以为只有一处设施。",
+     "fix": "改为 «De acuerdo con las cifras oficiales, más de cuarenta mil alumnos se beneficiarán de las nuevas instalaciones solares»，译为「根据官方数据，超过四万名学生将从新装的太阳能设施中受益」。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "should",
+     "problem": "末句 «el rigor al explicar qué medida se aplica conforme a la ley» 搭配生硬，读起来像要求找出哪项措施合法，且没有明确说核对来源也能赢得信任。",
+     "fix": "末句改为 «Según ella, citar las fuentes con precisión y explicar cómo se ajustan las medidas a la ley ayuda a ganarse la confianza de los lectores»，译为「在她看来，准确引用来源并说明措施如何符合法律，有助于赢得读者信任」。n1 引用同一句时同步替换。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "must",
+     "problem": "why 未交代适用义项，容易把 de acuerdo a 和 conforme con 当成普遍错误。前者是美洲较常用的变体，后者可用于形容词义。",
+     "fix": "题干改为「按文中所用的两种方式表达‘根据数据’和‘依照法规’，哪组填法合适」。why 写明 «de acuerdo con las cifras／conforme a la normativa» 是本课练习形式，补例 «de acuerdo a los datos» 和 «estar conforme con el resultado»，分别说明地域用法和形容词用法。[RAE《acuerdo》](https://www.rae.es/dpd/acuerdo) [RAE《conforme》](https://www.rae.es/dpd/conforme)",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "填空本可指定练习 conforme a，但 e 把它表述成表达「依照」的唯一搭配。points 的「只有 según」也没有把比较限于本课的三个固定形式。",
+     "fix": "e 改为「本题练习 conforme a + 名词。部分地区也可见 conforme el parte oficial」。points 改为「在 según、de acuerdo con、conforme a 这三种写法中，只有 según 可直接引出本课所练的报道从句」。[RAE《conforme》](https://www.rae.es/dpd/conforme)",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 和 need 漏收 «Según lo que la portavoz comunicó, el plan empezará en julio»，a 另漏收来源后置的 «El plan empezará en julio, según comunicó la portavoz»。need 只查引述框架，放过把七月写成八月的答案。",
+     "fix": "把两句加入 a。引述条件改为 `(?i)\\bseg[úu]n\\s+(?:(?:lo\\s+que\\s+)?comunic[óo]\\s+la\\s+portavoz|lo\\s+que\\s+la\\s+portavoz\\s+comunic[óo])\\b`，另查 `(?i)\\bel\\s+plan\\s+empezar[áa]\\s+en\\s+julio\\b`。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "need 搜到符合要求的短语即通过，即使答的是 «Conforme a la normativa vigente, los edificios nuevos pueden gastar más energía»。errs 把符合地区用法的裸 conforme 泛判成语法错误。",
+     "fix": "题干写明「只把句首 Según 换成 Conforme a，原句其余信息照录」。用整句 need `(?i)^\\s*conforme\\s+a\\s+la\\s+normativa\\s+vigente\\s*,?\\s+los\\s+edificios\\s+nuevos\\s+deben\\s+ahorrar\\s+energ[íi]a\\.?\\s*$`。缺少 a 时提示「本题要求练习 conforme a la normativa」。[RAE《conforme》](https://www.rae.es/dpd/conforme)",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 漏收 «La periodista tiene que citar con precisión sus fuentes y comprobar cada cifra» 等常见等义写法。need 只验证 citar、fuente、cifra，允许 «El periodista puede citar fuentes y difundir cifras»。",
+     "fix": "收录所列句子，并允许 el／la periodista、debe／tiene que、comprobar／verificar 及 con precisión 的常见位置。判键同时要求义务、准确引用来源及逐项核实数字，至少补入 `(?i)\\b(?:debe[n]?|tiene[n]?\\s+que|ha[n]?\\s+de)\\b`、`(?i)\\b(?:con\\s+precisi[óo]n|con\\s+exactitud|de\\s+forma\\s+precisa)\\b` 和 `(?i)\\b(?:verificar|comprobar)\\s+(?:cada\\s+cifra|todas\\s+las\\s+cifras)\\b`。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "need 漏收 «Según el consistorio, la nueva línea de metro abrirá el año que viene»，却接受 «Según la portavoz, lloverá mañana»。当前只查结构和来源词，不查报道事件。",
+     "fix": "来源接受 fuentes municipales、portavoz、Ayuntamiento、consistorio 和相应报道从句，加入所列标题。另查新地铁线路、开通和明年，分别可用 `(?i)\\bl[íi]nea\\b[^.!?]*\\bmetro\\b`、`(?i)\\b(?:abrir[áa]|se\\s+inaugurar[áa]|entrar[áa]\\s+en\\s+servicio|se\\s+pondr[áa]\\s+en\\s+marcha)\\b` 和 `(?i)\\b(?:el\\s+pr[óo]ximo\\s+año|el\\s+año\\s+que\\s+viene)\\b`。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "第三项把第二句解释为「报告同意了」，why 说「顺序说反了」，两者不符。第一项 why 把是否出现 estar 说成唯一判据。",
+     "fix": "第三项 why 改为「①中的 estoy de acuerdo con 表示我同意报告的内容。②中的 de acuerdo con el informe 交代消息依据，报告本身没有作出表态」。第一项 why 改为「先确认 de acuerdo con 属于谓语 estar de acuerdo con，还是在主句之外交代依据」。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "need 漏收 «Los restaurantes deben gestionar los residuos conforme a la ordenanza municipal vigente»，却允许「餐馆依照法规关门」这类答非所问。errs 还会错判同一句内合法的形容词用法 «Conforme con el nuevo sistema, la dueña debe separar los residuos conforme a la normativa vigente»。",
+     "fix": "法规词补 `(?i)\\b(?:normativas?|ley(?:es)?|reglamentos?|ordenanzas?|normas?|disposiciones?)\\b`。新增核对义务和处理垃圾的信息，收录所列两句。删除全句搜索 conforme con 的 errs，将目标表达缺失的提示改为「垃圾处理依据请写 conforme a 或 conforme al」。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "中文题干没指定结构，按 «Según el comunicado oficial» 翻译本来正确却会落选。a 还漏收 «De acuerdo con el comunicado oficial, mañana el portavoz dará a conocer las últimas cifras»。need 不查时间和公布行为。",
+     "fix": "在中文后加「请用 de acuerdo con、comunicado、portavoz 和 cifra」。加入所列句子及女性发言人变体，允许 mañana 前置、末置。另查 `(?i)\\bmañana\\b` 和 `(?i)\\b(?:publicar[áa]|presentar[áa]|anunciar[áa]|dar[áa]\\s+a\\s+conocer|difundir[áa])\\b`。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "题干允许补名词结构，a 和 need 却漏收 «De acuerdo con la explicación de la ministra, las ayudas llegarán en otoño»。改用 según 也只收一种固定语序。",
+     "fix": "加入上述写法、«Según la ministra, las ayudas llegarán en otoño» 和 «Las ayudas llegarán en otoño, según explicó la ministra»。在来源 need 中补 `(?i)\\b(?:de\\s+acuerdo\\s+con\\s+la\\s+explicaci[óo]n\\s+de\\s+la\\s+ministra|seg[úu]n\\s+la\\s+ministra)\\b` 这两个并列分支，并另查补助和秋季。",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "must",
+     "problem": "正确项同时提到来源和依法实施，why 所引的末句只提到后者。第二项又把笼统的 «algunos expertos» 等同于匿名专家。",
+     "fix": "第二项改为「只写‘据一些专家称’，省略研究出处」。第三项 why 改为「主编要求准确注明研究出处，并交代措施如何符合法律，两项都能帮助赢得读者信任」，与 i4 的两处说法对应。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "need 搜索全篇，③可以凭①里的 portavoz 通过，②也可以凭③的 conforme a 通过。③漏收只有 «citábamos» 的合格用词。跨句 errs 会错判合法的 «conforme lo previsto»。第二条示范没有说明用户增长与延长开放时间的关系。",
+     "fix": "prompt 要求按 ①、②、③ 分行，三条 need 分别锚定到对应行。③按六个目标词的词元判定，增收「Antes citábamos los horarios antiguos de las bibliotecas」。移除全局禁止裸 conforme 的 errs。②示范改为 «De acuerdo con las cifras del último trimestre, las visitas durante la última hora de apertura aumentaron un veinte por ciento»。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "need 允许 «De acuerdo con el reglamento, la empresa abre mañana»。errs 会误判 «Conforme lo establece la política interna, las solicitudes de teletrabajo deben presentarse por escrito, de acuerdo con el reglamento vigente»。model 另添了题干没给出的周五截止。",
+     "fix": "删除整句范围内禁止裸 conforme 的 errs，增收上述合格答案。判键核对指定结构实际说明公司规定，并核对「远程办公申请」「必须提交」，例如增加 `(?i)\\bteletrabajo\\b` 以及 `(?i)\\b(?:solicitud(?:es)?|petici[óo]n(?:es)?)\\b`，提交表达接受 deben presentarse、hay que entregar、es obligatorio enviar 等。model 改为 «Conforme a la normativa interna vigente, las solicitudes de teletrabajo deben presentarse por escrito.»",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "A 的出口只选出 citar，fuentes 由题干提供，normativa 和 cifra 的用法没有必答检验。e5 只覆盖 portavoz 和 comunicado。",
+     "fix": "改成组合选词 «Antes de publicar las ___ de desempleo, el periodista debe ___ sus ___ y comprobar que el tratamiento de los datos se ajusta a la ___ vigente»，正确组合为 «cifras／citar／fuentes／normativa»，为每组选项解释所测搭配。e5 继续要求产出另外两个核心词。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "ev.C 要求展示 de acuerdo con 和 conforme a，本屏二选一，出口无法验证两种用法。need 不查增设、二十个、市中心或电动车，还会被合法的附带 conforme 从句误触发。model 只写充电点，未明确用于电动车。",
+     "fix": "题干给出「市政报告列出项目，建设须遵守现行法规」，要求用一句话同时交代两种依据。model 写 «De acuerdo con el informe municipal, se instalarán veinte nuevos puntos de recarga para vehículos eléctricos en el centro, conforme a la normativa vigente.»。两种结构各写一条 need，另查 `(?i)\\b(?:veinte|20)\\b`、`(?i)\\b(?:recarga|carga)\\b`、`(?i)\\b(?:veh[íi]culos|coches|autos)\\s+el[ée]ctricos\\b` 和 `(?i)\\b(?:centro|casco\\s+urbano)\\b`，认可 se instalarán、se añadirán 等增设表达。删去全句范围内禁止裸 conforme 的 errs。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "a 漏收来源后置的 «El turismo creció un ocho por ciento, según el informe anual» 及 «Según el informe anual, el turismo creció un 8 %»。need 只查来源，改错百分比也能通过。",
+     "fix": "加上这两条及 «El turismo creció un 8 %, según el informe anual»，支持句末标点变体。另加 `(?i)\\bel\\s+turismo\\s+creci[óo]\\s+(?:un\\s+)?(?:ocho\\s+por\\s+ciento|8\\s*%)(?!\\w)`。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "need 只判两个名词，«El portavoz recibió un comunicado» 也能通过，既没有否认或澄清，也没有在公告中作出表态。",
+     "fix": "model 改为 «La portavoz del organismo desmintió esas cifras en un comunicado oficial.»，另收 «El portavoz de la institución aclaró la información en su comunicado oficial»。将名词正则加词界，新增 `(?i)\\ben\\s+(?:un|el|su)\\s+comunicado\\s+oficial\\b`，并核对发言人的动作是 desmentir、negar、refutar 或 aclarar，且宾语对应数据或消息。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "need 只看介词结构和规定词，允许漏掉学生、奖学金申请及周五截止。errs 会误判含合法裸 conforme 从句且已正确使用 de acuerdo con 的答案。",
+     "fix": "收录 «De acuerdo con las bases vigentes, el alumnado deberá entregar su solicitud de beca antes del viernes»。另核对学生、义务、提交奖学金申请和周五前，允许 alumnado、estudiantes，presentar、entregar、remitir 等写法。删除全局禁止裸 conforme 的 errs，保留未使用题设结构的提示。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "a 和 need 漏收 «Según lo que el club confirmó, el partido se jugará sin público»。a 也漏收来源后置。need 不检查「无观众」的结论。",
+     "fix": "把所列句子和 «El partido se jugará sin público, según confirmó el club» 加入 a。来源 need 另收 `(?i)\\bseg[úu]n\\s+lo\\s+que\\s+el\\s+club\\s+confirm[óo]\\b`，新增 `(?i)\\bel\\s+partido\\s+se\\s+jugar[áa]\\s+(?:sin\\s+p[úu]blico|a\\s+puerta\\s+cerrada)\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "中文解释没有在新语境中检查使用依据结构的能力，need 只收到「动词」一个词也会判对。",
+     "fix": "换成水务公告产出题「据水务部门报告，水库蓄水量下降了 12%。请用 de acuerdo con 写一句西语」。model 写 «De acuerdo con el informe del servicio de aguas, las reservas del embalse han disminuido un 12 %.»。判键核对 de acuerdo con el informe、蓄水量下降和 12%，收录 doce por ciento、disminuyeron／han disminuido／bajaron，保留 ev C。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.4.5.3",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 10,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 51,
+   "issues": [
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "huir 标为只需认读，p5 却要求写出 huido，p7 的听写也要求拼写 fallecido。新闻条件式的范围把未证实的过去事件说成了已发生的事，把简单条件式的时间范围限于当前。",
+     "fix": "把词汇范围改为「掌握 6 个核心词；fallecer、huir、suceso 不进词汇复习，其中 fallecido 在听写中复现，huido 在给定动词的改写中练习」。把 B 改为「条件完成式可报道据称已经发生的事，简单条件式可报道据称存在的情况或尚未证实的未来安排；本课练过去事件和当前状态」。同步修改 points 第 2 条。",
+     "done": true
+    },
+    {
+     "step": "points",
+     "severity": "must",
+     "problem": "最后一条把 presunto/a、supuesto/a 的名词前位置表述成硬性语序。司法报道里也可见 «los autores presuntos» 一类后置用法。",
+     "fix": "改为「表示涉嫌身份或所谓事物时，presunto/a、supuesto/a 常放在名词前，且须与名词性数一致」。n4 同步改为「常放在名词前」。",
+     "done": true
+    },
+    {
+     "step": "r3",
+     "severity": "must",
+     "problem": "第三项 why 把本题名词前的错误推广为 «según» 后永远不能有 que。",
+     "fix": "改为「fuentes oficiales 是名词短语，此处直接用 según fuentes oficiales，不能插入 que」。",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "must",
+     "problem": "«vio a un sospechoso que habría huido» 只明确说目击者见到嫌疑人，没有明确说亲眼见到逃离。中文又把 «en una furgoneta» 擅自译为嫌疑人驾驶车辆。",
+     "fix": "第二句改为 «Según un testigo, un sospechoso habría huido en una furgoneta blanca minutos antes de la explosión.»，译为「据一名目击者称，一名嫌疑人据称在爆炸前几分钟乘一辆白色厢式货车逃离」。题干改为「据这名目击者的说法，嫌疑人做了什么？」第一项改为「在爆炸前几分钟乘白色厢式货车逃离」，why 引用 «habría huido en una furgoneta blanca»。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "选项「砸碎窗户闯入」的 why 只说没有撬门，未解释为何该选项与原文所述入内方式不符。",
+     "fix": "第二项 why 改为「原文说他用钥匙从门进入，并没有说他打碎窗户」。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "must",
+     "problem": "«respetar su inocencia» 与中文「尊重其无罪推定」不对应，西语也没有表达出法律意义的推定。",
+     "fix": "把课文中的 «respetar su inocencia» 改为 «respetar el principio de presunción de inocencia»，并同步修改 m6 的西语引文。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "must",
+     "problem": "正确项把「常见搭配陈述式」写成普遍要求；据称这一副词本身不决定整个句子的语气，que 也可能由另一个结构引出。",
+     "fix": "第一项改为「二者是不变副词；这些例句中，副词修饰陈述式内容，不用 que 引出该内容」。第一、三项 why 分别写「它们不变形，也不支配 que 从句」和「动词语气由所在的句式决定；本组例句用了陈述式」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "正文称过去的事已发生，只是尚未证实。ask 的第一项 why 又把陈述式等同于已获证实，两处都混淆了报道者的表达和事态的真实性。",
+     "fix": "第一条改为「条件完成式把所报道的事放在过去，并将它呈现为尚未证实的消息」。第一项 why 改为「Han muerto tres personas 直接断言三人遇难；句中没有标明这条消息尚未核实」。第二条加入 «Según fuentes del ministerio, el Gobierno aprobaría mañana el plan.»，说明简单条件式也可报道未证实的未来安排。",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "「副词后面不能加 que」范围过宽，«El portavoz dijo supuestamente que no habría recortes» 中 que 可以由 dijo 引出。presuntamente 也不能凭单词本身保证报道客观或符合无罪推定。",
+     "fix": "将正文和纠错提示改为「这两个副词都可直接修饰所报道的内容，本身不引出 que 从句；que 仍可由 dijo 等结构引出」。第一条改为「presuntamente 常用于司法和警方报道，标明所述情况尚属涉嫌或有待证实」。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "ask 没给语义线索。«La policía no verifica ninguna hipótesis todavía» 也可成立。why 擅自按「不排除」判定答案；例句让编辑部在发表前核实所有假设，和报道核查的语境不贴合。",
+     "fix": "ask 改为 «Todas las posibilidades siguen abiertas: la policía todavía no ___ ninguna hipótesis.» 第二项换成 «fallece」，第三项换成 «huye»，对应 why 说明两者不接 «ninguna hipótesis» 作直接宾语。第二个例句改为 «Antes de publicar la noticia, la redacción debe verificar todos los datos.»",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "must",
+     "problem": "正确项加入 del país，但中文只说「已潜逃」，没有说明逃离本国。",
+     "fix": "把题干中的中文改成「据称两名嫌疑人已逃离该国」。",
+     "done": true
+    },
+    {
+     "step": "p2",
+     "severity": "must",
+     "problem": "第一项 why 将 «Presuntamente que el conductor huyó» 的错误归为副词与 que 一律不能相邻。",
+     "fix": "第一项 why 改为「在这句话里，presuntamente 直接修饰 el conductor huyó，应删去没有引导成分的 que」。",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 漏收自然语序，need 把助动词和分词锁在一起。",
+     "fix": "在 a 加入 «En una furgoneta blanca habría huido el sospechoso.» 和 «Habría huido el sospechoso en una furgoneta blanca.»。将 need 改为 `(?i)\\bhabr[íi]a\\s+(?:ya\\s+)?huido\\b`，a 同时接受 «El sospechoso habría ya huido en una furgoneta blanca.»。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "a 漏收句末副词和宾语前置等正确写法。errs 用无词界的虚拟式词形查找，也把本句的限定改写说成一般语气规则。",
+     "fix": "在 a 加入 «El exdirectivo falsificó varias facturas, supuestamente.» 和 «Varias facturas fueron supuestamente falsificadas por el exdirectivo.»，或者在 ins 明确要求保留主动语态后只加前一句。采用主动语态要求时，把第三条 errs 改为 `(?i)\\bel\\s+exdirectivo\\s+(?:supuestamente\\s+)?(?:falsifique|falsificara|falsificase)\\b`，提示写「本题只删除多余的 que，保留原句的 falsificó」。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 漏收其他自然译法，尤其是 «hipótesis alguna» 和进行义的其他表达；need 仅靠词根也会接受没有译出完整意思的答案。",
+     "fix": "在 a 加入 «La policía está verificando diversos indicios y no descarta hipótesis alguna.» 和 «La policía sigue verificando varios indicios y no descarta ninguna hipótesis.»。题干明确要求用 verificar、indicio、descartar、hipótesis。给 need 增加否定排除条件 `(?i)\\bno\\s+descarta(?:n)?\\b[^.!?]*(?:\\bninguna\\s+hip[óo]tesis\\b|\\bhip[óo]tesis\\s+alguna\\b)`。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "need 的分词白名单漏收 «El sospechoso habría conseguido escapar de la ciudad» 和插入消息来源的写法，也会放过没有交代逃离这座城市的 «El sospechoso habría huido del país»。最后一条 errs 可因句首另有已核实事件而误报。",
+     "fix": "把分词 need 改为 `(?i)\\bhabr[íi]a\\b(?:\\s*,[^,.;!?]+,)?\\s+(?:ya\\s+)?(?:huido|escapado|salido|abandonado|fugado|marchado|conseguido\\s+(?:huir|escapar|salir)|logrado\\s+(?:huir|escapar|salir)|emprendido\\s+la\\s+huida)\\b`，增加地点条件 `(?i)\\b(?:ciudad|urbe|localidad|municipio)\\b`，并把 sospechoso 的条件改为 `(?i)\\bsospechos[oa]\\b`。删除命中任意简单过去式的最后一条 errs；让修订提示检查逃离城市这一事件是否由条件完成式报道。",
+     "done": true
+    },
+    {
+     "step": "m1",
+     "severity": "must",
+     "problem": "题干只给了两个动词和 ayer，没有明确要求陈述式简单过去时被动；例如在传闻语境中，«habría sido detenido» 也成立。",
+     "fix": "在题干末尾加「警方已证实此事；只填 ser 的陈述式简单过去时及 detener 的分词」，保留 a 为 «fue detenido»。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "need 漏收 «La gerente de la empresa presuntamente encubrió los movimientos contables»，却把单纯篡改数据当成隐瞒。冠词后的副词 errs 也会误伤合法的「副词＋形容词」，如 «El supuestamente honrado gerente presuntamente ocultó las cifras»。",
+     "fix": "将隐瞒条件改为 `(?i)\\b(?:ocult\\w*|escond\\w*|encubr\\w*|encubiert[oa]s?|(?:es)?camote\\w*)\\b`，账目条件改为 `(?i)\\b(?:datos|cuentas|cifras|informaci[óo]n|registros|movimientos|asientos)\\b`。删除冠词后直接查副词及副词后全局查 que 的 errs；将句首错误单列为 `(?i)^\\s*(?:supuestamente|presuntamente)\\s+que\\b`。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏收自然的人称和语序组合，以及 camioneta 等地区用词。第三条 need 允许 coche，但普通汽车没有译出货车；现有性数提示还漏查 «una camioneta sospechoso»。",
+     "fix": "在 a 加入 «Una testigo vio salir del lugar una furgoneta sospechosa.»、«Una testigo vio salir del lugar una camioneta sospechosa.» 和 «Un testigo vio cómo una furgoneta sospechosa se alejaba del lugar.»。把车辆条件改为 `(?i)\\b(?:furgoneta|camioneta|camioncito|veh[íi]culo\\s+de\\s+carga)\\b`，性数提示改为 `(?i)\\buna\\s+(?:furgoneta|camioneta)\\s+sospechoso\\b|\\bun\\s+(?:camioncito|veh[íi]culo\\s+de\\s+carga)\\s+sospechosa\\b`。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "a 漏收后置主语，need 漏收助动词后插入 incluso 不需要的标点之外的自然副词，如 «habrían ya muerto»。",
+     "fix": "在 a 加入 «Según informaciones sin verificar, habrían muerto al menos cinco personas en el derrumbe.» 和 «Según informaciones sin verificar, en el derrumbe habrían fallecido al menos cinco personas.»。将 need 改为 `(?i)\\bhabr[íi]an\\s+(?:ya\\s+)?(?:muerto|fallecido)\\b`。",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "must",
+     "problem": "第三项 why 说新闻的简单过去时仅用于已核实的事实，与课文中 «supuestamente utilizó» 直接冲突。",
+     "fix": "第三项 why 改为「西语新闻可以用简单过去时。若需要标明消息未核实，可加 supuestamente、presuntamente 或归属来源，也可改用新闻条件式」。",
+     "done": true
+    },
+    {
+     "step": "o1",
+     "severity": "must",
+     "problem": "第二项 why 把 «habría superado» 说成在任何语境中都不能和 mañana 连用。带反事实前提时二者可以同现。",
+     "fix": "第二项 why 改为「这里要报道目前未经证实的金额；habría superado mañana 把越过门槛的时间放在明天，不符合题意」。正确项可写得更明确为 «El importe del presunto fraude superaría el millón de euros.»。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "① 的 need 漏收独立分词 ido 和插入消息来源的正确写法，会收下仅词尾相像的字符序列。② 的正则接受 prompt 未列的 supuesto/a。③ 对句首 «Verificar» 等大小写不稳。errs 中无词界的 decido 误中 agradecido，副词后查 que 误中 «afirmó presuntamente que…»。",
+     "fix": "明确三条各占一行。① 在第一行查 `(?i)\\bhabr[íi]an?\\b(?:\\s*,[^,.;!?]+,)?\\s+(?:ya\\s+)?(?:ido|[a-záéíóúüñ]+(?:ado|ido|to|cho|so))\\b`，并核对该分词表达失窃经过。② 只在第二行查 `(?i)\\b(?:presuntamente|supuestamente|presunt[oa]s?)\\b`；只对句首 `(?i)^\\s*(?:supuestamente|presuntamente)\\s+que\\b` 提示无引导成分。③ 只在第三行查 `(?i)\\b(?:sospechos[oa]s?|testigos?|hip[óo]tesis|indicios?|verifi(?:c|qu)\\w*|descart\\w*)\\b`。将不规则分词提示限定到助动词后 `(?i)\\bhabr[íi]an?\\s+(?:morido|hacido|rompido|escribido|abrido|decido|ponido)\\b`。",
+     "done": true
+    },
+    {
+     "step": "o3",
+     "severity": "must",
+     "problem": "② 自查漏掉 prompt 允许的 presunto/a，并把配陈述式写成所有用法的要求。",
+     "fix": "② 改为「用副词时核对拼写，并确认它修饰要标为未证实的内容；用 presunto/a 时核对它所修饰的名词和性数一致，如 la presunta autora」。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "need 强制复数死亡动词，漏收「El terremoto habría causado más de veinte muertes, pero las autoridades aún no han verificado la cifra exacta」。相反，单数条件式的 errs 会误中「Más de veinte personas habrían muerto en el terremoto, que habría causado graves daños, pero…」之类含其他合法条件式的回答；现有条件也不查二十多人或尚未核实。",
+     "fix": "把条件完成式 need 改为 `(?i)\\b(?:habr[íi]an\\s+(?:ya\\s+)?(?:muerto|fallecido|perdido\\s+la\\s+vida)|habr[íi]a\\s+(?:ya\\s+)?(?:causado|provocado|dejado))\\b`，另外查 `(?i)\\b(?:m[áa]s\\s+de\\s+(?:veinte|20)|(?:veinte|20)\\s+y\\s+(?:tant[oa]s|pico))\\b`，并要求否定的核实分句。把单数误配提示限定为 `(?i)\\bm[áa]s\\s+de\\s+(?:veinte|20)\\s+personas\\s+habr[íi]a\\s+(?:muerto|fallecido|perdido\\s+la\\s+vida)\\b`。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "出口 A 只作答 indicio、hipótesis，sospechoso 仅出现在干扰项；与 e5 合计仍未检验六个核心词。",
+     "fix": "改为三空 «La policía encontró varios ___ que vinculan al principal ___ con el incendio. A partir de esas pistas formuló una nueva ___.»，正确项设为 «indicios / sospechoso / hipótesis»，其他项设为 «sospechosos / hipótesis / indicio» 和 «indicios / verificar / testigo»。why 依次解释「迹象／嫌疑人／假设」的语义、「al principal hipótesis」的性与指代错误，以及 verificar 不能在此作人称名词。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "本屏与 e4 都只考过去事件的条件完成式，出口 B 未检验简单条件式报道当前状态。",
+     "fix": "改问「哪句把『嫌疑人目前藏在一座邻近城镇』作为未证实的消息报道？」选项依次为 «El sospechoso estaría escondido en una localidad cercana.»、«El sospechoso estaba escondido en una localidad cercana.»、«El sospechoso habría huido a una localidad cercana.»，a 设 0。why 分别说明当前据称状态、直接陈述过去状态、据称过去发生的逃离。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "题干给出 presuntamente 和几乎整组目标词，出口 C 没检验副词或形容词的自主选择。need 漏收 documentación，errs 会误中正确句子的另一从句，如 «El detenido presuntamente falsificó documentación oficial, aunque la fiscalía duda de que falsificara todos los documentos intervenidos»。",
+     "fix": "题干改为「为法院通报写一句简讯。警方怀疑这名被捕者伪造了官方文件，案件仍在调查。用本课学过的副词或形容词标明涉嫌性质」。允许 «El detenido presuntamente falsificó documentación oficial.» 和 «El detenido es el presunto falsificador de documentos oficiales.»。三条 need 分别用 `(?i)\\b(?:presuntamente|supuestamente|presunt[oa]s?)\\b`、`(?i)\\b(?:falsifi(?:c|qu)\\w*|adulter\\w*|fals[oa]s?)\\b`、`(?i)\\b(?:documentos?\\s+oficial(?:es)?|documentaci[óo]n\\s+oficial)\\b`。删除全句虚拟式 errs，把 que 的提示限定在句首无引导成分时。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "a 漏收 «Toda la fábrica habría quedado destruida» 一类改动是否可接受，取决于 ins 要求是否为仅换动词形态。现有 need 还单独接受任何 provocado，即使它不在与毁坏工厂并列的条件式里。",
+     "fix": "把 ins 写明为「保留原句主语、两个动词及其宾语，只改变动词形态和必要的词序」。在 a 加入 «El fuego habría destruido toda la fábrica y el corte de luz lo habría provocado también el fuego.»。把两条 need 改为 `(?i)\\bhabr[íi]a\\s+destruido\\b[^.!?]*\\by\\b[^.!?]*(?:\\bhabr[íi]a\\s+provocado\\b|\\by\\s+provocado\\b)` 时，应把承前省略分支放在 y 后直接判断，完整写为 `(?i)\\bhabr[íi]a\\s+destruido\\b[^.!?]*\\by\\s+(?:provocado\\b|[^.!?]*\\bhabr[íi]a\\s+provocado\\b)`。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "need 漏收以 «Verificar la versión del testigo es necesario, pues hasta entonces no podemos descartar ninguna hipótesis» 开头的正确写法，也接受把未排除写成已经排除的句子。",
+     "fix": "把词汇条件改为 `(?i)\\bverifi(?:c|qu)\\w*\\b` 和 `(?i)\\btestigos?\\b`。把 descartar 条件改为 `(?i)\\bno\\s+(?:(?:podemos|podremos|se\\s+puede|cabe)\\s+)?descart(?:ar|amos|aremos)\\b[^.!?]*\\b(?:ninguna\\s+hip[óo]tesis|hip[óo]tesis\\s+alguna)\\b`，并把「在核实前」列为要核对的语义条件。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "must",
+     "problem": "«verificar las muestras en el laboratorio» 没说明核实样本的什么，食品安全检测语境通常说 analizar las muestras。两个干扰项的 why 也没有解释实际空格里的搭配错误。",
+     "fix": "把后半句改为 «pero aún debe ___ si los alimentos del almacén están contaminados»。保留选项，并将三条 why 改为「发现污染迹象，接下来核实食物是否受污染」、「huir 不接 si 引出的间接问句」和「fallecer 不接 si 引出的间接问句」。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "need 漏收 «El entrenador supuestamente se embolsó dinero a escondidas»，也会接受未写出钱或秘密收取的句子。冠词后的副词提示会误中合法的副词加形容词结构。",
+     "fix": "把收钱条件改为 `(?i)\\b(?:acept\\w*|recib\\w*|cobr\\w*|embols\\w*|percib\\w*)\\b`，加上 `(?i)\\b(?:dinero|efectivo|pagos?|una\\s+suma)\\b` 和 `(?i)\\b(?:en\\s+secreto|en\\s+privado|a\\s+escondidas|a\\s+hurtadillas|por\\s+debajo\\s+de\\s+la\\s+mesa|clandestinamente)\\b`。删除冠词后直接查副词的 errs，把 que 提示限定为 `(?i)^\\s*(?:supuestamente|presuntamente)\\s+que\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "must",
+     "problem": "「主要目击者」与是否有更多涉案者并不矛盾，第一项 why 给出的排除理由不成立。",
+     "fix": "题干改成 «Los investigadores ya han identificado al principal ___ de la estafa, al que atribuyen haber organizado el fraude, pero no ___ que haya más implicados.»。第一项 why 改为「此处要用词标明此人涉嫌组织诈骗；testigo 标明的是目击或作证身份」。第三项 why 改为「indicio 是迹象；此处指的是被怀疑组织诈骗的人」。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "a 和 need 漏收正常的副词插入。e 把保留来源的传闻转述说成一律需要新闻条件式，而本题的限制实际来自 ins。",
+     "fix": "在 a 加入 «Fuentes cercanas al caso señalan que los dos exministros habrían ya recibido pagos ilegales.» 和 «Fuentes cercanas al caso señalan que habrían recibido pagos ilegales los dos exministros.»。need 改为 `(?i)\\bhabr[íi]an\\s+(?:ya\\s+)?recibido\\b`，e 改为「本题指定新闻条件完成式；主语 los dos exministros 为复数，所以写 habrían recibido」。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "C 的证据项要求会用西语表达涉嫌或传闻，本题却只要求中文描述，且两条 need 不核对 supuestamente 的特点或词性区别是否说对。",
+     "fix": "换成一条西语产出题，ctx 写「新语境：海关执法快讯」，q 写「警方调查一宗文物走私案，有人涉嫌用假证书申报文物。写一句司法快讯，用本课词标明涉嫌性质」。model 用 «El presunto contrabandista presentó certificados falsos para declarar las piezas.»；另接受 «El contrabandista presuntamente presentó certificados falsos para declarar las piezas.»。need 分别设为 `(?i)\\b(?:presunt[oa]s?|presuntamente|supuestamente)\\b`、`(?i)\\b(?:certificados?|documentos?)\\s+fals[oa]s?\\b`、`(?i)\\b(?:declar\\w*|despach\\w*)\\b`。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.4.5.4",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 10,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 46,
+   "issues": [
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "把时态后退、指示词转换和否认从句的时态呼应写得过于固定。原说话者、报道者可以处于同一时间或地点；从句时态也取决于事件与说话时间的关系。",
+     "fix": "在 scope 和 points 明确写「只练报道者另一个时间、另一个地点，并采用原发言时间作参照的转换。以下对应是常用写法；参照点没有变化时可保留原词，改用报道日为参照时可用日期或新指示词」。把语气规则限定为「afirmar、declarar、asegurar 作肯定陈述时通常接陈述式；negar 作否认时，本课用 que + 虚拟式。四个非代词式动词直接引出从句时用 que」。",
+     "done": true
+    },
+    {
+     "step": "r1",
+     "severity": "must",
+     "problem": "没有交代转述时间。若五月尚未来到，«El director dijo que el plan empezará en mayo» 可成立。",
+     "fix": "把题干改为「四月原话 «El plan empezará en mayo»。六月回顾当时尚未启动的计划。用从四月看尚未发生的时态补全 «El director dijo que el plan ___ en mayo.»」。第二项 why 改为「empezará 表示从当前看将来；题目要求从四月的发言时点看将来」。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "should",
+     "problem": "「书面也可用 revisasen」容易被理解为 -se 形式限于书面。n3、p3、m1 有同类暗示。",
+     "fix": "将这些屏的 «书面也可用» 改为 «也可用»，保留两个规范词形。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "正文紧接周三报道时间使用 «el día anterior» 和 «al día siguiente»，容易读成周二和周四；周二原话实际指周一交报告、周三开会。a 和 why 都依赖同一参照。",
+     "fix": "把第二句改为 «El miércoles, la prensa resumió las palabras del martes: el representante del sindicato afirmó que el día anterior a su comparecencia habían entregado un informe técnico y aseguró que convocarían una reunión allí al día siguiente de su comparecencia.»。中文明确写「发言前一天（周一）」和「发言后一天（周三）」。第一项 why 写「工会称会在发言次日召集会议，并且不同意大臣的说法」。",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "must",
+     "problem": "第一项 why 不加限定地说 fuera 是 ser 的形式，fuera 也可以是 ir 的虚拟式形式；本句由 «oficial» 确定是 ser。",
+     "fix": "第一项 why 改为「本句的 fuera oficial 来自 ser oficial。fuera 在这里是虚拟式过去时；相应的陈述式可写 era oficial」。",
+     "done": true
+    },
+    {
+     "step": "n2",
+     "severity": "must",
+     "problem": "题干和 why 无依据地断定报道地点变了，并称 ayer 必须替换。题目本可只考范文如何转述。",
+     "fix": "题干改为「这段报道以周二发言为时间参照，并从另一地点叙述。按范文，三个现场词分别怎样改写？」在转述例句里写明 «el día anterior a la comparecencia» 和 «al día siguiente de la comparecencia»。why 改为「报道距离发言现场较远，因此例句用 allí」和「周三报道中的 ayer 通常指周二，周二原话里的 ayer 指周一；按发言时间转述可用 la víspera」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "把主句现在时和从句虚拟现在时绑定，排除了 «Niega que tuviera acceso al archivo en 2020» 等正确句子。",
+     "fix": "第二条改为「否认用法中，本课采用 negar que + 虚拟式。与否认同时的情况可写 niega que sea / negó que fuera，更早的情况可写 negó que hubiera sido。现在否认过去情况也可写 Niega que tuviera acceso al archivo en 2020」。",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "ask 的周三报道可说 «Declaró que ese miércoles presentaría el plan» 或 «Declaró que hoy presentaría el plan»。正文示例和 err 又把有语境才要后移的形式当成必改错误。",
+     "fix": "ask 改为「周二原话 «Mañana presentaré el plan»。周五回顾，空格以周二发言为参照，填表示『发言次日』的短语」，a 加 «un día después»。第一条正文说明在报道时间、地点或指示中心发生变化时才选择相应转换。给第一条 err 加情境「次日从另一地点报道，按原发言时间转述」，并在改句中写 «el día anterior a su declaración»。",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "「政治人物否认反对党的所有说法」和「否认发生了对方所称的多次泄密」均可成立，题干不足以排除 versiones 和 filtraciones。",
+     "fix": "题干改为「反对党指责这名政客挪用公款。补全西语新闻句中的词，指这些指控本身。«El político negó todas las ___ de la oposición.»」。第二、三项 why 改为「versiones 是对事件的不同说法」和「filtraciones 指泄露事件或泄露出来的信息」。",
+     "done": true
+    },
+    {
+     "step": "p3",
+     "severity": "must",
+     "problem": "在仍有现实关联的语境下，«La portavoz negó que los datos sean falsos» 可以成立，现 a 只收过去时。",
+     "fix": "题干末尾加「按过去发布声明时的视角转述，此题填虚拟式过去时」。保留 fueran、fuesen；e 改成「本题按过去视角练习 fueran / fuesen」。",
+     "done": true
+    },
+    {
+     "step": "p4",
+     "severity": "must",
+     "problem": "周二报道还可按报道日转述为 «dos días antes» 或按具体日期说 «el domingo»；题干未指定所用参照点。",
+     "fix": "题干加「空格以周一的发言为参照，写『发言前一天』」。a 设为 «el día anterior»、«la víspera»、«un día antes»；e 补充周一所说的 ayer 指周日。",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "没有说明报道时间，errs 一律拒绝 mañana 和现在视角的将来时。a 漏收 «un día después»、非人称地区差异以外的常见语序 «La ministra aseguró que el plan se presentaría al día siguiente» 是否可用又取决于是否要求保留原发言者作为施事。",
+     "fix": "把 ins 改为「事情过后回顾，按发言当时的时间转述；保留原话里将由发言者一方提交方案的意思，可省略已知主语 La ministra」。在 a 加 «La ministra aseguró que un día después presentarían el plan.»、«La ministra aseguró que el plan lo presentarían al día siguiente.»。将时间 need 改为 `(?i)\\b(?:(?:al|el)\\s+d[íi]a\\s+siguiente|un\\s+d[íi]a\\s+despu[ée]s)\\b`，把 mañana 提示限定为该词单独表示发言中的「明天」时。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "中文的「她」明确是女性，但 a 接受 «El ministro negó las acusaciones y dio su versión»。同时漏收 «ofreció su versión de los hechos» 等常见表达。",
+     "fix": "从 a 删掉 El ministro 的答案。加入 «La ministra negó estas acusaciones y ofreció su versión de los hechos.»、«La ministra negó esas acusaciones y expuso su versión.» 和 «La ministra negó dichas acusaciones y dio a conocer su versión.»。给 need 增加 `(?i)\\bla\\s+ministra\\b`。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "need 漏收 «El director negó que se registrara una filtración de datos»，却接受与指定时态不符的 sea、ocurra。errs 全句搜索陈述式，误伤 «El director negó que lo que ocurrió el lunes hubiera sido una filtración de datos»。",
+     "fix": "把第二条 need 改为 `(?i)\\bneg(?:[óo]|aba)\\s+que\\b[^.!?]*\\b(?:hubiera(?:n)?|hubiese(?:n)?|fuera(?:n)?|fuese(?:n)?|[a-záéíóúüñ]+(?:ara|ase|iera|iese)(?:n)?)\\b`，第一条用 `(?i)\\bneg(?:[óo]|aba)\\s+que\\b`，题干点明用过去时叙述总经理的否认。删除全句陈述式 errs，改用 `(?i)\\bneg(?:[óo]|aba)\\s+que\\s+(?:se\\s+)?(?:hab[íi]an?|hubo|ocurri[óo]|existi[óo]|se\\s+produjo)\\b` 提示明确的直接误用。另核对被否认的事件确实是数据泄露。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "题干嵌套两层同样的 «»，与本课所教的引语标点相冲突。",
+     "fix": "改为「在下面这句话里，为什么给 insostenible 加引号？ El sindicato calificó la situación de «insostenible» y afirmó que la versión oficial no coincidía con la realidad.」。",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "原话的 firmamos 同时可为现在时和简单过去时；新闻的今天并未说明报道地点已变。当前 need 拒绝 «en aquel lugar» 等正确地点写法，errs 会在仍处于会场时误拒 aquí。此屏给定原句，属于受控改写。",
+     "fix": "若保留为受控题，把原话改为 «Hoy hemos firmado el contrato aquí»，注明从另一地点报道并保留发言时点。model 改为 «El alcalde afirmó que aquel día habían firmado el contrato en aquel lugar.»。地点 need 用 `(?i)\\b(?:all[íi]|ah[íi]|en\\s+(?:ese|aquel)\\s+lugar)\\b`，并让 «el día de la comparecencia» 与 ese día、aquel día 一并通过。若补独立表达次数，此屏可改为只给「周一市长团队完成签约、发布地是市政厅、周二异地报道」三项事实，请学员自行选用报告动词写新闻导语。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "a 漏收完成不定式前后的 ya 和宾语前置；need 也漏收 «aseguró haber ya explicado»。",
+     "fix": "在 a 加入 «La portavoz aseguró ya haber explicado la versión oficial.»、«El portavoz aseguró haber ya explicado la versión oficial.» 和 «La portavoz aseguró que la versión oficial ya la había explicado.»。把完成结构的 need 改为 `(?i)\\b(?:haber|hab[íi]a)\\s+(?:ya\\s+)?explicado\\b`。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "a 收了直双引号，漏收常用的弯双引号；need 把两个词组内部的间隔写死。题目的 «No conocemos esa filtración» 也容易被误解为对泄密事件的陌生感，新闻语境下「不知道有这次泄密」更自然。",
+     "fix": "把原话改为 «No tenemos constancia de esa filtración»，保留原改错目标。a 收 ««No tenemos constancia de esa filtración», declaró el representante del sindicato.»、直双引号版及弯双引号版。need 改为 `(?i)(?:»|\"|”),\\s*declar[óo]\\s+el\\s+representante\\s+del\\s+sindicato\\b`。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "① 只查报道动词词根，连 que 和时态呼应都不查。② 漏收单数 «se modificase»、«se encareciera»，也会因后面无关的虚拟式而放过错误；其 errs 会误中 «El alcalde negó que se hubieran aprobado las subidas que ya son objeto de protesta»。③ 允许少逗号、少主语，核心名词在前两句出现也会过关。",
+     "fix": "把 prompt 明确为三条分行短讯，并给①明确的时间事实「市长此前保证下月票价将维持不变」，据此在第一行分别查 `(?i)\\b(?:afirm|declar|asegur)[óo]\\s+que\\b` 和 `(?i)\\b(?:mantendr[íi]an?|seguir[íi]an?|permanecer[íi]an?|continuar[íi]an?)\\b`。第二行用 `(?i)\\bneg[óo]\\s+que\\b[^.!?]*\\b(?:hubiera(?:n)?|hubiese(?:n)?|fuera(?:n)?|fuese(?:n)?|[a-záéíóúüñ]+(?:ara|ase|iera|iese)(?:n)?)\\b`；将陈述式 errs 限定到 `negó que` 后明确作从句谓语的形式，如 `(?i)\\bneg[óo]\\s+que\\s+(?:se\\s+)?(?:hab[íi]an?|hubo|era|eran|subir[íi]a|aumentar[íi]a)\\b`。第三行要求配对引号、逗号及主语，用 `(?i)^\\s*③?\\s*(?:«[^»]+»|“[^”]+”|\"[^\"]+\"),\\s*(?:declar|asegur)[óo]\\s+(?:el\\s+alcalde|la\\s+alcaldesa)\\b`，且只在第三行查 `(?i)\\b(?:acusaci[óo]n|acusaciones|versi[óo]n|versiones)\\b`。",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "发言发生在昨天，原话中的 mañana 正是报道当天；«La rectora declaró que hoy anunciarían el calendario aquí» 在同一地点的报道里完全成立。现题只收一种视角，且与 m3、e3 一样是按原句改写。除这三屏外，独立表达只有 p9、o2 的三句和 e5，共五次。",
+     "fix": "将本屏改成独立表达，prompt 写「校长昨天在旧校区表示，校方将在发言次日于旧校区发布校历。今天你在新校区，为校报写一句转述，交代时间、地点和发布内容」。model 用 «La rectora declaró que anunciarían el calendario en el antiguo campus el día siguiente a su comparecencia.»。时间接受 hoy、ese día、al día siguiente 或 el día siguiente a su comparecencia；地点接受 allí、en aquel lugar 或 en el antiguo campus；若用 hoy，接受仍从报道日看尚未发生的 anunciarán。删除针对单个时间地点词的全局 errs。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "«La policía recogió la acusación de los dos testigos» 在证人提出指控时成立，题干没交代他们做的是陈述经过。出口 A 也没有要求用 afirmar 和 declarar。",
+     "fix": "改为三空 «Ante el juez, la portavoz ___ como testigo. Después, ante la prensa, ___ con rotundidad que su ___ de lo ocurrido coincidía con el acta.»。正确组合用 «declaró / afirmó / versión»，干扰项用 «negó / declaró / filtración» 和 «aseguró / negó / acusación»。why 分别解释作证的 declarar、断言的 afirmar、叙述经过的 versión，以及错误组合与这些语义或结构的冲突。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "a 正确，但出口 B 两屏都集中于否认从句的虚拟式，没有同时查肯定转述、直接宾语否认及去掉 de。",
+     "fix": "改问「哪句同时正确写出『部长否认收到指控，并保证报告已送达』？」选项为 «El ministro negó haber recibido acusaciones y aseguró que el informe había llegado.»、«El ministro negó de haber recibido acusaciones y aseguró que el informe había llegado.»、«El ministro negó haber recibido acusaciones y aseguró que el informe hubiera llegado.»，a 设 0。why 分别解释同主语的完成不定式、negar 后这里不用 de、肯定保证接陈述式。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "出口 C 只改写指示词，没有测混合引语或直接引语。«enviamos el comunicado aquí» 通常把 aquí 理解为送达地，与题目可能想表达的发布地点不清。need 漏收 «desde aquel lugar»，errs 则把未交代地点的 aquí 一概拒绝。",
+     "fix": "改为「发言人昨天在旧市政厅说 «Ayer enviamos el comunicado desde aquí. Es una medida urgente.»。今天你在新市政厅。用一句间接引语交代发出时间、地点，并以混合引语保留原词 urgente」。model 用 «La portavoz afirmó que la víspera de su declaración habían enviado desde allí el comunicado sobre una medida «urgente».»。接受 «dos días antes de la publicación»、«el día anterior a la declaración»、«la víspera»，地点接受 «desde allí»、«desde aquel lugar»、«desde el antiguo ayuntamiento»。用 `(?:«urgente»|“urgente”|\"urgente\")` 查保留的原词。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "现题与 e2 重复查否认后的虚拟式，且出口没有直接引语倒装产出。若保留现题，未规定以过去时为参照时，「El director negó que exista una filtración en la empresa」也可用于当前仍相关的否认。",
+     "fix": "在 e2 改为考 B 的复合选择题后，将本屏 ev 改为 C。q 用 ««No hubo filtraciones», que aseguró el director.»，ins 用「保留原话和记者所给主语，改成引语置前、倒装的新闻直接引语」。a 收 ««No hubo filtraciones», aseguró el director.» 及配对的弯双引号、直双引号版。need 用 `(?i)^\\s*(?:«No hubo filtraciones»|“No hubo filtraciones”|\"No hubo filtraciones\"),\\s*asegur[óo]\\s+el\\s+director\\s*\\.?\\s*$`。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "need 漏收 «La portavoz ha negado estas acusaciones y ha asegurado que publicarán todos los datos»，也不核对有没有承诺公开完整数据。",
+     "fix": "否认条件改为 `(?i)\\b(?:neg[óo]|negad[oa]|negaba|niega)\\b`，保证条件改为 `(?i)\\b(?:asegur[óo]|asegurad[oa]|aseguraba|asegura)\\b`。另外查 `(?i)\\b(?:public\\w*|difund\\w*|divulg\\w*|dar[áa][n]?\\s+a\\s+conocer)\\b` 及 `(?i)\\b(?:todos\\s+los\\s+datos|los\\s+datos\\s+completos|la\\s+totalidad\\s+de\\s+los\\s+datos|todas\\s+las\\s+cifras)\\b`。加入完成时例句作为可接受变体。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "should",
+     "problem": "第三项 why 说 resumir 不能用于法庭作证；问题在于本句缺少 resumir 通常所需的概括对象。",
+     "fix": "第三项 why 改为「这个空格只交代商人就此案作证。若用 resumir，需交代概括的内容，如 resumió los hechos ante el juez」。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1]",
+     "severity": "must",
+     "problem": "«El entrenador negó que el equipo esté en crisis» 可用于危机是否存在仍与报道当下有关的场景。当前题干并未锁定虚拟式过去时。",
+     "fix": "改为 «En aquella rueda de prensa de 2018, el entrenador negó que el equipo ___ (estar) entonces en crisis.»，并注明用虚拟式过去时。保留 a 为 estuviera、estuviese。",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "再次将今天实际发生的事强制写成 al día siguiente，且未交代报道地点已变；«La presidenta aseguró que hoy lanzarían la nueva aplicación aquí» 在原地报道时是正确答案。",
+     "fix": "把情境改为「周一总裁在总部发言，周四记者在另一城市回顾，采用周一发言为参照」。model 用 «La presidenta aseguró que lanzarían la nueva aplicación en la sede al día siguiente de su declaración.»。地点 need 改为 `(?i)\\b(?:all[íi]|en\\s+la\\s+sede|en\\s+aquel\\s+lugar)\\b`；时间 need 用 `(?i)\\b(?:(?:al|el)\\s+d[íi]a\\s+siguiente|un\\s+d[íi]a\\s+despu[ée]s|el\\s+martes)\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "must",
+     "problem": "比较对象 «la de la prensa local» 可回指 acusación、versión，也可在相应语境中回指 filtración；why 擅自将它解释成当地媒体的说法。",
+     "fix": "明确要填陈述事情经过的中性词，题干改为 «El comunicado oficial y la prensa local contaron de forma diferente cómo se desarrolló la reunión. Con un sustantivo neutro, completa: El comunicado presentó su ___ de lo ocurrido.»。第一、三项 why 分别解释 acusación 带指控义，filtración 指未经授权的消息外泄。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "只改介词和语气时，两个词形答案有效；若允许自然语序，need 目前漏收助动词与分词间的副词。",
+     "fix": "把 ins 写明为「去掉误用的介词，并把 había cambiado 的对应结构改成虚拟式过去完成时，保留收到公共援助的意思」时应直接引用本题原词，最终写为「去掉多余的 de，把 había recibido 改为虚拟式过去完成时，保留原意」。a 保留两种标准答案；need 用 `(?i)\\b(?:hubiera|hubiese)\\s+(?:ya\\s+)?recibido\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "need 只收西语尖引号和直双引号，漏收弯双引号；同时可匹配未配对的引号，还没查句末标点。",
+     "fix": "把 need 改为 `(?i)^\\s*(?:«No hubo presiones»|“No hubo presiones”|\"No hubo presiones\"),\\s*asegur[óo]\\s+el\\s+portavoz\\s*\\.\\s*$`。e 改为「引号须配对；引语后的逗号放在引号外，句末加句号」。",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.4.5.5",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 10,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 51,
+   "issues": [
+    {
+     "step": "scope",
+     "severity": "must",
+     "problem": "把 el/un 写成百分比前仅有的合法限定词，也把倍数表达和 más de／más que 的分工写成了无例外的规则。课文自己的 otro 22 % 已超出所教规则。",
+     "fix": "scope 和 points 改为「新闻正文中的百分比通常带限定词，常用 el/un，也可用 otro、este 等。表格中的独立数值可省限定词。más de／menos de + 数量表示超过或不足某个数值。el doble 与 dos veces más 都可表示两倍，el triple 与 tres veces más 都可表示三倍。」[RAE《百分比》](https://www.rae.es/dpd/porcentajes) [RAE-ASALE《新语法》45.3](https://temporalweb.asale.org/gram%C3%A1tica/sintaxis/elementos-constitutivos-de-la-comparaci%C3%B3n-de-desigualdad-ii-el-grupo-cuantificativo)",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "must",
+     "problem": "del 是题干指定 de + el 后的唯一答案，但 e 把 un incremento del 18 % 说成表达 18% 增幅的唯一写法。",
+     "fix": "e 改为「本题指定 de + el，所以填 del。新闻中也可写 un incremento de un 18 %，表示 18% 的增幅。」",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "西语的 consumo total 缺少 eléctrico。第二句把 porcentaje 和 abasteció 共用一个主语，读起来成了百分比给家庭供电。llegó del viento 也欠自然。",
+     "fix": "首句改为 «Según el balance anual del operador eléctrico, las fuentes renovables cubrieron el año pasado más del 54 % del consumo eléctrico total de España.» 后两句改为 «Es el porcentaje más alto registrado hasta ahora. Las renovables generaron suficiente electricidad para abastecer a más de diez millones de hogares durante todo el año. Un 32 % de la electricidad procedió de la energía eólica y otro 22 % de la solar.» 把正确选项改为「超过 54%」，why[0] 改为「可再生能源合计超过 54%，其中风电约占总用电量的 32%，太阳能约占 22%。」",
+     "done": true
+    },
+    {
+     "step": "i2",
+     "severity": "should",
+     "problem": "冒号把光伏装机容量翻番和太阳能发电量翻番写成了同一个指标。why[1] 的「天然气发电的使用量」指代也欠清楚。",
+     "fix": "改为 «El país duplicó en cinco años su capacidad solar instalada. También genera hoy el doble de electricidad solar que en 2020.» 末句改为 «Al mismo tiempo, el uso de gas natural para generar electricidad disminuyó un 14 %.» why[1] 写「下降 14% 的是发电用天然气量。」",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "题干和译文指定家用光伏设备，目标句只写了一套家用设施。后一句也未明确新旧电站是两组，with la mitad de superficie 的参照需要读者补全。",
+     "fix": "首句改为 «En promedio, una instalación fotovoltaica doméstica cuesta ahora la mitad que hace una década.» 第二句改为 «Las grandes plantas actuales producen tres veces más electricidad que las construidas en 2015 y ocupan la mitad de superficie que aquellas.» p7 的听写答案同步采用改后的首句。",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "must",
+     "problem": "el promedio de puntos de recarga 缺少平均所按的单位。题干把投资的 2030 年期限当成了课文已经给出的充电桩目标期限。",
+     "fix": "首句改为 «Pese al avance, el estudio advierte de que el promedio de puntos de recarga por cada cien kilómetros de carretera sigue siendo bajo.» 次句改为 «Para cumplir los objetivos europeos de aquí a 2030, hará falta invertir más de tres mil millones de euros.» 末句用 «El sector calcula que, para entonces, se necesitarán cuatro veces más puntos de recarga que ahora para evitar cuellos de botella.» 译文同步写明每百公里和 2030 年期限。",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "must",
+     "problem": "正确项及逐项解析把百分比前用 el/un 说成硬性要求。输入节选还沿用了 i1 的不明确搭配。",
+     "fix": "题干改为「根据下面两句，哪些写法值得在新闻正文中模仿？」正确项改为「百分比前常用 el/un，millones 直接修饰所计量的名词时用 de，数值上限或下限用 más de／menos de 表达。」例句采用改好的 i1，why[1] 用「正文通常保留百分比前的限定词，diez millones de hogares 中也要保留 de。」",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "ask 把一些美洲地区自然使用的 Subió 12 % 一概判错。body 排除了 otro 等限定词和小数点写法，并漏讲复数补语可搭配单数动词。",
+     "fix": "ask 改为「哪一句用了本课练习的冠词来报道 12% 的涨幅？」把第二项换成 «El precio subió un 12.»，why[1] 写「写成数字时要补百分号，或写 por ciento。」body 改用「新闻正文通常带限定词，常用 el/un，也可用 otro 等。复数补语可用 estudia 或 estudian。本课范例用小数逗号，3.5 % 也是可接受的写法。」err 中用 «Subió la 15 %.» → «Subió un 15 %.» 教冠词性别。[RAE《百分比》](https://www.rae.es/dpd/porcentajes) [RAE《数字》](https://www.rae.es/dpd/n%C3%BAmeros)",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "标题和讲解把数字 + veces + más／menos 限制在三倍及以上，遗漏规范的 dos veces más。讲解还未说明 cuatro veces menos 对应原量的四分之一。",
+     "fix": "第三条改为「数字 + veces + más／menos 可用于两倍及以上。dos veces más 约等于 el doble，tres veces más 约等于 el triple，cuatro veces menos 表示原值的四分之一。正式数据报道可用 una cuarta parte de 来写明比例。」p4 的 e 同步去掉「三倍及以上」。[RAE-ASALE《新语法》45.3](https://temporalweb.asale.org/gram%C3%A1tica/sintaxis/elementos-constitutivos-de-la-comparaci%C3%B3n-de-desigualdad-ii-el-grupo-cuantificativo)",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "err 将 de 18 % 作为冠词硬错处理，解释也遗漏 de un 18 %。ask 的 duplicaron el millón 可以描述达到两百万，语义上也超过了一百万。",
+     "fix": "把第一组 err 换成 «un incremento de la 18 %» → «un incremento del 18 %»，提示「百分比用冠词时选阳性，un incremento de un 18 % 也成立。」ask 的干扰项改为 alcanzaron、rozaron，逐项解释为「达到一百万」「接近一百万」。",
+     "done": true
+    },
+    {
+     "step": "p1",
+     "severity": "should",
+     "problem": "why[2] 把复数 millones 归因于「大于一百万」。复数也出现在 0,5 millones 这样的数值里。",
+     "fix": "why[2] 改为「dos 后用复数 millones，所计量的名词 turistas 前加 de。」",
+     "done": true
+    },
+    {
+     "step": "p3",
+     "severity": "should",
+     "problem": "e 把题干特意指定的 del 写成了所有具体百分比的通则。",
+     "fix": "e 改为「本题指定 de + el，所以填 del。原句也可表述为 El sector registró un incremento de un 20 % en las exportaciones。」",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 漏收 «En 2020» 前置、今年放句末等语序。need 把 que 2020 当作有效的时间比较，并漏掉 que durante 2020。",
+     "fix": "a 补 «En comparación con 2020, este año se vendió el doble de coches que en aquel año.» 可改用更简洁的常见变体 «Se vendió este año el doble de coches que durante 2020.» 和 «El doble de coches que en 2020 se vendieron este año.» 两条 need 改为 `(?i)\\bel\\s+doble\\s+de\\s+coches\\b` 和 `(?i)\\bque\\s+(?:en|durante)\\s+(?:el\\s+año\\s+)?2020\\b`。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "a 漏收 «más de un quince por ciento» 和 «2 millones de personas» 等变体。need 漏收句首 Más、窄不换行空格和 «subió en más de un 15 %» 中含数字格式变化的写法。第二条 errs 把冠词省略一概归为硬错。",
+     "fix": "ins 写「按本课采用的新闻正文体例改写，百分比用阳性冠词。」a 加 «El alquiler subió en más de un quince por ciento y afectó a dos millones de personas.» 和 «El alquiler subió más de un 15 % y afectó a 2 millones de personas.» 两条 need 用 `(?i)\\bm[aá]s\\s+(?:de\\s+un|del)\\s+(?:15(?:[.,]0+)?\\s*%|(?:15|quince)\\s+por\\s+ciento)` 和 `(?i)\\b(?:dos|2)\\s+millones\\s+de\\s+personas\\b`。删除 `m[aá]s de (15|quince)` 的硬错提示。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "题干允许自然的动词译法，a 和 need 只收名词 descenso，并漏收 «un descenso de un diez por ciento»。errs 将 porciento 的合法名词用法也标错。",
+     "fix": "a 补 «El informe muestra que el consumo de agua descendió un 10 %.»、«Según el informe, el consumo de agua se redujo un diez por ciento.» 和 «El informe refleja un descenso de un diez por ciento en el consumo de agua.» 将结构条件改为 `(?i)\\b(?:descenso|descendi[oó]|baj[oó]|disminuy[oó]|redujo|cay[oó])\\b`，百分比条件改为 `(?i)(?<!\\d)(?:10(?:[.,]0+)?\\s*%|(?:10|diez)\\s+por\\s+ciento)`，用水量条件改为 `(?i)\\bconsumo\\s+de\\s+agua\\b`。删掉冠词省略的 errs，把 porciento 提示限定为 `(?i)\\b(?:10|diez)\\s*porciento\\b`。[RAE《porciento》](https://dle.rae.es/porciento)",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "need 的 super 能命中 superó 以外的词，例如 supermercado。数量条件不核对游客，因此「El supermercado vendió tres millones de botellas」也能满足两条 need。",
+     "fix": "把动词条件改为 `(?i)\\bsuper(?:[oó]|aba|aron|ha\\s+superado)\\b|\\b(?:ha|hab[ií]a)\\s+superado\\b`，数量条件改为 `(?i)\\b(?:tres|3)\\s+millones\\s+de\\s+(?:turistas|visitantes|viajeros)\\b`，并加时间条件 `(?i)\\b(?:el\\s+año\\s+(?:pasado|anterior)|el\\s+ejercicio\\s+anterior)\\b`。接受 «El año anterior se superaron en la ciudad los tres millones de visitantes.»",
+     "done": true
+    },
+    {
+     "step": "m1",
+     "severity": "must",
+     "problem": "中文「否认出现了」可理解为否认先前已经发生的降幅，«hubiera habido un descenso» 和 «hubiese habido un descenso» 都成立。",
+     "fix": "a 补 «hubiera habido» 和 «hubiese habido»。e 补「hubiera/hubiese 可写当时有无降幅，hubiera/hubiese habido 可写在否认之前是否出现过降幅。」",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "should",
+     "problem": "why 只说明复数一致常见，学习者容易将它当成唯一合法搭配。",
+     "fix": "why[0] 改为「复数 estudian 与 las empresas 一致。这里也可用单数 estudia，与主语中心语 el 68 % 一致。」[FundéuRAE《百分比写作》](https://www.fundeu.es/recomendacion/porcentajes-claves-de-redaccion/)",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "model 把「长途大巴」泛化成普通 autobús。need 漏收句首 «Tres veces más»，也能把 segundo 的开头认作 según。errs 将合法的 según de qué 结构一并标错。",
+     "fix": "model 用 «Según el informe oficial, el tren de alta velocidad transporta cada día tres veces más pasajeros que el autobús de larga distancia.» 将前两条 need 改为 `(?i)\\bseg[uú]n\\b`、`(?i)\\b(?:tres|3)\\s+veces\\s+m[aá]s\\b`，加长途大巴条件 `(?i)\\b(?:autob[uú]s|autocar)(?:\\s+interurbano|\\s+de\\s+(?:larga\\s+distancia|largo\\s+recorrido))\\b`。删除遍搜 `según de` 的 errs，e 保留固定来源短语 «según el informe oficial» 的解释。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "题干没要求用 incremento，a 和 need 却拒绝常见的 aumentó／creció 译法和 de un 18 %。porciento 的 errs 仍无语境限制。",
+     "fix": "a 加 «La generación solar creció un 18 % con respecto a la del año pasado.» 和 «La producción de energía solar registró un incremento de un 18 % respecto al año anterior.» 结构条件改为 `(?i)\\b(?:incremento|aument[oó]|creci[oó]|subi[oó])\\b`，数字条件改为 `(?i)(?<!\\d)(?:18(?:[.,]0+)?\\s*%|(?:18|dieciocho)\\s+por\\s+ciento)`，保留 solar 条件。删掉判缺冠词的 errs，用 `(?i)\\b(?:18|dieciocho)\\s*porciento\\b` 提示数字写法。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "a 只收一种语序及其数字拼写，need 拒绝比较从句 «de la que consume la planta nueva»。",
+     "fix": "a 加 «Cuatro veces más agua que la planta nueva consume esta fábrica.» 和 «Esta fábrica consume cuatro veces más agua de la que consume la planta nueva.» need 改为 `(?i)\\b(?:cuatro|4)\\s+veces\\s+m[aá]s\\s+agua\\s+(?:que|de\\s+la\\s+que)\\b`。",
+     "done": true
+    },
+    {
+     "step": "m6",
+     "severity": "should",
+     "problem": "题干所说的「2030 年前实现目标」在当前 i4 中没有明示，原句直接限定的是投资期限。",
+     "fix": "若沿用原文，q 改为「课文说，为实现欧洲目标，2030 年前需要投入多少钱？」",
+     "done": true
+    },
+    {
+     "step": "o1",
+     "severity": "should",
+     "problem": "火车和飞机的排放量缺少比较单位。第一选项改正冠词后，vivienda 集合义所接的 cuesta 也欠自然。",
+     "fix": "第三项改为 «Por pasajero y kilómetro, este tren eléctrico emite la mitad de CO₂ que un avión.» 第一项改为 «El precio medio de la vivienda subió más que 10 % y ahora es la doble que en 2018.» 保留原来要辨别的两处问题。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "第一条 need 的词边界在 «①El 8 %» 前失败。词汇 need 会收 superficie、supermercado 等，也漏收句首大写形式。errs 会命中正确比较 «El metro transporta tres veces más que 10 autobuses juntos.» 和名词 porciento。第③条只要求出现一个词，容易被前两条的词汇顺带满足。",
+     "fix": "要求三条分别换行，第③条写明「另写一条独立简讯，报道日均客流或客流变化，并用至少一个核心词。」百分比条件改为 `(?i)(?:\\b|(?<=[①②③]))(?:el|un|del)\\s+(?:\\d+(?:[.,]\\d+)?\\s*%|(?:\\d+|[a-záéíóúñ]+(?:\\s+[a-záéíóúñ]+){0,8})\\s+por\\s+ciento)`。核心词条件用 `(?i)\\b(?:porcentajes?|incrementos?|descensos?|promedios?|super(?:[aoó]|an|aron|aba|ado|ar)|duplic(?:[aoó]|an|aron|aba|ado|ar))\\b`。删除遍搜 `más que` 加数字及判缺冠词的 errs。porciento 提示缩为 `(?i)(?:\\d|\\b(?:diez|quince|veinte))\\s*porciento\\b`。model 改成三行独立简讯。",
+     "done": true
+    },
+    {
+     "step": "o3",
+     "severity": "must",
+     "problem": "自查清单继续将 del X % 写成唯一搭配，也把名词 porciento 一并排除。",
+     "fix": "第①项改为「核对百分比前的限定词和数字格式；数字后写 % 或分开的 por ciento。」第③项改为「检查核心词搭配，例如 un incremento del 15 %、un descenso de un 8 %、en promedio、superar los dos millones。」",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "model 用 «el precio promedio del hotel cuesta»，且从全区酒店均价变成了一家酒店的价格。need 漏收句首 «Más de cinco millones de…»。",
+     "fix": "model 改为 «Este verano la región recibió más de cinco millones de turistas y el precio medio de una noche de hotel es el doble que hace diez años.» 两条 need 改用 `(?i)\\bm[aá]s\\s+de\\s+(?:cinco|5)\\s+millones\\s+de\\s+(?:turistas|visitantes|viajeros)\\b` 和 `(?is)\\bel\\s+doble\\b.*?\\bque\\b`。",
+     "done": true
+    },
+    {
+     "step": "e1",
+     "severity": "must",
+     "problem": "出口证据 A 要求用对六个核心词。e1 仅辨认 duplicar，e5 最多查到另外三个，incremento 和 promedio 未取得出口证据。",
+     "fix": "把 e1 改为一屏短答「去年日产量平均 500 件，今年平均 1 000 件。用 duplicar、promedio、incremento 写一句生产简报。」示范 «La fábrica duplicó su producción media diaria: pasó de un promedio de 500 a 1 000 piezas, un incremento del 100 %.» e5 同时明确考 porcentaje、superar、descenso。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "why[2] 把省冠词和 dos mil millón 都当成同等性质的错误，并未说明此处真正阻止第三项成为正确句的是 millón 的数。",
+     "fix": "why[2] 改为「dos mil 后应写复数 millones。按本课采用的新闻正文体例，句首可写 El 62 % 或 Un 62 %；apoya 与 porcentaje 的单数一致可以成立。」",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "model 的发电量分句比较的是五年前，题干要求和旧工厂比。need 漏收句首 «Tres veces más»，并允许任何比较对象或指标通过。该题还未取得 el doble 的出口证据。",
+     "fix": "model 改为 «La nueva fábrica emite la mitad de CO₂ que la antigua.» 给出口题补一条明确要求 el doble 的独立数据对比，例如用 40 与 80 吉瓦时比较两厂发电量。原题的三倍分支示范改为 «La nueva planta genera tres veces más electricidad que la antigua.» 分支条件用 `(?is)\\b(?:la\\s+mitad\\s+de\\s+(?:CO[₂2]|di[oó]xido\\s+de\\s+carbono)|(?:tres|3)\\s+veces\\s+m[aá]s\\s+(?:electricidad|energ[ií]a\\s+el[eé]ctrica))\\b.*?\\bque\\b.*?\\b(?:la\\s+antigua|(?:f[aá]brica|planta)\\s+(?:antigua|anterior|vieja))\\b`。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "a 漏收 «bajó en un doce por ciento» 及 «Más de 1 millón de hogares…» 的语序和数字写法。need 同样漏收这些写法。改三处的指令把补冠词当成无条件的语法修复。",
+     "fix": "ins 改为「按本课采用的新闻正文体例修订，保留两项原始数据。」a 加 «Más de 1 millón de hogares cambiaron de tarifa y el consumo eléctrico bajó en un doce por ciento.» 以及 «El consumo eléctrico bajó el doce por ciento y más de un millón de hogares cambiaron de tarifa.» need 改用 `(?i)\\bbaj[oó]\\s+(?:en\\s+)?(?:un|el)\\s+(?:12(?:[.,]0+)?\\s*%|(?:12|doce)\\s+por\\s+ciento)` 和 `(?i)\\bm[aá]s\\s+de\\s+(?:un|1)\\s+mill[oó]n\\s+de\\s+hogares\\b`。删掉判缺冠词的 errs。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "题干的「或同时」让核心词要求不清。need 允许 duplicar、promedio 等替代本题要检验的词，漏收 40,0 % 和窄不换行空格。model 未说明实体店下降的是客流。",
+     "fix": "q 写「用 porcentaje、superar 和 descenso，报道今年网购占比超过 40%、实体店客流下降。」model 写 «El porcentaje de compras en línea superó el 40 % este año, mientras que la afluencia a las tiendas físicas registró un descenso.» 将核心词条件分成 `(?i)\\bporcentaje\\b`、`(?i)\\bsuper(?:[oó]|a|ado|ar)\\b`、`(?i)\\bdescenso\\b`。数字条件用 `(?i)(?<!\\d)(?:40(?:[.,]0+)?\\s*%|(?:40|cuarenta)\\s+por\\s+ciento)`。删除判缺定冠词的 errs，把 porciento 提示限定为 `(?i)\\b(?:40|cuarenta)\\s*porciento\\b`。",
+     "done": true
+    },
+    {
+     "step": "review.d1[0]",
+     "severity": "must",
+     "problem": "«En porcentaje, cada facultad recibió un 8 % más…» 也可理解为「按百分比计」，why 对 en porcentaje 的否定有误。次日窗口的唯一 A 题因此没有明确的单一判键。",
+     "fix": "q 改为「补出『平均而言』：En ___, cada facultad recibió un 8 % más de solicitudes que el curso anterior.」why[1] 改为「en porcentaje 可表示按百分比计。此题要求表达平均而言，用 en promedio。」",
+     "done": true
+    },
+    {
+     "step": "review.d1[2]",
+     "severity": "must",
+     "problem": "errs 中 `doble que (alquiler|dinero|precio|euros)` 在词尾没有边界，会误报 «Hoy un piso en el centro cuesta el doble que alquileres equivalentes de hace diez años.» need 又允许两个目标词落在不相干的分句。",
+     "fix": "删除该 errs，把比较条件改为 `(?is)\\bel\\s+doble\\b.*?\\bque\\b.*?\\b(?:diez|10)\\s+a[nñ]os\\b`。示范可改为 «Alquilar un piso en el centro cuesta ahora el doble que hace diez años.»",
+     "done": true
+    },
+    {
+     "step": "review.w1[0]",
+     "severity": "should",
+     "problem": "why[1] 用「不这样搭配」解释 promedio，容易让人以为 «un promedio del 16 %» 本身有误。",
+     "fix": "在 q 后加「人数比上一年多」，why[1] 改为「un promedio del 16 % 可表示平均比例。本句报告的是访客人数较上一年增加 16%，故选 incremento。」",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "must",
+     "problem": "a 漏收百分比的文字写法和 «2 millones»。need 漏收句首 «Más de»。判冠词的 errs 会把正文选用的体例当成普遍规则。",
+     "fix": "a 加 «Según el balance, un cuarenta y ocho por ciento de los jóvenes lee prensa digital y se vendieron más de 2 millones de libros.» 和 «Más de dos millones de libros se vendieron, y el 48 % de los jóvenes leen prensa digital, según el balance.» 两条 need 用 `(?i)\\b(?:el|un)\\s+(?:48(?:[.,]0+)?\\s*%|(?:48|cuarenta\\s+y\\s+ocho)\\s+por\\s+ciento)` 与 `(?i)\\bm[aá]s\\s+de\\s+(?:dos|2)\\s+millones\\s+de\\s+libros\\b`。ins 指定采用正文冠词体例，删除判缺冠词的 errs。",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "need 漏收 «Tres veces más rápido…» 起句。model 将新款芯片和抽象的「上一代」直接比较，耗电分句也只靠读者推断参照对象。",
+     "fix": "第一条 need 改为 `(?i)\\b(?:tres|3)\\s+veces\\s+m[aá]s\\b`，其余两条合并为 `(?is)\\bla\\s+mitad\\b.*?\\b(?:energ[ií]a|electricidad|consumo)\\b|\\b(?:energ[ií]a|electricidad|consumo)\\b.*?\\bla\\s+mitad\\b`，并保留 `(?i)\\bque\\b`。model 改为 «El nuevo chip es tres veces más rápido que el de la generación anterior, pero consume la mitad de energía que su predecesor.»",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "es.4.5.6",
+   "scores": {
+    "1": 5,
+    "2": 10,
+    "3": 20,
+    "4": 10,
+    "5": 6,
+    "6": 0,
+    "7": 0
+   },
+   "total": 51,
+   "issues": [
+    {
+     "step": "points",
+     "severity": "must",
+     "problem": "将肯定转述的时态后退写成必然变化，又将过去时的否认一律归到虚拟式未完成过去时，与 w1[1] 的虚拟式过去完成时冲突。",
+     "fix": "改为「肯定转述用陈述式。以过去的发言时间为参照时，常用 llegaba 表示当时的情况，用 consolidaría 表示当时的预期。内容对报道时仍然有效时也可保留现在时或将来时。negar que 表否认时通常接虚拟式；指当时用 hubiera／alcanzara，指更早已发生的行为可用 hubiera pactado。」n2、n4、o3 和相关答后解析同步使用这套表述。[RAE-ASALE《间接引语》](https://www.rae.es/gtg/discurso-indirecto) [RAE-ASALE《时态呼应》](https://ifdcvm-slu.infd.edu.ar/sitio/upload/RAEManualdelaNuevaGramaticadelaLenguaEspanola.pdf#page=470)",
+     "done": true
+    },
+    {
+     "step": "read",
+     "severity": "must",
+     "problem": "副标题的句号与 n4 自己教的标题体例不一致。第 5 行译文将暂时缓解担忧译成消除，第 7 行将调整预算译成缩减，第 17 行额外限定了企业信贷。«si presuntamente existió coordinación» 也不够自然。",
+     "fix": "删除副标题末尾句号。第 5 行译为「报告称，0.7% 的增长暂时缓解了人们对秋季经济衰退的担忧。」如要保留缩减预算的译文，第 7 行西语改为 «siguen recortando su presupuesto semanal»。第 16 行写 «La comisión de competencia ya investiga a las empresas que presuntamente coordinaron sus precios.» 第 17 行末译为「以改善信贷条件」。同步更新 i1—i3 的节选和 points。",
+     "done": true
+    },
+    {
+     "step": "read",
+     "severity": "should",
+     "problem": "«cómo llegan las cifras oficiales a la calle» 易理解成数据如何传播，与实地核验的主旨不够贴合。«El consumo en ocio» 和 «la factura de la compra básica» 不够地道。",
+     "fix": "第 3 行改为 «Esta crónica recorre mercados, oficinas y pequeños comercios para comprobar hasta qué punto las cifras oficiales reflejan lo que ocurre en la calle.» 第 8 行改为 «El gasto en ocio aumentó un 8 %, pero el coste de la cesta básica apenas bajó un 1,5 % desde junio.» i1、i2 同步更新。",
+     "done": true
+    },
+    {
+     "step": "r1",
+     "severity": "must",
+     "problem": "why[2] 的「según 后不加 que」超出本题的来源短语，概括过头。",
+     "fix": "why[2] 改为「这里后接消息来源 fuentes del ministerio，直接写 Según fuentes del ministerio。」o3 的来源提示也限定在这类名词短语。",
+     "done": true
+    },
+    {
+     "step": "r2",
+     "severity": "must",
+     "problem": "除了「第 3 课」，题干没给未核实的语境或指定条件式。«había salido» 也能自然填入。",
+     "fix": "q 改为「调查人员的说法尚未核实。用新闻条件完成式填空：El sospechoso ___ (haber) salido del país antes del amanecer, según los investigadores.»",
+     "done": true
+    },
+    {
+     "step": "i1",
+     "severity": "must",
+     "problem": "正确选项写「消除了衰退担忧」，why 却写「暂时缓解」，二者的断言力度不同。第 5 行中文也有同样错译。",
+     "fix": "正确选项及第 5 行译文统一用「通胀连续三个月回落，0.7% 的增长暂时缓解了秋季衰退担忧」。",
+     "done": true
+    },
+    {
+     "step": "i3",
+     "severity": "must",
+     "problem": "why[1] 说两句都用了 supuestamente，但连锁维持高价和央行筹备降息两句都没有这个副词。它在另一句中修饰所称的动机。",
+     "fix": "why[1] 改为「habrían mantenido 和 estaría preparando 都用新闻条件式转述未核实的消息。supuestamente para compensar pérdidas anteriores 出现在分销商一段，表示据称是为了弥补此前亏损。」why[2] 改为「竞争委员会正在调查涉嫌协调定价的企业，文中尚未给出调查结论。」",
+     "done": true
+    },
+    {
+     "step": "i4",
+     "severity": "must",
+     "problem": "why[1] 将 «el crecimiento se consolidaría» 解释成「复苏正在巩固」，改变了对象和时间。why[2] 也把两个失实说法含混地概括为立场相反。",
+     "fix": "why[1] 写「部长预计经济增长会在年底前进一步巩固，并称复苏当时已惠及低收入家庭。商户协会否认这种好转同样惠及小商户。」why[2] 写「部长预计增长巩固，商户协会则对小商户能否同等受益提出异议。」",
+     "done": true
+    },
+    {
+     "step": "n1",
+     "severity": "must",
+     "problem": "why[2] 借 «según adelantó» 暗示陈述式可以证明消息已核实。它在课文里恰好引出尚未证实的降息消息。",
+     "fix": "why[2] 改为「según 可以引出来源。según adelantó la prensa 中的 adelantó 报道媒体曾作披露，披露的内容在主句仍以 estaría preparando 标为未经证实。」p1 和 e2 的陈述式解析也改成「此句直接转述该说法，缺少题目要求的未核实标记」。",
+     "done": true
+    },
+    {
+     "step": "n3",
+     "severity": "must",
+     "problem": "ask 把陈述式说成已核实的语法标记。body 又以财经媒体提前披露为已核实官方消息的例子，并将简单条件式只归给当前状态。",
+     "fix": "ask 的 why[0] 改为「这句话直接断言央行在筹备，未体现本题要求的消息保留。」body 改为「新闻条件完成式可报道据称已经发生的事，简单条件式可报道据称正在或将要发生的事。来源词和时态共同帮助判断消息性质。」已核实的例子改为 «El banco central anunció ayer un recorte de tipos.»，e 和 o3 同步。[FundéuRAE《传闻条件式》](https://www.fundeu.es/recomendacion/condicional-de-rumor-179/)",
+     "done": true
+    },
+    {
+     "step": "n4",
+     "severity": "must",
+     "problem": "肯定转述必须后退、否认只用虚拟式未完成过去时，以及百分比必须用 el/un，都是过度概括。把 -se 称为书面形式也缩窄了使用范围。",
+     "fix": "前两条改为「以过去发言为参照常用 llegaba／consolidaría；仍适用于报道时的陈述可保留原时态。否认当时情况可用 hubiera／hubiese，否认此前行为可用 hubieran／hubiesen pactado。-ra 和 -se 都是规范形式。」ask 补「用虚拟式未完成过去时」。第三条写「新闻正文的百分比通常带限定词，常用 el/un，也可用 otro 等。」[RAE《百分比》](https://www.rae.es/dpd/porcentajes)",
+     "done": true
+    },
+    {
+     "step": "n5",
+     "severity": "must",
+     "problem": "把 crónica 定义为深度报道，范围过窄。err 把 el 说成百分比前唯一可用的冠词。例句又将 aleja el riesgo 译成「消除了风险」。",
+     "fix": "将 crónica 释为「新闻纪事、时事报道」，本课课文可注明是走访式经济纪事。第二组 err 改为 «un crecimiento de la 0,7 %» → «un crecimiento del 0,7 %»，提示「百分比用冠词时选阳性，de un 0,7 % 也成立。」例句译为「经济增长降低了陷入衰退的风险。」points、m6、e1 和 review.d1[0] 的释义同步修改。[RAE《crónico, crónica》](https://dle.rae.es/cr%C3%B3nico)",
+     "done": true
+    },
+    {
+     "step": "p3",
+     "severity": "must",
+     "problem": "«han negociado»、«habían negociado» 都能填，题干没有指定所要表达的未核实性或动词形式。",
+     "fix": "q 改为「用新闻条件完成式报道未经核实的消息：Según la prensa financiera, dos bancos ___ (haber) negociado una fusión en secreto.»",
+     "done": true
+    },
+    {
+     "step": "p4",
+     "severity": "should",
+     "problem": "e 沿用「主句过去时就必须用一种从句时态」的简化规则，把 llegase 称为书面体。",
+     "fix": "q 补「用虚拟式未完成过去时，表达对当时情况的否认」。e 改为「否认当时复苏惠及小商户时，llegara 和 llegase 都成立。」",
+     "done": true
+    },
+    {
+     "step": "p5",
+     "severity": "must",
+     "problem": "a 漏收 «En verano, varias cadenas habrían acordado precios similares.»。need 要求助动词和分词相邻，漏收 «habrían incluso acordado»。",
+     "fix": "a 加上时间状语前置的带重音和去重音写法。将 need 改为 `(?i)\\bhabr[íi]an\\s+(?:(?:ya|incluso|presuntamente|supuestamente)\\s+)*acordado\\b`。本题只改动词即可，删除与目标无关的 según errs。",
+     "done": true
+    },
+    {
+     "step": "p6",
+     "severity": "must",
+     "problem": "a 漏收 «La empresa negó que un acuerdo oculto existiera.»。errs 只是跳过前三个词，可能把插入的关系从句动词当成 negar 的直接从句谓语。",
+     "fix": "a 补 «La empresa negó que un acuerdo oculto existiera.» 和 «La empresa negó que un acuerdo oculto existiese.»。将本题的 errs 缩为 `(?i)^\\s*la\\s+empresa\\s+neg[oó]\\s+que\\s+(?:exist[ií]a\\s+un\\s+acuerdo\\s+oculto|un\\s+acuerdo\\s+oculto\\s+exist[ií]a)\\s*[.!]?\\s*$`，只提示本题要改的陈述式。e 写清原句所指为当时有无协议。",
+     "done": true
+    },
+    {
+     "step": "p8",
+     "severity": "must",
+     "problem": "a 漏收完成时和常见的分析动词变体。need 把消费限制成 consumo，可漏掉 «Esta crónica económica estudia cómo afecta la inflación al gasto de los hogares.»。",
+     "fix": "a 补 «Esta crónica económica ha analizado el impacto de la inflación sobre el consumo.»、«Esta crónica económica estudia cómo afecta la inflación al gasto de los hogares.»。第三条 need 用 `(?i)\\b(?:consumo|gasto\\s+(?:familiar|de\\s+los\\s+hogares|de\\s+los\\s+consumidores))\\b`。若必须检验 consumo，在题干明示用这个词。",
+     "done": true
+    },
+    {
+     "step": "p9",
+     "severity": "must",
+     "problem": "条件式动词白名单漏收 «El banco central contemplaría un nuevo recorte de tipos» 和 «varias empresas habrían ya mantenido precios altos»。según 的 need 无词界，errs 又误报合法的 «según de cuánto margen disponga»。",
+     "fix": "来源词改为 `(?i)\\bseg[uú]n\\b`。条件需要接受 «contemplaría»、«barajaría»、«consideraría»、«estaría preparando» 及 «habrían ya mantenido»。在原简单条件式分支加 `contemplar|barajar|considerar|plantear|evaluar|ultimar|seguir`，完成式分支用 `(?i)\\bhabr[íi]an?\\s+(?:(?:ya|incluso|presuntamente|supuestamente)\\s+)*(?:[a-záéíóúñ]+(?:ado|ido|to|so|cho)|ido)\\b`。删除遍搜 `según (de |que )` 的 errs。e 改用「消息尚未核实」。",
+     "done": true
+    },
+    {
+     "step": "m2",
+     "severity": "must",
+     "problem": "前两项只差 8 % 前有无冠词。省冠词在部分美洲地区是实有用法，当前题干把体例偏好和语法正误混在一起。tres veces más 也缺少明确参照。",
+     "fix": "前三项依次使用 «El consumo aumentó la 8 %…»、«El consumo aumentó un 8 %…»、«El consumo aumentó un 8 %…»，每项均补足比较对象 «que las del comercio tradicional»，第三项仍保留 tres doble。why[0] 写「8 % 前若用冠词，此处用阳性 un。」[RAE《百分比》](https://www.rae.es/dpd/porcentajes)",
+     "done": true
+    },
+    {
+     "step": "m3",
+     "severity": "must",
+     "problem": "need 漏收 «La portavoz negó que se encarecieran los productos.»。errs 会把 «La empresa negó que el acuerdo que había con los proveedores fuese secreto.» 中的关系从句 había 误判成否认从句语气错误。",
+     "fix": "将 `encarecier|incrementar|elevar` 加入 -ra 分支，将 `encarecies|incrementas|elevas` 加入 -se 分支，并把 `(?i)\\bneg(?:[oó]|aron)\\s+que\\b` 用作转述条件。删除跳过任意三个词的否认 errs 和遍搜 según 的 errs。保留明确固定错误的提示，例如 `(?i)^\\s*(?:la\\s+portavoz|la\\s+empresa)\\s+neg[oó]\\s+que\\s+(?:hab[ií]a\\s+acuerdos\\s+ocultos|subieron\\s+los\\s+precios)\\s*[.!]?\\s*$`。",
+     "done": true
+    },
+    {
+     "step": "m4",
+     "severity": "must",
+     "problem": "中文要求「消除了风险」，多数 a 只说风险远离或减轻。«Según el último informe, el crecimiento económico ha eliminado el riesgo de recesión.» 反而漏收。",
+     "fix": "把 zh 改为「根据最新报告，经济增长降低了衰退风险。」a 加 «Según el último informe, el crecimiento económico ha reducido el riesgo de recesión.» 和 «De acuerdo con el último informe, el crecimiento económico reduce el riesgo de recesión.»，把 elimina 版本改为 reduce。删除遍搜 según 的 errs，保留来源短语的正向条件。",
+     "done": true
+    },
+    {
+     "step": "m5",
+     "severity": "must",
+     "problem": "原句另有 «Según de el ministro» 的错误，分散了时态目标。a 还收了改变程度的 muy pronto，却漏收 soon 状语换位。",
+     "fix": "原句改为 «El ministro afirmó ayer: “La inflación bajará pronto”.» 指令要求用 «El ministro afirmó que…» 转述并保留原信息。a 加 «El ministro afirmó que pronto bajaría la inflación.» 和 «El ministro afirmó que la inflación bajaría dentro de poco.»，删掉 muy pronto 版本。删去 fuente 用法的 errs。",
+     "done": true
+    },
+    {
+     "step": "e2",
+     "severity": "must",
+     "problem": "B 要检验简单和完成两种新闻条件式，e2 只验完成式，e4 又允许任选一个。选项的 tarifas similares 也未反映在中文题干中。",
+     "fix": "把 e2 改测简单条件式，q 写「哪句用新闻条件式表达『据称政府正在研究新措施』？」o 设为 «El Gobierno está estudiando nuevas medidas.»、«El Gobierno estaría estudiando nuevas medidas.»、«El Gobierno habría estudiado nuevas medidas.»，a 为 1，逐项区分直接陈述、未核实的当前动向、据称已完成的研究。e4 固定测完成式。",
+     "done": true
+    },
+    {
+     "step": "o2",
+     "severity": "must",
+     "problem": "条件式 need 漏收 «El Gobierno intervendría…» 及 «habrían incluso pactado»。转述 need 只看到动词和 que，错误的 «La portavoz negó que las empresas pactan los precios» 也能通过该条件。遍搜的 errs 还会误报合法的 según de qué 和含关系从句 había 的否认。",
+     "fix": "第③条改为「另写一句，用至少一个核心词说明这则消息与经济形势的关系」，model 分三行。条件式分支补 `intervendr|contemplar|barajar|querr|sabr|cabr`，词尾用 `[íi]a(?:s|mos|is|n)?`；完成式允许助动词和分词间有 `ya|incluso|presuntamente|supuestamente`。把第②条改成同句 `afirmó／aseguró que` 搭配陈述式或 `negó que` 搭配虚拟式两组条件，接受「«La portavoz negó que las empresas hubieran pactado los precios.»」「«La portavoz aseguró que los precios se mantendrían estables.»」。删除遍搜 según、任意三词后的陈述式及缺定冠词的三条 errs。",
+     "done": true
+    },
+    {
+     "step": "o3",
+     "severity": "must",
+     "problem": "自查表重复了过去时否认必用单一时态、según 后绝不接 de 或 que、百分比只能用 el/un 的绝对规则。",
+     "fix": "第②项写「确认肯定转述的从句用陈述式，时间以发言时或报道时为参照；否认当时情况用 hubiera 等形式，否认此前行为可用 hubiera pactado。」第④项写「核对来源短语，例如 según el informe；新闻正文的百分比通常保留限定词，例如 el 8 %、un 8 %、otro 8 %。」",
+     "done": true
+    },
+    {
+     "step": "o4",
+     "severity": "must",
+     "problem": "题干要求转述明年的判断，而 need 接收与预测无关的未完成过去时，漏收 «El presidente afirmó que la inflación remitiría al año siguiente.»；宽泛 errs 会把合法的 «afirmó que hubiera sido mejor esperar» 也标成语气错误。",
+     "fix": "给定语境「总裁昨天说：『明年通胀会缓和。』以昨天为参照，用 afirmó que 或 aseguró que 转述。」model 写 «El presidente afirmó que la inflación remitiría al año siguiente.»。收 «El presidente aseguró que la inflación se moderaría el año siguiente.»，动词条件用 `(?i)\\b(?:remitir|moderar|bajar|descender|caer|frenar)[íi]a\\b`，时间条件用 `(?i)\\b(?:al|el|para\\s+el)\\s+a[nñ]o\\s+siguiente\\b`。删除泛查虚拟式和缺定冠词的 errs。",
+     "done": true
+    },
+    {
+     "step": "e3",
+     "severity": "must",
+     "problem": "出口证据 C 写了肯定和否认两种转述，唯一的 C 题只测否认。现有 e 也未交代时间参照。",
+     "fix": "将 e3 改为同屏两小句转述。原话给「部长说『通胀会下降』，发言人否认当时有涨价」。给 «La ministra afirmó que la inflación bajaría y la portavoz negó que hubiera una subida de precios.» 及含 hubiese 的变体，同时将下降分句收为 «afirmó que bajaría la inflación»。e 说明 bajaría 是相对过去发言时的未来，hubiera／hubiese 表示被否认的当时情况。",
+     "done": true
+    },
+    {
+     "step": "e4",
+     "severity": "must",
+     "problem": "need 会拒绝 «Según fuentes, dos empresas habrían incluso firmado un acuerdo en secreto.»，却允许任意其他语境中的条件式单独满足出口题。题干是否两个分支都要交代消息来源也不明确。",
+     "fix": "题干固定为「用新闻条件完成式写一句报道：据业内消息，两家企业可能已秘密签署协议。」来源条件用 `(?i)\\b(?:seg[uú]n|de\\s+acuerdo\\s+con|conforme\\s+a)\\b`，目标条件用 `(?i)\\bhabr[íi]an\\s+(?:(?:ya|incluso|presuntamente|supuestamente)\\s+)*(?:firmado|suscrito|sellado|rubricado)\\b`。删除遍搜 según 的 errs。",
+     "done": true
+    },
+    {
+     "step": "e5",
+     "severity": "must",
+     "problem": "A 要求准确运用三个核心词，题目只要求两个。无词界的 need 可把形容词 crónica 当成新闻名词，也能通过仅列词的回答。百分比和 según 的 errs 扫描范围过宽。",
+     "fix": "q 改为「写一句经济报道导语，说明本篇纪事报道将如何呈现通胀回落和经济增长，用三个核心词。」model 用 «Esta crónica examina cómo la caída de la inflación puede favorecer el crecimiento económico.»。将 need 写为三个词界条件，其中 crónica 用 `(?i)\\b(?:esta|esa|la|una|nuestra)\\s+(?:breve\\s+|nueva\\s+)?cr[óo]nica\\b`，另两条用 `(?i)\\binflaci[óo]n\\b` 和 `(?i)\\bcrecimiento\\b`。删除遍搜 según 和百分比冠词的 errs。",
+     "done": true
+    },
+    {
+     "step": "review.d1[1]",
+     "severity": "must",
+     "problem": "次日唯一的 B 题直接复用 n3 的央行、降息和 estaría preparando，同一报告内容也出现在 i3、p9。标注为新语境，实际没有换情境。",
+     "fix": "改为住房新闻 «El ayuntamiento estudia ampliar las ayudas al alquiler.»，指令写「只将动词改为简单条件式，转述未核实消息。」a 用 «El ayuntamiento estudiaría ampliar las ayudas al alquiler.» 和去重音版，need 用 `(?i)\\bestudiar[íi]a\\b`，e 解释这一形式表示尚未核实的当前动向。",
+     "done": true
+    },
+    {
+     "step": "review.d1[3]",
+     "severity": "must",
+     "problem": "need 漏收自然的 «La portavoz aseguró que el consumo repuntaría.» 和 «La portavoz afirmó que se reactivaría el consumo.»。三个任意词后的否认 errs 会把关系从句中的 había 当成待纠正的从句谓语。",
+     "fix": "在时态 need 中加入 `repuntar[íi]a|reactivar[íi]a|reanimar[íi]a|restablecer[íi]a|entrañara|entrañase`，并按 `neg[oó]` 与 `asegur[oó]|afirm[oó]` 各自绑定同分句的动词。删除跳过任意词后查陈述式的 errs。用 «La portavoz negó que hubiera riesgo de recesión.» 与 «La portavoz aseguró que el consumo repuntaría.» 分别示范两个分支。",
+     "done": true
+    },
+    {
+     "step": "review.w1[1]",
+     "severity": "should",
+     "problem": "why[2] 特指 habría，但原选项未给出时间参照。肯定转述可以用 había、habría 等不同陈述式形式来表达不同时间关系。",
+     "fix": "给第三项加明确时间锚 «La ministra afirmó ayer que no hubiera recortes en transporte el año siguiente.»，why[2] 改为「从昨天的发言看次年，用陈述式条件式 no habría recortes。」",
+     "done": true
+    },
+    {
+     "step": "review.w1[2]",
+     "severity": "must",
+     "problem": "model 的 «las tarifas en verano» 表示在夏季提价，题干说的是夏季票价。need 漏收「habrían ya elevado」一类正确写法，según 的 errs 继续遍搜合法搭配。",
+     "fix": "model 改为 «Según fuentes del sector, varias aerolíneas habrían subido las tarifas de verano.» 两条 need 用 `(?i)\\bseg[uú]n\\b` 和 `(?i)\\bhabr[íi]an\\s+(?:(?:ya|incluso|presuntamente|supuestamente)\\s+)*(?:subido|elevado|aumentado|incrementado|encarecido|revisado)\\b`。删除遍搜 `según (de |que )` 的 errs。",
+     "done": true
+    },
+    {
+     "step": "review.w1[3]",
+     "severity": "must",
+     "problem": "need 的 `2\\s*%` 会在 12 % 内命中，也漏收「al dos por ciento」。a 缺少常见重排，«mantiene su recuperación» 欠自然。",
+     "fix": "百分比条件换成 `(?i)\\b(?:al|hasta\\s+el)\\s+(?:2(?:[.,]0+)?\\s*%|(?:2|dos)\\s+por\\s+ciento)(?!\\w)`。a 加 «La inflación baja al dos por ciento y se mantiene la recuperación del consumo.» 和 «La inflación cae hasta el 2 % y el consumo sigue recuperándose.»，删除 mantiene su recuperación 版本。",
+     "done": true
+    }
+   ]
+  }
+ ],
+ "fixer": "A",
+ "self_revised": true
+}
