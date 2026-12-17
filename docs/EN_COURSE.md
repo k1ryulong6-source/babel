@@ -33,7 +33,7 @@
 | en.7 | C1 · 学术与职业 | C1 | 9,000 | 托业 900+／雅思 7 | 学术词汇、论证阅读、商务写作、演讲、新闻 |
 | en.8 | C2 · 母语级 | C2 | 12,000 | 雅思 8+ | 语域、言外之意、地道口语与变体、典故、修辞、编辑 |
 | en.9 | 文学与经典英语 | C2+ | ＋文学词 | — | 小说、诗歌格律、19 世纪散文、莎士比亚与钦定本圣经、演讲名篇 |
-| en.T | 考试专项（支线，可选） | B1–C1 | — | 托业（先做）、雅思／托福（以后定） | 现有托业 18 单元沿用 |
+| en.T | 考试专项（支线，可选） | A2–C1 | — | 托业（先做）、雅思／托福（以后定） | 现有托业 18 单元沿用 |
 
 基准口音：以美式为主（app 的 TTS、托业都偏美式），en.0.3 和 en.8.4 专门讲英式等变体的差异。
 
@@ -46,7 +46,7 @@
 | 单元 | 1 | 2 | 3 | 4 | 5 | 6 阅读 |
 |---|---|---|---|---|---|---|
 | 0.1 字母与元音 | 26 个字母大小写和字母名／字母名和词中音的区别 | 五个短元音／CVC 三字母词拼读（cat, pen, sit） | 词尾不发音 e（cake, bike）／「字母名＝长音」规律 | 元音组合 ee, ea, ai, ay／oa, ow, oo | igh, ie, ou, ow, oi, oy／词末弱读 -er, -or | 拼读小故事 |
-| 0.2 辅音与拼读 | 清浊辅音对（p/b, t/d, k/g, f/v, s/z）／词尾清浊 | sh, ch, th（/θ/ /ð/）, ph, wh／-ng 和 -n | 辅音连缀（bl, st, str, spr）／中国人加元音的问题（*desk-u*） | r 控制元音（ar, er, ir, or, ur）／不发音字母（kn, wr, mb） | l 和 r、暗 l／v 和 w | 绕口令和儿歌（自编） |
+| 0.2 辅音与拼读 | 清浊辅音对（p/b, t/d, k/g, f/v, s/z）／词尾清浊 | sh, ch, th（/θ/ /ð/）, ph, wh／-ng 和 -n | 辅音连缀（bl, st, str, spr）／词尾辅音后加元音或吞掉辅音的问题（desk 读成 desk-e、吞掉尾音） | r 控制元音（ar, er, ir, or, ur）／不发音字母（kn, wr, mb） | l 和 r、暗 l／v 和 w | 绕口令和儿歌（自编） |
 | 0.3 重音、节奏、音标 | 音节和单词重音／国际音标入门（认读本课程用到的符号） | 句子重音和弱读形式（a, the, to, and, can）／节奏 | 连读、吞音（want to → wanna 只认不说） | 降调和升调（陈述、yes/no 问、wh 问） | 美式 t 闪音、r 音／英美发音的主要差别 | 朗读一段对话 |
 | 0.4 你好，我是… | be 动词 am/is/are＋主格代词 | be 的否定和疑问（Are you…? — Yes, I am.） | a/an＋名词／This is… What's this? | 名词复数 -s/-es 拼写和三种读音 | 数字 0–100／How old… | 自我介绍 |
 | 0.5 我的家和我的东西 | my/your/his/her/its/our/their／名词所有格 's | this/that/these/those | have／has（has got 只认） | 形容词作定语和表语（a big car / The car is big） | Who…? Whose…?／家庭成员 | 介绍家人 |
@@ -75,7 +75,7 @@
 | 2.2 现在完成时（二） | for／since | How long have you…? | 现在完成进行时 | 完成时和完成进行时对比 | this week / today 与完成时 | 一份工作经历 |
 | 2.3 过去进行时 | 过去进行时形式和用法 | when／while | 过去进行时和一般过去时（背景和事件） | used to | 讲故事的开头和转折 | 一次小事故 |
 | 2.4 情态动词 | can/could/be able to | may／might（可能） | could/would/can 表请求的礼貌度 | Shall I…? Shall we…?／提议 | need to／don't need to／needn't | 打电话订座 |
-| 2.5 动名词和不定式 | want/hope/decide＋to do | enjoy/finish/mind＋doing | 不定式表目的（to / in order to） | 介词＋doing（good at doing） | 形容词＋to do（easy to use） | 一项新爱好 |
+| 2.5 动名词和不定式 | want/hope/decide＋to do | enjoy/finish/mind＋doing | 不定式表目的（to / in order to） | 形容词／动词＋固定介词（good at, interested in, depend on, apologize for）＋doing | 形容词＋to do（easy to use） | 一项新爱好 |
 | 2.6 条件和时间 | 零条件句 | 第一条件句 | unless | when/as soon as/before/after＋现在时表将来 | if 和 when 的区别 | 旅行须知 |
 | 2.7 被动入门 | 一般现在时被动（is made） | 一般过去时被动（was built） | by 引出动作者／什么时候不说 by | 被动在说明书和新闻里 | 主动还是被动：选哪个 | 一件产品的来历 |
 | 2.8 A2 综合 | 定语从句 who/which/that（限制性） | 宾语从句 I think / I know that… | 间接问句 Do you know where…? | 反身代词 | 常用短语动词入门（get up, turn on, look for） | 学期复习：一篇游记 |
@@ -100,7 +100,7 @@
 | 4.1 第三条件句 | 第三条件句 | wish＋had done／if only | 混合条件句 | 后悔和批评的说法汇总 | 条件句全表对比 | 一个改变人生的决定 |
 | 4.2 短语动词（一） | 什么是短语动词／可分和不可分 | get, take 的常用短语动词 | put, look 的常用短语动词 | 三词短语动词（look forward to, put up with） | 短语动词和单个动词的语体差别 | 合租室友的留言 |
 | 4.3 连接与因果 | although／despite／in spite of | however／on the other hand | because／as／since／because of／due to | so…that／such…that | so that／in order to／so as to | 一篇对比短文 |
-| 4.4 名词短语 | 冠词进阶（泛指的 the / a / 零冠词） | 抽象名词和不可数名词的陷阱（advice, information） | 复合名词（a ten-minute walk） | few／little／a few／a little | 量词短语的主谓一致（a number of / the number of） | 一份调查报告 |
+| 4.4 名词短语 | 冠词进阶（泛指的 the / a / 零冠词） | 抽象名词和不可数名词的陷阱（advice, information） | 复合名词（a ten-minute walk） | 词性和后缀：从 -tion/-ment/-ness、-ive/-ful/-able、-ly 判断名词、形容词、副词（few/a few 已在 1.2 讲过） | 量词短语的主谓一致（a number of / the number of） | 一份调查报告 |
 | 4.5 问与答 | 反义疑问句 | 否定疑问句及回答（按事实答 yes/no） | So do I／Neither do I | 省略回答（I hope so / I'm afraid not） | 间接问句的礼貌用法 | 一段面试对话 |
 | 4.6 形容词和副词 | -ed 和 -ing 形容词 | 程度副词 quite/rather/fairly/pretty | 形容词的语序 | so／such | the more…, the more… | 一篇产品评测 |
 | 4.7 表达观点 | 观点句型（In my view, I'd argue that…） | 赞成和反对、让步回应 | 段落结构（主题句、展开、结尾） | 正式和非正式邮件 | 书面语和口语的词汇对照 | 读者来信 |
@@ -117,7 +117,7 @@
 | 5.5 强调与倒装 | 分裂句 It is…that／who… | What I need is…（假分裂句） | 否定副词倒装（Never have I…） | Not only… but also／No sooner… than | Only when…／So…that 倒装 | 一篇演讲稿 |
 | 5.6 条件句进阶 | provided／as long as／on condition that | suppose／supposing／what if | were to／should 和省略 if 的倒装 | otherwise／but for／without | in case 和 if 的区别 | 一份合同条款 |
 | 5.7 名词化与正式语体 | 动词变名词（decide → decision） | 名词化让句子更正式 | 正式和非正式的词汇替换 | 被动和名词化在报告里的作用 | 改写练习：从口语到书面 | 一份研究摘要 |
-| 5.8 B2（一）综合 | 搭配（make/do/have/take） | 形容词＋名词搭配 | 构词：前缀 | 构词：后缀 | 易混词（affect/effect, rise/raise） | 学期复习：新闻评论 |
+| 5.8 B2（一）综合 | 搭配（make/do/have/take） | 形容词＋名词搭配 | 构词：前缀 | 构词：后缀进阶（4.4 讲过词性后缀，这里讲派生链 rely → reliable → reliability） | 易混词（affect/effect, rise/raise） | 学期复习：新闻评论 |
 
 ### en.6 B2（二）· 语篇与说服
 
@@ -177,7 +177,9 @@
 
 ### en.T 考试专项（支线）
 
-学完 en.4（B1）解锁托业专项；不计入主线进度，不影响塔的楼层。
+学完 en.2（A2）解锁托业 600，学完 en.4（B1）解锁托业 800；不计入主线进度，不影响塔的楼层。托业词汇专题册从 en.2 起就能背。
+
+（改：原定学完 en.4 才解锁。用户现在就在备考托业、目标 800、英语约初中水平，如果要先学完 240 课主线才碰托业，太晚。托业 600 的题型以 A2–B1 语法为主，学完 en.2 起步合适。）
 
 | 专项 | 单元 | 来源 |
 |---|---|---|
@@ -206,12 +208,14 @@
 
 | 册 | 新词 | 累计 | 来源和说明 |
 |---|---:|---:|---|
-| a1 | 600 | 600 | 现有 b1 册高频词里挑 |
-| a2 | 1,400 | 2,000 | 同上 |
-| b1 | 1,500 | 3,500 | 现有 b1/b2 册 |
-| b2 | 2,000 | 5,500 | 现有 b2 册＋新增 |
-| c1 | 2,500 | 8,000 | 新增；含学术词 |
-| c2 | 4,000 | 12,000 | 新增；低频书面词、文学词 |
+| a1 | 1,000 | 1,000 | 现有 b1 册高频词里挑；对应 en.0–en.1 |
+| a2 | 1,000 | 2,000 | 同上；对应 en.2 |
+| b1 | 2,000 | 4,000 | 现有 b1/b2 册；对应 en.3–en.4 |
+| b2 | 3,000 | 7,000 | 现有 b2 册＋新增；对应 en.5–en.6 |
+| c1 | 2,000 | 9,000 | 新增；含学术词；对应 en.7 |
+| c2 | 3,000 | 12,000 | 新增；低频书面词、文学词；对应 en.8–en.9 |
+
+（改：原表的分册累计数（600／2,000／3,500／5,500／8,000）和 §1 各学期的累计词汇（1,000／2,000／4,000／7,000／9,000）对不上，按 §1 统一。）
 
 专题册（和等级册重叠的词只标记、不重复建条）：
 
@@ -237,7 +241,8 @@
 1. 讲解用中文、例句用英语，每句给译文和「看点」。
 2. en.0 发音课：讲解里要有「口型、舌位」的描述和对比词（ship / sheep），题目多用听音选词；需要 TTS 音频（美式为主，英式对比）。
 3. 和中文的对比要具体：中国人最常见的错误（漏三单、时态不变、冠词、可数不可数、中式搭配 learn knowledge、open the light），每个语法点的 `bad` 优先用这些。
-4. 例句语境随等级变：A 级日常生活，B 级工作学习社会，C 级学术职业新闻，en.9 文学原文。托业职场语境不再垄断。
+4. 例句语境随等级变：A 级日常生活，B 级工作学习社会，C 级学术职业新闻，en.9 文学原文。托业职场语境不再垄断。A2–B2 的例句和课文里，门店接待和顾客服务（问尺码、找商品、退换货、结账、给外国游客指路）作为常见语境之一，比重不要压过其他语境。
+6. 托业衔接：从 en.2 起，相关语法点（词性、时态、介词搭配、连接词、关系代词、主谓一致）在单元复习里放 1 道托业 Part 5 式的选择题（句子填空、四选一），题干语境不限职场。讲课仍讲英语本身，不讲答题技巧。
 5. 核心词要在本学期词册里，缺的先补词库再写课。
 
 ## 6. 写作顺序和分工（2026-12-17 用户定）
@@ -257,4 +262,11 @@
 
 ## 改表记录
 
-（暂无）
+- 2026-12-17（Duet 审阅）：
+  1. en.T 解锁提前：托业 600 学完 en.2 解锁，托业 800 学完 en.4 解锁；托业词汇册 en.2 起可背。理由见 en.T 一节。
+  2. §5 加两条：A2–B2 加入门店接待语境；从 en.2 起单元复习放 1 道托业 Part 5 式题。
+  3. en.2.5.4「介词＋doing」改成「形容词／动词＋固定介词＋doing」，补上托业 Part 5 常考、原课纲没有的介词搭配。
+  4. en.4.4.4「few／little／a few／a little」和 en.1.2.5 重复，换成「词性和后缀」（托业 Part 5 最常考的点，原来要到 en.5.8 才讲）；en.5.8.4 相应改成「后缀进阶」。
+  5. en.0.2.3「desk-u」是日语母语者的典型错误，中文母语者更常见的是加 e 音或吞尾音，改了说法。
+  6. §4.1 分册累计数和 §1 对齐。
+  四项暂定事项（10 学期、托业唯一考试支线、美式为主、保留 en.9）不变。
