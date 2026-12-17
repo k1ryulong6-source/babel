@@ -1,0 +1,12 @@
+# Claude 初稿（待 Gemini 润色）
+
+用户 2026-12-17 决定：日语高级单元由 Claude 先按 v3 规格写初稿，再交 Gemini 改语气和用词。
+本分支 `claude-draft/ja-advanced` 只放这些初稿，不合并到 main。
+
+- 范本：`curriculum_v3/ja/7-1-1.final.json`（在用户电脑上）；规格：`docs/LESSON_V3.md`、`docs/v3/BATCH_PROMPT.md`
+- 每个单元一个文件 `curriculum_v3/ja/<学期>-<单元>.json`，都已用 `tools/lesson_v3.py` 校验为「错误合计 0」
+- 润色时请保留：结构、题目答案、need/errs 正则、「回看第 N 段」的段落编号（改动段落数量时要同步改编号）
+
+| 单元 | 状态 |
+|---|---|
+| ja/1-3 心と人間関係 | Claude 初稿完成，待润色 |
