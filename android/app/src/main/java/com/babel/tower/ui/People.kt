@@ -130,7 +130,7 @@ private class Grid(val w: Int, val h: Int, val ox: Int, val oy: Int) {
 private class Role(
     val hair: Int?, val top: Int, val leg: Int, val hat: String, val cut: String,
     val mark: Boolean = false, val sash: Int = 0, val pat: Int? = null, val old: Boolean = false,
-    val scarf: Int? = null, val vest: Int = 0, val tie: Int = 0,
+    val scarf: Int? = null, val vest: Int = 0, val tie: Int = 0, val glasses: Boolean = false,
 )
 
 private val SKIN = hx("#FFDDB8"); private val SKIN2 = hx("#F5B58E"); private val SKIN3 = hx("#E0936F")
@@ -153,6 +153,10 @@ private val ROLES: Map<String, Role> = mapOf(
     "gent" to Role(hx("#6A503C"), hx("#484E74"), hx("#7C8098"), "bowler", "suit", tie = hx("#E8483F")),
     "lady" to Role(hx("#DA8A44"), hx("#48A4A4"), hx("#48A4A4"), "bonnet", "dress"),
     "kid" to Role(hx("#5C3626"), hx("#FFC84A"), hx("#5A80C4"), "cap", "shirt"),
+    // the three teachers of the classroom
+    "sensei" to Role(hx("#3A2C4C"), hx("#FFF8EA"), hx("#5A5070"), "none", "vest", vest = hx("#7E9E6A"), glasses = true),
+    "profe" to Role(hx("#6A3A2A"), hx("#4CB0B0"), hx("#4CB0B0"), "none", "dress", scarf = hx("#FFCF45"), glasses = true),
+    "teacher" to Role(hx("#C87A44"), hx("#9A7A5A"), hx("#6A564A"), "none", "suit", tie = hx("#E8483F"), glasses = true),
 )
 
 object People {
@@ -321,6 +325,11 @@ object People {
         val mx = if (F) -1 else 2; val my = hy + 13
         if (o.mouth || o.happy) { g.r(mx, my, 2, 2, hx("#B83A48")); g.p(mx + 1, my + 1, hx("#FF8A8A")) } else { g.p(mx, my, SKIN3); g.p(mx + 1, my + 1, SKIN3); g.p(mx + 2, my, SKIN3) }
         if (R.old && H != null) { g.r(e1 - 1, ey - 2, 3, 1, H); g.r(e2 - 1, ey - 2, 3, 1, H) }
+        if (R.glasses) {
+            val gl = hx("#5A4A6A")
+            for (x in intArrayOf(e1, e2)) { g.r(x - 1, ey - 1, 4, 1, gl); g.r(x - 1, ey + 4, 4, 1, gl); g.r(x - 2, ey, 1, 4, gl); g.r(x + 2, ey, 1, 4, gl); g.p(x - 1, ey, lt(SKIN, .6)) }
+            g.r(e1 + 3, ey + 1, e2 - e1 - 4, 1, gl)
+        }
         if (R.hat == "topknot" && H != null) { g.r(mx - 2, my - 1, 7, 1, H); g.r(mx - 1, my + 1, 4, 3, H); g.p(mx, my + 4, H) }
         // headgear
         fun sph(cx: Number, cy: Number, rx: Number, ry: Number, c: Int) = g.e(cx, cy, rx, ry) { x, y -> if (x + y < -.75) lt(c, .4) else if (x + y > .7) dk(c, .28) else c }
@@ -377,6 +386,7 @@ object People {
         when (o.tool) {
             "trowel" -> { g.l(ax + 1, ay, ax + 4, ay, wood, 2); g.r(ax + 5, ay, 8, 2, hx("#D4DCEA")); g.r(ax + 5, ay, 7, 1, WHITE); g.p(ax + 13, ay + 1, hx("#9AA6BE")); if (tw != 0) { g.r(ax + 6, ay - 2, 5, 2, hx("#F4EEE2")); g.r(ax + 7, ay - 3, 3, 1, WHITE) } }
             "hammer" -> { val d = if (tw != 0) (6 to -6) else (8 to 2); g.l(ax, ay, ax + d.first, ay + d.second, wood, 2); g.l(ax, ay, ax + d.first, ay + d.second, wl); g.r(ax + d.first - 2, ay + d.second - 3, 6, 5, hx("#9AA4BC")); g.r(ax + d.first - 2, ay + d.second - 3, 6, 1, WHITE); g.r(ax + d.first - 2, ay + d.second + 1, 6, 1, hx("#66708C")) }
+            "pointer" -> { g.l(ax, ay, ax + 13, ay - 11, hx("#B07844"), 1); g.l(ax + 1, ay, ax + 13, ay - 10, hx("#E0AC70"), 1); g.r(ax + 12, ay - 12, 2, 2, WHITE) }
             "book" -> { val c = hx("#4F7BD8"); g.r(ax - 2, ay - 6, 8, 7, OUT_TO); g.r(ax - 1, ay - 5, 6, 5, c); g.r(ax - 1, ay - 5, 1, 5, lt(c, .4)); g.r(ax + 1, ay - 5, 4, 1, hx("#FFF8EA")); g.r(ax + 2, ay - 3, 2, 1, GOLD) }
             "brick" -> { val b = if (o.bc != 0) o.bc else hx("#DB7148"); g.r(ax - 3, ay - 5, 11, 6, b); g.r(ax - 3, ay - 5, 11, 1, if (o.bl != 0) o.bl else lt(b)); g.r(ax - 3, ay, 11, 1, dk(b, .35)); g.p(ax, ay - 3, dk(b, .2)); g.p(ax + 4, ay - 2, dk(b, .2)) }
             "tea" -> { g.r(ax, ay - 4, 6, 4, WHITE); g.r(ax + 1, ay, 4, 1, hx("#D8D4E4")); g.r(ax + 1, ay - 4, 4, 1, hx("#8CC05E")); g.p(ax + 5, ay - 2, hx("#B8C4E0")); for (k in 0 until 3) g.p(ax + 2 + ((k + tw) % 2) * 2, ay - 7 - k * 2, WHITE) }

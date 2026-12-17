@@ -158,6 +158,11 @@ private fun LessonBody(
     var page by remember(lesson.id) { mutableIntStateOf(startPage.coerceIn(0, maxOf(0, steps.size - 1))) }
     var skipAsk by remember { mutableStateOf(false) }
     val lang = unit.lang
+    // the teacher's lectures (v3 `lecture`, or old `teach` steps read as short lectures) and the 讲义 reader over them
+    val lectures = remember(lesson.id, exitOnly) { steps.map { if (exitOnly) null else lectureOf(it) } }
+    val lectureUis = remember(lesson.id) { List(steps.size) { LectureUi() } }
+    val lecturePages = lectures.indices.filter { lectures[it] != null }
+    var notes by remember { mutableStateOf<Int?>(null) }
     if (steps.isEmpty()) {
         Text("这一课还没有内容。", style = pixelStyle(14f, Color.White, shadow = true)); return
     }
@@ -183,6 +188,24 @@ private fun LessonBody(
     val progress = (page + if (q == null || st.submitted) 1 else 0).toFloat() / steps.size
     LaunchedEffect(progress) { world.build = slot to progress.toDouble() }
 
+    notes?.let { k ->
+        val i = lecturePages[k]
+        LectureView(
+            model, lang, lectures[i]!!, lectureUis[i], lesson.title, "讲义 · ${k + 1}/${lecturePages.size}",
+            onClose = { notes = null }, onBack = { if (k > 0) notes = k - 1 else notes = null },
+            onDone = { notes = if (k + 1 < lecturePages.size) k + 1 else null }, review = true,
+        )
+        return
+    }
+    lectures[page]?.let { lec ->
+        LectureView(
+            model, lang, lec, lectureUis[page], lesson.title, "老师讲课 · ${page + 1}/${steps.size}",
+            onClose = onClose, onBack = if (page > 0) ({ page-- }) else null,
+            onDone = { if (page == steps.size - 1) onFinish(lesson) else { page++; sfx?.play(Sound.Step) } },
+            doneLabel = if (page == steps.size - 1) "砌上这块砖" else "去练习",
+        )
+        return
+    }
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
         // close, the lesson's sign and the skip brick over the sky; the storey shows through below them
         Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
@@ -195,6 +218,10 @@ private fun LessonBody(
                 }
             }
             Spacer(Modifier.width(up(4)))
+            if (lecturePages.isNotEmpty()) {
+                PixelButton({ notes = lecturePages.indexOfLast { it <= page }.coerceAtLeast(0) }, Modifier.size(up(26), up(27)).semantics { contentDescription = "讲义" }, pal = Pal.Cream) { PxIcon("scroll") }
+                Spacer(Modifier.width(up(3)))
+            }
             if (!exitOnly) PixelButton({ skipAsk = true }, Modifier.size(up(26), up(27)).semantics { contentDescription = "跳过" }, pal = Pal.Cream) { PxIcon("skip") }
             else Spacer(Modifier.width(up(26)))
         }
@@ -419,7 +446,7 @@ private fun InputBox(value: String, onChange: (String) -> Unit, enabled: Boolean
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
+internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
     val sfx = LocalSfx.current
     val t = q.s("t")
     q.s("say")?.let { say ->
@@ -516,7 +543,7 @@ private fun Chip(text: String, pal: BtnPal, onClick: () -> Unit) {
 }
 
 @Composable
-private fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetry: (() -> Unit)?) {
+internal fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetry: (() -> Unit)?) {
     val t = q.s("t")
     val ok = st.correct == true
     Column(Modifier.fillMaxWidth()) {
@@ -599,7 +626,7 @@ private fun QuizResult(ok: Int, n: Int, pass: Boolean, bricks: List<Color>, onLa
 
 /** A small grey heading inside the page, with a rule after it. */
 @Composable
-private fun Heading(text: String) {
+internal fun Heading(text: String) {
     Row(Modifier.fillMaxWidth().padding(bottom = up(2)), verticalAlignment = Alignment.CenterVertically) {
         Text(text, style = pixelStyle(11f, C.Sub))
         Spacer(Modifier.width(up(3)))

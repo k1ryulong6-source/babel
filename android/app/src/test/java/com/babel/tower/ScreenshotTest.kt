@@ -185,8 +185,45 @@ class ScreenshotTest {
     @Test fun lessonTeach() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
         set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 9) }
-        until(10_000) { rule.onAllNodesWithText("例句").fetchSemanticsNodes().isNotEmpty() }
+        until(10_000) { rule.onAllNodesWithText("老师讲课", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        settle(1500)
         shot("08_lesson_teach")
+    }
+
+    /** A v3 lecture laid out the way docs/LESSON_V3.md §2.1 describes it (a placeholder written for the mock-up). */
+    private val SAMPLE = """{"t":"lecture","sec":"teach","title":"〜は〜です","board":"A は B です\nA 是 B",
+      "beats":[
+        {"say":"先想一个问题：中文说「我是学生」，日语为什么要在「私」后面加一个小小的「は」？这个「は」就是今天的主角。它告诉对方：<b>我接下来要说的是关于谁的事</b>。","ex":[["私は　学生です。","我是学生。","は 把「我」拎出来当话题"]]},
+        {"say":"形式很简单：<b>话题 ＋ は ＋ 名词 ＋ です</b>。です放在句尾，让整句话变得礼貌。否定和过去也只换です这一块：","table":[["","肯定","否定"],["现在","学生です","学生ではありません"],["过去","学生でした","学生ではありませんでした"]],"note":"口语里「ではありません」常说成「じゃないです」，意思一样，更随意。"},
+        {"say":"注意这个は虽然写作「は」，读音却是 wa。这是历史留下来的写法，只有当助词用的时候才这么读。","ex":[["こちらは　田中さんです。","这位是田中先生。","说别人要加さん"],["わたしは　リンです。","我是林。","说自己不加さん"]],"pause":{"t":"c","q":"“这位是山田老师”应该怎么说？","o":["こちらは山田先生です。","こちらわ山田先生です。","こちらは山田先生さんです。"],"a":0,"why":["对！は读 wa 但写は；先生本身就是尊称。","读音是 wa，但写的时候还是は。","「先生」已经是尊称，不用再加さん。"]}},
+        {"say":"最后看几个中国同学最常犯的错误：","bad":[["私わ学生です","私は学生です","助词は读 wa，但写法永远是は。"],["私はリンさんです","私はリンです","さん是对别人的尊称，用在自己身上就像自己叫自己“林先生”。"]]}
+      ],
+      "check":[{"t":"c","q":"自我介绍时，哪句最自然？","o":["私はリンです。","私はリンさんです。","リンは私です。"],"a":0,"why":["对，话题是“我”，说自己不加さん。","说自己不加さん。","这样说意思变成“林就是我”，像在回答“谁是林？”"]}]}"""
+
+    @Test fun lecture() {
+        val m = model()
+        val lec = com.babel.tower.ui.lectureOf(kotlinx.serialization.json.Json.parseToJsonElement(SAMPLE) as kotlinx.serialization.json.JsonObject)!!
+        val ui = com.babel.tower.ui.LectureUi()
+        set(m) { com.babel.tower.ui.LectureView(m, "ja", lec, ui, "はじめまして", "老师讲课 · 9/35", {}, {}, {}, doneLabel = "去练习") }
+        settle(2000)
+        shot("30_lecture_1")
+        ui.shown = 2; settle(1500)
+        shot("31_lecture_table")
+        ui.shown = 3; settle(1500)
+        rule.onNodeWithText("こちらは山田先生です。").performScrollTo().performClick(); settle(1500)
+        shot("32_lecture_pause")
+        ui.shown = 4; ui.phase = 1; settle(1500)
+        rule.onNodeWithText("私はリンです。").performScrollTo().performClick(); settle(1500)
+        shot("33_lecture_check")
+    }
+
+    @Test fun lectureNotes() {
+        val m = model()
+        val lec = com.babel.tower.ui.lectureOf(kotlinx.serialization.json.Json.parseToJsonElement(SAMPLE) as kotlinx.serialization.json.JsonObject)!!
+        m.progress.setLanguage("en")
+        set(m) { com.babel.tower.ui.LectureView(m, "en", lec, com.babel.tower.ui.LectureUi(), "Hello!", "讲义 · 1/3", {}, {}, {}, review = true) }
+        settle(2000)
+        shot("34_lecture_notes_en")
     }
 
     @Test fun lessonTranslate() {
