@@ -23,6 +23,22 @@
 - 不用 `**`、夸张词，感叹号每段最多一个。
 - 每个单元末尾在 `CLAUDE_DRAFT_EN.md` 的进度表里记一行；课里用到但 `data/words.json` 里没有的核心词，记进 `lexicon_drafts/en_missing.txt`（一行一词，后面写单元 id）。
 
+## 课纲 v0.3 变动（2026-12-17 定为正式版，已按 v0.2 写的课要对照改）
+
+v0.3 改动很多（等级调整、补缺、去重，详见 `docs/EN_COURSE.md` 末尾「改表记录」）。以 v0.3 为准。en.0 里实际改了内容的课：
+
+| 课 | v0.2 | v0.3 |
+|---|---|---|
+| en.0.1.4 | ee, ea, ai, ay／oa, ow, oo | ee, ea, ai, ay／oa, oo, igh（igh 提前到这里，ow 挪走） |
+| en.0.1.5 | igh, ie, ou, ow, oi, oy／弱读 -er, -or | 双元音 ou/ow、oi/oy／弱读 -er, -or（减量） |
+| en.0.2.1 | 清浊辅音对 p/b, t/d, k/g, f/v, s/z／词尾清浊 | 只讲爆破音 p/b, t/d, k/g／词尾清浊与送气 |
+| en.0.2.4 | 不发音字母 kn, wr, mb | 加 gh |
+| en.0.2.5 | l 和 r、暗 l／v 和 w | l 和 r（含暗 l）／v、w、f 与 s/z（从 0.2.1 挪来 f/v、s/z） |
+| en.0.5.2 | this/that/these/those | 加名词性物主代词 mine, yours, hers, ours, theirs |
+| en.0.8.3 | wh 问句总复习 | 新学 when/why/how 问句／wh 问句语序归纳（be vs do/does） |
+
+en.0.2.3 只删了括号里的例子，内容不变。en.1 起大量调整，写到时直接照 v0.3 表格。
+
 ## 写作顺序（建议）
 从 en.0.1 往上写（低级单元最先给 app 用）；每写完一个单元提交推送一次。en.T 托业专项不写。
 
