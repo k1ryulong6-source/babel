@@ -33,9 +33,9 @@
 | en.7 | C1 · 学术与职业 | C1 | 9,000 | 托业 900+／雅思 7 | 学术词汇、论证阅读、商务写作、演讲、新闻 |
 | en.8 | C2 · 母语级 | C2 | 12,000 | 雅思 8+ | 语域、言外之意、地道口语与变体、典故、修辞、编辑 |
 | en.9 | 文学与经典英语 | C2+ | ＋文学词 | — | 小说、诗歌格律、19 世纪散文、莎士比亚与钦定本圣经、演讲名篇 |
-| en.T | 考试专项（支线，可选） | A2–C1 | — | 托业（先做）、雅思／托福（以后定） | 现有托业 18 单元沿用 |
+| en.T | 考试专项（支线，可选） | B1–C1 | — | 托业（先做）、雅思／托福（以后定） | 现有托业 18 单元沿用 |
 
-基准口音：以美式为主（app 的 TTS、托业都偏美式），en.0.3 和 en.8.4 专门讲英式等变体的差异。
+基准口音：以美式为主（app 的 TTS 以美式为主），en.0.3 和 en.8.4 专门讲英式等变体的差异。
 
 ## 2. 各学期单元与语法点
 
@@ -59,13 +59,13 @@
 | 单元 | 1 | 2 | 3 | 4 | 5 | 6 阅读 |
 |---|---|---|---|---|---|---|
 | 1.1 现在正在做 | 现在进行时形式和 -ing 拼写 | 进行时和一般现在时对比 | 状态动词不用进行时（know, want, like） | 进行时表已安排的近期计划 | 打电话描述眼前的事 | 一张明信片 |
-| 1.2 吃和买 | 可数和不可数名词 | much/many/a lot of | How much…? How many…?／价格 | a cup/bottle/piece of… | a few／a little | 菜单和购物清单 |
+| 1.2 吃和买 | 可数和不可数名词 | much/many/a lot of | How much…? How many…?／价格和大数（hundred, thousand, million） | a cup/bottle/piece of… | a few／a little | 菜单和购物清单 |
 | 1.3 过去（一） | was/were | there was／there were | 过去时间词（yesterday, last…, …ago） | 序数词和日期 | When were you born?／年份读法 | 一则日记 |
-| 1.4 过去（二） | 规则动词 -ed 的拼写和三种读音 | 不规则动词第一批（40 个） | didn't／Did…? | 叙述顺序（first, then, after that） | 过去时 wh 问句 | 周末发生了什么 |
+| 1.4 过去（二） | 规则动词 -ed 的拼写和三种读音 | 不规则动词第一批（40 个） | didn't／Did…? | 叙述顺序（first, then, after that）／方向介词（into, out of, across, through, along） | 过去时 wh 问句 | 周末发生了什么 |
 | 1.5 比较 | 比较级 -er／more | 最高级 -est／most | as…as／not as…as | good/bad/far 的不规则比较 | too／enough | 两个城市 |
 | 1.6 将来 | be going to（计划） | be going to（看得见的迹象） | will（当场决定、承诺、提议） | will（预测）／I think… will | would like／Would you like…? | 假期计划 |
-| 1.7 冠词和代词 | a/an 和 the（第一次提到和再次提到） | 零冠词（go to school, have breakfast） | something/anyone/nobody/everywhere | all/both/each/every | one／ones | 一次搬家 |
-| 1.8 A1 综合 | have to／don't have to | must／mustn't | should／shouldn't（建议） | 副词 -ly 和形容词（quick / quickly） | 短信和便条的写法 | 学期复习：一封感谢信 |
+| 1.7 冠词和代词 | a/an 和 the（第一次提到和再次提到） | 零冠词（go to school, have breakfast） | something/anyone/nobody/everywhere | all/both/each/every／either/neither | one／ones | 一次搬家 |
+| 1.8 A1 综合 | have to／don't have to | must／mustn't | should／ought to（建议） | 副词 -ly 和形容词（quick / quickly） | 短信和便条的写法 | 学期复习：一封感谢信 |
 
 ### en.2 A2 · 讲经历、说计划
 
@@ -85,7 +85,7 @@
 | 单元 | 1 | 2 | 3 | 4 | 5 | 6 阅读 |
 |---|---|---|---|---|---|---|
 | 3.1 叙事时态 | 过去完成时 | 过去完成时和一般过去时 | 过去完成进行时 | 叙事中的时态组合 | by the time／after／before 句中的时态 | 一篇短篇故事 |
-| 3.2 将来全图 | 一般现在时表时间表 | 将来进行时 will be doing | 将来完成时 will have done | be about to／be due to／be on the point of | 将来表达的选择总结 | 一份行程 |
+| 3.2 将来全图 | 一般现在时表时间表 | 将来进行时 will be doing | 将来完成时 will have done | be about to／be due to／be on the point of | 过去的将来：was going to／would（计划落空、事后叙述） | 一份行程 |
 | 3.3 假设和愿望 | 第二条件句 | If I were you… | wish＋过去时 | would rather／had better | 第一和第二条件句对比 | 如果我中了彩票 |
 | 3.4 被动进阶 | 各时态被动（完成、进行） | 情态动词被动（must be done） | have/get something done | It is said that…／He is said to… | get 被动的口语色彩 | 一则新闻 |
 | 3.5 转述 | 转述陈述和时态后移 | 什么时候不后移 | 转述问题 | 转述命令和请求（tell/ask sb to） | 转述动词（suggest, advise, promise, refuse） | 一次采访 |
@@ -100,9 +100,9 @@
 | 4.1 第三条件句 | 第三条件句 | wish＋had done／if only | 混合条件句 | 后悔和批评的说法汇总 | 条件句全表对比 | 一个改变人生的决定 |
 | 4.2 短语动词（一） | 什么是短语动词／可分和不可分 | get, take 的常用短语动词 | put, look 的常用短语动词 | 三词短语动词（look forward to, put up with） | 短语动词和单个动词的语体差别 | 合租室友的留言 |
 | 4.3 连接与因果 | although／despite／in spite of | however／on the other hand | because／as／since／because of／due to | so…that／such…that | so that／in order to／so as to | 一篇对比短文 |
-| 4.4 名词短语 | 冠词进阶（泛指的 the / a / 零冠词） | 抽象名词和不可数名词的陷阱（advice, information） | 复合名词（a ten-minute walk） | 词性和后缀：从 -tion/-ment/-ness、-ive/-ful/-able、-ly 判断名词、形容词、副词（few/a few 已在 1.2 讲过） | 量词短语的主谓一致（a number of / the number of） | 一份调查报告 |
+| 4.4 名词短语 | 冠词进阶（泛指的 the / a / 零冠词） | 抽象名词和不可数名词的陷阱（advice, information） | 复合名词（a ten-minute walk） | 词性和后缀：从 -tion/-ment/-ness、-ive/-ful/-able、-ly 判断名词、形容词、副词（few/a few 已在 1.2 讲过） | 主谓一致：a number of／the number of，either…or／neither…nor 就近一致 | 一份调查报告 |
 | 4.5 问与答 | 反义疑问句 | 否定疑问句及回答（按事实答 yes/no） | So do I／Neither do I | 省略回答（I hope so / I'm afraid not） | 间接问句的礼貌用法 | 一段面试对话 |
-| 4.6 形容词和副词 | -ed 和 -ing 形容词 | 程度副词 quite/rather/fairly/pretty | 形容词的语序 | so／such | the more…, the more… | 一篇产品评测 |
+| 4.6 形容词和副词 | -ed 和 -ing 形容词 | 程度副词 quite/rather/fairly/pretty | 形容词的语序 | 副词的位置和修饰整句的副词（fortunately, clearly） | the more…, the more…／比较级的修饰（much better, colder and colder） | 一篇产品评测 |
 | 4.7 表达观点 | 观点句型（In my view, I'd argue that…） | 赞成和反对、让步回应 | 段落结构（主题句、展开、结尾） | 正式和非正式邮件 | 书面语和口语的词汇对照 | 读者来信 |
 | 4.8 B1 综合 | 时态总复习（一）：现在和过去 | 时态总复习（二）：完成和将来 | 情态动词总复习 | 从句总复习 | 写一篇 200 词短文 | 学期复习：一篇长文 |
 
@@ -111,12 +111,12 @@
 | 单元 | 1 | 2 | 3 | 4 | 5 | 6 阅读 |
 |---|---|---|---|---|---|---|
 | 5.1 时态的细微差别 | 进行体的情感色彩（He's always complaining） | 新闻里的现在完成时和过去时 | 一般现在时的叙事和标题用法 | 过去时表礼貌和距离（I was wondering…） | would 表过去习惯和 used to | 一篇特稿 |
-| 5.2 情态进阶 | be supposed to／be meant to | be bound to／be likely to | would/will 表推测和习惯 | may/might as well | 情态动词的语用：委婉程度 | 一份同事间的备忘 |
+| 5.2 情态进阶 | be supposed to／be meant to | be bound to／be likely to | will 表推测（That'll be the postman）和现时倾向（She'll sit for hours） | may/might as well | 情态动词的语用：委婉程度 | 一份同事间的备忘 |
 | 5.3 非谓语（一） | 分词状语（Walking home, I…） | 完成分词 having done | 悬垂分词（及为什么错） | 独立主格（Weather permitting, …） | with＋宾语＋分词 | 一篇游记 |
 | 5.4 非谓语（二） | 动名词的被动和完成（being done, having done） | 不定式的被动和完成（to be done, to have done） | 动名词的逻辑主语（my / me doing） | 不定式作定语（the first to arrive） | 非谓语总结 | 一篇科普文 |
 | 5.5 强调与倒装 | 分裂句 It is…that／who… | What I need is…（假分裂句） | 否定副词倒装（Never have I…） | Not only… but also／No sooner… than | Only when…／So…that 倒装 | 一篇演讲稿 |
 | 5.6 条件句进阶 | provided／as long as／on condition that | suppose／supposing／what if | were to／should 和省略 if 的倒装 | otherwise／but for／without | in case 和 if 的区别 | 一份合同条款 |
-| 5.7 名词化与正式语体 | 动词变名词（decide → decision） | 名词化让句子更正式 | 正式和非正式的词汇替换 | 被动和名词化在报告里的作用 | 改写练习：从口语到书面 | 一份研究摘要 |
+| 5.7 名词化与正式语体 | 动词变名词（decide → decision） | 名词化让句子更正式 | 正式和非正式的词汇替换 | 被动和名词化在报告里的作用 | 描述数据和趋势（rise sharply／a sharp rise、分数和百分比） | 一份研究摘要 |
 | 5.8 B2（一）综合 | 搭配（make/do/have/take） | 形容词＋名词搭配 | 构词：前缀 | 构词：后缀进阶（4.4 讲过词性后缀，这里讲派生链 rely → reliable → reliability） | 易混词（affect/effect, rise/raise） | 学期复习：新闻评论 |
 
 ### en.6 B2（二）· 语篇与说服
@@ -170,16 +170,14 @@
 | 9.2 19 世纪小说的英语 | 长句和分号：19 世纪的句子节奏 | 旧式用词和今天意思不同的词（nice, silly, awful） | 书信体和正式对话的礼貌形式 | 反讽叙述（奥斯汀的开篇句） | 描写段：狄更斯式的堆叠 | 奥斯汀或狄更斯节选 |
 | 9.3 诗歌入门 | 重音和音步：抑扬格 | 五音步和无韵诗 | 押韵、头韵、半韵 | 诗行断句和跨行 | 十四行诗的结构 | 公版短诗几首 |
 | 9.4 早期现代英语 | thou/thee/thy/thine 和 you 的区别 | 动词词尾 -est/-eth 和 art/hast/doth | 旧式否定和疑问（I know not, Know you…?） | 旧式语序和省略 | 已经变义的词（wherefore, anon, presently） | 读一段莎士比亚对白 |
-| 9.5 莎士比亚 | 独白精读（一） | 独白精读（二） | 双关和文字游戏 | 无韵诗和散文：谁说诗、谁说白话 | 莎士比亚留在今天英语里的词和说法 | 一场戏的精读 |
-| 9.6 钦定本圣经 | KJV 的句式：and 连句、平行句 | 名篇精读（创世记开篇） | 名篇精读（诗篇、传道书） | 来自 KJV 的成语 | KJV 对英语散文的影响 | 名篇节选 |
+| 9.5 莎士比亚 | 独白精读（一） | 独白精读（二） | 双关和文字游戏 | 无韵诗和散文：谁说诗、谁说白话 | 莎士比亚的造词和词性活用（名词当动词用） | 一场戏的精读 |
+| 9.6 钦定本圣经 | KJV 的句式：and 连句、平行句 | 名篇精读（创世记开篇） | 名篇精读（诗篇、传道书） | KJV 和现代译本对照：同一段话的语言差别 | KJV 对英语散文的影响 | 名篇节选 |
 | 9.7 散文与演讲名篇 | 18–19 世纪随笔的句子 | 林肯演讲：简洁和节奏 | 丘吉尔等 20 世纪公版演讲：修辞 | 名篇里的排比和对照 | 仿写一段 | 演讲名篇精读 |
 | 9.8 英语从哪里来 | 古英语一瞥：为什么 child 的复数是 children | 中古英语和乔叟开篇几行 | 外来词的层次（维京、诺曼法语、拉丁） | 拼写为什么不规则：元音大推移 | 英语还在变：新词和语法变化 | 学期复习：英语简史短文 |
 
 ### en.T 考试专项（支线）
 
-学完 en.2（A2）解锁托业 600，学完 en.4（B1）解锁托业 800；不计入主线进度，不影响塔的楼层。托业词汇专题册从 en.2 起就能背。
-
-（改：原定学完 en.4 才解锁。用户现在就在备考托业、目标 800、英语约初中水平，如果要先学完 240 课主线才碰托业，太晚。托业 600 的题型以 A2–B1 语法为主，学完 en.2 起步合适。）
+学完 en.4（B1）解锁托业专项；不计入主线进度，不影响塔的楼层。
 
 | 专项 | 单元 | 来源 |
 |---|---|---|
@@ -241,9 +239,10 @@
 1. 讲解用中文、例句用英语，每句给译文和「看点」。
 2. en.0 发音课：讲解里要有「口型、舌位」的描述和对比词（ship / sheep），题目多用听音选词；需要 TTS 音频（美式为主，英式对比）。
 3. 和中文的对比要具体：中国人最常见的错误（漏三单、时态不变、冠词、可数不可数、中式搭配 learn knowledge、open the light），每个语法点的 `bad` 优先用这些。
-4. 例句语境随等级变：A 级日常生活，B 级工作学习社会，C 级学术职业新闻，en.9 文学原文。托业职场语境不再垄断。A2–B2 的例句和课文里，门店接待和顾客服务（问尺码、找商品、退换货、结账、给外国游客指路）作为常见语境之一，比重不要压过其他语境。
-6. 托业衔接：从 en.2 起，相关语法点（词性、时态、介词搭配、连接词、关系代词、主谓一致）在单元复习里放 1 道托业 Part 5 式的选择题（句子填空、四选一），题干语境不限职场。讲课仍讲英语本身，不讲答题技巧。
+4. 例句语境随等级变：A 级日常生活，B 级工作学习社会，C 级学术职业新闻，en.9 文学原文。托业职场语境不再垄断。
 5. 核心词要在本学期词册里，缺的先补词库再写课。
+6. 听说贯穿全程：每课例句和每篇阅读课文都配 TTS 音频；每单元第 6 课至少 1 道听音作答题；新形式出现时顺带讲读音（缩写 I've／won't、弱读 can／have／been、-ed 和 -s 词尾）。`express` 题里至少 1 道是口头复述或回应（学生先说，再看参考答案）。
+7. 写作逐级加量：单元复习的 `write` 题，A1 写 30–50 词（便条、短信），A2 写 60–80 词（邮件、经历），B1 写 120–150 词（信件、短文），B2 写 200–250 词（议论、报告），C1 以上写 300 词以上。
 
 ## 6. 写作顺序和分工（2026-12-17 用户定）
 
@@ -262,11 +261,11 @@
 
 ## 改表记录
 
-- 2026-12-17（Duet 审阅）：
-  1. en.T 解锁提前：托业 600 学完 en.2 解锁，托业 800 学完 en.4 解锁；托业词汇册 en.2 起可背。理由见 en.T 一节。
-  2. §5 加两条：A2–B2 加入门店接待语境；从 en.2 起单元复习放 1 道托业 Part 5 式题。
-  3. en.2.5.4「介词＋doing」改成「形容词／动词＋固定介词＋doing」，补上托业 Part 5 常考、原课纲没有的介词搭配。
-  4. en.4.4.4「few／little／a few／a little」和 en.1.2.5 重复，换成「词性和后缀」（托业 Part 5 最常考的点，原来要到 en.5.8 才讲）；en.5.8.4 相应改成「后缀进阶」。
-  5. en.0.2.3「desk-u」是日语母语者的典型错误，中文母语者更常见的是加 e 音或吞尾音，改了说法。
-  6. §4.1 分册累计数和 §1 对齐。
+- 2026-12-17（Duet 审阅，只按体系需要改；按学习者个人情况改的几处已撤回）：
+  1. 去重：en.4.4.4「few／little／a few／a little」和 en.1.2.5 重复，换成「词性和后缀」（B1 阅读和扩词要用，原来到 en.5.8 才讲）；en.5.8.4 相应改成「后缀进阶」。en.4.6.4「so／such」和 en.4.3.4 重复，换成「副词的位置」。en.5.2.3 和 en.5.1.5 都讲 would 表习惯，5.2.3 只留 will。en.9.5.5 和 en.8.6.3、en.9.6.4 和 en.8.6.1 重复（莎士比亚和圣经留下的说法），换成「莎士比亚的造词」和「KJV 与现代译本对照」。
+  2. 补欧标常见缺口：形容词／动词＋固定介词（2.5.4，A2–B1）；方向介词（1.4.4）；大数（1.2.3）；either／neither（1.7.4）；ought to（1.8.3）；过去的将来 was going to／would（3.2.5，原「将来表达总结」已在 4.8.2 时态总复习里）；neither…nor 就近一致（4.4.5）；比较级的修饰（4.6.5）；描述数据和趋势（5.7.5，原「口语改书面」在 7.8.3 和 8.1.5 已有）。
+  3. en.0.2.3「desk-u」是日语母语者的典型错误，中文母语者更常见的是加 e 音或吞尾音，改了说法。
+  4. §4.1 分册累计数和 §1 对齐。
+  5. §5 加两条：听说贯穿全程（音频、听音题、读音、口头复述），写作字数逐级加量。原课纲的听说只在 en.0、6.4、7.5、8.4 集中出现。
+  6. §1 美式口音的理由去掉托业，只留 TTS。
   四项暂定事项（10 学期、托业唯一考试支线、美式为主、保留 en.9）不变。
