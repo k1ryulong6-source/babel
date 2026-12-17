@@ -109,6 +109,17 @@ def check_lesson(L):
             errs.append(f"{lid}: review.{k} 少于 3 题")
         for i, q in enumerate(L.get("review", {}).get(k, [])):
             check_q(q, f"{lid}/review.{k}[{i}]", errs)
+    # 「回看「标题」第 N 段」引用的段号不能超过该讲的段数
+    nbeats = {}
+    for s_ in lectures:
+        t = s_.get("title", "")
+        nbeats[t] = len(s_.get("beats", []))
+        nbeats[re.sub(r"（.*?）", "", t)] = len(s_.get("beats", []))
+    blob = json.dumps(L, ensure_ascii=False)
+    for m in re.finditer(r"「([^」]{1,40})」(?:的)?第\s*([0-9、，, ]+)\s*段", blob):
+        title, nums = m.group(1), [int(x) for x in re.findall(r"\d+", m.group(2))]
+        if title in nbeats and nums and max(nums) > nbeats[title]:
+            errs.append(f"{lid}: 引用「{title}」第 {max(nums)} 段，但该讲只有 {nbeats[title]} 段")
     # 估时：中文 350 字/分，例句 8 秒，题 40 秒，产出 90 秒
     prod = sum(1 for s in steps if s.get("t") in ("free", "write", "revise", "tr", "rw"))
     inp = sum(zh_len("".join(x[1] for x in s.get("lines", []))) for s in steps)
