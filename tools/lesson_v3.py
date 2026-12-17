@@ -63,13 +63,21 @@ def check_lesson(L):
             if chars > 2400:
                 warns.append(f"{w}: 讲解 {chars} 字，偏长")
             if not contrast:
-                if exs < 8:
-                    errs.append(f"{w}: 例句 {exs} 个，少于 8")
+                if exs < 10:
+                    errs.append(f"{w}: 例句 {exs} 个，少于 10")
                 if bads < 3:
                     errs.append(f"{w}: 常见错误 {bads} 个，少于 3")
                 if not any("你可能会问" in b.get("say", "") for b in beats):
                     errs.append(f"{w}: 缺「你可能会问」段")
             for b in beats:
+                txt = b.get("say", "") + b.get("note", "")
+                if "**" in txt:
+                    errs.append(f"{w}: 有 ** 加粗标记")
+                for wd in ("千万", "绝对", "超级", "百分之百"):
+                    if wd in txt:
+                        errs.append(f"{w}: 夸张词「{wd}」")
+                if txt.count("！") > 1:
+                    warns.append(f"{w}: 一段里感叹号多于 1 个")
                 if not b.get("say"):
                     errs.append(f"{w}: 有一段没有 say")
                 for bd in b.get("bad", []):
