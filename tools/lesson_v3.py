@@ -120,6 +120,22 @@ def check_lesson(L):
         title, nums = m.group(1), [int(x) for x in re.findall(r"\d+", m.group(2))]
         if title in nbeats and nums and max(nums) > nbeats[title]:
             errs.append(f"{lid}: 引用「{title}」第 {max(nums)} 段，但该讲只有 {nbeats[title]} 段")
+    # 「第一讲／第二讲／第三讲第 N 段」按讲次核对；不带讲名的「回看第 N 段」按最长一讲核对
+    CN = {"一": 1, "二": 2, "三": 3, "四": 4, "1": 1, "2": 2, "3": 3, "4": 4}
+    lens = [len(s_.get("beats", [])) for s_ in lectures]
+    for m in re.finditer(r"第\s*([一二三四1-4])\s*讲(?:的)?第\s*([0-9、，, ]+)\s*段", blob):
+        k, nums = CN[m.group(1)], [int(x) for x in re.findall(r"\d+", m.group(2))]
+        if k > len(lens):
+            errs.append(f"{lid}: 引用第{m.group(1)}讲，但本课只有 {len(lens)} 讲")
+        elif nums and max(nums) > lens[k - 1]:
+            errs.append(f"{lid}: 引用第{m.group(1)}讲第 {max(nums)} 段，但该讲只有 {lens[k - 1]} 段")
+    if lens:
+        for m in re.finditer(r"回看第\s*([0-9、，, ]+)\s*段", blob):
+            nums = [int(x) for x in re.findall(r"\d+", m.group(1))]
+            if nums and max(nums) > max(lens):
+                errs.append(f"{lid}: 引用第 {max(nums)} 段，但最长一讲只有 {max(lens)} 段")
+    if lens and ex_total < 26:
+        warns.append(f"{lid}: 全课例句 {ex_total} 句，少于 26")
     # 估时：中文 350 字/分，例句 8 秒，题 40 秒，产出 90 秒
     prod = sum(1 for s in steps if s.get("t") in ("free", "write", "revise", "tr", "rw"))
     inp = sum(zh_len("".join(x[1] for x in s.get("lines", []))) for s in steps)
