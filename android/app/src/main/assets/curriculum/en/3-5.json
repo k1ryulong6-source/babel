@@ -1,0 +1,6661 @@
+{
+ "id": "en.3.5",
+ "title": "Part 6 进阶",
+ "goal": "在 Part 6 语篇中按前后句关系处理篇章衔接：用 even／still 区分出乎预期的对象与持续状态，用 the former／the latter 和 do so 还原指代与动作，用 respectively 与 including, but not limited to／namely 处理列举，用 That said／To that end 补出限制与措施，并在流程说明和更正公告中补入衔接上下文的句子。",
+ "lessons": [
+  {
+   "id": "en.3.5.1",
+   "title": "Even the Finance Team Has Agreed",
+   "goal": "读一份项目进度备忘录，掌握 even／still 的分工（突出出乎预期的对象／说明情况在变化后仍在持续）和把 otherwise 展开成 if … not 的方法；用对 finalize・delegate・supervise・interim・pending・prioritize。",
+   "pre": [
+    "en.2.6.1：however／therefore／moreover 等连接副词的位置与标点",
+    "en.2.6.2：it／they 的指代与主谓一致",
+    "en.1.8.1：被动语态 be + 过去分词；现在进行时的被动"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：空格后是被突出的对象、句义在「连……也」时用 even，空格后是状态、句义在「还在……」时用 still，并区分肯定句的 still 与否定句的 yet。要点 C：把 otherwise 展开成 if … not，先定位后果针对前文哪项未执行的动作，再改写从句。不涉及 the former／the latter 与 do so（见 3.5.2）、respectively 与 including, but not limited to／namely（见 3.5.3），也不展开 That said／To that end 的补句（见 3.5.4）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 finalize・delegate・supervise・interim・pending・prioritize"
+    },
+    {
+     "id": "B",
+     "can": "按「突出出乎预期的对象」用 even，按「情况在变化后仍持续」用 still"
+    },
+    {
+     "id": "C",
+     "can": "把 otherwise 展开成 if … not，并指出后果针对前文哪项未执行的动作"
+    }
+   ],
+   "core": [
+    "finalize",
+    "delegate",
+    "supervise",
+    "interim",
+    "pending",
+    "prioritize"
+   ],
+   "gloss": [
+    "prototype",
+    "tutorial",
+    "login"
+   ],
+   "points": [
+    "词：finalize（finalize the design）・delegate（delegate sth to sb）・supervise（supervise every session）・interim（an interim support desk）・pending（pending approval）・prioritize（prioritize the invoice screens）。",
+    "even：放在被突出的对象前，句义是「连这个最不可能的对象也……」，通常出现在群体里最不情愿、最小或最晚上场的那一个身上：Even the finance team has agreed.",
+    "still：说一种状态在变化、延误或本该改变之后继续存在，常与 but、although、now 同现：is still being rebuilt / has still not been tested。肯定句说「还在」用 still，否定句和疑问句说「还没」用 yet。",
+    "otherwise = if … not：先定位它前面最近的那项要求，把那项要求改成 if + 主语 + do／does／did not + 动词原形，主句的后果原样保留。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The venue was booked in June. ___, the speaker cancelled last week.",
+     "o": [
+      "However",
+      "Therefore",
+      "Moreover"
+     ],
+     "a": 0,
+     "why": [
+      "对：前后意思相反，用 however。",
+      "therefore 引出结果。",
+      "moreover 是补充同类信息。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The old system stays online until October. Until then, ___ will handle every order.",
+     "o": [
+      "it",
+      "they",
+      "them"
+     ],
+     "a": 0,
+     "why": [
+      "对：先行词 The old system 是单数，这里是主语位。",
+      "先行词是单数，不能用 they。",
+      "them 只能放动词或介词后面。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句的标点正确？",
+     "o": [
+      "The design was approved. However, testing has not started.",
+      "The design was approved, however testing has not started.",
+      "The design was approved however, testing has not started."
+     ],
+     "a": 0,
+     "why": [
+      "对：however 是连接副词，前面用句号或分号隔开，后面加逗号。",
+      "however 不能只靠一个逗号连接两个独立分句。",
+      "however 前缺标点，两个分句连在了一起。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "8 月 2 日定稿的是什么？",
+     "o": [
+      "客户门户的设计",
+      "支付页面",
+      "安全审查"
+     ],
+     "a": 0,
+     "why": [
+      "对：The design … was finalized on 2 August。",
+      "支付页面当时还在重建。",
+      "安全检查的期限是 8 月 30 日，不是 8 月 2 日。"
+     ],
+     "lines": [
+      [
+       "Subject: Customer Portal — August Update",
+       "主题：客户门户——八月更新"
+      ],
+      [
+       "The design of the new customer portal was finalized on 2 August, two weeks ahead of schedule.",
+       "新客户门户的设计已于 8 月 2 日定稿，比计划提前两周。"
+      ],
+      [
+       "An early prototype was shown to the sales team in June, and a short tutorial will be posted on the intranet before the first test session.",
+       "六月已向销售团队展示过早期原型；第一轮测试前会在内网发布一份简短教程。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "谁同意测试发票页面？",
+     "o": [
+      "财务团队",
+      "销售团队",
+      "区域办公室"
+     ],
+     "a": 0,
+     "why": [
+      "对：Even the finance team … has agreed to test the invoice screens。",
+      "销售团队只是在六月看过原型。",
+      "区域办公室要批准的是上线日期。"
+     ],
+     "lines": [
+      [
+       "Even the finance team, which asked for two postponements last spring, has agreed to test the invoice screens.",
+       "连财务团队也同意测试发票页面——他们去年春天还两次要求延期。"
+      ],
+      [
+       "Each department has delegated two staff members to the test group.",
+       "每个部门各派了两名员工加入测试组。"
+      ],
+      [
+       "Two senior analysts will supervise every session.",
+       "两名资深分析师将监督每一场测试。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "支付页面目前是什么状态？",
+     "o": [
+      "仍在重建",
+      "已经上线",
+      "已经取消"
+     ],
+     "a": 0,
+     "why": [
+      "对：is still being rebuilt，重建从上个月开始，现在还没结束。",
+      "上线日期还待批准，页面没有上线。",
+      "文中没有取消这件事。"
+     ],
+     "lines": [
+      [
+       "The payment page is still being rebuilt, but the other screens are ready for review.",
+       "支付页面仍在重建，其他页面已可以审阅。"
+      ],
+      [
+       "An interim support desk will answer questions until the old system is switched off in October.",
+       "在十月旧系统停用之前，一个临时支持台负责答疑。"
+      ],
+      [
+       "The launch date is pending approval from the regional office.",
+       "上线日期仍待区域办公室批准。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "如果 8 月 30 日前没有通过安全检查，会怎样？",
+     "o": [
+      "上线推迟到十月",
+      "测试提前结束",
+      "设计重新开始"
+     ],
+     "a": 0,
+     "why": [
+      "对：Otherwise, the launch will move to October。",
+      "测试期固定为三周，不会提前结束。",
+      "设计已经定稿，不会重做。"
+     ],
+     "lines": [
+      [
+       "Please prioritize the invoice screens in your test plan; they carry the highest risk.",
+       "请在测试计划中优先安排发票页面，它们的风险最高。"
+      ],
+      [
+       "Every tester will receive a temporary login.",
+       "每位测试人员会收到一个临时登录账号。"
+      ],
+      [
+       "The portal must pass the security check by 30 August. Otherwise, the launch will move to October.",
+       "门户必须在 8 月 30 日前通过安全检查，否则上线将推迟到十月。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "Even the finance team, which asked for two postponements last spring, has agreed to test the invoice screens. 这里 even 起什么作用？",
+     "o": [
+      "突出最不可能同意的对象也同意了",
+      "说明财务团队一直在测试",
+      "相当于 but，只表转折"
+     ],
+     "a": 0,
+     "why": [
+      "对：even 把「最不情愿的那一个」提出来，说明它和其他部门做了一样的事。",
+      "财务团队此前只是要求延期，现在才开始测试。",
+      "even 不表转折，它突出的是一个对象。"
+     ],
+     "lines": [
+      [
+       "Even the finance team, which asked for two postponements last spring, has agreed to test the invoice screens.",
+       "连财务团队也同意测试发票页面——他们去年春天还两次要求延期。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "The payment page is still being rebuilt. 这里 still 说明什么？",
+     "o": [
+      "重建早已开始，到现在还没有完成",
+      "重建刚刚开始",
+      "重建已经完成"
+     ],
+     "a": 0,
+     "why": [
+      "对：still 表示状态在变化背景之后继续存在。",
+      "still 强调延续，不表示「刚刚」。",
+      "若已完成，就会说 has been rebuilt。"
+     ],
+     "lines": [
+      [
+       "The payment page is still being rebuilt, but the other screens are ready for review.",
+       "支付页面仍在重建，其他页面已可以审阅。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "even：突出出乎预期的对象",
+     "ask": {
+      "t": "c",
+      "q": "___ the newest intern, who joined in July, noticed the error.",
+      "o": [
+       "Even",
+       "Still",
+       "Otherwise"
+      ],
+      "a": 0,
+      "why": [
+       "对：句义是「连七月才入职的实习生都发现了」。",
+       "still 说的是状态持续，后面不会接一个被突出的对象。",
+       "otherwise 后面接的是后果。"
+      ]
+     },
+     "body": [
+      "even 放在被突出的对象前面，句义是「连这个最不可能的对象也……」：<b>Even the finance team has agreed.</b>",
+      "被突出的对象通常是群体里最不情愿、最小或最晚上场的那一个，后面的谓语说明它和其他成员做了一样的事。",
+      "still 不突出对象，它说的是状态在延续：<b>is still being rebuilt</b> / <b>has still not been tested</b>。"
+     ],
+     "ex": [
+      [
+       "Even the newest intern noticed the error.",
+       "连七月才入职的实习生都发现了这个错误。"
+      ],
+      [
+       "Even the finance team has agreed to test the invoice screens.",
+       "连财务团队也同意测试发票页面。"
+      ]
+     ],
+     "err": [
+      [
+       "Still the finance team has agreed.",
+       "Even the finance team has agreed.",
+       "「连……也」用 even"
+      ],
+      [
+       "Even the page is still being rebuilt.",
+       "The page is still being rebuilt.",
+       "状态持续用 still，不用 even"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "still：情况在变化之后仍然持续",
+     "ask": {
+      "t": "f",
+      "q": "The old system is ___ running while the new one is tested.",
+      "a": [
+       "still"
+      ],
+      "e": "is + still + 现在分词。"
+     },
+     "body": [
+      "still 表示一种状态在变化、延误或本该改变之后继续存在：<b>The payment page is still being rebuilt.</b>",
+      "位置：be 动词后、实义动词前、助动词后——<b>is still being rebuilt</b> / <b>still works</b> / <b>has still not been tested</b>。",
+      "肯定句说「还在」用 still；否定句和疑问句说「还没」用 yet：<b>has not been tested yet</b>。"
+     ],
+     "ex": [
+      [
+       "The old system is still running while the new one is tested.",
+       "新系统测试期间，旧系统仍在运行。"
+      ],
+      [
+       "The launch date has not been announced yet.",
+       "上线日期尚未公布。"
+      ]
+     ],
+     "err": [
+      [
+       "is still rebuild",
+       "is still being rebuilt",
+       "still 后接进行式或被动式"
+      ],
+      [
+       "has not been tested still",
+       "has not been tested yet",
+       "否定句的「还没」用 yet"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "otherwise = if … not",
+     "ask": {
+      "t": "c",
+      "q": "The portal must pass the security check by 30 August; otherwise, the launch will move to October. 这个后果针对的是哪件事没有做到？",
+      "o": [
+       "门户在 8 月 30 日前通过安全检查",
+       "测试连续运行满三周",
+       "财务团队测试发票页面"
+      ],
+      "a": 0,
+      "why": [
+       "对：otherwise 指的就是紧挨着它的那项要求。",
+       "测试期长短与这个后果无关。",
+       "财务团队是否参与测试不在这句的范围内。"
+      ]
+     },
+     "body": [
+      "otherwise 的意思是「如果不这样」：主句的后果只在它前面那件事没有做到时才发生。",
+      "改写分两步：先把 otherwise 前面<b>最近的那项要求</b>改成 if + 主语 + do／does／did not + 动词原形，再把主句的后果原样保留。",
+      "定位时问自己「哪件事没做，才有这个后果」；它指的是紧邻的一项要求，不是更早的背景信息。"
+     ],
+     "ex": [
+      [
+       "The portal must pass the security check by 30 August; otherwise, the launch will move to October.",
+       "门户必须在 8 月 30 日前通过安全检查；否则，上线将推迟到十月。"
+      ],
+      [
+       "Each department has delegated two testers; otherwise, the sessions could not start on Monday.",
+       "每个部门已各派两名测试人员；否则周一的测试无法开始。"
+      ]
+     ],
+     "err": [
+      [
+       "If the portal will not pass the check, …",
+       "If the portal does not pass the check, …",
+       "if 从句用一般现在时表将来"
+      ],
+      [
+       "otherwise not",
+       "otherwise",
+       "otherwise 本身已含 not，不再加 not"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "___ the two staff who joined last month have passed the security test.",
+     "o": [
+      "Even",
+      "Still",
+      "Otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对：句义是「连上个月才入职的两名员工也通过了」。",
+      "still 后面要接状态，不会带出一个被突出的对象。",
+      "otherwise 后面是后果。"
+     ],
+     "lines": []
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The tutorial was posted on Monday, but most testers ___ have not read it.",
+     "o": [
+      "still",
+      "even",
+      "otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对：说过好几次了，状态仍在延续。",
+      "even 需要突出一个对象，这里没有。",
+      "otherwise 后面接后果，不能直接接谓语。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The old system is ___ used for orders that arrive by fax.",
+     "a": [
+      "still"
+     ],
+     "e": "状态在变化之后仍持续，用 still，放在 be 动词后。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "___ the smallest branch has agreed to join the pilot.",
+     "a": [
+      "Even"
+     ],
+     "e": "「连……也」用 even，句首大写。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The portal must pass the security check by 30 August; otherwise, the launch will move to October.",
+     "ins": "用 if … not 改写 otherwise 部分，后果不变",
+     "a": [
+      "If the portal does not pass the security check by 30 August, the launch will move to October.",
+      "If the portal doesn't pass the security check by 30 August, the launch will move to October."
+     ],
+     "need": [
+      {
+       "re": "[Ii]f the portal (does not|doesn't|fails to) pass",
+       "label": "if … not 从句"
+      },
+      {
+       "re": "the launch will move to October",
+       "label": "保留原来的后果"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\botherwise\\b",
+       "hint": "改写后不再保留 otherwise"
+      },
+      {
+       "re": "[Ii]f the portal will not pass",
+       "hint": "if 从句用一般现在时表将来"
+      },
+      {
+       "re": "[Ii]f the portal not pass",
+       "hint": "否定要有 does not／doesn't"
+      }
+     ],
+     "e": "otherwise 指「8 月 30 日前没通过检查」。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "If each department does not delegate two testers, the sessions cannot start on Monday.",
+     "ins": "用 otherwise 改写成一个句子",
+     "a": [
+      "Each department must delegate two testers; otherwise, the sessions cannot start on Monday.",
+      "Each department has to delegate two testers; otherwise, the sessions cannot start on Monday."
+     ],
+     "need": [
+      {
+       "re": "[Oo]therwise",
+       "label": "用 otherwise"
+      },
+      {
+       "re": "delegat",
+       "label": "保留 delegate"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Oo]therwise\\s*,?\\s*if\\b",
+       "hint": "otherwise 已含「如果不」，不再加 if"
+      },
+      {
+       "re": "[Oo]therwise\\s+not\\b",
+       "hint": "otherwise 本身已是「如果不」，不再加 not"
+      }
+     ],
+     "e": "要求放前面，后果放 otherwise 后面。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Even the finance team has agreed to test the invoice screens.",
+     "zh": "连财务团队也同意测试发票页面。",
+     "e": "照原文写，句首大写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "支付页面仍在重建，但其他页面已经可以审阅。",
+     "a": [
+      "The payment page is still being rebuilt, but the other screens are ready for review.",
+      "The payment page is still being rebuilt, but the other pages are ready for review."
+     ],
+     "need": [
+      {
+       "re": "still being rebuilt",
+       "label": "still + 现在进行被动"
+      },
+      {
+       "re": "but the other (screens|pages)",
+       "label": "用 but 对照"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is still rebuild",
+       "hint": "still 后接 being rebuilt"
+      },
+      {
+       "re": "already can review",
+       "hint": "「可以审阅」用 be ready for review"
+      }
+     ],
+     "e": "still 放在 is 后面。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "项目",
+     "q": "写一句：连最忙的仓库也同意参加周一的测试。用 even。",
+     "need": [
+      {
+       "re": "[Ee]ven\\s+(the|our|a|his|her|their|my|all)",
+       "label": "用 even 突出对象"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]ven\\s*,",
+       "hint": "even 后直接接被突出的对象，不加逗号"
+      },
+      {
+       "re": "[Aa]lthough[^.;]*\\bbut\\b",
+       "hint": "although 与 but 不能同时用"
+      }
+     ],
+     "model": "Even the busiest warehouse has agreed to join Monday's test.",
+     "e": "even + 被突出的对象 + 谓语。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The old system ___ (switch off) in October.",
+     "a": [
+      "will be switched off"
+     ],
+     "e": "时间词 in October 指将来，用一般将来被动。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Sales were weak in spring, but orders are ___ coming in at the same level.",
+     "o": [
+      "still",
+      "even",
+      "otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对：情况在变化之后仍然持续。",
+      "even 需要带出一个被突出的对象。",
+      "otherwise 后接后果，不接进行式。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "日程",
+     "q": "写一句：我们必须在周五前提交报告；否则，会议会改期。用 otherwise。",
+     "need": [
+      {
+       "re": "[Oo]therwise",
+       "label": "用 otherwise"
+      },
+      {
+       "re": "[Ff]riday",
+       "label": "写明期限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Oo]therwise\\s*,?\\s*(if|not)\\b",
+       "hint": "otherwise 本身已含「如果不」，不再加 if／not"
+      }
+     ],
+     "model": "We must submit the report by Friday; otherwise, the meeting will be rescheduled.",
+     "e": "otherwise 前是不做的事，后面是后果。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "区域办公室还没有批准上线日期。",
+     "a": [
+      "The regional office has not approved the launch date yet.",
+      "The regional office hasn't approved the launch date yet.",
+      "The launch date has not been approved by the regional office yet."
+     ],
+     "need": [
+      {
+       "re": "(has not|hasn't) (approved|been approved)",
+       "label": "现在完成否定"
+      },
+      {
+       "re": "yet",
+       "label": "否定句的「还没」用 yet"
+      }
+     ],
+     "errs": [
+      {
+       "re": "did not approved",
+       "hint": "助动词后用过去分词"
+      },
+      {
+       "re": "(has not|hasn't) approved[^.;]*already",
+       "hint": "否定句用 yet，不用 already"
+      }
+     ],
+     "e": "yet 放句末。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The portal must pass the security check by 30 August. / If it does not, the launch will move to October.",
+     "ins": "把两句合成含 otherwise 的一句",
+     "a": [
+      "The portal must pass the security check by 30 August; otherwise, the launch will move to October."
+     ],
+     "need": [
+      {
+       "re": "[Oo]therwise",
+       "label": "用 otherwise"
+      },
+      {
+       "re": "by 30 August",
+       "label": "保留原来的要求"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Oo]therwise\\s*,?\\s*if\\b",
+       "hint": "otherwise 已含「如果不」，不再加 if"
+      },
+      {
+       "re": "\\bIf it does not\\b",
+       "hint": "用 otherwise 后，if 从句要去掉"
+      }
+     ],
+     "e": "要求在前，otherwise 引出后果。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "备忘录最后要求各部门做什么？",
+     "o": [
+      "在测试计划中优先安排发票页面",
+      "在周一前完成安全审查",
+      "在十月前停用旧系统"
+     ],
+     "a": 0,
+     "why": [
+      "对：Please prioritize the invoice screens in your test plan。",
+      "安全审查的期限是 8 月 30 日，执行方不是各部门。",
+      "停用旧系统是项目组的安排，不是对各部门的要求。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "Orders are slow this quarter, but the factory is ___ running at full capacity.",
+     "o": [
+      "still",
+      "even",
+      "otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对：状态在变化之后仍持续。",
+      "even 需要突出一个对象。",
+      "otherwise 后接后果。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "项目更新",
+     "n": 3,
+     "prompt": "给项目经理写三句进度更新：① 用 even 突出一个出乎意料的参与方；② 用 still 说明某项工作到目前还没完成；③ 用 otherwise 说明某件事不做会有什么后果。",
+     "need": [
+      {
+       "re": "[Ee]ven\\s+(the|our|a|his|her|their|my|all)",
+       "label": "① even + 被突出的对象"
+      },
+      {
+       "re": "[Ss]till\\b",
+       "label": "② 用 still"
+      },
+      {
+       "re": "[Oo]therwise",
+       "label": "③ 用 otherwise"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ee]ven\\s*,",
+       "hint": "even 后直接接被突出的对象，不加逗号"
+      },
+      {
+       "re": "[Aa]lthough[^.;]*\\bbut\\b",
+       "hint": "although 与 but 不能同时用"
+      },
+      {
+       "re": "is still (rebuild|test|check|review|prepare)\\b",
+       "hint": "still 后接 being + 过去分词，或改用进行式"
+      },
+      {
+       "re": "[Oo]therwise\\s*,?\\s*(if|not)\\b",
+       "hint": "otherwise 本身已含「如果不」，不再加 if／not"
+      }
+     ],
+     "model": "①Even the night shift has agreed to join the test. ②The payment page is still being rebuilt. ③The portal must pass the security check by 30 August; otherwise, the launch will move to October.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① even 后面直接跟被突出的对象，不加逗号；句义是「连……也」",
+      "② still 后面接 be + 进行式或被动式，不能直接跟动词原形",
+      "③ otherwise 前要有一项明确的要求，后面是不做时的后果，且不再加 not",
+      "三个核心搭配是否用对：delegate sth to sb, pending approval, prioritize sth"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "项目会议",
+     "q": "写一句：各部门必须在周五前提交测试结果；否则，我们无法按期上线。用 otherwise。",
+     "need": [
+      {
+       "re": "[Oo]therwise",
+       "label": "用 otherwise"
+      },
+      {
+       "re": "[Ff]riday",
+       "label": "写明期限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Oo]therwise\\s*,?\\s*(if|not)\\b",
+       "hint": "otherwise 本身已含「如果不」，不再加 if／not"
+      },
+      {
+       "re": "[Aa]lthough[^.;]*\\bbut\\b",
+       "hint": "although 与 but 不能同时用"
+      }
+     ],
+     "model": "Each department must submit its test results by Friday; otherwise, we will not be able to launch on time.",
+     "e": "otherwise 定位到「周五前提交结果」这件事。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "An ___ support desk will answer questions until the new system is ready.",
+     "o": [
+      "interim",
+      "upcoming",
+      "pending"
+     ],
+     "a": 0,
+     "why": [
+      "对：interim 指过渡期间临时设置的。",
+      "upcoming 指即将到来的，不修饰 support desk。",
+      "pending 后面要接所等待的事项，如 pending approval。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "___ the finance team, which had opposed the change, now uses the portal every day.",
+     "o": [
+      "Even",
+      "Still",
+      "Otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对：突出最不可能接受变化的那一个。",
+      "still 后面接状态，不引出被突出的对象。",
+      "otherwise 后面接后果。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "培训",
+     "q": "写一句：所有人必须在周一前完成培训；否则，门禁卡不会开通。用 otherwise。",
+     "need": [
+      {
+       "re": "[Oo]therwise",
+       "label": "用 otherwise"
+      },
+      {
+       "re": "[Mm]onday",
+       "label": "写明期限"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Oo]therwise\\s*,?\\s*(if|not)\\b",
+       "hint": "otherwise 本身已含「如果不」，不再加 if／not"
+      },
+      {
+       "re": "[Aa]lthough[^.;]*\\bbut\\b",
+       "hint": "although 与 but 不能同时用"
+      }
+     ],
+     "model": "Everyone must complete the training by Monday; otherwise, the access cards will not be activated.",
+     "e": "otherwise 指的是「周一前完成培训」。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The invoice screens were being tested last week, and they are being tested now.",
+     "ins": "用 still 合成一句",
+     "a": [
+      "The invoice screens are still being tested.",
+      "The invoice screens are still being tested now."
+     ],
+     "need": [
+      {
+       "re": "still being tested",
+       "label": "still + 现在进行被动"
+      }
+     ],
+     "errs": [
+      {
+       "re": "are still test\\b",
+       "hint": "still 后接 being tested"
+      },
+      {
+       "re": "still tested",
+       "hint": "仍在进行要用 being tested"
+      }
+     ],
+     "e": "过去的进行状态延续到现在：are still being tested。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "项目管理",
+     "q": "写一句：我们已经把用户测试交给各部门负责。用 delegate。",
+     "need": [
+      {
+       "re": "[Dd]elegat",
+       "label": "用 delegate"
+      },
+      {
+       "re": "\\bto\\b",
+       "label": "delegate sth to sb"
+      }
+     ],
+     "errs": [
+      {
+       "re": "delegat\\w*\\s+(for|on)\\b",
+       "hint": "delegate 后面用 to"
+      }
+     ],
+     "model": "We have delegated user testing to each department.",
+     "e": "delegate + 任务 + to + 承担者。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "An ___ manager will run the team until a permanent head is appointed.",
+      "o": [
+       "interim",
+       "pending",
+       "upcoming"
+      ],
+      "a": 0,
+      "why": [
+       "对：过渡期间临时任命的。",
+       "pending 后接等待的事项。",
+       "upcoming 指即将发生的，不修饰 manager。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：人事过渡"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：电梯维修",
+      "q": "The lift was repaired in June, but it ___ stops between floors.",
+      "a": [
+       "still"
+      ],
+      "e": "修过之后问题仍存在，用 still。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：仓库盘点",
+      "q": "写一句：仓库必须在周五前完成盘点；否则，订单会延迟。用 otherwise。",
+      "need": [
+       {
+        "re": "[Oo]therwise",
+        "label": "用 otherwise"
+       },
+       {
+        "re": "[Ff]riday",
+        "label": "写明期限"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Oo]therwise\\s*,?\\s*(if|not)\\b",
+        "hint": "otherwise 本身已含「如果不」，不再加 if／not"
+       }
+      ],
+      "model": "The warehouse must finish the stock count by Friday; otherwise, orders will be delayed.",
+      "e": "otherwise 指的是周五前完成盘点。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The report is ___ approval from the finance director.",
+      "o": [
+       "pending",
+       "interim",
+       "dependable"
+      ],
+      "a": 0,
+      "why": [
+       "对：pending approval 表示还在等待批准。",
+       "interim 指过渡期的，不能接 approval。",
+       "dependable 指可靠，句义不通。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：审批"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：测试进度",
+      "q": "The payment page has not been tested.",
+      "ins": "用 still 强调到现在还没测试",
+      "a": [
+       "The payment page has still not been tested.",
+       "The payment page still has not been tested."
+      ],
+      "need": [
+       {
+        "re": "[Ss]till",
+        "label": "用 still"
+       },
+       {
+        "re": "not been tested",
+        "label": "保留否定被动"
+       }
+      ],
+      "errs": [
+       {
+        "re": "has not been tested still",
+        "hint": "still 放在 has 后面或 not 前面"
+       },
+       {
+        "re": "still not tested\\b",
+        "hint": "被动要写全 has not been tested"
+       }
+      ],
+      "e": "still 与现在完成否定同现，表示状态延续到现在。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：访客登记",
+      "q": "写一句：前台必须在周五前确认访客名单；否则，访客不能进入大楼。用 otherwise。",
+      "need": [
+       {
+        "re": "[Oo]therwise",
+        "label": "用 otherwise"
+       },
+       {
+        "re": "[Ff]riday",
+        "label": "写明期限"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Oo]therwise\\s*,?\\s*(if|not)\\b",
+        "hint": "otherwise 本身已含「如果不」，不再加 if／not"
+       }
+      ],
+      "model": "The front desk must confirm the visitor list by Friday; otherwise, visitors will not be allowed in.",
+      "e": "otherwise 指的是周五前确认名单。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.5.2",
+   "title": "Two Platforms, and the Latter Wins",
+   "goal": "阅读一份比较两个平台的备忘录，掌握用 the former／the latter 按出现顺序指代前文的两项，以及用 do so 还原前文的动作并按本句主语确定执行者；正确使用 considerable・previously・consideration・reputation・prospect・preparation。",
+   "pre": [
+    "en.3.5.1：even／still 与 otherwise 的展开",
+    "en.3.3.2：用 that of／those of 替代重复名词",
+    "en.3.1.3：从问句还原 does 所替代的动作"
+   ],
+   "scope": "本课只练 6 个核心词，其余词只需读懂；要点 B：前文按顺序出现两个项目时，the former 指先出现的那个，the latter 指后出现的那个，且只用于两者。要点 C：do so 替代前文的动词短语（动词加宾语），本句主语决定谁执行同一动作；do so 后不再加宾语，时态随本句变化（has done so／will do so）。不涉及 respectively 的逐项配对，也不涉及 including, but not limited to／namely（见 3.5.3），并且不重复 3.5.1 的 even／still。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "正确使用 considerable・previously・consideration・reputation・prospect・preparation"
+    },
+    {
+     "id": "B",
+     "can": "用 the former／the latter 按出现顺序指代前文两项"
+    },
+    {
+     "id": "C",
+     "can": "用 do so 还原前文动作，并按本句主语确定执行者"
+    }
+   ],
+   "core": [
+    "considerable",
+    "previously",
+    "consideration",
+    "reputation",
+    "prospect",
+    "preparation"
+   ],
+   "gloss": [
+    "conventional",
+    "elsewhere",
+    "whereas"
+   ],
+   "points": [
+    "词：considerable（considerable savings）・previously（previously handled by hand）・consideration（after careful consideration）・reputation（a reputation for support）・prospect（the prospect of retraining 200 staff）・preparation（in preparation for the change）。",
+    "the former／the latter 只用于两者，并按前文出现顺序对应：the former 指先出现的那个，the latter 指后出现的那个；两者可用作主语或宾语，也可说 the latter of the two sites。",
+    "do so 替代前文的动词短语，其中包含动词和宾语；本句主语就是执行者：The west branch will do so＝西部分店也搬；时态随本句变化：has done so／will do so／is doing so。",
+    "写作核对：do so 后不再加宾语；只有两个项目时用 the former／the latter，三个以上则改用 the first／the second／the last。",
+    ""
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.5.1：The west branch ___ has not tested the new platform, although the vendor delivered it in January.",
+     "o": [
+      "still",
+      "even",
+      "yet"
+     ],
+     "a": 0,
+     "why": [
+      "对。still 表示这种状态在延误之后仍然存在。",
+      "even 要放在被突出的对象前，表示「连……也」，这里没有这个意思。",
+      "yet 多用于否定句或疑问句句末，不放在 has 前表示这种意思。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "en.3.3.2：The annual fee for PlanWell is higher than ___ of SiteTrack.",
+     "a": [
+      "that"
+     ],
+     "e": "比较两样东西的费用，用 that of 替代 the fee of。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.1.3：问句 Can any branch take bookings after six? 回答 The east branch does. 这里 does 替代什么？",
+     "o": [
+      "takes bookings after six",
+      "is the east branch",
+      "takes the six o'clock train"
+     ],
+     "a": 0,
+     "why": [
+      "对，does 替代问句里的动词短语，不替代主语。",
+      "does 不能替代主语。",
+      "文中没有火车，这一项是编出来的。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "董事会最终选了哪个平台？",
+     "o": [
+      "PlanWell",
+      "SiteTrack",
+      "两个都选，各分店自行决定"
+     ],
+     "a": 0,
+     "why": [
+      "对，the directors selected PlanWell。",
+      "这是没被选中的那个。",
+      "文中没有这个安排。"
+     ],
+     "lines": [
+      [
+       "At Monday's meeting, the directors selected PlanWell.",
+       "周一开会时，董事们选定了 PlanWell。"
+      ],
+      [
+       "After careful consideration, they agreed that the deciding factor was preparation time.",
+       "经过仔细考虑，他们一致认为决定性因素是准备时间。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么把准备时间当成决定性因素？",
+     "o": [
+      "财务团队以前手工重录每个班次，新平台省掉这一步",
+      "新平台的价格更低",
+      "新平台一周内就能装好"
+     ],
+     "a": 0,
+     "why": [
+      "对，previously re-entered every shift by hand。",
+      "价格更低的是 SiteTrack。",
+      "一周装好的是 SiteTrack。"
+     ],
+     "lines": [
+      [
+       "The finance team previously re-entered every shift by hand, and the new platform removes that step.",
+       "财务团队以前要手工重录每个班次，新平台省掉了这一步。"
+      ],
+      [
+       "It soon became apparent that the savings in staff hours were considerable, and the vendor has a strong reputation for support.",
+       "很快就看得出，省下的工时相当可观，而且这家供应商在支持服务方面声誉很好。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两个平台中，哪一个更便宜、能在一周内装好？",
+     "o": [
+      "SiteTrack",
+      "PlanWell",
+      "两个都一样"
+     ],
+     "a": 0,
+     "why": [
+      "对，The former is cheaper and can be installed within a week。",
+      "PlanWell 更贵，安装也更慢。",
+      "文中对两者做了明确对比。"
+     ],
+     "lines": [
+      [
+       "After two months of trials, the operations team narrowed the choice down to two booking platforms: SiteTrack and PlanWell.",
+       "试用两个月后，运营团队把选择范围缩小到两个预订平台：SiteTrack 和 PlanWell。"
+      ],
+      [
+       "The former is cheaper and can be installed within a week, whereas the latter costs more but connects directly to payroll and handles group bookings without extra software.",
+       "前者更便宜，一周内就能装好；后者更贵，但能直接连薪酬系统，而且不用额外软件就能处理团体预订。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "南部分店为什么还没有搬到新平台？",
+     "o": [
+      "经理想先看第一季度的结果",
+      "它已经搬好了",
+      "它要等西部分店先搬"
+     ],
+     "a": 0,
+     "why": [
+      "对，because its manager wants to see the results of the first quarter。",
+      "文中说它 has not done so yet。",
+      "文中没有这个条件。"
+     ],
+     "lines": [
+      [
+       "The south branch has not done so yet, because its manager wants to see the results of the first quarter.",
+       "南部分店还没有这样做，因为它的经理想先看第一季度的结果。"
+      ],
+      [
+       "Branches elsewhere in the region are watching closely.",
+       "这一带其他地区的分店都在密切关注。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«The former is cheaper and can be installed within a week.» 这句里 the former 指哪个平台？",
+     "o": [
+      "SiteTrack",
+      "PlanWell",
+      "两个平台合起来"
+     ],
+     "a": 0,
+     "why": [
+      "对，前一句按顺序先提 SiteTrack，再提 PlanWell。",
+      "PlanWell 是 the latter。",
+      "the former 只指两项中的一个。"
+     ],
+     "lines": [
+      [
+       "... two booking platforms: SiteTrack and PlanWell. The former is cheaper and can be installed within a week.",
+       "……两个预订平台：SiteTrack 和 PlanWell。前者更便宜，一周内就能装好。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«The north and east branches have already moved to the new platform, and the west branch will do so in March.» 这里的 do so 指什么？",
+     "o": [
+      "搬到新平台这件事",
+      "三月份开一次会",
+      "支付安装费"
+     ],
+     "a": 0,
+     "why": [
+      "对，do so 还原前文的 moved to the new platform。",
+      "in March 是时间，不是动作。",
+      "文中没有提到安装费。"
+     ],
+     "lines": [
+      [
+       "The north and east branches have already moved to the new platform, and the west branch will do so in March.",
+       "北部和东部分店已经搬到新平台，西部分店将在三月也这样做。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "the former／the latter：按出现顺序对应两项",
+     "ask": {
+      "t": "c",
+      "q": "«Two plans were tested. The former was cheaper, and the latter was faster.» the latter 指哪个？",
+      "o": [
+       "两个方案中的第二个",
+       "两个方案中的第一个",
+       "两个方案合起来"
+      ],
+      "a": 0,
+      "why": [
+       "对，指后出现的那个。",
+       "那是 the former。",
+       "the latter 只指一个。"
+      ]
+     },
+     "body": [
+      "前文按顺序提到<b>两个</b>项目时，<b>the former</b> 指先出现的那个，<b>the latter</b> 指后出现的那个；这两个项目都必须能在前文找到。",
+      "它只用于<b>两者</b>。三个以上要用 the first、the second、the last，或者重复名词。",
+      "the former／the latter 可作主语或宾语，也可带 of 短语：the latter of the two sites。",
+      "做题时先把前一句里的两个项目按顺序标出来，再判断空格要的是哪一个。"
+     ],
+     "ex": [
+      [
+       "Of the two vendors, the former offered a lower price and the latter a faster delivery.",
+       "两家供应商中，前者报价更低，后者交付更快。"
+      ],
+      [
+       "The board compared the downtown site with the airport site and chose the latter.",
+       "董事会比较了市中心和机场两个地点，最后选了后者。"
+      ]
+     ],
+     "err": [
+      [
+       "the former one",
+       "the former",
+       "the former 本身已指「前者」，不再加 one"
+      ],
+      [
+       "the latter of two sites",
+       "the latter of the two sites",
+       "the latter of the two sites 要加 the"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "do so：还原动作，再看主语",
+     "ask": {
+      "t": "f",
+      "q": "The east branch has switched to the new system, and the west branch will ___ next month.",
+      "a": [
+       "do so"
+      ],
+      "e": "do so 替代 switch to the new system。"
+     },
+     "body": [
+      "do so 替代前文出现过的<b>动词短语</b>，包括其中的动词和宾语：moved to the new platform、re-entered every shift。",
+      "<b>本句主语决定谁执行同一动作</b>：the west branch will do so＝西部分店也搬；动作不变，执行的人变了。",
+      "do so 后面<b>不再加宾语</b>；时态和助动词随本句变化：has done so／will do so／is doing so。"
+     ],
+     "ex": [
+      [
+       "The north branch has adopted the new schedule, and the south branch will do so in April.",
+       "北部分店已经采用新排班，南部分店将在四月也这样做。"
+      ],
+      [
+       "Only two managers have completed the training; the rest have not done so yet.",
+       "只有两位经理完成了培训，其余的人还没有这样做。"
+      ]
+     ],
+     "err": [
+      [
+       "do so it",
+       "do so",
+       "do so 已包含宾语，后面不再加 it"
+      ],
+      [
+       "has do so",
+       "has done so",
+       "完成时用 done"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The savings in staff hours were ___ ; the finance team now saves about 40 hours a month.",
+      "o": [
+       "considerable",
+       "previously",
+       "preparation"
+      ],
+      "a": 0,
+      "why": [
+       "对，considerable 表示「相当大的」。",
+       "previously 是时间副词，不能作表语说明数量大。",
+       "preparation 是名词，意思不对。"
+      ]
+     },
+     "body": [
+      "<b>considerable</b>（相当大的：considerable savings）・<b>previously</b>（以前：previously handled by hand）・<b>consideration</b>（仔细考虑：after careful consideration）。",
+      "<b>reputation</b>（声誉：a reputation for support）・<b>prospect</b>（前景、可能性：the prospect of retraining 200 staff）・<b>preparation</b>（准备：in preparation for the change）。",
+      "读懂：conventional（常规的）・elsewhere（其他地方）・whereas（而，表对比）。"
+     ],
+     "ex": [
+      [
+       "The delay caused considerable inconvenience to passengers.",
+       "这次延误给乘客造成了相当大的不便。"
+      ],
+      [
+       "After careful consideration, the panel approved the plan.",
+       "经过仔细考虑，小组批准了这项计划。"
+      ]
+     ],
+     "err": [
+      [
+       "a considerable of",
+       "a considerable amount of",
+       "considerable 是形容词，不直接接 of"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The team tested two headsets, the K2 and the M7. ___ was lighter, but its battery lasted only four hours.",
+     "o": [
+      "The former",
+      "The latter",
+      "The first one"
+     ],
+     "a": 0,
+     "why": [
+      "对，K2 先出现，指它用 the former。",
+      "the latter 指 M7。",
+      "英语里用 the former，不说 the first one。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«The north branch has moved to the new platform, and the east branch will do so next month.» 下个月搬的是哪家？",
+     "o": [
+      "东部分店",
+      "北部分店",
+      "两家一起搬"
+     ],
+     "a": 0,
+     "why": [
+      "对，do so 的执行者是本句主语 the east branch。",
+      "北部分店已经搬完了。",
+      "文中没有说两家一起搬。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Only one branch has renewed its licence; the rest have not ___ so yet.",
+     "a": [
+      "done"
+     ],
+     "e": "完成时：have not done so。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Of the two candidates, ___ has more experience with payroll systems.（指后提到的那个）",
+     "a": [
+      "the latter"
+     ],
+     "e": "后出现的那个用 the latter。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "SiteTrack is cheaper. PlanWell connects directly to payroll.",
+     "ins": "用 the former／the latter 合并成一句",
+     "a": [
+      "The former is cheaper, and the latter connects directly to payroll.",
+      "The former is cheaper, whereas the latter connects directly to payroll.",
+      "The former is cheaper; the latter connects directly to payroll."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he former",
+       "label": "用 the former 指先提到的平台"
+      },
+      {
+       "re": "[Tt]he latter",
+       "label": "用 the latter 指后提到的平台"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+       "hint": "former 前要加 the：the former"
+      },
+      {
+       "re": "\\bthe first one\\b",
+       "hint": "英语里用 the former，不说 the first one"
+      }
+     ],
+     "e": "the former＝SiteTrack，the latter＝PlanWell。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The north branch has switched to the new platform. The east branch will switch to the new platform next month.",
+     "ins": "用 do so 改写，避免重复",
+     "a": [
+      "The north branch has switched to the new platform, and the east branch will do so next month.",
+      "The north branch has switched to the new platform; the east branch will do so next month."
+     ],
+     "need": [
+      {
+       "re": "\\bdo so\\b",
+       "label": "用 do so 替代重复的动作"
+      },
+      {
+       "re": "[Ee]ast branch",
+       "label": "保留执行者 the east branch"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(has|have|had) (do|did) so\\b",
+       "hint": "完成时说 has done so / have done so"
+      },
+      {
+       "re": "\\bdo so (it|them|the platform)\\b",
+       "hint": "do so 已包含宾语，后面不再加"
+      }
+     ],
+     "e": "do so＝switch to the new platform。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The north and east branches have already moved to the new platform, and the west branch will do so in March.",
+     "zh": "北部和东部分店已经搬到新平台，西部分店将在三月也这样做。",
+     "e": "照原文写，注意 do so 前是 will。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "两家供应商都很有名，前者更便宜，后者支持更好。",
+     "a": [
+      "Both vendors are well known; the former is cheaper and the latter offers better support.",
+      "Both vendors are well known: the former is cheaper, and the latter offers better support.",
+      "Both vendors are reputable; the former is cheaper, and the latter provides better support."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he former",
+       "label": "用 the former"
+      },
+      {
+       "re": "[Tt]he latter",
+       "label": "用 the latter"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+       "hint": "former 前要加 the"
+      },
+      {
+       "re": "(^|[.;:]\\s*)[Ll]atter\\b",
+       "hint": "latter 前要加 the"
+      }
+     ],
+     "e": "两句用分号或冒号隔开，前后顺序对应。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "工作",
+     "q": "写一句：两家分店都已采用新排班，第三家下个月也会这样做。用 do so。",
+     "need": [
+      {
+       "re": "\\bdo so\\b",
+       "label": "用 do so 替代前文动作"
+      },
+      {
+       "re": "\\b(will|going to|plans? to)\\b",
+       "label": "用将来时说下个月"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo so (it|them|the schedule)\\b",
+       "hint": "do so 已包含宾语，后面不再加"
+      },
+      {
+       "re": "\\b(has|have|had) (do|did) so\\b",
+       "hint": "完成时说 has done so / have done so"
+      }
+     ],
+     "model": "Two of the branches have adopted the new schedule, and the third will do so next month.",
+     "e": "do so＝adopt the new schedule。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The new platform ___ (install) in the north branch last week.",
+     "a": [
+      "was installed"
+     ],
+     "e": "last week 指过去，平台被安装，用一般过去时被动语态。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "「The south branch has not done so yet.」这句话说明什么？",
+     "o": [
+      "南部分店还没有搬到新平台",
+      "南部分店已经搬完了",
+      "南部分店拒绝使用新平台"
+     ],
+     "a": 0,
+     "why": [
+      "对，do so 指前文的 moved to the new platform，not ... yet 表示还没做。",
+      "句中用了否定，说明还没搬完。",
+      "文中只说还没做，没说要拒绝。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学校",
+     "q": "写一句：两个方案中，前者省钱，后者省时间。",
+     "need": [
+      {
+       "re": "[Tt]he former",
+       "label": "用 the former"
+      },
+      {
+       "re": "[Tt]he latter",
+       "label": "用 the latter"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+       "hint": "former 前要加 the"
+      }
+     ],
+     "model": "Of the two plans, the former saves money and the latter saves time.",
+     "e": "按出现顺序：先提到的用 the former。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "经理们还没有完成切换，但他们下个月会这样做。",
+     "a": [
+      "The managers have not completed the switch yet, but they will do so next month.",
+      "The managers have not completed the switch, but they will do so next month.",
+      "The managers haven't completed the switch yet, but they will do so next month."
+     ],
+     "need": [
+      {
+       "re": "\\bdo so\\b",
+       "label": "用 do so 替代完成切换"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo so (it|them|the switch)\\b",
+       "hint": "do so 已包含宾语，后面不再加"
+      },
+      {
+       "re": "\\b(has|have|had) (do|did) so\\b",
+       "hint": "完成时说 have done so"
+      }
+     ],
+     "e": "they＝the managers，执行同一动作。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The west branch will do so it in March.",
+     "ins": "改正这句话",
+     "a": [
+      "The west branch will do so in March."
+     ],
+     "need": [
+      {
+       "re": "will do so in March",
+       "label": "do so 后不加宾语"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo so (it|them)\\b",
+       "hint": "do so 已包含宾语，去掉 it"
+      },
+      {
+       "re": "\\bwill do in March\\b",
+       "hint": "do so 不能拆开"
+      }
+     ],
+     "e": "去掉 it。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "根据备忘录，还没搬的分店最晚要在什么时候完成？",
+     "o": [
+      "3 月 31 日之前",
+      "6 月 1 日之前",
+      "第一季度结束前"
+     ],
+     "a": 0,
+     "why": [
+      "对，before 31 March。",
+      "文中没有这个日期。",
+      "第一季度是南部分店经理想看的结果，不是截止日期。"
+     ],
+     "lines": [
+      [
+       "Branches that have not yet done so must complete the move before 31 March.",
+       "还没这样做的分店必须在 3 月 31 日之前完成搬迁。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "The board compared the two platforms and chose ___, because it links directly to payroll.",
+     "o": [
+      "the latter",
+      "the former",
+      "the last"
+     ],
+     "a": 0,
+     "why": [
+      "对，PlanWell 是后提到的那个。",
+      "the former 指 SiteTrack，它不能连薪酬系统。",
+      "the last 不用于指两项中的后一个。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "商务邮件",
+     "n": 3,
+     "prompt": "给运营团队写三条短句：① 用 the former／the latter 说明两个平台的取舍 ② 用 do so 说明另一家分店也会做同一件事 ③ 用本课一个核心词（considerable・previously・consideration・reputation・prospect・preparation）。",
+     "need": [
+      {
+       "re": "[Tt]he (former|latter)",
+       "label": "① 用 the former 或 the latter"
+      },
+      {
+       "re": "\\b(do|does|done|doing) so\\b",
+       "label": "② 用 do so"
+      },
+      {
+       "re": "considerable|previously|consideration|reputation|prospect|preparation",
+       "label": "③ 用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo so (it|them)\\b",
+       "hint": "do so 已包含宾语，后面不再加"
+      },
+      {
+       "re": "\\b(has|have|had) (do|did) so\\b",
+       "hint": "完成时说 has done so"
+      },
+      {
+       "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+       "hint": "former 前要加 the"
+      }
+     ],
+     "model": "①We compared the two platforms; the former is cheaper, but the latter connects to payroll. ②The west branch will do so in March. ③The savings in staff hours are considerable.",
+     "e": "三处分别判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① the former／the latter 是否与两项的出现顺序一致",
+      "② do so 后面有没有多写宾语，主语是不是执行者",
+      "③ 核心词搭配：after careful consideration、a reputation for、in preparation for",
+      "时态与主语是否一致"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "招聘",
+     "q": "写一句：两个候选人中，前者经验更多，后者更熟悉我们的系统。",
+     "need": [
+      {
+       "re": "[Tt]he former",
+       "label": "用 the former"
+      },
+      {
+       "re": "[Tt]he latter",
+       "label": "用 the latter"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+       "hint": "former 前要加 the"
+      }
+     ],
+     "model": "Of the two candidates, the former has more experience, and the latter knows our system better.",
+     "e": "两项按顺序对应，先说 the former，再说 the latter。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The vendor's ___ for fast support was a key reason for the choice.",
+     "o": [
+      "reputation",
+      "preparation",
+      "prospect"
+     ],
+     "a": 0,
+     "why": [
+      "对，a reputation for fast support。",
+      "preparation 是准备，搭配不对。",
+      "prospect 是前景，意思不对。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The report compares the Busan site with the Gimhae site; the ___ is larger and has room for forty trucks.",
+     "o": [
+      "latter",
+      "former",
+      "last"
+     ],
+     "a": 0,
+     "why": [
+      "对，Gimhae 是后提到的那个。",
+      "the former 指 Busan。",
+      "the last 不用于两项中的后一个。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "工作",
+     "q": "写一句：北部分店已经采用了新系统，南部分店下个月也会这样做。用 do so。",
+     "need": [
+      {
+       "re": "\\bdo so\\b",
+       "label": "用 do so 替代前文动作"
+      },
+      {
+       "re": "\\b(will|going to|plans? to)\\b",
+       "label": "用将来时说下个月"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdo so (it|them)\\b",
+       "hint": "do so 已包含宾语"
+      },
+      {
+       "re": "\\b(has|have|had) (do|did) so\\b",
+       "hint": "完成时说 has done so"
+      }
+     ],
+     "model": "The north branch has adopted the new system, and the south branch will do so next month.",
+     "e": "do so＝adopt the new system，执行者是南部分店。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "We tested two printers. The first printer was faster. The second printer was cheaper.",
+     "ins": "用 the former／the latter 合成一句",
+     "a": [
+      "The former was faster, and the latter was cheaper.",
+      "The former was faster; the latter was cheaper."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he former",
+       "label": "用 the former"
+      },
+      {
+       "re": "[Tt]he latter",
+       "label": "用 the latter"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+       "hint": "former 前要加 the"
+      }
+     ],
+     "e": "第一台→the former，第二台→the latter。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "办公室",
+     "q": "写一句：用 considerable 说明这次延误造成了相当大的损失。",
+     "need": [
+      {
+       "re": "\\bconsiderable\\b",
+       "label": "用 considerable"
+      },
+      {
+       "re": "(loss|cost|damage|expense|inconvenien|harm|impact)",
+       "label": "说明损失或代价"
+      }
+     ],
+     "model": "The delay caused considerable losses for the branch.",
+     "e": "considerable 后接不可数名词或复数名词：considerable losses。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The ___ of moving to a larger office worried some staff.",
+      "o": [
+       "prospect",
+       "reputation",
+       "preparation"
+      ],
+      "a": 0,
+      "why": [
+       "对，the prospect of ...。",
+       "reputation 是声誉。",
+       "preparation 是准备，搭配不对。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：搬迁（原文是平台迁移）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：两条路线",
+      "q": "Two routes were suggested. The ___ avoids the bridge.（指后提到的路线）",
+      "a": [
+       "latter"
+      ],
+      "e": "后出现的路线用 the latter。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：办公室流程",
+      "q": "写一句：市场部已经采用了新流程，销售部下周也会这样做。",
+      "need": [
+       {
+        "re": "\\bdo so\\b",
+        "label": "用 do so"
+       },
+       {
+        "re": "\\b(will|going to|plans? to)\\b",
+        "label": "用将来时"
+       }
+      ],
+      "model": "The marketing team has adopted the new process, and the sales team will do so next week.",
+      "e": "do so＝adopt the new process。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The delay was ___ ; we lost almost a week.",
+      "o": [
+       "considerable",
+       "previously",
+       "preparation"
+      ],
+      "a": 0,
+      "why": [
+       "对，considerable 表示数量大。",
+       "previously 是时间副词。",
+       "preparation 是名词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：展会延误"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "Two designs were submitted. Former was cheaper.",
+      "ins": "改正这句话",
+      "a": [
+       "Two designs were submitted. The former was cheaper."
+      ],
+      "need": [
+       {
+        "re": "[Tt]he former",
+        "label": "former 前加 the"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(^|[.;:]\\s*)[Ff]ormer\\b",
+        "hint": "former 前要加 the"
+       }
+      ],
+      "e": "句首也要写 The former。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：说明用法",
+      "q": "用一句话说明 do so 替代的是什么。",
+      "need": [
+       {
+        "re": "动词|动作|verb|前文|前面",
+        "label": "说明替代前文动作"
+       }
+      ],
+      "model": "do so 替代前文提到的动词短语，包括动词和它后面的宾语。",
+      "e": "动作和对象一起被替代。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.5.3",
+   "title": "Three Floors, Three Dates",
+   "goal": "读懂一则分阶段翻新的租户通知，用 respectively 把并列的楼层和日期按顺序逐项配对，并根据后文是部分举例还是全部列举选择 including, but not limited to／namely；用对 tenant・renovate・coordinate・lease・upgrade・relocate。",
+   "pre": [
+    "en.3.5.1：even／still 的强调与状态延续",
+    "en.3.5.2：the former／the latter 与 do so 的指代",
+    "en.2.6：Part 6 段落填空的上下文核对"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：respectively 只用于两组数量相同、顺序固定的并列项，按顺序一一对应，通常放在第二组之后。要点 C：including, but not limited to 引出非穷尽的部分列举；namely 引出与前项完全对应的确切内容。不涉及 even／still（3.5.1）与 the former／the latter、do so（3.5.2），也不做整篇四空限时。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 tenant・renovate・coordinate・lease・upgrade・relocate"
+    },
+    {
+     "id": "B",
+     "can": "用 respectively 把并列的部门和截止日期按顺序逐项配对"
+    },
+    {
+     "id": "C",
+     "can": "根据后文是部分举例还是确切说明前项，选择 including, but not limited to／namely"
+    }
+   ],
+   "core": [
+    "tenant",
+    "renovate",
+    "coordinate",
+    "lease",
+    "upgrade",
+    "relocate"
+   ],
+   "gloss": [
+    "clause",
+    "obligation",
+    "specification"
+   ],
+   "points": [
+    "词：tenant（notify every tenant）・renovate（the building will be renovated）・coordinate（coordinate the move with sb）・lease（under the lease）・upgrade（upgrade the lifts）・relocate（relocate staff to the ground floor）。",
+    "respectively：两组数量相同、顺序固定的并列项，按顺序一一对应；放在第二组之后，通常收在句末，不插在两组之间，也不放在动词前。",
+    "including, but not limited to：后面只是部分例子，清单没有列完；namely：后面是前项所指的全部内容，项数要与前项一致。",
+    "判断顺序：先数前项的数目，再看后文是否可能还有别的——列全用 namely，举例用 including, but not limited to。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "上一单元：Even the finance team has agreed. 句中的 even 强调什么？",
+     "o": [
+      "连最不可能同意的财务部也同意了",
+      "只有财务部同意",
+      "财务部还没有同意"
+     ],
+     "a": 0,
+     "why": [
+      "对，even 把最出乎预期的对象推到焦点上。",
+      "even 不表示「只有」。",
+      "even 不表示否定。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "本单元第 1 课：The fourth floor ___ (still / not / reopen). The work is two weeks behind.",
+     "a": [
+      "has still not reopened",
+      "still has not reopened"
+     ],
+     "e": "still 表示状态在延误之后仍在延续：has still not reopened。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "本单元第 2 课：Two platforms were compared, the in-house system and the vendor's. The latter was chosen. the latter 指哪一个？",
+     "o": [
+      "供应商的系统",
+      "公司自建的系统",
+      "两个平台都被选中"
+     ],
+     "a": 0,
+     "why": [
+      "对，the latter 指后出现的那个。",
+      "那是 the former。",
+      "文中只选了一个。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按通知，4 月 13–17 日哪一层关闭？",
+     "o": [
+      "四层",
+      "二层",
+      "六层"
+     ],
+     "a": 0,
+     "why": [
+      "对：楼层 2、4、6 与三个日期段按顺序对应，第二项配第二项。",
+      "二层配的是 6–10 April。",
+      "六层配的是 20–24 April。"
+     ],
+     "lines": [
+      [
+       "From 6 April, the West Building will be renovated floor by floor. The work has been split into three stages so that no floor is closed for more than five working days.",
+       "从 4 月 6 日起，西楼将逐层翻新。工程分三个阶段，任何一层关闭都不超过五个工作日。"
+      ],
+      [
+       "Floors 2, 4, and 6 will be closed on 6–10 April, 13–17 April, and 20–24 April respectively.",
+       "二层、四层和六层将分别在 4 月 6–10 日、13–17 日和 20–24 日关闭。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "本层关闭的那一周，租户会被安排到哪里办公？",
+     "o": [
+      "临时搬到一层",
+      "全部在家办公",
+      "搬到地下室储藏间"
+     ],
+     "a": 0,
+     "why": [
+      "对，will be relocated to temporary space on the ground floor。",
+      "通知没有这样安排。",
+      "地下室是存放遗留物品的地方。"
+     ],
+     "lines": [
+      [
+       "Each tenant will be relocated to temporary space on the ground floor for the week its floor is closed.",
+       "每层关闭的那一周，租户会被临时安置到一层的空间。"
+      ],
+      [
+       "Your move will be coordinated by our facilities team, and a schedule will be sent to you at least ten working days in advance.",
+       "搬迁由物业设施团队协调，时间表会至少提前十个工作日发给你们。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "走廊里留下的物品会怎么处理？",
+     "o": [
+      "被移到地下储藏间",
+      "被直接扔掉",
+      "留在原处不动"
+     ],
+     "a": 0,
+     "why": [
+      "对，will be placed in the basement store。",
+      "通知没有说丢弃。",
+      "通知要求开工前清空走廊。"
+     ],
+     "lines": [
+      [
+       "Everything stored in the corridors must be removed before your stage begins, including but not limited to bicycles, boxes, and unused furniture.",
+       "走廊里存放的所有东西必须在你们那一阶段开工前移走，包括但不限于自行车、箱子和不用的家具。"
+      ],
+      [
+       "Items left in the corridors on the first morning of work will be placed in the basement store.",
+       "开工第一天早上仍留在走廊的物品会被放到地下储藏间。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "电梯什么时候升级？",
+     "o": [
+      "六月，楼层施工结束之后",
+      "四月，施工开始之前",
+      "施工期间的每个周末"
+     ],
+     "a": 0,
+     "why": [
+      "对，in June, after the floor work is finished。",
+      "通知说在楼层施工之后。",
+      "通知没有安排周末施工。"
+     ],
+     "lines": [
+      [
+       "Two shared areas, namely the mailroom and the staff kitchen, will stay open throughout the refit.",
+       "两个共享区域，即收发室和员工厨房，在整个翻新期间保持开放。"
+      ],
+      [
+       "The contractor has confirmed that the lifts will be upgraded in June, after the floor work is finished.",
+       "承包商已确认，电梯将在六月、楼层施工结束后升级。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "Floors 2, 4, and 6 will be closed on 6–10, 13–17, and 20–24 April respectively. 哪一层在 20–24 April 关闭？",
+     "o": [
+      "六层",
+      "四层",
+      "二层"
+     ],
+     "a": 0,
+     "why": [
+      "对，第三项配第三项。",
+      "四层配的是 13–17 April。",
+      "二层配的是 6–10 April。"
+     ],
+     "lines": [
+      [
+       "Floors 2, 4, and 6 will be closed on 6–10 April, 13–17 April, and 20–24 April respectively.",
+       "二层、四层和六层将分别在 4 月 6–10 日、13–17 日和 20–24 日关闭。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "Two shared areas, namely the mailroom and the staff kitchen, will stay open. 保持开放的共享区域有几个？",
+     "o": [
+      "正好两个",
+      "至少两个，可能还有别的",
+      "文中没有说明"
+     ],
+     "a": 0,
+     "why": [
+      "对，namely 把前项说全，数目也对得上。",
+      "要表达「可能还有别的」得用 including 一类只举例的说法。",
+      "文中给了具体名字。"
+     ],
+     "lines": [
+      [
+       "Two shared areas, namely the mailroom and the staff kitchen, will stay open throughout the refit.",
+       "两个共享区域，即收发室和员工厨房，在整个翻新期间保持开放。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "respectively：两组并列项按顺序一一对应",
+     "ask": {
+      "t": "c",
+      "q": "The Sales and Marketing teams will move on 4 and 11 May respectively. 市场部哪天搬？",
+      "o": [
+       "11 May",
+       "4 May",
+       "两个部门都在 4 May 搬"
+      ],
+      "a": 0,
+      "why": [
+       "对，第二项配第二项。",
+       "那是销售部。",
+       "respectively 表示逐项对应，不是同时。"
+      ]
+     },
+     "body": [
+      "respectively 用在两组<b>数量相同、顺序固定</b>的并列项之间：第一组第一项对应第二组第一项，第二项对应第二项，依此类推。",
+      "它通常放在第二组之后（句末或分句末），前面可以加逗号；不要插在两组之间，也不要只对应其中一项。",
+      "两组的项数必须相等：三个部门要配三个日期；数目对不上就改写成完整句子，不用 respectively。"
+     ],
+     "ex": [
+      [
+       "The Boston and Chicago offices opened in 2019 and 2021 respectively.",
+       "波士顿和芝加哥办公室分别于 2019 年和 2021 年开业。"
+      ],
+      [
+       "Ms. Park and Mr. Osei will lead the audit and the training session respectively.",
+       "朴女士和奥塞先生将分别负责审计和培训。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "including, but not limited to：只举出部分例子",
+     "ask": {
+      "t": "f",
+      "q": "Everything in the corridor, ___ but not limited to bicycles and boxes, must be removed.",
+      "a": [
+       "including"
+      ],
+      "e": "including, but not limited to + 若干例子，表示清单没有列完。"
+     },
+     "body": [
+      "这个说法后面跟的是<b>部分</b>例子：除了列出的几项，义务范围还可能包括其他东西。",
+      "它常见于通知、规定和合同，用来提醒对方不要只按字面那几项理解。",
+      "判断依据：如果后面还能加 and others，就该用 including, but not limited to，而不是 namely。"
+     ],
+     "ex": [
+      [
+       "The fee covers all materials, including but not limited to paint, tiles, and glue.",
+       "这项费用涵盖所有材料，包括但不限于油漆、瓷砖和胶水。"
+      ],
+      [
+       "Personal items, including but not limited to plants and heaters, must be removed.",
+       "个人物品，包括但不限于植物和取暖器，必须移走。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "namely：把前项确切说清",
+     "ask": {
+      "t": "c",
+      "q": "Two areas, ___ the mailroom and the staff kitchen, will stay open. 填哪个？",
+      "o": [
+       "namely",
+       "including",
+       "such as"
+      ],
+      "a": 0,
+      "why": [
+       "对，前项说 two areas，后面正好两个名字，namely 把它们说全。",
+       "including 暗示还有别的区域。",
+       "such as 只是举例，与 two 对不上。"
+      ]
+     },
+     "body": [
+      "namely 后面是前项所指的<b>全部内容</b>，等于用具体名字替换前项；前后的数目必须一致（two areas → 两个名字）。",
+      "判断：后文项数与前项数目相等、又没有「其他」的意思，用 namely；只是举例、可能还有更多，用 including, but not limited to。",
+      "namely 前一般有逗号，后面接名词或名词短语，不接完整句子。"
+     ],
+     "ex": [
+      [
+       "The work covers two stages, namely stripping and repainting.",
+       "工程包括两个阶段，即铲除和重刷。"
+      ],
+      [
+       "Only one tenant, namely the bank on the ground floor, has asked to stay.",
+       "只有一个租户，即一层的银行，要求留下。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句 respectively 用得正确？",
+     "o": [
+      "The Finance and Legal teams will move on 4 and 11 May respectively.",
+      "The Finance and Legal teams will move respectively on 4 and 11 May.",
+      "The Finance and Legal teams will move on 4 and 11 May, respective."
+     ],
+     "a": 0,
+     "why": [
+      "对，两组并列项写完，respectively 收尾。",
+      "respectively 不放动词前，也不能只对应一个日期。",
+      "respective 是形容词，不能这样单独用。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Everything in the corridor, including but not limited to bicycles and boxes, must be removed. 哪些东西必须移走？",
+     "o": [
+      "走廊里的所有东西，不止自行车和箱子",
+      "只有自行车和箱子",
+      "只有自行车"
+     ],
+     "a": 0,
+     "why": [
+      "对，这个说法只举了部分例子。",
+      "那只按例子理解，范围被缩小了。",
+      "范围更窄，也更不对。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Only one item, ___ the server rack, must stay connected overnight.",
+     "a": [
+      "namely"
+     ],
+     "e": "只有一项，用 namely 把它确切说出来。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Tenants may store small items in the basement, ___ but not limited to chairs, lamps, and fans.",
+     "a": [
+      "including"
+     ],
+     "e": "后面只举了部分例子，用 including, but not limited to。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "合并成一句，用 respectively：The Sales team will move on 4 April. The Records team will move on 11 April.",
+     "ins": "合成一句",
+     "a": [
+      "The Sales and Records teams will move on 4 and 11 April respectively.",
+      "The Sales team and the Records team will move on 4 and 11 April respectively.",
+      "The Sales and Records teams will move on 4 April and 11 April respectively."
+     ],
+     "need": [
+      {
+       "re": "\\brespectively\\b",
+       "label": "用 respectively"
+      },
+      {
+       "re": "[Ss]ales[\\s\\S]*[Rr]ecords",
+       "label": "两个部门按顺序并列"
+      }
+     ],
+     "errs": [
+      {
+       "re": "respectively\\s+(on\\s+)?(4|11|April)",
+       "hint": "respectively 放在两组对应项之后，不放中间"
+      },
+      {
+       "re": "respectively\\s+(move|start|begin|be)\\b",
+       "hint": "respectively 一般收在句末"
+      }
+     ],
+     "e": "Sales ↔ 4 April，Records ↔ 11 April。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把 respectively 放到正确位置：The closing dates for Floors 2, 4, and 6 are respectively 6–10, 13–17, and 20–24 April.",
+     "ins": "只调整 respectively 的位置",
+     "a": [
+      "The closing dates for Floors 2, 4, and 6 are 6–10, 13–17, and 20–24 April respectively.",
+      "The closing dates for Floors 2, 4, and 6 are 6–10, 13–17, and 20–24 April, respectively."
+     ],
+     "need": [
+      {
+       "re": "April,?\\s*respectively",
+       "label": "respectively 放在日期之后"
+      }
+     ],
+     "errs": [
+      {
+       "re": "respectively\\s+(on\\s+)?\\d",
+       "hint": "respectively 不放两组对应项之间"
+      },
+      {
+       "re": "respectively\\s+6",
+       "hint": "把它移到日期之后"
+      }
+     ],
+     "e": "两组项目写完之后才用 respectively。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Two shared areas, namely the mailroom and the staff kitchen, will stay open.",
+     "zh": "两个共享区域，即收发室和员工厨房，将保持开放。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "财务部和法务部将分别在 4 月 4 日和 4 月 11 日搬走。",
+     "a": [
+      "The Finance and Legal departments will move out on 4 and 11 April respectively.",
+      "The Finance and Legal departments will move on 4 and 11 April respectively.",
+      "The Finance and Legal departments will move out on 4 April and 11 April respectively."
+     ],
+     "need": [
+      {
+       "re": "[Ff]inance",
+       "label": "财务部"
+      },
+      {
+       "re": "[Ll]egal",
+       "label": "法务部"
+      },
+      {
+       "re": "\\brespectively\\b",
+       "label": "用 respectively"
+      }
+     ],
+     "errs": [
+      {
+       "re": "respectively\\s+(on\\s+)?(4|11|April)",
+       "hint": "respectively 放在两组对应项之后"
+      },
+      {
+       "re": "(move|move out) respectively",
+       "hint": "respectively 收在句末"
+      }
+     ],
+     "e": "财务部 ↔ 4 日，法务部 ↔ 11 日。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "搬迁通知",
+     "q": "写一句：一层的临时空间将提供基本办公家具，包括但不限于桌椅和储物柜。",
+     "need": [
+      {
+       "re": "including,? but not limited to",
+       "label": "including, but not limited to"
+      },
+      {
+       "re": "(desk|chair|locker|cabinet|table|shel)",
+       "label": "举出物品"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bnamely\\b",
+       "hint": "这里只是举例，用 including, but not limited to"
+      },
+      {
+       "re": "including but not limited to,?\\s*$",
+       "hint": "后面要列出例子"
+      }
+     ],
+     "model": "The temporary space on the ground floor will be supplied with basic office furniture, including, but not limited to, desks, chairs, and lockers.",
+     "e": "举例用 including, but not limited to；namely 表示列全。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "本单元第 1 课的旧句型：The sixth floor ___ (not / reopen) yet; the contractor is still waiting for parts.",
+     "a": [
+      "has not reopened",
+      "hasn't reopened"
+     ],
+     "e": "still 表示状态延续，用现在完成时：has not reopened yet。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "本单元第 2 课：Two quotes were received, one from the contractor and one from the landlord. The former was lower. the former 指哪一份？",
+     "o": [
+      "承包商的报价",
+      "房东的报价",
+      "两份报价的平均价"
+     ],
+     "a": 0,
+     "why": [
+      "对，the former 指先出现的那个。",
+      "那是 the latter。",
+      "文中没有平均价。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "入职安排",
+     "q": "写一句：两名新员工将分别在 5 月 4 日和 5 月 11 日开始上班。用 respectively。",
+     "need": [
+      {
+       "re": "[Rr]espectively",
+       "label": "用 respectively"
+      },
+      {
+       "re": "(two|both|2)",
+       "label": "两项并列"
+      },
+      {
+       "re": "(4|11)",
+       "label": "两个日期"
+      }
+     ],
+     "errs": [
+      {
+       "re": "respectively\\s+(on\\s+)?(4|11|May)",
+       "hint": "respectively 放在两组对应项之后"
+      }
+     ],
+     "model": "The two new employees will start on 4 and 11 May respectively.",
+     "e": "两名员工 ↔ 两个日期，按顺序对应。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "只有两个房间，即培训室和会议室，需要提前预订。",
+     "a": [
+      "Only two rooms, namely the training room and the meeting room, need to be booked in advance.",
+      "Only two rooms, namely the training room and the conference room, need to be booked in advance."
+     ],
+     "need": [
+      {
+       "re": "[Nn]amely",
+       "label": "用 namely"
+      },
+      {
+       "re": "(training|meeting|conference)",
+       "label": "列出两项"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bincluding\\b|\\bsuch as\\b",
+       "hint": "两个房间已经列全，用 namely"
+      }
+     ],
+     "e": "两项已经列全，用 namely。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The contractor will replace two items, including the reception desk and the filing cabinets.",
+     "ins": "改正这句（两个项目就是全部）",
+     "a": [
+      "The contractor will replace two items, namely the reception desk and the filing cabinets."
+     ],
+     "need": [
+      {
+       "re": "[Nn]amely",
+       "label": "用 namely"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bincluding\\b",
+       "hint": "两个项目就是全部，用 namely"
+      }
+     ],
+     "e": "including 暗示还有别的；这里只有两项。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "通知说租约里的哪项内容仍然有效？",
+     "o": [
+      "允许为维修进入房屋的条款",
+      "租金每年调整的条款",
+      "停车位分配的条款"
+     ],
+     "a": 0,
+     "why": [
+      "对，Clause 9, which covers access for repairs。",
+      "通知没有提到租金调整。",
+      "通知没有提到停车位。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "选出正确的一句：",
+     "o": [
+      "Three teams, namely Sales, Records, and Dispatch, will share the ground floor.",
+      "Three teams, including Sales, Records, and Dispatch only, will share the ground floor.",
+      "Three teams will share respectively the ground floor, namely Sales, Records, and Dispatch."
+     ],
+     "a": 0,
+     "why": [
+      "对，三个小组正好列全，用 namely。",
+      "including 与 only 自相矛盾。",
+      "respectively 与 namely 混在同一处，结构不成立。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "楼宇通知",
+     "n": 3,
+     "prompt": "为新一阶段的翻新写三条通知短句：① 用 respectively 把两个楼层和两个关闭日期按顺序配对 ② 用 including, but not limited to 列出走廊里必须移走的部分物品 ③ 用 namely 确切说明哪两个房间继续开放。",
+     "need": [
+      {
+       "re": "[Rr]espectively",
+       "label": "① respectively"
+      },
+      {
+       "re": "including,? but not limited to",
+       "label": "② including, but not limited to"
+      },
+      {
+       "re": "[Nn]amely",
+       "label": "③ namely"
+      }
+     ],
+     "errs": [
+      {
+       "re": "respectively\\s+(on\\s+)?\\d",
+       "hint": "respectively 放在两组对应项之后"
+      },
+      {
+       "re": "\\bnamely\\b[^.]*\\bincluding\\b",
+       "hint": "namely 后面是完整清单，不再接举例清单"
+      }
+     ],
+     "model": "①Floors 3 and 5 will be closed on 6 and 13 April respectively. ②Anything left in the corridor, including, but not limited to, boxes and old chairs, will be moved to the basement. ③Two rooms, namely the mailroom and the kitchen, will stay open throughout.",
+     "e": "三条各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 两组并列项数量相同，respectively 放在两个日期之后",
+      "② including, but not limited to 后面是部分例子，不是全部",
+      "③ namely 后面的项数与前项一致，如 two rooms → 两个名字",
+      "三条各是一个完整句子"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "活动通知",
+     "q": "迁移到新语境：写一句活动通知——只有两个入口，即北门和西门，在活动期间开放。",
+     "need": [
+      {
+       "re": "[Nn]amely",
+       "label": "用 namely"
+      },
+      {
+       "re": "(north|west|gate|entrance|door)",
+       "label": "两个入口"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bincluding\\b|\\bsuch as\\b",
+       "hint": "两个入口已经列全，用 namely"
+      }
+     ],
+     "model": "Only two entrances, namely the north gate and the west gate, will be open during the event.",
+     "e": "两项已经列全，用 namely。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Facilities will ___ the schedule with each tenant before the work begins.",
+     "o": [
+      "coordinate",
+      "upgrade",
+      "renovate"
+     ],
+     "a": 0,
+     "why": [
+      "对，coordinate 表示协调各方。",
+      "upgrade 指升级设备或系统。",
+      "renovate 指翻新建筑本身。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Everything in the corridor, ___ bicycles and boxes, must be removed before the work starts.",
+     "o": [
+      "including but not limited to",
+      "namely",
+      "that is"
+     ],
+     "a": 0,
+     "why": [
+      "对，这里只是举例，范围更大。",
+      "namely 表示已经列全。",
+      "that is 表示等同，不表示还有别的。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "提交安排",
+     "q": "写一句：两个小组将分别在周一和周三提交清单。用 respectively。",
+     "need": [
+      {
+       "re": "[Rr]espectively",
+       "label": "respectively"
+      },
+      {
+       "re": "(Monday|Tuesday|Wednesday|Thursday|Friday|Mon|Tue|Wed)",
+       "label": "两个日期"
+      }
+     ],
+     "errs": [
+      {
+       "re": "respectively\\s+(on\\s+)?(Monday|Tuesday|Wednesday|Mon|Tue|Wed)",
+       "hint": "respectively 放在两个日期之后"
+      }
+     ],
+     "model": "The two teams will submit their lists on Monday and Wednesday respectively.",
+     "e": "两个小组 ↔ 两个日期，按顺序对应。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "Only two tenants, including the bookshop and the travel agency, have asked to stay.",
+     "ins": "改正这句（只有两家租户）",
+     "a": [
+      "Only two tenants, namely the bookshop and the travel agency, have asked to stay."
+     ],
+     "need": [
+      {
+       "re": "[Nn]amely",
+       "label": "用 namely"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bincluding\\b",
+       "hint": "两家租户已经列全，用 namely"
+      }
+     ],
+     "e": "including 暗示还有别的租户。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "物业",
+     "q": "写一句：物业经理会把每家公司临时安置到五层。用 relocate。",
+     "need": [
+      {
+       "re": "[Rr]elocat",
+       "label": "用 relocate"
+      }
+     ],
+     "errs": [
+      {
+       "re": "relocat\\w* (in|into) (the )?(fifth|5th) floor",
+       "hint": "说 relocate sb to a place，介词用 to"
+      },
+      {
+       "re": "relocation (of|for) (move|moving)",
+       "hint": "这里需要动词：relocate sb to ..."
+      }
+     ],
+     "model": "The building manager will relocate each company to the fifth floor.",
+     "e": "relocate sb to a place。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The landlord has agreed to ___ the changing rooms this summer.",
+      "o": [
+       "renovate",
+       "coordinate",
+       "lease"
+      ],
+      "a": 0,
+      "why": [
+       "对，renovate 指翻新。",
+       "coordinate 指协调安排。",
+       "lease 是出租或租约的意思，不表示翻新。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：健身房更衣室"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：两位经理的发言安排",
+      "q": "The manager and the assistant will present on Tuesday and Thursday ___.",
+      "a": [
+       "respectively"
+      ],
+      "e": "两组并列项写完，respectively 收尾。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：工厂停机",
+      "q": "写一句：只有两台机器，即包装机和贴标机，需要停机。用 namely。",
+      "need": [
+       {
+        "re": "[Nn]amely",
+        "label": "namely"
+       },
+       {
+        "re": "(packaging|label|machine)",
+        "label": "列出两台机器"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bincluding\\b|\\bsuch as\\b",
+        "hint": "两台机器已经列全，用 namely"
+       }
+      ],
+      "model": "Only two machines, namely the packaging machine and the labelling machine, need to be shut down.",
+      "e": "two machines 对应两个名字。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Under the ___ , tenants must allow access for repairs.",
+      "o": [
+       "lease",
+       "contractor",
+       "upgrade"
+      ],
+      "a": 0,
+      "why": [
+       "对，lease 是租约。",
+       "contractor 是承包商。",
+       "upgrade 是升级。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：租约条款"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：办公室粉刷",
+      "q": "The two offices will be painted respectively on 3 and 10 June.",
+      "ins": "改正 respectively 的位置",
+      "a": [
+       "The two offices will be painted on 3 and 10 June respectively."
+      ],
+      "need": [
+       {
+        "re": "June,?\\s*respectively",
+        "label": "respectively 放句末"
+       }
+      ],
+      "errs": [
+       {
+        "re": "respectively\\s+(on\\s+)?\\d",
+        "hint": "respectively 放在两组对应项之后"
+       }
+      ],
+      "e": "respectively 收尾。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：断电通知",
+      "q": "写一句：所有电器，包括但不限于冰箱和微波炉，都必须断电。",
+      "need": [
+       {
+        "re": "including,? but not limited to",
+        "label": "including, but not limited to"
+       },
+       {
+        "re": "(fridge|refrigerator|microwave|appliance)",
+        "label": "举出电器"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bnamely\\b",
+        "hint": "这里只是举例，用 including, but not limited to"
+       }
+      ],
+      "model": "All appliances, including, but not limited to, fridges and microwaves, must be switched off.",
+      "e": "举例用 including, but not limited to。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.5.4",
+   "title": "That Said, the Promise Still Stands",
+   "goal": "读懂一则延长客服时间的内部通知，掌握 Part 6 两类补句：用 That said 引出一项限制但保留前文承诺，用 To that end 承接前文目标并衔接下文措施；用对 commitment・obligation・nevertheless・temporarily・upcoming・cost-effective。",
+   "pre": [
+    "en.2.6.1：however／therefore 在句首的位置与标点",
+    "en.2.6.4：Part 6 插入句要接住前句话题并为后句提供衔接",
+    "en.3.5.3：including, but not limited to 与 namely 的列举范围判断"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B 只处理 That said 引出的限制句，以及它与 In addition／As a result 的区别，不展开 nevertheless／however 等连接副词的完整对比（nevertheless 只要求记住词义与句首位置）；要点 C 只处理 To that end 承接目标、引出措施的补句，不涉及 so that／in order that 从句。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 commitment・obligation・nevertheless・temporarily・upcoming・cost-effective"
+    },
+    {
+     "id": "B",
+     "can": "选出以 That said 引出一项限制、同时保留前文承诺的补句"
+    },
+    {
+     "id": "C",
+     "can": "选出以 To that end 承接前文目标、且与下文具体措施衔接的补句"
+    }
+   ],
+   "core": [
+    "commitment",
+    "obligation",
+    "nevertheless",
+    "temporarily",
+    "upcoming",
+    "cost-effective"
+   ],
+   "gloss": [
+    "sector",
+    "vacancy",
+    "productivity"
+   ],
+   "points": [
+    "词：commitment（a commitment to customers）・obligation（have an obligation to do）・nevertheless（Nevertheless, …）・temporarily（will temporarily stay unchanged）・upcoming（the upcoming quarter）・cost-effective（a cost-effective way to do sth）。",
+    "That said 先承认前文成立，再补一项限制或保留条件；前文的承诺不因此取消。后文必须是否定、例外或范围限制（will not／only／except／until／temporarily），不能接同类补充（用 In addition），也不能接结果（用 As a result）。",
+    "判断 Part 6 补句：空格前是承诺、空格后是例外，选 That said；空格前是目标、空格后是已开始做的动作，选 To that end。",
+    "To that end = in order to achieve that；前句必须是目标、需要或问题，后句必须是服务该目标的具体措施（have posted／are adding／will receive），不能引出无关信息。",
+    "词形：temporarily 是副词，修饰动词（will temporarily stay unchanged），temporary 是形容词；cost-effective 带连字符，修饰名词（a cost-effective way）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.5.3：把两组数量相同的并列项按顺序一一对应，用哪个词？",
+     "o": [
+      "respectively",
+      "namely",
+      "including"
+     ],
+     "a": 0,
+     "why": [
+      "对，respectively 收在第二组之后。",
+      "namely 后面是前项所指的全部内容。",
+      "including 只是举例，清单没有列完。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The notice covers all three sites, ___ the Leeds, York and Hull branches.",
+     "a": [
+      "namely"
+     ],
+     "e": "后面正好是前项所指的全部三家，用 namely。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.3.5.2：前文先说 email、后说 phone，the latter 指哪一个？",
+     "o": [
+      "phone",
+      "email",
+      "两个都指"
+     ],
+     "a": 0,
+     "why": [
+      "对，the latter 指后出现的那个。",
+      "那是 the former。",
+      "the latter 只指一项。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "从下个月起，工作日的客服热线开放到几点？",
+     "o": [
+      "晚上 9 点",
+      "晚上 7 点",
+      "全天"
+     ],
+     "a": 0,
+     "why": [
+      "对，until 9 p.m. on weekdays。",
+      "原文是 9 p.m.。",
+      "全天开放的是在线聊天窗口。"
+     ],
+     "lines": [
+      [
+       "Subject: Longer Support Hours from 1 April",
+       "主题：4 月 1 日起延长支持服务时间"
+      ],
+      [
+       "From next month, our customer support line will stay open until 9 p.m. on weekdays, and the online chat window will remain open around the clock.",
+       "从下个月起，我们的客服热线在工作日将开放到晚上 9 点，在线聊天窗口则全天开放。"
+      ],
+      [
+       "These changes answer a clear request from customers in our sector: when something goes wrong at night, they want to reach a person, not a recording.",
+       "这些改变回应了本行业客户的明确要求：夜里出了问题时，他们想找到的是人，而不是一段录音。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "That said 这一句对前文的承诺做了什么？",
+     "o": [
+      "保留前文的延长服务，同时指出周末暂时不变这一限制",
+      "取消了延长服务的全部承诺",
+      "把周末服务也延长到晚上 9 点"
+     ],
+     "a": 0,
+     "why": [
+      "对，工作日的延长照旧，只有周末暂时不动。",
+      "承诺没有被取消，限制只涉及周末。",
+      "周末恰好是暂时不变的那一项。"
+     ],
+     "lines": [
+      [
+       "That said, one restriction remains: weekend coverage will temporarily stay unchanged this quarter.",
+       "话虽如此，仍有一项限制：本季度的周末服务将暂时保持不变。"
+      ],
+      [
+       "Our staff levels are fixed until the new hires finish training, and we would rather keep a reliable weekday service than promise a weekend one we cannot staff.",
+       "在新员工完成培训之前，我们的人手是固定的；我们宁可保持可靠的工作日服务，也不愿承诺一个排不出人的周末服务。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "公司为什么要在每封回信里写明这一限制？",
+     "o": [
+      "承诺无法兑现时有义务告知客户",
+      "因为客户要求退款",
+      "因为在线聊天窗口要关闭"
+     ],
+     "a": 0,
+     "why": [
+      "对，have an obligation to tell customers。",
+      "文中没有提到退款。",
+      "聊天窗口是全天开放。"
+     ],
+     "lines": [
+      [
+       "We have an obligation to tell customers when a promise cannot be kept, so the limitation is stated in every reply we send.",
+       "当一项承诺无法兑现时，我们有义务告知客户，因此我们在每一封回信中都写明这一限制。"
+      ],
+      [
+       "The commitment to a 9 p.m. close on weekdays therefore stands, and our goal for the year is to answer 90 percent of calls within three minutes.",
+       "因此，工作日 9 点结束的承诺依然有效；我们今年的目标是在三分钟内接听 90% 的来电。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为了达到三分钟内接听 90% 来电的目标，公司做了什么？",
+     "o": [
+      "发布三个职位空缺并重设晚班",
+      "关闭在线聊天窗口",
+      "把工作日服务缩短到 9 点"
+     ],
+     "a": 0,
+     "why": [
+      "对，posted three vacancies 与 redesign the evening shift。",
+      "聊天窗口不变。",
+      "9 点是延长后的关闭时间。"
+     ],
+     "lines": [
+      [
+       "To that end, we have posted three vacancies on the internal job board and asked two supervisors to redesign the evening shift.",
+       "为此，我们已在内部招聘栏发布三个职位空缺，并请两位主管重新设计晚班安排。"
+      ],
+      [
+       "This is a cost-effective way to raise productivity: the first new hires will start on the evening shift, and the upcoming quarter is when the change should be visible to customers.",
+       "这是提高生产率的一种划算做法：第一批新员工将从晚班开始，下个季度客户应该就能看到变化。"
+      ],
+      [
+       "Nevertheless, the weekday timetable takes effect on 1 April as announced.",
+       "尽管如此，工作日的时间表仍按公告于 4 月 1 日生效。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "That said 在这一句里的作用是什么？",
+     "o": [
+      "承认前一句成立，再补上一项限制",
+      "否定前一句的全部内容",
+      "再补一个与前句同类的例子"
+     ],
+     "a": 0,
+     "why": [
+      "对，先认账再划界，工作日的延长仍然有效。",
+      "前句没有被否定，只有周末暂时不动。",
+      "同类补充要用 In addition。"
+     ],
+     "lines": [
+      [
+       "That said, one restriction remains: weekend coverage will temporarily stay unchanged this quarter.",
+       "话虽如此，仍有一项限制：本季度的周末服务将暂时保持不变。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "To that end 承接的是哪一句？",
+     "o": [
+      "前一句提出的目标",
+      "前一句提到的限制",
+      "后一句给出的结果"
+     ],
+     "a": 0,
+     "why": [
+      "对，它承接 answer 90 percent of calls within three minutes 这一目标。",
+      "限制那一句讲的是周末不动，与招人无关。",
+      "To that end 引出的是做法，不是结果。"
+     ],
+     "lines": [
+      [
+       "Our goal for the year is to answer 90 percent of calls within three minutes.",
+       "我们今年的目标是在三分钟内接听 90% 的来电。"
+      ],
+      [
+       "To that end, we have posted three vacancies on the internal job board.",
+       "为此，我们已在内部招聘栏发布三个职位空缺。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "That said：先认账，再划界",
+     "ask": {
+      "t": "c",
+      "q": "空格前说下月起工作日延长到晚 9 点，空格后说人手固定到新员工培训结束。补哪一句最合适？",
+      "o": [
+       "That said, weekend coverage will temporarily stay unchanged.",
+       "Therefore, weekend coverage will temporarily stay unchanged.",
+       "To that end, weekend coverage will temporarily stay unchanged."
+      ],
+      "a": 0,
+      "why": [
+       "对，先保留工作日的承诺，再补出周末暂时不变这一限制。",
+       "therefore 引出结果，这里不是因果。",
+       "to that end 后面应接为达成目标的做法。"
+      ]
+     },
+     "body": [
+      "That said（= Having said that）先承认前一句成立，再补一项限制；前文说过的承诺、优惠或安排并不因此取消。",
+      "它固定在句首，后面加逗号；后面接的必须是否定、例外或范围限制（will not／only／except／until／temporarily），不能接同类补充。",
+      "Part 6 判断题：空格前是承诺、空格后是例外，选 That said；空格前是承诺、空格后是同类补充，选 In addition。"
+     ],
+     "ex": [
+      [
+       "That said, the discount does not apply to clearance items.",
+       "话虽如此，折扣不适用于清仓商品。"
+      ],
+      [
+       "That said, the deadline itself has not moved.",
+       "话虽如此，截止日期本身没有变。"
+      ]
+     ],
+     "err": [
+      [
+       "That said, we also offer weekend service.",
+       "That said, weekend service will stay limited.",
+       "That said 后面要有限制，不是同类补充"
+      ],
+      [
+       "That said we cannot keep the promise.",
+       "That said, we cannot keep the promise.",
+       "句首的 That said 后面要加逗号"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "To that end：承接目标，引出做法",
+     "ask": {
+      "t": "f",
+      "q": "We want to cut waiting times. ___, we are adding two more counters.",
+      "a": [
+       "To that end",
+       "to that end"
+      ],
+      "e": "前句是目标，后句是为达成目标采取的措施。"
+     },
+     "body": [
+      "To that end = in order to achieve that；前一句必须先给出一个目标、需要或问题。",
+      "后面接的是为此采取的具体措施，常用 have posted／are adding／will receive 等动作，措施要能直接服务那个目标。",
+      "区分：As a result 引出已经发生的结果，To that end 引出为达成目标而做的事。"
+     ],
+     "ex": [
+      [
+       "To that end, all staff will attend a two-day training course.",
+       "为此，全体员工将参加为期两天的培训。"
+      ],
+      [
+       "To that end, the company has set aside 40,000 dollars for new equipment.",
+       "为此，公司已拨出 4 万美元购置新设备。"
+      ]
+     ],
+     "err": [
+      [
+       "To that end, sales fell in March.",
+       "To that end, we hired two more agents.",
+       "To that end 后面接措施，不接结果"
+      ],
+      [
+       "As a result, we have posted three vacancies.（此处前句是目标）",
+       "To that end, we have posted three vacancies.",
+       "前句是目标时用 To that end"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The company has an ___ to tell customers before it raises prices.",
+      "o": [
+       "obligation",
+       "commitment",
+       "vacancy"
+      ],
+      "a": 0,
+      "why": [
+       "对，have an obligation to do。",
+       "commitment 指承诺，这里说的是义务。",
+       "vacancy 指职位空缺。"
+      ]
+     },
+     "body": [
+      "commitment（承诺：a commitment to customers／honour a commitment）・obligation（义务：have an obligation to do）・nevertheless（尽管如此，句首加逗号）。",
+      "temporarily（暂时地，修饰动词：will temporarily stay unchanged）・upcoming（即将到来的：the upcoming quarter）・cost-effective（划算的：a cost-effective way to do sth）。",
+      "读懂：sector（行业）・vacancy（职位空缺）・productivity（生产率）。"
+     ],
+     "ex": [
+      [
+       "For a cost-effective solution, the trial will run in one branch only.",
+       "作为一种划算的做法，试点将只在一家分店进行。"
+      ],
+      [
+       "Nevertheless, the deadline for the upcoming quarter has not changed.",
+       "尽管如此，下个季度的截止日期没有改变。"
+      ]
+     ],
+     "err": [
+      [
+       "have obligation to",
+       "have an obligation to",
+       "obligation 是可数名词，单数要加 an"
+      ],
+      [
+       "will temporary stay unchanged",
+       "will temporarily stay unchanged",
+       "修饰动词要用副词 temporarily"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The new software is faster than the old one. ___, it will not run on the older laptops.",
+     "o": [
+      "That said",
+      "To that end",
+      "As a result"
+     ],
+     "a": 0,
+     "why": [
+      "对，先承认更快，再补一项限制。",
+      "To that end 后面应是为达成目标的做法。",
+      "As a result 引出结果，不是限制。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "We aim to answer every email within one working day. ___, each team will add a morning shift.",
+     "o": [
+      "To that end",
+      "That said",
+      "By contrast"
+     ],
+     "a": 0,
+     "why": [
+      "对，前句是目标，后句是措施。",
+      "That said 后面要接限制。",
+      "By contrast 用于对比两种情况。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The trial produced good results. ___, it covered only one region.",
+     "a": [
+      "That said",
+      "that said"
+     ],
+     "e": "先承认结果，再补一项限制：That said。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The company wants to cut paper use by half. ___, all invoices will be sent by email from June.",
+     "a": [
+      "To that end",
+      "to that end"
+     ],
+     "e": "前句是目标，用 To that end 引出措施。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The training was useful. It lasted only two hours.",
+     "ins": "用 That said 把两句连起来",
+     "a": [
+      "The training was useful. That said, it lasted only two hours.",
+      "The training was useful; that said, it lasted only two hours."
+     ],
+     "need": [
+      {
+       "re": "[Tt]hat said",
+       "label": "用 That said"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      },
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      }
+     ],
+     "e": "先保留 useful 这一判断，再补时间短的保留。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We need to reduce waiting times. We are adding two counters.",
+     "ins": "用 To that end 把两句连起来",
+     "a": [
+      "We need to reduce waiting times. To that end, we are adding two counters.",
+      "We need to reduce waiting times; to that end, we are adding two counters."
+     ],
+     "need": [
+      {
+       "re": "[Tt]o that end",
+       "label": "用 To that end"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      },
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      }
+     ],
+     "e": "need 是目标，adding two counters 是措施。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "That said, one restriction remains: weekend coverage will temporarily stay unchanged.",
+     "zh": "话虽如此，仍有一项限制：周末服务将暂时保持不变。",
+     "e": "照原文写，注意 That said 后的逗号与 temporarily 的位置。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "尽管如此，工作日 9 点结束的承诺依然有效。",
+     "a": [
+      "Nevertheless, the commitment to a 9 p.m. close on weekdays still stands.",
+      "Nevertheless, the commitment to closing at 9 p.m. on weekdays still stands.",
+      "Nevertheless, the commitment to a 9 p.m. closing time on weekdays still stands."
+     ],
+     "need": [
+      {
+       "re": "[Nn]evertheless",
+       "label": "用 nevertheless"
+      },
+      {
+       "re": "commitment",
+       "label": "用 commitment"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcommitment\\b[^.]{0,40}\\bstand\\b",
+       "hint": "commitment 是单数，谓语用 stands"
+      }
+     ],
+     "e": "commitment 作主语，谓语用 stands。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "客服",
+     "q": "写一句：公司有义务在收费前告知客户。用 obligation。",
+     "need": [
+      {
+       "re": "obligation",
+       "label": "用 obligation"
+      },
+      {
+       "re": "[Bb]efore|[Pp]rior to|[Aa]head of",
+       "label": "写出「在……之前」"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bhave obligation\\b|\\bhas obligation\\b",
+       "hint": "obligation 是可数名词，单数要加 an：have an obligation to do"
+      }
+     ],
+     "model": "The company has an obligation to tell customers before it charges them.",
+     "e": "an obligation to do sth。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Neither the manager nor the assistants ___ available on Sunday.",
+     "a": [
+      "are"
+     ],
+     "e": "neither … nor 按靠近谓语的一项：assistants 是复数，用 are。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "根据全文，哪一项会在本季度改变？",
+     "o": [
+      "工作日热线开放到晚上 9 点",
+      "周末服务时间",
+      "周末的人手安排"
+     ],
+     "a": 0,
+     "why": [
+      "对，工作日的延长从 4 月 1 日起生效。",
+      "weekend coverage will temporarily stay unchanged。",
+      "人手固定到新员工培训结束。"
+     ],
+     "lines": [
+      [
+       "That said, one restriction remains: weekend coverage will temporarily stay unchanged this quarter.",
+       "话虽如此，仍有一项限制：本季度的周末服务将暂时保持不变。"
+      ],
+      [
+       "Nevertheless, the weekday timetable takes effect on 1 April as announced.",
+       "尽管如此，工作日的时间表仍按公告于 4 月 1 日生效。"
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "公司政策",
+     "q": "写一句：只延长工作日服务是今年一种划算的做法。用 cost-effective。",
+     "need": [
+      {
+       "re": "[Cc]ost-effective",
+       "label": "用 cost-effective"
+      },
+      {
+       "re": "weekday",
+       "label": "写出工作日"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcost effective\\b",
+       "hint": "cost-effective 中间要加连字符"
+      },
+      {
+       "re": "\\bcost-effectively\\b",
+       "hint": "cost-effective 是形容词，修饰名词，不加 -ly"
+      }
+     ],
+     "model": "Extending weekday service only is a cost-effective solution this year.",
+     "e": "a cost-effective way／solution。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "周末服务将暂时保持不变。",
+     "a": [
+      "Weekend coverage will temporarily stay unchanged.",
+      "Weekend coverage will temporarily remain unchanged.",
+      "Weekend coverage will stay unchanged temporarily."
+     ],
+     "need": [
+      {
+       "re": "[Tt]emporarily",
+       "label": "用 temporarily"
+      },
+      {
+       "re": "[Ww]eekend",
+       "label": "写出周末"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\btemporary\\b",
+       "hint": "修饰动词要用副词 temporarily，temporary 是形容词"
+      },
+      {
+       "re": "\\bfor temporarily\\b",
+       "hint": "不用 for temporarily，直接说 will temporarily stay unchanged"
+      }
+     ],
+     "e": "副词 temporarily 放在助动词 will 与动词之间。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The commitment to weekend service stand.",
+     "ins": "改正这句话",
+     "a": [
+      "The commitment to weekend service stands.",
+      "The commitment to weekend service still stands."
+     ],
+     "need": [
+      {
+       "re": "commitment[^.]*stands",
+       "label": "用 stands"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcommitment\\b[^.]{0,50}\\bstand\\b",
+       "hint": "commitment 是单数，谓语用 stands"
+      }
+     ],
+     "e": "主语中心词是 commitment，用第三人称单数。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句的 To that end 用得正确？",
+     "o": [
+      "We need faster replies. To that end, we are adding a night shift.",
+      "We need faster replies. To that end, the office was closed on Monday.",
+      "The weather was bad. To that end, the flight was cancelled."
+     ],
+     "a": 0,
+     "why": [
+      "对，前句是目标，后句是措施。",
+      "关办公室与更快回复无关。",
+      "天气不是目标，取消也不是为达成目标做的事。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句最适合接在 The new plan saves money. 之后？",
+     "o": [
+      "That said, it will take two years to show results.",
+      "To that end, it will take two years to show results.",
+      "In addition, it will take two years to show results."
+     ],
+     "a": 0,
+     "why": [
+      "对，先承认省钱，再补见效慢这一限制。",
+      "To that end 后面要接措施。",
+      "见效慢不是同类补充，是限制。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "内部通知",
+     "n": 3,
+     "prompt": "给团队写三条短讯：① 用 That said 引出一项限制，同时保留前文承诺 ② 用 To that end 承接前文目标、写出一项具体措施 ③ 用本课一个核心词（commitment・obligation・nevertheless・temporarily・upcoming・cost-effective）。",
+     "need": [
+      {
+       "re": "[Tt]hat said",
+       "label": "① 用 That said 引出限制"
+      },
+      {
+       "re": "[Tt]o that end",
+       "label": "② 用 To that end 引出措施"
+      },
+      {
+       "re": "commitment|obligation|nevertheless|temporarily|upcoming|cost-effective",
+       "label": "③ 用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      },
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      },
+      {
+       "re": "\\bthe commitment\\b[^.]{0,40}\\bstand\\b",
+       "hint": "the commitment 是单数，谓语用 stands"
+      }
+     ],
+     "model": "①That said, weekend coverage will temporarily stay the same until June. ②To that end, we have posted three vacancies on the internal board. ③The commitment to weekday service has not changed.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① That said 后面是否真的是一项限制（will not／only／except／until／temporarily），而不是同类补充",
+      "② To that end 前是否有一个明确的目标，后面是否是服务该目标的措施",
+      "③ 核心词用法：a commitment to、have an obligation to do、temporarily 修饰动词",
+      "前文承诺是否仍然成立，没有被 That said 取消"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "银行网点",
+     "q": "写一句：新的营业时间更方便。话虽如此，这家分店周日仍然关门。用 That said。",
+     "need": [
+      {
+       "re": "[Tt]hat said",
+       "label": "用 That said 引出限制"
+      },
+      {
+       "re": "Sunday|Sundays|weekend",
+       "label": "写出受限的时间"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      },
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      }
+     ],
+     "model": "The new opening hours are more convenient. That said, this branch will stay closed on Sundays.",
+     "e": "先承认更方便，再补周日不开这一限制。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The company has an ___ to tell customers when a delivery will be late.",
+     "o": [
+      "obligation",
+      "commitment",
+      "vacancy"
+     ],
+     "a": 0,
+     "why": [
+      "对，have an obligation to do。",
+      "commitment 指承诺，这里说的是义务。",
+      "vacancy 指职位空缺。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The branch will open on Saturdays from June. ___, it will close at 2 p.m., four hours earlier than on weekdays.",
+     "o": [
+      "That said",
+      "To that end",
+      "As a result"
+     ],
+     "a": 0,
+     "why": [
+      "对，先承认周六营业，再补出提前关门这一限制。",
+      "To that end 后面要接为达成目标的做法。",
+      "这不是结果，是限制。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "客服中心",
+     "q": "写一句：我们想减少投诉。为此，客服团队将接受额外培训。用 To that end。",
+     "need": [
+      {
+       "re": "[Tt]o that end",
+       "label": "用 To that end"
+      },
+      {
+       "re": "train",
+       "label": "写出具体措施"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      },
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      }
+     ],
+     "model": "We want fewer complaints. To that end, the support team will receive extra training.",
+     "e": "前句是目标，后句是措施。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The software is easy to use. It does not work on tablets.",
+     "ins": "用 That said 把两句连起来",
+     "a": [
+      "The software is easy to use. That said, it does not work on tablets.",
+      "The software is easy to use; that said, it does not work on tablets."
+     ],
+     "need": [
+      {
+       "re": "[Tt]hat said",
+       "label": "用 That said"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      },
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      }
+     ],
+     "e": "easy to use 这一判断保留，只补一项限制。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "年度目标",
+     "q": "写一句：尽管如此，下个季度的目标没有改变。用 nevertheless 和 upcoming。",
+     "need": [
+      {
+       "re": "[Nn]evertheless",
+       "label": "用 nevertheless"
+      },
+      {
+       "re": "upcoming",
+       "label": "用 upcoming"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdespite of\\b",
+       "hint": "说 despite 或 in spite of"
+      },
+      {
+       "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+       "hint": "although 和 but 不能同时用"
+      }
+     ],
+     "model": "Nevertheless, the targets for the upcoming quarter have not changed.",
+     "e": "nevertheless 句首，后加逗号。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Patients have an ___ to be told about any change to their appointment.",
+      "o": [
+       "obligation",
+       "commitment",
+       "sector"
+      ],
+      "a": 0,
+      "why": [
+       "对，have an obligation to do。",
+       "commitment 指承诺。",
+       "sector 指行业、部门。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：医院预约变更（原文是客服热线）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：培训报名",
+      "q": "The course is open to all staff. ___, only 20 places are available.",
+      "a": [
+       "That said",
+       "that said"
+      ],
+      "e": "先承认向全体员工开放，再补名额有限这一限制。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：餐厅",
+      "q": "写一句：我们想缩短等候时间。为此，将增加两名服务员。用 To that end。",
+      "need": [
+       {
+        "re": "[Tt]o that end",
+        "label": "用 To that end"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bdespite of\\b",
+        "hint": "说 despite 或 in spite of"
+       }
+      ],
+      "model": "We want to shorten waiting times. To that end, we will add two more servers.",
+      "e": "前句目标，后句措施。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The extra counter will operate ___ during the summer, from June to August.",
+      "o": [
+       "temporarily",
+       "temporary",
+       "temporaries"
+      ],
+      "a": 0,
+      "why": [
+       "对，副词修饰动词 operate。",
+       "形容词，不能修饰动词。",
+       "名词复数，句法不通。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：暑期临时柜台"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：产品说明",
+      "q": "The new system is faster. It cannot handle large orders.",
+      "ins": "用 That said 把两句连起来",
+      "a": [
+       "The new system is faster. That said, it cannot handle large orders.",
+       "The new system is faster; that said, it cannot handle large orders."
+      ],
+      "need": [
+       {
+        "re": "[Tt]hat said",
+        "label": "用 That said"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+        "hint": "although 和 but 不能同时用"
+       }
+      ],
+      "e": "先承认更快，再补处理不了大订单这一限制。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：退货率",
+      "q": "写一句：公司想减少退货。为此，客服将在 48 小时内回电。用 To that end。",
+      "need": [
+       {
+        "re": "[Tt]o that end",
+        "label": "用 To that end"
+       },
+       {
+        "re": "call|contact|reply|respond",
+        "label": "写出具体措施"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bAlthough\\b[^.]*\\bbut\\b",
+        "hint": "although 和 but 不能同时用"
+       }
+      ],
+      "model": "The company wants fewer returns. To that end, support staff will call customers back within 48 hours.",
+      "e": "前句是目标，后句是服务该目标的措施。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.5.5",
+   "title": "The Sheet the Printer Reads",
+   "goal": "读包装车间的作业指导书 WI-14 和更正公告 CN-09，学会为流程说明补入步骤句、让这一步产出的单据正好是下一句要读的输入，并为更正公告补入同时写明替换内容和适用批次或生效时间的修订句；用对 batch・component・assemble・proofread・specification・prototype。",
+   "pre": [
+    "en.2.6.4：插入句要接住前句话题，并为后句的 it／they 提供先行词",
+    "en.3.5.4：That said 引出的补句必须带限制，前文的承诺不因此取消",
+    "en.3.3.1：neither … nor 连接一单一复的主语时，动词按靠近谓语的一项变"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：在流程说明中补入步骤句，使该步骤产出的单据或数据成为下文所指的输入（下文用 the signed batch sheet、the completed test record 这类带 the 的名词短语回指）。要点 C：在更正公告中补入修订句，同时写明替换内容（X, not Y）和适用批次或生效时间（batch 27 and all later batches／orders placed on or after 1 May）。不涉及整篇四空的限时作答（见 en.3.9.2），也不涉及 Part 7 双篇、三篇合读（见 en.3.6）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 batch・component・assemble・proofread・specification・prototype"
+    },
+    {
+     "id": "B",
+     "can": "为流程说明补入步骤句，使这一步的产出成为下一句所指的输入"
+    },
+    {
+     "id": "C",
+     "can": "为更正公告补入同时写明替换内容和适用批次或生效时间的修订句"
+    }
+   ],
+   "core": [
+    "batch",
+    "component",
+    "assemble",
+    "proofread",
+    "specification",
+    "prototype"
+   ],
+   "gloss": [
+    "conveyor belt",
+    "quality control",
+    "raw materials"
+   ],
+   "points": [
+    "词：batch（the first batch／batch 27 and all later batches）・component（a faulty component）・assemble（assemble the kits）・proofread（proofread the batch sheet）・specification（meet the specification）・prototype（the prototype run）。",
+    "句型 B：补步骤句之前，先找空格后一句里那份被 the 指明的单据或数据；补进去的这一步必须正好产出它，名字要对得上，顺序不能提前。",
+    "句型 C：修订句两截齐全——替换成什么（X, not Y）＋从哪儿开始算（batch 27 and all later batches／on or after + 日期）；缺一截就是干扰项。",
+    "判断 Part 6 补句：先看后一句有没有 the／it 指回某份单据；有，就往前找这个名字的第一次出现，补句必须让它出现；没有，再核对这一步与前后步骤的先后。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "补句：The repair service will continue for all existing contracts. ___",
+     "o": [
+      "That said, response times may be longer during the summer.",
+      "In addition, we will hire more technicians.",
+      "As a result, the service has been praised by customers."
+     ],
+     "a": 0,
+     "why": [
+      "对：That said 先承认前文，再补一项限制（夏季响应会变慢），原承诺仍然成立。",
+      "In addition 是同类补充，不会带出限制。",
+      "As a result 引出结果，不是限制。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "两家供应商都通过了审核：Harbor Point 和 Mill Lane。___ was cheaper to run, and the latter was closer to the port.（用 the former／the latter）",
+     "a": [
+      "The former"
+     ],
+     "e": "先出现的是 Harbor Point，用 the former 指它；the latter 指后出现的 Mill Lane。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The East and West wings will close on 3 June and 17 June, ___.",
+     "o": [
+      "respectively",
+      "namely",
+      "including"
+     ],
+     "a": 0,
+     "why": [
+      "对：两组各两项，按出现顺序一一对应，用 respectively。",
+      "namely 后面要列出前项的全部内容，不能这样收在句末。",
+      "including 表示只是举例，与两组配对无关。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据 WI-14，标签打印机凭什么决定每个纸箱打几张标签？",
+     "o": [
+      "签好字的批次单上的箱数",
+      "仓库系统里的拣货单编号",
+      "检验员记下的封口温度"
+     ],
+     "a": 0,
+     "why": [
+      "对：第 5 步说 pulls the count from the signed batch sheet。",
+      "拣货单在第 1 步用，第 5 步不读它。",
+      "封口温度是第 6 步的事。"
+     ],
+     "lines": [
+      [
+       "Step 3  A clerk records the carton count on the batch sheet and proofreads the sheet.",
+       "第 3 步 文员把箱数记在批次单上，并校对这张单子。"
+      ],
+      [
+       "Step 4  The line leader checks the count and signs the batch sheet.",
+       "第 4 步 线长核对箱数，并在批次单上签字。"
+      ],
+      [
+       "Step 5  The label printer pulls the count from the signed batch sheet and prints one label for each carton.",
+       "第 5 步 标签打印机从签好字的批次单上读取箱数，为每个纸箱打印一张标签。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第 4 步在批次单上增加了什么？",
+     "o": [
+      "线长的签字",
+      "箱数",
+      "拣货单的编号"
+     ],
+     "a": 0,
+     "why": [
+      "对：第 4 步的动词是 signs the batch sheet。",
+      "箱数在第 3 步已经记上。",
+      "拣货单属于第 1 步，与批次单无关。"
+     ],
+     "lines": [
+      [
+       "Step 1  The line leader prints the pick list from the warehouse system.",
+       "第 1 步 线长从仓库系统打印拣货单。"
+      ],
+      [
+       "Step 2  Operators assemble the kits on the conveyor belt and pack them into cartons.",
+       "第 2 步 操作员在传送带上组装套件，再装进纸箱。"
+      ],
+      [
+       "Step 4  The line leader checks the count and signs the batch sheet.",
+       "第 4 步 线长核对箱数，并在批次单上签字。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "公告说这个错误数字是从哪儿来的？",
+     "o": [
+      "试产时用的数字",
+      "上一份更正公告",
+      "标签打印机的默认设定"
+     ],
+     "a": 0,
+     "why": [
+      "对：The prototype run used 160 °C, and that figure was copied into the instruction。",
+      "公告没有提到别的更正公告。",
+      "标签打印机只读箱数，不设温度。"
+     ],
+     "lines": [
+      [
+       "The seal temperature in Step 6 has been printed incorrectly. The prototype run used 160 °C, and that figure was copied into the instruction and never updated.",
+       "第 6 步的封口温度印错了。试产时用的是 160 °C，这个数字被直接抄进作业指导书，之后一直没更新。"
+      ],
+      [
+       "The correct figure is 180 °C, not 160 °C, and the revision applies to batch 27 and all later batches.",
+       "正确的数字是 180 °C 而不是 160 °C，此修订适用于第 27 批及之后的所有批次。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪些纸箱要用新的封口温度？",
+     "o": [
+      "第 27 批及之后的所有批次",
+      "只有第 27 批",
+      "第 27 批之前的所有批次"
+     ],
+     "a": 0,
+     "why": [
+      "对：applies to batch 27 and all later batches。",
+      "batch 27 只是起点，and all later batches 才算完整。",
+      "更早的批次已按旧设定封口，不需要返工。"
+     ],
+     "lines": [
+      [
+       "The correct figure is 180 °C, not 160 °C, and the revision applies to batch 27 and all later batches.",
+       "正确的数字是 180 °C 而不是 160 °C，此修订适用于第 27 批及之后的所有批次。"
+      ],
+      [
+       "Cartons from earlier batches were sealed at the old setting and do not need to be reworked.",
+       "更早批次的纸箱按旧设定封口，不需要返工。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句填进第 4 步最合适？",
+     "o": [
+      "The line leader checks the count and signs the batch sheet.",
+      "The line leader prints the pick list from the warehouse system.",
+      "The clerk files the batch sheet at the end of the shift."
+     ],
+     "a": 0,
+     "why": [
+      "对：第 5 步要读 the signed batch sheet，这一步正好产出签好字的批次单。",
+      "第 1 步已经打印过拣货单，重复这一步也不产出第 5 步要读的东西。",
+      "归档发生在班末，产不出第 5 步要读的那份单据。"
+     ],
+     "lines": [
+      [
+       "Step 3  A clerk records the carton count on the batch sheet and proofreads the sheet.",
+       "第 3 步 文员把箱数记在批次单上，并校对这张单子。"
+      ],
+      [
+       "Step 4  ______",
+       "第 4 步 ______"
+      ],
+      [
+       "Step 5  The label printer pulls the count from the signed batch sheet and prints one label for each carton.",
+       "第 5 步 标签打印机从签好字的批次单上读取箱数，为每个纸箱打印一张标签。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句填进公告的空格，读到公告的人才知道自己该怎么做？",
+     "o": [
+      "The correct figure is 180 °C, not 160 °C, for batch 27 and all later batches.",
+      "The correct figure is 180 °C, not 160 °C.",
+      "This correction applies to batch 27 and all later batches."
+     ],
+     "a": 0,
+     "why": [
+      "对：替换内容和适用批次都写了，第 27 批以前的人也知道自己不用改。",
+      "只写替换内容，读公告的人不知道早批次的记录要不要跟着改。",
+      "只写适用范围，读者不知道正确数字是多少。"
+     ],
+     "lines": [
+      [
+       "The seal temperature in Step 6 has been printed incorrectly.",
+       "第 6 步的封口温度印错了。"
+      ],
+      [
+       "______",
+       "______"
+      ],
+      [
+       "The line leader will post the corrected figure at every station before the shift starts on Monday.",
+       "线长会在周一开班前把更正后的数字张贴到每个工位。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 B：让这一步产出下一句要读的单据",
+     "ask": {
+      "t": "c",
+      "q": "第 3 步已经写了箱数，第 5 步要读 the signed batch sheet。第 4 步该补什么？",
+      "o": [
+       "The line leader checks the count and signs the batch sheet.",
+       "The line leader prints the pick list again.",
+       "The line leader files the batch sheet."
+      ],
+      "a": 0,
+      "why": [
+       "对：这一步把批次单变成签好字的那一份，第 5 步才读得到。",
+       "拣货单不是第 5 步要读的东西。",
+       "归档不产出单据，第 5 步仍然没有东西可读。"
+      ]
+     },
+     "body": [
+      "先读空格<b>后一句</b>：the signed batch sheet、the count、the test record 这类带 the 的名词短语，就是下一步要读的<b>输入</b>。",
+      "补进去的步骤句要<b>正好产出这份东西</b>：产出物没有名字、名字对不上（prints the pick list），或者把后面的动作提前（places the labels on the cartons），都不能选。",
+      "只写动作不给单据也不行：records the count <b>on the batch sheet</b>——单据名要写出来，下一步才接得住。"
+     ],
+     "ex": [
+      [
+       "A clerk fills in the test record, and the inspector then reads the seal temperature from the record.",
+       "文员填好检验记录，检验员随后从这份记录上读取封口温度。"
+      ],
+      [
+       "The line leader signs the batch sheet so that the label printer can read the count from it.",
+       "线长在批次单上签字，好让标签打印机从中读出箱数。"
+      ]
+     ],
+     "err": [
+      [
+       "the line leader sign the batch sheet",
+       "the line leader signs the batch sheet",
+       "主语是第三人称单数，动词要加 -s"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 C：修订句＝替换内容＋适用批次或生效时间",
+     "ask": {
+      "t": "c",
+      "q": "公告说第 6 步的封口温度印错了。哪一句补上后，第 12 批的人也看得懂？",
+      "o": [
+       "The correct figure is 180 °C, not 160 °C, for batch 27 and all later batches.",
+       "The correct figure is 180 °C, not 160 °C.",
+       "This correction applies to batch 27 and all later batches."
+      ],
+      "a": 0,
+      "why": [
+       "对：替换内容（180, not 160）和适用批次（27 及之后）都在，第 12 批的人一看就知道自己不用改。",
+       "只写替换内容，早批次的记录要不要改还得再问一次。",
+       "只写适用范围，读者仍不知道正确数字。"
+      ]
+     },
+     "body": [
+      "修订句有<b>两截</b>：改成了什么（180 °C, not 160 °C；24 kits, not 20），以及从哪儿开始算（batch 27 and all later batches；orders placed on or after 1 May）。",
+      "只写替换内容，读者不知道哪些批次要改；只写范围，读者不知道改成了什么——两种都算信息不全，Part 6 常拿它们当干扰项。",
+      "范围要写完整：batch 27 只是第一批，and all later batches 才把后面的批次包进来；日期用 on or after／from。"
+     ],
+     "ex": [
+      [
+       "The carton count is 24 kits, not 20, for orders placed on or after 1 May.",
+       "5 月 1 日以后下的订单，每箱数量是 24 套而不是 20 套。"
+      ],
+      [
+       "The rinse time is 12 minutes, not 8, and the revision applies to every batch sealed after 4 May.",
+       "冲洗时间是 12 分钟而不是 8 分钟，此修订适用于 5 月 4 日之后封口的所有批次。"
+      ]
+     ],
+     "err": [
+      [
+       "The correct figure is 180 °C.",
+       "The correct figure is 180 °C, not 160 °C, for batch 27 and all later batches.",
+       "替换内容和适用范围都要补上"
+      ],
+      [
+       "applies to batch 27 and later batch",
+       "applies to batch 27 and all later batches",
+       "later batches 用复数，范围写完整"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The inspector compares the seal with the ___ before the batch is released.",
+      "o": [
+       "specification",
+       "prototype",
+       "component"
+      ],
+      "a": 0,
+      "why": [
+       "对：compare with the specification 表示与规格对照。",
+       "prototype 是试产批或样机，不是拿来对照的标准。",
+       "component 是零件，不是对照的依据。"
+      ]
+     },
+     "body": [
+      "<b>batch</b>（批次：the first batch／batch 27 and all later batches）・<b>component</b>（零件：a faulty component）・<b>assemble</b>（组装：assemble the kits）。",
+      "<b>proofread</b>（校对文字：proofread the batch sheet）・<b>specification</b>（规格：meet the specification）・<b>prototype</b>（样机、试产：the prototype run）。",
+      "读懂：conveyor belt（传送带）・quality control（质量控制）・raw materials（原材料）。"
+     ],
+     "ex": [
+      [
+       "A faulty component was found in the first batch.",
+       "第一批里发现了一个有问题的零件。"
+      ],
+      [
+       "Proofread the batch sheet before the line leader signs it.",
+       "在线长签字之前先校对批次单。"
+      ]
+     ],
+     "err": [
+      [
+       "a faulty component were found in the first batch",
+       "a faulty component was found in the first batch",
+       "主语是单数 component，谓语用 was"
+      ],
+      [
+       "The inspector compare the seal with the specification.",
+       "The inspector compares the seal with the specification.",
+       "第三人称单数加 -s"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The seal did not meet the ___ in Step 6, so the whole batch was held.",
+     "o": [
+      "specification",
+      "prototype",
+      "batch"
+     ],
+     "a": 0,
+     "why": [
+      "对：meet the specification 表示达到规格要求。",
+      "prototype 是试产批或样机，不能这样表示达标。",
+      "batch 是批次，与 meet 搭配不成立。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句填进第 6 步，才能让第 7 步要读的东西存在？",
+     "o": [
+      "A technician seals the first carton and fills in the test record.",
+      "A technician orders new cartons from the supplier.",
+      "The inspector compares the seal with the specification."
+     ],
+     "a": 0,
+     "why": [
+      "对：第 7 步要读 the completed test record，这一步正好把它填好。",
+      "订纸箱不产出任何单据。",
+      "这是第 7 步自己要做的事，提前放会打乱顺序。"
+     ],
+     "lines": [
+      [
+       "Step 6  ______",
+       "第 6 步 ______"
+      ],
+      [
+       "Step 7  The inspector reads the seal temperature from the completed test record and compares it with the specification.",
+       "第 7 步 检验员从填好的检验记录上读取封口温度，再与规格对照。"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "This figure came from the prototype run. The correct seal temperature is 180 °C, ___ 160 °C.",
+     "a": [
+      "not"
+     ],
+     "e": "替换内容写成 X, not Y：180 °C, not 160 °C。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The revised count applies to orders placed ___ or after 1 June.",
+     "a": [
+      "on"
+     ],
+     "e": "生效时间用 on or after + 日期，说明从哪天起算。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The correct seal temperature is 180 °C, not 160 °C. It applies to batch 27 and all later batches.",
+     "ins": "把两句合成一句修订句，替换内容和适用批次都要写进去。",
+     "a": [
+      "The correct seal temperature is 180 °C, not 160 °C, and the revision applies to batch 27 and all later batches.",
+      "The correct seal temperature is 180 °C, not 160 °C, and it applies to batch 27 and all later batches."
+     ],
+     "need": [
+      {
+       "re": "180",
+       "label": "写出正确数值"
+      },
+      {
+       "re": "[Bb]atch 27",
+       "label": "写明适用批次"
+      },
+      {
+       "re": "[Ll]ater batches",
+       "label": "写明之后各批"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he revision apply\\b",
+       "hint": "主语是 the revision，动词要加 -s：applies"
+      },
+      {
+       "re": "batch 27 and later batch\\b",
+       "hint": "later batches 用复数"
+      }
+     ],
+     "e": "一句两截：X, not Y ＋ and the revision applies to …。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Step 5: The label printer pulls the count from the signed batch sheet. Step 4 (draft): The line leader checks the carton count.",
+     "ins": "改写第 4 步，让它产出第 5 步要读的那份单据。",
+     "a": [
+      "The line leader checks the carton count and signs the batch sheet.",
+      "The line leader checks the carton count, then signs the batch sheet."
+     ],
+     "need": [
+      {
+       "re": "[Ss]igns",
+       "label": "用 sign 写出签字"
+      },
+      {
+       "re": "[Bb]atch ?sheet",
+       "label": "写出产出的单据名称"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he line leader (check|sign)\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：checks／signs"
+      }
+     ],
+     "e": "第 5 步要的是 the signed batch sheet，第 4 步就得把签字补上。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The line leader checks the carton count and signs the batch sheet.",
+     "zh": "线长核对箱数，并在批次单上签字。",
+     "e": "照原文写，注意 signs 的 -s。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "检验员从填好的检验记录上读取封口温度，再与规格对照。",
+     "a": [
+      "The inspector reads the seal temperature from the completed test record and compares it with the specification.",
+      "The inspector reads the seal temperature from the completed test record, then compares it with the specification."
+     ],
+     "need": [
+      {
+       "re": "[Tt]est record",
+       "label": "写出读取的单据"
+      },
+      {
+       "re": "seal temperature",
+       "label": "写出读取的数据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he inspector read\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：reads"
+      }
+     ],
+     "e": "read sth from the completed test record：单据名要说出来。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "工厂流程",
+     "q": "写一句步骤说明：技术员填写检验记录（inspection record），交给包装组；下一步包装组会从这份记录里读数据。用一般现在时。",
+     "need": [
+      {
+       "re": "[Ii]nspection record",
+       "label": "写出产出的单据名称"
+      },
+      {
+       "re": "(fill|fills|complete|completes|write|writes)",
+       "label": "用一般现在时写这一步做什么"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he technician (fill|complete|write|hand)\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：fills／completes／hands"
+      }
+     ],
+     "model": "The technician fills in the inspection record and hands it to the packing team.",
+     "e": "这一步的产出是 inspection record，下一步才读得到。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Neither the clerk nor the line leaders ___ (have) signed the batch sheet yet.",
+     "a": [
+      "have"
+     ],
+     "e": "neither … nor 按靠近谓语的一项定单复数：line leaders 是复数，用 have（en.3.3.1）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句补上后，这则更正公告才完整？",
+     "o": [
+      "The change applies to orders placed on or after 1 May.",
+      "The packing list is available on the company intranet.",
+      "Please contact the warehouse if you have any questions."
+     ],
+     "a": 0,
+     "why": [
+      "对：替换内容（24, not 20）已经有了，这里补的正是生效时间。",
+      "这句只说文件放在哪儿，读者仍然不知道哪些订单要改。",
+      "这句是客套，没有回答改哪些订单。"
+     ],
+     "lines": [
+      [
+       "The packing list in Section 3 now shows 24 kits per carton, not 20.",
+       "第 3 节的装箱单现在写明每箱 24 套，而不是 20 套。"
+      ],
+      [
+       "______",
+       "______"
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "修改后的数量适用于 5 月 1 日以后下的订单。",
+     "a": [
+      "The revised quantity applies to orders placed on or after 1 May.",
+      "The revised quantity applies to orders placed on or after May 1."
+     ],
+     "need": [
+      {
+       "re": "applies to",
+       "label": "apply to 用第三人称单数"
+      },
+      {
+       "re": "(1 May|May 1)",
+       "label": "写出日期"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he revised quantity apply\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：applies"
+      }
+     ],
+     "e": "on or after + 日期，把生效时间写死。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "采购流程",
+     "q": "写一句步骤说明：这一步要把填好的请购单（requisition）交给采购组，下一步采购组会从这份请购单上读取数量。用一般现在时。",
+     "need": [
+      {
+       "re": "requisition",
+       "label": "写出产出的单据名称"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he (supervisor|clerk|buyer) (complete|sign|send|hand)\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：completes／sends"
+      }
+     ],
+     "model": "The supervisor completes the requisition and sends it to the purchasing team.",
+     "e": "这一步的产出是 requisition，下一步读的就是它。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The seal temperature in Step 6 is 180 °C, not 160 °C.",
+     "ins": "改动只从第 27 批开始，请改写这句公告，把适用范围补上。",
+     "a": [
+      "The seal temperature in Step 6 is 180 °C, not 160 °C, for batch 27 and all later batches.",
+      "The seal temperature in Step 6 is 180 °C, not 160 °C, and the change applies to batch 27 and all later batches."
+     ],
+     "need": [
+      {
+       "re": "[Bb]atch 27",
+       "label": "写明适用批次"
+      },
+      {
+       "re": "[Ll]ater batches",
+       "label": "写明之后各批"
+      }
+     ],
+     "errs": [
+      {
+       "re": "batch 27 and later batch\\b",
+       "hint": "later batches 用复数"
+      }
+     ],
+     "e": "只有替换内容的公告，读者不知道改动从哪批开始。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "2 号线现在应该怎样处理第 20 批的纸箱？",
+     "o": [
+      "不用返工，那批上周已复查合格",
+      "按 180 °C 重新封口",
+      "等质量控制部另行通知"
+     ],
+     "a": 0,
+     "why": [
+      "对：邮件说第 27 批以前的纸箱已复查、全部合格。",
+      "新温度从第 27 批起执行，不追溯。",
+      "邮件已经给出结论，不必再等。"
+     ],
+     "lines": [
+      [
+       "From: Quality Control   To: Line 2",
+       "发件人：质量控制部　收件人：2 号线"
+      ],
+      [
+       "The new seal temperature has been posted at every station. Use it from batch 27 onward. Cartons sealed before batch 27 were checked again last week and all passed.",
+       "新的封口温度已张贴到每个工位，从第 27 批起执行。第 27 批以前封口的纸箱上周已全部复查，全部合格。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句填进第 8 步，第 9 步才有东西可读？",
+     "o": [
+      "The team leader checks the carton count against the draft packing list and approves it.",
+      "The team leader files the draft packing list at the end of the shift.",
+      "The shipping clerk attaches the labels printed in Step 7."
+     ],
+     "a": 0,
+     "why": [
+      "对：这一步产出了 the approved packing list，第 9 步读的正是它。",
+      "归档产不出第 9 步要读的那份单据。",
+      "贴标签不产出装箱单，也不是第 8 步该做的事。"
+     ],
+     "lines": [
+      [
+       "Step 8  ______",
+       "第 8 步 ______"
+      ],
+      [
+       "Step 9  The shipping clerk compares the carton count with the approved packing list before the pallet leaves the dock.",
+       "第 9 步 出货文员在托盘离场前，把箱数与批准后的装箱单核对。"
+      ]
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "流程说明与更正公告",
+     "n": 3,
+     "prompt": "写三条：① 为流程说明补一步，使这一步产出的单据成为下一句所指的输入（下一句是 The label printer reads the count from the approved batch sheet.）；② 为更正公告补一句修订句，同时写明替换内容（X, not Y）和适用批次或生效时间；③ 用本课两个核心词写一句车间通知。",
+     "need": [
+      {
+       "re": "[Bb]atch sheet",
+       "label": "① 写出下一步要读的单据"
+      },
+      {
+       "re": "(not \\d|instead of )",
+       "label": "② 写出被替换的旧值"
+      },
+      {
+       "re": "[Bb]atch \\d+|on or after|from [A-Z]|from \\d",
+       "label": "② 写明适用批次或生效时间"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he line leader (check|approve)\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：checks／approves"
+      },
+      {
+       "re": "batch 27 and later batch\\b",
+       "hint": "later batches 用复数"
+      }
+     ],
+     "model": "① The line leader checks the carton count and approves the batch sheet. ② The seal temperature is 180 °C, not 160 °C, for batch 27 and all later batches. ③ Line 2 assembles the kits and proofreads the batch sheet before each shift.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 补的那一步要产出 the approved batch sheet——这个名字必须在你的句子里第一次出现",
+      "② 修订句两截齐全：X, not Y，加上 batch 27 and all later batches／on or after + 日期",
+      "③ 核心词搭配：assemble the kits／proofread the batch sheet／meet the specification",
+      "时态用一般现在时，主语第三人称单数别漏 -s"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "工作",
+     "q": "迁移：写一句更正公告的修订句，更正你所在部门的一份表格，同时写明替换内容和生效时间。",
+     "need": [
+      {
+       "re": "(not |instead of )",
+       "label": "写出替换内容"
+      },
+      {
+       "re": "(from |on or after|starting )",
+       "label": "写出生效时间"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he (new|correct) (figure|count|quantity) apply\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：applies"
+      }
+     ],
+     "model": "The maximum claim on the expense form is 80 dollars, not 50, for trips starting on or after 1 July.",
+     "e": "替换内容加上生效时间，缺一截读者就没法照做。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Workers ___ the kits on the conveyor belt before the cartons are sealed.",
+     "o": [
+      "assemble",
+      "proofread",
+      "batch"
+     ],
+     "a": 0,
+     "why": [
+      "对：assemble the kits 组装套件。",
+      "proofread 用于校对文字，不能接 the kits。",
+      "batch 是名词，这里需要动词。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪一句填进第 5 步？",
+     "o": [
+      "A technician seals the first carton of the batch and fills in the test record.",
+      "The inspector compares the seal with the specification.",
+      "The technician orders more test records from the office."
+     ],
+     "a": 0,
+     "why": [
+      "对：它产出了第 6 步要读的 the completed test record。",
+      "这是第 6 步之后才做的动作，也不产出记录。",
+      "领记录不等于把记录填好。"
+     ],
+     "lines": [
+      [
+       "Step 5  ______",
+       "第 5 步 ______"
+      ],
+      [
+       "Step 6  The inspector reads the seal temperature from the completed test record.",
+       "第 6 步 检验员从填好的检验记录上读取封口温度。"
+      ]
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "公告",
+     "q": "写一句更正公告的修订句：每箱改成 24 套而不是 20 套，改动适用于 5 月 1 日以后下的订单。",
+     "need": [
+      {
+       "re": "24",
+       "label": "写出新数值"
+      },
+      {
+       "re": "20",
+       "label": "写出旧数值"
+      },
+      {
+       "re": "(1 May|May 1)",
+       "label": "写出生效时间"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he (new|revised) (count|quantity) apply\\b",
+       "hint": "第三人称单数：applies"
+      }
+     ],
+     "model": "The carton count is 24 kits, not 20, for orders placed on or after 1 May.",
+     "e": "替换内容和生效时间两截都在。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Step 2: A technician tests the pump. Step 3: The line leader reads the result from the completed test report and releases the pump.",
+     "ins": "改写第 2 步，让它产出第 3 步要读的东西。",
+     "a": [
+      "A technician tests the pump and fills in the test report.",
+      "A technician tests the pump and completes the test report."
+     ],
+     "need": [
+      {
+       "re": "[Tt]est report",
+       "label": "写出产出的单据"
+      },
+      {
+       "re": "(fill|fills|complete|completes|write|writes)",
+       "label": "写出填写动作"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa] technician (test|fill|complete|write)\\b",
+       "hint": "主语是第三人称单数：tests／fills／completes"
+      }
+     ],
+     "e": "the completed test report 必须在你的句子里被产出。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "车间",
+     "q": "写一句车间通知，用上 batch 和 proofread 两个词。",
+     "need": [
+      {
+       "re": "[Bb]atch",
+       "label": "用 batch"
+      },
+      {
+       "re": "[Pp]roofread",
+       "label": "用 proofread"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Tt]he (clerk|operator) proofread\\b",
+       "hint": "主语是第三人称单数，动词要加 -s：proofreads"
+      }
+     ],
+     "model": "Proofread the batch sheet before the line leader signs it for each batch.",
+     "e": "祈使句里用 proofread 原形；名词 batch 单独出现也算用对。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：快递分拣中心（原文是包装车间）",
+      "q": "Every ___ is weighed again before it leaves the sorting centre.",
+      "o": [
+       "batch",
+       "specification",
+       "prototype"
+      ],
+      "a": 0,
+      "why": [
+       "对：batch 指一批货，every batch 后面用单数谓语。",
+       "specification 是规格，不能称量。",
+       "prototype 是试产件，不是这里计数的单位。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：诊所前台（换一个流程）",
+      "q": "The receptionist ___ (complete) the intake form, and the nurse then reads the insurance number from it.",
+      "a": [
+       "completes"
+      ],
+      "e": "第三人称单数；这一步产出的 intake form 就是下一步要读的东西。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：健身房课表（换领域）",
+      "q": "写一句更正公告：课程改成 18:30 开始而不是 17:30，从 6 月 1 日起的课程适用。",
+      "need": [
+       {
+        "re": "18:30",
+        "label": "写出新时间"
+       },
+       {
+        "re": "(1 June|June 1)",
+        "label": "写出生效时间"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Tt]he class (start|begin)\\b",
+        "hint": "主语是第三人称单数：starts／begins"
+       }
+      ],
+      "model": "The class now starts at 18:30, not 17:30, for sessions from 1 June.",
+      "e": "替换内容和生效时间都要写齐。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：采购部（原文是生产线）",
+      "q": "The supplier replaced the faulty ___ free of charge.",
+      "o": [
+       "component",
+       "specification",
+       "batch"
+      ],
+      "a": 0,
+      "why": [
+       "对：faulty component 有问题的零件。",
+       "specification 是规格文件，不会被替换。",
+       "batch 是被替换零件所在的那批，不是零件本身。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：维修流程",
+      "q": "Step 4: The technician records the readings. Step 5: The supervisor approves the pump based on the signed test report.",
+      "ins": "改写第 4 步，让它产出第 5 步要读的那份单据。",
+      "a": [
+       "The technician records the readings and signs the test report."
+      ],
+      "need": [
+       {
+        "re": "[Tt]est report",
+        "label": "写出产出的单据"
+       },
+       {
+        "re": "[Ss]igns",
+        "label": "写出签字"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Tt]he technician (sign|record)\\b",
+        "hint": "第三人称单数：records／signs"
+       }
+      ],
+      "e": "第 5 步要 the signed test report，第 4 步就得签。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：食堂菜单（换领域）",
+      "q": "写一句更正公告：汤里的盐改成 3 克而不是 5 克，从 7 月 1 日起的菜单适用。",
+      "need": [
+       {
+        "re": "3",
+        "label": "写出新数值"
+       },
+       {
+        "re": "(1 July|July 1)",
+        "label": "写出生效时间"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Tt]he soup (contain|use)\\b",
+        "hint": "第三人称单数：contains／uses"
+       }
+      ],
+      "model": "The soup now contains 3 grams of salt, not 5, on menus from 1 July.",
+      "e": "数值换了，生效时间也要写明。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.5.6",
+   "title": "单元阅读：Revised Procedures for Equipment Loans",
+   "goal": "读懂一份设备借用程序的修订通知，用第 5 课的补步骤句和修订句核对补充与替换是否成立，并能用 booking・tutorial・liability 说清借用流程与责任。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "不新增句型；booking・tutorial・liability 是新核心词；overbooked・facilitate・dependable 只要求读懂。本文是为本课写的设备借用手册修订通知，复习第 5 课的补步骤句（补入的步骤产出后一句用 the 指明的单据）和修订句（替换内容＋生效起点），不重复前五课的核心词和情节。",
+   "read": {
+    "title": "Revised Procedures for Equipment Loans",
+    "lines": [
+     [
+      "From 1 April, the Equipment Services desk will accept loan requests only through the online booking system.",
+      "从 4 月 1 日起，设备服务台只通过在线预约系统受理借用申请。"
+     ],
+     [
+      "Requests sent by email will no longer be processed, and the paper forms have been removed from the counter.",
+      "通过邮件提交的申请将不再受理，纸质表格也已从柜台撤走。"
+     ],
+     [
+      "Under the new procedure, a request must be submitted at least two business days before the equipment is needed.",
+      "按新流程，申请必须在需要设备前至少两个工作日提交。"
+     ],
+     [
+      "The form is short, and it is designed to facilitate approval, not to add paperwork.",
+      "表格很短，目的是便于审批，而不是增加文书工作。"
+     ],
+     [
+      "The system then sends the request to the department supervisor, who has one business day to approve or decline it.",
+      "系统随后把申请转给部门主管，主管有一个工作日决定批准或驳回。"
+     ],
+     [
+      "Once the supervisor has approved the request, the coordinator issues a loan ticket.",
+      "主管批准后，协调员签发借用单。"
+     ],
+     [
+      "The ticket shows the collection time, the item number, and the name of the person allowed to collect the equipment.",
+      "借用单上写明领取时间、物品编号，以及允许领取设备的人名。"
+     ],
+     [
+      "From 1 April, that ticket, not a copy of the approval email, must be shown at the counter.",
+      "从 4 月 1 日起，柜台只认这张借用单，不再接受批准邮件的副本。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Projectors, laptops and cameras may be borrowed for ten business days at most.",
+      "投影仪、笔记本电脑和相机最多可借十个工作日。"
+     ],
+     [
+      "An extension is possible only if the request reaches the coordinator before the return date, not after it.",
+      "只有延期申请在归还日之前送到协调员手上才可能获批，过了归还日就不行。"
+     ],
+     [
+      "Only dependable units are loaned out; anything faulty is sent for repair before it returns to the shelf.",
+      "只借出状况可靠的设备；有故障的设备先送修，修好才放回架上。"
+     ],
+     [
+      "Equipment that comes back late three times in one calendar year leads to a three-month suspension of borrowing rights.",
+      "一个自然年内迟还三次，会被暂停借用权三个月。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "The desk is badly overbooked in the first week of each term, which is why the two-day rule exists.",
+      "每学期第一周柜台预约都排得很满，两天规则正是为此设立的。"
+     ],
+     [
+      "Two groups are exempt from that rule: staff handling a confirmed client emergency and technicians replacing a failed unit in the server room.",
+      "有两类人不受这条规则限制：处理已确认客户紧急事故的员工，以及为机房更换故障设备的技术员。"
+     ],
+     [
+      "In both cases the supervisor may approve the loan the same day, but the reason must be written on the ticket.",
+      "这两种情况下主管可以当天批准，但理由必须写在借用单上。"
+     ],
+     [
+      "That said, the ten-day limit still applies, and the equipment must be returned on time.",
+      "即便如此，十天的期限仍然适用，设备必须按时归还。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Liability for lost or damaged items rests with the department that borrowed them, not with the individual member of staff.",
+      "设备丢失或损坏的责任由借用的部门承担，不由个人承担。"
+     ],
+     [
+      "The revised rules apply to every request submitted on or after 1 April, not to loans already approved under the old system.",
+      "修订后的规定适用于 4 月 1 日及以后提交的每一项申请，不适用于旧制度下已批准的借用。"
+     ],
+     [
+      "A two-minute tutorial on the booking system is on the Equipment Services page.",
+      "设备服务页面上有一段两分钟的预约系统教学视频。"
+     ],
+     [
+      "Anyone holding an open loan may keep the equipment until the agreed return date.",
+      "已经借出、尚未归还的设备，可以按原定归还日期继续使用。"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "用 booking・tutorial・liability 说清借用流程与责任"
+    },
+    {
+     "id": "B",
+     "can": "判断补入的步骤是否正好产出后一句用 the 指明的单据或数据"
+    },
+    {
+     "id": "C",
+     "can": "判断修订句是否同时写明替换内容和生效起点"
+    }
+   ],
+   "core": [
+    "booking",
+    "tutorial",
+    "liability"
+   ],
+   "gloss": [
+    "overbooked",
+    "dependable",
+    "facilitate"
+   ],
+   "points": [
+    "内容：4 月 1 日起只通过在线预约系统受理 → 邮件与纸质表格停用 → 至少提前两个工作日提交 → 主管一个工作日内批准或驳回 → 协调员签发借用单 → 4 月 1 日起柜台只认借用单、不认邮件副本 → 借期十个工作日，延期须在归还日前申请 → 一年内迟还三次暂停借用权三个月 → 首周预约排满 → 两类豁免可当天批准，但十天期限仍适用 → 丢失损坏由借用部门负责 → 新规只管 4 月 1 日及以后提交的申请 → 两分钟教学视频 → 旧借用按原定日期归还。",
+    "词：booking（the online booking system／make a booking）・tutorial（a two-minute tutorial）・liability（liability for … rests with …）。",
+    "句型 B：补步骤句——先看后一句用 the 指明的单据或数据，补入的这一步必须正好产出它，名称对得上，顺序不能提前。",
+    "句型 C：修订句两截——替换成什么（X, not Y）＋从哪儿开始算（From 1 April／on or after 1 April）；缺一截就是干扰项。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The new system has been running for a year, but the old forms ___ sit in the cupboard.（第 1 课）",
+     "o": [
+      "still",
+      "even",
+      "otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对。still 表示在新系统上线之后，旧表格留在柜子里这个状态仍然继续。",
+      "even 放在被突出的对象前，本句没有「连……也」的意思。",
+      "otherwise 引出「否则会怎样」的后果，后面要接结果。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Two systems were reviewed, the paper form and the online portal. ___ was approved first.（第 2 课）",
+     "o": [
+      "The latter",
+      "The former",
+      "The latest"
+     ],
+     "a": 0,
+     "why": [
+      "对。the latter 指后出现的 online portal。",
+      "the former 指先出现的 paper form，与 approved first 的指向相反。",
+      "the latest 指时间上最新的一个，不能用来回指前文两项中的后一项。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Projectors and laptops may be kept for ten and five days ___.（第 3 课）",
+     "o": [
+      "respectively",
+      "respectfully",
+      "respectively speaking"
+     ],
+     "a": 0,
+     "why": [
+      "对。respectively 把十天和五天按顺序配给投影仪和笔记本电脑。",
+      "respectfully 是「恭敬地」，与顺序配对无关。",
+      "英语中不说 respectively speaking。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "从 4 月 1 日起，员工怎样提交设备借用申请？",
+     "o": [
+      "只能通过在线预约系统",
+      "把纸质表格交到柜台",
+      "发邮件给设备服务台"
+     ],
+     "a": 0,
+     "why": [
+      "对。通知写明只接受通过在线预约系统提交的申请。",
+      "纸质表格已从柜台撤走。",
+      "邮件申请将不再受理。"
+     ],
+     "lines": [
+      [
+       "From 1 April, the Equipment Services desk will accept loan requests only through the online booking system.",
+       "从 4 月 1 日起，设备服务台只通过在线预约系统受理借用申请。"
+      ],
+      [
+       "Requests sent by email will no longer be processed, and the paper forms have been removed from the counter.",
+       "通过邮件提交的申请将不再受理，纸质表格也已从柜台撤走。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "申请必须提前多久提交？由谁批准或驳回？",
+     "o": [
+      "至少提前两个工作日；部门主管",
+      "至少提前一周；设备协调员",
+      "当天提交即可；柜台职员"
+     ],
+     "a": 0,
+     "why": [
+      "对。系统把申请转给部门主管，主管有一个工作日决定批准或驳回。",
+      "原文是 two business days，不是一周。",
+      "原文要求至少两个工作日，且审批人是主管。"
+     ],
+     "lines": [
+      [
+       "Under the new procedure, a request must be submitted at least two business days before the equipment is needed.",
+       "按新流程，申请必须在需要设备前至少两个工作日提交。"
+      ],
+      [
+       "The system then sends the request to the department supervisor, who has one business day to approve or decline it.",
+       "系统随后把申请转给部门主管，主管有一个工作日决定批准或驳回。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "设备最多可借多久？一年内迟还三次会怎样？",
+     "o": [
+      "十个工作日；暂停借用权三个月",
+      "十个工作日；罚三个月工资",
+      "一个月；永久取消借用资格"
+     ],
+     "a": 0,
+     "why": [
+      "对。借期上限是十个工作日，迟还三次导致三个月的暂停。",
+      "原文是暂停借用权，不是罚款。",
+      "借期是十个工作日，不是一个月；后果是暂停三个月，不是永久取消。"
+     ],
+     "lines": [
+      [
+       "Projectors, laptops and cameras may be borrowed for ten business days at most.",
+       "投影仪、笔记本电脑和相机最多可借十个工作日。"
+      ],
+      [
+       "An extension is possible only if the request reaches the coordinator before the return date, not after it.",
+       "只有延期申请在归还日之前送到协调员手上才可能获批，过了归还日就不行。"
+      ],
+      [
+       "Equipment that comes back late three times in one calendar year leads to a three-month suspension of borrowing rights.",
+       "一个自然年内迟还三次，会被暂停借用权三个月。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "修订后的规定适用于哪些借用？",
+     "o": [
+      "4 月 1 日及以后提交的申请",
+      "旧制度下已经批准的借用",
+      "所有尚未归还的设备"
+     ],
+     "a": 0,
+     "why": [
+      "对。on or after 1 April 划出起算点，not to loans already approved 排除旧借用。",
+      "原文明确说 not to loans already approved under the old system。",
+      "旧借用可以按原定日期继续使用，不在新规范围内。"
+     ],
+     "lines": [
+      [
+       "The revised rules apply to every request submitted on or after 1 April, not to loans already approved under the old system.",
+       "修订后的规定适用于 4 月 1 日及以后提交的每一项申请，不适用于旧制度下已批准的借用。"
+      ],
+      [
+       "Anyone holding an open loan may keep the equipment until the agreed return date.",
+       "已经借出、尚未归还的设备，可以按原定归还日期继续使用。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«The ticket shows the collection time…» 里的 The ticket 指什么？",
+     "o": [
+      "上一句由协调员签发的借用单",
+      "邮件的副本",
+      "员工提交的申请"
+     ],
+     "a": 0,
+     "why": [
+      "对。上一句已经说出 a loan ticket，这一句用 the 回指同一份单据。",
+      "邮件副本恰恰是 4 月 1 日起不再被接受的东西。",
+      "申请是 request，借用单是 ticket，两者不是一回事。"
+     ],
+     "lines": [
+      [
+       "Once the supervisor has approved the request, the coordinator issues a loan ticket.",
+       "主管批准后，协调员签发借用单。"
+      ],
+      [
+       "The ticket shows the collection time, the item number, and the name of the person allowed to collect the equipment.",
+       "借用单上写明领取时间、物品编号，以及允许领取设备的人名。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«From 1 April, that ticket, not a copy of the approval email, must be shown at the counter.» 这句改了什么？",
+     "o": [
+      "从 4 月 1 日起，柜台认借用单，不再认邮件副本",
+      "从 4 月 1 日起，邮件副本可以代替借用单",
+      "所有旧借用都要补交借用单"
+     ],
+     "a": 0,
+     "why": [
+      "对。not 前面的 ticket 是新做法，not 后面是被替换掉的旧做法，From 1 April 是起算点。",
+      "not 后面才是被替换掉的旧做法，说明邮件副本不再被接受。",
+      "这句只管 4 月 1 日起的领取，旧借用按原规定处理。"
+     ],
+     "lines": [
+      [
+       "From 1 April, that ticket, not a copy of the approval email, must be shown at the counter.",
+       "从 4 月 1 日起，柜台只认这张借用单，不再接受批准邮件的副本。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "补步骤句：让后一句的 the 有东西可指",
+     "ask": {
+      "t": "c",
+      "q": "后一句是 The signed form goes to the coordinator. 空格应补哪一句？",
+      "o": [
+       "The supervisor signs the request form.",
+       "The coordinator files the request.",
+       "The equipment is collected at the desk."
+      ],
+      "a": 0,
+      "why": [
+       "对。这一步产出的 signed form 正是后一句用 the 指明的对象。",
+       "归档不会产出签名表格，后一句的 The signed form 就没有来源。",
+       "领取设备发生在批准之后，也不产出签名表格。"
+      ]
+     },
+     "body": [
+      "先看空格后一句里带 the 的单据或数据（the ticket、the signed form、the batch sheet）——那就是补入的这一步必须产出的东西。",
+      "补进去的步骤要写明谁做什么、产出什么，产出的名称要与后一句的 the 短语对得上。",
+      "顺序不能提前：产出单据的步骤要排在「出示、签字、核对」之前。"
+     ],
+     "ex": [
+      [
+       "The coordinator issues a loan ticket. The ticket shows the collection time.",
+       "协调员签发借用单。借用单上写着领取时间。"
+      ],
+      [
+       "The system generates a weekly report. The report goes to every supervisor.",
+       "系统生成每周报告。报告发给每位主管。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "修订句：换成什么 + 从哪儿开始算",
+     "ask": {
+      "t": "c",
+      "q": "哪一句把两截都写全了？",
+      "o": [
+       "From 1 April, that ticket, not a copy of the email, must be shown.",
+       "The ticket must be shown at the counter.",
+       "From 1 April, the procedure changes."
+      ],
+      "a": 0,
+      "why": [
+       "对。替换内容（ticket, not a copy of the email）和生效起点（From 1 April）都在。",
+       "缺生效起点，读者不知道邮件副本哪天起不再被接受。",
+       "缺替换内容，读者不知道改的是哪一项。"
+      ]
+     },
+     "body": [
+      "修订句要有两截：替换成什么（X, not Y）＋从哪儿开始算（From 1 April／on or after 1 April／batch 27 and all later batches）。",
+      "只有 X, not Y，读者不知道旧做法哪天作废；只有日期，读者不知道改了什么。",
+      "缺一截的选项就是干扰项；新做法写在 not 前面，旧做法写在 not 后面。"
+     ],
+     "ex": [
+      [
+       "From 1 April, that ticket, not a copy of the approval email, must be shown at the counter.",
+       "从 4 月 1 日起，柜台只认借用单，不认邮件副本。"
+      ],
+      [
+       "The new label, not the old sticker, applies to batch 27 and all later batches.",
+       "新标签适用于第 27 批及以后各批，旧贴纸不再使用。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Requests must go through the online ___ system, so the desk can see them in advance.",
+      "o": [
+       "booking",
+       "tutorial",
+       "liability"
+      ],
+      "a": 0,
+      "why": [
+       "对。预约用 booking，online booking system 就是在线预约系统。",
+       "tutorial 是教学视频或指南。",
+       "liability 是责任，与提交申请的渠道无关。"
+      ]
+     },
+     "body": [
+      "<b>booking</b>（预约：make a booking／the online booking system）。",
+      "<b>tutorial</b>（简短的教学视频或指南：a two-minute tutorial on the booking system）。",
+      "<b>liability</b>（责任：liability for lost or damaged items rests with the department）。"
+     ],
+     "ex": [
+      [
+       "A two-minute tutorial on the booking system is on the Equipment Services page.",
+       "设备服务页面上有一段两分钟的预约系统教学视频。"
+      ],
+      [
+       "Liability for lost items rests with the borrowing department.",
+       "丢失物品的责任由借用的部门承担。"
+      ]
+     ],
+     "err": [
+      [
+       "Liability of lost items rests with the department.",
+       "Liability for lost items rests with the department.",
+       "liability 后用 for"
+      ],
+      [
+       "I made a book for the meeting room.",
+       "I made a booking for the meeting room.",
+       "预约是 booking"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The coordinator checks the request, ___. 后一句是 The approval note goes to the requester. 空格应补哪一句？",
+     "o": [
+      "and writes an approval note",
+      "and prints a return label",
+      "and watches the tutorial"
+     ],
+     "a": 0,
+     "why": [
+      "对。这一步写出的 approval note 正是后一句用 the 指明的对象。",
+      "return label 与后一句的 approval note 不是同一个东西。",
+      "看教学视频不产出任何单据，后一句的 the 就没有来源。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "这句修订写全了哪两截？",
+     "o": [
+      "生效起点 on or after 1 April，以及不适用的旧借用",
+      "只写了生效日期",
+      "只写了旧借用不受影响"
+     ],
+     "a": 0,
+     "why": [
+      "对。前半句划出起算时间，后半句用 not 排除旧借用。",
+      "除了日期，后半句还写了 not to loans already approved。",
+      "除了旧借用，前半句还写了 on or after 1 April。"
+     ],
+     "lines": [
+      [
+       "The revised rules apply to every request submitted on or after 1 April, not to loans already approved under the old system.",
+       "修订后的规定适用于 4 月 1 日及以后提交的每一项申请，不适用于旧制度下已批准的借用。"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Every request must be made through the online ___ system.（预约）",
+     "a": [
+      "booking"
+     ],
+     "e": "booking：online booking system。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A two-minute ___ on the booking system explains each step.（教学视频）",
+     "a": [
+      "tutorial"
+     ],
+     "e": "tutorial。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "From 1 April, a copy of the approval email, not the printed ticket, must be shown at the counter.",
+     "ins": "改成：4 月 1 日起柜台认借用单，不认邮件副本",
+     "a": [
+      "From 1 April, the printed ticket, not a copy of the approval email, must be shown at the counter."
+     ],
+     "need": [
+      {
+       "re": "[Tt]icket, not",
+       "label": "新做法在前，旧做法写在 not 后面"
+      }
+     ],
+     "errs": [
+      {
+       "re": "email, not the (printed )?ticket",
+       "hint": "新的做法写在 not 前面"
+      }
+     ],
+     "e": "the ticket, not a copy of the approval email。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Once the supervisor has approved the request, the request is closed in the system. The ticket shows the collection time.",
+     "ins": "改写第一步，使后一句的 The ticket 有先行对象",
+     "a": [
+      "Once the supervisor has approved the request, the coordinator issues a loan ticket."
+     ],
+     "need": [
+      {
+       "re": "issues a loan ticket",
+       "label": "写出产出 ticket 的这一步"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(closed|closes) (in )?the system",
+       "hint": "关闭申请不产出 ticket"
+      }
+     ],
+     "e": "the coordinator issues a loan ticket。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "From 1 April, that ticket, not a copy of the approval email, must be shown at the counter.",
+     "zh": "从 4 月 1 日起，柜台只认借用单，不认邮件副本。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "员工必须通过在线预约系统提交申请。",
+     "a": [
+      "Staff must submit requests through the online booking system.",
+      "Employees must submit their requests through the online booking system.",
+      "All staff must submit requests through the online booking system."
+     ],
+     "need": [
+      {
+       "re": "booking system",
+       "label": "用 booking"
+      },
+      {
+       "re": "[Ss]ubmit",
+       "label": "submit"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(through|on) the online book system",
+       "hint": "预约系统是 booking system"
+      }
+     ],
+     "e": "booking system。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "设备管理",
+     "q": "写一句：设备丢失或损坏的责任由借用的部门承担，不由个人承担。用 liability。",
+     "need": [
+      {
+       "re": "[Ll]iability",
+       "label": "用 liability"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ll]iability (of|on|about)\\b",
+       "hint": "liability 后用 for"
+      },
+      {
+       "re": "[Ll]iability for [^.]{0,60}\\brest with\\b",
+       "hint": "主语 liability 是单数，谓语用 rests"
+      }
+     ],
+     "model": "Liability for lost or damaged equipment rests with the borrowing department, not with the individual member of staff.",
+     "e": "liability for … rests with …。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Liability ___ lost or damaged items rests with the borrowing department.",
+     "a": [
+      "for"
+     ],
+     "e": "liability for + 事项。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "___ the technicians in the server room must return the equipment within ten days.（第 1 课）",
+     "o": [
+      "Even",
+      "Still",
+      "Otherwise"
+     ],
+     "a": 0,
+     "why": [
+      "对。even 放在被突出的对象前：连最可能被网开一面的技术员也要遵守。",
+      "still 说状态延续，不能这样引出对象。",
+      "otherwise 引出「否则」的后果，后面要接结果。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "流程说明",
+     "q": "写一句：主管批准申请后，协调员签发借用单，好让下一句的 The ticket 有先行对象。",
+     "need": [
+      {
+       "re": "loan ticket",
+       "label": "产出 loan ticket"
+      },
+      {
+       "re": "[Ii]ssue|generate|print",
+       "label": "写明签发的动作"
+      }
+     ],
+     "errs": [
+      {
+       "re": "borrow a loan ticket",
+       "hint": "ticket 用 issue"
+      },
+      {
+       "re": "[Ll]oan ticket (is )?(written|watched)",
+       "hint": "ticket 是签发出来的"
+      }
+     ],
+     "model": "Once the supervisor has approved the request, the coordinator issues a loan ticket.",
+     "e": "issues a loan ticket。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "新规定只适用于 4 月 1 日及以后提交的申请。",
+     "a": [
+      "The new rules apply only to requests submitted on or after 1 April.",
+      "The revised rules apply only to requests submitted on or after 1 April.",
+      "The new rules apply only to applications submitted on or after 1 April."
+     ],
+     "need": [
+      {
+       "re": "on or after 1 April",
+       "label": "生效起点用 on or after"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(in|at|from) or after 1 April",
+       "hint": "日期用 on or after"
+      },
+      {
+       "re": "appl(y|ies) for (requests|applications)",
+       "hint": "apply to + 对象"
+      }
+     ],
+     "e": "on or after 1 April。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The ticket must be shown at the counter. Once the supervisor has approved the request, the coordinator issues a loan ticket.",
+     "ins": "调整顺序：先签发借用单，再出示",
+     "a": [
+      "Once the supervisor has approved the request, the coordinator issues a loan ticket. The ticket must be shown at the counter."
+     ],
+     "need": [
+      {
+       "re": "issues a loan ticket[\\s\\S]*shown at the counter",
+       "label": "先签发，后出示"
+      }
+     ],
+     "errs": [
+      {
+       "re": "shown at the counter[\\s\\S]*issues a loan ticket",
+       "hint": "先签发借用单，再写出示"
+      }
+     ],
+     "e": "先签发，再出示。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "按通知，哪两类人可以当天获批？",
+     "o": [
+      "处理已确认客户紧急事故的员工，以及为机房更换故障设备的技术员",
+      "每学期第一周提交申请的所有员工",
+      "只借投影仪和笔记本电脑的员工"
+     ],
+     "a": 0,
+     "why": [
+      "对。这两类不受两天规则限制，主管可以当天批准。",
+      "第一周只是预约量过大，通知并没有免除两天的规定。",
+      "豁免与借什么设备无关。"
+     ],
+     "lines": [
+      [
+       "The desk is badly overbooked in the first week of each term, which is why the two-day rule exists.",
+       "每学期第一周柜台预约都排得很满，两天规则正是为此设立的。"
+      ],
+      [
+       "Two groups are exempt from that rule: staff handling a confirmed client emergency and technicians replacing a failed unit in the server room.",
+       "有两类人不受这条规则限制：处理已确认客户紧急事故的员工，以及为机房更换故障设备的技术员。"
+      ],
+      [
+       "That said, the ten-day limit still applies, and the equipment must be returned on time.",
+       "即便如此，十天的期限仍然适用，设备必须按时归还。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句<b>不能</b>用？",
+     "o": [
+      "The revised rule applies to all loans, not only requests submitted on or after 1 April.",
+      "On or after 1 April, that ticket, not a copy of the email, must be shown.",
+      "A loan ticket, not an approval email, is required at the counter."
+     ],
+     "a": 0,
+     "why": [
+      "对。not only 把范围说反了：新规只管 4 月 1 日及以后提交的申请。",
+      "正确：替换内容和生效起点都在。",
+      "正确：新做法在前，旧做法写在 not 后面。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "设备服务通知",
+     "n": 3,
+     "prompt": "以设备服务台的名义写三句通知：① 说明 4 月 1 日起只通过在线预约系统受理申请（用 booking）② 补一步：主管批准后协调员签发借用单，并使下一句的 The ticket 有所指 ③ 写明丢失或损坏的责任由借用的部门承担（用 liability）。",
+     "need": [
+      {
+       "re": "[Bb]ooking",
+       "label": "① booking"
+      },
+      {
+       "re": "[Ii]ssue|generate|print",
+       "label": "② 写出签发的动作"
+      },
+      {
+       "re": "ticket",
+       "label": "② ticket"
+      },
+      {
+       "re": "[Ll]iability",
+       "label": "③ liability"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ll]iability (of|on|about)\\b",
+       "hint": "liability for + 事项"
+      },
+      {
+       "re": "booking (of|for) system",
+       "hint": "booking system"
+      },
+      {
+       "re": "[Ll]iability for [^.]{0,60}\\brest with\\b",
+       "hint": "谓语用 rests"
+      }
+     ],
+     "model": "①From 1 April, requests will be accepted only through the online booking system. ②Once the supervisor has approved the request, the coordinator issues a loan ticket. ③Liability for lost or damaged equipment rests with the borrowing department.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 4 月 1 日起只通过 online booking system 受理",
+      "② 补入的步骤要产出 loan ticket，下一句的 The ticket 才对得上",
+      "③ liability for … rests with …（rests 是单数）",
+      "三句都用现在时，语气一致"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "更正通知",
+     "q": "迁移：写一句更正通知——从 9 月 1 日起，用新的申请编号，不再用旧编号。用 From… 或 On or after… 开头，并用 X, not Y。",
+     "need": [
+      {
+       "re": "(From|On or after|Effective) 1 September",
+       "label": "生效起点"
+      },
+      {
+       "re": "[Nn]ot (the )?(old|previous|former)",
+       "label": "旧做法写在 not 后面"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Nn]ot (the )?(new|revised|updated)",
+       "hint": "新的在前，旧的写在 not 后面"
+      }
+     ],
+     "model": "From 1 September, the new request number, not the old one, must be used on every form.",
+     "e": "From 1 September … , not the old …"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句用对了本课的词？",
+     "o": [
+      "Liability for lost items rests with the borrowing department.",
+      "Liability of lost items rests with the borrowing department.",
+      "I made a book for the meeting room."
+     ],
+     "a": 0,
+     "why": [
+      "对。liability for + 事项，rests with + 承担者。",
+      "liability 后用 for，不用 of。",
+      "预约是 make a booking。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "后一句是 The approval note is filed with the request. 空格应补哪一句？",
+     "o": [
+      "The supervisor writes an approval note.",
+      "The request is declined.",
+      "The equipment is returned late."
+     ],
+     "a": 0,
+     "why": [
+      "对。这一步写出的 approval note 正是后一句用 the 指明的对象。",
+      "申请被驳回不产出 approval note，后一句的 the 就没有来源。",
+      "迟还发生在归还环节，与 approval note 无关。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The ticket must be shown at the counter. Once the supervisor has approved the request, the coordinator issues a loan ticket.",
+     "ins": "调整顺序：先签发借用单，再出示",
+     "a": [
+      "Once the supervisor has approved the request, the coordinator issues a loan ticket. The ticket must be shown at the counter.",
+      "After the supervisor approves the request, the coordinator issues a loan ticket. The ticket must be shown at the counter."
+     ],
+     "need": [
+      {
+       "re": "issues a loan ticket[\\s\\S]*shown at the counter",
+       "label": "先签发，后出示"
+      }
+     ],
+     "errs": [
+      {
+       "re": "shown at the counter[\\s\\S]*issues a loan ticket",
+       "hint": "先签发借用单，再写出示"
+      }
+     ],
+     "e": "先签发，再出示。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "更正公告",
+     "q": "写一句更正公告：从 10 月 1 日起，提交新版的登记表，不再用旧版。用 From… 开头，并用 X, not Y。",
+     "need": [
+      {
+       "re": "(From|On or after|Effective) 1 October",
+       "label": "生效起点"
+      },
+      {
+       "re": "[Nn]ot (the )?(old|previous|former)",
+       "label": "旧版写在 not 后面"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Nn]ot (the )?(new|revised)",
+       "hint": "新版在前，旧版写在 not 后面"
+      }
+     ],
+     "model": "From 1 October, the revised registration form, not the old version, must be submitted.",
+     "e": "From 1 October … , not the old version"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "新同事",
+     "q": "写一句：建议新同事先看预约系统上的两分钟教学视频。用 tutorial。",
+     "need": [
+      {
+       "re": "[Tt]utorial",
+       "label": "用 tutorial"
+      }
+     ],
+     "errs": [
+      {
+       "re": "listen (the|a) tutorial",
+       "hint": "看视频用 watch the tutorial"
+      }
+     ],
+     "model": "New staff should watch the two-minute tutorial on the booking system before they book any equipment.",
+     "e": "tutorial on the booking system。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "哪一句用对了本课的词？",
+      "o": [
+       "Watch the two-minute tutorial on the booking system first.",
+       "Watch the two-minute booking on the tutorial system first.",
+       "Watch the two-minute liability on the booking system first."
+      ],
+      "a": 0,
+      "why": [
+       "对。tutorial 是教学视频，on the booking system 说明内容。",
+       "booking 是预约，不是视频。",
+       "liability 是责任，不能看。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：给新同事的提示"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The signed form goes to the coordinator. Once the supervisor has approved the request, the request is closed in the system.",
+      "ins": "改写第二步，使 The signed form 有先行对象",
+      "a": [
+       "Once the request has been approved, the supervisor signs the request form."
+      ],
+      "need": [
+       {
+        "re": "signs? the (request )?form",
+        "label": "产出签名表格"
+       }
+      ],
+      "errs": [
+       {
+        "re": "(closed|closes) (in )?the system",
+        "hint": "关闭申请不产出签名表格"
+       }
+      ],
+      "e": "signs the request form。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：办公用品",
+      "q": "写一句更正通知：从 3 月 1 日起，用新的领用单，不再用旧的。用 From… 开头。",
+      "need": [
+       {
+        "re": "(From|On or after|Effective) 1 March",
+        "label": "生效起点"
+       },
+       {
+        "re": "[Nn]ot (the )?(old|previous|former)",
+        "label": "旧单写在 not 后面"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Nn]ot (the )?(new|revised)",
+        "hint": "新的在前，旧的写在 not 后面"
+       }
+      ],
+      "model": "From 1 March, the new requisition form, not the old one, must be used.",
+      "e": "From 1 March … , not the old one"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Liability for damage ___ with the department that borrowed the equipment.",
+      "o": [
+       "rests",
+       "rest",
+       "is resting"
+      ],
+      "a": 0,
+      "why": [
+       "对。主语 liability 是单数，用 rests。",
+       "rest 与单数主语不一致。",
+       "这里说的是规定，不用进行时。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：设备管理规定"
+     },
+     {
+      "t": "c",
+      "q": "哪一句补对了步骤？",
+      "o": [
+       "The coordinator issues a loan ticket. The ticket shows the collection time.",
+       "The coordinator issues a loan ticket. The request shows the collection time.",
+       "The request is closed. The ticket shows the collection time."
+      ],
+      "a": 0,
+      "why": [
+       "对。后一句的 The ticket 回指前一句签发的借用单。",
+       "后一句换成 The request，就与前一步产出的 ticket 对不上。",
+       "关闭申请不产出 ticket，后一句的 the 没有来源。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：流程说明"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：培训通知",
+      "q": "写一句：从 6 月 1 日起，所有新员工都要看在线安全培训视频，不再参加现场课。用 From… 开头，并用 X, not Y。",
+      "need": [
+       {
+        "re": "(From|On or after|Effective) 1 June",
+        "label": "生效起点"
+       },
+       {
+        "re": "[Nn]ot (the )?(old|physical|in-person|classroom)",
+        "label": "旧做法写在 not 后面"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Nn]ot (the )?(new|online|revised)",
+        "hint": "新的在前，旧的写在 not 后面"
+       }
+      ],
+      "model": "From 1 June, the online safety tutorial, not the classroom session, is required for all new staff.",
+      "e": "From 1 June … , not the classroom session"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,6692 @@
+{
+ "id": "en.4.3",
+ "title": "长篇阅读与论证",
+ "goal": "在长篇学术与评论阅读中，对读引言与结论提取保留研究对象和适用范围的中心论点、标注段落论证功能、为证据匹配主张并补出隐含前提、区分独立与合用理由、识别术语概念漂移与构造反例，并写出保留让步与条件的论证摘要。",
+ "lessons": [
+  {
+   "id": "en.4.3.1",
+   "title": "Where the Thesis Lives",
+   "goal": "读一篇关于市中心高峰拥堵费的政策评论，对读引言与结论选出保留研究对象和适用范围的中心论点，给关键段落标注界定问题、给出理由和回应异议等论证功能；用对 essay・introduction・logic・confront・resistance・foundation。",
+   "pre": [
+    "en.4.1.5：用 the scope of the findings is limited to X 说明结论的适用范围",
+    "en.4.2.5：核对研究对象与条件，识别具体主张"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：对读引言与结论，选出同时保留研究对象和适用范围的中心论点，排除扩大范围或丢掉限定条件的概括。要点 C：给关键段落标注其论证功能，包括界定问题（defining the problem）、给出理由（giving a reason）和回应异议（addressing an objection）。不涉及隐含前提补全（见 4.3.2）和论证图绘制（见 4.3.3）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 essay・introduction・logic・confront・resistance・foundation"
+    },
+    {
+     "id": "B",
+     "can": "对读引言与结论，选出保留研究对象和适用范围的中心论点"
+    },
+    {
+     "id": "C",
+     "can": "给关键段落标注界定问题、给出理由或回应异议等论证功能"
+    }
+   ],
+   "core": [
+    "essay",
+    "introduction",
+    "logic",
+    "confront",
+    "resistance",
+    "foundation"
+   ],
+   "gloss": [
+    "commuter",
+    "council",
+    "highway"
+   ],
+   "points": [
+    "词：essay（评论／论文：a policy essay）・introduction（引言：in the introduction）・logic（逻辑：the logic of the argument）・confront（直面／应对：confront a problem / an objection）・resistance（阻力／反对：face strong resistance）・foundation（基础／依据：lay the foundation for）。",
+    "要点 B（中心论点）：对读引言和结论，提取两处共同锁定的「研究对象」和「适用范围／条件」，排除删掉限定词（如把高峰期市中心泛化成全市全天）或只抓局部例子的选项。",
+    "要点 C（段落论证功能）：界定问题（defining the problem）说明现状缺口或争议焦点；给出理由（giving a reason）提供支撑中心论点的机制或证据；回应异议（addressing an objection）先引出反对意见再说明如何缓解或反驳。",
+    "读懂：commuter（通勤者）・council（市议会）・highway（主干道／高速公路）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«The scope of the findings is limited to downtown offices.» 这句话限定了什么？",
+     "o": [
+      "结论只适用于市中心办公区",
+      "结论适用于全国所有企业",
+      "研究没有得出任何结论"
+     ],
+     "a": 0,
+     "why": [
+      "对，limited to 明确标出了适用范围。",
+      "超出了 downtown offices 的范围。",
+      "句子说的是范围有限，不是没有结论。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The scope of the recommendation is ___ to weekday peak hours.",
+     "a": [
+      "limited",
+      "restricted"
+     ],
+     "e": "be limited / restricted to 表示适用范围限于某条件。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "判断两项研究是否可比时，第一步应核对什么？",
+     "o": [
+      "研究对象、指标和条件",
+      "文章的字数和标题长度",
+      "作者的国籍"
+     ],
+     "a": 0,
+     "why": [
+      "对，先核对对象、指标和条件是否一致。",
+      "字数与可比性无关。",
+      "与论证本身无关。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "引言段主要在做哪件事？",
+     "o": [
+      "界定高峰拥堵问题并限定讨论范围",
+      "列出所有城市的地铁票价",
+      "反驳市议会的预算报告"
+     ],
+     "a": 0,
+     "why": [
+      "对，先交代核心问题，再把对象限定在市中心高峰期私家车。",
+      "文中未提地铁票价。",
+      "文中未反驳预算报告。"
+     ],
+     "lines": [
+      [
+       "Introduction: In this essay, I examine whether the city council should introduce peak-hour congestion tolls on the central highway.",
+       "引言：在这篇评论中，我探讨市议会是否应在市中心主干道推行高峰期拥堵费。"
+      ],
+      [
+       "Every weekday morning, private cars clog the downtown corridor, delaying buses and emergency vehicles alike.",
+       "每个工作日上午，私家车都会堵死市中心走廊，既延误公交车，也延误应急车辆。"
+      ],
+      [
+       "The proposal discussed here applies only to private vehicles entering the central district between 7:00 and 9:30 a.m.",
+       "本文讨论的方案仅适用于上午 7:00 至 9:30 进入市中心的私家车。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这一段在全文论证中起什么作用？",
+     "o": [
+      "给出支持收费方案的核心理由",
+      "总结全文结论",
+      "提出一条反对意见"
+     ],
+     "a": 0,
+     "why": [
+      "对，说明收费背后的经济学逻辑及预期效果，属于给出理由。",
+      "这是正文论证段，不是结论。",
+      "本段在支持方案，不是提异议。"
+     ],
+     "lines": [
+      [
+       "The logic behind peak-hour pricing is straightforward: drivers rarely pay the full cost of the delays they impose on other commuters.",
+       "高峰定价背后的逻辑很直接：驾车者很少为自己给其他通勤者造成的延误支付全部成本。"
+      ],
+      [
+       "By charging a modest fee during the busiest hours, the city creates a financial incentive to shift flexible trips or switch to rail.",
+       "在最繁忙的时段收取适度费用，城市就能形成经济激励，促使弹性出行错峰或改乘轨道交通。"
+      ],
+      [
+       "Evidence from two comparable port cities provides a solid foundation for expecting a 15 percent drop in morning traffic.",
+       "来自两座可比港口城市的证据为“早高峰车流下降 15%”的预期奠定了坚实基础。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者如何处理低收入通勤者的顾虑？",
+     "o": [
+      "正面回应异议，并提出收入补贴方案",
+      "认为这一顾虑不值得讨论",
+      "把低收入群体排除在文章之外"
+     ],
+     "a": 0,
+     "why": [
+      "对，先承认阻力存在，再用定向补贴回应异议。",
+      "作者明确说必须直面这种阻力。",
+      "作者专门讨论了如何减轻对他们的负担。"
+     ],
+     "lines": [
+      [
+       "Any toll plan will face strong resistance from commuters who argue that flat fees hit lower-income workers hardest.",
+       "任何收费方案都会遭到通勤者的强烈反对，他们认为统一收费对低收入劳动者打击最大。"
+      ],
+      [
+       "To confront this objection directly, the council can dedicate toll revenue to discounted transit passes for eligible households.",
+       "为了直接回应这一异议，市议会可将收费收入专门用于为符合条件的家庭提供折扣公交卡。"
+      ],
+      [
+       "Such targeted relief addresses fairness without weakening the peak-hour signal.",
+       "这种定向减免既回应了公平关切，又不会削弱高峰定价的调节信号。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "结论段怎样呼应引言的限定范围？",
+     "o": [
+      "重申只针对市中心工作日早高峰私家车",
+      "把方案扩大到全城全天所有车辆",
+      "放弃收费并改建高速公路"
+     ],
+     "a": 0,
+     "why": [
+      "对，结论再次限定了 central highway、weekday morning peak 和 private cars。",
+      "结论没有扩大范围。",
+      "结论仍支持有条件推行收费。"
+     ],
+     "lines": [
+      [
+       "Conclusion: Peak-hour tolls are not a cure-all for regional traffic, nor should they be applied around the clock.",
+       "结论：高峰拥堵费不是区域交通的万能药，也不应全天候实施。"
+      ],
+      [
+       "However, when limited to private cars on the central highway during the weekday morning peak—and paired with transit subsidies—the policy offers a practical way to restore reliable travel times.",
+       "不过，只要限定在工作日早高峰进入市中心主干道的私家车，并配套公交补贴，该政策就能切实恢复可靠的通行时间。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对读引言与结论，哪一项是保留了研究对象和适用范围的中心论点？",
+     "o": [
+      "市议会应在工作日早高峰对进入市中心主干道的私家车征收拥堵费，并配套公交补贴。",
+      "所有城市都应全天候对各类车辆征收拥堵费。",
+      "两座港口城市的早高峰车流量下降了 15%。"
+     ],
+     "a": 0,
+     "why": [
+      "对，保留了对象（私家车）和范围（工作日早高峰、市中心主干道、配套补贴）。",
+      "扩大了对象与时间范围，违背结论的 nor should they be applied around the clock。",
+      "这只是正文中的一条支撑证据，不是中心论点。"
+     ],
+     "lines": [
+      [
+       "The proposal discussed here applies only to private vehicles entering the central district between 7:00 and 9:30 a.m.",
+       "本文讨论的方案仅适用于上午 7:00 至 9:30 进入市中心的私家车。"
+      ],
+      [
+       "However, when limited to private cars on the central highway during the weekday morning peak—and paired with transit subsidies—the policy offers a practical way to restore reliable travel times.",
+       "不过，只要限定在工作日早高峰进入市中心主干道的私家车，并配套公交补贴，该政策就能切实恢复可靠的通行时间。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Any toll plan will face strong resistance… To confront this objection directly, the council can…» 这段的主要论证功能是什么？",
+     "o": [
+      "回应异议（addressing an objection）",
+      "界定问题（defining the problem）",
+      "给出理由（giving a reason）"
+     ],
+     "a": 0,
+     "why": [
+      "对，先引出反对声音（resistance / argue that），再给出应对措施（confront this objection）。",
+      "界定问题在引言段完成。",
+      "给出理由在第二段，这里是在处理反方观点。"
+     ],
+     "lines": [
+      [
+       "Any toll plan will face strong resistance from commuters who argue that flat fees hit lower-income workers hardest.",
+       "任何收费方案都会遭到通勤者的强烈反对，他们认为统一收费对低收入劳动者打击最大。"
+      ],
+      [
+       "To confront this objection directly, the council can dedicate toll revenue to discounted transit passes for eligible households.",
+       "为了直接回应这一异议，市议会可将收费收入专门用于为符合条件的家庭提供折扣公交卡。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "对读引言与结论：锁定中心论点",
+     "ask": {
+      "t": "c",
+      "q": "提取中心论点时，为什么要把引言和结论放在一起读？",
+      "o": [
+       "核对两处共同限定的研究对象和适用范围",
+       "只看引言就能知道所有细节",
+       "结论一定会推翻引言"
+      ],
+      "a": 0,
+      "why": [
+       "对，引言常交代对象与边界，结论常重申主张与成立条件，对读能防止范围失真。",
+       "引言通常还未给出最终条件或权衡。",
+       "学术与评论文章的结论通常收束而非推翻引言。"
+      ]
+     },
+     "body": [
+      "先在<b>引言</b>里划出研究对象（如 private vehicles on the central highway）和范围限定（如 between 7:00 and 9:30 a.m.）。",
+      "再在<b>结论</b>里划出最终主张和附加条件（如 paired with transit subsidies），排除「扩大范围」「删掉限定」或「把单条证据当论点」的干扰项。",
+      "常用表达：<b>The central thesis is that…</b> / <b>when limited to…</b> / <b>applies only to…</b>。"
+     ],
+     "ex": [
+      [
+       "The essay argues that peak-hour tolls work when limited to private cars in the central district.",
+       "这篇评论主张，高峰拥堵费在限定于市中心私家车时才有效。"
+      ],
+      [
+       "Both the introduction and conclusion restrict the proposal to weekday morning commuters.",
+       "引言和结论都将该方案限定在工作日早高峰通勤者。"
+      ]
+     ],
+     "err": [
+      [
+       "The essay proves all tolls work everywhere.",
+       "The essay argues that peak-hour tolls work when limited to downtown private cars.",
+       "不能删掉对象和适用范围，也不能把 argues 夸大成 proves"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "标注段落的论证功能",
+     "ask": {
+      "t": "f",
+      "q": "A paragraph that anticipates critics' concerns and offers a reply is ___ an objection.",
+      "a": [
+       "addressing",
+       "confronting"
+      ],
+      "e": "addressing / confronting an objection 表示回应异议。"
+     },
+     "body": [
+      "<b>界定问题（defining the problem）</b>：说明现状矛盾、影响对象及本文讨论的边界。",
+      "<b>给出理由（giving a reason）</b>：解释机制（The logic behind…）或用数据、案例支撑主张（provides a solid foundation for…）。",
+      "<b>回应异议（addressing an objection）</b>：先引出反方观点（critics argue / face resistance），再用转折或方案回应（To confront this objection…）。"
+     ],
+     "ex": [
+      [
+       "Paragraph 2 gives a reason by explaining the economic logic of peak pricing.",
+       "第二段通过解释高峰定价的经济逻辑来给出理由。"
+      ],
+      [
+       "Paragraph 3 addresses an objection about fairness to lower-income commuters.",
+       "第三段回应了关于低收入通勤者公平性的异议。"
+      ]
+     ],
+     "err": [
+      [
+       "Paragraph 3 is an objection.",
+       "Paragraph 3 addresses an objection.",
+       "作者不是在反对自己，而是在「回应」异议"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词与搭配",
+     "ask": {
+      "t": "c",
+      "q": "The pilot data provides a solid ___ for the council's decision.",
+      "o": [
+       "foundation",
+       "resistance",
+       "introduction"
+      ],
+      "a": 0,
+      "why": [
+       "对，provide a solid foundation for 表示“为……奠定坚实基础”。",
+       "resistance 是阻力，语义相反。",
+       "introduction 是引言，不与 solid 搭配表依据。"
+      ]
+     },
+     "body": [
+      "<b>essay</b>（评论／论文）・<b>introduction</b>（引言：in the introduction）・<b>logic</b>（逻辑：the logic behind / of…）。",
+      "<b>confront</b>（直面／应对：confront an objection / a challenge，及物动词不加 with）・<b>resistance</b>（阻力／反对：face / meet strong resistance from…）。",
+      "<b>foundation</b>（基础／依据：provide / lay a solid foundation for…）；读懂：commuter・council・highway。"
+     ],
+     "ex": [
+      [
+       "The author confronts this objection in the third paragraph.",
+       "作者在第三段正面回应了这一异议。"
+      ],
+      [
+       "The proposal met strong resistance from suburban commuters.",
+       "该方案遭到郊区通勤者的强烈反对。"
+      ]
+     ],
+     "err": [
+      [
+       "confront with this objection",
+       "confront this objection",
+       "confront 直接接宾语，不加 with"
+      ],
+      [
+       "resistance to argue",
+       "resistance from commuters",
+       "表示来自某方的阻力用 resistance from"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "引言说“本文评估远程办公对软件团队的影响”，结论说“仅在跨时区团队中显著提升产出”。哪句中心论点最准确？",
+     "o": [
+      "远程办公能提升跨时区软件团队的产出。",
+      "远程办公能提升所有行业员工的产出。",
+      "跨时区团队比本地团队人数更多。"
+     ],
+     "a": 0,
+     "why": [
+      "对，同时保留了研究对象（软件团队）和适用范围（跨时区）。",
+      "丢掉了软件团队和跨时区两项限定。",
+      "文中未比较人数，偏离主张。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Critics contend that extended library hours waste electricity. Yet meter readings show lighting accounts for under 4% of branch costs.» 这段的功能是？",
+     "o": [
+      "回应异议（addressing an objection）",
+      "界定问题（defining the problem）",
+      "重申结论（restating the conclusion）"
+     ],
+     "a": 0,
+     "why": [
+      "对，先引出批评者的观点（Critics contend），再用能耗数据回应。",
+      "没有在界定初始问题。",
+      "不是全文结论。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "In the ___, the author defines the problem and limits the study to public hospitals.",
+     "a": [
+      "introduction"
+     ],
+     "e": "in the introduction 表示“在引言中”。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The ___ behind the policy is that clearer labels help consumers compare fees.",
+     "a": [
+      "logic"
+     ],
+     "e": "the logic behind… 表示“……背后的逻辑”。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The essay argues that congestion tolls reduce traffic everywhere.",
+     "ins": "按原文范围改写，加上「仅限市中心工作日早高峰私家车」的限定（用 limited to 或 only）",
+     "a": [
+      "The essay argues that congestion tolls reduce traffic when limited to private cars in the central district during weekday morning peak hours.",
+      "The essay argues that peak-hour congestion tolls apply only to private cars on the central highway."
+     ],
+     "need": [
+      {
+       "re": "[Ll]imited to|only",
+       "label": "保留适用范围限定"
+      },
+      {
+       "re": "private (cars|vehicles)|central|peak|morning",
+       "label": "保留研究对象或时段"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\beverywhere\\b|\\ball (cities|vehicles|roads)\\b",
+       "hint": "不能保留 everywhere 或 all cities 等扩大范围的词"
+      }
+     ],
+     "e": "对读引言与结论后，必须保留对象（private cars）和范围（peak hours / central district）。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "To confront with this objection, the council proposed transit discounts.",
+     "ins": "改正搭配错误",
+     "a": [
+      "To confront this objection, the council proposed transit discounts."
+     ],
+     "need": [
+      {
+       "re": "[Cc]onfront this objection",
+       "label": "confront 直接接宾语"
+      }
+     ],
+     "errs": [
+      {
+       "re": "confront with\\b",
+       "hint": "confront 是及物动词，直接接宾语，不加 with"
+      }
+     ],
+     "e": "去掉 with：confront this objection。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Any toll plan will face strong resistance from commuters.",
+     "zh": "任何收费方案都会遭到通勤者的强烈反对。",
+     "e": "注意 resistance from commuters 的搭配。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "来自两座城市的证据为这项政策奠定了坚实基础。",
+     "a": [
+      "Evidence from two cities provides a solid foundation for this policy.",
+      "Evidence from two cities lays a solid foundation for the policy."
+     ],
+     "need": [
+      {
+       "re": "[Ee]vidence",
+       "label": "用 evidence"
+      },
+      {
+       "re": "foundation for",
+       "label": "用 foundation for"
+      }
+     ],
+     "errs": [
+      {
+       "re": "foundation (of|to) (this|the) policy",
+       "hint": "表示“为……奠定基础”用 foundation for"
+      }
+     ],
+     "e": "provide / lay a solid foundation for…。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策评论",
+     "q": "写一句英文，标注某段的功能：说明第三段通过提出公交补贴回应了公平性异议（用 address 或 confront）。",
+     "need": [
+      {
+       "re": "[Aa]ddress\\w*|[Cc]onfront\\w*",
+       "label": "用 address / confront 表回应"
+      },
+      {
+       "re": "objection|fairness|resistance",
+       "label": "点明异议对象"
+      }
+     ],
+     "errs": [
+      {
+       "re": "confront with\\b",
+       "hint": "confront 直接接宾语，不加 with"
+      },
+      {
+       "re": "Paragraph 3 is an objection",
+       "hint": "该段的功能是回应异议（addresses an objection），不是异议本身"
+      }
+     ],
+     "model": "Paragraph 3 addresses the fairness objection by proposing transit subsidies for lower-income commuters.",
+     "e": "用 addresses / confronts + objection + by doing 说明如何回应。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The council must ___ strong resistance from local shop owners before changing parking rules.",
+     "a": [
+      "confront",
+      "face"
+     ],
+     "e": "confront / face strong resistance 表示直面强烈阻力。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Every summer, aging transformers trigger blackouts across three coastal districts, yet current budgets fund only emergency repairs.» 这段最可能承担什么功能？",
+     "o": [
+      "界定问题（defining the problem）",
+      "回应异议（addressing an objection）",
+      "给出支持方案的实验数据"
+     ],
+     "a": 0,
+     "why": [
+      "对，交代现状痛点（停电）与制度缺口（只拨应急维修款），属于界定问题。",
+      "未引出反方意见。",
+      "未给出实验数据。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学术阅读",
+     "q": "引言说研究对象是「公立中学」，结论说「仅在班额低于 25 人时有效」。用一句英文写出保留对象和范围的中心论点。",
+     "need": [
+      {
+       "re": "public (high |secondary |middle )?schools?",
+       "label": "保留研究对象"
+      },
+      {
+       "re": "(under|below|fewer than|less than) 25|limited to|only when|when class",
+       "label": "保留适用范围"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\ball schools\\b",
+       "hint": "研究对象是公立中学，不能扩大成 all schools"
+      }
+     ],
+     "model": "The central thesis is that the program improves outcomes in public schools only when class sizes stay below 25 students.",
+     "e": "同时保留 public schools 和 below 25 两个限定。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这篇评论在引言中解释了收费背后的逻辑。",
+     "a": [
+      "This essay explains the logic behind the fee in the introduction.",
+      "The essay explains the logic of the toll in the introduction."
+     ],
+     "need": [
+      {
+       "re": "essay",
+       "label": "用 essay"
+      },
+      {
+       "re": "logic",
+       "label": "用 logic"
+      },
+      {
+       "re": "introduction",
+       "label": "用 introduction"
+      }
+     ],
+     "errs": [
+      {
+       "re": "at the introduction",
+       "hint": "“在引言中”用 in the introduction"
+      }
+     ],
+     "e": "in the introduction；the logic behind / of…。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Paragraph 2 is an objection to the essay's thesis.",
+     "ins": "其实第二段是「给出理由」支持论点，请改写这句话（用 gives a reason 或 supports）",
+     "a": [
+      "Paragraph 2 gives a reason to support the essay's thesis.",
+      "Paragraph 2 supports the essay's thesis by giving a reason."
+     ],
+     "need": [
+      {
+       "re": "gives? a reason|supports?",
+       "label": "准确标注为给出理由／支持论点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is an objection",
+       "hint": "该段不是异议，而是给出理由"
+      }
+     ],
+     "e": "准确区分 giving a reason 与 objection。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "对读一篇长文的引言与结论时，如果某个选项删掉了结论里的 «when paired with transit subsidies»，它犯了什么错？",
+     "o": [
+      "丢掉了结论成立的适用条件",
+      "把中心论点写得过于具体",
+      "混淆了引言和标题"
+     ],
+     "a": 0,
+     "why": [
+      "对，丢掉前提条件会夸大作者的论断。",
+      "恰恰相反，是过于宽泛。",
+      "与标题无关。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "以下哪句最适合用来标注「给出理由」的段落功能？",
+     "o": [
+      "Paragraph 2 gives a reason by explaining the economic logic and citing port-city data.",
+      "Paragraph 2 defines the problem by introducing the history of highways.",
+      "Paragraph 2 confronts an objection raised by suburban commuters."
+     ],
+     "a": 0,
+     "why": [
+      "对，明确点出 gives a reason 以及逻辑和数据支撑。",
+      "这是界定问题。",
+      "这是回应异议。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "政策评论笔记",
+     "n": 3,
+     "prompt": "为「市中心高峰拥堵费」评论写三条英文阅读笔记：① 用一句写出保留对象和范围的中心论点；② 标注第 2 段或第 3 段的论证功能（界定问题／给出理由／回应异议）；③ 至少用上本课两个核心词（essay・introduction・logic・confront・resistance・foundation）。",
+     "need": [
+      {
+       "re": "private (cars|vehicles)|central|peak|morning",
+       "label": "① 中心论点保留对象和范围"
+      },
+      {
+       "re": "(defin\\w* the problem|giv\\w* a reason|address\\w* an? .*objection|confront\\w* an? .*objection)",
+       "label": "② 标注段落论证功能"
+      },
+      {
+       "re": "(essay|introduction|logic|confront|resistance|foundation).*(essay|introduction|logic|confront|resistance|foundation)",
+       "label": "③ 至少使用两个本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "confront with\\b",
+       "hint": "confront 直接接宾语，不加 with"
+      },
+      {
+       "re": "\\ball (cities|vehicles|roads)\\b|\\beverywhere\\b",
+       "hint": "不要把适用范围扩大到 all vehicles 或 everywhere"
+      }
+     ],
+     "model": "① The essay argues that peak-hour tolls reduce congestion when limited to private cars on the central highway during weekday mornings. ② Paragraph 2 gives a reason by explaining the economic logic and citing port-city data as a foundation. ③ Paragraph 3 confronts strong resistance by proposing transit subsidies.",
+     "e": "三条分别检查范围限定、功能标注与核心词运用。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改并再次提交。",
+     "check": [
+      "① 中心论点是否同时保留了研究对象（私家车）和适用范围（市中心／工作日早高峰）？",
+      "② 是否明确写出了段落的论证功能（defining the problem / giving a reason / addressing an objection）？",
+      "③ 核心词搭配是否正确（confront + 宾语不加 with，in the introduction，foundation for）？"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "职场报告",
+     "q": "迁移：公司一份内部评估的引言限定对象为「华东仓库夜班」，结论说「仅在订单量超过日均 3000 单时值得增配分拣员」。写一句英文中心论点。",
+     "need": [
+      {
+       "re": "night shift|East China|warehouse",
+       "label": "保留对象"
+      },
+      {
+       "re": "(over|above|exceed\\w*|more than) 3,?000|only when|limited to",
+       "label": "保留适用条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\ball warehouses\\b|\\bevery shift\\b",
+       "hint": "不能把范围扩大到所有仓库或所有班次"
+      }
+     ],
+     "model": "The report concludes that adding sorters on the East China warehouse night shift is justified only when daily orders exceed 3,000.",
+     "e": "完整保留对象（East China warehouse night shift）与条件（daily orders exceed 3,000）。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The new policy met strong ___ from small retailers who feared higher delivery costs.",
+     "o": [
+      "resistance",
+      "foundation",
+      "introduction"
+     ],
+     "a": 0,
+     "why": [
+      "对，meet strong resistance from 表示遭到强烈反对。",
+      "foundation 是基础，不合句意。",
+      "introduction 是引言，不合句意。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "引言限定讨论「本科一年级必修写作课」，结论指出「同伴互评在提供评分细则时能减少结构错误」。哪项是准确的中心论点？",
+     "o": [
+      "在提供评分细则的条件下，同伴互评能减少本科一年级必修写作课中的结构错误。",
+      "同伴互评能彻底消除所有大学生的写作错误。",
+      "评分细则比教师批改更省时间。"
+     ],
+     "a": 0,
+     "why": [
+      "对，完整保留对象（本科一年级必修写作课）和条件（提供评分细则）。",
+      "扩大了对象并夸大了效果。",
+      "文中结论未做此比较。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "学术论文",
+     "q": "某段先引出“部分学者认为样本期太短”，再用三年追踪数据回应。用一句英文标注该段的论证功能。",
+     "need": [
+      {
+       "re": "[Aa]ddress\\w*|[Cc]onfront\\w*",
+       "label": "标明回应异议"
+      },
+      {
+       "re": "objection|criticism|concern|sample",
+       "label": "点明异议内容"
+      }
+     ],
+     "errs": [
+      {
+       "re": "confront with\\b",
+       "hint": "confront 后不加 with"
+      }
+     ],
+     "model": "This paragraph addresses an objection about the short sample period by citing three-year follow-up data.",
+     "e": "明确标出 addresses / confronts an objection。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The essay claims that remote work always boosts productivity for all employees.",
+     "ins": "引言限定为「设计团队」，结论限定为「每周至少两天线下协作时」。改写这句中心论点。",
+     "a": [
+      "The essay claims that remote work boosts productivity for design teams when paired with at least two in-office days a week.",
+      "The essay argues that remote work boosts productivity for design teams only when they collaborate in person at least two days a week."
+     ],
+     "need": [
+      {
+       "re": "design teams?",
+       "label": "保留对象"
+      },
+      {
+       "re": "(at least )?two|2 days|only when|when paired|limited to",
+       "label": "保留适用条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\ball employees\\b|\\balways\\b",
+       "hint": "必须删掉 always 和 all employees 等过度概括词"
+      }
+     ],
+     "e": "用 design teams 和 at least two days 替换过度概括词。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "政策讨论",
+     "q": "用一句英文说明：作者在引言中为全文的逻辑奠定了基础（用 introduction、logic 和 foundation）。",
+     "need": [
+      {
+       "re": "introduction",
+       "label": "用 introduction"
+      },
+      {
+       "re": "logic",
+       "label": "用 logic"
+      },
+      {
+       "re": "foundation",
+       "label": "用 foundation"
+      }
+     ],
+     "errs": [
+      {
+       "re": "at the introduction",
+       "hint": "用 in the introduction"
+      }
+     ],
+     "model": "In the introduction, the author lays the foundation for the logic of the entire essay.",
+     "e": "in the introduction + lay the foundation for + logic。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The pilot study laid a solid ___ for expanding the transit pass program.",
+      "o": [
+       "foundation",
+       "resistance",
+       "essay"
+      ],
+      "a": 0,
+      "why": [
+       "对，lay a solid foundation for 表示奠定坚实基础。",
+       "resistance 是阻力。",
+       "essay 是评论文章。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：公交补贴试点"
+     },
+     {
+      "t": "c",
+      "q": "引言讨论「小型诊所的电子病历」，结论说「仅在完成员工培训后才能缩短候诊时间」。哪句中心论点最准确？",
+      "o": [
+       "只有在完成员工培训后，电子病历才能缩短小型诊所的候诊时间。",
+       "电子病历能立即缩短所有医院的候诊时间。",
+       "员工培训比购买软件更重要。"
+      ],
+      "a": 0,
+      "why": [
+       "对，保留对象（小型诊所电子病历）和条件（完成员工培训）。",
+       "扩大了对象并丢掉条件。",
+       "结论未做此价值比较。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：医疗管理评论"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：环保评论",
+      "q": "某段先说明“塑料袋禁令遭到便利店店主反对”，再提出“可为小店提供半年过渡期”。用一句英文标注该段的论证功能。",
+      "need": [
+       {
+        "re": "[Aa]ddress\\w*|[Cc]onfront\\w*",
+        "label": "标明回应异议"
+       },
+       {
+        "re": "objection|resistance|concern",
+        "label": "点明异议"
+       }
+      ],
+      "errs": [
+       {
+        "re": "confront with\\b",
+        "hint": "confront 直接接宾语，不加 with"
+       }
+      ],
+      "model": "This paragraph confronts resistance from convenience store owners by proposing a six-month transition period.",
+      "e": "准确标注为回应异议。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "To ___ this objection directly, the author cites updated census figures.",
+      "o": [
+       "confront",
+       "resist",
+       "introduce"
+      ],
+      "a": 0,
+      "why": [
+       "对，confront an objection 表示正面回应异议。",
+       "resist 是抵制，不与 objection 搭配表回应。",
+       "introduce 是引入，不表回应。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：人口普查评论"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：教育政策",
+      "q": "The essay concludes that longer school days help every student.",
+      "ins": "引言限定对象为「低年级阅读困难学生」，结论限定为「在配备小组辅导时」。改写为中心论点。",
+      "a": [
+       "The essay concludes that longer school days help early-grade struggling readers only when paired with small-group tutoring.",
+       "The essay concludes that longer school days help struggling younger readers when small-group tutoring is provided."
+      ],
+      "need": [
+       {
+        "re": "struggling|reading|early|younger",
+        "label": "保留研究对象"
+       },
+       {
+        "re": "tutoring|small-group|only when|when",
+        "label": "保留适用条件"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bevery student\\b|\\ball students\\b",
+        "hint": "删掉 every student，保留限定对象"
+       }
+      ],
+      "e": "同时保留对象和成立条件。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：阅读复盘",
+      "q": "用一两句中文或英文说明「界定问题」「给出理由」和「回应异议」三种段落功能在论证中分别起什么作用。",
+      "need": [
+       {
+        "re": "(界定|问题|defining)|(理由|逻辑|证据|reason)|(异议|反对|回应|objection)",
+        "label": "说明段落功能"
+       }
+      ],
+      "model": "界定问题交代争议焦点与讨论边界；给出理由用逻辑或证据支撑中心论点；回应异议先引出反方顾虑再提出缓解或反驳。",
+      "e": "三种功能分工明确，合起来构成完整论证。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.3.2",
+   "title": "What the Evidence Actually Proves",
+   "goal": "读一篇关于城市免费通勤接驳计划的政策评论，能在含多条证据的段落中为每条证据匹配它直接支持的主张，补出从证据推到结论所必需的隐含前提，并用对 logical・justified・leave out・exaggerate・instance・mistaken。",
+   "pre": [
+    "en.4.3.1：对读引言与结论锁定中心论点，并辨别段落的论证功能",
+    "en.4.2.4：写出学术推断所依赖的假设并核查材料依据"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：在含多条证据的段落中，先拆出每条具体证据（数据、调查、案例），再逐条核对它直接支持哪一条主张，排除偷换对象或夸大范围的主张。要点 C：对比证据里的已知事实与结论里的新增断语，补出把两者连起来的必要隐含前提（作者略去但一旦不成立、结论就站不住的条件）。不涉及论证结构图与删除前提的连锁影响（见 en.4.3.3）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 logical・justified・leave out・exaggerate・instance・mistaken"
+    },
+    {
+     "id": "B",
+     "can": "在含多条证据的段落中，为每条证据匹配它直接支持的主张"
+    },
+    {
+     "id": "C",
+     "can": "补出一条从证据推到结论所必需的隐含前提"
+    }
+   ],
+   "core": [
+    "logical",
+    "justified",
+    "leave out",
+    "exaggerate",
+    "instance",
+    "mistaken"
+   ],
+   "gloss": [
+    "council",
+    "scheme",
+    "commuter"
+   ],
+   "points": [
+    "词：logical（合乎逻辑的：a logical step / link）・justified（站得住脚的：the claim is justified）・leave out（略去：leave out a key premise）・exaggerate（夸大：exaggerate the effect）・instance（实例：in this instance / for instance）・mistaken（有误的：a mistaken assumption）。",
+    "要点 B（证据匹配主张）：先问「这条证据只测了谁、什么指标、在什么条件下」，再找措辞与该范围完全一致的主张；把单条线路说成全市、把短期试点说成长期效果，都是夸大（exaggerate），不能直接匹配。",
+    "要点 C（补出隐含前提）：找证据与结论之间的「概念缺口」——结论多出来的那个判断，必须靠一条未明说的桥梁前提才能接上；检验方法：把这条前提取反，如果结论立刻垮掉，它就是必需的隐含前提。",
+    "常见误区：隐含前提不是把证据换句话复述，也不是随便加一条锦上添花的背景，而是没有它就推不出结论的逻辑桥梁。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在 en.4.3.1 中，一段文字先交代现状缺口或争议焦点，它的论证功能是？",
+     "o": [
+      "界定问题（defining the problem）",
+      "给出理由（giving a reason）",
+      "回应异议（addressing an objection）"
+     ],
+     "a": 0,
+     "why": [
+      "对，先界定问题再展开论证。",
+      "给出理由是直接支撑中心论点。",
+      "回应异议是处理反对意见。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "在 en.4.2.4 中，表达「只有满足条件 Z 才能从 Y 推出 X」：X can be inferred from Y ___ if Z.",
+     "a": [
+      "only"
+     ],
+     "e": "only if 引出推断成立的必要条件。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "检验中心论点选项时，为什么不能选删掉限定词（如时间、地点）的选项？",
+     "o": [
+      "它会把结论范围夸大到原文未证明的对象",
+      "它会让句子变短",
+      "它会漏掉例子的细节"
+     ],
+     "a": 0,
+     "why": [
+      "对，删掉限定词会超出原文论证范围。",
+      "长度不是判断标准。",
+      "中心论点本来就不必塞进局部例子。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "议会（council）推出的免费接驳班车计划（scheme）主要针对谁？",
+     "o": [
+      "早高峰进城的郊区通勤者",
+      "周末去市中心购物的游客",
+      "全市所有夜间出行的居民"
+     ],
+     "a": 0,
+     "why": [
+      "对，文中明确写明是 morning commuters from the outer suburbs。",
+      "文中未提游客。",
+      "文中限定了早高峰和郊区通勤者。"
+     ],
+     "lines": [
+      [
+       "Last spring, the city council launched a free shuttle scheme for morning commuters from the outer suburbs.",
+       "去年春天，市议会为来自远郊的早高峰通勤者推出了一项免费接驳班车计划。"
+      ],
+      [
+       "In a recent column, a local critic argued that the council's decision to expand the scheme across all districts is not yet justified.",
+       "在最近的一篇专栏文章中，一位当地评论员认为，市议会决定将该计划推广到全市各区，目前还缺乏充分依据。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第一条调查数据直接说明了什么？",
+     "o": [
+      "三条试点线路上的早高峰私家车流量下降了 18%",
+      "全市所有道路的拥堵都缓解了",
+      "接驳班车的运营成本低于地铁"
+     ],
+     "a": 0,
+     "why": [
+      "对，数据只测了三条试点线路的早高峰车流。",
+      "不能从三条试点线直接推到全市。",
+      "第一条证据没提成本。"
+     ],
+     "lines": [
+      [
+       "The council's report cites two pieces of evidence. First, traffic counts on the three pilot routes showed an 18 percent drop in private cars during the morning peak.",
+       "市议会的报告引用了两条证据。第一，三条试点线路的交通计数显示，早高峰私家车数量下降了 18%。"
+      ],
+      [
+       "Second, a passenger survey found that 74 percent of riders reached their offices at least ten minutes earlier than before.",
+       "第二，一项乘客调查发现，74% 的乘车人比以前至少提前十分钟到达办公室。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "评论员为什么说市议会的结论存在「夸大」？",
+     "o": [
+      "市议会仅凭三条郊区试点线的结果，就宣称计划在全市都能见效",
+      "市议会伪造了 18% 这个数字",
+      "市议会没有做乘客调查"
+     ],
+     "a": 0,
+     "why": [
+      "对，三条试点线不能直接证明全市推广同样有效。",
+      "文中没有质疑数字造假。",
+      "文中明确提到做了乘客调查。"
+     ],
+     "lines": [
+      [
+       "In this instance, the critic notes, each piece of evidence supports a narrow claim: the first backs a local drop in car use, and the second backs shorter commutes for riders.",
+       "评论员指出，在这一实例中，每条证据只支持一个范围较窄的主张：第一条支持局部私家车减少，第二条支持乘车人通勤变短。"
+      ],
+      [
+       "To claim that the scheme will cut traffic citywide is to exaggerate what the pilot actually proved.",
+       "宣称该计划将在全市减少交通流量，是夸大了试点真正证明的结果。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "评论员认为市议会的推论略去（leave out）了哪条关键前提？",
+     "o": [
+      "其他城区的通勤模式与三条试点线路相似",
+      "郊区居民更喜欢坐大巴",
+      "免费班车每天发车十次"
+     ],
+     "a": 0,
+     "why": [
+      "对，只有其他城区与试点线路相似，才能把试点结果推到全市。",
+      "文中未以此作为全市推广的桥梁。",
+      "发车频次不是从试点推到全市的必要前提。"
+     ],
+     "lines": [
+      [
+       "More importantly, the council's argument leaves out a crucial premise: it assumes that other districts share the same commuter patterns as the three pilot routes.",
+       "更重要的是，市议会的论证略去了一条关键前提：它假定其他城区与三条试点线路具有相同的通勤模式。"
+      ],
+      [
+       "Without that logical link, treating a three-route trial as proof for a citywide rollout is a mistaken leap.",
+       "没有这条逻辑纽带，把三条线路的试点当成全市推广的证据，就是一次有误的跳跃。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在原文中，「74% 的乘车人提前十分钟到岗」这条证据直接支持哪条主张？",
+     "o": [
+      "接驳班车缩短了乘车人的通勤时间",
+      "接驳班车减少了全市的私家车数量",
+      "其他城区的通勤者也会改乘班车"
+     ],
+     "a": 0,
+     "why": [
+      "对，到达办公室时间提前直接对应通勤变短。",
+      "私家车减少由第一条交通计数支持。",
+      "关于其他城区的推论没有直接证据支持。"
+     ],
+     "lines": [
+      [
+       "Second, a passenger survey found that 74 percent of riders reached their offices at least ten minutes earlier than before.",
+       "第二，一项乘客调查发现，74% 的乘车人比以前至少提前十分钟到达办公室。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "如果「其他城区的通勤模式与试点线路完全不同」，市议会的全市推广结论会怎样？",
+     "o": [
+      "从试点推到全市的论证立即站不住脚",
+      "三条试点线路的 18% 数据变成假的",
+      "乘客调查结果不再有效"
+     ],
+     "a": 0,
+     "why": [
+      "对，隐含前提一旦不成立，推论就垮掉。",
+      "试点本身的测量数据不受影响。",
+      "试点乘车人的调查结果仍然有效。"
+     ],
+     "lines": [
+      [
+       "More importantly, the council's argument leaves out a crucial premise: it assumes that other districts share the same commuter patterns as the three pilot routes.",
+       "更重要的是，市议会的论证略去了一条关键前提：它假定其他城区与三条试点线路具有相同的通勤模式。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "多条证据匹配直接主张",
+     "ask": {
+      "t": "c",
+      "q": "一段里既有「能耗下降 12%」又有「员工满意度提高」，后者直接支持哪条主张？",
+      "o": [
+       "新照明改善了员工的工作体验",
+       "新照明降低了公司电费",
+       "新照明值得在所有分部推广"
+      ],
+      "a": 0,
+      "why": [
+       "对，满意度直接对应工作体验。",
+       "电费由能耗数据支持。",
+       "推广到所有分部超出了直接证据范围。"
+      ]
+     },
+     "body": [
+      "读含多条证据的段落时，先给每条证据标出<b>测量对象</b>和<b>具体指标</b>。",
+      "再把证据与主张逐一配对：证据测什么，就只直接支持关于什么的窄主张。",
+      "警惕两类错配：一是<b>张冠李戴</b>（把 A 证据安到 B 主张上），二是<b>范围夸大（exaggerate）</b>（把试点、局部或短期结果直接当成全面、长期结论）。"
+     ],
+     "ex": [
+      [
+       "The survey data directly supports the claim that riders saved time.",
+       "调查数据直接支持「乘车人节省了时间」这一主张。"
+      ],
+      [
+       "Using three pilot routes to claim citywide success exaggerates the evidence.",
+       "用三条试点线路宣称全市成功，夸大了证据的效力。"
+      ]
+     ],
+     "err": [
+      [
+       "The evidence supports to the claim.",
+       "The evidence supports the claim.",
+       "support 是及物动词，直接接宾语，不加 to"
+      ],
+      [
+       "exaggerate about the result",
+       "exaggerate the result",
+       "exaggerate 直接接宾语，不加 about"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "补出必需的隐含前提",
+     "ask": {
+      "t": "f",
+      "q": "从「试点线路车流下降 18%」推到「全市推广也会见效」，作者略去（leave out）了一条隐含 ___（前提，填英文）。",
+      "a": [
+       "premise",
+       "assumption"
+      ],
+      "e": "premise / assumption 指论证所依赖的前提或假设。"
+     },
+     "body": [
+      "<b>隐含前提</b>是作者没写出来、但从证据推到结论必须依赖的逻辑桥梁（logical link）。",
+      "两步找法：① 对比证据和结论，圈出<b>结论里多出来的新概念或新范围</b>；② 写一句把证据条件和结论新范围连起来的话。",
+      "<b>取反检验</b>：把你补的前提说成相反的话，如果原结论立刻不成立，说明你找对了必需前提。"
+     ],
+     "ex": [
+      [
+       "The argument leaves out the premise that other districts have similar traffic patterns.",
+       "该论证略去了「其他城区有相似交通模式」这一前提。"
+      ],
+      [
+       "That conclusion is justified only if the pilot sample represents the whole city.",
+       "只有试点样本能代表全市，该结论才站得住脚。"
+      ]
+     ],
+     "err": [
+      [
+       "The argument is leave out a premise.",
+       "The argument leaves out a premise.",
+       "实义动词 leave out 不能直接跟在 is 后作主动谓语"
+      ],
+      [
+       "a logical link of the evidence and conclusion",
+       "a logical link between the evidence and the conclusion",
+       "两者之间的联系用 between … and …"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Treating a small trial as proof for every district is a ___ leap.",
+      "o": [
+       "mistaken",
+       "logical",
+       "justified"
+      ],
+      "a": 0,
+      "why": [
+       "对，mistaken 表示有误的。",
+       "logical 意思相反。",
+       "justified 表示站得住脚的，意思相反。"
+      ]
+     },
+     "body": [
+      "<b>logical</b>（合乎逻辑的：a logical link / step）・<b>justified</b>（有充分理由的：the claim is justified）・<b>mistaken</b>（有误的：a mistaken assumption / leap）。",
+      "<b>leave out</b>（略去：leave out a key premise）・<b>exaggerate</b>（夸大：exaggerate the impact）・<b>instance</b>（实例：in this instance / for instance）。",
+      "认读：council（市议会）・scheme（计划／方案）・commuter（通勤者）。"
+     ],
+     "ex": [
+      [
+       "In this instance, the broad conclusion is not justified by the data.",
+       "在这一实例中，数据不足以支撑这个宽泛的结论。"
+      ],
+      [
+       "It is mistaken to leave out the cost of maintenance.",
+       "略去维护成本是有误的。"
+      ]
+     ],
+     "err": [
+      [
+       "is justify by",
+       "is justified by",
+       "作表语用过去分词 justified"
+      ],
+      [
+       "in this instances",
+       "in this instance",
+       "this 后接单数名词 instance"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "段落给出两条证据：① 晚间延长开放后，图书馆借阅量上升 20%；② 夜间安保费用增加了 30%。证据②直接支持哪条主张？",
+     "o": [
+      "延长开放提高了图书馆的运营成本",
+      "延长开放让更多读者借到了书",
+      "图书馆应当全年通宵开放"
+     ],
+     "a": 0,
+     "why": [
+      "对，安保费用增加直接对应运营成本上升。",
+      "借阅量上升由证据①支持。",
+      "全年通宵超出了两条证据的范围。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "证据：某软件在 50 人小团队测试中未出现崩溃。结论：该软件可用于 5,000 人的全公司系统。该推论必需的隐含前提是？",
+     "o": [
+      "该软件在 5,000 人规模下的表现与 50 人测试时一致",
+      "50 人团队的成员都很熟悉电脑",
+      "该软件的界面设计很美观"
+     ],
+     "a": 0,
+     "why": [
+      "对，取反后若大规模表现不同，结论立刻失效。",
+      "熟悉电脑不能解决 5,000 人并发规模问题。",
+      "界面美观与系统能否承受大规模使用无关。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The report ___ (略去，一般现在时) a crucial premise about operating costs.",
+     "a": [
+      "leaves out"
+     ],
+     "e": "主语 the report 为第三人称单数，用 leaves out。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "In this ___ (实例), the data only supports a narrow claim.",
+     "a": [
+      "instance"
+     ],
+     "e": "in this instance 表示「在这一实例中」。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The report says the pilot proves the scheme will work everywhere. (exaggerate)",
+     "ins": "用 exaggerate 改写，说明报告夸大了试点所能证明的范围",
+     "a": [
+      "The report exaggerates what the pilot actually proves.",
+      "The report exaggerates what the pilot proved.",
+      "The report exaggerates the scope of what the pilot proves."
+     ],
+     "need": [
+      {
+       "re": "[Ee]xaggerate",
+       "label": "用 exaggerate"
+      },
+      {
+       "re": "pilot|scheme",
+       "label": "点明试点或计划"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exaggerate (about|on|of)\\b",
+       "hint": "exaggerate 是及物动词，直接接宾语，不加 about/on/of"
+      },
+      {
+       "re": "is exaggerate\\b",
+       "hint": "主动语态不用 is exaggerate，用 exaggerates"
+      }
+     ],
+     "e": "exaggerate 直接接宾语从句或名词短语。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The evidence supports to the claim, so the conclusion is justify.",
+     "ins": "改正句中的两处语法错误",
+     "a": [
+      "The evidence supports the claim, so the conclusion is justified."
+     ],
+     "need": [
+      {
+       "re": "supports the claim",
+       "label": "supports 直接接宾语"
+      },
+      {
+       "re": "is justified",
+       "label": "用过去分词 justified"
+      }
+     ],
+     "errs": [
+      {
+       "re": "supports to\\b",
+       "hint": "support 直接接宾语，不加 to"
+      },
+      {
+       "re": "is justify\\b",
+       "hint": "表语用过去分词 justified"
+      }
+     ],
+     "e": "supports the claim；is justified。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The argument leaves out a logical link between the trial and the citywide rollout.",
+     "zh": "该论证略去了试点与全市推广之间的逻辑纽带。",
+     "e": "注意 leaves out 与 logical link between … and …。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "在这一实例中，该结论并没有得到充分依据支撑。",
+     "a": [
+      "In this instance, the conclusion is not justified.",
+      "In this instance, that conclusion is not justified.",
+      "The conclusion is not justified in this instance."
+     ],
+     "need": [
+      {
+       "re": "[Ii]n this instance",
+       "label": "用 in this instance"
+      },
+      {
+       "re": "not justified",
+       "label": "用 not justified"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in this instances",
+       "hint": "this 后接单数 instance"
+      },
+      {
+       "re": "not justify\\b",
+       "hint": "用 is not justified"
+      }
+     ],
+     "e": "in this instance；is not justified。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策评估",
+     "q": "背景：某校仅在英语课试点平板电脑，发现学生课堂参与度提高，校方据此断言平板能提升所有学科的成绩。用英文写一句，指出该结论略去了什么隐含前提（可用 leave out / assume）。",
+     "need": [
+      {
+       "re": "(leave|leaves|left) out|assum",
+       "label": "点出略去或假定的前提"
+      },
+      {
+       "re": "subject|course|class|all|other|grade|score|participat",
+       "label": "连结试点条件与全学科/成绩结论"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is leave out\\b",
+       "hint": "主动语态用 leaves out，不用 is leave out"
+      },
+      {
+       "re": "exaggerate about\\b",
+       "hint": "exaggerate 直接接宾语，不加 about"
+      }
+     ],
+     "model": "The argument leaves out the premise that higher participation in English classes will translate into better grades across all subjects.",
+     "e": "指出从「英语课参与度」到「全学科成绩」的桥梁前提。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Without that ___ (合乎逻辑的) link, the leap from the survey to the policy is ___ (有误的).",
+     "a": [
+      "logical, mistaken",
+      "logical / mistaken"
+     ],
+     "e": "logical link（逻辑纽带）；mistaken（有误的）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "一段文章给出两条证据：① 改用纸质包装后，单件成本上涨 5%；② 抽样调查显示 68% 的顾客愿意为环保包装多付 2%。哪项匹配正确？",
+     "o": [
+      "①支持成本上升的主张，②支持多数受访顾客愿小幅加价的主张",
+      "①支持销量会下降的主张，②支持公司一定会盈利的主张",
+      "两条证据共同直接证明纸质包装能降低成本"
+     ],
+     "a": 0,
+     "why": [
+      "对，两条主张均严格对应各自证据的指标与对象。",
+      "销量和盈利都没有直接证据。",
+      "证据①明确说成本上涨。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "商业报告",
+     "q": "背景：报告称「由于春季促销使周末客流增长 15%，因此延长工作日营业时间也会带来同样增长」。用英文写一句，说明报告做出了什么有误的假设（用 mistaken）。",
+     "need": [
+      {
+       "re": "[Mm]istaken",
+       "label": "用 mistaken"
+      },
+      {
+       "re": "weekday|weekend|pattern|customer|traffic|similar|same",
+       "label": "指出周末与工作日的假设缺口"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a mistake assumption",
+       "hint": "修饰名词用形容词 mistaken，不说 mistake assumption"
+      },
+      {
+       "re": "supports to\\b",
+       "hint": "support 直接接宾语，不加 to"
+      }
+     ],
+     "model": "The report relies on the mistaken assumption that weekday shoppers behave the same way as weekend visitors.",
+     "e": "点出把周末客流规律套到工作日是有误假设。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "把三条线路的试点说成全市成功，夸大了证据的效力。",
+     "a": [
+      "Calling a three-route pilot a citywide success exaggerates the evidence.",
+      "Treating a three-route pilot as citywide success exaggerates the evidence.",
+      "Claiming a three-route pilot proves citywide success exaggerates what the evidence shows."
+     ],
+     "need": [
+      {
+       "re": "[Ee]xaggerat",
+       "label": "用 exaggerate"
+      },
+      {
+       "re": "evidence|proof|pilot",
+       "label": "点出证据或试点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "exaggerate about\\b",
+       "hint": "exaggerate 直接接宾语，不加 about"
+      }
+     ],
+     "e": "exaggerate 直接接宾语。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The column is leave out the fact that the council's scheme only covers morning commuters.",
+     "ins": "改正这句话",
+     "a": [
+      "The column leaves out the fact that the council's scheme only covers morning commuters."
+     ],
+     "need": [
+      {
+       "re": "leaves out",
+       "label": "改为 leaves out"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is leave out\\b",
+       "hint": "一般现在时主动语态用 leaves out"
+      }
+     ],
+     "e": "leaves out。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "为什么「补出隐含前提」不能只是把原文证据换句话重复一遍？",
+     "o": [
+      "重复证据无法填补证据与结论之间的逻辑缺口",
+      "重复证据会让句子太长",
+      "原文证据本身一定是错的"
+     ],
+     "a": 0,
+     "why": [
+      "对，隐含前提必须连接证据里已有的条件和结论里新增的判断。",
+      "长短不是原因。",
+      "证据本身可以是真实的，缺的是推论桥梁。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "证据：某市在一条主干道设公交专用道后，该路公交准点率提高 14%。结论：全市所有道路都应设公交专用道。下面哪条是该推论必需的隐含前提？",
+     "o": [
+      "全市其他道路的交通条件与这条主干道足够相似，能带来类似收益",
+      "公交车司机普遍支持专用道",
+      "该主干道去年刚重新铺过路面"
+     ],
+     "a": 0,
+     "why": [
+      "对，若其他道路条件不同（如车道过窄），全市推广结论就不成立。",
+      "司机态度不是全市设道的充分或必要桥梁。",
+      "铺路时间与推广结论无关。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "论证评析",
+     "n": 3,
+     "prompt": "阅读材料：某公司仅在研发部试行「每周三无会议日」，两项证据：① 研发部代码提交量上升 12%；② 研发员工自评专注度提高。公司据此宣布全公司各部门推行该制度以提升整体业绩。写三句英文评析：① 写出两条证据各自直接支持什么主张；② 用 leave out 或 mistaken 指出从研发部推到全公司所必需的隐含前提；③ 用 justified 或 exaggerate 评价公司结论是否站得住脚。",
+     "need": [
+      {
+       "re": "(code|output|productivity|focus|concentration|support|back)",
+       "label": "① 匹配证据与直接主张"
+      },
+      {
+       "re": "(leave|leaves|left) out|mistaken|assum|premise",
+       "label": "② 补出隐含前提"
+      },
+      {
+       "re": "justified|exaggerat",
+       "label": "③ 评价结论"
+      }
+     ],
+     "errs": [
+      {
+       "re": "supports to\\b",
+       "hint": "support 直接接宾语，不加 to"
+      },
+      {
+       "re": "exaggerate about\\b",
+       "hint": "exaggerate 直接接宾语，不加 about"
+      },
+      {
+       "re": "is leave out\\b",
+       "hint": "主动语态用 leaves out"
+      },
+      {
+       "re": "is justify\\b",
+       "hint": "用过去分词 justified"
+      }
+     ],
+     "model": "① The first figure directly supports higher output in R&D, while the survey supports stronger focus among R&D staff. ② The announcement leaves out the premise that client-facing departments can operate effectively without Wednesday meetings. ③ Claiming a company-wide performance gain is not yet justified and exaggerates what the trial proved.",
+     "e": "三句分别完成证据匹配、补前提、评价结论。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改后重新提交。",
+     "check": [
+      "① 每条证据是否都只匹配了它直接测量的范围（研发部）",
+      "② 补出的隐含前提取反后，全公司推广的结论是否会立刻站不住脚",
+      "③ 检查搭配：support + 宾语（不加 to）、exaggerate + 宾语（不加 about）、is justified、leaves out"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "审稿意见",
+     "q": "迁移：一位同事在报告里写「A 门店降价 10% 后销量涨了 25%，所以全线产品降价必将提高总利润」。用英文写 1–2 句审稿意见，补出他略去的隐含前提（涉及成本或利润率），并用本课至少一个核心词。",
+     "need": [
+      {
+       "re": "logical|justified|leave|leaves|left out|exaggerat|instance|mistaken",
+       "label": "用本课核心词"
+      },
+      {
+       "re": "profit|margin|cost|price|volume|sales|all|product",
+       "label": "点出销量到利润或单店到全线的缺口"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is leave out\\b",
+       "hint": "主动语态用 leaves out"
+      },
+      {
+       "re": "exaggerate about\\b",
+       "hint": "exaggerate 直接接宾语"
+      },
+      {
+       "re": "is justify\\b",
+       "hint": "用 is justified"
+      }
+     ],
+     "model": "This argument leaves out the premise that higher sales volume will offset the narrower profit margin across all products, so the conclusion is not yet justified.",
+     "e": "补出「销量增长足以抵消降价带来的利润率下降」这一隐含前提。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The report ___ the fact that the pilot only ran during the summer holidays.",
+     "o": [
+      "leaves out",
+      "exaggerates",
+      "justifies"
+     ],
+     "a": 0,
+     "why": [
+      "对，leave out 表示略去关键事实。",
+      "exaggerate 是夸大，不合句意。",
+      "justify 是证明合理，不合句意。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "段落有两条证据：① 夜间静音规定实施后，社区噪音投诉减少 40%；② 周边三家便利店夜间营业额下降 8%。证据②直接支持哪条主张？",
+     "o": [
+      "静音规定对附近商户的夜间营收造成了负面影响",
+      "静音规定改善了居民的睡眠质量",
+      "静音规定应当立即废除"
+     ],
+     "a": 0,
+     "why": [
+      "对，便利店营业额下降直接对应商户夜间营收受损。",
+      "睡眠质量与投诉减少相关，不由营业额支持。",
+      "是否废除是价值判断，超出单条证据。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "学术讨论",
+     "q": "证据：某市图书馆将借书期限从两周延长到四周后，逾期归还率下降了 30%。结论：延长借期让读者读完了更多书。用英文写一句，补出从证据推到结论所必需的隐含前提。",
+     "need": [
+      {
+       "re": "(leave|leaves|left) out|assum|premise|only if|depend|require",
+       "label": "点出隐含前提"
+      },
+      {
+       "re": "late|overdue|return|read|finish|book|more",
+       "label": "连结「逾期率下降」与「读完更多书」"
+      }
+     ],
+     "errs": [
+      {
+       "re": "is leave out\\b",
+       "hint": "主动语态用 leaves out"
+      },
+      {
+       "re": "is justify\\b",
+       "hint": "用 is justified"
+      }
+     ],
+     "model": "The argument leaves out the premise that fewer overdue returns mean readers are actually finishing more books rather than simply keeping them longer.",
+     "e": "逾期率下降只说明还书没超期，不等于读完了更多书。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "证据：试点病房引入电子交班表后，交班耗时缩短了 6 分钟。原主张：The evidence proves that electronic charts eliminate medical errors across the hospital.",
+     "ins": "将原主张改写为该证据真正直接支持的窄主张（保留 electronic charts 与 handover time）",
+     "a": [
+      "The evidence directly supports the claim that electronic charts reduced handover time in the pilot ward.",
+      "The evidence supports the claim that electronic charts shortened handover time in the pilot ward.",
+      "The evidence shows that electronic charts cut handover time in the pilot ward."
+     ],
+     "need": [
+      {
+       "re": "electronic charts",
+       "label": "保留 electronic charts"
+      },
+      {
+       "re": "handover time",
+       "label": "保留 handover time"
+      },
+      {
+       "re": "pilot|ward|reduc|shorten|cut|six minutes",
+       "label": "收窄到试点病房的耗时缩短"
+      }
+     ],
+     "errs": [
+      {
+       "re": "supports to\\b",
+       "hint": "support 直接接宾语，不加 to"
+      }
+     ],
+     "e": "去掉「全院」「消除医疗差错」等夸大成分，只保留试点病房交班耗时缩短。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "政策评论",
+     "q": "用英文写一句，说明在这一实例（instance）中，把局部试点当成全面证据是一种有误的（mistaken）做法。",
+     "need": [
+      {
+       "re": "[Ii]n this instance",
+       "label": "用 in this instance"
+      },
+      {
+       "re": "mistaken",
+       "label": "用 mistaken"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in this instances",
+       "hint": "this 后接单数 instance"
+      }
+     ],
+     "model": "In this instance, treating a local pilot as proof for the entire city is a mistaken leap.",
+     "e": "同时用对 in this instance 与 mistaken。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Without a ___ link between the survey and the budget cut, the proposal will face resistance.",
+      "o": [
+       "logical",
+       "mistaken",
+       "exaggerated"
+      ],
+      "a": 0,
+      "why": [
+       "对，logical link 表示逻辑纽带。",
+       "mistaken 意思相反。",
+       "exaggerated 意思不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：预算提案"
+     },
+     {
+      "t": "c",
+      "q": "某报告引用两条证据：① 在线培训使新员工上岗测试通过率提高 15%；② 培训差旅费减少一半。证据①直接支持哪条主张？",
+      "o": [
+       "在线培训提高了新员工的测试表现",
+       "在线培训降低了公司差旅开支",
+       "在线培训应取代所有线下会议"
+      ],
+      "a": 0,
+      "why": [
+       "对，通过率直接对应测试表现。",
+       "差旅费由证据②支持。",
+       "取代所有线下会议超出证据范围。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：企业培训"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：高校政策",
+      "q": "证据：某大学取消早八点课程后，上午课程的出勤率提高 12%。结论：取消早八点提升了学生的学习成绩。用英文写一句，补出该推论必需的隐含前提。",
+      "need": [
+       {
+        "re": "(leave|leaves|left) out|assum|premise|only if|require",
+        "label": "点出隐含前提"
+       },
+       {
+        "re": "attend|grade|score|perform|learn",
+        "label": "连结出勤率与学习成绩"
+       }
+      ],
+      "errs": [
+       {
+        "re": "is leave out\\b",
+        "hint": "主动语态用 leaves out"
+       }
+      ],
+      "model": "The argument assumes that higher morning attendance directly leads to better academic grades.",
+      "e": "补出「出勤率提高会直接带来成绩提升」这一隐含前提。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Critics say the brochure ___ the speed of the new rail link by citing only off-peak runs.",
+      "o": [
+       "exaggerates",
+       "justifies",
+       "leaves out"
+      ],
+      "a": 0,
+      "why": [
+       "对，只引非高峰数据来宣传速度是在夸大（exaggerate）。",
+       "justify 不合句意。",
+       "宾语是 the speed，不是被略去的事实。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：铁路宣传"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：产品评测",
+      "q": "证据：新款电池在室温下续航比旧款多两小时。原主张：The test proves the new battery lasts longer in all weather conditions.",
+      "ins": "改写为该证据直接支持的主张（保留 new battery 与 room temperature）",
+      "a": [
+       "The test supports the claim that the new battery lasts longer at room temperature.",
+       "The test shows that the new battery lasts two hours longer at room temperature."
+      ],
+      "need": [
+       {
+        "re": "new battery",
+        "label": "保留 new battery"
+       },
+       {
+        "re": "room temperature",
+        "label": "限定在室温条件"
+       }
+      ],
+      "errs": [
+       {
+        "re": "supports to\\b",
+        "hint": "support 直接接宾语，不加 to"
+       }
+      ],
+      "e": "把 in all weather conditions 收窄为 at room temperature。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：方法说明",
+      "q": "用中文或英文写一句话，说明如何用「取反检验」确认一条前提是不是必需的隐含前提。",
+      "need": [
+       {
+        "re": "取反|相反|不成立|垮|失效|false|negat|fail|collapse",
+        "label": "说明取反后结论失效"
+       }
+      ],
+      "model": "把补出的前提取反，如果原结论立刻站不住脚，就说明它是必需的隐含前提。",
+      "e": "取反检验是判断必要性的直接办法。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.3.3",
+   "title": "Mapping Independent and Joint Reasons",
+   "goal": "读一份关于社区诊所授权药剂师续开常规处方的政策论证，掌握画出论证结构（区分独立支撑理由与必须合用的理由）和沿论证图追踪前提被删后的影响；用对 diagram・independently・joint・vital・removal・collapse。",
+   "pre": [
+    "en.4.3.1：锁定中心论点并辨认段落论证功能",
+    "en.4.3.2：核对证据与主张的匹配范围，并补出隐含前提"
+   ],
+   "scope": "词只练本课 6 个核心，clinic・physician・pharmacist 只要求读懂；要点 B：画出论证结构，区分独立支撑结论的理由（每条单独都能支撑结论）与必须合用的理由（少一条就推不出结论）。要点 C：沿论证图追踪指定前提被删除后的影响，指出哪条分论点失去支撑、哪条仍有独立理由支撑。不涉及概念偷换与反例构造（见 4.3.4）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 diagram・independently・joint・vital・removal・collapse"
+    },
+    {
+     "id": "B",
+     "can": "画出论证结构，区分独立支撑结论的理由与必须合用的理由"
+    },
+    {
+     "id": "C",
+     "can": "沿论证图追踪指定前提被删除后的影响，判断哪条分论点失去支撑、哪条仍有独立理由支撑"
+    }
+   ],
+   "core": [
+    "diagram",
+    "independently",
+    "joint",
+    "vital",
+    "removal",
+    "collapse"
+   ],
+   "gloss": [
+    "clinic",
+    "physician",
+    "pharmacist"
+   ],
+   "points": [
+    "词：diagram（论证图：an argument diagram）・independently（独立地：support the claim independently）・joint（联合的／合用的：joint reasons / joint premises）・vital（至关重要的：a vital premise）・removal（删除／移除：the removal of a premise）・collapse（崩塌／失去支撑：the sub-claim collapses）。",
+    "要点 B（独立理由 vs. 合用理由）：独立理由（independent reasons）各自单独指向结论，去掉一条，另一条仍能支撑结论；合用理由（joint reasons）必须捆绑在一起才能推出结论，缺任何一条都会导致推理断裂。",
+    "要点 C（追踪前提被删的影响）：先在论证图上找到被删前提所在的分支——如果它属于合用前提，该分支推出的分论点就会崩塌（collapse）；如果主结论还连着另一条独立分支，主结论不会完全失去支撑，只是少了一条依据。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在 en.4.3.2 中，如果证据只测了「一家诊所的三个月数据」，哪种结论没有夸大（exaggerate）？",
+     "o": [
+      "该诊所这三个月的候诊时间有所下降",
+      "全国所有诊所的长期候诊时间都会下降",
+      "所有患者都对这项改革表示满意"
+     ],
+     "a": 0,
+     "why": [
+      "对，范围与证据完全一致。",
+      "把一家诊所三个月泛化成全国长期，属于夸大。",
+      "证据只测候诊时间，没测满意度。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The argument leaves ___ a key premise linking lower wait times to better patient health.",
+     "a": [
+      "out"
+     ],
+     "e": "leave out 表示「略去」，是 4.3.2 的核心词。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "以下哪项最符合 en.4.3.1 学过的「回应异议」段落功能？",
+     "o": [
+      "先指出反对者的顾虑，再说明为何该顾虑不成立",
+      "只交代当前医疗体系存在什么缺口",
+      "用引言和结论重复中心论点"
+     ],
+     "a": 0,
+     "why": [
+      "对，回应异议需要先呈现对方观点再反驳或限定。",
+      "这是界定问题。",
+      "这是锁定中心论点。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这篇政策简报的中心结论是什么？",
+     "o": [
+      "社区诊所应允许药剂师续开常规处方",
+      "社区诊所应裁减一半的医生",
+      "所有新药都应由药剂师直接开具"
+     ],
+     "a": 0,
+     "why": [
+      "对，见第一句主结论。",
+      "文中没有提裁员。",
+      "文中限定的是常规续方（routine renewals），不是所有新药。"
+     ],
+     "lines": [
+      [
+       "Policy Brief: Community clinics should allow trained pharmacists to renew routine prescriptions.",
+       "政策简报：社区诊所应当允许受过培训的药剂师续开常规处方。"
+      ],
+      [
+       "To evaluate this claim, we first draw an argument diagram showing how each premise connects to the main conclusion.",
+       "为了评估这一主张，我们首先画出一张论证图，标明每条前提如何连向主结论。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于第一条分支（分论点 1：可减少医生排班压力），哪项说法正确？",
+     "o": [
+      "它由两条必须合用的前提共同推出",
+      "只凭「常规续方占比高」一条就能推出",
+      "只凭「药剂师有空闲」一条就能推出"
+     ],
+     "a": 0,
+     "why": [
+      "对，两条是 joint premises，必须合用。",
+      "如果药剂师没有能力接手，占比再高也减不了压。",
+      "如果常规续方本来就很少，药剂师有空也省不下多少医生时间。"
+     ],
+     "lines": [
+      [
+       "Branch 1 (Sub-claim A: This change will ease physician workload): Routine renewals take up 30% of physician visits, AND trained pharmacists can handle them safely.",
+       "分支 1（分论点 A：此项改革将减轻医生工作量）：常规续方占用了医生 30% 的接诊量，并且受过培训的药剂师能够安全处理这些续方。"
+      ],
+      [
+       "These two statements are joint premises: neither one alone can establish Sub-claim A without the other.",
+       "这两句话是合用前提：少了其中任何一条，另一条都无法单独确立分论点 A。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "分支 2（分论点 B：可降低诊所运营成本）与分支 1 是什么关系？",
+     "o": [
+      "两者各自独立支撑主结论",
+      "分支 2 必须依赖分支 1 才能成立",
+      "分支 2 反驳了分支 1"
+     ],
+     "a": 0,
+     "why": [
+      "对，independently 说明两者是独立理由。",
+      "文中明确说它独立支撑主结论。",
+      "两者都是支持主结论的理由。"
+     ],
+     "lines": [
+      [
+       "Branch 2 (Sub-claim B: The policy will lower clinic costs): Pharmacist consultation hours cost 40% less than physician hours for the same routine check.",
+       "分支 2（分论点 B：该政策将降低诊所成本）：对于同样的常规复核，药剂师的接诊工时成本比医生低 40%。"
+      ],
+      [
+       "Sub-claim B supports the main conclusion independently of Sub-claim A.",
+       "分论点 B 独立于分论点 A 支撑主结论。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "如果新审计发现「药剂师其实无法安全处理常规续方」，论证图上会发生什么？",
+     "o": [
+      "分论点 A 崩塌，但分论点 B 仍独立支撑主结论",
+      "分论点 A 和分论点 B 都会立刻崩塌",
+      "主结论完全不受任何影响，分论点 A 也照常成立"
+     ],
+     "a": 0,
+     "why": [
+      "对，该前提是分支 1 的合用前提之一，删掉它会导致分论点 A 崩塌，但不影响独立的分论点 B。",
+      "分论点 B 是独立分支，不会因此崩塌。",
+      "分论点 A 会失去支撑。"
+     ],
+     "lines": [
+      [
+       "Now test the diagram: suppose an audit disproves the vital premise that pharmacists can handle routine renewals safely.",
+       "现在检验这张论证图：假设一项审计推翻了「药剂师能安全处理常规续方」这条至关重要的前提。"
+      ],
+      [
+       "The removal of that premise causes Sub-claim A to collapse, while Sub-claim B still stands as an independent reason for the main conclusion.",
+       "删除该前提会导致分论点 A 崩塌，而分论点 B 仍作为主结论的独立理由成立。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "判断两条前提是「独立理由」还是「合用理由」，最直接的检验方法是？",
+     "o": [
+      "假装删掉其中一条，看剩下那条是否还能单独推出结论",
+      "看两条前提是不是写在同一个自然段里",
+      "看两条前提字数是不是差不多长"
+     ],
+     "a": 0,
+     "why": [
+      "对，删掉一条后另一条仍能支撑结论就是独立理由，推不出就是合用理由。",
+      "同一段里既可能并列独立理由，也可能放合用理由。",
+      "字数与逻辑结构无关。"
+     ],
+     "lines": [
+      [
+       "These two statements are joint premises: neither one alone can establish Sub-claim A without the other.",
+       "这两句话是合用前提：少了其中任何一条，另一条都无法单独确立分论点 A。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在这句话里，removal 和 collapse 分别对应论证图检验的哪一步？",
+     "o": [
+      "removal 是删掉前提，collapse 是该分论点失去支撑",
+      "removal 是删掉主结论，collapse 是补充新前提",
+      "两者都表示「加强论证」"
+     ],
+     "a": 0,
+     "why": [
+      "对，the removal of that premise（删掉该前提）导致 Sub-claim A to collapse（分论点 A 崩塌）。",
+      "删的是前提，不是主结论。",
+      "两者都是描述前提失效后的削弱/崩塌结果。"
+     ],
+     "lines": [
+      [
+       "The removal of that premise causes Sub-claim A to collapse, while Sub-claim B still stands as an independent reason for the main conclusion.",
+       "删除该前提会导致分论点 A 崩塌，而分论点 B 仍作为主结论的独立理由成立。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "要点 B：区分独立理由与合用理由",
+     "ask": {
+      "t": "c",
+      "q": "「① 该软件比旧版便宜 30%；② 该软件的培训时间只有旧版的一半。」这两条支撑「应该换新软件」的理由属于？",
+      "o": [
+       "独立理由（independent reasons）",
+       "合用理由（joint reasons）",
+       "互相矛盾的理由"
+      ],
+      "a": 0,
+      "why": [
+       "对，省钱和省培训时间各自都能单独构成换软件的理由。",
+       "删掉省钱，省培训时间依然成立。",
+       "两者都支持同一结论。"
+      ]
+     },
+     "body": [
+      "<b>独立理由（independent reasons）</b>：每条理由各自用独立箭头指向结论。删掉一条，其余理由依然能支撑结论。",
+      "<b>合用理由（joint reasons）</b>：两条或多条前提必须用「+」捆绑在一起，共同连向结论。只要缺其中一条，推理就断掉。",
+      "<b>快速检验法</b>：遮住前提 1，只看前提 2——还能推出结论就是独立理由；推不出就是合用理由。"
+     ],
+     "ex": [
+      [
+       "Lower cost and shorter wait times support the clinic proposal independently.",
+       "更低的成本和更短的候诊时间各自独立地支撑这项诊所提案。"
+      ],
+      [
+       "High demand and available staff act as joint premises for expanding clinic hours.",
+       "高需求与充足的人手是延长诊所开放时间的合用前提。"
+      ]
+     ],
+     "err": [
+      [
+       "They are independent because they are in two sentences.",
+       "Check whether one premise still works if the other is removed.",
+       "是否独立看逻辑依赖，不看是否分句"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "要点 C：追踪前提被删后的影响",
+     "ask": {
+      "t": "f",
+      "q": "When a ___ premise in a joint branch is removed, that sub-claim loses its support.",
+      "a": [
+       "vital"
+      ],
+      "e": "vital premise 表示「至关重要的前提」。"
+     },
+     "body": [
+      "<b>第一步（定位）</b>：在论证图上找到被删除（removed）的前提属于哪条分支。",
+      "<b>第二步（看该分支）</b>：如果它是合用分支里的<b>必要前提（vital premise）</b>，该分支推出的分论点就会<b>崩塌（collapse）</b>。",
+      "<b>第三步（看其他分支）</b>：如果主结论还连着其他<b>独立分支</b>，那些分论点不受影响，主结论仍有部分支撑，而不是全盘推翻。"
+     ],
+     "ex": [
+      [
+       "The removal of Premise 2 causes the workload sub-claim to collapse.",
+       "删除前提 2 会导致「减轻工作量」这一分论点崩塌。"
+      ],
+      [
+       "Even after that removal, the cost sub-claim still supports the conclusion independently.",
+       "即使删掉该前提，成本分论点仍独立支撑结论。"
+      ]
+     ],
+     "err": [
+      [
+       "The whole argument collapses when one branch fails.",
+       "Only the affected sub-claim collapses; check whether independent branches remain.",
+       "有独立分支时，不能说整个论证全盘崩塌"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词与搭配",
+     "ask": {
+      "t": "c",
+      "q": "The ___ of the safety premise weakens Branch 1 immediately.",
+      "o": [
+       "removal",
+       "diagram",
+       "collapse"
+      ],
+      "a": 0,
+      "why": [
+       "对，the removal of ... 表示「……的删除/移除」。",
+       "diagram 是图，不能说「图的删除削弱分支 1」。",
+       "collapse 是崩塌，不是导致削弱的动作本身。"
+      ]
+     },
+     "body": [
+      "<b>diagram</b>（论证图：draw an argument diagram）・<b>independently</b>（独立地：support X independently）・<b>joint</b>（合用的：joint premises / joint reasons）。",
+      "<b>vital</b>（至关重要的：a vital premise）・<b>removal</b>（删除：the removal of a premise）・<b>collapse</b>（崩塌：a sub-claim collapses）。",
+      "认读词：clinic（诊所）・physician（医生）・pharmacist（药剂师）。"
+     ],
+     "ex": [
+      [
+       "This diagram separates joint premises from independent reasons.",
+       "这张图把合用前提和独立理由区分开来。"
+      ],
+      [
+       "Without that vital premise, the first sub-claim collapses.",
+       "没有那条至关重要的前提，第一条分论点就会崩塌。"
+      ]
+     ],
+     "err": [
+      [
+       "the remove of the premise",
+       "the removal of the premise",
+       "名词用 removal，不用动词 remove"
+      ],
+      [
+       "jointly premises",
+       "joint premises",
+       "修饰名词用形容词 joint，不用副词 jointly"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "「① 本校图书馆周末座无虚席；② 只有座位紧张时才值得延长开放。」这两条前提支撑「应延长周末开放时间」时，属于哪种结构？",
+     "o": [
+      "合用理由（joint premises）",
+      "独立理由（independent reasons）",
+      "无关信息"
+     ],
+     "a": 0,
+     "why": [
+      "对，①提供事实、②提供标准，缺一不可。",
+      "单看②没有事实支撑，单看①缺少判断标准。",
+      "两者直接指向结论。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "如果主结论 C 由「合用分支（P1 + P2 → S1）」和「独立分支（P3 → S2）」共同支撑，删掉 P1 后，哪项准确？",
+     "o": [
+      "S1 失去支撑，但 S2 仍独立支撑 C",
+      "S1 和 S2 都失去支撑",
+      "只有 S2 失去支撑，S1 不受影响"
+     ],
+     "a": 0,
+     "why": [
+      "对，P1 是 S1 的合用前提，删掉 P1 使 S1 崩塌，但 P3 → S2 是独立分支。",
+      "S2 不依赖 P1。",
+      "正好说反了。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Draw an argument ___ to show how each premise connects to the conclusion.",
+     "a": [
+      "diagram"
+     ],
+     "e": "argument diagram 表示「论证图」。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Premise 1 and Premise 2 are ___ premises; neither works on its own.",
+     "a": [
+      "joint"
+     ],
+     "e": "修饰名词 premises 用形容词 joint。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Premise 1 and Premise 2 must be used together to support Sub-claim A.",
+     "ins": "用 joint premises 改写这句话，保留原意",
+     "a": [
+      "Premise 1 and Premise 2 are joint premises for Sub-claim A.",
+      "Premise 1 and Premise 2 act as joint premises supporting Sub-claim A.",
+      "Premise 1 and Premise 2 serve as joint premises for Sub-claim A."
+     ],
+     "need": [
+      {
+       "re": "joint premises",
+       "label": "用 joint premises"
+      },
+      {
+       "re": "Sub-claim A|sub-claim A",
+       "label": "保留对象 Sub-claim A"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bjointly premises\\b",
+       "hint": "修饰名词 premises 要用形容词 joint，不用副词 jointly"
+      }
+     ],
+     "e": "用 joint premises 表达「必须合用的前提」。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "If you remove Premise 2, Sub-claim A loses its support.",
+     "ins": "用名词 removal 和动词 collapse 改写这句话",
+     "a": [
+      "The removal of Premise 2 causes Sub-claim A to collapse.",
+      "With the removal of Premise 2, Sub-claim A collapses."
+     ],
+     "need": [
+      {
+       "re": "removal",
+       "label": "用名词 removal"
+      },
+      {
+       "re": "collapse",
+       "label": "用动词 collapse"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bthe remove of\\b",
+       "hint": "of 前面用名词 removal，不用动词 remove"
+      }
+     ],
+     "e": "The removal of ... causes ... to collapse。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Sub-claim B supports the main conclusion independently of Sub-claim A.",
+     "zh": "分论点 B 独立于分论点 A 支撑主结论。",
+     "e": "注意 independently of 的拼写和搭配。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "如果没有那条至关重要的前提，第一条分论点就会崩塌。",
+     "a": [
+      "Without that vital premise, the first sub-claim collapses.",
+      "Without that vital premise, the first sub-claim will collapse.",
+      "If that vital premise is removed, the first sub-claim collapses."
+     ],
+     "need": [
+      {
+       "re": "vital premise",
+       "label": "用 vital premise"
+      },
+      {
+       "re": "collapse",
+       "label": "用 collapse"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bis collapse\\b",
+       "hint": "collapse 是不及物动词，不用 is collapse，直接用 collapses / will collapse"
+      }
+     ],
+     "e": "vital premise + collapse（不及物动词）。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策分析",
+     "q": "用一句英文说明：两条前提（高需求与充足人手）是支撑延长诊所开放时间的合用前提。必须用到 joint。",
+     "need": [
+      {
+       "re": "[Jj]oint",
+       "label": "用 joint"
+      },
+      {
+       "re": "premise|reason",
+       "label": "说明前提或理由"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bjointly (premise|reason)",
+       "hint": "修饰名词用形容词 joint，不用副词 jointly"
+      }
+     ],
+     "model": "High demand and available staff are joint premises for extending clinic hours.",
+     "e": "joint premises / joint reasons。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The ___ of the cost premise does not affect the safety branch.",
+     "a": [
+      "removal"
+     ],
+     "e": "the removal of ... 表示「……的删除」。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某论文论证「公司应实行混合办公」：① 员工通勤时间减少 40%；② 办公室租金可节省 25%。如果租金数据后来被证伪，论证结果如何？",
+     "o": [
+      "「节省成本」分论点崩塌，但「减少通勤」仍独立支撑主结论",
+      "整个论证完全崩塌，没有任何剩余支撑",
+      "两条分论点都照常成立"
+     ],
+     "a": 0,
+     "why": [
+      "对，两条是独立理由，删掉租金数据只影响成本分支。",
+      "通勤分支仍然独立成立。",
+      "租金数据被证伪后，成本分支已失去支撑。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学术研讨",
+     "q": "用一句英文说明：删掉前提 2 会导致分论点 A 崩塌，但分论点 B 仍独立支撑结论。必须用到 removal、collapse 和 independently。",
+     "need": [
+      {
+       "re": "[Rr]emoval",
+       "label": "用 removal"
+      },
+      {
+       "re": "collapse",
+       "label": "用 collapse"
+      },
+      {
+       "re": "independently",
+       "label": "用 independently"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bthe remove of\\b",
+       "hint": "用名词 removal，不用 remove"
+      },
+      {
+       "re": "\\bis collapse\\b",
+       "hint": "collapse 作不及物动词，不用 is collapse"
+      }
+     ],
+     "model": "The removal of Premise 2 causes Sub-claim A to collapse, while Sub-claim B still supports the conclusion independently.",
+     "e": "同时说清崩塌分支与保留分支。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这张论证图把合用前提和独立理由区分开来。",
+     "a": [
+      "This argument diagram separates joint premises from independent reasons.",
+      "This diagram separates joint premises from independent reasons.",
+      "The argument diagram distinguishes joint premises from independent reasons."
+     ],
+     "need": [
+      {
+       "re": "diagram",
+       "label": "用 diagram"
+      },
+      {
+       "re": "joint",
+       "label": "用 joint"
+      },
+      {
+       "re": "independent",
+       "label": "用 independent"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bjointly premises\\b",
+       "hint": "修饰名词用形容词 joint"
+      }
+     ],
+     "e": "diagram + joint premises + independent reasons。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The remove of this vital premise makes the first branch is collapse.",
+     "ins": "改正句中的两处语法错误",
+     "a": [
+      "The removal of this vital premise makes the first branch collapse.",
+      "The removal of this vital premise causes the first branch to collapse."
+     ],
+     "need": [
+      {
+       "re": "[Rr]emoval",
+       "label": "remove → removal"
+      },
+      {
+       "re": "branch (collapse|to collapse)",
+       "label": "去掉多余的 is"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bremove of\\b",
+       "hint": "of 前面要用名词 removal"
+      },
+      {
+       "re": "\\bis collapse\\b",
+       "hint": "collapse 是不及物动词，不用 is collapse"
+      }
+     ],
+     "e": "remove → removal；去掉 is。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "在社区诊所的案例中，为什么「药剂师能安全续方」被称为 vital premise？",
+     "o": [
+      "因为它是分支 1 的合用前提之一，缺了它分论点 A 就无法成立",
+      "因为它是整篇文章里唯一的一条前提",
+      "因为它同时支撑了分支 1 和分支 2"
+     ],
+     "a": 0,
+     "why": [
+      "对，在合用结构里，任何一条必要前提都是 vital premise。",
+      "文章还有其他前提（如成本前提）。",
+      "它只属于分支 1，不支撑分支 2。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "在论证图里，哪组前提最可能是「合用前提」？",
+     "o": [
+      "「所有 A 类设备都须年检」+「这台机器属于 A 类设备」→「这台机器须年检」",
+      "「新方案更省电」+「新方案噪音更低」→「应采用新方案」",
+      "「该路线客流大」+「该路线沿线学校多」→「应增加发车频次」"
+     ],
+     "a": 0,
+     "why": [
+      "对，大前提和小前提必须合用才能推出结论。",
+      "省电和低噪音各自独立支撑结论。",
+      "客流大和学校多可各自独立支撑增加频次。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "医疗评审",
+     "n": 3,
+     "prompt": "针对一个论证（主结论：学校应增设晚间自习室；分支 1 合用前提：P1 晚间座位需求高 + P2 现有安保可覆盖延长时段 → 分论点 A 运营可行；分支 2 独立前提：P3 延长开放可提高图书馆利用率 → 分论点 B 提升资源效率），写三句英文分析：① 用 diagram 和 joint 说明分支 1 的结构 ② 用 vital 和 collapse 说明删掉 P2 对分论点 A 的影响 ③ 用 independently 说明分论点 B 的状态。",
+     "need": [
+      {
+       "re": "diagram",
+       "label": "① 用 diagram"
+      },
+      {
+       "re": "joint",
+       "label": "① 用 joint"
+      },
+      {
+       "re": "vital",
+       "label": "② 用 vital"
+      },
+      {
+       "re": "collapse",
+       "label": "② 用 collapse"
+      },
+      {
+       "re": "independently",
+       "label": "③ 用 independently"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bjointly (premise|reason)",
+       "hint": "修饰名词用形容词 joint，不用 jointly"
+      },
+      {
+       "re": "\\bthe remove of\\b",
+       "hint": "用名词 removal，不用 remove"
+      },
+      {
+       "re": "\\bis collapse\\b",
+       "hint": "collapse 是不及物动词，不用 is collapse"
+      }
+     ],
+     "model": "①The argument diagram shows that P1 and P2 act as joint premises for Sub-claim A. ②Because P2 is a vital premise, its removal causes Sub-claim A to collapse. ③However, Sub-claim B still supports the main conclusion independently.",
+     "e": "三句分别覆盖结构识别、前提删除影响与独立分支保留。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查项检查你在 o2 写的分析，修改后再提交一次。",
+     "check": [
+      "① 准确写出 P1 和 P2 是 joint premises（不是 jointly premises）",
+      "② 写清删除 vital premise（P2）只导致分论点 A collapse（不用 is collapse）",
+      "③ 写清分论点 B 仍 independently 支撑主结论"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "商业提案",
+     "q": "迁移：某提案用两条独立理由（降低物流成本、缩短交货周期）支撑「更换供应商」。用一句英文说明：即使删掉成本前提，交货周期理由仍独立支撑结论。必须用到 removal 和 independently。",
+     "need": [
+      {
+       "re": "[Rr]emoval",
+       "label": "用 removal"
+      },
+      {
+       "re": "independently",
+       "label": "用 independently"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bthe remove of\\b",
+       "hint": "用名词 removal，不用 remove"
+      }
+     ],
+     "model": "Even after the removal of the cost premise, the shorter delivery time still supports the conclusion independently.",
+     "e": "迁移到商业提案语境，区分受影响分支与独立分支。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Without that ___ premise, the entire first branch fails.",
+     "o": [
+      "vital",
+      "diagram",
+      "removal"
+     ],
+     "a": 0,
+     "why": [
+      "对，vital premise 表示至关重要的前提。",
+      "diagram 是图。",
+      "removal 是删除。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪项正确区分了独立理由与合用理由？",
+     "o": [
+      "删掉一条独立理由后，另一条仍能支撑结论；删掉一条合用理由后，该分支推理断裂",
+      "独立理由一定比合用理由更有说服力",
+      "合用理由必须分布在文章的不同章节"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是两者的核心逻辑区别。",
+      "说服力取决于前提本身是否可靠，不取决于结构类型。",
+      "位置与是否合用无关。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "学术评审",
+     "q": "用一句英文说明：删掉前提 1 会使分论点 A 崩塌，但分论点 B 仍独立支撑主结论。必须用到 removal、collapse 和 independently。",
+     "need": [
+      {
+       "re": "[Rr]emoval",
+       "label": "用 removal"
+      },
+      {
+       "re": "collapse",
+       "label": "用 collapse"
+      },
+      {
+       "re": "independently",
+       "label": "用 independently"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bthe remove of\\b",
+       "hint": "用名词 removal，不用 remove"
+      },
+      {
+       "re": "\\bis collapse\\b",
+       "hint": "collapse 是不及物动词，不用 is collapse"
+      }
+     ],
+     "model": "The removal of Premise 1 causes Sub-claim A to collapse, while Sub-claim B still supports the main conclusion independently.",
+     "e": "准确追踪前提被删后的局部崩塌与独立保留。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Premise A and Premise B must be combined to support the first sub-claim.",
+     "ins": "用 joint premises 改写这句话",
+     "a": [
+      "Premise A and Premise B are joint premises for the first sub-claim.",
+      "Premise A and Premise B serve as joint premises supporting the first sub-claim."
+     ],
+     "need": [
+      {
+       "re": "joint premises",
+       "label": "用 joint premises"
+      },
+      {
+       "re": "first sub-claim",
+       "label": "保留对象"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bjointly premises\\b",
+       "hint": "修饰名词用形容词 joint"
+      }
+     ],
+     "e": "用 joint premises 标注合用结构。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "政策讨论",
+     "q": "用一句英文说明：我们可以画一张论证图来标出哪条前提是至关重要的。必须用到 diagram 和 vital。",
+     "need": [
+      {
+       "re": "diagram",
+       "label": "用 diagram"
+      },
+      {
+       "re": "vital",
+       "label": "用 vital"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\ba diagram for show\\b",
+       "hint": "表示目的用 to show，不用 for show"
+      }
+     ],
+     "model": "We can draw an argument diagram to show which premise is vital.",
+     "e": "draw an argument diagram + vital。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The ___ of the budget premise left the financial sub-claim unsupported.",
+      "o": [
+       "removal",
+       "diagram",
+       "joint"
+      ],
+      "a": 0,
+      "why": [
+       "对，the removal of ... 表示删除。",
+       "diagram 是图。",
+       "joint 是形容词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：预算评审"
+     },
+     {
+      "t": "c",
+      "q": "「① 新设备耗能更低；② 新设备维护更方便」支撑「采购新设备」。这两条前提属于？",
+      "o": [
+       "独立理由（independent reasons）",
+       "合用理由（joint reasons）",
+       "互相排斥的理由"
+      ],
+      "a": 0,
+      "why": [
+       "对，去掉其中任何一条，另一条仍能支撑采购决定。",
+       "两者不互相依赖。",
+       "两者方向一致。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：设备采购"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：课程评估",
+      "q": "某论证有两条独立分支：分论点 1（合用前提 P1+P2）和分论点 2（独立前提 P3）。用一句英文说明删掉 P1 后的结果，必须用到 collapse 和 independently。",
+      "need": [
+       {
+        "re": "collapse",
+        "label": "用 collapse"
+       },
+       {
+        "re": "independently",
+        "label": "用 independently"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bis collapse\\b",
+        "hint": "collapse 是不及物动词，不用 is collapse"
+       }
+      ],
+      "model": "Sub-claim 1 collapses without P1, while Sub-claim 2 still supports the conclusion independently.",
+      "e": "准确区分受影响分支与独立分支。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "新语境：研究报告",
+      "q": "Because the two premises depend on each other, the ___ lists them as joint reasons.",
+      "a": [
+       "diagram"
+      ],
+      "e": "argument diagram / diagram。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "These two facts are jointly premises for the second sub-claim.",
+      "ins": "改正句中的词性错误",
+      "a": [
+       "These two facts are joint premises for the second sub-claim."
+      ],
+      "need": [
+       {
+        "re": "joint premises",
+        "label": "jointly → joint"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bjointly premises\\b",
+        "hint": "修饰名词 premises 要用形容词 joint"
+       }
+      ],
+      "e": "jointly → joint。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：方法总结",
+      "q": "用一句中文或英文说明：为什么删掉一条合用前提不会必然推翻整个主结论？",
+      "need": [
+       {
+        "re": "独立|其他分支|另一条|independent|other branch",
+        "label": "提到独立分支"
+       }
+      ],
+      "model": "如果主结论还有其他独立理由支撑，删掉合用前提只会导致对应的那条分论点崩塌，主结论仍有独立支撑。",
+      "e": "检查主结论是否连着其他独立分支。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.3.4",
+   "title": "When a Term Quietly Shifts",
+   "goal": "读一篇关于高校全面改用数字教材的评论与书评，对照同一术语在不同段落中的定义找出因概念变化而失效的推论，并写出满足文中前提却能推翻全称结论的反例；用对 refer to・confuse・broadly・absolute・weakness・defeat。",
+   "pre": [
+    "en.4.3.2：核对证据范围与主张是否匹配，补出隐含前提",
+    "en.4.3.3：区分独立理由与合用理由，追踪前提被删后的影响"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：对照同一术语在不同段落中的定义，标出前后义项的差异，指出哪条推论因概念变化（暗换概念）而失效。要点 C：针对文中含 every / all / any / no 的全称结论，构造一个同时满足文中全部前提、却与结论相矛盾的反例。不涉及论证摘要写作与双篇立场比较（见 en.4.3.5）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 refer to・confuse・broadly・absolute・weakness・defeat"
+    },
+    {
+     "id": "B",
+     "can": "对照同一术语在不同段落中的定义，找出因概念变化而失效的推论"
+    },
+    {
+     "id": "C",
+     "can": "写出一个满足文中前提却能推翻其全称结论的反例"
+    }
+   ],
+   "core": [
+    "refer to",
+    "confuse",
+    "broadly",
+    "absolute",
+    "weakness",
+    "defeat"
+   ],
+   "gloss": [
+    "false",
+    "trap",
+    "remark"
+   ],
+   "points": [
+    "词：refer to（指代／指的是：refer to online availability）・confuse（混淆：confuse A with B）・broadly（宽泛地：use a term broadly）・absolute（绝对的／全称的：an absolute claim）・weakness（漏洞／弱点：a weakness in the argument）・defeat（推翻／挫败：defeat a universal claim）。",
+    "要点 B（概念变化导致推论失效）：当同一术语在前段指窄义（如 accessible = 可凭校园账号在线登录），后段却暗中换成宽义（如 accessible = 对所有学生都负担得起且无障碍使用），从前段前提直接推出后段结论的推理就失效了；核对时先分别摘出两处定义，再说明两者不等价。",
+    "要点 C（构造有效反例）：要推翻全称结论（all / every / any / no …），反例必须同时做到两件事——① 完全满足作者给出的前提条件，不能改动前提；② 展示在该条件下全称结论依然不成立。只举一个不满足前提的例子，不能推翻原结论。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在 en.4.3.2 中，如果证据只测了两条公交线路，结论却说「全市拥堵都会下降」，这属于什么问题？",
+     "o": [
+      "夸大了证据的适用范围（exaggerate）",
+      "漏掉了相反的统计数据",
+      "把独立理由当成了合用理由"
+     ],
+     "a": 0,
+     "why": [
+      "对，单条线路不能直接推广到全市。",
+      "这不是漏报相反数据，而是擅自扩大范围。",
+      "这与理由独立或合用无关。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "If two premises work together to support a claim, they are ___ reasons.",
+     "a": [
+      "joint"
+     ],
+     "e": "必须合用才能支撑结论的理由叫 joint reasons。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在论证图中，如果某条分论点只有一条合用前提被删掉，且没有其他独立理由支撑，这条分论点会怎样？",
+     "o": [
+      "失去支撑（collapse）",
+      "依然完全成立",
+      "自动变成中心论点"
+     ],
+     "a": 0,
+     "why": [
+      "对，合用理由缺一不可，删掉后分论点就会失去支撑。",
+      "没有其他独立理由时，它无法成立。",
+      "前提被删不会让分论点升级为中心论点。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "在第一段中，作者用 accessible 指的是什么？",
+     "o": [
+      "凭校园账号即可在线获取",
+      "所有学生都能免费获得电脑",
+      "纸质书和电子书价格相同"
+     ],
+     "a": 0,
+     "why": [
+      "对，文中明确写明它指 available online with a campus login。",
+      "第一段未提到免费电脑。",
+      "第一段未比较纸质书和电子书价格。"
+     ],
+     "lines": [
+      [
+       "In the opening section of her policy review, Dr. Lin argues that universities should replace printed textbooks with digital editions.",
+       "在政策评论的开头，林博士主张高校应当用数字版取代纸质教材。"
+      ],
+      [
+       "She writes that once a textbook is uploaded to the campus portal, it becomes 'accessible,' using the term strictly to refer to materials available online with a campus login.",
+       "她写道，教材只要上传到校园门户网站就变得“可获取”（accessible），此处她严格用该词指代凭校园账号即可在线获取的资料。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第二段中，accessible 的含义发生了什么变化？",
+     "o": [
+      "变成了「对每个学生都负担得起且无障碍使用」",
+      "缩小为「仅限研究生下载」",
+      "变成了「可以离线打印」"
+     ],
+     "a": 0,
+     "why": [
+      "对，她把该词宽泛地用成了 affordable and usable by every student。",
+      "文中没有限定为研究生。",
+      "文中没有提到离线打印。"
+     ],
+     "lines": [
+      [
+       "Two paragraphs later, however, Dr. Lin uses 'accessible' much more broadly to mean affordable and usable by every student.",
+       "然而两段之后，林博士把“accessible”用得宽泛得多，意思变成了对每个学生都负担得起且无障碍使用。"
+      ],
+      [
+       "She then concludes that because all core textbooks are now digital, no student faces barriers to reading them—a step that confuses online availability with genuine access.",
+       "她随后得出结论：既然所有核心教材都已数字化，就没有学生面临阅读障碍——这一步把「在线可登录」与「真正无障碍获取」混为一谈。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第三段里，林博士提出了怎样的全称结论？",
+     "o": [
+      "只要课程资料免费在线发布，就不会有学生因费用无法阅读",
+      "只有理工科课程适合使用免费在线资料",
+      "大多数学生在数字平台上阅读速度更快"
+     ],
+     "a": 0,
+     "why": [
+      "对，文中用 any university 和 no student 做出了绝对的全称断言。",
+      "文中没有区分学科。",
+      "文中未讨论阅读速度。"
+     ],
+     "lines": [
+      [
+       "Near the end of the review, Dr. Lin makes an even stronger, absolute claim:",
+       "在评论接近尾声处，林博士提出了一条更强、更绝对的主张："
+      ],
+      [
+       "'At any university where all course readings are posted online free of charge, no student is blocked from reading by cost.'",
+       "“在任何将所有课程阅读材料免费发布到网上的大学里，都不会有学生因费用问题而无法阅读。”"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "书评人用什么例子推翻了林博士的全称结论？",
+     "o": [
+      "资料免费在线，但学生买不起笔记本电脑且宿舍没有稳定网络",
+      "某高校没有把全部课程资料放到网上",
+      "学生更喜欢在纸质书上做笔记"
+     ],
+     "a": 0,
+     "why": [
+      "对，这个例子满足「资料免费在线」的前提，却推翻了「无人因费用受阻」的结论。",
+      "这不满足前提（资料并未全部免费在线）。",
+      "偏好纸质书并不是「因费用受阻」。"
+     ],
+     "lines": [
+      [
+       "A reviewer points out the main weakness in this remark: it sets a trap by treating online posting as zero cost.",
+       "一位书评人指出了这番话的主要漏洞：它把「在线发布」等同于「零成本」，从而埋下了陷阱。"
+      ],
+      [
+       "To defeat the absolute claim, the reviewer offers a counterexample: a university posts every reading online for free, yet a low-income student who cannot afford a laptop or reliable home internet is still blocked from reading by cost.",
+       "为推翻这条全称主张，书评人给出了一个反例：一所大学把所有阅读材料都免费发到网上，但一名买不起笔记本电脑或稳定家庭网络的低收入学生，依然因费用问题无法阅读。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "为什么林博士在第二段的推论失效了？",
+     "o": [
+      "同一术语 accessible 在前提和结论中指代了不同概念",
+      "她没有给出任何校园门户网站的例子",
+      "她的引言写得太短"
+     ],
+     "a": 0,
+     "why": [
+      "对，前提里指「可在线登录」，结论里却换成了「人人负担得起且无障碍」。",
+      "问题不在例子数量，而在概念偷换。",
+      "引言长短不影响推理有效性。"
+     ],
+     "lines": [
+      [
+       "She writes that once a textbook is uploaded to the campus portal, it becomes 'accessible,' using the term strictly to refer to materials available online with a campus login.",
+       "她严格用该词指代凭校园账号即可在线获取的资料。"
+      ],
+      [
+       "Two paragraphs later, however, Dr. Lin uses 'accessible' much more broadly to mean affordable and usable by every student.",
+       "两段之后，她把该词宽泛地用来指对每个学生都负担得起且无障碍使用。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "书评人的反例为什么能有效推翻林博士的全称结论？",
+     "o": [
+      "它满足了「所有资料免费在线」的前提，同时出现了「仍因费用受阻」的结果",
+      "它证明了大多数大学都不愿意免费发布资料",
+      "它指出林博士的语气过于强硬"
+     ],
+     "a": 0,
+     "why": [
+      "对，有效反例必须保留前提并推翻结论。",
+      "这会改变前提，不能检验原推理。",
+      "语气强硬与结论真假无关。"
+     ],
+     "lines": [
+      [
+       "'At any university where all course readings are posted online free of charge, no student is blocked from reading by cost.'",
+       "“在任何将所有课程阅读材料免费发布到网上的大学里，都不会有学生因费用问题而无法阅读。”"
+      ],
+      [
+       "A university posts every reading online for free, yet a low-income student who cannot afford a laptop or reliable home internet is still blocked from reading by cost.",
+       "一所大学免费在线发布所有阅读材料，但买不起电脑或稳定网络的低收入学生仍因费用受阻。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "对照术语定义，找出概念变化",
+     "ask": {
+      "t": "c",
+      "q": "检查论证是否存在「暗换概念」时，第一步应该做什么？",
+      "o": [
+       "把同一术语在不同段落中的具体定义分别找出来对照",
+       "统计这个术语在全文中出现了多少次",
+       "把带有这个术语的句子全部删掉"
+      ],
+      "a": 0,
+      "why": [
+       "对，只有并排对照两处定义，才能看清含义是否悄悄变宽或变窄。",
+       "出现次数不能说明定义有没有变化。",
+       "删掉句子无法评估原推理。"
+      ]
+     },
+     "body": [
+      "<b>概念变化（term shift）</b>：作者在前段给某术语下了窄定义（如 <i>accessible</i> = 可凭账号在线登录），后段却暗中按宽定义（人人负担得起且无障碍）使用，导致前后推论脱节。",
+      "<b>检验两步</b>：① 分别标出术语在前提段和结论段指代什么（<i>In paragraph 1, X refers to …; in paragraph 3, it is used more broadly to mean …</i>）；② 指出由此推出的结论因 <i>confuse A with B</i> 而失效。",
+      "常见高危词：<i>free</i>（免门票 vs. 零成本）、<i>safe</i>（无事故记录 vs. 绝对无风险）、<i>effective</i>（短期见效 vs. 长期有效）。"
+     ],
+     "ex": [
+      [
+       "In paragraph 1, 'free' refers to no tuition fee, whereas paragraph 3 uses it more broadly to mean zero cost to students.",
+       "第一段中“免费”指免学费，而第三段更宽泛地用它指学生零花费。"
+      ],
+      [
+       "The inference fails because the author confuses online availability with genuine access.",
+       "这条推论失效，因为作者把在线可获取与真正的无障碍获取混为一谈。"
+      ]
+     ],
+     "err": [
+      [
+       "confuse A and B to",
+       "confuse A with B",
+       "「把 A 与 B 混淆」用 confuse A with B"
+      ],
+      [
+       "refer online access",
+       "refer to online access",
+       "refer 是不及物动词，后面必须加 to"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "写出能推翻全称结论的反例",
+     "ask": {
+      "t": "f",
+      "q": "To ___ an absolute claim, a counterexample must satisfy all of the author's premises while showing the conclusion is false.",
+      "a": [
+       "defeat"
+      ],
+      "e": "defeat an absolute claim 表示「推翻一条全称主张」。"
+     },
+     "body": [
+      "<b>全称结论（absolute claim）</b>常带 <i>all / every / any / always / no / never</i>，只要存在<b>一个</b>例外，全称结论就不再成立。",
+      "<b>有效反例的两条硬标准</b>：① <b>保留前提</b>（前提要求「资料全部免费在线」，反例里就必须真的全部免费在线）；② <b>推翻结论</b>（在前提完全满足的情况下，展示结论依然为假）。",
+      "写反例常用句式：<i>Even when [满足前提], [具体情形] still [与全称结论矛盾的结果].</i> 或 <i>A [具体案例] meets [前提], yet [与结论矛盾的结果].</i>"
+     ],
+     "ex": [
+      [
+       "Even when all readings are posted online for free, a student without a laptop is still blocked by cost.",
+       "即使所有阅读材料都免费发到网上，没有笔记本电脑的学生仍会因费用受阻。"
+      ],
+      [
+       "This single case defeats the absolute claim that no student faces cost barriers.",
+       "这一个案例就推翻了「没有任何学生面临费用障碍」的全称主张。"
+      ]
+     ],
+     "err": [
+      [
+       "disprove by changing the premise",
+       "keep the premise intact",
+       "反例不能改掉作者的前提，必须在前提成立的情况下推翻结论"
+      ],
+      [
+       "defeat against the claim",
+       "defeat the claim",
+       "defeat 是及物动词，直接接宾语，不加 against"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "The argument's main ___ is that it treats two different meanings of 'flexible' as identical.",
+      "o": [
+       "weakness",
+       "defeat",
+       "absolute"
+      ],
+      "a": 0,
+      "why": [
+       "对，a weakness in the argument 指论证中的漏洞／弱点。",
+       "defeat 作名词指「失败」，不指论证漏洞。",
+       "absolute 是形容词，不能直接作主语核心名词。"
+      ]
+     },
+     "body": [
+      "<b>refer to</b>（指代／指的是：<i>refer to A</i>）・<b>confuse</b>（混淆：<i>confuse A with B</i>）・<b>broadly</b>（宽泛地：<i>use a term broadly</i>）。",
+      "<b>absolute</b>（绝对的／全称的：<i>an absolute claim</i>）・<b>weakness</b>（漏洞／弱点：<i>a weakness in the argument</i>）・<b>defeat</b>（推翻／挫败：<i>defeat a claim</i>）。",
+      "认读：<b>false</b>（错误的／不实的）・<b>trap</b>（陷阱）・<b>remark</b>（言论／评语）。"
+     ],
+     "ex": [
+      [
+       "The author uses 'public' broadly in the conclusion, creating a weakness in the argument.",
+       "作者在结论中宽泛地使用“公共”一词，给论证留下了漏洞。"
+      ],
+      [
+       "One clear counterexample is enough to defeat an absolute claim.",
+       "一个清晰的反例就足以推翻一条全称主张。"
+      ]
+     ],
+     "err": [
+      [
+       "refer the term",
+       "refer to the term",
+       "refer 后接指代对象要加 to"
+      ],
+      [
+       "confuse A to B",
+       "confuse A with B",
+       "固定搭配是 confuse A with B"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某文章第 1 段说「这项政策在试点中是 effective 的（指首月投诉量下降）」，第 4 段却说「既然政策已被证明 effective，它就能长期节省财政预算」。这里的问题是？",
+     "o": [
+      "同一术语 effective 在两段中定义不同，导致推论失效",
+      "第 4 段没有重复首月投诉量的具体数字",
+      "政策试点的时间超过了一个月"
+     ],
+     "a": 0,
+     "why": [
+      "对，前段指「首月投诉下降」，后段暗换成「长期省钱」，属于概念变化。",
+      "缺数字不是核心逻辑错误，概念偷换才是。",
+      "试点时长本身不构成逻辑失效。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "作者断言：「任何实行四天工作制的公司，员工都不会出现倦怠（burnout）。」下面哪项是有效反例？",
+     "o": [
+      "某公司实行四天工作制，但把每天工时拉长到 12 小时，员工依然严重倦怠",
+      "某公司仍然实行五天工作制，员工经常加班并出现倦怠",
+      "很多公司不愿意尝试四天工作制"
+     ],
+     "a": 0,
+     "why": [
+      "对，它满足「实行四天工作制」的前提，同时推翻了「不会出现倦怠」的全称结论。",
+      "五天工作制不满足前提。",
+      "愿不愿意尝试与前提成立后的结果无关。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "In paragraph 1, 'open' ___ ___ a library that stays unlocked until midnight, not one that lends books to non-residents.",
+     "a": [
+      "refers to"
+     ],
+     "e": "主语 'open' 为单数，固定搭配 refers to。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The conclusion fails because it ___ low ticket prices with full affordability for every household.",
+     "a": [
+      "confuses"
+     ],
+     "e": "confuse A with B，主语 it 用三单 confuses。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "In paragraph 1, 'safe' means passing a lab test. In paragraph 3, 'safe' means zero risk in daily use. (用 refer to 和 broadly 合并成一句，指出概念变宽)",
+     "ins": "用 refer to 与 broadly 改写为一句",
+     "a": [
+      "In paragraph 1, 'safe' refers to passing a lab test, whereas paragraph 3 uses it more broadly to mean zero risk in daily use.",
+      "In paragraph 1, 'safe' refers to passing a lab test, while paragraph 3 uses the term broadly to mean zero risk in daily use."
+     ],
+     "need": [
+      {
+       "re": "refer(s|red|ring)? to",
+       "label": "用 refer to 说明前段定义"
+      },
+      {
+       "re": "broadly",
+       "label": "用 broadly 说明后段含义变宽"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\brefer(s|red)? (the|a|an|passing|zero)\\b",
+       "hint": "refer 后接指代对象必须加 to：refers to ..."
+      },
+      {
+       "re": "\\bconfus\\w* .+ to\\b",
+       "hint": "「把 A 与 B 混淆」用 confuse A with B，不用 to"
+      }
+     ],
+     "e": "用 refers to 标出前段窄义，用 broadly 标出后段宽义。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "This example proves that the universal claim is wrong. (用 defeat 和 absolute 改写)",
+     "ins": "用 defeat 与 absolute 改写",
+     "a": [
+      "This example defeats the absolute claim.",
+      "This example is enough to defeat the absolute claim."
+     ],
+     "need": [
+      {
+       "re": "defeat(s|ed|ing)?",
+       "label": "用 defeat"
+      },
+      {
+       "re": "absolute",
+       "label": "用 absolute"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdefeat(s|ed)? (against|to|on)\\b",
+       "hint": "defeat 是及物动词，直接接宾语：defeats the absolute claim"
+      }
+     ],
+     "e": "defeat + absolute claim 表示推翻全称主张。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "A single counterexample can defeat an absolute claim.",
+     "zh": "一个反例就能推翻一条全称主张。",
+     "e": "注意 defeat 后直接接 an absolute claim。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这一论证的主要漏洞在于，它把「在线可登录」与「真正的无障碍获取」混为一谈。",
+     "a": [
+      "The main weakness in this argument is that it confuses online availability with genuine access.",
+      "The main weakness of the argument is that it confuses online access with genuine accessibility."
+     ],
+     "need": [
+      {
+       "re": "weakness",
+       "label": "用 weakness"
+      },
+      {
+       "re": "confus(e|es|ed|ing)",
+       "label": "用 confuse"
+      },
+      {
+       "re": "with",
+       "label": "搭配 confuse A with B"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconfus(e|es|ed|ing) .+ to\\b",
+       "hint": "固定搭配是 confuse A with B，不用 to"
+      }
+     ],
+     "e": "a weakness in/of the argument；confuse A with B。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策评论",
+     "q": "作者断言：「凡是免收门票的博物馆，都能吸引低收入家庭前来参观。」写一句英文反例（满足「免收门票」前提，但说明仍无法吸引低收入家庭，可用 Even when ...）。",
+     "need": [
+      {
+       "re": "[Ee]ven (when|if)|[Aa]lthough|[Yy]et|[Bb]ut",
+       "label": "保留前提并引出转折"
+      },
+      {
+       "re": "free|no (admission|entry|ticket)|without (an? )?(admission|entry|ticket) fee",
+       "label": "保留「免门票」前提"
+      },
+      {
+       "re": "transport|bus|commute|hours|work|schedule|time|childcare|distance|cost|far|unable|still",
+       "label": "给出推翻结论的具体障碍"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcharge(s|d)? (an? )?(admission|entry|ticket) fee\\b",
+       "hint": "不能改动前提：反例中的博物馆必须仍然免收门票"
+      },
+      {
+       "re": "\\bdefeat(s|ed)? (against|to)\\b",
+       "hint": "defeat 直接接宾语，不加介词"
+      }
+     ],
+     "model": "Even when a museum charges no admission fee, low-income families may still be unable to visit if it is open only during weekday working hours or far from public transit.",
+     "e": "保留「免门票」前提，再用开放时段或交通成本推翻全称结论。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The claim cannot be justified because the author ___ ___ the cost of laptops and home internet.（复习 en.4.3.2 核心词）",
+     "a": [
+      "leaves out",
+      "left out"
+     ],
+     "e": "leave out 表示「略去」。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某企业报告第 1 段说「新软件是 flexible 的（指支持三种文件格式）」，第 3 段说「既然软件足够 flexible，团队就不需要调整排班」。以下哪项准确指出了推理问题？",
+     "o": [
+      "第 1 段指文件格式兼容，第 3 段暗换成工作排班灵活，概念变化导致推论失效",
+      "第 3 段没有说明团队一共有多少人",
+      "第 1 段应该支持四种以上文件格式"
+     ],
+     "a": 0,
+     "why": [
+      "对，软件格式兼容推不出团队无需调整排班，因为 flexible 暗换了概念。",
+      "人数多少不是推理断裂的原因。",
+      "格式数量不影响这里的逻辑问题。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "职场备忘录",
+     "q": "用一句英文指出：第一段中「transparent」指公布会议日期，而第三段更宽泛地用它指公开决策理由（用 refer to 和 broadly）。",
+     "need": [
+      {
+       "re": "refer(s|red|ring)? to",
+       "label": "用 refer to"
+      },
+      {
+       "re": "broadly",
+       "label": "用 broadly"
+      },
+      {
+       "re": "transparent",
+       "label": "点出术语 transparent"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\brefer(s|red)? (the|a|an|publishing|posting|meeting)\\b",
+       "hint": "refer 后必须加 to：refers to ..."
+      }
+     ],
+     "model": "In paragraph 1, 'transparent' refers to posting meeting dates, whereas paragraph 3 uses it more broadly to mean sharing the reasons behind decisions.",
+     "e": "先定前段窄义，再用 broadly 标出后段宽义。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "只要举出一个反例，就足以推翻「没有任何学生受费用影响」这一全称主张。",
+     "a": [
+      "A single counterexample is enough to defeat the absolute claim that no student is affected by cost.",
+      "One counterexample is enough to defeat the absolute claim that no student is affected by cost."
+     ],
+     "need": [
+      {
+       "re": "defeat",
+       "label": "用 defeat"
+      },
+      {
+       "re": "absolute",
+       "label": "用 absolute"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdefeat(s|ed)? (against|to)\\b",
+       "hint": "defeat 直接接宾语，不加 against/to"
+      }
+     ],
+     "e": "defeat the absolute claim。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The argument confuses online posting to zero cost, which is a major weak point.",
+     "ins": "改正搭配错误，并把 weak point 换成核心词 weakness",
+     "a": [
+      "The argument confuses online posting with zero cost, which is a major weakness."
+     ],
+     "need": [
+      {
+       "re": "confuses online posting with zero cost",
+       "label": "改正为 confuse A with B"
+      },
+      {
+       "re": "weakness",
+       "label": "用核心词 weakness"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconfus(e|es|ed) .+ to\\b",
+       "hint": "固定搭配是 confuse A with B"
+      }
+     ],
+     "e": "confuse A with B；weak point → weakness。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "在书评人看来，林博士把「在线发布」当作「零成本」为什么是一个陷阱（trap）？",
+     "o": [
+      "它让人忽略了设备和网络等隐性费用",
+      "它让纸质教材的印刷成本上升",
+      "它导致校园网站无法登录"
+     ],
+     "a": 0,
+     "why": [
+      "对，在线发布免费不等于学生零花费，设备和网络仍需成本。",
+      "文中未提印刷成本上升。",
+      "文中未提网站崩溃。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "某论文声称：「只要城市扩建自行车道，所有通勤者都会放弃开车。」下面哪项反例同时满足前提并推翻结论？",
+     "o": [
+      "某市新建了覆盖主干道的自行车道，但住在郊区、单程 30 公里的通勤者依然开车上班",
+      "某市没有资金扩建自行车道，因此通勤者继续开车",
+      "自行车道在周末很受游客欢迎"
+     ],
+     "a": 0,
+     "why": [
+      "对，前提（扩建自行车道）完全满足，但结论（所有通勤者放弃开车）被推翻。",
+      "未扩建自行车道，不满足前提。",
+      "游客使用情况与通勤者是否开车无关。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "学术书评",
+     "n": 3,
+     "prompt": "针对一篇主张「全面推行无纸化办公」的评论写三句书评：① 用 refer to 和 broadly 指出术语 'green' 在前段指「少用纸张」、在后段变宽为「零碳排放」 ② 用 confuse 或 weakness 说明为什么这一推论失效 ③ 针对作者的全称主张「任何全面无纸化的公司都能立刻降低运营成本」，写一个满足前提却能推翻（defeat）该结论的反例。",
+     "need": [
+      {
+       "re": "refer(s|red|ring)? to",
+       "label": "① 用 refer to 说明前段定义"
+      },
+      {
+       "re": "broadly",
+       "label": "① 用 broadly 说明后段概念变宽"
+      },
+      {
+       "re": "confus(e|es|ed|ing)|weakness",
+       "label": "② 用 confuse 或 weakness 指出推论失效"
+      },
+      {
+       "re": "[Ee]ven (when|if)|[Yy]et|[Bb]ut|[Hh]owever|defeat",
+       "label": "③ 写出满足前提并推翻全称结论的反例"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\brefer(s|red)? (the|a|an|using|less|zero)\\b",
+       "hint": "refer 后接指代对象必须加 to：refers to ..."
+      },
+      {
+       "re": "\\bconfus(e|es|ed|ing) .+ to\\b",
+       "hint": "固定搭配是 confuse A with B，不用 to"
+      },
+      {
+       "re": "\\bdefeat(s|ed)? (against|to)\\b",
+       "hint": "defeat 直接接宾语，不加介词"
+      }
+     ],
+     "model": "①In paragraph 1, 'green' refers to using less paper, whereas paragraph 3 uses it more broadly to mean zero carbon emissions. ②This shift creates a major weakness because it confuses paper reduction with full environmental neutrality. ③Even when a firm goes completely paperless, high upfront software and server fees can raise its operating costs right away, which defeats the absolute claim.",
+     "e": "三句分别覆盖概念对照、漏洞指出与有效反例。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 是否清楚写出 'green' 在前段与后段的两个不同定义，并用了 refer to 和 broadly",
+      "② 是否用 confuse A with B 或 weakness 点明推论为何失效",
+      "③ 反例是否完全保留了「全面无纸化」的前提，且能推翻「立刻降低运营成本」的全称结论",
+      "检查搭配：refer to、confuse A with B、defeat + 宾语"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "课堂研讨",
+     "q": "迁移：某教育报告称「凡是延长自习室开放时间的学校，学生的考试成绩都会提高」。写一句英文反例（保留「延长开放时间」前提，并说明为何仍可能推翻该全称结论）。",
+     "need": [
+      {
+       "re": "[Ee]ven (when|if)|[Aa]lthough|[Yy]et|[Bb]ut",
+       "label": "保留前提并引出转折"
+      },
+      {
+       "re": "extend|longer|open|hours|study room",
+       "label": "保留「延长开放时间」前提"
+      },
+      {
+       "re": "score|grade|exam|improve|unchanged|same|drop|fail|defeat",
+       "label": "说明成绩未提高，推翻全称结论"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdefeat(s|ed)? (against|to)\\b",
+       "hint": "defeat 直接接宾语，不加介词"
+      }
+     ],
+     "model": "Even when a school extends study room hours, exam scores may remain unchanged if students lack quiet supervision or clear study guidance, which defeats the absolute claim.",
+     "e": "前提保持「延长开放时间」，再给出成绩未提高的合理情形。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which sentence uses the core vocabulary correctly?",
+     "o": [
+      "The main weakness of the essay is that it confuses short-term savings with long-term value.",
+      "The main weakness of the essay is that it confuses short-term savings to long-term value.",
+      "The main weakness of the essay is that it refers short-term savings to long-term value."
+     ],
+     "a": 0,
+     "why": [
+      "对，weakness 和 confuse A with B 都用得准确。",
+      "confuse 不能与 to 搭配。",
+      "refer to 表示「指代」，这里句义应为「混淆」。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某文章第 1 段定义「local food」为「本省 200 公里内生产的食品」，第 3 段却据此推出「既然超市卖的是 local food，它就一定比进口食品更环保」。这条推论失效的原因是？",
+     "o": [
+      "作者把「运输距离近」暗换成了「整体更环保」，发生了概念变化",
+      "超市没有标注进口食品的原产国",
+      "200 公里是一个整数"
+     ],
+     "a": 0,
+     "why": [
+      "对，距离近并不等同于整体碳排放更低（例如温室供暖能耗可能更高），属于概念偷换。",
+      "标注原产国与推理结构无关。",
+      "数字是否为整数不影响逻辑。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "商业分析",
+     "q": "针对全称主张「任何提供免费退货的网店，复购率都会上升」，写一句英文反例（满足「提供免费退货」前提，但推翻结论）。",
+     "need": [
+      {
+       "re": "[Ee]ven (when|if)|[Aa]lthough|[Yy]et|[Bb]ut",
+       "label": "保留前提并引出转折"
+      },
+      {
+       "re": "free return|returns? (are |is )?free|no return fee",
+       "label": "保留「免费退货」前提"
+      },
+      {
+       "re": "repeat|return(ing)? customer|sales|drop|fall|unchanged|not rise|no higher|defeat",
+       "label": "推翻「复购率上升」的结论"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcharge(s|d)? for return",
+       "hint": "不能改动前提：反例中的网店必须仍然提供免费退货"
+      }
+     ],
+     "model": "Even when an online store offers free returns, repeat purchases may not rise if product quality is poor and customers switch to a rival brand.",
+     "e": "前提不变（仍提供免费退货），用质量差导致客户流失推翻全称结论。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Paragraph 1 uses 'reliable' to mean 'never crashes.' Paragraph 4 uses 'reliable' to mean 'always gives accurate answers.' (用 refer to 和 broadly 写一句，指出概念变宽)",
+     "ins": "用 refer to 与 broadly 改写为一句",
+     "a": [
+      "In paragraph 1, 'reliable' refers to never crashing, whereas paragraph 4 uses it more broadly to mean always giving accurate answers.",
+      "Paragraph 1 uses 'reliable' to refer to software that never crashes, while paragraph 4 uses it broadly to mean always giving accurate answers."
+     ],
+     "need": [
+      {
+       "re": "refer(s|red|ring)? to",
+       "label": "用 refer to"
+      },
+      {
+       "re": "broadly",
+       "label": "用 broadly"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\brefer(s|red)? (never|software|the)\\b",
+       "hint": "refer 后必须加 to"
+      }
+     ],
+     "e": "对比前后两段定义，点明含义变宽。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "论证评估",
+     "q": "用英文写一句，同时用上 weakness 和 defeat（说明一个反例如何暴露漏洞并推翻全称主张）。",
+     "need": [
+      {
+       "re": "weakness",
+       "label": "用 weakness"
+      },
+      {
+       "re": "defeat(s|ed|ing)?",
+       "label": "用 defeat"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdefeat(s|ed)? (against|to)\\b",
+       "hint": "defeat 直接接宾语，不加介词"
+      }
+     ],
+     "model": "That counterexample exposes a serious weakness in the essay and defeats its absolute claim.",
+     "e": "weakness + defeat。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The author's remark ___ high attendance with genuine public support.",
+      "o": [
+       "confuses",
+       "defeats",
+       "refers"
+      ],
+      "a": 0,
+      "why": [
+       "对，confuse A with B 表示把两者混为一谈。",
+       "defeat 不与 with 这样搭配。",
+       "refer 需接 to，且语义不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：市政听证会评论"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：企业年报分析",
+      "q": "In section 1, 'growth' ___ ___ higher sales volume, whereas section 4 uses it more ___ to mean higher profit.",
+      "a": [
+       "refers to / broadly",
+       "refers to, broadly"
+      ],
+      "e": "前段窄义用 refers to，后段宽义用 broadly。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：公共政策",
+      "q": "针对全称主张「任何新建地铁站周边，小商铺的客流量都会增加」，写一句英文反例（保留「新建地铁站」前提）。",
+      "need": [
+       {
+        "re": "[Ee]ven (when|if)|[Aa]lthough|[Yy]et|[Bb]ut",
+        "label": "保留前提并引出转折"
+       },
+       {
+        "re": "subway|metro|station",
+        "label": "保留「新建地铁站」前提"
+       },
+       {
+        "re": "shop|store|traffic|customer|drop|fall|decline|fewer|not increase|defeat",
+        "label": "推翻「客流量增加」结论"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bdefeat(s|ed)? (against|to)\\b",
+        "hint": "defeat 直接接宾语，不加介词"
+       }
+      ],
+      "model": "Even when a new subway station opens nearby, small shops may see fewer customers if passengers exit directly into a large underground mall.",
+      "e": "保留前提，用客流被地下商场分流推翻全称结论。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "One clear counterexample is enough to ___ an absolute claim.",
+      "o": [
+       "defeat",
+       "confuse",
+       "refer to"
+      ],
+      "a": 0,
+      "why": [
+       "对，defeat an absolute claim 表示推翻全称主张。",
+       "confuse 表示混淆。",
+       "refer to 表示指代。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：逻辑学导论"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：新闻评论改错",
+      "q": "The editorial confuses legal permission to ethical approval, which is a clear weak point.",
+      "ins": "改正搭配错误，并将 weak point 改为核心词",
+      "a": [
+       "The editorial confuses legal permission with ethical approval, which is a clear weakness."
+      ],
+      "need": [
+       {
+        "re": "confuses legal permission with ethical approval",
+        "label": "confuse A with B"
+       },
+       {
+        "re": "weakness",
+        "label": "用 weakness"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bconfus(e|es|ed) .+ to\\b",
+        "hint": "固定搭配是 confuse A with B"
+       }
+      ],
+      "e": "confuse A with B；weakness。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：方法总结",
+      "q": "用一句中文或英文说明：为什么改动作者的前提不能构成推翻全称结论的有效反例？",
+      "need": [
+       {
+        "re": "前提|premise|条件|condition|满足|satisfy|keep|intact",
+        "label": "说明必须保留原前提"
+       }
+      ],
+      "model": "有效反例必须先完全满足作者的前提，再展示结论依然不成立；如果改掉了前提，就没有真正检验原推理。",
+      "e": "反例的两条标准：保留前提 + 推翻结论。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.3.5",
+   "title": "Same Side, Different Terms",
+   "goal": "通过两篇支持市中心拥堵收费的评论，掌握写论证摘要（保留主张、关键让步与成立条件）及对读立场相近文章并用原文证明实际分歧；用对 provided・disagree・unlike・concerning・remark・rather than。",
+   "pre": [
+    "en.4.3.1：锁定中心论点与适用范围",
+    "en.4.3.4：核对术语定义与反例"
+   ],
+   "scope": "词只练本课 6 个核心，commuter・toll・council 只要求读懂；要点 B：论证摘要须同时保留作者的核心主张、关键让步（although / while / acknowledge）和结论成立的条件（provided that / only if），避免删去限定把观点写成绝对结论；要点 C：对读两篇总体立场相近的文章时，先剥离共同前提，再分别引用两处原文证明双方在机制、条件或优先顺序上的实际分歧。不涉及免费公交全文阅读（见 en.4.3.6）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 provided・disagree・unlike・concerning・remark・rather than"
+    },
+    {
+     "id": "B",
+     "can": "写一则论证摘要，保留作者的主张、关键让步和结论成立的条件"
+    },
+    {
+     "id": "C",
+     "can": "对读两篇立场相近的文章，用各一处原文证明两位作者的实际分歧"
+    }
+   ],
+   "core": [
+    "provided",
+    "disagree",
+    "unlike",
+    "concerning",
+    "remark",
+    "rather than"
+   ],
+   "gloss": [
+    "commuter",
+    "toll",
+    "council"
+   ],
+   "points": [
+    "词：provided（只要／前提是：provided that the council expands bus service）・disagree（意见不一：disagree with sb. on sth.）・unlike（与……不同：Unlike Chen, Patel …）・concerning（关于：remarks concerning commuter costs）・remark（发言／评论：her opening remark）・rather than（而不是：peak pricing rather than a flat toll）。",
+    "要点 B（论证摘要三要素）：合格的论证摘要不能只抄“支持/反对”，必须同时保留①核心主张、②关键让步（although / while / admit）和③结论成立的条件（provided that / only if）；删掉让步或条件会把审慎论证扭曲成绝对断言。",
+    "要点 C（立场相近文章的实际分歧）：两篇文章都赞成同一政策，不代表观点一致；对读时先确认共同立场，再从两文各摘一处原文，对照两者在收费方式、资金去向或实施前提上的具体分歧。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "（回顾 en.4.3.1）提取中心论点时，为什么不能删掉原文中的“高峰时段”等限定词？",
+     "o": [
+      "删掉限定词会把适用范围过度泛化，曲解作者原意",
+      "限定词只影响文采，不影响论证",
+      "中心论点只能保留动词，不能保留时间状语"
+     ],
+     "a": 0,
+     "why": [
+      "对，适用范围和条件是中心论点的一部分。",
+      "限定词直接决定论点是否成立。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "（回顾 en.4.3.4）An ___ claim uses words like 'all' or 'every' without exceptions.",
+     "a": [
+      "absolute"
+     ],
+     "e": "absolute claim 指不留例外的绝对断言。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "（回顾 en.4.3.2）如果原文只证明了“试点线路准点率提升”，摘要却写成“全市交通彻底改善”，这犯了什么错？",
+     "o": [
+      "夸大（exaggerate）了证据支持的范围",
+      "遗漏了作者姓名",
+      "用错了被动语态"
+     ],
+     "a": 0,
+     "why": [
+      "对，超出了证据覆盖的范围。",
+      "不是主要逻辑错误。",
+      "不对。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "陈女士（Chen）认为拥堵收费能够缓解市中心拥堵的前提是什么？",
+     "o": [
+      "市议会同步增加公交班次",
+      "所有通勤者都改骑自行车",
+      "立即取消市中心所有停车场"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文用 provided that 明确给出条件。",
+      "文中未提。",
+      "文中未提。"
+     ],
+     "lines": [
+      [
+       "Op-Ed A (Maya Chen): The city council should adopt a downtown congestion toll to cut morning gridlock.",
+       "评论 A（玛雅·陈）：市议会应当实施市中心拥堵收费，以缓解早高峰拥堵。"
+      ],
+      [
+       "Although a toll will raise short-term costs for daily commuters, it can reduce traffic reliably provided that the council expands bus frequency at the same time.",
+       "尽管收费会在短期内增加日常通勤者的成本，但只要市议会同步增加公交班次，它就能可靠地减少车流。"
+      ],
+      [
+       "In her opening remark concerning transit funding, Chen insists that every dollar collected must go to bus lanes rather than general road repair.",
+       "在她关于公交资金的开场发言中，陈坚持认为每一笔收费都必须用于公交专用道，而不是普通道路维修。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "帕特尔（Patel）与陈女士在总体立场上有什么共同点？",
+     "o": [
+      "两人都支持实施市中心拥堵收费",
+      "两人都反对任何形式的道路收费",
+      "两人都主张把全部收入用于普通修路"
+     ],
+     "a": 0,
+     "why": [
+      "对，帕特尔也明确支持拥堵收费。",
+      "两人都支持收费。",
+      "陈反对用于普通修路，帕特尔主张先发补贴。"
+     ],
+     "lines": [
+      [
+       "Op-Ed B (Arjun Patel): I share Chen's view that a downtown toll is necessary to curb severe congestion.",
+       "评论 B（阿琼·帕特尔）：我赞同陈的观点，即市中心拥堵收费对于遏制严重拥堵是必要的。"
+      ],
+      [
+       "Unlike Chen, however, I disagree with her on how the fee should be structured and spent.",
+       "然而与陈不同，我在收费结构和资金用途上与她意见不一。"
+      ],
+      [
+       "A flat daily toll is simpler to enforce than peak-hour pricing, provided that the council first issues rebates to low-income commuters.",
+       "只要市议会先向低收入通勤者发放补贴，全天固定收费比高峰时段收费更易于执行。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据帕特尔的看法，为什么要先向低收入通勤者发放补贴？",
+     "o": [
+      "避免拥堵收费对低收入通勤者造成过重负担",
+      "因为公交公司已经资金过剩",
+      "因为高收入群体不进市中心"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文指出不发补贴会让低收入通勤者承受过重负担。",
+      "文中未说资金过剩。",
+      "文中未提。"
+     ],
+     "lines": [
+      [
+       "Patel concedes that rebates will delay major bus-lane projects by at least two years.",
+       "帕特尔承认，发放补贴会让大型公交专用道项目至少推迟两年。"
+      ],
+      [
+       "Still, he argues that equity must come first: without upfront rebates, the toll would burden low-income commuters rather than merely discourage optional car trips.",
+       "不过他主张公平必须优先：如果没有前置补贴，收费会给低收入通勤者带来沉重负担，而不只是劝退非必要驾车出行。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两篇评论在“资金优先用途”上的实际分歧是什么？",
+     "o": [
+      "陈主张全部投入公交专用道；帕特尔主张先给低收入通勤者发补贴",
+      "陈主张全天固定收费；帕特尔主张高峰收费",
+      "陈反对收费；帕特尔支持收费"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是两篇立场相近文章的核心分歧之一。",
+      "收费方式正好说反了。",
+      "两人都支持收费。"
+     ],
+     "lines": [
+      [
+       "Both writers support a downtown toll, yet their conditions for success point in different directions.",
+       "两位作者都支持市中心拥堵收费，但他们各自给出的成功条件却指向不同方向。"
+      ],
+      [
+       "Chen requires immediate transit expansion, whereas Patel prioritizes upfront commuter rebates.",
+       "陈要求立即扩充公共交通，而帕特尔则优先考虑前置通勤补贴。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在陈的这句话里，哪个词组引出了“结论成立的条件”？",
+     "o": [
+      "provided that",
+      "Although",
+      "at the same time"
+     ],
+     "a": 0,
+     "why": [
+      "对，provided that = 只要／前提是，引出结论成立的必要条件。",
+      "Although 引出的是让步。",
+      "这是时间状语。"
+     ],
+     "lines": [
+      [
+       "Although a toll will raise short-term costs for daily commuters, it can reduce traffic reliably provided that the council expands bus frequency at the same time.",
+       "尽管收费会在短期内增加日常通勤者的成本，但只要市议会同步增加公交班次，它就能可靠地减少车流。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "帕特尔用哪个词引出了他与陈的直接对比？",
+     "o": [
+      "Unlike",
+      "Concerning",
+      "Provided"
+     ],
+     "a": 0,
+     "why": [
+      "对，Unlike Chen 直接标出两位作者的差异。",
+      "concerning 表示“关于”。",
+      "provided 表示“只要”。"
+     ],
+     "lines": [
+      [
+       "Unlike Chen, however, I disagree with her on how the fee should be structured and spent.",
+       "然而与陈不同，我在收费结构和资金用途上与她意见不一。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "要点 B：写一则完整的论证摘要",
+     "ask": {
+      "t": "c",
+      "q": "下面哪条摘要最忠实于陈的论证？",
+      "o": [
+       "虽然承认短期成本上升，但陈认为只要同步增加公交班次，拥堵收费就能有效减堵。",
+       "陈认为拥堵收费没有任何缺点，一定能解决交通问题。",
+       "陈反对拥堵收费，因为通勤者成本会上升。"
+      ],
+      "a": 0,
+      "why": [
+       "对，同时保留了主张、让步和条件。",
+       "删掉了让步和条件，把观点绝对化了。",
+       "把让步当成了中心主张。"
+      ]
+     },
+     "body": [
+      "写论证摘要时，先抓三件事：<b>主张</b>（作者赞成或反对什么）、<b>关键让步</b>（作者承认的缺点或阻力，常用 although / while / concede / acknowledge）、<b>成立条件</b>（结论生效的前提，常用 provided that / only if）。",
+      "只写主张、删掉让步和条件，会制造「过度简化」误差，把审慎论证扭曲成绝对断言。",
+      "英语中 <b>although / while</b> 不能与 <b>but</b> 连用；<b>provided (that)</b> 后直接接完整从句，不加介词。"
+     ],
+     "ex": [
+      [
+       "Although the toll raises initial costs, Chen backs it provided that bus service expands.",
+       "尽管收费提高了初期成本，但只要公交服务扩容，陈就支持该方案。"
+      ],
+      [
+       "While Patel concedes delays to bus lanes, he supports a flat toll only if rebates come first.",
+       "尽管帕特尔承认公交专用道会推迟，但只有先发补贴，他才支持固定收费。"
+      ]
+     ],
+     "err": [
+      [
+       "Although it costs more, but it works.",
+       "Although it costs more, it works.",
+       "although 与 but 不能连用"
+      ],
+      [
+       "provided with better buses",
+       "provided that bus service improves",
+       "provided (that) 后接从句，不用 provided with"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "要点 C：用原文证明立场相近文章的实际分歧",
+     "ask": {
+      "t": "f",
+      "q": "Unlike Chen, Patel ___ with her on how toll revenue should be spent.",
+      "a": [
+       "disagrees"
+      ],
+      "e": "主语 Patel 为单数，disagree with sb. on sth.。"
+     },
+     "body": [
+      "两篇文章总体立场相同（都支持拥堵收费），不等于没有分歧；对读时先一句话点明<b>共同立场</b>，再用 <b>unlike / rather than / disagree on</b> 锁定具体分歧维度（如收费方式、资金优先顺序、实施前提）。",
+      "证明分歧时，必须从两篇中<b>各引一处原文</b>（或精准转述原文条款）形成一一对照，不能只凭印象说“两人侧重点不同”。",
+      "常见分歧句式：<b>Unlike A, who favors X, B argues for Y rather than X.</b>"
+     ],
+     "ex": [
+      [
+       "Unlike Chen, who requires bus-lane funding first, Patel favors commuter rebates rather than immediate expansion.",
+       "与要求优先资助公交专用道的陈不同，帕特尔主张先发通勤补贴，而不是立即扩建。"
+      ],
+      [
+       "Both support the toll, yet they disagree on whether revenue should fund buses or rebates first.",
+       "两人都支持收费，但他们在收入应先用于公交还是先发补贴上意见不一。"
+      ]
+     ],
+     "err": [
+      [
+       "Unlike to Chen, Patel disagrees.",
+       "Unlike Chen, Patel disagrees.",
+       "unlike 直接接对象，不加 to"
+      ],
+      [
+       "disagree to her on the fee",
+       "disagree with her on the fee",
+       "与某人意见不一用 disagree with"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "Her opening ___ concerning commuter costs drew immediate questions from the council.",
+      "o": [
+       "remark",
+       "unlike",
+       "provided"
+      ],
+      "a": 0,
+      "why": [
+       "对，remark 表示发言／评论，作主语。",
+       "unlike 是介词。",
+       "provided 是连词。"
+      ]
+     },
+     "body": [
+      "<b>provided</b>（只要／前提是：provided that + 从句）・<b>disagree</b>（意见不一：disagree with sb. on sth.）・<b>unlike</b>（与……不同：Unlike A, B …）。",
+      "<b>concerning</b>（关于：介词，后直接接名词短语，不加 about）・<b>remark</b>（发言／评论：a remark concerning …）・<b>rather than</b>（而不是：用于对比两个并列选项）。",
+      "认读词：<b>commuter</b>（通勤者）・<b>toll</b>（通行费／拥堵费）・<b>council</b>（市议会）。"
+     ],
+     "ex": [
+      [
+       "The council welcomed her remark concerning low-income commuters.",
+       "市议会欢迎她关于低收入通勤者的发言。"
+      ],
+      [
+       "Patel prefers a flat fee rather than peak-hour pricing.",
+       "帕特尔倾向于固定收费，而不是高峰时段收费。"
+      ]
+     ],
+     "err": [
+      [
+       "concerning about the toll",
+       "concerning the toll",
+       "concerning 本身意为“关于”，不加 about"
+      ],
+      [
+       "rather than to pay a flat fee",
+       "rather than a flat fee",
+       "对比名词短语时直接用 rather than + 名词"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The policy will win public support ___ the council publishes how revenue is spent.",
+     "o": [
+      "provided that",
+      "concerning",
+      "unlike"
+     ],
+     "a": 0,
+     "why": [
+      "对，provided that 引出成立条件。",
+      "concerning 后接名词短语，不接从句。",
+      "unlike 后接对比对象。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "下面哪组原文配对能直接证明陈和帕特尔在“收费方式”上的分歧？",
+     "o": [
+      "陈主张按高峰时段收费；帕特尔原文称“A flat daily toll is simpler to enforce than peak-hour pricing”",
+      "两人都认为市中心拥堵严重；两人都提到市议会",
+      "陈提到通勤者；帕特尔也提到通勤者"
+     ],
+     "a": 0,
+     "why": [
+      "对，两处原文直接对应同一维度（收费方式）的不同方案。",
+      "这只是共同背景，不是分歧。",
+      "共同提及对象不能证明分歧。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The two writers agree on the goal, but they ___ on the timing of bus-lane construction.",
+     "a": [
+      "disagree"
+     ],
+     "e": "disagree on sth. 表示在某事上意见不一。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The report includes a brief ___ concerning the impact on suburban commuters.",
+     "a": [
+      "remark"
+     ],
+     "e": "a brief remark concerning …：关于……的简短评论。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The toll can ease congestion. This holds only if the council expands bus service.",
+     "ins": "用 provided (that) 合并成一句",
+     "a": [
+      "The toll can ease congestion, provided that the council expands bus service.",
+      "The toll can ease congestion, provided the council expands bus service."
+     ],
+     "need": [
+      {
+       "re": "provided( that)?",
+       "label": "用 provided (that) 引出条件"
+      },
+      {
+       "re": "expands? bus",
+       "label": "保留公交扩容条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "provided (of|with|to)\\b",
+       "hint": "provided (that) 直接接条件从句，不加 of / with / to"
+      }
+     ],
+     "e": "用 provided (that) 直接引出条件从句。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Chen favors peak-hour pricing. She does not favor a flat daily toll.",
+     "ins": "用 rather than 合并成一句",
+     "a": [
+      "Chen favors peak-hour pricing rather than a flat daily toll.",
+      "Chen supports peak-hour pricing rather than a flat daily toll."
+     ],
+     "need": [
+      {
+       "re": "rather than",
+       "label": "用 rather than 对比偏好"
+      },
+      {
+       "re": "peak-hour",
+       "label": "保留高峰收费"
+      },
+      {
+       "re": "flat",
+       "label": "保留固定收费"
+      }
+     ],
+     "errs": [
+      {
+       "re": "rather than to\\b",
+       "hint": "rather than 后接名词短语时不加 to"
+      }
+     ],
+     "e": "A rather than B 表示“要 A 而非 B”。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Unlike Chen, Patel prefers upfront rebates rather than immediate bus expansion.",
+     "zh": "与陈不同，帕特尔倾向于前置补贴，而不是立即扩建公交。",
+     "e": "照原文拼写，注意 Unlike 和 rather than。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "与陈不同，帕特尔在收费标准上与她意见不一。",
+     "a": [
+      "Unlike Chen, Patel disagrees with her on the fee structure.",
+      "Unlike Chen, Patel disagrees with Chen on the fee structure."
+     ],
+     "need": [
+      {
+       "re": "[Uu]nlike Chen",
+       "label": "用 Unlike 对比"
+      },
+      {
+       "re": "disagrees? with",
+       "label": "用 disagree with"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Dd]isagree (to|about) (her|him|Chen)\\b",
+       "hint": "与某人意见不一用 disagree with sb."
+      }
+     ],
+     "e": "Unlike Chen, Patel disagrees with her on …。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策论证摘要",
+     "q": "用一句英文写出陈的论证摘要：保留她的主张（支持拥堵收费）、关键让步（承认短期会提高通勤者成本）和成立条件（只要市议会增加公交班次）。",
+     "need": [
+      {
+       "re": "[Aa]lthough|[Ww]hile|[Dd]espite|admits?|acknowledges?|concedes?",
+       "label": "保留关键让步"
+      },
+      {
+       "re": "provided( that)?|only if|as long as",
+       "label": "保留结论成立的条件"
+      },
+      {
+       "re": "toll|congestion|bus|transit",
+       "label": "涵盖核心主张与条件内容"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]lthough.*\\bbut\\b",
+       "hint": "英语中 although 和 but 不能连用"
+      },
+      {
+       "re": "provided (of|with|to)\\b",
+       "hint": "provided (that) 后直接接从句，不加介词"
+      }
+     ],
+     "model": "Although the toll raises initial commuter costs, Chen supports it provided that the council increases bus frequency.",
+     "e": "摘要须同时包含让步、主张与条件三要素。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "（综合）The council voted to review all remarks ___ the proposed toll.",
+     "a": [
+      "concerning"
+     ],
+     "e": "concerning 后直接接名词短语。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪项是帕特尔论证中的“关键让步”？",
+     "o": [
+      "发放补贴会让大型公交专用道项目至少推迟两年",
+      "全天固定收费更容易执行",
+      "拥堵收费是必要的"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文用 concedes 明确承认这一代价。",
+      "这是他的主张理由，不是让步。",
+      "这是他与陈的共同立场。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "双篇分歧对比",
+     "q": "用一句英文说明陈与帕特尔在资金用途上的分歧：陈主张将收入投入公交，帕特尔主张先给低收入通勤者发补贴。请用 unlike 或 rather than。",
+     "need": [
+      {
+       "re": "[Uu]nlike|rather than|disagrees?",
+       "label": "用对比或分歧表达"
+      },
+      {
+       "re": "bus|transit",
+       "label": "提及陈的公交方案"
+      },
+      {
+       "re": "low-income|rebate|subsid",
+       "label": "提及帕特尔的低收入补贴方案"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Uu]nlike to\\b",
+       "hint": "unlike 直接接比较对象，不加 to"
+      },
+      {
+       "re": "rather than to\\b",
+       "hint": "名词短语前用 rather than，不加 to"
+      }
+     ],
+     "model": "Unlike Chen, who directs toll revenue to transit, Patel favors rebates for low-income commuters rather than funding buses first.",
+     "e": "清晰对照两位作者在资金优先顺序上的分歧。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "她关于通勤者成本的发言引起了议会的注意。",
+     "a": [
+      "Her remark concerning commuter costs drew the council's attention.",
+      "Her remarks concerning commuter costs drew the council's attention."
+     ],
+     "need": [
+      {
+       "re": "remarks?",
+       "label": "用 remark(s)"
+      },
+      {
+       "re": "concerning",
+       "label": "用 concerning"
+      }
+     ],
+     "errs": [
+      {
+       "re": "concerning (about|of)\\b",
+       "hint": "concerning 本身意为“关于”，后面不加 about 或 of"
+      }
+     ],
+     "e": "remark concerning …。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Although the toll is unpopular, but it works provided with better buses.",
+     "ins": "改正句中的两处语法错误",
+     "a": [
+      "Although the toll is unpopular, it works provided that bus service improves.",
+      "Although the toll is unpopular, it works provided the city offers better buses."
+     ],
+     "need": [
+      {
+       "re": "[Aa]lthough",
+       "label": "保留让步"
+      },
+      {
+       "re": "provided( that)?",
+       "label": "正确使用 provided (that)"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]lthough.*\\bbut\\b",
+       "hint": "although 与 but 不能同时使用"
+      },
+      {
+       "re": "provided (with|of|to)\\b",
+       "hint": "provided (that) 引出条件从句，不用 provided with"
+      }
+     ],
+     "e": "删去 but，并将 provided with 改为 provided (that) + 从句。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "如果一份简报把两篇评论总结为“陈和帕特尔的方案完全一致”，最直接的反驳证据是什么？",
+     "o": [
+      "陈要求每笔收入立即投入公交专用道，而帕特尔要求先向低收入通勤者发放补贴",
+      "两人都使用了 council 这个词",
+      "两篇评论发表在同一周"
+     ],
+     "a": 0,
+     "why": [
+      "对，用两处具体原文直接证伪“完全一致”。",
+      "用词相同不能反驳。",
+      "发表时间与观点分歧无关。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "下面哪句在结构上最适合作为“先承认共识、再点明分歧”的双篇对读句？",
+     "o": [
+      "Both authors back the toll, yet unlike Chen, Patel prioritizes commuter rebates rather than bus lanes.",
+      "Both authors back the toll, so they agree on every detail.",
+      "Although both authors back the toll, but they disagree."
+     ],
+     "a": 0,
+     "why": [
+      "对，先定共识，再用 unlike 和 rather than 点明分歧。",
+      "忽略了实际分歧。",
+      "although 与 but 不能连用。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "议会听证简报",
+     "n": 3,
+     "prompt": "为市议会听证会写三条英文简报：① 写一则陈的论证摘要（含让步 + 主张 + provided 条件）；② 用 unlike 或 rather than 点明帕特尔与陈的一处实际分歧；③ 用本课一个核心词（concerning / remark / disagree 等）写一句提醒议会核查的结语。",
+     "need": [
+      {
+       "re": "[Aa]lthough|[Ww]hile|acknowledges?|concedes?",
+       "label": "① 摘要中保留让步"
+      },
+      {
+       "re": "provided( that)?|only if",
+       "label": "① 摘要中保留条件"
+      },
+      {
+       "re": "[Uu]nlike|rather than|disagrees?",
+       "label": "② 点明两位作者的分歧"
+      },
+      {
+       "re": "concerning|remarks?|provided|disagree|unlike|rather than",
+       "label": "③ 用上本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]lthough.*\\bbut\\b",
+       "hint": "although 与 but 不能连用"
+      },
+      {
+       "re": "concerning (about|of)\\b",
+       "hint": "concerning 后不加 about / of"
+      },
+      {
+       "re": "provided (with|of|to)\\b",
+       "hint": "provided (that) 后直接接从句"
+      }
+     ],
+     "model": "① Although Chen acknowledges higher initial commuter costs, she backs the toll provided that revenue funds transit. ② Unlike Chen, Patel disagrees on timing and prefers rebates rather than immediate bus expansion. ③ Both remarks concerning commuter fairness require council review.",
+     "e": "三条分别覆盖论证摘要、双篇分歧与核心词运用。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查项检查刚才写的三条简报，修改后再提交一次。",
+     "check": [
+      "① 摘要是否同时保留了主张、让步和条件（没有删掉限定）",
+      "② 是否点明了两位作者的具体分歧，而非泛泛而谈",
+      "③ although 后有没有误加 but，provided 后有没有误加介词",
+      "④ concerning 后有没有误加 about / of"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "校园政策讨论",
+     "q": "迁移：某院长承认校园停车收费会引发学生不满，但只要学校增开晚间校车，她仍支持收费。请用一句英文写出她的论证摘要。",
+     "need": [
+      {
+       "re": "[Aa]lthough|[Ww]hile|acknowledges?|concedes?",
+       "label": "保留让步"
+      },
+      {
+       "re": "provided( that)?|only if|as long as",
+       "label": "保留成立条件"
+      },
+      {
+       "re": "parking|fee|shuttle|bus|permit",
+       "label": "贴合校园停车情境"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]lthough.*\\bbut\\b",
+       "hint": "although 与 but 不能连用"
+      },
+      {
+       "re": "provided (with|of|to)\\b",
+       "hint": "provided (that) 后不加介词"
+      }
+     ],
+     "model": "While the dean acknowledges student complaints, she supports the parking fee provided that the campus adds evening shuttles.",
+     "e": "迁移到新语境，同样保留让步、主张与条件。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The committee reviewed several ___ concerning the new transit budget.",
+     "o": [
+      "remarks",
+      "unlike",
+      "provided"
+     ],
+     "a": 0,
+     "why": [
+      "对，remarks concerning … 表示关于……的发言／意见。",
+      "unlike 是介词。",
+      "provided 是连词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一项是合格的论证摘要（而非过度简化）？",
+     "o": [
+      "帕特尔虽承认补贴会推迟公交专道建设，但认为只要先发补贴，全天固定收费便可行。",
+      "帕特尔认为全天固定收费毫无代价。",
+      "帕特尔认为公交专道永远不需要建。"
+     ],
+     "a": 0,
+     "why": [
+      "对，保留了让步、主张和条件。",
+      "删去了让步。",
+      "曲解了“推迟两年”的原文。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "商业评论对读",
+     "q": "两篇评论都支持混合办公：作者 A 写明“全员每周固定到岗三天”，作者 B 写明“由各团队自定到岗日程”。请用一句英文点明两者的实际分歧。",
+     "need": [
+      {
+       "re": "[Uu]nlike|rather than|disagrees?|whereas",
+       "label": "点明分歧"
+      },
+      {
+       "re": "three days|fixed",
+       "label": "提及 A 的固定三天"
+      },
+      {
+       "re": "team|flexible|choose|decide",
+       "label": "提及 B 的团队自定"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Dd]isagree (to|about) (him|her|Author)\\b",
+       "hint": "与某人有分歧用 disagree with"
+      }
+     ],
+     "model": "Unlike Author A, who requires three days in the office, Author B favors letting each team decide its schedule rather than setting a fixed rule.",
+     "e": "先剥离共同立场，再用具体方案对比分歧。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Summary to fix: Chen says the congestion toll will definitely succeed.",
+     "ins": "改写为完整论证摘要，补回她的让步（短期成本上升）和条件（公交扩容）",
+     "a": [
+      "Although Chen admits the toll raises short-term costs, she argues it will succeed provided that transit expands.",
+      "While Chen concedes short-term commuter costs, she argues the toll will succeed provided the council expands transit."
+     ],
+     "need": [
+      {
+       "re": "[Aa]lthough|[Ww]hile|admits?|concedes?|acknowledges?",
+       "label": "补回关键让步"
+      },
+      {
+       "re": "provided( that)?|only if",
+       "label": "补回成立条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]lthough.*\\bbut\\b",
+       "hint": "although 与 but 不能连用"
+      },
+      {
+       "re": "provided (with|of|to)\\b",
+       "hint": "provided (that) 后直接接从句"
+      }
+     ],
+     "e": "去掉 definitely 这类绝对词，补回让步和条件。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "城市交通提案",
+     "q": "用 concerning 和 rather than 写一句英文，说明议会关于高峰交通的评论更倾向公交专用道而非拓宽道路。",
+     "need": [
+      {
+       "re": "concerning",
+       "label": "用 concerning"
+      },
+      {
+       "re": "rather than",
+       "label": "用 rather than"
+      }
+     ],
+     "errs": [
+      {
+       "re": "concerning (about|of)\\b",
+       "hint": "concerning 后不加 about / of"
+      },
+      {
+       "re": "rather than to\\b",
+       "hint": "名词短语前用 rather than，不加 to"
+      }
+     ],
+     "model": "The council's remark concerning peak traffic favors bus lanes rather than wider roads.",
+     "e": "concerning + 名词短语；A rather than B。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "___ his colleague, Dr. Lin supports extending library hours only on exam weeks.",
+      "o": [
+       "Unlike",
+       "Concerning",
+       "Provided"
+      ],
+      "a": 0,
+      "why": [
+       "对，Unlike 表示与……不同。",
+       "concerning 表示关于。",
+       "provided 后接从句。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：高校图书馆政策"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：企业试点摘要",
+      "q": "Summary to fix: The director says the four-day schedule will boost output.",
+      "ins": "补回让步（初期排班困难）和条件（只要客户响应时间不下降）",
+      "a": [
+       "Although the director concedes initial scheduling difficulties, she argues the four-day schedule will boost output provided that client response times do not drop.",
+       "While the director acknowledges early scheduling issues, the four-day schedule can boost output provided client response times remain steady."
+      ],
+      "need": [
+       {
+        "re": "[Aa]lthough|[Ww]hile|concedes?|acknowledges?|admits?",
+        "label": "补回让步"
+       },
+       {
+        "re": "provided( that)?|only if",
+        "label": "补回条件"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Aa]lthough.*\\bbut\\b",
+        "hint": "although 与 but 不能连用"
+       },
+       {
+        "re": "provided (with|of|to)\\b",
+        "hint": "provided (that) 后直接接从句"
+       }
+      ],
+      "e": "保留让步与成立条件。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：两篇环保政策评论",
+      "q": "两篇文章都支持减少塑料袋：A 主张“直接禁售”，B 主张“按个收费”。用一句英文点明两者的实际分歧。",
+      "need": [
+       {
+        "re": "[Uu]nlike|rather than|disagrees?|whereas",
+        "label": "点明分歧"
+       },
+       {
+        "re": "ban",
+        "label": "提及 A 的禁售"
+       },
+       {
+        "re": "fee|charge|price",
+        "label": "提及 B 的收费"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Uu]nlike to\\b",
+        "hint": "unlike 后不加 to"
+       }
+      ],
+      "model": "Unlike Author A, who backs an outright ban, Author B favors charging a fee rather than banning plastic bags.",
+      "e": "对照两文的具体政策工具。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "新语境：社区听证",
+      "q": "Residents submitted written ___ concerning the night-flight ban.",
+      "a": [
+       "remarks"
+      ],
+      "e": "written remarks concerning …。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：远程医疗论证摘要",
+      "q": "用一句英文写出论证摘要：承认远程问诊难以替代体检，但只要保留线下复诊通道，就能缓解门诊压力。",
+      "need": [
+       {
+        "re": "[Aa]lthough|[Ww]hile|concedes?|acknowledges?|admits?",
+        "label": "保留让步"
+       },
+       {
+        "re": "provided( that)?|only if|as long as",
+        "label": "保留条件"
+       },
+       {
+        "re": "clinic|in-person|offline|follow-up|exam",
+        "label": "涵盖核心内容"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Aa]lthough.*\\bbut\\b",
+        "hint": "although 与 but 不能连用"
+       },
+       {
+        "re": "provided (with|of|to)\\b",
+        "hint": "provided (that) 后直接接从句"
+       }
+      ],
+      "model": "Although telehealth cannot replace physical exams, it can ease clinic pressure provided that in-person follow-up remains available.",
+      "e": "让步 + 主张 + 条件。"
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "新语境：对读两篇教育评论",
+      "q": "两篇评论都赞成延长中学午休，但 A 引用“午休后体育课出勤率上升”主张增设户外活动，B 引用“午睡组下午测验分更高”主张开设安静自习室。哪句话准确概括了分歧？",
+      "o": [
+       "两人都支持延长午休，但在延长时段应安排户外活动还是安静休息上意见不一。",
+       "两人对是否应延长午休完全对立。",
+       "两人都认为户外活动比午睡更重要。"
+      ],
+      "a": 0,
+      "why": [
+       "对，先定共同立场，再精准锁定分歧。",
+       "两人都赞成延长午休。",
+       "与 B 的立场相反。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.3.6",
+   "title": "单元阅读：Should Cities Make Public Transit Free?",
+   "goal": "读一篇关于免费公共交通的政策评论，运用本单元的论证阅读方法（核对证据与主张的匹配范围、补出隐含前提、写出含主张与让步及条件的论证摘要），并准确使用 commuter、subway、revenue。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "不新增句型；commuter・subway・revenue 是新核心词；deficit・council・rush hour 只要求读懂。本文是为本课写的政策评论，重点复习第 2 课的「证据匹配主张与避免夸大」和第 5 课的「论证摘要三要素（主张＋让步＋条件）」。",
+   "read": {
+    "title": "Should Cities Make Public Transit Free?",
+    "lines": [
+     [
+      "Every few years, a city council proposes eliminating fares on buses and subways to cut traffic and help low-income riders.",
+      "每隔几年，就会有市议会提议取消公交和地铁票价，以缓解交通拥堵并帮助低收入乘客。"
+     ],
+     [
+      "Supporters often point to Tallinn, where ridership rose modestly after the city made local transit free for registered residents in 2013.",
+      "支持者常举塔林为例：该市在 2013 年对登记居民实行市内公交免费后，客流量小幅上升。"
+     ],
+     [
+      "Yet the debate is rarely about whether free transit sounds appealing; it is about whether removing fares actually shifts drivers out of cars without weakening service.",
+      "然而，这场争论很少围绕免费公交听起来是否诱人，而是关乎取消票价能否在不削弱服务的前提下真正让驾车者放弃开车。"
+     ],
+     [
+      "This essay argues that cities should keep modest fares for most riders and target subsidies to low-income commuters, provided that transit agencies still rely on fare revenue to fund reliability.",
+      "本文认为，只要公交机构仍依赖票款收入来维持准点可靠的服务，城市就应对大多数乘客保留适度票价，并把补贴精准投向低收入通勤者。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "First, the evidence from free-fare pilots supports a narrower claim than advocates usually make.",
+      "首先，免费试点的证据所支持的主张比倡导者通常宣称的要窄。"
+     ],
+     [
+      "Follow-up surveys in Tallinn showed that most new trips replaced walking or short bicycle rides rather than rush hour car commutes.",
+      "塔林的后续调查显示，新增的出行大多替代了步行或短途骑行，而非高峰期的驾车通勤。"
+     ],
+     [
+      "For a typical commuter stuck in highway traffic, reliability and frequency matter far more than saving two dollars per ride.",
+      "对于被堵在高速路上的普通通勤者而言，准点率和发车频率远比每趟省下两美元重要。"
+     ],
+     [
+      "Therefore, citing a rise in total boardings as proof that free fares empty the roads exaggerates what the pilot data actually show.",
+      "因此，把总乘车人次上升当作免费票价能清空道路的证据，夸大了试点数据实际能证明的内容。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Second, eliminating fares creates an immediate revenue gap that few city budgets can absorb quietly.",
+      "其次，取消票价会立即造成票款收入缺口，很少有城市预算能悄无声息地消化它。"
+     ],
+     [
+      "In mid-sized subway systems, fare revenue typically covers thirty to forty percent of daily operating costs.",
+      "在中型地铁系统中，票款收入通常覆盖日常运营成本的百分之三十到四十。"
+     ],
+     [
+      "Unless the council secures a permanent replacement tax, the resulting deficit forces agencies to cut evening routes or delay track repairs.",
+      "除非市议会落实一项永久性的替代税源，否则由此产生的赤字会迫使运营机构削减夜间班次或推迟轨道维修。"
+     ],
+     [
+      "Admittedly, collecting fares requires ticket machines and inspectors, but those administrative costs are small compared with the revenue lost.",
+      "诚然，收票需要售票机和检票员，但与损失的票款收入相比，这些管理成本微乎其微。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Critics rightly note that flat fares burden hourly workers who depend on the subway every day.",
+      "批评者敏锐地指出，单一票价会加重每天依赖地铁的计时工人的负担。"
+     ],
+     [
+      "While universal free transit is an inefficient way to deliver relief, means-tested passes can cut costs for low-income commuters without draining the whole system.",
+      "虽然全民免费公交并不是提供纾困的高效方式，但按收入核定的优惠通票既能降低低收入通勤者的开销，又不会掏空整个系统。"
+     ],
+     [
+      "In short, free transit makes sense only if a city first guarantees stable funding for frequent service.",
+      "简言之，只有当城市先为高频服务锁定稳定资金时，免费公交才说得通。"
+     ],
+     [
+      "Otherwise, cities serve commuters better by preserving fare revenue, investing in faster subways, and subsidizing the riders who need help most.",
+      "否则，城市更好的做法是保留票款收入、投资更快捷的地铁，并补贴最需要帮助的乘客。"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "准确使用 commuter、subway、revenue，并概括本文核心论点与事实细节"
+    },
+    {
+     "id": "B",
+     "can": "核对证据直接支持的主张，识别夸大范围的推论（复习第 2 课）"
+    },
+    {
+     "id": "C",
+     "can": "写出同时保留核心主张、关键让步和成立条件的论证摘要（复习第 5 课）"
+    }
+   ],
+   "core": [
+    "commuter",
+    "subway",
+    "revenue"
+   ],
+   "gloss": [
+    "deficit",
+    "council",
+    "rush hour"
+   ],
+   "points": [
+    "内容：引言提出争议与中心论点（只要仍依赖票款维持可靠服务，就应保留适度票价并定向补贴低收入通勤者）→ 第二段用塔林数据反驳“免费就能减少驾车”的夸大推论 → 第三段分析取消票价带来的收入缺口与赤字风险，并让步承认收票有管理成本 → 结论回应公平顾虑，提出按收入核定的优惠通票，并重申免费公交仅在稳定替代资金到位时才成立。",
+    "词：commuter（通勤者：low-income commuters / a typical commuter）・subway（地铁：mid-sized subway systems / depend on the subway）・revenue（收入／票款收入：fare revenue / a revenue gap）。认读：deficit（赤字）・council（市议会）・rush hour（高峰期）。",
+    "复习要点 B（证据匹配主张）：先问证据测了谁、什么指标、替代了什么出行方式，再匹配范围一致的主张；塔林总客流上升主要替代步行和骑行，据此宣称“免费公交清空了道路”属于夸大（exaggerate）。",
+    "复习要点 C（论证摘要三要素）：摘要须同时保留①核心主张、②关键让步（admittedly / while）和③结论成立的条件（provided that / only if / unless）；删掉让步或条件会扭曲作者的审慎立场。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "（复习第 2 课）某试点仅测了一条郊区公交线的客流增长，以下哪项主张与证据范围一致？",
+     "o": [
+      "The pilot increased ridership on that suburban bus route.",
+      "Free transit will eliminate congestion across the entire city.",
+      "Drivers prefer buses to cars during evening storms."
+     ],
+     "a": 0,
+     "why": [
+      "对，范围限定在该郊区线路。",
+      "把单条线路夸大为全市。",
+      "原文未测天气与偏好。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "（复习第 5 课）The author supports the plan ___ that the city expands bus service first.（填一个表示“前提是”的词）",
+     "a": [
+      "provided",
+      "providing"
+     ],
+     "e": "provided that 表示“只要／前提是”，用于保留结论成立的条件。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "（复习第 5 课）合格的论证摘要必须同时保留哪三项？",
+     "o": [
+      "核心主张、关键让步、结论成立的条件",
+      "所有统计数字、作者简介、出版年份",
+      "只写“作者支持或反对”即可"
+     ],
+     "a": 0,
+     "why": [
+      "对，缺让步或条件都会扭曲立场。",
+      "摘要不需堆砌次要数字和履历。",
+      "只写立场会丢失关键限定。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据第一段，作者的中心论点是什么？",
+     "o": [
+      "只要仍依赖票款维持可靠服务，就应保留适度票价并定向补贴低收入通勤者",
+      "所有城市都应立即取消公交和地铁票价",
+      "塔林的免费政策证明免费公交毫无效果"
+     ],
+     "a": 0,
+     "why": [
+      "对，完整保留了主张与 provided that 条件。",
+      "与作者立场相反。",
+      "第一段只说塔林客流小幅上升，未说毫无效果。"
+     ],
+     "lines": [
+      [
+       "Every few years, a city council proposes eliminating fares on buses and subways to cut traffic and help low-income riders.",
+       "每隔几年，就会有市议会提议取消公交和地铁票价，以缓解交通拥堵并帮助低收入乘客。"
+      ],
+      [
+       "Supporters often point to Tallinn, where ridership rose modestly after the city made local transit free for registered residents in 2013.",
+       "支持者常举塔林为例：该市在 2013 年对登记居民实行市内公交免费后，客流量小幅上升。"
+      ],
+      [
+       "Yet the debate is rarely about whether free transit sounds appealing; it is about whether removing fares actually shifts drivers out of cars without weakening service.",
+       "然而，这场争论很少围绕免费公交听起来是否诱人，而是关乎取消票价能否在不削弱服务的前提下真正让驾车者放弃开车。"
+      ],
+      [
+       "This essay argues that cities should keep modest fares for most riders and target subsidies to low-income commuters, provided that transit agencies still rely on fare revenue to fund reliability.",
+       "本文认为，只要公交机构仍依赖票款收入来维持准点可靠的服务，城市就应对大多数乘客保留适度票价，并把补贴精准投向低收入通勤者。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "塔林的后续调查发现，免费后新增的公交出行主要替代了什么？",
+     "o": [
+      "步行或短途骑行",
+      "高峰期的长途驾车通勤",
+      "出租车和网约车"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文明确说 replaced walking or short bicycle rides。",
+      "原文说 rather than rush hour car commutes。",
+      "原文未提及出租车。"
+     ],
+     "lines": [
+      [
+       "First, the evidence from free-fare pilots supports a narrower claim than advocates usually make.",
+       "首先，免费试点的证据所支持的主张比倡导者通常宣称的要窄。"
+      ],
+      [
+       "Follow-up surveys in Tallinn showed that most new trips replaced walking or short bicycle rides rather than rush hour car commutes.",
+       "塔林的后续调查显示，新增的出行大多替代了步行或短途骑行，而非高峰期的驾车通勤。"
+      ],
+      [
+       "For a typical commuter stuck in highway traffic, reliability and frequency matter far more than saving two dollars per ride.",
+       "对于被堵在高速路上的普通通勤者而言，准点率和发车频率远比每趟省下两美元重要。"
+      ],
+      [
+       "Therefore, citing a rise in total boardings as proof that free fares empty the roads exaggerates what the pilot data actually show.",
+       "因此，把总乘车人次上升当作免费票价能清空道路的证据，夸大了试点数据实际能证明的内容。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "在中型地铁系统中，如果取消票价且没有永久替代税源，会出现什么后果？",
+     "o": [
+      "产生的赤字会迫使机构削减夜间班次或推迟轨道维修",
+      "省下的管理费足以完全填补票款缺口",
+      "地铁客流会立即翻倍并实现盈利"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文第三句明确说明这一后果。",
+      "原文说管理成本远小于损失的票款收入。",
+      "原文未说盈利。"
+     ],
+     "lines": [
+      [
+       "Second, eliminating fares creates an immediate revenue gap that few city budgets can absorb quietly.",
+       "其次，取消票价会立即造成票款收入缺口，很少有城市预算能悄无声息地消化它。"
+      ],
+      [
+       "In mid-sized subway systems, fare revenue typically covers thirty to forty percent of daily operating costs.",
+       "在中型地铁系统中，票款收入通常覆盖日常运营成本的百分之三十到四十。"
+      ],
+      [
+       "Unless the council secures a permanent replacement tax, the resulting deficit forces agencies to cut evening routes or delay track repairs.",
+       "除非市议会落实一项永久性的替代税源，否则由此产生的赤字会迫使运营机构削减夜间班次或推迟轨道维修。"
+      ],
+      [
+       "Admittedly, collecting fares requires ticket machines and inspectors, but those administrative costs are small compared with the revenue lost.",
+       "诚然，收票需要售票机和检票员，但与损失的票款收入相比，这些管理成本微乎其微。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者在结尾认为，什么条件下免费公交才说得通？",
+     "o": [
+      "城市先为高频服务锁定稳定资金",
+      "所有市民都同意步行上班",
+      "地铁系统停止收取任何税款"
+     ],
+     "a": 0,
+     "why": [
+      "对，对应 only if a city first guarantees stable funding for frequent service。",
+      "原文未提。",
+      "原文未提。"
+     ],
+     "lines": [
+      [
+       "Critics rightly note that flat fares burden hourly workers who depend on the subway every day.",
+       "批评者敏锐地指出，单一票价会加重每天依赖地铁的计时工人的负担。"
+      ],
+      [
+       "While universal free transit is an inefficient way to deliver relief, means-tested passes can cut costs for low-income commuters without draining the whole system.",
+       "虽然全民免费公交并不是提供纾困的高效方式，但按收入核定的优惠通票既能降低低收入通勤者的开销，又不会掏空整个系统。"
+      ],
+      [
+       "In short, free transit makes sense only if a city first guarantees stable funding for frequent service.",
+       "简言之，只有当城市先为高频服务锁定稳定资金时，免费公交才说得通。"
+      ],
+      [
+       "Otherwise, cities serve commuters better by preserving fare revenue, investing in faster subways, and subsidizing the riders who need help most.",
+       "否则，城市更好的做法是保留票款收入、投资更快捷的地铁，并补贴最需要帮助的乘客。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "第二段中，为什么作者说把塔林总乘车人次上升当作“清空道路”的证据是夸大（exaggerates）？",
+     "o": [
+      "因为调查只测出总客流上升且多替代步行与骑行，并未证明驾车通勤大幅减少",
+      "因为塔林没有地铁系统",
+      "因为调查是在 2013 年做的，时间太久"
+     ],
+     "a": 0,
+     "why": [
+      "对，证据测到的指标与倡导者宣称的结论范围不匹配。",
+      "是否拥有地铁不是夸大的逻辑原因。",
+      "作者并未以年份过旧为由否定数据。"
+     ],
+     "lines": [
+      [
+       "Follow-up surveys in Tallinn showed that most new trips replaced walking or short bicycle rides rather than rush hour car commutes.",
+       "塔林的后续调查显示，新增的出行大多替代了步行或短途骑行，而非高峰期的驾车通勤。"
+      ],
+      [
+       "Therefore, citing a rise in total boardings as proof that free fares empty the roads exaggerates what the pilot data actually show.",
+       "因此，把总乘车人次上升当作免费票价能清空道路的证据，夸大了试点数据实际能证明的内容。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "第三段里 «Admittedly, collecting fares requires ticket machines and inspectors, but…» 在论证中起什么作用？",
+     "o": [
+      "做出关键让步，承认收票确有成本，但随即限定其规模远小于票款损失",
+      "推翻前文关于赤字的论点",
+      "提出一项全新的税改方案"
+     ],
+     "a": 0,
+     "why": [
+      "对，Admittedly … but … 是典型的让步＋转折结构。",
+      "并未推翻前文，而是回应潜在异议。",
+      "未提新税改方案。"
+     ],
+     "lines": [
+      [
+       "Admittedly, collecting fares requires ticket machines and inspectors, but those administrative costs are small compared with the revenue lost.",
+       "诚然，收票需要售票机和检票员，但与损失的票款收入相比，这些管理成本微乎其微。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "复习要点 B：证据匹配主张与避免夸大",
+     "ask": {
+      "t": "c",
+      "q": "若证据仅显示“试点后步行者改乘公交增多”，哪项主张是站得住脚的？",
+      "o": [
+       "Free fares shifted some short walking trips onto buses.",
+       "Free fares solved highway congestion during rush hour.",
+       "Free fares eliminated the need for subway repairs."
+      ],
+      "a": 0,
+      "why": [
+       "对，措辞与证据范围严格一致。",
+       "把步行替代夸大为解决高速拥堵。",
+       "与维修无关。"
+      ]
+     },
+     "body": [
+      "<b>核对三问</b>：这条证据测了<b>谁</b>（登记居民）、<b>什么指标</b>（总乘车人次与替代方式）、在<b>什么条件</b>下（市内免费）？",
+      "<b>识别夸大</b>：把“总客流上升”直接等同于“驾车通勤减少”，就是跨过了证据边界（exaggerate what the data show）。",
+      "写评论或摘要时，用 <i>supports a narrower claim</i>、<i>rather than</i> 把结论收回到证据实际覆盖的范围。"
+     ],
+     "ex": [
+      [
+       "The survey supports a narrower claim than advocates make.",
+       "这项调查支持的主张比倡导者宣称的更窄。"
+      ],
+      [
+       "Higher ridership does not prove that car commutes fell.",
+       "客流上升并不能证明驾车通勤下降了。"
+      ]
+     ],
+     "err": [
+      [
+       "The data proves free fares empty the roads.",
+       "The data show higher ridership, not fewer car commutes.",
+       "避免把窄证据夸大为全称结论"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "复习要点 C：论证摘要三要素",
+     "ask": {
+      "t": "f",
+      "q": "Free transit makes sense ___ if a city guarantees stable funding first.",
+      "a": [
+       "only"
+      ],
+      "e": "only if 引出结论成立的必要条件。"
+     },
+     "body": [
+      "<b>① 核心主张</b>：作者究竟建议做什么（keep modest fares and target subsidies to low-income commuters）。",
+      "<b>② 关键让步</b>：用 <i>Although / While / Admittedly</i> 保留作者承认的合理之处（flat fares burden hourly workers; collecting fares has administrative costs）。",
+      "<b>③ 成立条件</b>：用 <i>provided that / only if / unless</i> 保留结论生效的边界，不能删掉条件把审慎论点写成绝对口号。"
+     ],
+     "ex": [
+      [
+       "While flat fares burden low-income riders, cities should keep modest fares provided that agencies rely on fare revenue.",
+       "尽管单一票价会加重低收入乘客负担，但只要机构仍依赖票款收入，城市就应保留适度票价。"
+      ],
+      [
+       "Free transit works only if the council secures stable funding.",
+       "只有市议会锁定稳定资金，免费公交才行得通。"
+      ]
+     ],
+     "err": [
+      [
+       "Although flat fares burden workers, but the city should keep them.",
+       "Although flat fares burden workers, the city should keep them.",
+       "although / while 不能与 but 连用"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课三个核心词",
+     "ask": {
+      "t": "c",
+      "q": "In mid-sized ___ systems, fare ___ covers up to forty percent of operating costs.",
+      "o": [
+       "subway ... revenue",
+       "commuter ... subway",
+       "revenue ... commuter"
+      ],
+      "a": 0,
+      "why": [
+       "对，subway systems（地铁系统）与 fare revenue（票款收入）搭配自然。",
+       "词义错位。",
+       "词义错位。"
+      ]
+     },
+     "body": [
+      "<b>commuter</b>（n. 通勤者）：low-income commuters、a typical commuter、car commutes（动词／名词 commute）。",
+      "<b>subway</b>（n. 地铁）：mid-sized subway systems、depend on the subway、faster subways。",
+      "<b>revenue</b>（n. 收入，常不可数）：fare revenue、a revenue gap、preserve revenue。认读：<b>deficit</b>（赤字）、<b>council</b>（市议会）、<b>rush hour</b>（高峰期）。"
+     ],
+     "ex": [
+      [
+       "Means-tested passes reduce costs for low-income commuters.",
+       "按收入核定的通票能降低低收入通勤者的开销。"
+      ],
+      [
+       "Cutting fares without a new tax creates a serious revenue gap.",
+       "没有新税源就取消票价会造成严重的收入缺口。"
+      ]
+     ],
+     "err": [
+      [
+       "a fare revenues",
+       "fare revenue",
+       "revenue 作“（政府或机构）收入”时通常不可数，不加 a 或 -s"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪条主张与塔林的调查证据完全匹配？",
+     "o": [
+      "Most new transit trips in Tallinn replaced walking or short bicycle rides.",
+      "Free fares in Tallinn cut rush hour highway traffic in half.",
+      "Tallinn's subway system gained forty percent more revenue."
+     ],
+     "a": 0,
+     "why": [
+      "对，与原文第二段调查结果一致。",
+      "原文指出并未主要替代高峰期驾车通勤。",
+      "原文未提塔林地铁增收。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪则摘要同时保留了「核心主张、关键让步、成立条件」三要素？",
+     "o": [
+      "While flat fares burden hourly workers, the author favors modest fares with targeted subsidies provided that agencies still need fare revenue.",
+      "The author opposes free transit in all cities under any circumstances.",
+      "The author admits ticket machines cost money."
+     ],
+     "a": 0,
+     "why": [
+      "对，While 让步＋favors 主张＋provided that 条件，三要素齐全。",
+      "删掉了条件与让步，变成绝对化口号。",
+      "只摘了一句让步，缺主张与条件。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "For a typical ___ stuck in traffic, reliability matters more than saving two dollars.",
+     "a": [
+      "commuter"
+     ],
+     "e": "commuter 表示通勤者，前面有 a typical，用单数。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Eliminating fares creates an immediate ___ gap that few budgets can absorb.",
+     "a": [
+      "revenue"
+     ],
+     "e": "revenue gap（收入缺口）是本课核心搭配。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Although collecting fares has administrative costs, but those costs are small compared with the revenue lost.",
+     "ins": "改正句中的连词错误，保持原意",
+     "a": [
+      "Although collecting fares has administrative costs, those costs are small compared with the revenue lost.",
+      "While collecting fares has administrative costs, those costs are small compared with the revenue lost."
+     ],
+     "need": [
+      {
+       "re": "[Aa]lthough|[Ww]hile",
+       "label": "保留让步连词"
+      },
+      {
+       "re": "revenue",
+       "label": "保留 revenue"
+      }
+     ],
+     "errs": [
+      {
+       "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+       "hint": "although / while 不能与 but 同时使用"
+      },
+      {
+       "re": "\\ba\\s+fare\\s+revenues\\b|\\bfare\\s+revenues\\b",
+       "hint": "fare revenue 通常作不可数名词"
+      }
+     ],
+     "e": "英语中 although / while 与 but 不能连用，删去 but。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Free transit makes sense. (用 only if 加上条件：a city first guarantees stable funding)",
+     "ins": "把两层意思合并为一句带条件的主张",
+     "a": [
+      "Free transit makes sense only if a city first guarantees stable funding.",
+      "Only if a city first guarantees stable funding does free transit make sense."
+     ],
+     "need": [
+      {
+       "re": "[Oo]nly if",
+       "label": "使用 only if"
+      },
+      {
+       "re": "stable funding",
+       "label": "保留稳定资金条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bonly if\\b[^.!?]*\\bbut\\b",
+       "hint": "only if 引出条件，不需要再加 but"
+      }
+     ],
+     "e": "用 only if 锁定结论成立的必要条件。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Means-tested passes can cut costs for low-income commuters without draining the whole system.",
+     "zh": "按收入核定的优惠通票既能降低低收入通勤者的开销，又不会掏空整个系统。",
+     "e": "照原文拼写，注意 low-income commuters。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "在中型地铁系统中，票款收入覆盖很大一部分运营成本。",
+     "a": [
+      "In mid-sized subway systems, fare revenue covers a large share of operating costs.",
+      "In mid-sized subway systems, fare revenue covers a large part of operating costs.",
+      "Fare revenue covers a large portion of operating costs in mid-sized subway systems."
+     ],
+     "need": [
+      {
+       "re": "subway",
+       "label": "用 subway"
+      },
+      {
+       "re": "revenue",
+       "label": "用 revenue"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bfare\\s+revenues\\b",
+       "hint": "fare revenue 作不可数名词，不加 -s"
+      }
+     ],
+     "e": "subway systems 与 fare revenue 是本课核心搭配。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策评论",
+     "q": "用一句英语指出“把总客流上升当作免费公交清空道路的证据，夸大了数据实际能证明的内容”。需用到 exaggerate 或 narrower claim。",
+     "need": [
+      {
+       "re": "[Ee]xaggerat|[Nn]arrower claim",
+       "label": "点明夸大或更窄的主张"
+      },
+      {
+       "re": "ridership|boardings|data|evidence",
+       "label": "提及客流或数据证据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+       "hint": "although / while 不能与 but 连用"
+      }
+     ],
+     "model": "Citing higher ridership as proof that free fares empty the roads exaggerates what the data actually show.",
+     "e": "先点明证据指标（ridership / data），再说明推论夸大了范围。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Hourly workers who depend on the ___ every day feel the burden of flat fares most.",
+     "a": [
+      "subway"
+     ],
+     "e": "depend on the subway（每天依赖地铁）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "如果一篇报道只测了“周五晚间免费公交使商圈客流增加 15%”，以下哪项结论没有夸大？",
+     "o": [
+      "Free Friday evening buses coincided with a 15 percent rise in district foot traffic.",
+      "Free transit permanently raises retail sales across the whole country.",
+      "Drivers gave up owning cars after the Friday pilot."
+     ],
+     "a": 0,
+     "why": [
+      "对，时间、范围和指标都与证据一致。",
+      "把周五晚间商圈夸大为全国长期零售额。",
+      "证据未测私家车拥有量。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "市政听证",
+     "q": "写一句带让步与条件的政策建议：尽管单一票价加重通勤者负担，但只要机构仍依赖票款收入，城市就应保留适度票价。需用 while 或 although、provided that 或 only if，以及 commuter 或 revenue。",
+     "need": [
+      {
+       "re": "[Ww]hile|[Aa]lthough",
+       "label": "让步连词"
+      },
+      {
+       "re": "provided that|only if",
+       "label": "成立条件"
+      },
+      {
+       "re": "commuter|revenue",
+       "label": "本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+       "hint": "although / while 不能与 but 连用"
+      },
+      {
+       "re": "\\bfare\\s+revenues\\b",
+       "hint": "fare revenue 通常不可数"
+      }
+     ],
+     "model": "While flat fares burden commuters, cities should keep modest fares provided that agencies still rely on fare revenue.",
+     "e": "让步＋主张＋条件三要素齐备。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "除非市议会找到稳定的替代资金，否则取消票价会导致严重的收入缺口。",
+     "a": [
+      "Unless the council finds stable replacement funding, eliminating fares will create a serious revenue gap.",
+      "Unless the city council secures stable replacement funding, removing fares will cause a serious revenue gap."
+     ],
+     "need": [
+      {
+       "re": "[Uu]nless",
+       "label": "用 unless"
+      },
+      {
+       "re": "revenue",
+       "label": "用 revenue"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Uu]nless[^.!?]*\\bnot\\b",
+       "hint": "unless 本身已含否定“除非”，从句不再加 not"
+      }
+     ],
+     "e": "unless 引出必要条件，搭配 revenue gap。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The essay opposes free transit completely.",
+     "ins": "根据课文结尾改写，补出“只有先锁定稳定资金才行得通”的条件",
+     "a": [
+      "The essay argues that free transit makes sense only if a city first guarantees stable funding.",
+      "According to the essay, free transit works only if a city first secures stable funding."
+     ],
+     "need": [
+      {
+       "re": "only if|provided that",
+       "label": "补出成立条件"
+      },
+      {
+       "re": "funding|revenue",
+       "label": "提及稳定资金或收入"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcompletely\\b",
+       "hint": "删除把审慎立场绝对化的 completely"
+      }
+     ],
+     "e": "补出 only if 条件，还原作者的审慎立场。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "作者在结尾提出的替代方案是什么？",
+     "o": [
+      "保留票款收入、投资更快捷的地铁，并向低收入通勤者提供按收入核定的优惠通票",
+      "全面取消地铁并改用免费巴士",
+      "提高所有乘客的票价以消除赤字"
+     ],
+     "a": 0,
+     "why": [
+      "对，与第四段最后三句完全一致。",
+      "原文未提取消地铁。",
+      "原文主张 keep modest fares，并非全面涨价。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "以下哪句在语法或论证表达上<b>有误</b>？",
+     "o": [
+      "Although fare revenue is vital, but the council wants to eliminate all fares.",
+      "While flat fares burden hourly workers, targeted passes offer a fairer solution.",
+      "Free transit makes sense only if stable funding is guaranteed first."
+     ],
+     "a": 0,
+     "why": [
+      "对，Although 与 but 不能连用。",
+      "正确。",
+      "正确。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "论证摘要",
+     "n": 3,
+     "prompt": "为本文写一则三句英文论证摘要：① 用 while / although 写明关键让步与核心主张 ② 用 provided that / only if / unless 写明结论成立的条件 ③ 说明试点证据为何不能直接证明“免费公交减少驾车”，且全文至少用到 commuter、subway、revenue 中的两个核心词。",
+     "need": [
+      {
+       "re": "[Ww]hile|[Aa]lthough|[Aa]dmittedly",
+       "label": "① 关键让步"
+      },
+      {
+       "re": "provided that|only if|[Uu]nless",
+       "label": "② 成立条件"
+      },
+      {
+       "re": "(commuter|subway|revenue).*(commuter|subway|revenue)",
+       "label": "③ 至少两个本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+       "hint": "although / while 不能与 but 连用"
+      },
+      {
+       "re": "\\bfare\\s+revenues\\b",
+       "hint": "fare revenue 通常不可数"
+      }
+     ],
+     "model": "While flat fares burden low-income commuters, the essay argues that cities should keep modest fares and invest in faster subways. Free transit makes sense only if a city first secures stable replacement funding for lost fare revenue. Moreover, pilot data showing higher total ridership do not prove that drivers gave up their cars.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查项检查你的三句摘要，在原输入框里修改并再提交一次。",
+     "check": [
+      "① 核心主张与关键让步齐全，且 although / while 未与 but 连用",
+      "② 用 provided that / only if / unless 保留了成立条件",
+      "③ 准确说明证据边界，未把客流上升夸大为减少驾车",
+      "④ 至少用对两个核心词（commuter・subway・revenue），revenue 未误加 -s"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "编辑部评论",
+     "q": "迁移：某市打算对本地地铁实行周末免费，请写一句带条件的评论（用 provided that 或 only if，并用上 subway 和 revenue）。",
+     "need": [
+      {
+       "re": "provided that|only if",
+       "label": "带条件表达"
+      },
+      {
+       "re": "subway",
+       "label": "用 subway"
+      },
+      {
+       "re": "revenue",
+       "label": "用 revenue"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bfare\\s+revenues\\b",
+       "hint": "fare revenue 通常不可数"
+      }
+     ],
+     "model": "Weekend free subway rides can work only if the city replaces the lost fare revenue without cutting weekday service.",
+     "e": "迁移到周末免费地铁场景，保留条件并准确使用核心词。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "本文认为，相比每趟省下两美元，普通高速通勤者更看重什么？",
+     "o": [
+      "准点率和发车频率",
+      "车厢广告数量",
+      "免费发放纸质地图"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 reliability and frequency matter far more。",
+      "原文未提。",
+      "原文未提。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某市在一条旅游专线试点免费后客流增长 20%，哪项推论夸大了证据范围？",
+     "o": [
+      "Free fares will eliminate rush hour congestion across the entire metro area.",
+      "Ridership on the tourist bus route rose by 20 percent during the trial.",
+      "The trial attracted more riders to that specific tourist line."
+     ],
+     "a": 0,
+     "why": [
+      "对，把单条旅游专线夸大为全市高峰期拥堵。",
+      "与试点数据范围一致。",
+      "与试点数据范围一致。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The Tallinn survey proves that free fares empty the roads.",
+     "ins": "按证据实际范围改写，避免夸大（可写“只表明新增出行多替代了步行或骑行”）",
+     "a": [
+      "The Tallinn survey shows that most new trips replaced walking or bicycle rides rather than car commutes.",
+      "The Tallinn survey only shows higher ridership from walking and cycling, not empty roads."
+     ],
+     "need": [
+      {
+       "re": "show|suggest|indicate",
+       "label": "用更审慎的动词（show / suggest / indicate）"
+      },
+      {
+       "re": "walk|cycl|bicycle|ridership",
+       "label": "回到证据实际测量的范围"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bproves that free fares empty\\b",
+       "hint": "保留原句夸大说法，未按证据范围收窄"
+      }
+     ],
+     "e": "将 proves … empty the roads 改写为符合调查范围的表述。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "交通简报",
+     "q": "用一句英语说明：按收入核定的通票能帮助低收入通勤者，同时保护地铁票款收入。须用 commuter、subway 和 revenue。",
+     "need": [
+      {
+       "re": "commuter",
+       "label": "用 commuter"
+      },
+      {
+       "re": "subway",
+       "label": "用 subway"
+      },
+      {
+       "re": "revenue",
+       "label": "用 revenue"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bfare\\s+revenues\\b",
+       "hint": "fare revenue 通常不可数"
+      }
+     ],
+     "model": "Means-tested passes help low-income commuters while protecting subway fare revenue.",
+     "e": "三个核心词全部准确入句。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "论证摘要",
+     "q": "用一句英语写出含「让步＋主张＋条件」的论证摘要（使用 while / although 和 only if / provided that）。",
+     "need": [
+      {
+       "re": "[Ww]hile|[Aa]lthough",
+       "label": "关键让步"
+      },
+      {
+       "re": "only if|provided that",
+       "label": "成立条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+       "hint": "although / while 不能与 but 连用"
+      }
+     ],
+     "model": "While universal free transit sounds appealing, cities should adopt it only if stable funding is secured first.",
+     "e": "三要素完整，结构简洁准确。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Mid-sized subway systems rely on fare ___ to cover thirty to forty percent of daily costs.",
+      "o": [
+       "revenue",
+       "commuter",
+       "deficit"
+      ],
+      "a": 0,
+      "why": [
+       "对，fare revenue 表示票款收入。",
+       "commuter 是通勤者。",
+       "deficit 是赤字。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：词汇复现"
+     },
+     {
+      "t": "c",
+      "q": "一项研究显示免费公交让短途步行者改乘公交，哪项主张没有夸大？",
+      "o": [
+       "Free buses shifted some short walking trips to public transit.",
+       "Free buses solved highway congestion citywide.",
+       "Free buses doubled subway track reliability."
+      ],
+      "a": 0,
+      "why": [
+       "对，范围与证据一致。",
+       "夸大到全市高速拥堵。",
+       "与轨道可靠性无关。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：证据核对"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：校园交通政策",
+      "q": "写一句带让步与条件的摘要：尽管学生希望校车免费，但只要学校仍依赖票款维持班次，就应保留低价通票。用 although / while 和 provided that / only if。",
+      "need": [
+       {
+        "re": "[Aa]lthough|[Ww]hile",
+        "label": "让步"
+       },
+       {
+        "re": "provided that|only if",
+        "label": "条件"
+       }
+      ],
+      "errs": [
+       {
+        "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+        "hint": "although / while 不能与 but 连用"
+       }
+      ],
+      "model": "Although students want free campus buses, the university should keep low-cost passes provided that it still relies on fare revenue to maintain service.",
+      "e": "保留让步、主张与条件。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Faster ___ service often attracts more highway ___ than a two-dollar fare cut.",
+      "o": [
+       "subway ... commuters",
+       "revenue ... subways",
+       "commuter ... revenue"
+      ],
+      "a": 0,
+      "why": [
+       "对，subway service（地铁服务）与 highway commuters（高速通勤者）搭配准确。",
+       "词义错位。",
+       "词义错位。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：交通新闻"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：审稿修改",
+      "q": "Because ridership rose on one downtown bus line, free transit will eliminate traffic across the region.",
+      "ins": "改写为与证据范围匹配的主张",
+      "a": [
+       "Because ridership rose on one downtown bus line, the pilot increased use of that line, though it does not prove region-wide traffic will disappear.",
+       "Higher ridership on one downtown bus line shows local demand, not that traffic across the entire region will disappear."
+      ],
+      "need": [
+       {
+        "re": "one|downtown|local|that line",
+        "label": "限定在单条市中心线路"
+       },
+       {
+        "re": "does not prove|not|narrower|only",
+        "label": "排除全市／全区夸大"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bwill eliminate traffic across the region\\b",
+        "hint": "不能把单条线路结果推广到整个区域"
+       }
+      ],
+      "e": "把结论收窄到证据实际覆盖的线路范围。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：市政辩论",
+      "q": "写一句含让步与条件的立场句：诚然免费公交能减轻工人负担，但只有先落实稳定资金，市议会才应取消地铁票价。用 while / although 和 only if，并用到 subway 或 revenue。",
+      "need": [
+       {
+        "re": "[Ww]hile|[Aa]lthough",
+        "label": "让步"
+       },
+       {
+        "re": "only if",
+        "label": "条件"
+       },
+       {
+        "re": "subway|revenue",
+        "label": "本课核心词"
+       }
+      ],
+      "errs": [
+       {
+        "re": "([Aa]lthough|[Ww]hile)[^.!?]*,\\s*but\\b",
+        "hint": "although / while 不能与 but 连用"
+       }
+      ],
+      "model": "While free transit eases costs for workers, the council should eliminate subway fares only if stable funding is secured first.",
+      "e": "三要素完整，核心词准确。"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,6962 @@
+{
+ "id": "en.4.1",
+ "title": "学术词汇 AWL 一",
+ "goal": "掌握学术与政策评估报告中的核心句型：用 assess the impact of … relative to … 与 the estimate is based on … and excludes … 交代研究目的与成本口径，用 define … in terms of … 与 criteria for inclusion 界定概念和样本，用 derive … from … 及 variation within/between groups 报告派生指标与分组差异，区分 statistically significant 与 of practical significance，并用 interpret … in light of …、the scope of the findings is limited to …、is consistent with … 审慎解读研究结论。",
+ "lessons": [
+  {
+   "id": "en.4.1.1",
+   "title": "Impact Relative to a Baseline",
+   "goal": "读一份远程办公试点的研究简报，学会用 assess the impact of X on Y relative to Z 写研究目的句，用 the estimate is based on X and excludes Y 写带币种与计量单位的成本估计；用对 experiment・productivity・utilities・projection・fiscal・workforce。",
+   "pre": [
+    "en.3.7–3.8：职场与商务报告阅读、预算与成本词汇",
+    "en.3.10：数据比率与对照比较"
+   ],
+   "scope": "词只练本课 6 个核心（experiment・productivity・utilities・projection・fiscal・workforce），telecommute・headcount・reimbursement 只要求读懂；要点 B：用 assess the impact of X on Y relative to Z 写研究目的句，明确交代干预措施（X）、结果指标（Y）和比较基准（Z）；要点 C：用 the estimate is based on X and excludes Y 说明成本估计的依据和排除项，并保留币种和计量单位。不涉及概念的操作性定义与样本纳入标准（见 4.1.2）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 experiment・productivity・utilities・projection・fiscal・workforce"
+    },
+    {
+     "id": "B",
+     "can": "用 assess the impact of X on Y relative to Z 写研究目的句，交代干预措施、结果指标和比较基准"
+    },
+    {
+     "id": "C",
+     "can": "用 the estimate is based on X and excludes Y 写成本估计的依据和排除项，并保留币种和计量单位"
+    }
+   ],
+   "core": [
+    "experiment",
+    "productivity",
+    "utilities",
+    "projection",
+    "fiscal",
+    "workforce"
+   ],
+   "gloss": [
+    "telecommute",
+    "headcount",
+    "reimbursement"
+   ],
+   "points": [
+    "词：experiment（controlled/field experiment）・productivity（staff/hourly productivity）・utilities（office utilities，常用复数指水电暖等费用）・projection（cost/budget projection）・fiscal（fiscal year 财年）・workforce（the regional workforce 全体员工）。",
+    "研究目的句：assess the impact of X on Y relative to Z。X 是干预措施，Y 是结果指标，Z 是比较基准；介词固定为 of … on … relative to …（不用 impact to / relative with）。",
+    "成本估计句：The estimate is based on X and excludes Y。based on 引出计算依据，excludes 引出排除项；写金额时保留币种（USD / $ / EUR）和计量单位（per employee per month / per square meter）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一句正确表达「该措施对效率的影响」？",
+     "o": [
+      "the effect of the policy on efficiency",
+      "the effect of the policy to efficiency",
+      "the effect for the policy on efficiency"
+     ],
+     "a": 0,
+     "why": [
+      "对，effect of X on Y。",
+      "介词不用 to。",
+      "介词不用 for。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The budget ___ (base) on last year's spending.",
+     "a": [
+      "is based",
+      "was based"
+     ],
+     "e": "表示「基于……」，用 be based on。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在财务报告里，「不包括税费」应选？",
+     "o": [
+      "excludes tax",
+      "excludes of tax",
+      "exclude out tax"
+     ],
+     "a": 0,
+     "why": [
+      "对，exclude 是及物动词，直接接宾语。",
+      "不加 of。",
+      "不加 out。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这项研究想评估什么？",
+     "o": [
+      "两天远程办公对团队生产率的影响",
+      "新办公楼的租金上涨幅度",
+      "全员降薪对离职率的影响"
+     ],
+     "a": 0,
+     "why": [
+      "对，对比基准是全勤到岗。",
+      "文中未提租金上涨。",
+      "文中未提降薪。"
+     ],
+     "lines": [
+      [
+       "Research Brief: Hybrid Work Pilot (Fiscal Year 2026)",
+       "研究简报：混合办公试点（2026 财年）"
+      ],
+      [
+       "This field experiment was designed to assess the impact of a two-day telecommute schedule on team productivity relative to a five-day on-site baseline.",
+       "这项实地实验旨在评估每周两天远程办公安排对团队生产率的影响，比较基准为每周五天到岗。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪类员工参与了本次试点？",
+     "o": [
+      "两个区域办事处的 180 名员工",
+      "全公司所有部门的员工",
+      "仅限新入职的实习生"
+     ],
+     "a": 0,
+     "why": [
+      "对，180 staff across two regional offices。",
+      "不是全公司。",
+      "文中未提实习生。"
+     ],
+     "lines": [
+      [
+       "The pilot covered 180 staff across two regional offices, representing roughly one third of the company's total workforce.",
+       "试点覆盖两个区域办事处的 180 名员工，约占公司全体员工的三分之一。"
+      ],
+      [
+       "Department headcount remained unchanged throughout the twelve-week trial.",
+       "在为期十二周的试验中，部门在编人数保持不变。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "每月每名员工 140 美元的成本估算排除了哪一项？",
+     "o": [
+      "居家办公设备的报销费用",
+      "办公楼水电暖费用",
+      "办公空间能耗记录"
+     ],
+     "a": 0,
+     "why": [
+      "对，excludes home-office equipment reimbursement。",
+      "utilities 是估算依据之一。",
+      "能耗记录用于估算，未被排除。"
+     ],
+     "lines": [
+      [
+       "Alongside output data, the finance team prepared a cost projection of USD 140 per employee per month in operating savings.",
+       "在产出数据的同时，财务团队编制了成本估算，预计每名员工每月可节省 140 美元运营支出。"
+      ],
+      [
+       "The estimate is based on metered office utilities during the trial and excludes home-office equipment reimbursement.",
+       "该估计基于试验期间实测的办公水电暖费用，不包括居家办公设备报销。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "财务团队为何要单独列出排除项？",
+     "o": [
+      "避免读者把未计入的报销费用当成已扣除项",
+      "说明本财年不需要做预算",
+      "证明远程办公没有任何额外成本"
+     ],
+     "a": 0,
+     "why": [
+      "对，交代口径才能让决策者准确解读 140 美元/人/月这一数字。",
+      "文中并未说不做预算。",
+      "相反，提示还有未计入的报销成本。"
+     ],
+     "lines": [
+      [
+       "Clarifying what the projection covers prevents managers from treating the USD 140 per employee per month figure as net savings across the entire fiscal year.",
+       "明确估算涵盖的范围，可避免管理者把每名员工每月 140 美元视为整个财年的净节省额。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «assess the impact of a two-day telecommute schedule on team productivity relative to a five-day on-site baseline» 中，哪一项是比较基准（Z）？",
+     "o": [
+      "a five-day on-site baseline",
+      "a two-day telecommute schedule",
+      "team productivity"
+     ],
+     "a": 0,
+     "why": [
+      "对，relative to 后接比较基准。",
+      "这是干预措施（X）。",
+      "这是结果指标（Y）。"
+     ],
+     "lines": [
+      [
+       "This field experiment was designed to assess the impact of a two-day telecommute schedule on team productivity relative to a five-day on-site baseline.",
+       "这项实地实验旨在评估每周两天远程办公安排对团队生产率的影响，比较基准为每周五天到岗。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «The estimate is based on metered office utilities … and excludes home-office equipment reimbursement» 中，哪部分交代了计算依据？",
+     "o": [
+      "based on metered office utilities",
+      "excludes home-office equipment reimbursement",
+      "operating savings"
+     ],
+     "a": 0,
+     "why": [
+      "对，based on 引出依据。",
+      "excludes 引出排除项。",
+      "这是估算对象，不是依据。"
+     ],
+     "lines": [
+      [
+       "The estimate is based on metered office utilities during the trial and excludes home-office equipment reimbursement.",
+       "该估计基于试验期间实测的办公水电暖费用，不包括居家办公设备报销。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "研究目的句：assess the impact of X on Y relative to Z",
+     "ask": {
+      "t": "c",
+      "q": "选出介词搭配完全正确的一句：",
+      "o": [
+       "assess the impact of longer hours on sales relative to last year",
+       "assess the impact of longer hours to sales relative to last year",
+       "assess the impact of longer hours on sales relative with last year"
+      ],
+      "a": 0,
+      "why": [
+       "对，of X on Y relative to Z。",
+       "impact 后用 on，不用 to。",
+       "relative 后用 to，不用 with。"
+      ]
+     },
+     "body": [
+      "用 <b>assess the impact of X on Y relative to Z</b> 写研究目的句：<b>X</b> 是干预措施，<b>Y</b> 是结果指标，<b>Z</b> 是比较基准。",
+      "<b>assess</b> 是及物动词，直接接 the impact，不加 about。",
+      "介词链固定为 <b>of … on … relative to …</b>，不可换成 impact to 或 relative with。"
+     ],
+     "ex": [
+      [
+       "The study aims to assess the impact of flexible shifts on error rates relative to fixed schedules.",
+       "本研究旨在评估弹性班次对错误率的影响，比较基准为固定排班。"
+      ],
+      [
+       "We designed the experiment to assess the impact of coaching on sales productivity relative to self-study.",
+       "我们设计该实验，以评估辅导对销售生产率的影响（相对于自学）。"
+      ]
+     ],
+     "err": [
+      [
+       "assess about the impact",
+       "assess the impact",
+       "assess 及物，不加 about"
+      ],
+      [
+       "impact of X to Y",
+       "impact of X on Y",
+       "impact 后用 on"
+      ],
+      [
+       "relative with Z",
+       "relative to Z",
+       "固定搭配 relative to"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "成本估计句：the estimate is based on X and excludes Y",
+     "ask": {
+      "t": "f",
+      "q": "The estimate is ___ on 2025 utility bills and ___ staff training costs.",
+      "a": [
+       "based; excludes",
+       "based, excludes"
+      ],
+      "e": "is based on 引出依据，and excludes 引出排除项。"
+     },
+     "body": [
+      "用 <b>the estimate is based on X and excludes Y</b> 交代估算口径：<b>X</b> 是计算依据，<b>Y</b> 是未计入的排除项。",
+      "<b>be based on</b> 需保留 be 动词；<b>exclude</b> 是及物动词，直接接宾语，不加 of 或 out。",
+      "报告估算金额时，务必保留<b>币种</b>（如 USD / $ / EUR）和<b>计量单位</b>（如 per employee per month / per unit）。"
+     ],
+     "ex": [
+      [
+       "The estimate of USD 85 per unit is based on bulk supplier quotes and excludes customs duties.",
+       "每件 85 美元的估计基于批量供应商报价，不包括关税。"
+      ],
+      [
+       "The cost estimate of EUR 12,000 per quarter is based on current utilities and excludes one-off repairs.",
+       "每季度 12,000 欧元的成本估计基于当前水电费，不包括一次性维修。"
+      ]
+     ],
+     "err": [
+      [
+       "The estimate base on X",
+       "The estimate is based on X",
+       "被动结构需保留 is/was"
+      ],
+      [
+       "excludes of Y",
+       "excludes Y",
+       "exclude 直接接宾语，不加 of"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The finance team revised its cost ___ for the next ___ year.",
+      "o": [
+       "projection … fiscal",
+       "workforce … utilities",
+       "experiment … productivity"
+      ],
+      "a": 0,
+      "why": [
+       "对，cost projection（成本估算）和 fiscal year（财年）。",
+       "搭配不合句义。",
+       "搭配不合句义。"
+      ]
+     },
+     "body": [
+      "<b>experiment</b>（实验：field/controlled experiment）・<b>productivity</b>（生产率，不可数）・<b>utilities</b>（水电暖等公用事业费，常用复数）。",
+      "<b>projection</b>（预测、估算：cost projection）・<b>fiscal</b>（财政的：fiscal year）・<b>workforce</b>（全体员工，集合名词）。",
+      "读懂：<b>telecommute</b>（远程办公）・<b>headcount</b>（在编人数）・<b>reimbursement</b>（报销）。"
+     ],
+     "ex": [
+      [
+       "The regional workforce completed the twelve-week experiment without a drop in productivity.",
+       "该区域全体员工完成了为期十二周的实验，生产率未出现下降。"
+      ],
+      [
+       "Office utilities fell by 18% in the second quarter of the fiscal year.",
+       "本财年第二季度办公水电暖费用下降了 18%。"
+      ]
+     ],
+     "err": [
+      [
+       "a high utilities",
+       "high utilities",
+       "utilities 常用复数，不加 a"
+      ],
+      [
+       "a productivity",
+       "productivity",
+       "productivity 为不可数名词"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句完整交代了干预措施、结果指标和比较基准？",
+     "o": [
+      "The trial aims to assess the impact of evening classes on attendance relative to daytime sessions.",
+      "The trial aims to assess the impact of evening classes on attendance.",
+      "The trial aims to assess evening classes relative to daytime sessions."
+     ],
+     "a": 0,
+     "why": [
+      "对，X=evening classes，Y=attendance，Z=daytime sessions。",
+      "缺少比较基准（Z）。",
+      "缺少结果指标（Y）。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句保留了币种与计量单位，且口径表达正确？",
+     "o": [
+      "The estimate of USD 45 per employee per month is based on recent utility bills and excludes software licenses.",
+      "The estimate of 45 is based on recent utility bills and excludes software licenses.",
+      "The estimate of USD 45 per employee per month base on recent utility bills and excludes of software licenses."
+     ],
+     "a": 0,
+     "why": [
+      "对，币种 USD、单位 per employee per month、语法全部正确。",
+      "漏掉了币种和计量单位。",
+      "base on 缺 is，excludes 后多加了 of。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The study seeks to assess the impact ___ peer review ___ writing quality relative ___ instructor feedback alone.",
+     "a": [
+      "of; on; to",
+      "of, on, to"
+     ],
+     "e": "固定搭配：assess the impact of X on Y relative to Z。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The projection of EUR 30 per hour ___ (base) on current staff wages and ___ (exclude) overtime pay.",
+     "a": [
+      "is based; excludes",
+      "is based, excludes"
+     ],
+     "e": "主语 the projection 为单数，用 is based on … and excludes …。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We want to study how a four-day week affects staff productivity, compared with a five-day week.",
+     "ins": "用 assess the impact of … on … relative to … 改写",
+     "a": [
+      "We want to assess the impact of a four-day week on staff productivity relative to a five-day week.",
+      "This study aims to assess the impact of a four-day week on staff productivity relative to a five-day week."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ssess the impact of .* on .* relative to",
+       "label": "assess the impact of X on Y relative to Z"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assess about",
+       "hint": "assess 是及物动词，不加 about"
+      },
+      {
+       "re": "impact of [^.,;]*\\bweek\\s+to\\b",
+       "hint": "impact 后接介词 on，不用 to"
+      },
+      {
+       "re": "relative (with|than)",
+       "hint": "固定搭配为 relative to"
+      }
+     ],
+     "e": "干预 X=a four-day week，指标 Y=staff productivity，基准 Z=a five-day week。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The estimate of $200 per month base on office utilities and excludes of parking fees.",
+     "ins": "改正这句话",
+     "a": [
+      "The estimate of $200 per month is based on office utilities and excludes parking fees.",
+      "The estimate of $200 per month was based on office utilities and excludes parking fees."
+     ],
+     "need": [
+      {
+       "re": "(is|was) based on office utilities",
+       "label": "be based on"
+      },
+      {
+       "re": "excludes parking fees",
+       "label": "excludes + 宾语"
+      },
+      {
+       "re": "(\\$|USD\\s*)200 per month",
+       "label": "保留币种和单位"
+      }
+     ],
+     "errs": [
+      {
+       "re": "estimate[^.,;]* base on",
+       "hint": "应使用被动结构 is/was based on"
+      },
+      {
+       "re": "excludes? (of|out)",
+       "hint": "exclude 及物，不加 of 或 out"
+      }
+     ],
+     "e": "base on → is based on；excludes of → excludes。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The estimate is based on metered office utilities and excludes equipment reimbursement.",
+     "zh": "该估计基于实测的办公水电暖费用，不包括设备报销。",
+     "e": "注意 is based on、utilities（复数）和 excludes。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "本实验旨在评估每周两天远程办公对全体员工生产率的影响，比较基准为全勤到岗。",
+     "a": [
+      "This experiment aims to assess the impact of a two-day telecommute schedule on workforce productivity relative to full-time on-site work.",
+      "The experiment is designed to assess the impact of two days of telecommuting on workforce productivity relative to on-site work."
+     ],
+     "need": [
+      {
+       "re": "[Ee]xperiment",
+       "label": "用 experiment"
+      },
+      {
+       "re": "workforce",
+       "label": "用 workforce"
+      },
+      {
+       "re": "productivity",
+       "label": "用 productivity"
+      },
+      {
+       "re": "assess the impact of .* on .* relative to",
+       "label": "assess the impact of X on Y relative to Z"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assess about",
+       "hint": "assess 不加 about"
+      },
+      {
+       "re": "relative (with|than)",
+       "hint": "用 relative to"
+      }
+     ],
+     "e": "依次填入 experiment、workforce、productivity 和目的句结构。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "成本备忘录",
+     "q": "写一句成本估计：预计每名员工每季度节省 USD 320，依据是当前办公水电暖账单（utilities），不包括差旅报销（travel reimbursement）。",
+     "need": [
+      {
+       "re": "(\\$|USD\\s*)320",
+       "label": "保留币种和金额"
+      },
+      {
+       "re": "per (employee|person|staff)|/\\s*employee|quarter",
+       "label": "保留计量单位"
+      },
+      {
+       "re": "(is|was) based on",
+       "label": "be based on"
+      },
+      {
+       "re": "utilities",
+       "label": "用 utilities"
+      },
+      {
+       "re": "excludes?",
+       "label": "用 exclude(s)"
+      }
+     ],
+     "errs": [
+      {
+       "re": "estimate[^.,;]* base on",
+       "hint": "应为 is/was based on"
+      },
+      {
+       "re": "excludes? (of|out)",
+       "hint": "exclude 直接接宾语，不加 of 或 out"
+      },
+      {
+       "re": "based (in|by)",
+       "hint": "固定搭配为 based on"
+      }
+     ],
+     "model": "The estimate of USD 320 per employee per quarter is based on current office utilities and excludes travel reimbursement.",
+     "e": "交代币种、单位、依据与排除项。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "In the 2026 ___ year, the company reduced its total ___ (办公水电暖费) by 12%.",
+     "a": [
+      "fiscal; utilities",
+      "fiscal, utilities"
+     ],
+     "e": "fiscal year（财年）；utilities（水电暖费用）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "备忘录写到 «The estimate of USD 15 per square meter is based on 2025 energy invoices and excludes maintenance.» 下列哪项判断正确？",
+     "o": [
+      "每平方米 15 美元未计入维修费",
+      "每平方米 15 美元已包含维修费",
+      "该估算没有说明计量单位"
+     ],
+     "a": 0,
+     "why": [
+      "对，excludes maintenance 表示未计入维修费。",
+      "与 excludes 相反。",
+      "已写明 per square meter。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学术研究计划",
+     "q": "写一句研究目的句：评估新的在线培训（online training）对新员工生产率（productivity）的影响，比较基准为传统课堂培训（classroom instruction）。",
+     "need": [
+      {
+       "re": "[Aa]ssess the impact of",
+       "label": "assess the impact of"
+      },
+      {
+       "re": "on .*productivity",
+       "label": "on + productivity"
+      },
+      {
+       "re": "relative to",
+       "label": "relative to + 比较基准"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assess about",
+       "hint": "assess 及物，不加 about"
+      },
+      {
+       "re": "impact of [^.,;]*\\btraining\\s+to\\b",
+       "hint": "impact 后用 on"
+      },
+      {
+       "re": "relative (with|than)",
+       "hint": "用 relative to"
+      }
+     ],
+     "model": "This study aims to assess the impact of online training on new-hire productivity relative to classroom instruction.",
+     "e": "X=online training，Y=productivity，Z=classroom instruction。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "下一财年的成本估算基于目前的全体员工规模，不包括奖金。",
+     "a": [
+      "The cost projection for the next fiscal year is based on the current workforce and excludes bonuses.",
+      "The cost estimate for the next fiscal year is based on the current workforce and excludes bonuses."
+     ],
+     "need": [
+      {
+       "re": "fiscal year",
+       "label": "用 fiscal year"
+      },
+      {
+       "re": "workforce",
+       "label": "用 workforce"
+      },
+      {
+       "re": "(is|was) based on",
+       "label": "be based on"
+      },
+      {
+       "re": "excludes?",
+       "label": "用 excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "excludes? (of|out)",
+       "hint": "exclude 不加 of 或 out"
+      },
+      {
+       "re": "based (in|by)",
+       "hint": "用 based on"
+      }
+     ],
+     "e": "projection/estimate、fiscal year、workforce。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The field experiment will assess about the impact of flexible hours to output relative with standard shifts.",
+     "ins": "改正这句话中的三处介词错误",
+     "a": [
+      "The field experiment will assess the impact of flexible hours on output relative to standard shifts."
+     ],
+     "need": [
+      {
+       "re": "assess the impact of flexible hours on output relative to standard shifts",
+       "label": "改正三处介词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assess about",
+       "hint": "去掉 about"
+      },
+      {
+       "re": "to output",
+       "hint": "改为 on output"
+      },
+      {
+       "re": "relative with",
+       "hint": "改为 relative to"
+      }
+     ],
+     "e": "assess（去 about）、on output、relative to。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "如果一份报告只写了 «The savings projection is 50,000» 而没有写币种、时间跨度和排除项，主要问题是什么？",
+     "o": [
+      "金额口径不明，无法与其他方案或财年预算直接比较",
+      "句子语法有严重错误",
+      "projection 一词不能用于财务报告"
+     ],
+     "a": 0,
+     "why": [
+      "对，缺少币种、计量单位、依据和排除项会导致误判。",
+      "语法本身无硬伤，问题在信息口径。",
+      "cost/savings projection 是常见财务搭配。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "以下哪一句最符合 C1 政策评估简报的写法？",
+     "o": [
+      "This experiment assesses the impact of off-peak fares on commuter volume relative to standard pricing.",
+      "This experiment wants to see if off-peak fares are good for commuters.",
+      "This experiment assesses about off-peak fares relative with standard pricing."
+     ],
+     "a": 0,
+     "why": [
+      "对，干预、指标、基准齐全且搭配准确。",
+      "过于口语，缺少具体指标和比较基准。",
+      "介词搭配错误。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "市政图书馆延长开放试点简报",
+     "n": 3,
+     "prompt": "为「公立图书馆晚间延长开放两小时」试点写三句简报：① 用 assess the impact of X on Y relative to Z 写研究目的（比较基准为常规闭馆时间）② 用 the estimate is based on X and excludes Y 写成本估计（保留币种与计量单位，如 USD 180 per evening）③ 用本课至少两个核心词（experiment・productivity・utilities・projection・fiscal・workforce）。",
+     "need": [
+      {
+       "re": "[Aa]ssess\\w* the impact of .* on .* relative to",
+       "label": "① 研究目的句"
+      },
+      {
+       "re": "(is|was) based on .* and excludes?",
+       "label": "② 成本估计句"
+      },
+      {
+       "re": "(\\$|USD|EUR|RMB|CNY)\\s*[0-9]|[0-9]+\\s*(USD|EUR|RMB|CNY|dollars|euros)",
+       "label": "② 保留币种和金额"
+      },
+      {
+       "re": "per (evening|night|day|month|year|hour|branch)|/\\s*(evening|night|day|month|year|hour|branch)",
+       "label": "② 保留计量单位"
+      },
+      {
+       "re": "(experiment|productivity|utilities|projection|fiscal|workforce).*(experiment|productivity|utilities|projection|fiscal|workforce)",
+       "label": "③ 至少两个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assess about",
+       "hint": "assess 及物，不加 about"
+      },
+      {
+       "re": "relative (with|than)",
+       "hint": "固定搭配为 relative to"
+      },
+      {
+       "re": "estimate[^.,;]* base on",
+       "hint": "用 is/was based on"
+      },
+      {
+       "re": "excludes? (of|out)",
+       "hint": "exclude 直接接宾语，不加 of 或 out"
+      }
+     ],
+     "model": "① This field experiment aims to assess the impact of two extra evening hours on visitor attendance relative to regular closing times. ② The estimate of USD 180 per evening is based on metered utilities and excludes extra security staffing. ③ The final projection will guide library workforce planning for the next fiscal year.",
+     "e": "三处分别达标，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条核对你的三句简报，修改后重新提交。",
+     "check": [
+      "① 目的句是否包含 of X on Y relative to Z 三个部分",
+      "② 成本估计是否写清 based on 的依据和 excludes 的排除项",
+      "② 是否保留了币种和计量单位",
+      "③ 是否自然用到了至少两个核心词，且无介词或被动漏 be 错误"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "企业运营报告",
+     "q": "迁移：写一句成本估计，说明「每小时 EUR 65 的运维估算基于去年的水电与人工记录，不包括设备更换费用」。",
+     "need": [
+      {
+       "re": "(EUR|€)\\s*65|65\\s*(EUR|euros)",
+       "label": "保留币种 EUR 65"
+      },
+      {
+       "re": "per hour|/\\s*hour|hourly",
+       "label": "保留计量单位"
+      },
+      {
+       "re": "(is|was) based on",
+       "label": "be based on"
+      },
+      {
+       "re": "excludes?",
+       "label": "用 excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "estimate[^.,;]* base on",
+       "hint": "用 is/was based on"
+      },
+      {
+       "re": "excludes? (of|out)",
+       "hint": "exclude 不加 of 或 out"
+      },
+      {
+       "re": "based (in|by)",
+       "hint": "用 based on"
+      }
+     ],
+     "model": "The estimate of EUR 65 per hour is based on last year's utilities and labor records and excludes equipment replacement.",
+     "e": "保留 EUR 65 per hour 及 based on … and excludes …。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The updated budget ___ shows lower ___ costs for the second half of the ___ year.",
+     "o": [
+      "projection … utilities … fiscal",
+      "workforce … experiment … productivity",
+      "experiment … projection … workforce"
+     ],
+     "a": 0,
+     "why": [
+      "对，budget projection、utilities costs、fiscal year。",
+      "词义不合。",
+      "词义不合。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确交代了干预措施、结果指标和比较基准？",
+     "o": [
+      "The trial assesses the impact of automated reminders on appointment attendance relative to phone calls.",
+      "The trial assesses the impact of automated reminders to appointment attendance relative to phone calls.",
+      "The trial assesses the impact of automated reminders on appointment attendance relative with phone calls."
+     ],
+     "a": 0,
+     "why": [
+      "对，of … on … relative to …。",
+      "impact 后用 on。",
+      "relative 后用 to。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "预算评审",
+     "q": "写一句成本估计：每名参与者 USD 90 的估算基于场地水电费用（utilities），不包括餐饮费用（catering）。",
+     "need": [
+      {
+       "re": "(\\$|USD\\s*)90",
+       "label": "保留币种 USD 90"
+      },
+      {
+       "re": "per (participant|person|attendee)|/\\s*(participant|person|attendee)",
+       "label": "保留计量单位"
+      },
+      {
+       "re": "(is|was) based on",
+       "label": "be based on"
+      },
+      {
+       "re": "excludes?",
+       "label": "用 excludes"
+      }
+     ],
+     "errs": [
+      {
+       "re": "estimate[^.,;]* base on",
+       "hint": "用 is/was based on"
+      },
+      {
+       "re": "excludes? (of|out)",
+       "hint": "exclude 不加 of 或 out"
+      }
+     ],
+     "model": "The estimate of USD 90 per participant is based on venue utilities and excludes catering.",
+     "e": "完整保留币种、单位、依据与排除项。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Our goal is to test how shorter meetings change team productivity compared to one-hour meetings.",
+     "ins": "用 assess the impact of … on … relative to … 改写",
+     "a": [
+      "Our goal is to assess the impact of shorter meetings on team productivity relative to one-hour meetings.",
+      "This study aims to assess the impact of shorter meetings on team productivity relative to one-hour meetings."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ssess the impact of shorter meetings on team productivity relative to one-hour meetings",
+       "label": "assess the impact of X on Y relative to Z"
+      }
+     ],
+     "errs": [
+      {
+       "re": "assess about",
+       "hint": "assess 不加 about"
+      },
+      {
+       "re": "relative (with|than)",
+       "hint": "用 relative to"
+      }
+     ],
+     "e": "X=shorter meetings，Y=team productivity，Z=one-hour meetings。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "人力资源简报",
+     "q": "用 experiment 和 workforce 写一句话，说明公司正在面向部分员工开展一项试验。",
+     "need": [
+      {
+       "re": "experiment",
+       "label": "用 experiment"
+      },
+      {
+       "re": "workforce",
+       "label": "用 workforce"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a utilities",
+       "hint": "utilities 常用复数"
+      },
+      {
+       "re": "a productivity",
+       "hint": "productivity 不可数"
+      }
+     ],
+     "model": "The company is running a six-week experiment with a sample of its regional workforce.",
+     "e": "自然搭配 experiment 与 workforce。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Higher energy prices pushed office ___ above our initial ___ for the fiscal year.",
+      "o": [
+       "utilities … projection",
+       "workforce … experiment",
+       "productivity … utilities"
+      ],
+      "a": 0,
+      "why": [
+       "对，office utilities 与 initial projection。",
+       "词义不合。",
+       "搭配不当。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：季度财报"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：医疗试点",
+      "q": "The clinic wants to check how SMS reminders affect follow-up visits compared with mailed letters.",
+      "ins": "用 assess the impact of … on … relative to … 改写",
+      "a": [
+       "The clinic aims to assess the impact of SMS reminders on follow-up visits relative to mailed letters.",
+       "The clinic wants to assess the impact of SMS reminders on follow-up visits relative to mailed letters."
+      ],
+      "need": [
+       {
+        "re": "[Aa]ssess the impact of SMS reminders on follow-up visits relative to mailed letters",
+        "label": "assess the impact of X on Y relative to Z"
+       }
+      ],
+      "errs": [
+       {
+        "re": "assess about",
+        "hint": "assess 不加 about"
+       },
+       {
+        "re": "relative (with|than)",
+        "hint": "用 relative to"
+       }
+      ],
+      "e": "干预、指标、基准依次对应。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：物流报价",
+      "q": "写一句成本估计：每吨 USD 42 的估算基于燃油价格，不包括港口仓储费（port storage）。",
+      "need": [
+       {
+        "re": "(\\$|USD\\s*)42",
+        "label": "保留币种 USD 42"
+       },
+       {
+        "re": "per ton|/\\s*ton",
+        "label": "保留计量单位"
+       },
+       {
+        "re": "(is|was) based on",
+        "label": "be based on"
+       },
+       {
+        "re": "excludes?",
+        "label": "用 excludes"
+       }
+      ],
+      "errs": [
+       {
+        "re": "estimate[^.,;]* base on",
+        "hint": "用 is/was based on"
+       },
+       {
+        "re": "excludes? (of|out)",
+        "hint": "exclude 不加 of 或 out"
+       }
+      ],
+      "model": "The estimate of USD 42 per ton is based on current fuel prices and excludes port storage.",
+      "e": "保留币种、单位与排除项。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Which sentence uses «productivity» and «workforce» accurately?",
+      "o": [
+       "The training lifted productivity across the manufacturing workforce.",
+       "The training lifted a productivity across the manufacturing workforces.",
+       "The training lifted utilities across the manufacturing productivity."
+      ],
+      "a": 0,
+      "why": [
+       "对，productivity 不可数，workforce 集合名词用单数。",
+       "productivity 不加 a。",
+       "词义错乱。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：制造业评估"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：教育研究",
+      "q": "写一句研究目的句：评估课前预习视频对测验成绩（quiz scores）的影响，比较基准为纸质讲义（printed handouts）。",
+      "need": [
+       {
+        "re": "[Aa]ssess\\w* the impact of",
+        "label": "assess the impact of"
+       },
+       {
+        "re": "on .*quiz scores",
+        "label": "on + quiz scores"
+       },
+       {
+        "re": "relative to",
+        "label": "relative to + 比较基准"
+       }
+      ],
+      "errs": [
+       {
+        "re": "assess about",
+        "hint": "assess 不加 about"
+       },
+       {
+        "re": "impact of [^.,;]*\\bvideos?\\s+to\\b",
+        "hint": "用 on"
+       },
+       {
+        "re": "relative (with|than)",
+        "hint": "用 relative to"
+       }
+      ],
+      "model": "This study aims to assess the impact of pre-class videos on quiz scores relative to printed handouts.",
+      "e": "of X on Y relative to Z。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "新语境：项目预算改错",
+      "q": "The estimate of EUR 500 per month base on cloud hosting fees and excludes of technical support.",
+      "ins": "改正这句话",
+      "a": [
+       "The estimate of EUR 500 per month is based on cloud hosting fees and excludes technical support."
+      ],
+      "need": [
+       {
+        "re": "(EUR|€)\\s*500 per month",
+        "label": "保留币种与单位"
+       },
+       {
+        "re": "(is|was) based on cloud hosting fees",
+        "label": "be based on"
+       },
+       {
+        "re": "excludes technical support",
+        "label": "excludes + 宾语"
+       }
+      ],
+      "errs": [
+       {
+        "re": "estimate[^.,;]* base on",
+        "hint": "用 is/was based on"
+       },
+       {
+        "re": "excludes? (of|out)",
+        "hint": "exclude 不加 of 或 out"
+       }
+      ],
+      "e": "is based on … and excludes …。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.1.2",
+   "title": "Defined in Observable Terms",
+   "goal": "读一份新员工留任研究的方法说明，学会用 define X in terms of Y 把抽象概念写成可观测定义，用 criteria for inclusion in the sample 列出样本纳入条件并判定边界案例；用对 retention・morale・questionnaire・salaried・hourly・onboarding。",
+   "pre": [
+    "en.4.1.1：研究目的句 assess the impact of X on Y relative to Z",
+    "en.3.6.2：核对必备条件与生效日期"
+   ],
+   "scope": "词只练本课 6 个核心，其余（headcount・telecommute・resignation）只要求读懂；要点 B：用 define X in terms of Y 将抽象概念（如 retention、morale）落到可测量指标，介词固定为 in terms of，不写成 by terms of 或 in term of；要点 C：用 criteria for inclusion in the sample 写出样本纳入条件（criteria 为复数，单数为 criterion），并逐条核对边界案例是否全部满足。不涉及派生指标（4.1.3）和统计显著性（4.1.4）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 retention・morale・questionnaire・salaried・hourly・onboarding"
+    },
+    {
+     "id": "B",
+     "can": "用 define X in terms of Y 将抽象概念写成可观测的定义"
+    },
+    {
+     "id": "C",
+     "can": "用 criteria for inclusion in the sample 写出样本纳入条件，并判定边界案例是否符合"
+    }
+   ],
+   "core": [
+    "retention",
+    "morale",
+    "questionnaire",
+    "salaried",
+    "hourly",
+    "onboarding"
+   ],
+   "gloss": [
+    "headcount",
+    "telecommute",
+    "resignation"
+   ],
+   "points": [
+    "词：retention（staff/twelve-month retention 留任/留存）・morale（team/employee morale 士气）・questionnaire（a quarterly questionnaire 问卷）・salaried（salaried staff 领固定薪水的员工）・hourly（hourly workers 按小时计酬的员工）・onboarding（the onboarding program 入职引导）。",
+    "操作性定义句：define X in terms of Y（或 X is defined in terms of Y）。X 是抽象概念，Y 是可观测、可计量的指标；固定用复数 terms，不说 in term of 或 define X by terms of。",
+    "样本纳入条件句：The criteria for inclusion in the sample are / include …（criteria 为复数，配 are/were；单数用 criterion）。判定边界案例时须逐条核对，缺一项即排除。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复习 en.4.1.1：表示「评估 X 相对于 Z 对 Y 的影响」，介词搭配正确的是？",
+     "o": [
+      "assess the impact of X on Y relative to Z",
+      "assess the impact of X to Y relative with Z",
+      "assess the impact on X of Y relative to Z"
+     ],
+     "a": 0,
+     "why": [
+      "对，固定搭配 of … on … relative to …。",
+      "impact 后用 on，relative 后用 to。",
+      "of 和 on 的顺序反了。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The cost estimate is based on payroll records and ___ travel expenses.",
+     "a": [
+      "excludes",
+      "excluded"
+     ],
+     "e": "en.4.1.1 句型：be based on X and exclude Y。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复习 en.3.8.5：单数「一条标准」的拼写是？",
+     "o": [
+      "criterion",
+      "criteria",
+      "criterions"
+     ],
+     "a": 0,
+     "why": [
+      "对，criterion 是单数，criteria 是复数。",
+      "criteria 是复数。",
+      "英语没有 criterions 这种复数形式。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这项研究如何把「留任（retention）」变成可测量的指标？",
+     "o": [
+      "看入职满十二个月时是否仍在册",
+      "看员工是否喜欢入职培训",
+      "看部门的总人数变化"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文用 remaining on the payroll after twelve months 来定义。",
+      "那是主观感受，不是文中对 retention 的定义。",
+      "原文没用部门总人数定义 retention。"
+     ],
+     "lines": [
+      [
+       "Methods Note: Evaluating the Revised Onboarding Program",
+       "方法说明：评估修订后的入职引导项目"
+      ],
+      [
+       "To measure program outcomes consistently, we define staff retention in terms of the share of new hires still on the headcount twelve months after their start date.",
+       "为了统一衡量项目成效，我们将员工留任定义为入职十二个月后仍在在册人数中的新员工比例。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队通过什么工具测量员工士气（morale）？",
+     "o": [
+      "季度问卷的得分",
+      "经理的口头评价",
+      "员工的辞职信"
+     ],
+     "a": 0,
+     "why": [
+      "对，用 quarterly questionnaire 的平均分来定义 morale。",
+      "文中未提及口头评价。",
+      "辞职信不是 morale 的测量工具。"
+     ],
+     "lines": [
+      [
+       "Employee morale is defined in terms of average scores on a five-point quarterly questionnaire completed anonymously.",
+       "员工士气以匿名填写的五分制季度问卷平均分来界定。"
+      ],
+      [
+       "Voluntary resignation notices are tracked separately and are not folded into the morale score.",
+       "主动辞职通知单独记录，不计入士气得分。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "纳入样本的员工必须同时满足哪几项条件？",
+     "o": [
+      "领固定薪水、在 2025 年入职、且完成了全部入职模块",
+      "领固定薪水或按小时计酬均可，只要在 2025 年入职",
+      "必须远程办公且入职满六个月"
+     ],
+     "a": 0,
+     "why": [
+      "对，三条纳入条件须同时满足。",
+      "原文明确排除了 hourly workers。",
+      "文中说明无论是否 telecommute 都可以纳入。"
+     ],
+     "lines": [
+      [
+       "The criteria for inclusion in the sample are as follows: participants must be salaried employees hired in 2025 who completed all four onboarding modules.",
+       "样本纳入条件如下：参与者须为 2025 年入职的固定薪资员工，且完成了全部四个入职模块。"
+      ],
+      [
+       "Hourly workers are excluded from the analysis, regardless of whether they telecommute.",
+       "按小时计酬的员工不纳入分析，无论其是否远程办公。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据边界案例说明，2025 年入职、只完成了三个入职模块的固定薪资员工是否纳入样本？",
+     "o": [
+      "不纳入，因为未完成全部四个模块",
+      "纳入，因为她是固定薪资员工",
+      "纳入，只要她填写了季度问卷"
+     ],
+     "a": 0,
+     "why": [
+      "对，纳入条件必须全部满足，缺一项即排除。",
+      "只满足部分条件不能纳入。",
+      "填写问卷不能替代入职模块条件。"
+     ],
+     "lines": [
+      [
+       "Borderline cases are checked against every criterion before coding.",
+       "边界案例在编码前需逐条对照每项标准核查。"
+      ],
+      [
+       "For example, a salaried hire from March 2025 who finished only three onboarding modules does not meet the criteria for inclusion in the sample.",
+       "例如，2025 年 3 月入职、但只完成了三个入职模块的固定薪资员工不符合样本纳入条件。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «we define staff retention in terms of the share of new hires…» 中，in terms of 后面的成分起什么作用？",
+     "o": [
+      "给出可观测、可计量的具体标准",
+      "说明研究的时间顺序",
+      "引出被排除的对象"
+     ],
+     "a": 0,
+     "why": [
+      "对，把抽象概念 retention 转化为可计算的指标。",
+      "不是时间顺序。",
+      "排除对象用 exclude 引出。"
+     ],
+     "lines": [
+      [
+       "To measure program outcomes consistently, we define staff retention in terms of the share of new hires still on the headcount twelve months after their start date.",
+       "为了统一衡量项目成效，我们将员工留任定义为入职十二个月后仍在在册人数中的新员工比例。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «The criteria for inclusion in the sample are as follows» 中，为什么谓语用 are 而不是 is？",
+     "o": [
+      "criteria 是复数名词",
+      "sample 是复数名词",
+      "inclusion 是复数名词"
+     ],
+     "a": 0,
+     "why": [
+      "对，criterion 是单数，criteria 是复数，作主语配复数动词。",
+      "sample 是单数。",
+      "inclusion 是不可数名词。"
+     ],
+     "lines": [
+      [
+       "The criteria for inclusion in the sample are as follows: participants must be salaried employees hired in 2025 who completed all four onboarding modules.",
+       "样本纳入条件如下：参与者须为 2025 年入职的固定薪资员工，且完成了全部四个入职模块。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "define X in terms of Y：把抽象概念写成可观测定义",
+     "ask": {
+      "t": "c",
+      "q": "哪句搭配正确？",
+      "o": [
+       "We define morale in terms of quarterly questionnaire scores.",
+       "We define morale in term of quarterly questionnaire scores.",
+       "We define morale by terms of quarterly questionnaire scores."
+      ],
+      "a": 0,
+      "why": [
+       "对，固定介词短语 in terms of。",
+       "terms 必须用复数。",
+       "介词用 in，不用 by。"
+      ]
+     },
+     "body": [
+      "<b>define X in terms of Y</b>（主动）或 <b>X is defined in terms of Y</b>（被动）：把抽象概念 X 界定为可观测、可计量的指标 Y。",
+      "介词短语固定为 <b>in terms of</b>（terms 必须复数），不写成 <b>in term of</b> 或 <b>by terms of</b>。",
+      "学术方法段常用被动式，突出指标本身：Morale is defined in terms of average questionnaire scores."
+     ],
+     "ex": [
+      [
+       "We define onboarding completion in terms of finishing all four modules within thirty days.",
+       "我们将入职完成界定为三十天内修完全部四个模块。"
+      ],
+      [
+       "Customer retention is defined in terms of annual contract renewals.",
+       "客户留存以年度合同续签情况来界定。"
+      ]
+     ],
+     "err": [
+      [
+       "define retention in term of",
+       "define retention in terms of",
+       "terms 必须用复数"
+      ],
+      [
+       "define retention by terms of",
+       "define retention in terms of",
+       "介词用 in，不用 by"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "criteria for inclusion in the sample：样本纳入条件与边界判定",
+     "ask": {
+      "t": "f",
+      "q": "The criteria ___ inclusion in the sample include full-time status and two years of service.",
+      "a": [
+       "for"
+      ],
+      "e": "固定搭配：criteria for inclusion in the sample。"
+     },
+     "body": [
+      "<b>criteria for inclusion in the sample</b> 表示「纳入样本的标准」；介词依次为 <b>for</b> inclusion <b>in</b> the sample。",
+      "<b>criteria</b> 是复数，作主语配 <b>are / were / include</b>；只提一条标准时用单数 <b>criterion</b>。",
+      "判定边界案例时，逐条核对是否全部满足：<b>meet the criteria for inclusion in the sample</b>（符合）或 <b>does not meet the criteria</b>（不符合）。"
+     ],
+     "ex": [
+      [
+       "The criteria for inclusion in the sample are salaried status and completion of onboarding.",
+       "样本纳入条件为固定薪资身份及完成入职引导。"
+      ],
+      [
+       "An hourly contractor does not meet the criteria for inclusion in the sample.",
+       "按小时计酬的承包人员不符合样本纳入条件。"
+      ]
+     ],
+     "err": [
+      [
+       "The criteria for inclusion is",
+       "The criteria for inclusion are",
+       "criteria 为复数，谓语用 are"
+      ],
+      [
+       "criteria of inclusion to the sample",
+       "criteria for inclusion in the sample",
+       "介词用 for inclusion in"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Which word refers to workers paid a fixed annual or monthly amount rather than by the hour?",
+      "o": [
+       "salaried",
+       "hourly",
+       "onboarding"
+      ],
+      "a": 0,
+      "why": [
+       "对，salaried 指领固定薪水的。",
+       "hourly 指按小时计酬的。",
+       "onboarding 指入职引导。"
+      ]
+     },
+     "body": [
+      "<b>retention</b>（留任/留存：staff retention）・<b>morale</b>（士气：team morale）・<b>questionnaire</b>（问卷：complete a questionnaire）。",
+      "<b>salaried</b>（固定薪资的：salaried staff）・<b>hourly</b>（按小时计酬的：hourly workers）・<b>onboarding</b>（入职引导：onboarding modules）。",
+      "读懂：headcount（在册人数）・telecommute（远程办公）・resignation（辞职）。"
+     ],
+     "ex": [
+      [
+       "All salaried staff completed the quarterly morale questionnaire.",
+       "所有固定薪资员工都填写了季度士气问卷。"
+      ],
+      [
+       "Hourly workers attended a separate onboarding session.",
+       "按小时计酬的员工参加了另一场入职引导会。"
+      ]
+     ],
+     "err": [
+      [
+       "salary employees",
+       "salaried employees",
+       "修饰员工用形容词 salaried"
+      ],
+      [
+       "do a questionnaire",
+       "complete a questionnaire",
+       "正式语体多用 complete / fill out a questionnaire"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "选出符合学术规范的定义句。",
+     "o": [
+      "We define staff retention in terms of twelve-month headcount records.",
+      "We define staff retention by terms of twelve-month headcount records.",
+      "We define staff retention in term of twelve-month headcount records."
+     ],
+     "a": 0,
+     "why": [
+      "对，in terms of 搭配正确。",
+      "介词不用 by。",
+      "terms 须用复数。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "样本纳入条件：2025 年入职的 salaried 员工且完成全部四个 onboarding 模块。以下哪位边界案例符合纳入条件？",
+     "o": [
+      "2025 年 6 月入职的固定薪资员工，远程办公，已完成四个模块",
+      "2025 年 2 月入职的按小时计酬员工，已完成四个模块",
+      "2025 年 1 月入职的固定薪资员工，仅完成三个模块"
+     ],
+     "a": 0,
+     "why": [
+      "对，远程办公不影响资格，三条纳入条件全部满足。",
+      "hourly 员工不符合 salaried 条件。",
+      "未完成全部四个模块。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "In this study, employee morale is defined ___ terms of quarterly questionnaire scores.",
+     "a": [
+      "in"
+     ],
+     "e": "固定搭配：be defined in terms of。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The criteria for ___ in the sample exclude temporary hourly workers.",
+     "a": [
+      "inclusion"
+     ],
+     "e": "固定搭配：criteria for inclusion in the sample。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We define morale by term of questionnaire scores.",
+     "ins": "改正这句话中的搭配错误",
+     "a": [
+      "We define morale in terms of questionnaire scores."
+     ],
+     "need": [
+      {
+       "re": "[Ww]e define morale in terms of questionnaire scores",
+       "label": "define X in terms of Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "terms 必须用复数：in terms of"
+      },
+      {
+       "re": "by terms? of\\b",
+       "hint": "介词用 in，不说 by terms of"
+      }
+     ],
+     "e": "by term of → in terms of。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The criteria for inclusion in the sample is salaried status and full onboarding.",
+     "ins": "改正主谓一致错误",
+     "a": [
+      "The criteria for inclusion in the sample are salaried status and full onboarding."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he criteria for inclusion in the sample are",
+       "label": "criteria 配复数动词 are"
+      }
+     ],
+     "errs": [
+      {
+       "re": "criteria (for inclusion in the sample )?is\\b",
+       "hint": "criteria 是复数名词，谓语用 are"
+      },
+      {
+       "re": "criteria of inclusion",
+       "hint": "介词用 for inclusion in"
+      }
+     ],
+     "e": "criteria 为复数，is → are。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Employee morale is defined in terms of average scores on a quarterly questionnaire.",
+     "zh": "员工士气以季度问卷的平均分来界定。",
+     "e": "照原文拼写，注意 questionnaire。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "按小时计酬的员工不符合样本纳入条件。",
+     "a": [
+      "Hourly workers do not meet the criteria for inclusion in the sample.",
+      "Hourly employees do not meet the criteria for inclusion in the sample."
+     ],
+     "need": [
+      {
+       "re": "[Hh]ourly (workers|employees|staff)",
+       "label": "用 hourly"
+      },
+      {
+       "re": "criteria for inclusion in the sample",
+       "label": "criteria for inclusion in the sample"
+      }
+     ],
+     "errs": [
+      {
+       "re": "criteria of inclusion",
+       "hint": "介词用 for inclusion in"
+      },
+      {
+       "re": "criteria for inclusion to",
+       "hint": "介词用 in the sample"
+      }
+     ],
+     "e": "do not meet the criteria for inclusion in the sample。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "研究方法",
+     "q": "写一句：在你的研究里，把「员工留任（retention）」界定为入职一年后仍在职的比例。用 define … in terms of …。",
+     "need": [
+      {
+       "re": "[Dd]efin(e|ed|es) .*retention.* in terms of|[Rr]etention is defined in terms of",
+       "label": "define X in terms of Y"
+      },
+      {
+       "re": "year|12|twelve",
+       "label": "包含一年/十二个月"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "terms 必须用复数：in terms of"
+      },
+      {
+       "re": "by terms? of\\b",
+       "hint": "介词用 in，不说 by terms of"
+      }
+     ],
+     "model": "We define staff retention in terms of the share of employees still employed after twelve months.",
+     "e": "主动或被动皆可，保留可观测指标。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The study assesses the impact of onboarding ___ staff retention relative to prior cohorts.（en.4.1.1 复习）",
+     "a": [
+      "on"
+     ],
+     "e": "assess the impact of X on Y relative to Z。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某研究规定样本纳入条件为「在职至少六个月且完成问卷的 salaried 员工」。一位在职八个月、完成问卷的 hourly 员工应如何判定？",
+     "o": [
+      "排除，因为不满足 salaried 条件",
+      "纳入，因为她完成了问卷",
+      "纳入，因为她工作超过六个月"
+     ],
+     "a": 0,
+     "why": [
+      "对，必须全部满足纳入条件。",
+      "只满足部分条件不能纳入。",
+      "工龄达标但薪资类型不符。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "方法说明",
+     "q": "用一句英文写出样本纳入条件：必须为领固定薪水的员工，且完成季度问卷。用 criteria for inclusion in the sample。",
+     "need": [
+      {
+       "re": "criteria for inclusion in the sample",
+       "label": "criteria for inclusion in the sample"
+      },
+      {
+       "re": "salaried",
+       "label": "用 salaried"
+      },
+      {
+       "re": "questionnaire",
+       "label": "用 questionnaire"
+      }
+     ],
+     "errs": [
+      {
+       "re": "criteria (for inclusion in the sample )?is\\b",
+       "hint": "criteria 为复数，谓语用 are"
+      },
+      {
+       "re": "criteria of inclusion",
+       "hint": "用 criteria for inclusion in the sample"
+      }
+     ],
+     "model": "The criteria for inclusion in the sample are salaried status and completion of the quarterly questionnaire.",
+     "e": "注意 criteria 配复数谓语。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们将入职成效界定为新员工的留任率。",
+     "a": [
+      "We define onboarding effectiveness in terms of new-hire retention.",
+      "We define onboarding outcomes in terms of staff retention.",
+      "We define onboarding success in terms of retention rates."
+     ],
+     "need": [
+      {
+       "re": "[Dd]efine .*onboarding.* in terms of",
+       "label": "define X in terms of Y"
+      },
+      {
+       "re": "retention",
+       "label": "用 retention"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "用复数 terms：in terms of"
+      },
+      {
+       "re": "by terms? of\\b",
+       "hint": "用 in terms of"
+      }
+     ],
+     "e": "define X in terms of Y。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "A part-time worker does not meet the criteria of inclusion to the sample.",
+     "ins": "改正介词错误",
+     "a": [
+      "A part-time worker does not meet the criteria for inclusion in the sample."
+     ],
+     "need": [
+      {
+       "re": "criteria for inclusion in the sample",
+       "label": "介词 for … in"
+      }
+     ],
+     "errs": [
+      {
+       "re": "criteria of inclusion",
+       "hint": "用 for inclusion"
+      },
+      {
+       "re": "inclusion to the sample",
+       "hint": "用 in the sample"
+      }
+     ],
+     "e": "of → for，to → in。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "在方法说明中，主动辞职通知（voluntary resignation notices）与士气得分的关系是？",
+     "o": [
+      "单独记录，不计入士气得分",
+      "直接换算成士气得分",
+      "用来替代季度问卷"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 tracked separately and are not folded into the morale score。",
+      "原文明确说不计入。",
+      "问卷照常进行。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "下列哪句能同时体现「操作性定义」且介词完全正确？",
+     "o": [
+      "Team morale is defined in terms of quarterly questionnaire scores.",
+      "Team morale is defined in term of quarterly questionnaire scores.",
+      "Team morale is defined as terms of quarterly questionnaire scores."
+     ],
+     "a": 0,
+     "why": [
+      "对，is defined in terms of。",
+      "terms 须用复数。",
+      "不用 as terms of。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "研究方案备忘录",
+     "n": 3,
+     "prompt": "为一项新员工入职研究写三条方法要点：① 用 define X in terms of Y 界定 morale 或 retention；② 用 criteria for inclusion in the sample 列出两条纳入条件（包含 salaried 或 onboarding）；③ 判定一位 hourly 员工或未完成问卷的边界案例是否符合条件。",
+     "need": [
+      {
+       "re": "[Dd]efin(e|ed|es) .* in terms of",
+       "label": "① define X in terms of Y"
+      },
+      {
+       "re": "criteria for inclusion in the sample",
+       "label": "② criteria for inclusion in the sample"
+      },
+      {
+       "re": "hourly|questionnaire|onboarding|salaried",
+       "label": "③ 结合核心词判定边界案例"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "terms 须用复数：in terms of"
+      },
+      {
+       "re": "by terms? of\\b",
+       "hint": "用 in terms of，不用 by terms of"
+      },
+      {
+       "re": "criteria (for inclusion in the sample )?is\\b",
+       "hint": "criteria 是复数，谓语用 are"
+      },
+      {
+       "re": "criteria of inclusion",
+       "hint": "用 criteria for inclusion in the sample"
+      }
+     ],
+     "model": "① We define employee morale in terms of average quarterly questionnaire scores. ② The criteria for inclusion in the sample are salaried status and completion of all onboarding modules. ③ An hourly worker who completed onboarding does not meet the criteria for inclusion in the sample.",
+     "e": "三处各自核对。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① define X in terms of Y 的介词和复数 terms 写对了，Y 是可观测指标",
+      "② criteria for inclusion in the sample 介词为 for … in，作主语配复数动词",
+      "③ 边界案例明确交代了哪条条件未满足",
+      "核心词拼写无误（retention・morale・questionnaire・salaried・hourly・onboarding）"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "客户调研",
+     "q": "迁移：在一项客户调研中，用 define X in terms of Y 把「客户满意度」界定为年度问卷的净推荐值或平均分。",
+     "need": [
+      {
+       "re": "[Dd]efin(e|ed|es) .* in terms of",
+       "label": "define X in terms of Y"
+      },
+      {
+       "re": "questionnaire|survey|score",
+       "label": "可观测指标"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "用 in terms of"
+      },
+      {
+       "re": "by terms? of\\b",
+       "hint": "用 in terms of"
+      }
+     ],
+     "model": "We define customer satisfaction in terms of average scores on the annual questionnaire.",
+     "e": "把抽象概念落到具体分数。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The HR team sent out a quarterly ___ to track employee morale.",
+     "o": [
+      "questionnaire",
+      "retention",
+      "onboarding"
+     ],
+     "a": 0,
+     "why": [
+      "对，发放问卷收集士气数据。",
+      "retention 是留任。",
+      "onboarding 是入职引导。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "选出语法和搭配完全正确的一句。",
+     "o": [
+      "The criteria for inclusion in the sample are listed in Table 1.",
+      "The criteria for inclusion in the sample is listed in Table 1.",
+      "The criteria of inclusion to the sample are listed in Table 1."
+     ],
+     "a": 0,
+     "why": [
+      "对，criteria 为复数配 are，介词 for … in 正确。",
+      "criteria 不能配单数 is。",
+      "介词应为 for inclusion in。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "学术写作",
+     "q": "写一句：将「项目参与度」定义为完成全部入职模块的员工比例。用 define … in terms of …。",
+     "need": [
+      {
+       "re": "[Dd]efin(e|ed|es) .* in terms of",
+       "label": "define X in terms of Y"
+      },
+      {
+       "re": "onboarding",
+       "label": "用 onboarding"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "用 in terms of"
+      },
+      {
+       "re": "by terms? of\\b",
+       "hint": "用 in terms of"
+      }
+     ],
+     "model": "We define program participation in terms of the share of staff who complete all onboarding modules.",
+     "e": "define X in terms of Y。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "In this report, retention is defined in term of twelve-month headcount.",
+     "ins": "改正这句话",
+     "a": [
+      "In this report, retention is defined in terms of twelve-month headcount."
+     ],
+     "need": [
+      {
+       "re": "defined in terms of",
+       "label": "in terms of"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in term of\\b",
+       "hint": "terms 必须用复数"
+      }
+     ],
+     "e": "term → terms。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "样本筛选",
+     "q": "写一句：说明一位只工作了三个月的按小时计酬员工不符合样本纳入条件。用 hourly 和 criteria for inclusion in the sample。",
+     "need": [
+      {
+       "re": "hourly",
+       "label": "用 hourly"
+      },
+      {
+       "re": "criteria for inclusion in the sample",
+       "label": "criteria for inclusion in the sample"
+      },
+      {
+       "re": "not|fail|exclud",
+       "label": "表达不符合/排除"
+      }
+     ],
+     "errs": [
+      {
+       "re": "criteria of inclusion",
+       "hint": "用 for inclusion in"
+      },
+      {
+       "re": "criteria for inclusion to",
+       "hint": "用 in the sample"
+      }
+     ],
+     "model": "An hourly worker with three months of service does not meet the criteria for inclusion in the sample.",
+     "e": "明确边界案例判定。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "During the first month, all new ___ staff complete four onboarding modules.",
+      "o": [
+       "salaried",
+       "morale",
+       "retention"
+      ],
+      "a": 0,
+      "why": [
+       "对，salaried 修饰 staff。",
+       "morale 是名词士气。",
+       "retention 是名词留任。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：入职安排"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：操作性定义",
+      "q": "Team productivity is defined ___ terms of completed cases per week.",
+      "a": [
+       "in"
+      ],
+      "e": "be defined in terms of。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：临床/政策抽样",
+      "q": "写一句：说明样本纳入条件包括固定薪资身份和提交问卷。用 criteria for inclusion in the sample。",
+      "need": [
+       {
+        "re": "criteria for inclusion in the sample",
+        "label": "criteria for inclusion in the sample"
+       },
+       {
+        "re": "salaried",
+        "label": "用 salaried"
+       },
+       {
+        "re": "questionnaire",
+        "label": "用 questionnaire"
+       }
+      ],
+      "errs": [
+       {
+        "re": "criteria (for inclusion in the sample )?is\\b",
+        "hint": "criteria 为复数，用 are/include"
+       },
+       {
+        "re": "criteria of inclusion",
+        "hint": "用 for inclusion in"
+       }
+      ],
+      "model": "The criteria for inclusion in the sample include salaried status and a completed questionnaire.",
+      "e": "criteria 配复数动词。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "High ___ after twelve months suggests that the revised onboarding program is working.",
+      "o": [
+       "retention",
+       "hourly",
+       "questionnaire"
+      ],
+      "a": 0,
+      "why": [
+       "对，十二个月后的高留任率。",
+       "hourly 是形容词。",
+       "questionnaire 是问卷。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：年度评估"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The authors define team morale by terms of survey ratings.",
+      "ins": "改正介词错误",
+      "a": [
+       "The authors define team morale in terms of survey ratings."
+      ],
+      "need": [
+       {
+        "re": "define team morale in terms of",
+        "label": "in terms of"
+       }
+      ],
+      "errs": [
+       {
+        "re": "by terms? of\\b",
+        "hint": "用 in terms of"
+       }
+      ],
+      "e": "by terms of → in terms of。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：边界案例判定",
+      "q": "写一句：判定一位未完成入职模块的员工不符合样本纳入条件。用 onboarding 和 criteria for inclusion in the sample。",
+      "need": [
+       {
+        "re": "onboarding",
+        "label": "用 onboarding"
+       },
+       {
+        "re": "criteria for inclusion in the sample",
+        "label": "criteria for inclusion in the sample"
+       },
+       {
+        "re": "not|fail|exclud",
+        "label": "表达不符合"
+       }
+      ],
+      "errs": [
+       {
+        "re": "criteria of inclusion",
+        "hint": "用 for inclusion in"
+       },
+       {
+        "re": "criteria for inclusion to",
+        "hint": "用 in the sample"
+       }
+      ],
+      "model": "An employee who did not finish onboarding does not meet the criteria for inclusion in the sample.",
+      "e": "逐条核对边界案例。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.1.3",
+   "title": "Derived from Raw Records",
+   "goal": "读一份区域门店效率研究的方法说明，掌握用 derive X from Y 说明派生指标与原始数据、用 variation within groups 与 variation between groups 区分同组离散度与组间均值差异；用对 variation・formula・calculation・distribution・index・compile。",
+   "pre": [
+    "en.4.1.1–2：研究目的句与操作性定义（define X in terms of Y）",
+    "C1 前置：被动语态与基本统计词汇（average、mean、sample）"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：用 derive X from Y（或 X is derived from Y）说明派生指标 X 及其原始数据 Y，介词固定用 from（不用 by / of）。要点 C：根据分组数据，用 variation within groups 描述同组观测值的离散程度，用 variation between groups 描述组均值之间的差异。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 variation・formula・calculation・distribution・index・compile"
+    },
+    {
+     "id": "B",
+     "can": "用 derive X from Y 说明派生指标及其原始数据"
+    },
+    {
+     "id": "C",
+     "can": "根据分组数据，用 variation within groups 描述同组观测值的离散程度，用 variation between groups 描述组均值之间的差异"
+    }
+   ],
+   "core": [
+    "variation",
+    "formula",
+    "calculation",
+    "distribution",
+    "index",
+    "compile"
+   ],
+   "gloss": [
+    "headcount",
+    "revenue",
+    "raw"
+   ],
+   "points": [
+    "词：variation（离散度/差异）・formula（公式：apply a standard formula）・calculation（计算：verify the calculation）・distribution（分布：the distribution of scores）・index（指数/指标：a composite efficiency index）・compile（汇编整理：compile raw logs）。",
+    "派生指标句：derive X from Y 或 X is derived from Y。X 是计算或合并得到的派生指标，Y 是原始数据或记录；介词固定为 from，不说 derive X by Y 或 be derived of Y。",
+    "分组差异句：variation within groups 指同一组内各个体观测值的离散程度；variation between groups 指不同组的组均值之间的差异。写学术报告时保留 within / between，不随意混用 in / among。",
+    "数据判读：若某组内最高值与最低值相差极大，说明 variation within groups 大；若各组均值彼此接近，说明 variation between groups 小。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在 en.4.1.2 中，把抽象概念写成可观测指标的固定搭配是？",
+     "o": [
+      "define X in terms of Y",
+      "define X by terms of Y",
+      "define X in term of Y"
+     ],
+     "a": 0,
+     "why": [
+      "对，固定用 in terms of。",
+      "介词不用 by。",
+      "terms 固定用复数。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The study aims to assess the impact ___ flexible hours on staff productivity relative to the previous year.",
+     "a": [
+      "of"
+     ],
+     "e": "assess the impact of X on Y relative to Z。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在被动语态中，表示“由……计算得出”时，be 动词后接动词的什么形式？",
+     "o": [
+      "过去分词（is derived）",
+      "动词原形（is derive）",
+      "现在分词（is deriving）"
+     ],
+     "a": 0,
+     "why": [
+      "对，被动语态用 be + 过去分词。",
+      "不能用原形。",
+      "现在分词表主动进行。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "分析团队在计算门店效率指数前，先做了什么？",
+     "o": [
+      "整理了 36 家门店的原始季度记录",
+      "把所有门店合并成一个组",
+      "剔除了所有高营收门店"
+     ],
+     "a": 0,
+     "why": [
+      "对，compiled raw quarterly records from 36 branches。",
+      "文中按三类区域分组，没有合并。",
+      "文中未提剔除高营收门店。"
+     ],
+     "lines": [
+      [
+       "Methods Note: Comparing Store Efficiency Across Three Regional Tiers",
+       "方法说明：比较三个区域层级门店的运营效率"
+      ],
+      [
+       "Before running any statistical test, the analytics team compiled raw quarterly records from 36 retail branches.",
+       "在开展统计检验前，分析团队先整理了 36 家零售门店的原始季度记录。"
+      ],
+      [
+       "Each branch was assigned to one of three tiers: urban, suburban, or rural.",
+       "每家门店被分入三个层级之一：城区、郊区或乡村。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "门店效率指数（efficiency index）是从哪两项原始数据派生出来的？",
+     "o": [
+      "季度营收与门店员工人数",
+      "门店面积与水电费用",
+      "客流量与员工满意度"
+     ],
+     "a": 0,
+     "why": [
+      "对，derived from quarterly revenue and branch headcount。",
+      "文中未提面积与水电。",
+      "文中未提客流量与满意度。"
+     ],
+     "lines": [
+      [
+       "Rather than comparing total sales directly, we derived a branch efficiency index from quarterly revenue and branch headcount.",
+       "我们没有直接比较总销售额，而是从季度营收和门店员工人数中派生出一项门店效率指数。"
+      ],
+      [
+       "The same formula was applied to every branch, and an independent analyst verified each calculation.",
+       "所有门店均采用同一公式，且每项计算都由独立分析师复核。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪一组门店的组内离散程度（variation within groups）较大？",
+     "o": [
+      "城区组（urban tier）",
+      "乡村组（rural tier）",
+      "三组完全一致"
+     ],
+     "a": 0,
+     "why": [
+      "对，城区组内得分跨度为 58 到 114，离散度很大。",
+      "文中未说乡村组最大。",
+      "三组分布不同。"
+     ],
+     "lines": [
+      [
+       "Next, we examined the distribution of index scores across the three tiers.",
+       "接着，我们考察了三个层级的指数得分分布。"
+      ],
+      [
+       "In the urban tier, branch scores ranged from 58 to 114, showing substantial variation within groups.",
+       "在城区组中，门店得分介于 58 至 114 之间，显示出较大的组内离散程度。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "比较三个层级的组均值后，团队得出了什么发现？",
+     "o": [
+      "组间均值差异很小，远小于组内离散程度",
+      "城区组均值远高于另外两组",
+      "乡村组数据缺失无法比较"
+     ],
+     "a": 0,
+     "why": [
+      "对，三组均值仅在 82–86 之间，variation between groups 很小。",
+      "86 与 84、82 差距很小。",
+      "文中给出了三组均值。"
+     ],
+     "lines": [
+      [
+       "By contrast, the group means were closely clustered: 86 for urban, 84 for suburban, and 82 for rural branches.",
+       "相比之下，各组均值非常接近：城区为 86，郊区为 84，乡村为 82。"
+      ],
+      [
+       "Because variation between groups was small relative to variation within groups, regional tier alone does not explain store efficiency.",
+       "由于组均值之间的差异相对于组内离散程度很小，仅靠区域层级无法解释门店效率。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «we derived a branch efficiency index from quarterly revenue and branch headcount» 中，哪部分是派生指标？",
+     "o": [
+      "a branch efficiency index",
+      "quarterly revenue and branch headcount",
+      "the analytics team"
+     ],
+     "a": 0,
+     "why": [
+      "对，derive X from Y 中 X 是派生指标。",
+      "这是原始数据 Y。",
+      "这是主语。"
+     ],
+     "lines": [
+      [
+       "Rather than comparing total sales directly, we derived a branch efficiency index from quarterly revenue and branch headcount.",
+       "我们没有直接比较总销售额，而是从季度营收和门店员工人数中派生出一项门店效率指数。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在方法说明里，«variation within groups» 指的是？",
+     "o": [
+      "同一区域组内各门店得分的离散程度",
+      "三个区域组均值之间的差距",
+      "同一家门店不同年份的变化"
+     ],
+     "a": 0,
+     "why": [
+      "对，within groups 描述同组观测值的离散程度。",
+      "组均值之间的差异是 variation between groups。",
+      "文中比较的是同季度不同门店。"
+     ],
+     "lines": [
+      [
+       "Because variation between groups was small relative to variation within groups, regional tier alone does not explain store efficiency.",
+       "由于组均值之间的差异相对于组内离散程度很小，仅靠区域层级无法解释门店效率。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 derive X from Y 说明派生指标",
+     "ask": {
+      "t": "c",
+      "q": "The composite score is derived ___ three raw sub-scores.",
+      "o": [
+       "from",
+       "by",
+       "of"
+      ],
+      "a": 0,
+      "why": [
+       "对，derive X from Y / be derived from Y 固定用 from。",
+       "不用 by。",
+       "不用 of。"
+      ]
+     },
+     "body": [
+      "结构：<b>derive X from Y</b>（主动）或 <b>X is derived from Y</b>（被动）。",
+      "<b>X</b> 是计算、合并或转换得到的派生指标；<b>Y</b> 是原始数据、记录或观测值。",
+      "介词固定为 <b>from</b>，不说 derive X by Y 或 be derived of Y。"
+     ],
+     "ex": [
+      [
+       "We derived the hourly output index from shift logs and headcount records.",
+       "我们从班次日志和人员记录中派生出小时产出指数。"
+      ],
+      [
+       "The adjusted rate is derived from raw monthly billing data.",
+       "调整后的比率由原始月度账单数据派生而来。"
+      ]
+     ],
+     "err": [
+      [
+       "derived by raw data",
+       "derived from raw data",
+       "介词固定用 from"
+      ],
+      [
+       "derived of quarterly figures",
+       "derived from quarterly figures",
+       "不用 of"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "variation within groups vs. variation between groups",
+     "ask": {
+      "t": "f",
+      "q": "The three group means were 86, 84, and 82, indicating low variation ___ groups.",
+      "a": [
+       "between"
+      ],
+      "e": "描述组均值之间的差异用 variation between groups。"
+     },
+     "body": [
+      "<b>variation within groups</b>：同一组内各个观测值的离散程度（看组内高低值跨度）。",
+      "<b>variation between groups</b>：不同组的组均值之间的差异（看各组均值相距多远）。",
+      "学术报告里固定用 <b>within groups</b> 和 <b>between groups</b>，不随意换成 in groups 或 among groups。"
+     ],
+     "ex": [
+      [
+       "Wide score ranges inside each cohort point to high variation within groups.",
+       "每个队列内部极宽的分数跨度表明组内离散程度很高。"
+      ],
+      [
+       "The two treatment averages differed by only 1.2 points, so variation between groups was minimal.",
+       "两个处理组的均值仅相差 1.2 分，因此组间差异微乎其微。"
+      ]
+     ],
+     "err": [
+      [
+       "variation in groups",
+       "variation within groups",
+       "同组离散度用 within groups"
+      ],
+      [
+       "variation among groups",
+       "variation between groups",
+       "组均值差异用 between groups"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "An independent analyst checked the ___ to make sure no rounding error occurred.",
+      "o": [
+       "calculation",
+       "variation",
+       "distribution"
+      ],
+      "a": 0,
+      "why": [
+       "对，check the calculation（核对计算）。",
+       "variation 指变异/离散度。",
+       "distribution 指分布。"
+      ]
+     },
+     "body": [
+      "<b>compile</b>（汇编整理：compile raw records）・<b>formula</b>（公式：apply a formula）・<b>calculation</b>（计算：verify a calculation）。",
+      "<b>index</b>（指数/指标：efficiency index）・<b>distribution</b>（分布：score distribution）・<b>variation</b>（离散度/差异）。",
+      "认读词：headcount（员工人数）・revenue（营收）・raw（原始的）。"
+     ],
+     "ex": [
+      [
+       "The team compiled raw survey responses before running the formula.",
+       "团队在套用公式前先整理了原始问卷数据。"
+      ],
+      [
+       "The distribution of scores was skewed toward the upper end.",
+       "得分分布偏向高分段。"
+      ]
+     ],
+     "err": [
+      [
+       "make a formula to",
+       "apply a formula to",
+       "套用公式用 apply a formula to"
+      ],
+      [
+       "compile out data",
+       "compile data",
+       "compile 为及物动词，直接接宾语"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某研究中，A 组均值 72、B 组均值 73、C 组均值 71，但每组内部得分都在 40 到 98 之间。以下哪项描述准确？",
+     "o": [
+      "Variation within groups is large, while variation between groups is small.",
+      "Variation between groups is large, while variation within groups is small.",
+      "Both variation within groups and variation between groups are small."
+     ],
+     "a": 0,
+     "why": [
+      "对，组内跨度 40–98 很大，组均值 71–73 很接近。",
+      "正好说反了。",
+      "组内离散程度很大，并不小。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句话正确说明了派生指标与原始数据的关系？",
+     "o": [
+      "The cost index was derived from raw supplier invoices.",
+      "The cost index was derived by raw supplier invoices.",
+      "The cost index was derived of raw supplier invoices."
+     ],
+     "a": 0,
+     "why": [
+      "对，be derived from。",
+      "介词不用 by。",
+      "介词不用 of。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "We ___ (derive) the customer retention index from annual renewal records.",
+     "a": [
+      "derived",
+      "derive"
+     ],
+     "e": "derive X from Y。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Because scores inside each clinic ranged from 45 to 95, variation ___ groups was substantial.",
+     "a": [
+      "within"
+     ],
+     "e": "同组内观测值的离散程度用 within groups。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We calculated the productivity index by using raw payroll logs. (derive ... from)",
+     "ins": "用 derive X from Y 改写，保留指标与原始数据",
+     "a": [
+      "We derived the productivity index from raw payroll logs.",
+      "The productivity index was derived from raw payroll logs."
+     ],
+     "need": [
+      {
+       "re": "[Dd]eriv(e|ed|es|ing)( .*)? from",
+       "label": "使用 derive X from Y"
+      },
+      {
+       "re": "productivity index",
+       "label": "保留派生指标"
+      },
+      {
+       "re": "raw payroll logs",
+       "label": "保留原始数据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "deriv(e|ed|es|ing) .* \\b(by|of)\\b",
+       "hint": "derive 后面接原始数据时固定用 from，不用 by 或 of"
+      }
+     ],
+     "e": "derive the productivity index from raw payroll logs。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The variation among groups was small because the three cohort averages were 80, 81, and 82.",
+     "ins": "把不规范的介词搭配改为学术标准表述",
+     "a": [
+      "The variation between groups was small because the three cohort averages were 80, 81, and 82.",
+      "Variation between groups was small because the three cohort averages were 80, 81, and 82."
+     ],
+     "need": [
+      {
+       "re": "[Vv]ariation between groups",
+       "label": "改为 variation between groups"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Vv]ariation (in|among|inside) groups",
+       "hint": "组均值差异用 variation between groups，不用 among / in"
+      }
+     ],
+     "e": "组均值之间的差异用 variation between groups。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The same formula was applied to every branch, and an independent analyst verified each calculation.",
+     "zh": "所有门店均采用同一公式，且每项计算都由独立分析师复核。",
+     "e": "注意 formula、applied、verified 和 calculation 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "团队先整理了原始记录，再检查得分分布。",
+     "a": [
+      "The team compiled the raw records before examining the score distribution.",
+      "The team compiled raw records and then examined the distribution of scores.",
+      "The team compiled the raw records before checking the distribution of scores."
+     ],
+     "need": [
+      {
+       "re": "[Cc]ompil(e|ed|es|ing)",
+       "label": "用 compile"
+      },
+      {
+       "re": "distribution",
+       "label": "用 distribution"
+      }
+     ],
+     "errs": [
+      {
+       "re": "compil(e|ed|es|ing) (out|up)\\b",
+       "hint": "compile 直接接宾语，不加 out / up"
+      }
+     ],
+     "e": "compile raw records；the distribution of scores。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "研究方法说明",
+     "q": "用一句英文说明：我们从季度营收和员工人数中派生出了效率指数（用 derive X from Y）。",
+     "need": [
+      {
+       "re": "[Dd]eriv(e|ed|es|ing)( .*)? from",
+       "label": "使用 derive X from Y"
+      },
+      {
+       "re": "index",
+       "label": "包含 index"
+      },
+      {
+       "re": "revenue",
+       "label": "包含 revenue"
+      },
+      {
+       "re": "headcount",
+       "label": "包含 headcount"
+      }
+     ],
+     "errs": [
+      {
+       "re": "deriv(e|ed|es|ing) .* \\b(by|of)\\b",
+       "hint": "derive 后面接原始数据时固定用 from，不用 by 或 of"
+      }
+     ],
+     "model": "We derived the efficiency index from quarterly revenue and branch headcount.",
+     "e": "derive X from Y。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Before comparing the three groups, the researchers ___ (compile) raw attendance logs from twelve schools.",
+     "a": [
+      "compiled"
+     ],
+     "e": "compile 的过去式 compiled。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在 en.4.1.2 与本课的方法说明中，哪句话属于「操作性定义」而不是「派生指标来源」？",
+     "o": [
+      "We defined engagement in terms of weekly login frequency.",
+      "We derived the engagement index from raw login logs.",
+      "We verified the calculation using a standard formula."
+     ],
+     "a": 0,
+     "why": [
+      "对，define X in terms of Y 是操作性定义。",
+      "这是用 derive X from Y 说明派生指标来源。",
+      "这是说明计算复核。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "医院质量评估",
+     "q": "背景：三家医院的病人等待时间均值分别为 18、19、20 分钟，但每家医院内部从 5 分钟到 60 分钟不等。用一句英文总结，同时用到 variation within groups 和 variation between groups。",
+     "need": [
+      {
+       "re": "[Vv]ariation within groups",
+       "label": "用 variation within groups"
+      },
+      {
+       "re": "[Vv]ariation between groups",
+       "label": "用 variation between groups"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Vv]ariation (in|among|inside) groups",
+       "hint": "请使用固定学术搭配 variation within groups 和 variation between groups"
+      }
+     ],
+     "model": "Variation within groups was high, whereas variation between groups was small.",
+     "e": "组内离散度高，组均值差异小。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "该综合指数由原始配送记录通过统一公式派生而来。",
+     "a": [
+      "The composite index is derived from raw delivery records using a standard formula.",
+      "This composite index was derived from raw delivery records using a single formula.",
+      "The index is derived from raw delivery records through a standard formula."
+     ],
+     "need": [
+      {
+       "re": "index",
+       "label": "用 index"
+      },
+      {
+       "re": "derived from",
+       "label": "用 derived from"
+      },
+      {
+       "re": "formula",
+       "label": "用 formula"
+      }
+     ],
+     "errs": [
+      {
+       "re": "derived (by|of)\\b",
+       "hint": "be derived from，介词固定用 from"
+      }
+     ],
+     "e": "be derived from；formula。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The regional score was derived by raw quarterly sales figures.",
+     "ins": "改正介词错误",
+     "a": [
+      "The regional score was derived from raw quarterly sales figures."
+     ],
+     "need": [
+      {
+       "re": "derived from",
+       "label": "改为 derived from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "derived (by|of)\\b",
+       "hint": "be derived from，不用 by 或 of"
+      }
+     ],
+     "e": "derived by → derived from。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "为什么方法说明最后认为「仅靠区域层级无法解释门店效率」？",
+     "o": [
+      "因为组间均值差异相对于组内离散程度很小",
+      "因为分析团队没有使用同一公式",
+      "因为城区门店数量太少"
+     ],
+     "a": 0,
+     "why": [
+      "对，variation between groups was small relative to variation within groups。",
+      "文中明确说所有门店采用同一公式。",
+      "文中未提城区门店数量不足。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "某物流公司比较 4 个仓库的打包耗时：4 个仓库均值分别为 12、13、12、14 分钟，但每个仓库内部单件耗时在 4 到 35 分钟之间。报告中应写：",
+     "o": [
+      "Variation within groups far exceeded variation between groups.",
+      "Variation between groups far exceeded variation within groups.",
+      "The formula could not be derived from the distribution."
+     ],
+     "a": 0,
+     "why": [
+      "对，组内 4–35 分钟离散极大，组均值 12–14 分钟差异很小。",
+      "正好相反。",
+      "句意与数据不符。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "方法学备忘录",
+     "n": 3,
+     "prompt": "你是数据分析师，正在写一份关于 3 个区域客服中心绩效评估的方法备忘录。请写三句英文：① 说明你如何用 derive X from Y 从原始数据（如通话记录、员工人数）派生出一项指标 ② 说明同组离散度与组均值差异的关系（同时使用 variation within groups 和 variation between groups）③ 用到本课另外至少两个核心词（compile・formula・calculation・distribution・index）。",
+     "need": [
+      {
+       "re": "[Dd]eriv(e|ed|es|ing)( .*)? from",
+       "label": "① 使用 derive X from Y"
+      },
+      {
+       "re": "[Vv]ariation within groups",
+       "label": "② 包含 variation within groups"
+      },
+      {
+       "re": "[Vv]ariation between groups",
+       "label": "② 包含 variation between groups"
+      },
+      {
+       "re": "compil|formula|calculation|distribution|index",
+       "label": "③ 使用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "deriv(e|ed|es|ing) .* \\b(by|of)\\b",
+       "hint": "derive 后面接原始数据时固定用 from，不用 by 或 of"
+      },
+      {
+       "re": "[Vv]ariation (in|among|inside) groups",
+       "hint": "请使用固定搭配 variation within groups 和 variation between groups"
+      }
+     ],
+     "model": "① We derived a service efficiency index from raw call logs and center headcount. ② Variation within groups was wide, whereas variation between groups remained small across the three regions. ③ Before applying the standard formula, we compiled all quarterly records and verified every calculation and score distribution.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① derive X from Y 介词是否用对 from（不是 by / of）",
+      "② 是否同时准确区分了 variation within groups（组内离散）与 variation between groups（组间均值差异）",
+      "③ 是否自然用到了 compile / formula / calculation / distribution / index 等核心词",
+      "逻辑与分组数据一致"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "学术评审回复",
+     "q": "迁移：审稿人问「你的综合得分是怎么来的？」用一句英文回复，说明该指数由原始问卷得分通过标准公式派生而来（用 derived from 和 formula）。",
+     "need": [
+      {
+       "re": "derived from",
+       "label": "使用 derived from"
+      },
+      {
+       "re": "formula",
+       "label": "使用 formula"
+      }
+     ],
+     "errs": [
+      {
+       "re": "derived (by|of)\\b",
+       "hint": "be derived from，介词固定用 from"
+      }
+     ],
+     "model": "The composite index is derived from raw questionnaire scores using a standard formula.",
+     "e": "be derived from + 原始数据。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Before testing the hypothesis, the lab ___ raw temperature readings from forty weather stations.",
+     "o": [
+      "compiled",
+      "derived",
+      "varied"
+     ],
+     "a": 0,
+     "why": [
+      "对，compile raw readings（整理汇编原始读数）。",
+      "derive 需配合 from 表示派生。",
+      "vary 不接 raw readings 作及物宾语表示整理。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在分组数据中，若要描述「三组均值（65、82、94）之间的显著差距」，应使用哪个短语？",
+     "o": [
+      "variation between groups",
+      "variation within groups",
+      "distribution within groups"
+     ],
+     "a": 0,
+     "why": [
+      "对，组均值之间的差异用 variation between groups。",
+      "within groups 指同组内部观测值的离散程度。",
+      "不用于描述组均值之间的差异。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "财务分析报告",
+     "q": "用一句英文说明：我们从月度营收和员工人数中派生出了人均产出指标（用 derive X from Y）。",
+     "need": [
+      {
+       "re": "[Dd]eriv(e|ed|es|ing)( .*)? from",
+       "label": "使用 derive X from Y"
+      },
+      {
+       "re": "revenue",
+       "label": "包含 revenue"
+      },
+      {
+       "re": "headcount",
+       "label": "包含 headcount"
+      }
+     ],
+     "errs": [
+      {
+       "re": "deriv(e|ed|es|ing) .* \\b(by|of)\\b",
+       "hint": "derive 后面接原始数据时固定用 from，不用 by 或 of"
+      }
+     ],
+     "model": "We derived the output-per-staff index from monthly revenue and headcount.",
+     "e": "derive X from Y。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "The variation in groups was much larger than the variation among groups.",
+     "ins": "改正两个不规范的介词搭配",
+     "a": [
+      "The variation within groups was much larger than the variation between groups.",
+      "Variation within groups was much larger than variation between groups."
+     ],
+     "need": [
+      {
+       "re": "[Vv]ariation within groups",
+       "label": "改为 variation within groups"
+      },
+      {
+       "re": "[Vv]ariation between groups",
+       "label": "改为 variation between groups"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Vv]ariation (in|among|inside) groups",
+       "hint": "同组离散用 within groups，组均值差异用 between groups"
+      }
+     ],
+     "e": "in → within；among → between。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "质检报告",
+     "q": "用一句英文说明：团队核对了每项计算，并检查了得分的分布（必须用到 calculation 和 distribution）。",
+     "need": [
+      {
+       "re": "calculation",
+       "label": "使用 calculation"
+      },
+      {
+       "re": "distribution",
+       "label": "使用 distribution"
+      }
+     ],
+     "errs": [
+      {
+       "re": "compil(e|ed|es|ing) (out|up)\\b",
+       "hint": "compile 直接接宾语"
+      }
+     ],
+     "model": "The team verified each calculation and examined the distribution of scores.",
+     "e": "calculation 与 distribution 的搭配。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The researchers applied the same ___ to all 50 samples to ensure comparability.",
+      "o": [
+       "formula",
+       "variation",
+       "headcount"
+      ],
+      "a": 0,
+      "why": [
+       "对，apply the same formula（采用同一公式）。",
+       "variation 指离散度/差异。",
+       "headcount 指员工人数。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：实验室样本分析"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：教育评估报告",
+      "q": "The school readiness index is derived ___ raw attendance and assessment records.",
+      "a": [
+       "from"
+      ],
+      "e": "be derived from + 原始数据。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：三所学校的考试成绩",
+      "q": "三所学校平均分分别为 78、79、80，但每所学校内部从 42 到 99 分不等。用一句英文说明，包含 variation within groups 和 variation between groups。",
+      "need": [
+       {
+        "re": "[Vv]ariation within groups",
+        "label": "使用 variation within groups"
+       },
+       {
+        "re": "[Vv]ariation between groups",
+        "label": "使用 variation between groups"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Vv]ariation (in|among|inside) groups",
+        "hint": "同组离散用 within groups，组均值差异用 between groups"
+       }
+      ],
+      "model": "Variation within groups was substantial, while variation between groups was minimal.",
+      "e": "区分同组离散度与组间均值差异。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Before running the model, the analyst ___ raw transaction logs from six regional offices.",
+      "o": [
+       "compiled",
+       "indexed",
+       "distributed"
+      ],
+      "a": 0,
+      "why": [
+       "对，compile raw logs（整理原始日志）。",
+       "此处不是编索引。",
+       "此处不是分发日志。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：区域办事处交易数据"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：物流绩效简报",
+      "q": "The delivery reliability index was derived by raw warehouse timestamps.",
+      "ins": "改正介词错误",
+      "a": [
+       "The delivery reliability index was derived from raw warehouse timestamps."
+      ],
+      "need": [
+       {
+        "re": "derived from",
+        "label": "改为 derived from"
+       }
+      ],
+      "errs": [
+       {
+        "re": "derived (by|of)\\b",
+        "hint": "be derived from，介词固定用 from"
+       }
+      ],
+      "e": "derived by → derived from。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：方法学答疑",
+      "q": "用一句中文或英文说明 variation within groups 和 variation between groups 分别描述分组数据的什么特征。",
+      "need": [
+       {
+        "re": "同组|组内|离散|within|均值|组间|between",
+        "label": "准确区分两者含义"
+       }
+      ],
+      "model": "Variation within groups 描述同一组内观测值的离散程度；variation between groups 描述不同组均值之间的差异。",
+      "e": "组内离散度 vs. 组均值差异。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.1.4",
+   "title": "Statistically Significant, Practically Slight",
+   "goal": "读客服中心新搜索工具的评估简报，掌握用 statistically significant 和 of practical significance 区分统计显著性与实际意义，并用 interpret X in light of Y 指明测量限制；用对 interpret・evaluate・efficiency・slight・apparent・substantially。",
+   "pre": [
+    "en.4.1.1–4.1.3：学术研究目的、操作性定义与派生指标表达",
+    "C1 基础：形容词与副词修饰、介词短语作表语及状语"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：根据统计检验结论（如 p 值）和实际应用阈值，用 statistically significant 报告统计显著性，用 (not / of little) of practical significance 报告是否具有实际应用价值；要点 C：用 interpret X in light of Y（或 X should be interpreted in light of Y）指明影响结果解读的测量限制。不涉及结论适用范围限定（见 4.1.5）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 interpret・evaluate・efficiency・slight・apparent・substantially"
+    },
+    {
+     "id": "B",
+     "can": "根据给定的统计检验结论和实际应用阈值，分别用 statistically significant 和 of practical significance 报告结果"
+    },
+    {
+     "id": "C",
+     "can": "用 interpret X in light of Y 指明哪项测量限制会影响结果的解释"
+    }
+   ],
+   "core": [
+    "interpret",
+    "evaluate",
+    "efficiency",
+    "slight",
+    "apparent",
+    "substantially"
+   ],
+   "gloss": [
+    "interpretation",
+    "precisely",
+    "absence"
+   ],
+   "points": [
+    "词：interpret（解释/解读：interpret the results）・evaluate（评估：evaluate a new tool）・efficiency（效率：operating/processing efficiency）・slight（微小的：a slight reduction）・apparent（表面上的/明显的：an apparent gain）・substantially（大幅地/实质性地：reduce costs substantially）。",
+    "统计显著性 vs 实际意义：statistically significant（副词修饰形容词，不说 statistical significant）只说明差异不太可能由随机误差造成；of practical significance（介词固定为 of，可否定为 not of practical significance 或 of little practical significance）说明差异是否达到实际应用阈值。",
+    "结合限制解读结果：interpret X in light of Y（或 X must/should be interpreted in light of Y），X 是研究结果或观测到的变化，Y 是数据缺失、测量口径等限制条件；固定用 in light of（或 in the light of），不说 under light of 或 in light with。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.4.1.3 复习：哪个介词搭配正确？The score is derived ___ raw call logs.",
+     "o": [
+      "from",
+      "by",
+      "of"
+     ],
+     "a": 0,
+     "why": [
+      "对，derive X from Y 固定用 from。",
+      "不用 by。",
+      "不用 of。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "en.4.1.2 复习：In this audit, response quality is defined in ___ of first-call resolution.",
+     "a": [
+      "terms"
+     ],
+     "e": "固定搭配 define X in terms of Y，用复数 terms。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪个词修饰形容词 significant 时形式正确？",
+     "o": [
+      "statistically",
+      "statistical",
+      "statistic"
+     ],
+     "a": 0,
+     "why": [
+      "对，修饰形容词需用副词 statistically。",
+      "statistical 是形容词，不能修饰形容词。",
+      "statistic 是名词。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这份评估简报的目的是什么？",
+     "o": [
+      "评估新搜索工具对客服处理效率的影响",
+      "计算客服中心全年的电费支出",
+      "制定新员工入职培训手册"
+     ],
+     "a": 0,
+     "why": [
+      "对，evaluate the impact of the new search tool on processing efficiency。",
+      "文中未提电费。",
+      "文中未提入职手册。"
+     ],
+     "lines": [
+      [
+       "Evaluation Brief: Knowledge-Base Search Tool",
+       "评估简报：知识库搜索工具"
+      ],
+      [
+       "Last quarter, our regional support center ran a trial to evaluate whether a new search tool could improve processing efficiency.",
+       "上季度，我们区域客服中心开展了一项试验，评估新搜索工具能否提升处理效率。"
+      ],
+      [
+       "Across 18,400 recorded calls, average handling time fell by 14 seconds.",
+       "在 18,400 通记录在案的通话中，平均处理时间缩短了 14 秒。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么 14 秒的缩短在统计上显著，却不具实际意义？",
+     "o": [
+      "样本量大使其通过统计检验，但远未达到 60 秒的降本阈值",
+      "因为 p 值高于 0.05 且样本量太小",
+      "因为通话时长反而增加了 14 秒"
+     ],
+     "a": 0,
+     "why": [
+      "对，p = 0.004 满足统计显著，但未达 60 秒的实际应用阈值。",
+      "p = 0.004 小于 0.05，且样本量很大。",
+      "时长是缩短而非增加。"
+     ],
+     "lines": [
+      [
+       "Because the sample was large, this slight 14-second reduction was statistically significant (p = 0.004).",
+       "由于样本量很大，这一 14 秒的微小降幅具有统计显著性（p = 0.004）。"
+      ],
+      [
+       "However, operations managers set a 60-second threshold as the minimum needed to reduce staffing costs substantially.",
+       "然而，运营经理将 60 秒设为能够实质性降低人力成本的最低阈值。"
+      ],
+      [
+       "Against that benchmark, a 14-second change is not of practical significance.",
+       "对照这一基准，14 秒的变化不具有实际意义。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "分析团队提醒读者在解读这一“表面上的提升”时要注意哪项限制？",
+     "o": [
+      "试验记录中缺少夜班数据",
+      "白班员工拒绝使用新工具",
+      "新工具在试验中途完全宕机"
+     ],
+     "a": 0,
+     "why": [
+      "对，the absence of night-shift records。",
+      "文中未说白班拒绝使用。",
+      "文中未提宕机。"
+     ],
+     "lines": [
+      [
+       "Moreover, analysts noted that the apparent gain cannot be taken at face value.",
+       "此外，分析师指出，这一表面上的提升不能按字面直接采信。"
+      ],
+      [
+       "During the trial, technical logs failed to capture calls handled after 10 p.m.",
+       "试验期间，技术日志未能记录晚上 10 点之后的通话。"
+      ],
+      [
+       "Readers should therefore interpret the reported efficiency gain in light of the absence of night-shift records.",
+       "因此，读者应结合夜班记录缺失这一情况来解读报告中的效率提升。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "在没有更精确的计时数据之前，报告建议如何处理该工具？",
+     "o": [
+      "先补充夜班数据再决定是否全面推广",
+      "立即在所有中心永久停用",
+      "直接采购并扩大到所有部门"
+     ],
+     "a": 0,
+     "why": [
+      "对，先收集更完整的数据再做推广决定。",
+      "并未建议立即停用。",
+      "并未建议直接全面推广。"
+     ],
+     "lines": [
+      [
+       "Without knowing precisely how the tool performs on complex overnight inquiries, any broad interpretation remains premature.",
+       "在无法精确了解该工具处理夜间复杂咨询的表现之前，任何宽泛的解读都为时过早。"
+      ],
+      [
+       "The team recommends extending the log collection before deciding whether to deploy the tool across all centers.",
+       "团队建议在决定是否将其推广至所有中心之前，先延长日志采集周期。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "原文中 “was statistically significant” 和 “is not of practical significance” 分别依据什么作出判断？",
+     "o": [
+      "前者依据统计检验（p = 0.004），后者依据 60 秒的业务阈值",
+      "两者都只依据样本量大小",
+      "前者依据运营成本，后者依据 p 值"
+     ],
+     "a": 0,
+     "why": [
+      "对，统计显著看检验结果，实际意义看业务阈值。",
+      "两者依据不同。",
+      "正好说反了。"
+     ],
+     "lines": [
+      [
+       "Because the sample was large, this slight 14-second reduction was statistically significant (p = 0.004).",
+       "由于样本量很大，这一 14 秒的微小降幅具有统计显著性（p = 0.004）。"
+      ],
+      [
+       "Against that benchmark, a 14-second change is not of practical significance.",
+       "对照这一基准，14 秒的变化不具有实际意义。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 “interpret the reported efficiency gain in light of the absence of night-shift records” 中，in light of 后面接的是什么？",
+     "o": [
+      "影响结果解读的测量限制",
+      "提升效率的新工具名称",
+      "期望达到的成本阈值"
+     ],
+     "a": 0,
+     "why": [
+      "对，in light of Y 引出测量或数据限制。",
+      "不是工具名称。",
+      "不是成本阈值。"
+     ],
+     "lines": [
+      [
+       "Readers should therefore interpret the reported efficiency gain in light of the absence of night-shift records.",
+       "因此，读者应结合夜班记录缺失这一情况来解读报告中的效率提升。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "statistically significant 与 of practical significance",
+     "ask": {
+      "t": "c",
+      "q": "哪句表达符合学术英语规范？",
+      "o": [
+       "The difference is statistically significant, yet not of practical significance.",
+       "The difference is statistical significant, yet not in practical significance.",
+       "The difference is statistically significance, yet not of practical significant."
+      ],
+      "a": 0,
+      "why": [
+       "对，副词 statistically 修饰形容词 significant；of + 名词 significance 作表语。",
+       "错在 statistical 和 in。",
+       "错在词性颠倒。"
+      ]
+     },
+     "body": [
+      "<b>statistically significant</b>：根据统计检验结果（如 p < 0.05）报告差异不太可能由随机抽样引起；注意用副词 <b>statistically</b> 修饰形容词 <b>significant</b>。",
+      "<b>of practical significance</b>：根据业务或应用阈值报告差异是否值得采取行动；固定用介词 <b>of</b>，否定可用 <b>not of practical significance</b> 或 <b>of little practical significance</b>。",
+      "两者可以同时出现，用 <b>but / yet / although</b> 连接，说明“统计上显著，但实际意义不大”。"
+     ],
+     "ex": [
+      [
+       "Although the 0.8% drop in defect rates was statistically significant, it was not of practical significance given the upgrade cost.",
+       "尽管不良率下降 0.8% 具有统计显著性，但考虑到升级成本，它不具有实际意义。"
+      ],
+      [
+       "The three-minute reduction in wait time is both statistically significant and of practical significance for emergency clinics.",
+       "候诊时间缩短三分钟对急诊科而言既具有统计显著性，又具有实际意义。"
+      ]
+     ],
+     "err": [
+      [
+       "statistical significant",
+       "statistically significant",
+       "修饰形容词要用副词 -ly"
+      ],
+      [
+       "in practical significance",
+       "of practical significance",
+       "固定搭配为 be of practical significance"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "interpret X in light of Y",
+     "ask": {
+      "t": "f",
+      "q": "We must interpret the survey results in ___ of the low response rate.",
+      "a": [
+       "light"
+      ],
+      "e": "固定短语 in light of（或 in the light of）。"
+     },
+     "body": [
+      "<b>interpret X in light of Y</b>（主动）或 <b>X should be interpreted in light of Y</b>（被动）：表示“结合限制条件 Y 来解读结果 X”。",
+      "X 通常是观测到的结果、增幅或得分（the findings, the apparent gain, the decline）；Y 是测量限制、数据缺失或口径变化（the absence of ..., the small sample, inconsistent timing）。",
+      "固定介词结构是 <b>in light of</b>（英式也可用 <b>in the light of</b>），不说 <b>under light of</b> 或 <b>in light with</b>；<b>interpret</b> 是及物动词，后直接接宾语，不加 about。"
+     ],
+     "ex": [
+      [
+       "Analysts should interpret the apparent sales dip in light of the two-week system outage.",
+       "分析师应结合长达两周的系统故障来解读这一表面上的销量下滑。"
+      ],
+      [
+       "These test scores must be interpreted in light of the revised grading rubric.",
+       "这些测试分数必须结合修订后的评分标准来解读。"
+      ]
+     ],
+     "err": [
+      [
+       "interpret about the results",
+       "interpret the results",
+       "interpret 是及物动词，不加 about"
+      ],
+      [
+       "under the light of the missing data",
+       "in light of the missing data",
+       "固定搭配是 in (the) light of"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "The team ran a six-week pilot to ___ the new scheduling software.",
+      "o": [
+       "evaluate",
+       "interpret",
+       "apparent"
+      ],
+      "a": 0,
+      "why": [
+       "对，evaluate 表示评估某项方案或工具。",
+       "interpret 是解释/解读数据或结果。",
+       "apparent 是形容词。"
+      ]
+     },
+     "body": [
+      "<b>evaluate</b>（评估：evaluate a tool/program）・<b>interpret</b>（解读：interpret the results）・<b>efficiency</b>（效率：processing/operating efficiency）。",
+      "<b>slight</b>（微小的：a slight reduction/increase）・<b>apparent</b>（表面上的/明显的：an apparent gain）・<b>substantially</b>（大幅地/实质性地：reduce costs substantially）。",
+      "认读词：interpretation（解读）・precisely（精确地）・absence（缺失）。"
+     ],
+     "ex": [
+      [
+       "Only a 10% cut in fuel use would lower fleet expenses substantially.",
+       "只有将油耗降低 10%，才能实质性降低车队开支。"
+      ],
+      [
+       "The apparent improvement in efficiency turned out to be a slight seasonal shift.",
+       "效率上表面上的提升原来只是微小的季节性波动。"
+      ]
+     ],
+     "err": [
+      [
+       "evaluate about the program",
+       "evaluate the program",
+       "evaluate 是及物动词，不加 about"
+      ],
+      [
+       "a substantially reduction",
+       "a substantial reduction / reduce substantially",
+       "substantially 是副词，不修饰名词"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "某药物试验中，患者血压平均下降 1.2 mmHg（p = 0.01），但临床医生认为至少下降 5 mmHg 才有治疗价值。哪种报告准确？",
+     "o": [
+      "The 1.2 mmHg drop was statistically significant, but not of practical significance.",
+      "The 1.2 mmHg drop was of practical significance, but not statistically significant.",
+      "The 1.2 mmHg drop was neither statistically significant nor of practical significance."
+     ],
+     "a": 0,
+     "why": [
+      "对，p = 0.01 统计显著，1.2 < 5 未达临床阈值，不具实际意义。",
+      "正好说反。",
+      "统计上是显著的。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确指明了测量限制对结果解读的影响？",
+     "o": [
+      "The apparent gain should be interpreted in light of the missing weekend data.",
+      "The apparent gain should be interpreted under light of the missing weekend data.",
+      "The apparent gain should be interpreted in light with the missing weekend data."
+     ],
+     "a": 0,
+     "why": [
+      "对，in light of 搭配正确。",
+      "不说 under light of。",
+      "不说 in light with。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "With 25,000 observations, even a slight 0.4% change was ___ significant (p = 0.008).",
+     "a": [
+      "statistically"
+     ],
+     "e": "修饰形容词 significant 用副词 statistically。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Because the savings fell far below the $50,000 target, the gain was not ___ practical significance.",
+     "a": [
+      "of"
+     ],
+     "e": "固定搭配 be of practical significance。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The 2% drop in delivery time was statistical significant, but it was not in practical significance.",
+     "ins": "改正句中的两处搭配错误",
+     "a": [
+      "The 2% drop in delivery time was statistically significant, but it was not of practical significance."
+     ],
+     "need": [
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "of practical significance",
+       "label": "of practical significance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "修饰 significant 要用副词 statistically"
+      },
+      {
+       "re": "(in|with|for) practical significance",
+       "hint": "固定介词是 of practical significance"
+      }
+     ],
+     "e": "statistical → statistically；in → of。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Managers should interpret about the efficiency scores under the light of the unrecorded overtime hours.",
+     "ins": "改正句中的两处搭配错误",
+     "a": [
+      "Managers should interpret the efficiency scores in light of the unrecorded overtime hours.",
+      "Managers should interpret the efficiency scores in the light of the unrecorded overtime hours."
+     ],
+     "need": [
+      {
+       "re": "interpret the efficiency scores",
+       "label": "interpret 直接接宾语"
+      },
+      {
+       "re": "in (the )?light of",
+       "label": "in (the) light of"
+      }
+     ],
+     "errs": [
+      {
+       "re": "interpret about",
+       "hint": "interpret 是及物动词，直接接宾语，不加 about"
+      },
+      {
+       "re": "under (the )?light of",
+       "hint": "固定搭配是 in light of（或 in the light of），不用 under"
+      }
+     ],
+     "e": "去掉 about；under the light of → in light of。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Readers should interpret the efficiency gain in light of the absence of night-shift records.",
+     "zh": "读者应结合夜班记录缺失来解读这一效率提升。",
+     "e": "注意 efficiency、in light of 与 absence 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这一微小的降幅具有统计显著性，但不具有实际意义。",
+     "a": [
+      "This slight reduction is statistically significant, but not of practical significance.",
+      "This slight reduction was statistically significant, but not of practical significance.",
+      "The slight drop is statistically significant, yet not of practical significance.",
+      "The slight decrease was statistically significant, but it is not of practical significance."
+     ],
+     "need": [
+      {
+       "re": "slight",
+       "label": "用 slight"
+      },
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "(not|of little|no) (of )?practical significance|not of practical significance",
+       "label": "否定实际意义"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "修饰 significant 用副词 statistically"
+      },
+      {
+       "re": "(in|with|for) practical significance",
+       "hint": "固定用 of practical significance"
+      }
+     ],
+     "e": "slight reduction/drop；statistically significant；not of practical significance。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "教育评估",
+     "q": "某在线课程测试显示，新界面使答题速度加快了 3 秒（p = 0.002），但教研组认为至少加快 30 秒才值得改版。写一句英文报告这一结果，同时用上 statistically significant 和 of practical significance。",
+     "need": [
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "of practical significance",
+       "label": "of practical significance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "用副词 statistically"
+      },
+      {
+       "re": "(in|with|for) practical significance",
+       "hint": "用介词 of"
+      }
+     ],
+     "model": "Although the three-second speed gain was statistically significant, it is not of practical significance against the 30-second threshold.",
+     "e": "交代统计显著性与未达实际阈值。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The committee will ___ (评估) whether the new workflow improves operating efficiency.",
+     "a": [
+      "evaluate"
+     ],
+     "e": "evaluate 表示评估。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪句中 apparent 的意思最符合“表面上看似如此（但需谨慎看待）”？",
+     "o": [
+      "The apparent gain in efficiency may reflect missing night-shift logs.",
+      "The error was immediately apparent to every engineer on site.",
+      "She made her preference apparent before the vote."
+     ],
+     "a": 0,
+     "why": [
+      "对，学术写作中 apparent gain 常指“表面上的提升”。",
+      "此处意为“显而易见的”。",
+      "此处意为“明确的”。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "物流测试",
+     "q": "某物流中心报告配送效率提升，但测试期间未纳入雨雪天气的订单。用 interpret X in light of Y 写一句提醒。",
+     "need": [
+      {
+       "re": "[Ii]nterpret\\w*",
+       "label": "用 interpret"
+      },
+      {
+       "re": "in (the )?light of",
+       "label": "用 in light of"
+      }
+     ],
+     "errs": [
+      {
+       "re": "interpret about",
+       "hint": "interpret 直接接宾语，不加 about"
+      },
+      {
+       "re": "under (the )?light of",
+       "hint": "固定搭配是 in light of"
+      }
+     ],
+     "model": "We should interpret the reported efficiency gain in light of the exclusion of bad-weather orders.",
+     "e": "X 为结果，Y 为测量限制。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "新工具并未实质性地降低人力成本。",
+     "a": [
+      "The new tool did not reduce staffing costs substantially.",
+      "The new tool did not substantially reduce labor costs.",
+      "The new tool has not lowered staffing costs substantially."
+     ],
+     "need": [
+      {
+       "re": "substantially",
+       "label": "用 substantially"
+      },
+      {
+       "re": "(reduce|lower|cut)",
+       "label": "用降低类动词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "substantially (cost|costs|reduction)",
+       "hint": "substantially 是副词，修饰动词，不修饰名词"
+      }
+     ],
+     "e": "substantially 修饰动词 reduce/lower/cut。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Because the sample had 50,000 rows, the 0.3% rise was statistical significant, yet of little practical significant.",
+     "ins": "改正句中的两处词性错误",
+     "a": [
+      "Because the sample had 50,000 rows, the 0.3% rise was statistically significant, yet of little practical significance."
+     ],
+     "need": [
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "of little practical significance",
+       "label": "of little practical significance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "副词 statistically 修饰 significant"
+      },
+      {
+       "re": "practical significant\\b",
+       "hint": "介词 of 后接名词 significance"
+      }
+     ],
+     "e": "statistical → statistically；significant → significance。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "根据评估简报，作者为什么认为“任何宽泛的解读都为时过早”？",
+     "o": [
+      "缺少夜班复杂咨询的精确数据",
+      "样本总量不足 1,000 通",
+      "运营经理尚未设定成本阈值"
+     ],
+     "a": 0,
+     "why": [
+      "对，Without knowing precisely how the tool performs on complex overnight inquiries。",
+      "样本量有 18,400 通。",
+      "已设定 60 秒阈值。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句把“统计显著、实际意义、测量限制”三层信息衔接得最清晰？",
+     "o": [
+      "The slight drop was statistically significant but not of practical significance, and it must be interpreted in light of the missing weekend logs.",
+      "The slight drop was statistical significant and of practical significance, because weekend logs were missing.",
+      "The slight drop was interpreted in light of practical significance and statistical logs."
+     ],
+     "a": 0,
+     "why": [
+      "对，三层逻辑与搭配均准确。",
+      "搭配和逻辑均错。",
+      "搭配混乱。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "评估摘要",
+     "n": 3,
+     "prompt": "你是数据分析师，请为某医院药房新发药系统写三句评估摘要：① 用 evaluate 和 efficiency 说明本次试验评估什么；② 已知平均发药时间缩短 9 秒（p = 0.003），但药房阈值是 45 秒，用 statistically significant 和 of practical significance 报告结果；③ 已知试验未记录高峰时段（peak-hour）处方，用 interpret X in light of Y 指出这一测量限制。",
+     "need": [
+      {
+       "re": "[Ee]valuat\\w*.*efficiency|efficiency.*[Ee]valuat\\w*",
+       "label": "① 用 evaluate 与 efficiency"
+      },
+      {
+       "re": "statistically significant.*of (little |no )?practical significance|of (little |no )?practical significance.*statistically significant",
+       "label": "② 用 statistically significant 与 of practical significance"
+      },
+      {
+       "re": "[Ii]nterpret\\w*.*in (the )?light of",
+       "label": "③ 用 interpret X in light of Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "用副词 statistically significant"
+      },
+      {
+       "re": "(in|with|for) practical significance",
+       "hint": "用介词 of practical significance"
+      },
+      {
+       "re": "interpret about",
+       "hint": "interpret 是及物动词，不加 about"
+      },
+      {
+       "re": "under (the )?light of",
+       "hint": "固定搭配为 in light of"
+      }
+     ],
+     "model": "①This trial was designed to evaluate whether the new dispensing system improves pharmacy efficiency. ②Although the slight nine-second reduction was statistically significant (p = 0.003), it is not of practical significance against the 45-second threshold. ③Readers should interpret this apparent gain in light of the absence of peak-hour records.",
+     "e": "三处分别考查核心词、句型 B 和句型 C。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查项检查你在 o2 写的三句话，如有搭配或词性问题请修改后再提交。",
+     "check": [
+      "① evaluate 后是否直接接宾语（不加 about），并准确用到 efficiency",
+      "② 是否写对了 statistically significant（副词+形容词）和 of practical significance（介词 of + 名词）",
+      "③ 是否用 interpret X in light of Y，且 X 是结果、Y 是高峰时段数据缺失这一限制"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "学术汇报",
+     "q": "迁移：你在学术会议上汇报一项阅读教学实验：实验组平均分高出 1.5 分（p = 0.02），但教育部门认为至少提高 8 分才值得推广，且测试未覆盖农村学校。写 1–2 句英文完整汇报。",
+     "need": [
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "of (little |no )?practical significance|not of practical significance",
+       "label": "of practical significance"
+      },
+      {
+       "re": "[Ii]nterpret\\w*.*in (the )?light of",
+       "label": "interpret X in light of Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "用副词 statistically"
+      },
+      {
+       "re": "(in|with|for) practical significance",
+       "hint": "固定用 of practical significance"
+      },
+      {
+       "re": "under (the )?light of",
+       "hint": "固定用 in light of"
+      }
+     ],
+     "model": "The 1.5-point difference was statistically significant, yet it was not of practical significance against the eight-point benchmark. Moreover, we must interpret the result in light of the absence of rural schools in the sample.",
+     "e": "综合运用句型 B 和句型 C。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The upgrade failed to lower energy costs ___, saving less than 1% per month.",
+     "o": [
+      "substantially",
+      "slight",
+      "apparent"
+     ],
+     "a": 0,
+     "why": [
+      "对，副词 substantially 修饰动词 lower。",
+      "slight 是形容词。",
+      "apparent 是形容词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "如果某项改进的 p = 0.001，且增幅超过了业务部门设定的最低收益阈值，应如何报告？",
+     "o": [
+      "The gain is both statistically significant and of practical significance.",
+      "The gain is statistically significant, but not of practical significance.",
+      "The gain is of practical significance, but not statistically significant."
+     ],
+     "a": 0,
+     "why": [
+      "对，两项条件均满足。",
+      "已超过阈值，具有实际意义。",
+      "p = 0.001，具有统计显著性。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "质量审核",
+     "q": "某工厂报告次品率下降，但质检员指出部分夜班批次未抽检。用 interpret X in light of Y 写一句英文提醒。",
+     "need": [
+      {
+       "re": "[Ii]nterpret\\w*",
+       "label": "用 interpret"
+      },
+      {
+       "re": "in (the )?light of",
+       "label": "用 in light of"
+      }
+     ],
+     "errs": [
+      {
+       "re": "interpret about",
+       "hint": "interpret 直接接宾语"
+      },
+      {
+       "re": "under (the )?light of",
+       "hint": "固定用 in light of"
+      }
+     ],
+     "model": "Managers should interpret the apparent drop in defects in light of the uninspected night-shift batches.",
+     "e": "interpret X in light of Y。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The 0.5-minute gain was statistical significant, but it was not in practical significance.",
+     "ins": "改正这句话",
+     "a": [
+      "The 0.5-minute gain was statistically significant, but it was not of practical significance."
+     ],
+     "need": [
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "of practical significance",
+       "label": "of practical significance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "statistical significant",
+       "hint": "用副词 statistically"
+      },
+      {
+       "re": "(in|with|for) practical significance",
+       "hint": "固定用 of practical significance"
+      }
+     ],
+     "e": "statistically significant；of practical significance。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "运营评估",
+     "q": "写一句英文：该试点旨在评估新排班表能否提升团队效率。用 evaluate 和 efficiency。",
+     "need": [
+      {
+       "re": "[Ee]valuat\\w*",
+       "label": "用 evaluate"
+      },
+      {
+       "re": "efficiency",
+       "label": "用 efficiency"
+      }
+     ],
+     "errs": [
+      {
+       "re": "evaluate about",
+       "hint": "evaluate 是及物动词，不加 about"
+      }
+     ],
+     "model": "The pilot aims to evaluate whether the new schedule improves team efficiency.",
+     "e": "evaluate + 宾语；efficiency。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The team will ___ the new billing workflow before rolling it out nationwide.",
+      "o": [
+       "evaluate",
+       "slight",
+       "substantially"
+      ],
+      "a": 0,
+      "why": [
+       "对，evaluate 表示评估。",
+       "slight 是形容词。",
+       "substantially 是副词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：账单流程评估"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：电商加载速度测试",
+      "q": "某网站页面加载快了 0.05 秒（p = 0.004），但产品团队认为至少快 0.5 秒用户才有感知。用 statistically significant 和 of practical significance 写一句报告。",
+      "need": [
+       {
+        "re": "statistically significant",
+        "label": "statistically significant"
+       },
+       {
+        "re": "of (little |no )?practical significance|not of practical significance",
+        "label": "of practical significance"
+       }
+      ],
+      "errs": [
+       {
+        "re": "statistical significant",
+        "hint": "用副词 statistically"
+       },
+       {
+        "re": "(in|with|for) practical significance",
+        "hint": "固定用 of practical significance"
+       }
+      ],
+      "model": "The 0.05-second improvement was statistically significant, but not of practical significance for users.",
+      "e": "区分统计显著与实际意义。"
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "新语境：客户满意度调查",
+      "q": "We must interpret the high satisfaction score in ___ of the fact that dissatisfied users rarely replied.",
+      "a": [
+       "light"
+      ],
+      "e": "固定搭配 interpret X in light of Y。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The ___ improvement in speed disappeared once we accounted for the shorter test routes.",
+      "o": [
+       "apparent",
+       "evaluate",
+       "efficiency"
+      ],
+      "a": 0,
+      "why": [
+       "对，apparent improvement 指表面上的提升。",
+       "evaluate 是动词。",
+       "efficiency 是名词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：路线测试复盘"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The wage gap was statistical significant, yet not in practical significance.",
+      "ins": "改正这句话",
+      "a": [
+       "The wage gap was statistically significant, yet not of practical significance."
+      ],
+      "need": [
+       {
+        "re": "statistically significant",
+        "label": "statistically significant"
+       },
+       {
+        "re": "of practical significance",
+        "label": "of practical significance"
+       }
+      ],
+      "errs": [
+       {
+        "re": "statistical significant",
+        "hint": "用副词 statistically"
+       },
+       {
+        "re": "(in|with|for) practical significance",
+        "hint": "用介词 of"
+       }
+      ],
+      "e": "statistically significant；of practical significance。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：临床试验限制",
+      "q": "用 interpret X in light of Y 写一句英文，提醒读者结合样本量偏小（the small sample size）来解读试验结果。",
+      "need": [
+       {
+        "re": "[Ii]nterpret\\w*",
+        "label": "用 interpret"
+       },
+       {
+        "re": "in (the )?light of",
+        "label": "用 in light of"
+       }
+      ],
+      "errs": [
+       {
+        "re": "interpret about",
+        "hint": "不加 about"
+       },
+       {
+        "re": "under (the )?light of",
+        "hint": "固定用 in light of"
+       }
+      ],
+      "model": "Clinicians should interpret the trial results in light of the small sample size.",
+      "e": "interpret X in light of Y。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.1.5",
+   "title": "Limited in Scope, Consistent with Theory",
+   "goal": "读一份关于远程办公与通勤疲劳的研究摘要，掌握用 the scope of the findings is limited to X 界定结论适用范围并指出超范围对象，用 X is consistent with Y 说明发现与理论的相容关系并保留其他解释；用对 extensive・conventional・interpretation・indication・potentially・whereas。",
+   "pre": [
+    "en.4.1.4：区分统计显著性与实际意义，用 interpret X in light of Y 说明测量限制",
+    "en.1.8.1 & en.2.4.4：被动语态与长主语的主谓一致（the scope of the findings + 单数谓语）"
+   ],
+   "scope": "词只练本课 6 个核心，commuter・demographic・telecommute 只要求读懂；要点 B：用 the scope of the findings is limited to X 写明结论适用的人群和实施条件，并指出一个超出该范围的推广对象；要点 C：用 X is consistent with Y 写出发现与理论的相容关系，保留其他解释的可能性（不夸大为 prove）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 extensive・conventional・interpretation・indication・potentially・whereas"
+    },
+    {
+     "id": "B",
+     "can": "用 the scope of the findings is limited to X 写明适用人群与条件，并指出超范围推广对象"
+    },
+    {
+     "id": "C",
+     "can": "用 X is consistent with Y 说明发现与理论的相容关系，并保留其他解释的可能性"
+    }
+   ],
+   "core": [
+    "extensive",
+    "conventional",
+    "interpretation",
+    "indication",
+    "potentially",
+    "whereas"
+   ],
+   "gloss": [
+    "commuter",
+    "demographic",
+    "telecommute"
+   ],
+   "points": [
+    "词：extensive（广泛的：extensive testing）・conventional（常规的：conventional schedules）・interpretation（解释：an alternative interpretation）・indication（迹象：an early indication）・potentially（潜在地：potentially misleading）・whereas（而/然而，连接对比分句）。",
+    "界定适用范围：The scope of the findings is limited to X（主语核心是单数 scope，谓语用 is，介词固定为 to）。X 需写明人群与实施条件，并另指出超出该范围的对象（cannot be generalized to / may not apply to Y）。",
+    "相容关系：X is consistent with Y（形容词 consistent + 介词 with，不说 consist with 或 consistent to）。它只说明发现与某理论相容，并不证明该理论是唯一原因，需保留其他解释（other interpretations remain possible）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句主谓一致正确？（复习长主语）",
+     "o": [
+      "The scope of the findings is narrow.",
+      "The scope of the findings are narrow.",
+      "The scope of the findings were narrow."
+     ],
+     "a": 0,
+     "why": [
+      "对，核心主语是单数 scope，谓语用 is。",
+      "findings 是介词短语里的词，不决定谓语单复数。",
+      "同上，核心主语是单数。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The results should be interpreted ___ light of the small sample size.（复习 en.4.1.4）",
+     "a": [
+      "in"
+     ],
+     "e": "固定搭配 interpret X in light of Y。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在学术报告中，哪句最恰当地表达「测量受限」？",
+     "o": [
+      "The survey was limited to full-time staff.",
+      "The survey was limited in full-time staff.",
+      "The survey limited to full-time staff."
+     ],
+     "a": 0,
+     "why": [
+      "对，be limited to + 范围。",
+      "介词不用 in。",
+      "缺少 be 动词构成被动。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这项研究跟踪了哪类人群？",
+     "o": [
+      "每周远程办公两天的城市通勤者",
+      "每天全职到岗的工厂工人",
+      "所有行业的兼职人员"
+     ],
+     "a": 0,
+     "why": [
+      "对，urban commuters who telecommute two days a week。",
+      "文中说的是城市通勤者，不是工厂工人。",
+      "不是所有行业。"
+     ],
+     "lines": [
+      [
+       "Research Brief: Telecommuting and Daily Fatigue",
+       "研究简报：远程办公与日常疲劳"
+      ],
+      [
+       "Our six-month study tracked 420 urban commuters who telecommute two days a week, whereas a comparison group followed a conventional five-day office schedule.",
+       "我们为期六个月的研究跟踪了 420 名每周远程办公两天的城市通勤者，而对照组则执行常规的五天坐班日程。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于研究发现的适用范围，作者怎么说？",
+     "o": [
+      "仅适用于有稳定居家办公条件的白领通勤者，不能推广到轮班员工",
+      "适用于所有年龄和职业的员工",
+      "只适用于每周远程办公五天的人"
+     ],
+     "a": 0,
+     "why": [
+      "对，明确限定了人群和实施条件，并排除了 shift workers。",
+      "文中明确指出范围受限。",
+      "研究条件是每周两天，不是五天。"
+     ],
+     "lines": [
+      [
+       "Participants reported lower evening fatigue after extensive monitoring of daily logs.",
+       "在对日常记录进行广泛监测后，参与者报告的晚间疲劳感有所下降。"
+      ],
+      [
+       "However, the scope of the findings is limited to salaried commuters with reliable home workspaces; it does not extend to shift workers or different demographic groups.",
+       "然而，这些发现的适用范围仅限于拥有稳定居家办公空间的固定薪水通勤者，并不延伸至轮班员工或不同人口特征的群体。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者如何看待「减少通勤时间」这一理论解释？",
+     "o": [
+      "发现与该理论相容，但不能排除其他解释",
+      "发现完全证明了该理论是唯一原因",
+      "发现推翻了该理论"
+     ],
+     "a": 0,
+     "why": [
+      "对，is consistent with 表示相容，同时保留了其他解释。",
+      "作者明确说并不排除其他解释。",
+      "文中说是相容，不是推翻。"
+     ],
+     "lines": [
+      [
+       "The drop in fatigue is consistent with the theory that shorter travel time reduces daily strain.",
+       "疲劳感下降与「缩短通勤时间可减轻日常压力」的理论相容。"
+      ],
+      [
+       "Even so, this pattern is not proof of a single cause, and another interpretation remains plausible.",
+       "即便如此，这一模式并不能证明单一因果，另一种解释依然站得住脚。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者提到的另一种可能解释是什么？",
+     "o": [
+      "灵活安排工作时间可能带来更好的睡眠质量",
+      "远程办公降低了员工的工作量",
+      "对照组的问卷填写有误"
+     ],
+     "a": 0,
+     "why": [
+      "对，flexible hours may potentially improve sleep quality。",
+      "文中未提及工作量降低。",
+      "文中未提及问卷填写有误。"
+     ],
+     "lines": [
+      [
+       "For instance, flexible hours may potentially improve sleep quality, which offers an early indication of a separate mechanism.",
+       "例如，灵活的工作时间可能潜在地改善睡眠质量，这为另一种机制提供了早期迹象。"
+      ],
+      [
+       "Future studies should separate travel savings from schedule control before drawing broad conclusions.",
+       "在得出广泛结论之前，未来的研究应将节省的通勤时间与日程自主权区分开来。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «the scope of the findings is limited to salaried commuters with reliable home workspaces» 中，to 后面交代了哪两类信息？",
+     "o": [
+      "适用人群和实施条件",
+      "研究经费和样本总数",
+      "统计方法和显著性水平"
+     ],
+     "a": 0,
+     "why": [
+      "对，salaried commuters 是人群，with reliable home workspaces 是实施条件。",
+      "文中未涉及经费和总数。",
+      "文中未涉及统计方法。"
+     ],
+     "lines": [
+      [
+       "However, the scope of the findings is limited to salaried commuters with reliable home workspaces; it does not extend to shift workers.",
+       "然而，这些发现的适用范围仅限于拥有稳定居家办公空间的固定薪水通勤者，并不延伸至轮班员工。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "作者用 «is consistent with» 而不是 «proves»，目的是什么？",
+     "o": [
+      "说明结果与理论相容，同时保留其他解释的空间",
+      "说明结果与理论完全无关",
+      "说明数据量太小无法分析"
+     ],
+     "a": 0,
+     "why": [
+      "对，学术写作中 consistent with 表示相容但不排他。",
+      "consistent with 表示相容，并非无关。",
+      "文中强调的是保留其他解释，不是无法分析。"
+     ],
+     "lines": [
+      [
+       "The drop in fatigue is consistent with the theory that shorter travel time reduces daily strain. Even so, another interpretation remains plausible.",
+       "疲劳感下降与「缩短通勤时间可减轻日常压力」的理论相容。即便如此，另一种解释依然站得住脚。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 the scope of the findings is limited to X 界定范围",
+     "ask": {
+      "t": "f",
+      "q": "The scope of the findings ___ limited to urban clinics operating under pilot funding.",
+      "a": [
+       "is",
+       "was"
+      ],
+      "e": "主语核心是单数 scope，谓语用 is（或过去时 was）。"
+     },
+     "body": [
+      "<b>The scope of the findings is limited to X</b> 用来说明结论的边界：核心主语是单数 <b>scope</b>，谓语用 <b>is</b>，介词固定为 <b>to</b>。",
+      "X 里要同时写清<b>适用人群</b>和<b>实施条件</b>（如 salaried commuters with reliable home workspaces）。",
+      "紧接着常补一句指出<b>超出范围的推广对象</b>，如 <b>does not extend to Y</b> 或 <b>may not apply to Y</b>。"
+     ],
+     "ex": [
+      [
+       "The scope of the findings is limited to adult learners in evening courses; it may not apply to full-time undergraduates.",
+       "这些发现的适用范围仅限于夜校成人学习者，可能不适用于全日制本科生。"
+      ],
+      [
+       "The scope of the findings is limited to hospitals with digital records and does not extend to rural clinics.",
+       "这些发现的适用范围仅限于拥有电子病历的医院，不延伸至农村诊所。"
+      ]
+     ],
+     "err": [
+      [
+       "The scope of the findings are limited to...",
+       "The scope of the findings is limited to...",
+       "核心主语 scope 是单数"
+      ],
+      [
+       "is limited in urban schools",
+       "is limited to urban schools",
+       "介词固定用 to"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "用 X is consistent with Y 写相容关系",
+     "ask": {
+      "t": "c",
+      "q": "哪句表达最符合学术规范？",
+      "o": [
+       "The result is consistent with the model, though other explanations remain possible.",
+       "The result is consistent to the model, so the model is proven.",
+       "The result consists with the model."
+      ],
+      "a": 0,
+      "why": [
+       "对，is consistent with + 保留其他解释。",
+       "介词错用 to，且过度断言 proven。",
+       "consistent 是形容词，不说 consist with。"
+      ]
+     },
+     "body": [
+      "<b>X is consistent with Y</b> 表示「发现 X 与理论/假设 Y 相容」，介词固定为 <b>with</b>。",
+      "它只表示「不矛盾、能被该理论解释」，<b>不等于证明唯一因果</b>。",
+      "句后常接让步或补充句，如 <b>though other interpretations remain possible</b>，保留其他解释的可能性。"
+     ],
+     "ex": [
+      [
+       "The decline in turnover is consistent with the mentoring theory, although pay increases may also play a role.",
+       "离职率下降与导师制理论相容，尽管加薪也可能起了作用。"
+      ],
+      [
+       "These figures are consistent with earlier projections, yet an alternative interpretation cannot be ruled out.",
+       "这些数字与早期预测相容，但不能排除另一种解释。"
+      ]
+     ],
+     "err": [
+      [
+       "X consists with Y",
+       "X is consistent with Y",
+       "consistent 是形容词，要配 be 动词"
+      ],
+      [
+       "X is consistent to Y",
+       "X is consistent with Y",
+       "介词固定为 with"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Group A worked remotely, ___ Group B followed a conventional schedule.",
+      "o": [
+       "whereas",
+       "extensive",
+       "indication"
+      ],
+      "a": 0,
+      "why": [
+       "对，whereas 连接两个对比分句。",
+       "extensive 是形容词，不能连接分句。",
+       "indication 是名词。"
+      ]
+     },
+     "body": [
+      "<b>extensive</b>（广泛的/大量的：extensive monitoring）・<b>conventional</b>（常规的/传统的：a conventional schedule）・<b>whereas</b>（而/然而，对比两项事实）。",
+      "<b>interpretation</b>（解释/解读：another interpretation）・<b>indication</b>（迹象/表明：an early indication of）・<b>potentially</b>（潜在地/可能地：potentially improve）。",
+      "读懂：commuter（通勤者）・demographic（人口特征的）・telecommute（远程办公）。"
+     ],
+     "ex": [
+      [
+       "The study required extensive data collection before any firm interpretation was offered.",
+       "该研究在提出任何明确解释之前进行了广泛的数据收集。"
+      ],
+      [
+       "The pilot offers an early indication of savings, potentially lowering annual travel costs.",
+       "该试点提供了节约成本的早期迹象，可能潜在地降低年度差旅费。"
+      ]
+     ],
+     "err": [
+      [
+       "a potentially problem",
+       "a potential problem",
+       "potentially 是副词，修饰动词或形容词"
+      ],
+      [
+       "Whereas the sample was small, but the trend was clear.",
+       "Whereas the sample was small, the trend was clear.",
+       "whereas 与 but 不能连用"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The ___ of the findings is limited to clinics with on-site labs.",
+     "o": [
+      "scope",
+      "indication",
+      "interpretation"
+     ],
+     "a": 0,
+     "why": [
+      "对，the scope of the findings 表示发现的适用范围。",
+      "indication 是迹象。",
+      "interpretation 是解释。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确表达了「发现与理论相容，但保留其他解释」？",
+     "o": [
+      "The drop in errors is consistent with the training hypothesis, though other interpretations remain possible.",
+      "The drop in errors is consistent with the training hypothesis, which proves no other factor mattered.",
+      "The drop in errors consists with the training hypothesis."
+     ],
+     "a": 0,
+     "why": [
+      "对，搭配正确且保留了其他解释。",
+      "过度断言 proves，违背保留其他解释的要求。",
+      "应为 is consistent with。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The scope of the findings is limited ___ full-time commuters using public rail.",
+     "a": [
+      "to"
+     ],
+     "e": "固定搭配 be limited to。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "This outcome is consistent ___ the fatigue-reduction theory.",
+     "a": [
+      "with"
+     ],
+     "e": "固定搭配 be consistent with。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The scope of the findings are limited in salaried staff.",
+     "ins": "改正这句话中的两处错误",
+     "a": [
+      "The scope of the findings is limited to salaried staff."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he scope of the findings is limited to",
+       "label": "is limited to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "scope of the findings are\\b",
+       "hint": "核心主语是单数 scope，谓语用 is"
+      },
+      {
+       "re": "limited (in|at|with|for)\\b",
+       "hint": "固定搭配是 is limited to"
+      }
+     ],
+     "e": "scope 为单数用 is；limited 后接介词 to。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The rise in output consists with the incentive model.",
+     "ins": "改正这句话",
+     "a": [
+      "The rise in output is consistent with the incentive model."
+     ],
+     "need": [
+      {
+       "re": "is consistent with",
+       "label": "is consistent with"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consist(s|ed)? with\\b",
+       "hint": "应为 be consistent with，不用动词 consist with"
+      },
+      {
+       "re": "consistent (to|for|in|at)\\b",
+       "hint": "介词固定为 with"
+      }
+     ],
+     "e": "consistent 是形容词，用 is consistent with。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The drop in fatigue is consistent with the theory, whereas other interpretations remain possible.",
+     "zh": "疲劳感下降与该理论相容，而其他解释依然有可能。",
+     "e": "注意 consistent with 与 whereas 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "经过广泛测试，该工具显示出改善常规流程的早期迹象。",
+     "a": [
+      "After extensive testing, the tool showed an early indication of improving conventional workflows.",
+      "After extensive testing, the tool showed an early indication of improving conventional processes.",
+      "Following extensive testing, the tool offered an early indication of improving conventional processes."
+     ],
+     "need": [
+      {
+       "re": "[Ee]xtensive",
+       "label": "用 extensive"
+      },
+      {
+       "re": "indication",
+       "label": "用 indication"
+      },
+      {
+       "re": "conventional",
+       "label": "用 conventional"
+      }
+     ],
+     "errs": [
+      {
+       "re": "potentially (testing|process|workflow)\\b",
+       "hint": "potentially 是副词，不能直接修饰名词"
+      }
+     ],
+     "e": "extensive testing；an early indication of；conventional processes/workflows。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "教育研究",
+     "q": "某研究只考察了「使用平板电脑的城区高中生」。用 the scope of the findings is limited to X 写一句话，并指出该结论不适用于农村小学。",
+     "need": [
+      {
+       "re": "[Tt]he scope of the findings is limited to",
+       "label": "the scope of the findings is limited to"
+      },
+      {
+       "re": "(rural|primary|elementary)",
+       "label": "指出超范围对象（农村小学）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "scope of the findings (are|were)\\b",
+       "hint": "核心主语 scope 是单数，用 is"
+      },
+      {
+       "re": "limited (in|at|with|for)\\b",
+       "hint": "介词固定用 to"
+      }
+     ],
+     "model": "The scope of the findings is limited to urban high school students using tablets, and it does not extend to rural primary schools.",
+     "e": "先界定人群与条件，再指出超范围对象。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The daytime team finished early, ___ the night shift needed extra hours.",
+     "a": [
+      "whereas"
+     ],
+     "e": "whereas 连接两个形成对比的分句。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在研究结论中，哪句没有超出适用范围？",
+     "o": [
+      "Because the trial covered paid subscribers in two cities, the scope of the findings is limited to that group.",
+      "Because the trial covered paid subscribers in two cities, the policy will work for all unpaid users nationwide.",
+      "Because the trial covered paid subscribers in two cities, no further testing is needed."
+     ],
+     "a": 0,
+     "why": [
+      "对，严格限定在受试人群与条件内。",
+      "盲目推广到未覆盖的免费用户。",
+      "过度推论，忽略了范围限制。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "零售分析",
+     "q": "数据显示会员复购率上升，这与「积分激励理论」相容，但也可能是季节折扣所致。用 is consistent with 写一句话，并保留另一种解释。",
+     "need": [
+      {
+       "re": "(is|are) consistent with",
+       "label": "is/are consistent with"
+      },
+      {
+       "re": "(although|though|however|yet|while|whereas|other|another|alternative|also|may|might|could|potentially)",
+       "label": "保留其他解释"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consist(s|ed)? with\\b",
+       "hint": "用 is consistent with"
+      },
+      {
+       "re": "consistent (to|for|in|at)\\b",
+       "hint": "介词固定用 with"
+      },
+      {
+       "re": "\\bprove(s|d)?\\b",
+       "hint": "相容不等于证明，避免用 prove"
+      }
+     ],
+     "model": "The rise in repeat purchases is consistent with the loyalty-incentive theory, though seasonal discounts may potentially explain part of the gain.",
+     "e": "先写相容关系，再用让步或情态动词保留其他解释。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "另一种解释是，新政策可能潜在地改变了样本构成。",
+     "a": [
+      "Another interpretation is that the new policy may potentially alter the sample composition.",
+      "Another interpretation is that the new policy potentially changed the sample composition.",
+      "An alternative interpretation is that the new policy may potentially have changed the sample."
+     ],
+     "need": [
+      {
+       "re": "interpretation",
+       "label": "用 interpretation"
+      },
+      {
+       "re": "potentially",
+       "label": "用 potentially"
+      }
+     ],
+     "errs": [
+      {
+       "re": "potentially (policy|sample|interpretation)\\b",
+       "hint": "potentially 是副词，修饰动词或形容词"
+      }
+     ],
+     "e": "another interpretation；potentially 修饰动词。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Whereas the sample was large, but the scope of the findings is limited to urban branches.",
+     "ins": "改正句中的连词错误",
+     "a": [
+      "Whereas the sample was large, the scope of the findings is limited to urban branches.",
+      "The sample was large, whereas the scope of the findings is limited to urban branches."
+     ],
+     "need": [
+      {
+       "re": "[Ww]hereas",
+       "label": "保留 whereas"
+      },
+      {
+       "re": "the scope of the findings is limited to",
+       "label": "保留范围句"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ww]hereas .*,\\s*but\\b",
+       "hint": "whereas 和 but 不能同时使用"
+      }
+     ],
+     "e": "去掉多余的 but。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "下列哪项最适合作为本课研究简报的后续建议？",
+     "o": [
+      "分别检验通勤时长与作息自主权对疲劳的影响",
+      "直接把结论推广到所有轮班工人",
+      "停止收集任何新数据"
+     ],
+     "a": 0,
+     "why": [
+      "对，符合简报结尾区分两种机制的建议。",
+      "超出了研究适用范围。",
+      "与研究建议相反。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "以下哪句同时满足「界定人群与条件」和「指出超范围对象」？",
+     "o": [
+      "The scope of the findings is limited to remote analysts using company laptops and may not apply to field technicians.",
+      "The scope of the findings is limited to remote analysts.",
+      "The findings are useful for all staff."
+     ],
+     "a": 0,
+     "why": [
+      "对，既有条件也有超范围对象 field technicians。",
+      "缺少实施条件和超范围对象。",
+      "没有界定范围。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "医疗试点报告",
+     "n": 3,
+     "prompt": "你正在写一份社区诊所「线上复诊」试点报告的讨论段，请写三句：① 用 the scope of the findings is limited to X 写明结论仅适用于「具备网络设备的慢性病患者」，并指出不适用于急诊患者 ② 用 X is consistent with Y 说明复诊率上升与「减少候诊成本」的理论相容，并保留另一种解释 ③ 至少用本课一个核心词（extensive・conventional・interpretation・indication・potentially・whereas）。",
+     "need": [
+      {
+       "re": "[Tt]he scope of the findings is limited to",
+       "label": "① the scope of the findings is limited to"
+      },
+      {
+       "re": "(is|are) consistent with",
+       "label": "② is/are consistent with"
+      },
+      {
+       "re": "(extensive|conventional|interpretation|indication|potentially|whereas)",
+       "label": "③ 用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "scope of the findings (are|were)\\b",
+       "hint": "scope 是单数，谓语用 is"
+      },
+      {
+       "re": "limited (in|at|with|for)\\b",
+       "hint": "固定搭配 is limited to"
+      },
+      {
+       "re": "consist(s|ed)? with\\b",
+       "hint": "应为 is consistent with"
+      },
+      {
+       "re": "consistent (to|for|in|at)\\b",
+       "hint": "介词固定用 with"
+      },
+      {
+       "re": "\\bprove(s|d)?\\b",
+       "hint": "consistent with 不等于 prove，应保留其他解释"
+      }
+     ],
+     "model": "① The scope of the findings is limited to chronic-care patients with home internet access, and it does not extend to emergency patients. ② The higher follow-up rate is consistent with the lower waiting-cost theory, though another interpretation remains possible. ③ Automated reminders may potentially account for part of the gain, whereas conventional phone calls showed no change.",
+     "e": "三处分别考查范围界定、相容关系与本课核心词。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① the scope of the findings is limited to 后写清了人群与条件，并指出了急诊患者这一超范围对象",
+      "② is consistent with 介词用对，且保留了其他解释，没有写成 prove",
+      "③ 核心词拼写和词性正确（potentially 修饰动词/形容词，whereas 不与 but 连用）"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "职场培训评估",
+     "q": "迁移：某公司评估「线上微课」对新员工考核的影响，对象是「入职三个月内的客服人员」。用 the scope of the findings is limited to X 写一句适用范围，并指出不适用于资深研发工程师。",
+     "need": [
+      {
+       "re": "[Tt]he scope of the findings is limited to",
+       "label": "the scope of the findings is limited to"
+      },
+      {
+       "re": "(engineer|senior|developer|R&D)",
+       "label": "指出超范围对象"
+      }
+     ],
+     "errs": [
+      {
+       "re": "scope of the findings (are|were)\\b",
+       "hint": "scope 是单数，用 is"
+      },
+      {
+       "re": "limited (in|at|with|for)\\b",
+       "hint": "介词固定用 to"
+      }
+     ],
+     "model": "The scope of the findings is limited to customer-service staff in their first three months and may not apply to senior engineers.",
+     "e": "人群＋条件＋超范围对象完整。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The pilot gave an early ___ of lower costs, though more data are needed.",
+     "o": [
+      "indication",
+      "whereas",
+      "potentially"
+     ],
+     "a": 0,
+     "why": [
+      "对，an early indication of 表示早期迹象。",
+      "whereas 是连词。",
+      "potentially 是副词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确界定了研究范围？",
+     "o": [
+      "The scope of the findings is limited to weekday riders using monthly passes.",
+      "The scope of the findings are limited to weekday riders using monthly passes.",
+      "The scope of the findings is limited in weekday riders using monthly passes."
+     ],
+     "a": 0,
+     "why": [
+      "对，单数谓语 is + 介词 to。",
+      "谓语应为单数 is。",
+      "介词应为 to。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "学术讨论",
+     "q": "写一句：出勤率上升与「弹性考勤理论」相容，但不能排除管理方式变化这一解释。用 is consistent with。",
+     "need": [
+      {
+       "re": "(is|are) consistent with",
+       "label": "is/are consistent with"
+      },
+      {
+       "re": "(although|though|however|yet|while|whereas|cannot|other|another|alternative|management)",
+       "label": "保留其他解释"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consist(s|ed)? with\\b",
+       "hint": "用 is consistent with"
+      },
+      {
+       "re": "consistent (to|for|in|at)\\b",
+       "hint": "介词固定用 with"
+      },
+      {
+       "re": "\\bprove(s|d)?\\b",
+       "hint": "避免用 prove，保留其他解释"
+      }
+     ],
+     "model": "The rise in attendance is consistent with the flexible-scheduling theory, although changes in management style remain another possible interpretation.",
+     "e": "相容关系 + 保留其他解释。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The scope of the findings are limited in full-time nurses on day shifts; it applies to all hospital staff.",
+     "ins": "改正语法错误，并把后半句改为「不适用于夜班护工」",
+     "a": [
+      "The scope of the findings is limited to full-time nurses on day shifts; it does not apply to night-shift aides.",
+      "The scope of the findings is limited to full-time nurses on day shifts; it does not extend to night-shift aides.",
+      "The scope of the findings is limited to full-time nurses on day shifts, and it may not apply to night-shift workers."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he scope of the findings is limited to",
+       "label": "is limited to"
+      },
+      {
+       "re": "(not apply|not extend|cannot be generalized|may not apply)",
+       "label": "排除超范围对象"
+      }
+     ],
+     "errs": [
+      {
+       "re": "scope of the findings (are|were)\\b",
+       "hint": "核心主语 scope 是单数，用 is"
+      },
+      {
+       "re": "limited (in|at|with|for)\\b",
+       "hint": "介词固定用 to"
+      }
+     ],
+     "e": "改正 is limited to 并明确排除夜班护工。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "研究摘要",
+     "q": "用 whereas 和 conventional 写一句话，对比「线上课程」与「常规课堂」。",
+     "need": [
+      {
+       "re": "[Ww]hereas",
+       "label": "用 whereas"
+      },
+      {
+       "re": "conventional",
+       "label": "用 conventional"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ww]hereas .*,\\s*but\\b",
+       "hint": "whereas 不能与 but 连用"
+      }
+     ],
+     "model": "Online courses allow flexible pacing, whereas conventional classrooms follow a fixed timetable.",
+     "e": "whereas 引导对比分句，conventional 修饰名词。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The team conducted ___ interviews before proposing a new interpretation.",
+      "o": [
+       "extensive",
+       "whereas",
+       "potentially"
+      ],
+      "a": 0,
+      "why": [
+       "对，extensive interviews 表示广泛的访谈。",
+       "whereas 是连词。",
+       "potentially 是副词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：质性研究访谈"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：交通调查",
+      "q": "The scope of the findings ___ limited to subway commuters traveling during peak hours.",
+      "a": [
+       "is",
+       "was"
+      ],
+      "e": "主语核心为单数 scope，用 is（或 was）。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：能源消耗报告",
+      "q": "写一句：用电量下降与「智能温控假设」相容，但温和天气也可能是原因之一。用 is consistent with。",
+      "need": [
+       {
+        "re": "(is|are) consistent with",
+        "label": "is/are consistent with"
+       },
+       {
+        "re": "(although|though|however|yet|while|whereas|weather|mild|other|another|also|may|might|could|potentially)",
+        "label": "保留其他解释"
+       }
+      ],
+      "errs": [
+       {
+        "re": "consist(s|ed)? with\\b",
+        "hint": "用 is consistent with"
+       },
+       {
+        "re": "consistent (to|for|in|at)\\b",
+        "hint": "介词固定用 with"
+       },
+       {
+        "re": "\\bprove(s|d)?\\b",
+        "hint": "避免用 prove"
+       }
+      ],
+      "model": "The drop in electricity use is consistent with the smart-thermostat hypothesis, though milder weather may potentially explain part of the reduction.",
+      "e": "相容关系 + 保留天气因素。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The early results are a useful ___, but they are potentially misleading without a control group.",
+      "o": [
+       "indication",
+       "whereas",
+       "extensive"
+      ],
+      "a": 0,
+      "why": [
+       "对，a useful indication 表示有用的迹象。",
+       "whereas 是连词。",
+       "extensive 是形容词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：对照实验评审"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：金融产品试点",
+      "q": "The scope of the findings are limited in urban branches with digital kiosks.",
+      "ins": "改正句中两处错误",
+      "a": [
+       "The scope of the findings is limited to urban branches with digital kiosks."
+      ],
+      "need": [
+       {
+        "re": "[Tt]he scope of the findings is limited to",
+        "label": "is limited to"
+       }
+      ],
+      "errs": [
+       {
+        "re": "scope of the findings (are|were)\\b",
+        "hint": "核心主语 scope 是单数，用 is"
+       },
+       {
+        "re": "limited (in|at|with|for)\\b",
+        "hint": "介词固定用 to"
+       }
+      ],
+      "e": "is limited to。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：学术写作辨析",
+      "q": "用一两句中文说明：为什么学术写作中说 X is consistent with Y 时，通常不能改写成 X proves Y？",
+      "need": [
+       {
+        "re": "相容|一致|不矛盾|其他解释|唯一|因果",
+        "label": "说明相容与证明的区别"
+       }
+      ],
+      "model": "X is consistent with Y 只说明发现与该理论不矛盾、可以相容，并不排除其他解释；而 X proves Y 断言该理论是唯一原因，往往超出证据范围。",
+      "e": "区分相容关系与唯一因果证明。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.1.6",
+   "title": "单元阅读：What a Four-Day Workweek Trial Can Tell Us",
+   "goal": "读懂一篇关于四天工作制试点的评估报告，用好 headcount、expenditure、telecommute 三个核心词，并综合运用本单元的学术评估句型（assess the impact of … on … relative to …、statistically significant 与 of practical significance、the scope of the findings is limited to …、consistent with …）撰写简短评估摘要。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "不新增句型；headcount・expenditure・telecommute 是新核心词；staffing・appraisal・commuter 只要求读懂。本文是为本课编写的四天工作制试点评估报告，重点复习第 1、4、5 课的核心句型（并复现第 2、3 课的指标定义与数据来源表达）。",
+   "read": {
+    "title": "What a Four-Day Workweek Trial Can Tell Us",
+    "lines": [
+     [
+      "Last year, a mid-sized software firm ran a six-month trial to assess the impact of a four-day workweek on client response times relative to its standard five-day schedule.",
+      "去年，一家中型软件公司开展了一项为期六个月的试点，以评估四天工作制相对于常规五天工作制对客户响应时间的影响。"
+     ],
+     [
+      "Management kept total headcount unchanged during the trial and adjusted staffing across shifts so that support desks remained covered from Monday through Friday.",
+      "管理层在试点期间保持员工总编制不变，并跨班次调整了人员配置，使周一至周五的客服台始终有人值守。"
+     ],
+     [
+      "To control costs, the finance team tracked monthly operating expenditure, focusing on building utilities and overtime pay.",
+      "为控制成本，财务团队追踪了每月的运营支出，重点关注办公水电费和加班费。"
+     ],
+     [
+      "The final cost estimate is based on verified payroll and utility bills and excludes one-time software upgrades.",
+      "最终的成本估算基于经核实的工资单和水电账单，排除了软件的一次性升级费用。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Before analyzing the results, the evaluation team defined service quality in terms of two observable measures: average resolution time and quarterly client satisfaction scores.",
+      "在分析结果之前，评估团队用两项可观测指标界定了服务质量：平均解决时长和季度客户满意度评分。"
+     ],
+     [
+      "Both indicators were derived from ticket logs and annual appraisal records rather than from informal manager feedback.",
+      "这两项指标均派生自工单日志和年度绩效评估记录，而非经理的非正式反馈。"
+     ],
+     [
+      "Staff who opted to telecommute two days a week were included in the sample only if they completed at least five months under the revised schedule.",
+      "选择每周远程办公两天的员工，只有在新排班制度下满五个月，才被纳入样本。"
+     ],
+     [
+      "Survey responses also noted that cutting one commuter day per week reduced reported fatigue among salaried teams.",
+      "问卷反馈还指出，每周减少一天通勤降低了固定薪水团队自报的疲劳感。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "At the end of the six months, average resolution time fell by 4.2 percent, a change that was statistically significant at the five-percent level.",
+      "六个月结束时，平均解决时长下降了 4.2%，这一变化在 5% 的水平上具有统计显著性。"
+     ],
+     [
+      "However, operations leaders concluded that a four-minute gain per ticket was not of practical significance once shift-handover delays were counted.",
+      "然而，运营负责人得出结论：一旦计入交接班延迟，每张工单快四分钟并不具有实际意义。"
+     ],
+     [
+      "Moreover, variation within groups was larger than variation between groups, indicating that team habits mattered more than the shorter week itself.",
+      "此外，组内差异大于组间差异，这表明团队工作习惯比缩短工作周本身影响更大。"
+     ],
+     [
+      "Monthly expenditure on utilities fell by 6 percent, though this reduction must be interpreted in light of mild winter temperatures during the trial period.",
+      "每月水电支出下降了 6%，但这一降幅必须结合试点期间温和的冬季气温来解读。"
+     ],
+     [
+      "Without adjusting for weather, the apparent savings could easily be overstated.",
+      "如果不对天气因素加以调整，表面上的节省很容易被高估。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "The authors caution that the scope of the findings is limited to salaried office teams with stable headcount and flexible telecommute options.",
+      "作者提醒，这些发现的适用范围仅限于编制稳定且享有灵活远程办公选项的固定薪水办公室团队。"
+     ],
+     [
+      "The results cannot be generalized to manufacturing plants or retail stores where on-site staffing must match hourly customer traffic.",
+      "这些结果不能推广到制造工厂或零售门店，因为那些场所的现场人员配置必须与每小时客流相匹配。"
+     ],
+     [
+      "Still, the stability in service quality is consistent with earlier trials in European service firms.",
+      "尽管如此，服务质量的稳定性与欧洲服务业公司此前的试点结果相一致。"
+     ],
+     [
+      "Further multi-year studies are needed to see whether the slight drop in expenditure holds when workloads peak.",
+      "仍需开展多年的后续研究，以检验工作量达到峰值时，支出的小幅下降能否持续。"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "理解四天工作制试点报告的关键发现，并正确使用 headcount、expenditure、telecommute"
+    },
+    {
+     "id": "B",
+     "can": "用 assess the impact of X on Y relative to Z 说明评估目的，并区分 statistically significant 与 of practical significance"
+    },
+    {
+     "id": "C",
+     "can": "用 the scope of the findings is limited to X 界定适用范围，并用 X is consistent with Y 说明与既有研究的相容关系"
+    }
+   ],
+   "core": [
+    "headcount",
+    "expenditure",
+    "telecommute"
+   ],
+   "gloss": [
+    "staffing",
+    "appraisal",
+    "commuter"
+   ],
+   "points": [
+    "内容：中型软件公司开展六个月四天工作制试点（保持 headcount 不变、追踪月度 expenditure）→ 用解决时长与客户满意度界定服务质量（派生自工单与绩效记录）→ 解决时长降 4.2% 具统计显著性但无实际意义，水电支出降 6% 须结合暖冬解读 → 结论仅限于编制稳定、可远程办公的办公室团队，但与欧洲服务业既有试点一致。",
+    "词：headcount（员工总编制/人数：keep headcount unchanged）・expenditure（支出/开支：monthly operating expenditure）・telecommute（远程办公：opt to telecommute two days a week）。认读：staffing・appraisal・commuter。",
+    "复习句型 B：assess the impact of X on Y relative to Z（介词固定 of … on … relative to …）；statistically significant（副词修饰形容词）vs of practical significance（介词固定 of）。",
+    "复习句型 C：The scope of the findings is limited to X（单数 scope 配 is，介词 to，并说明不可推广的对象）；X is consistent with Y（相容关系，介词 with）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The study aimed to assess the impact ___ flexible hours ___ output relative ___ the prior year.（第 1 课）",
+     "o": [
+      "of / on / to",
+      "on / of / with",
+      "of / to / with"
+     ],
+     "a": 0,
+     "why": [
+      "对，固定搭配 assess the impact of X on Y relative to Z。",
+      "介词错位，relative 后不用 with。",
+      "impact 后用 on，不用 to。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The 2% gain was statistically significant, but it was not ___ practical significance.（第 4 课）",
+     "a": [
+      "of"
+     ],
+     "e": "固定表达为 of practical significance。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The scope of the findings ___ limited ___ salaried staff.（第 5 课）",
+     "o": [
+      "is / to",
+      "are / to",
+      "is / in"
+     ],
+     "a": 0,
+     "why": [
+      "对，主语核心为单数 scope，介词固定为 to。",
+      "scope 是单数，不能用 are。",
+      "limited 后接 to，不接 in。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "试点期间，公司如何保证周一到周五的客服台正常运作？",
+     "o": [
+      "保持总编制不变，跨班次调整人员配置",
+      "临时扩招 20% 的客服人员",
+      "周五关闭客服台，改由邮件处理"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文明确提到 kept total headcount unchanged 和 adjusted staffing across shifts。",
+      "原文说总编制不变，没有扩招。",
+      "原文说周一至周五始终有人值守。"
+     ],
+     "lines": [
+      [
+       "Last year, a mid-sized software firm ran a six-month trial to assess the impact of a four-day workweek on client response times relative to its standard five-day schedule.",
+       "去年，一家中型软件公司开展了一项为期六个月的试点，以评估四天工作制相对于常规五天工作制对客户响应时间的影响。"
+      ],
+      [
+       "Management kept total headcount unchanged during the trial and adjusted staffing across shifts so that support desks remained covered from Monday through Friday.",
+       "管理层在试点期间保持员工总编制不变，并跨班次调整了人员配置，使周一至周五的客服台始终有人值守。"
+      ],
+      [
+       "To control costs, the finance team tracked monthly operating expenditure, focusing on building utilities and overtime pay.",
+       "为控制成本，财务团队追踪了每月的运营支出，重点关注办公水电费和加班费。"
+      ],
+      [
+       "The final cost estimate is based on verified payroll and utility bills and excludes one-time software upgrades.",
+       "最终的成本估算基于经核实的工资单和水电账单，排除了软件的一次性升级费用。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "评估团队用什么数据来衡量服务质量？",
+     "o": [
+      "工单日志和年度绩效评估记录",
+      "经理的口头反馈",
+      "员工的通勤时长记录"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 derived from ticket logs and annual appraisal records。",
+      "原文明确排除了 informal manager feedback。",
+      "通勤减少是问卷里提到的疲劳感因素，不是服务质量指标来源。"
+     ],
+     "lines": [
+      [
+       "Before analyzing the results, the evaluation team defined service quality in terms of two observable measures: average resolution time and quarterly client satisfaction scores.",
+       "在分析结果之前，评估团队用两项可观测指标界定了服务质量：平均解决时长和季度客户满意度评分。"
+      ],
+      [
+       "Both indicators were derived from ticket logs and annual appraisal records rather than from informal manager feedback.",
+       "这两项指标均派生自工单日志和年度绩效评估记录，而非经理的非正式反馈。"
+      ],
+      [
+       "Staff who opted to telecommute two days a week were included in the sample only if they completed at least five months under the revised schedule.",
+       "选择每周远程办公两天的员工，只有在新排班制度下满五个月，才被纳入样本。"
+      ],
+      [
+       "Survey responses also noted that cutting one commuter day per week reduced reported fatigue among salaried teams.",
+       "问卷反馈还指出，每周减少一天通勤降低了固定薪水团队自报的疲劳感。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么运营负责人认为平均解决时长下降 4.2% 没有实际意义？",
+     "o": [
+      "计入交接班延迟后，每张工单仅快四分钟",
+      "样本量太小，结果不具统计显著性",
+      "客户满意度同时大幅下降"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 a four-minute gain per ticket was not of practical significance once shift-handover delays were counted。",
+      "原文说这一变化在 5% 水平上具有统计显著性。",
+      "原文未说客户满意度大幅下降。"
+     ],
+     "lines": [
+      [
+       "At the end of the six months, average resolution time fell by 4.2 percent, a change that was statistically significant at the five-percent level.",
+       "六个月结束时，平均解决时长下降了 4.2%，这一变化在 5% 的水平上具有统计显著性。"
+      ],
+      [
+       "However, operations leaders concluded that a four-minute gain per ticket was not of practical significance once shift-handover delays were counted.",
+       "然而，运营负责人得出结论：一旦计入交接班延迟，每张工单快四分钟并不具有实际意义。"
+      ],
+      [
+       "Moreover, variation within groups was larger than variation between groups, indicating that team habits mattered more than the shorter week itself.",
+       "此外，组内差异大于组间差异，这表明团队工作习惯比缩短工作周本身影响更大。"
+      ],
+      [
+       "Monthly expenditure on utilities fell by 6 percent, though this reduction must be interpreted in light of mild winter temperatures during the trial period.",
+       "每月水电支出下降了 6%，但这一降幅必须结合试点期间温和的冬季气温来解读。"
+      ],
+      [
+       "Without adjusting for weather, the apparent savings could easily be overstated.",
+       "如果不对天气因素加以调整，表面上的节省很容易被高估。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么这些发现不能推广到制造工厂或零售门店？",
+     "o": [
+      "那里的现场人员配置必须匹配每小时客流，条件与试点团队不同",
+      "因为欧洲服务业公司的试点结果与之矛盾",
+      "因为工厂和门店没有月度水电支出"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文指出工厂和门店需要 on-site staffing 匹配每小时客流，超出试点适用范围。",
+      "原文说与欧洲服务业公司此前试点一致，并不矛盾。",
+      "原文未提及工厂和门店没有水电支出。"
+     ],
+     "lines": [
+      [
+       "The authors caution that the scope of the findings is limited to salaried office teams with stable headcount and flexible telecommute options.",
+       "作者提醒，这些发现的适用范围仅限于编制稳定且享有灵活远程办公选项的固定薪水办公室团队。"
+      ],
+      [
+       "The results cannot be generalized to manufacturing plants or retail stores where on-site staffing must match hourly customer traffic.",
+       "这些结果不能推广到制造工厂或零售门店，因为那些场所的现场人员配置必须与每小时客流相匹配。"
+      ],
+      [
+       "Still, the stability in service quality is consistent with earlier trials in European service firms.",
+       "尽管如此，服务质量的稳定性与欧洲服务业公司此前的试点结果相一致。"
+      ],
+      [
+       "Further multi-year studies are needed to see whether the slight drop in expenditure holds when workloads peak.",
+       "仍需开展多年的后续研究，以检验工作量达到峰值时，支出的小幅下降能否持续。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "第 3 段中，“statistically significant” 与 “not of practical significance” 并列使用，表达了什么逻辑？",
+     "o": [
+      "差异不太可能由随机误差造成，但业务改善幅度太小、不足以带来实际价值",
+      "统计检验失败了，但业务效果很好",
+      "两者意思相同，只是换一种说法"
+     ],
+     "a": 0,
+     "why": [
+      "对，统计显著性只排除随机性，实际意义看业务幅度是否足够大。",
+      "刚好说反了：统计上显著，实际意义不足。",
+      "两者含义不同，不能互换。"
+     ],
+     "lines": [
+      [
+       "At the end of the six months, average resolution time fell by 4.2 percent, a change that was statistically significant at the five-percent level.",
+       "六个月结束时，平均解决时长下降了 4.2%，这一变化在 5% 的水平上具有统计显著性。"
+      ],
+      [
+       "However, operations leaders concluded that a four-minute gain per ticket was not of practical significance once shift-handover delays were counted.",
+       "然而，运营负责人得出结论：一旦计入交接班延迟，每张工单快四分钟并不具有实际意义。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "第 4 段中，作者为什么用 “is consistent with” 而不是 “proves” 来连接欧洲服务业公司的试点？",
+     "o": [
+      "表明结果与既有发现相容，同时保留其他解释或后续验证的空间",
+      "表示本试点结果推翻了欧洲的研究",
+      "因为欧洲试点的样本量比本公司小"
+     ],
+     "a": 0,
+     "why": [
+      "对，consistent with 表示相容一致，是严谨的学术措辞，不把相容夸大成因果证明。",
+      "consistent with 表示一致，不是推翻。",
+      "原文未比较两者的样本量。"
+     ],
+     "lines": [
+      [
+       "Still, the stability in service quality is consistent with earlier trials in European service firms.",
+       "尽管如此，服务质量的稳定性与欧洲服务业公司此前的试点结果相一致。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "复习要点 B：评估目的与显著性区分",
+     "ask": {
+      "t": "c",
+      "q": "哪句表达完全符合学术规范？",
+      "o": [
+       "The gain was statistically significant, yet not of practical significance.",
+       "The gain was statistical significant, yet not practical significance.",
+       "The gain was statistically significance, yet not of practical significant."
+      ],
+      "a": 0,
+      "why": [
+       "对，副词 statistically 修饰形容词 significant；of practical significance 用介词 of 加名词。",
+       "缺副词形式，且 practical significance 前缺 of。",
+       "词性完全颠倒。"
+      ]
+     },
+     "body": [
+      "<b>研究目的句</b>：<code>assess the impact of X on Y relative to Z</code>，交代干预措施 X、结果指标 Y 与比较基准 Z，三个介词固定为 <b>of / on / relative to</b>。",
+      "<b>统计显著性 vs 实际意义</b>：<code>statistically significant</code>（副词 + 形容词）只说明差异不太可能来自随机误差；<code>(not) of practical significance</code>（介词 of + 名词短语）衡量差异在业务上是否足够大。"
+     ],
+     "ex": [
+      [
+       "The trial assessed the impact of shift changes on response times relative to the prior quarter.",
+       "该试点评估了班次调整相对于上一季度对响应时间的影响。"
+      ],
+      [
+       "A two-minute reduction is statistically significant but not of practical significance.",
+       "两分钟的缩短具有统计显著性，但不具实际意义。"
+      ]
+     ],
+     "err": [
+      [
+       "assess the impact to output relative with baseline",
+       "assess the impact on output relative to the baseline",
+       "介词固定为 of … on … relative to …"
+      ],
+      [
+       "statistical significant",
+       "statistically significant",
+       "副词修饰形容词"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "复习要点 C：适用范围与理论相容",
+     "ask": {
+      "t": "f",
+      "q": "The scope of the findings ___ limited to full-time staff, and the pattern is consistent ___ prior reports.",
+      "a": [
+       "is ... with",
+       "is, with"
+      ],
+      "e": "scope 为单数配 is；consistent 固定搭配介词 with。"
+     },
+     "body": [
+      "<b>界定适用范围</b>：<code>The scope of the findings is limited to X</code>。主语核心是单数 <b>scope</b>，谓语用 <b>is</b>，介词固定为 <b>to</b>；常紧跟一句说明不可推广到哪类对象（<code>cannot be generalized to Y</code>）。",
+      "<b>相容关系</b>：<code>X is consistent with Y</code>，说明当前发现与既有研究或理论相容，介词固定为 <b>with</b>。"
+     ],
+     "ex": [
+      [
+       "The scope of the findings is limited to regional clinics with digital records.",
+       "这些发现的适用范围仅限于使用电子病历的区域诊所。"
+      ],
+      [
+       "The drop in overtime is consistent with earlier staffing studies.",
+       "加班时间的减少与早期的人员配置研究相一致。"
+      ]
+     ],
+     "err": [
+      [
+       "The scope of the findings are limited in office teams.",
+       "The scope of the findings is limited to office teams.",
+       "单数 scope 配 is；介词用 to"
+      ],
+      [
+       "consistent to earlier trials",
+       "consistent with earlier trials",
+       "consistent 搭配 with"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "The department kept total ___ unchanged while cutting monthly operating ___.",
+      "o": [
+       "headcount / expenditure",
+       "expenditure / headcount",
+       "telecommute / headcount"
+      ],
+      "a": 0,
+      "why": [
+       "对，headcount 指员工总人数/编制，expenditure 指支出/开支。",
+       "两词意思放反了。",
+       "telecommute 是动词（远程办公），不能作 total 的宾语。"
+      ]
+     },
+     "body": [
+      "<b>headcount</b>（员工总人数、编制，常用作不可数或单数集体名词：<code>keep headcount unchanged</code> / <code>reduce headcount</code>）。",
+      "<b>expenditure</b>（支出、开支，较正式：<code>monthly operating expenditure</code> / <code>expenditure on utilities</code>）。",
+      "<b>telecommute</b>（动词，远程办公：<code>opt to telecommute two days a week</code>）。认读：<code>staffing</code>（人员配置）・<code>appraisal</code>（绩效评估）・<code>commuter</code>（通勤者）。"
+     ],
+     "ex": [
+      [
+       "Operating expenditure rose slightly even though headcount stayed flat.",
+       "尽管员工编制保持不变，运营支出仍小幅上升。"
+      ],
+      [
+       "Employees who telecommute twice a week saved three hours of travel.",
+       "每周远程办公两天的员工节省了三小时通勤时间。"
+      ]
+     ],
+     "err": [
+      [
+       "expenditure for utilities",
+       "expenditure on utilities",
+       "某项开支常用 expenditure on X"
+      ],
+      [
+       "make telecommute",
+       "telecommute",
+       "telecommute 本身是动词，不加 make"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句的介词搭配完全正确？",
+     "o": [
+      "We assessed the impact of remote work on expenditure relative to last year.",
+      "We assessed the impact of remote work to expenditure relative with last year.",
+      "We assessed the impact on remote work of expenditure relative to last year."
+     ],
+     "a": 0,
+     "why": [
+      "对，of X on Y relative to Z。",
+      "impact 后用 on，relative 后用 to。",
+      "of 和 on 放反了。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了本课核心词？",
+     "o": [
+      "Many salaried staff opted to telecommute on Fridays.",
+      "Many salaried staff opted to headcount on Fridays.",
+      "Many salaried staff opted to expenditure on Fridays."
+     ],
+     "a": 0,
+     "why": [
+      "对，opt to telecommute 表示选择远程办公。",
+      "headcount 是名词（编制人数）。",
+      "expenditure 是名词（支出）。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The finance team tracked monthly operating ___ (支出) throughout the trial.",
+     "a": [
+      "expenditure"
+     ],
+     "e": "expenditure。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Management kept total ___ (员工编制) flat while reorganizing shifts.",
+     "a": [
+      "headcount"
+     ],
+     "e": "headcount。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The scope of the findings are limited in salaried teams.",
+     "ins": "改正这句话中的两处错误",
+     "a": [
+      "The scope of the findings is limited to salaried teams."
+     ],
+     "need": [
+      {
+       "re": "scope of the findings is limited to",
+       "label": "is limited to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bscope of the findings are\\b",
+       "hint": "主语核心 scope 是单数，谓语用 is"
+      },
+      {
+       "re": "\\blimited in\\b",
+       "hint": "介词固定为 limited to"
+      }
+     ],
+     "e": "单数 scope 配 is；介词用 to。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The 3% drop was statistical significant, but not practical significance.",
+     "ins": "改成规范的学术表达",
+     "a": [
+      "The 3% drop was statistically significant, but not of practical significance.",
+      "The 3% drop was statistically significant, yet not of practical significance."
+     ],
+     "need": [
+      {
+       "re": "statistically significant",
+       "label": "statistically significant"
+      },
+      {
+       "re": "of practical significance",
+       "label": "of practical significance"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bstatistical significant\\b",
+       "hint": "副词 statistically 修饰形容词 significant"
+      },
+      {
+       "re": "\\bnot practical significance\\b",
+       "hint": "不可漏掉介词 of：not of practical significance"
+      }
+     ],
+     "e": "statistically significant 与 of practical significance。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Still, the stability in service quality is consistent with earlier trials in European service firms.",
+     "zh": "尽管如此，服务质量的稳定性与欧洲服务业公司此前的试点结果相一致。",
+     "e": "照原文写，注意 consistent with。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "该试点旨在评估远程办公相对于常规排班对月度支出的影响。",
+     "a": [
+      "The trial aimed to assess the impact of telecommuting on monthly expenditure relative to the conventional schedule.",
+      "The trial was designed to assess the impact of telecommuting on monthly expenditure relative to a standard schedule.",
+      "This trial aimed to assess the impact of telecommuting on monthly expenditure relative to the standard schedule."
+     ],
+     "need": [
+      {
+       "re": "assess the impact of",
+       "label": "assess the impact of"
+      },
+      {
+       "re": "telecommut",
+       "label": "用 telecommute"
+      },
+      {
+       "re": "expenditure",
+       "label": "用 expenditure"
+      },
+      {
+       "re": "relative to",
+       "label": "relative to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bimpact to\\b",
+       "hint": "固定搭配为 impact of X on Y"
+      },
+      {
+       "re": "\\brelative with\\b",
+       "hint": "固定搭配为 relative to Z"
+      }
+     ],
+     "e": "assess the impact of … on … relative to …。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "试点总结",
+     "q": "写一句：这项发现的适用范围仅限于员工编制稳定的部门，不能推广到季节性门店。用 «the scope of the findings is limited to» 和 «headcount»。",
+     "need": [
+      {
+       "re": "[Tt]he scope of the findings is limited to",
+       "label": "the scope of the findings is limited to"
+      },
+      {
+       "re": "headcount",
+       "label": "用 headcount"
+      },
+      {
+       "re": "generaliz|apply",
+       "label": "说明不可推广"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bscope of the findings are\\b",
+       "hint": "scope 是单数，谓语用 is"
+      },
+      {
+       "re": "\\blimited in\\b",
+       "hint": "固定搭配 limited to"
+      }
+     ],
+     "model": "The scope of the findings is limited to departments with stable headcount and cannot be generalized to seasonal stores.",
+     "e": "注意单数 is limited to 与 headcount。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Both indicators were ___ (派生) from ticket logs and annual appraisal records.（第 3 课）",
+     "a": [
+      "derived"
+     ],
+     "e": "derived from。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "原文中“variation within groups was larger than variation between groups”说明了什么？",
+     "o": [
+      "同组内各团队的差异大于不同排班组之间的均值差异",
+      "四天工作制组的平均表现远好于五天组",
+      "所有团队的表现几乎完全一致"
+     ],
+     "a": 0,
+     "why": [
+      "对，within groups 是同组内部离散度，between groups 是组均值差异。",
+      "如果组内差异更大，说明排班制度本身不是主导因素。",
+      "差异很大，并非完全一致。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "成本解读",
+     "q": "写一句：水电支出的下降与去年的能源报告一致，但必须结合暖冬气温来解读。用 «expenditure»、«consistent with» 和 «in light of»。",
+     "need": [
+      {
+       "re": "expenditure",
+       "label": "用 expenditure"
+      },
+      {
+       "re": "consistent with",
+       "label": "consistent with"
+      },
+      {
+       "re": "in light of",
+       "label": "in light of"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconsistent to\\b",
+       "hint": "consistent 固定搭配介词 with"
+      },
+      {
+       "re": "\\bin the light of\\b",
+       "hint": "本单元学术固定短语用 in light of"
+      }
+     ],
+     "model": "The drop in utility expenditure is consistent with last year's energy report, but it must be interpreted in light of mild winter temperatures.",
+     "e": "consistent with 与 in light of。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "他们用两个可观测指标界定了员工留任率。",
+     "a": [
+      "They defined staff retention in terms of two observable measures.",
+      "They defined employee retention in terms of two observable indicators.",
+      "They defined retention in terms of two observable measures."
+     ],
+     "need": [
+      {
+       "re": "defin",
+       "label": "用 define"
+      },
+      {
+       "re": "in terms of",
+       "label": "in terms of"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bin term of\\b",
+       "hint": "固定用复数 in terms of"
+      },
+      {
+       "re": "\\bby terms of\\b",
+       "hint": "介词用 in，不用 by"
+      }
+     ],
+     "e": "define X in terms of Y。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Our results are consistent to previous studies on remote teams.",
+     "ins": "改正介词错误",
+     "a": [
+      "Our results are consistent with previous studies on remote teams."
+     ],
+     "need": [
+      {
+       "re": "consistent with",
+       "label": "consistent with"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconsistent to\\b",
+       "hint": "consistent 搭配 with"
+      }
+     ],
+     "e": "consistent with。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "根据第 2 段，每周远程办公两天的员工满足什么条件才会被纳入样本？",
+     "o": [
+      "在新排班制度下完成至少五个月",
+      "获得经理的非正式好评",
+      "主动放弃年度绩效评估"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 only if they completed at least five months under the revised schedule。",
+      "原文说指标不依赖经理的非正式反馈。",
+      "原文未说放弃绩效评估。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "下面哪一句在学术报告中用得<b>不对</b>？",
+     "o": [
+      "The scope of the findings are limited to teams that telecommute.",
+      "The 5% drop in expenditure was statistically significant but not of practical significance.",
+      "The pilot assessed the impact of a four-day week on response times relative to the baseline."
+     ],
+     "a": 0,
+     "why": [
+      "对，主语核心 scope 是单数，应用 is limited to。",
+      "正确。",
+      "正确。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "试点评估摘要",
+     "n": 3,
+     "prompt": "为一个企业的弹性工时试点写三句评估摘要：① 用 «assess the impact of … on … relative to …» 说明评估目的（含 headcount 或 expenditure） ② 说明结果具统计显著性但不具实际意义（用 «statistically significant» 与 «of practical significance»） ③ 用 «the scope of the findings is limited to» 或 «is consistent with» 交代适用范围或相容关系，并用到 «telecommute»。",
+     "need": [
+      {
+       "re": "assess(ed|ing)? the impact of .+ on .+ relative to",
+       "label": "① assess the impact of … on … relative to …"
+      },
+      {
+       "re": "statistically significant.+of practical significance",
+       "label": "② 统计显著但无实际意义"
+      },
+      {
+       "re": "(scope of the findings is limited to|consistent with)",
+       "label": "③ 适用范围或相容关系"
+      },
+      {
+       "re": "headcount|expenditure",
+       "label": "用到 headcount 或 expenditure"
+      },
+      {
+       "re": "telecommut",
+       "label": "用到 telecommute"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bimpact to\\b",
+       "hint": "impact 后用 on，不用 to"
+      },
+      {
+       "re": "\\brelative with\\b",
+       "hint": "relative 后用 to，不用 with"
+      },
+      {
+       "re": "\\bstatistical significant\\b",
+       "hint": "用副词 statistically significant"
+      },
+      {
+       "re": "\\bscope of the findings are\\b",
+       "hint": "单数 scope 配 is"
+      },
+      {
+       "re": "\\bconsistent to\\b",
+       "hint": "consistent 搭配 with"
+      }
+     ],
+     "model": "①The pilot assessed the impact of flexible hours on monthly expenditure relative to the prior fiscal year. ②The 3% savings were statistically significant, yet they were not of practical significance. ③The scope of the findings is limited to salaried staff who telecommute twice a week, which is consistent with earlier service-sector studies.",
+     "e": "三句分别核对评估目的、显著性区分、范围/相容与核心词。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查并修改原输入框中的评估摘要，改完再次提交。",
+     "check": [
+      "① assess the impact of X on Y relative to Z 三个介词是否完整准确",
+      "② statistically significant（副词+形容词）与 of practical significance（带 of）是否写对",
+      "③ scope is limited to（单数 is、介词 to）或 consistent with（介词 with）是否准确",
+      "④ 是否自然用到了 headcount / expenditure 与 telecommute"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "管理层简报",
+     "q": "迁移：向管理层写一句提醒，说明某项办公支出降幅与行业基准一致，但适用范围仅限于可远程办公的团队。用 «expenditure»、«consistent with» 和 «the scope of the findings is limited to»。",
+     "need": [
+      {
+       "re": "expenditure",
+       "label": "用 expenditure"
+      },
+      {
+       "re": "consistent with",
+       "label": "consistent with"
+      },
+      {
+       "re": "scope of the findings is limited to",
+       "label": "scope of the findings is limited to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bscope of the findings are\\b",
+       "hint": "scope 是单数，谓语用 is"
+      },
+      {
+       "re": "\\blimited in\\b",
+       "hint": "limited 后接 to"
+      },
+      {
+       "re": "\\bconsistent to\\b",
+       "hint": "consistent 搭配 with"
+      }
+     ],
+     "model": "The drop in office expenditure is consistent with industry benchmarks, but the scope of the findings is limited to teams that can telecommute.",
+     "e": "注意三处固定搭配。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "根据全文，为什么财务团队对 6% 的水电支出降幅持谨慎态度？",
+     "o": [
+      "试点期间恰逢暖冬，未调整天气因素可能高估节省幅度",
+      "因为公司同期裁减了员工编制",
+      "因为一次性软件升级费用被算进了水电账单"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文指出须结合 mild winter temperatures 解读。",
+      "原文说员工总编制保持不变。",
+      "原文说估算排除了软件升级费用。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了本单元的学术句型？",
+     "o": [
+      "The change was statistically significant, but not of practical significance.",
+      "The change was statistical significant, but not practical significance.",
+      "The change was statistically significant, but not in practical significance."
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "缺副词形式和介词 of。",
+      "介词应用 of，不是 in。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "C",
+     "q": "The scope of the findings are limited in office staff and consistent to prior trials.",
+     "ins": "改正这句话中的三处错误",
+     "a": [
+      "The scope of the findings is limited to office staff and consistent with prior trials.",
+      "The scope of the findings is limited to office staff and is consistent with prior trials."
+     ],
+     "need": [
+      {
+       "re": "scope of the findings is limited to",
+       "label": "is limited to"
+      },
+      {
+       "re": "consistent with",
+       "label": "consistent with"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bscope of the findings are\\b",
+       "hint": "单数 scope 配 is"
+      },
+      {
+       "re": "\\blimited in\\b",
+       "hint": "介词用 to"
+      },
+      {
+       "re": "\\bconsistent to\\b",
+       "hint": "介词用 with"
+      }
+     ],
+     "e": "is limited to 与 consistent with。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "研究设计",
+     "q": "写一句：本项研究旨在评估远程办公相对于现场办公对月度支出的影响。用 «assess the impact of … on … relative to …»、«telecommute»（或其动名词）和 «expenditure»。",
+     "need": [
+      {
+       "re": "assess(ed|ing|es)? the impact of",
+       "label": "assess the impact of"
+      },
+      {
+       "re": "telecommut",
+       "label": "用 telecommute"
+      },
+      {
+       "re": "expenditure",
+       "label": "用 expenditure"
+      },
+      {
+       "re": "relative to",
+       "label": "relative to"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bimpact to\\b",
+       "hint": "impact 后用 on"
+      },
+      {
+       "re": "\\brelative with\\b",
+       "hint": "relative 后用 to"
+      }
+     ],
+     "model": "This study aims to assess the impact of telecommuting on monthly expenditure relative to on-site work.",
+     "e": "注意 of … on … relative to …。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "运营汇报",
+     "q": "写一句：试点期间，我们在保持员工总编制不变的同时控制了运营支出。用 «headcount» 和 «expenditure»。",
+     "need": [
+      {
+       "re": "headcount",
+       "label": "用 headcount"
+      },
+      {
+       "re": "expenditure",
+       "label": "用 expenditure"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bexpenditure for\\b",
+       "hint": "某项支出常用 expenditure on"
+      }
+     ],
+     "model": "During the trial, we controlled operating expenditure while keeping total headcount unchanged.",
+     "e": "headcount 与 expenditure。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "在四天工作制试点报告中，哪项指标被用来衡量服务质量？",
+      "o": [
+       "平均解决时长和季度客户满意度评分",
+       "员工总编制和加班费",
+       "每周远程办公天数"
+      ],
+      "a": 0,
+      "why": [
+       "对，原文第 2 段明确给出这两项可观测指标。",
+       "这两项是成本与编制控制指标。",
+       "这是样本纳入条件之一，不是服务质量指标。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：回忆原文"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The report assessed the impact of training to error rates relative with the baseline.",
+      "ins": "改正两处介词错误",
+      "a": [
+       "The report assessed the impact of training on error rates relative to the baseline."
+      ],
+      "need": [
+       {
+        "re": "impact of training on error rates relative to",
+        "label": "of … on … relative to"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bimpact of \\w+ to\\b",
+        "hint": "impact 后用 on"
+       },
+       {
+        "re": "\\brelative with\\b",
+        "hint": "relative 后用 to"
+       }
+      ],
+      "e": "impact of X on Y relative to Z。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：临床评估",
+      "q": "写一句：这些发现的适用范围仅限于城市医院，但与早期区域研究一致。用 «the scope of the findings is limited to» 和 «consistent with»。",
+      "need": [
+       {
+        "re": "[Tt]he scope of the findings is limited to",
+        "label": "the scope of the findings is limited to"
+       },
+       {
+        "re": "consistent with",
+        "label": "consistent with"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bscope of the findings are\\b",
+        "hint": "scope 为单数，配 is"
+       },
+       {
+        "re": "\\blimited in\\b",
+        "hint": "介词用 to"
+       },
+       {
+        "re": "\\bconsistent to\\b",
+        "hint": "介词用 with"
+       }
+      ],
+      "model": "The scope of the findings is limited to urban hospitals, yet the results are consistent with earlier regional studies.",
+      "e": "is limited to 与 consistent with。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "To reduce office ___, the firm allowed analysts to ___ two days a week without cutting ___.",
+      "o": [
+       "expenditure / telecommute / headcount",
+       "headcount / expenditure / telecommute",
+       "telecommute / headcount / expenditure"
+      ],
+      "a": 0,
+      "why": [
+       "对，词性与搭配完全契合。",
+       "三处词性与语义均错位。",
+       "三处词性与语义均错位。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：职场备忘录"
+     },
+     {
+      "t": "c",
+      "q": "哪句正确表达了“统计上显著但没有实际意义”？",
+      "o": [
+       "The difference was statistically significant, but not of practical significance.",
+       "The difference was statistical significant, but not of practical significant.",
+       "The difference was statistically significance, but not practical significance."
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "两处词性错误。",
+       "两处词性错误且缺 of。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：数据分析"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：政策复盘",
+      "q": "写一句：这项结论仅限于固定薪水员工，且与去年的行业调查一致。用 «the scope of the findings is limited to» 和 «consistent with»。",
+      "need": [
+       {
+        "re": "[Tt]he scope of the findings is limited to",
+        "label": "the scope of the findings is limited to"
+       },
+       {
+        "re": "consistent with",
+        "label": "consistent with"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bscope of the findings are\\b",
+        "hint": "单数 scope 配 is"
+       },
+       {
+        "re": "\\blimited in\\b",
+        "hint": "介词用 to"
+       },
+       {
+        "re": "\\bconsistent to\\b",
+        "hint": "介词用 with"
+       }
+      ],
+      "model": "The scope of the findings is limited to salaried employees and is consistent with last year's industry survey.",
+      "e": "is limited to 与 consistent with。"
+     }
+    ]
+   }
+  }
+ ]
+}

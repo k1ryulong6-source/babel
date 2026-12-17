@@ -1,0 +1,242 @@
+package com.babel.tower.ui
+
+import androidx.compose.animation.core.animateIntAsState
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.style.TextOverflow
+import com.babel.tower.data.Sound
+import com.babel.tower.data.arr
+import com.babel.tower.data.obj
+import com.babel.tower.data.rows
+import com.babel.tower.data.s
+import com.babel.tower.data.strList
+import com.babel.tower.data.stripHtml
+import kotlinx.serialization.json.JsonObject
+
+/** One thing the teacher says: talk, examples (sentence, translation, what to notice), a table, wrong→right, a tip, a question. */
+data class Beat(
+    val say: String, val ex: List<List<String>> = emptyList(), val table: List<List<String>> = emptyList(),
+    val bad: List<List<String>> = emptyList(), val note: String? = null, val pause: JsonObject? = null,
+)
+
+/** A grammar point as the teacher teaches it (spec: docs/LESSON_V3.md §2.1 on the course branch). */
+data class Lecture(val title: String, val board: String, val contrast: Boolean, val beats: List<Beat>, val checks: List<JsonObject>)
+
+/** v3 `lecture` steps as they are; old v2 `teach` steps (body / ex / err / ask) become a short lecture. */
+fun lectureOf(step: JsonObject): Lecture? = when (step.s("t")) {
+    "lecture" -> Lecture(
+        step.s("title").orEmpty(), step.s("board") ?: step.s("title").orEmpty(), step.s("kind") == "contrast",
+        step.arr("beats")?.mapNotNull { it as? JsonObject }?.map { b ->
+            Beat(b.s("say").orEmpty(), b["ex"].rows(), b["table"].rows(), b["bad"].rows(), b.s("note"), b.obj("pause"))
+        }.orEmpty(),
+        step.arr("check")?.mapNotNull { it as? JsonObject } ?: listOfNotNull(step.obj("check")),
+    )
+    "teach" -> {
+        val body = step["body"].strList()
+        val ex = step["ex"].rows() + step["ex2"].rows()
+        val beats = body.mapIndexed { i, line -> Beat(line, ex = if (i == 0) ex else emptyList()) }.ifEmpty { listOf(Beat("", ex = ex)) } +
+            listOfNotNull(step["err"].rows().takeIf { it.isNotEmpty() }?.let { Beat("这几个错误最常见，对照看一下：", bad = it) })
+        Lecture(step.s("title").orEmpty(), step.s("title").orEmpty(), false, beats, listOfNotNull(step.obj("ask")))
+    }
+    else -> null
+}
+
+/** How far the learner got through a lecture: beats shown, and the answers to its pauses and checks. */
+class LectureUi {
+    var shown by mutableIntStateOf(1)
+    var phase by mutableIntStateOf(0)          // 0 = being taught, 1 = the checks after it
+    val sub = HashMap<String, StepUi>()
+    fun ui(k: String) = sub.getOrPut(k) { StepUi() }
+}
+
+/** What the main button says while a lecture is on the page; null once it is done (the page's own label then). */
+fun lectureLabel(lec: Lecture, ui: LectureUi, review: Boolean): String? {
+    val shown = if (review) lec.beats.size else ui.shown.coerceIn(1, maxOf(1, lec.beats.size))
+    val blocked = !review && ui.phase == 0 && lec.beats.getOrNull(shown - 1)?.pause != null && !ui.ui("p${shown - 1}").submitted
+    return when {
+        review -> null
+        blocked -> "先回答上面的问题"
+        ui.phase == 0 && shown < lec.beats.size -> "接着讲 · ${shown + 1}/${lec.beats.size}"
+        ui.phase == 0 && lec.checks.isNotEmpty() -> "讲完了 · 考考我"
+        ui.phase == 1 && !lec.checks.indices.all { ui.ui("c$it").submitted } -> "先答完上面的题"
+        else -> null
+    }
+}
+
+/** The main button pressed while [lectureLabel] is not null: the next beat, or on to the checks. Returns false when blocked. */
+fun lectureNext(lec: Lecture, ui: LectureUi): Boolean {
+    val shown = ui.shown.coerceIn(1, maxOf(1, lec.beats.size))
+    return when {
+        ui.phase == 0 && lec.beats.getOrNull(shown - 1)?.pause != null && !ui.ui("p${shown - 1}").submitted -> false
+        ui.phase == 0 && shown < lec.beats.size -> { ui.shown = shown + 1; true }
+        ui.phase == 0 && lec.checks.isNotEmpty() -> { ui.phase = 1; true }
+        else -> false
+    }
+}
+
+/** The back button on a lecture page: un-show the last beat first. Returns false when there is nothing left to take back. */
+fun lectureBack(ui: LectureUi): Boolean = when {
+    ui.phase == 1 -> { ui.phase = 0; true }
+    ui.shown > 1 -> { ui.shown--; true }
+    else -> false
+}
+
+/**
+ * A grammar point taught in the lesson's own panel: its key pattern, then the explanation one beat at a time (stopping
+ * to ask a question now and then), then a check or two that it was understood.
+ * [review]: read straight through, everything shown, nothing to answer (the 讲义 button).
+ */
+@Composable
+fun LectureContent(model: AppModel, lang: String, lec: Lecture, ui: LectureUi, review: Boolean, onAnswer: (Boolean) -> Unit = {}) {
+    val sfx = LocalSfx.current
+    val shown = if (review) lec.beats.size else ui.shown.coerceIn(1, maxOf(1, lec.beats.size))
+    Column(Modifier.fillMaxWidth()) {
+        if (lec.contrast) Text("对比辨析", style = pixelStyle(11f, Color(0xFF8A5A2E)))
+        Heading(lec.title)
+        if (lec.board.isNotBlank() && lec.board != lec.title) {
+            Spacer(Modifier.height(up(3)))
+            Box(Modifier.fillMaxWidth().pixelNote(Color(0xFFFFF2D2), C.Out).padding(horizontal = up(5), vertical = up(4)), contentAlignment = Alignment.Center) {
+                Text(rich(lec.board), style = bodyStyle(16f), textAlign = TextAlign.Center)
+            }
+        }
+        Spacer(Modifier.height(up(5)))
+        lec.beats.take(shown).forEachIndexed { i, b ->
+            if (i > 0) Box(Modifier.fillMaxWidth().padding(vertical = up(5)).height(up(1)).background(Color(0xFFEAD7B4)))
+            val pause = if (review) null else b.pause?.let { ui.ui("p$i") }
+            BeatView(model, lang, b, pause, review)
+            if (pause != null) LaunchedEffect(pause.submitted) { if (pause.submitted) onAnswer(pause.correct == true) }
+        }
+        if (!review && ui.phase == 1) {
+            Spacer(Modifier.height(up(6)))
+            Box(Modifier.pixelNote(Color(0xFF4FA85A), C.Out).padding(horizontal = up(4), vertical = up(1))) {
+                Text(if (lec.checks.size > 1) "讲完了，考考你（${lec.checks.size} 题）" else "讲完了，考考你", style = pixelStyle(12f, Color.White, shadow = true))
+            }
+            lec.checks.forEachIndexed { i, q ->
+                val st = ui.ui("c$i")
+                Spacer(Modifier.height(up(4)))
+                Question(q, st, lang, model)
+                if (q.s("t") != "c" && !st.submitted) {
+                    PixelButton({ evaluate(q, st); sfx?.play(if (st.correct == true) Sound.Correct else Sound.Wrong) }, Modifier.heightIn(min = up(24)), enabled = st.text.isNotBlank() || st.order.isNotEmpty(), pal = Pal.Orange) {
+                        Text("检查", style = pixelStyle(13f, Color.White, shadow = true))
+                    }
+                }
+                if (st.submitted) { Spacer(Modifier.height(up(3))); Feedback(q, st, lang, i, null) }
+                LaunchedEffect(st.submitted) { if (st.submitted) onAnswer(st.correct == true) }
+            }
+        }
+    }
+}
+
+/** One beat: what the teacher says, then its examples, table, wrong→right pairs, tip, and a question if it stops to ask. */
+@Composable
+private fun BeatView(model: AppModel, lang: String, b: Beat, pause: StepUi?, review: Boolean) {
+    val sfx = LocalSfx.current
+    if (b.say.isNotBlank()) Text(rich(b.say), style = bodyStyle(15f).copy(lineHeight = bodyStyle(15f).fontSize * 1.55f))
+    if (b.ex.isNotEmpty()) {
+        Spacer(Modifier.height(up(4)))
+        Column(Modifier.fillMaxWidth().pixelNote(Color.White, C.Out).padding(horizontal = up(4), vertical = up(3))) {
+            b.ex.forEachIndexed { i, row ->
+                if (i > 0) Spacer(Modifier.height(up(3)))
+                Row(verticalAlignment = Alignment.Top) {
+                    SpeakButton { model.speaker.say(stripHtml(row.getOrElse(0) { "" }), lang) }
+                    Spacer(Modifier.width(up(4)))
+                    Column(Modifier.weight(1f).padding(top = up(1))) {
+                        Text(rich(row.getOrElse(0) { "" }), style = bodyStyle(16f))
+                        row.getOrNull(1)?.takeIf { it.isNotBlank() }?.let { Text(rich(it), style = bodyStyle(12f, C.Sub)) }
+                        row.getOrNull(2)?.takeIf { it.isNotBlank() }?.let {
+                            Row(Modifier.padding(top = up(1)), verticalAlignment = Alignment.Top) {
+                                Box(Modifier.pixelNote(Color(0xFFF2A93A), C.Out).padding(horizontal = up(2))) { Text("看点", style = pixelStyle(9f, Color.White, shadow = true)) }
+                                Spacer(Modifier.width(up(2)))
+                                Text(rich(it), style = bodyStyle(12f, Color(0xFF8A5A2E)), modifier = Modifier.weight(1f))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (b.table.isNotEmpty()) {
+        Spacer(Modifier.height(up(4)))
+        val cols = b.table.maxOf { it.size }
+        Column(Modifier.fillMaxWidth().pixelNote(Color.White, C.Out)) {
+            b.table.forEachIndexed { r, row ->
+                Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).background(if (r == 0) Color(0xFFF6DAA8) else if (r % 2 == 0) Color(0xFFFFF8EA) else Color.White)) {
+                    for (c in 0 until cols) {
+                        if (c > 0) Box(Modifier.width(up(1)).fillMaxHeight().background(Color(0xFFEAD7B4)))
+                        Text(rich(row.getOrElse(c) { "" }), style = if (r == 0) pixelStyle(12f) else bodyStyle(14f), modifier = Modifier.weight(1f).padding(horizontal = up(3), vertical = up(2)))
+                    }
+                }
+            }
+        }
+    }
+    if (b.bad.isNotEmpty()) {
+        Spacer(Modifier.height(up(4)))
+        b.bad.forEach { e ->
+            Column(Modifier.fillMaxWidth().padding(vertical = up(2))) {
+                Text("✗ " + stripHtml(e.getOrElse(0) { "" }), style = bodyStyle(15f, C.Bad).copy(textDecoration = TextDecoration.LineThrough))
+                Text("✓ " + stripHtml(e.getOrElse(1) { "" }), style = bodyStyle(15f, C.Good))
+                e.getOrNull(2)?.takeIf { it.isNotBlank() }?.let { Text(rich(it), style = bodyStyle(12f, C.Sub)) }
+            }
+        }
+    }
+    b.note?.takeIf { it.isNotBlank() }?.let {
+        Spacer(Modifier.height(up(4)))
+        Row(Modifier.fillMaxWidth().pixelNote(Color(0xFFFFF2A8), C.Out).padding(horizontal = up(4), vertical = up(3)), verticalAlignment = Alignment.Top) {
+            Text("贴士", style = pixelStyle(11f, Color(0xFFB0641A)))
+            Spacer(Modifier.width(up(3)))
+            Text(rich(it), style = bodyStyle(13f), modifier = Modifier.weight(1f))
+        }
+    }
+    if (pause != null && b.pause != null) {
+        Spacer(Modifier.height(up(5)))
+        Box(Modifier.pixelNote(Color(0xFF4F7BD8), C.Out).padding(horizontal = up(4), vertical = up(1))) { Text("想一想", style = pixelStyle(11f, Color.White, shadow = true)) }
+        Spacer(Modifier.height(up(3)))
+        Question(b.pause, pause, lang, model)
+        if (b.pause.s("t") != "c" && !pause.submitted) {
+            PixelButton({ evaluate(b.pause, pause); sfx?.play(if (pause.correct == true) Sound.Correct else Sound.Wrong) }, Modifier.heightIn(min = up(24)), enabled = pause.text.isNotBlank(), pal = Pal.Orange) {
+                Text("检查", style = pixelStyle(13f, Color.White, shadow = true))
+            }
+        }
+        if (pause.submitted) { Spacer(Modifier.height(up(3))); Feedback(b.pause, pause, lang, 0, null) }
+    }
+}
