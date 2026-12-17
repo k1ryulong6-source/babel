@@ -122,10 +122,10 @@ fun needsAnswer(q: JsonObject?, s: StepUi) = q != null && !s.submitted
 @Composable
 fun LessonScreen(
     model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int = 0,
-    exitOnly: Boolean = false, onExitQuiz: () -> Unit = {}, onRestart: () -> Unit = {},
+    exitOnly: Boolean = false, onExitQuiz: () -> Unit = {}, onRestart: () -> Unit = {}, preset: Lesson? = null,
 ) {
-    var lesson by remember { mutableStateOf<Lesson?>(null) }
-    LaunchedEffect(unit.id, index) { lesson = model.repo.loadUnit(unit)?.lessons?.getOrNull(index) }
+    var lesson by remember { mutableStateOf(preset) }
+    LaunchedEffect(unit.id, index) { if (preset == null) lesson = model.repo.loadUnit(unit)?.lessons?.getOrNull(index) }
     val l = lesson
     // the storey this lesson builds, close up, behind the page: the course of bricks grows as the lesson goes on
     val world = rememberWorld()
@@ -168,7 +168,7 @@ private fun LessonBody(
     }
     val step = steps[page]
     val st = states[page]
-    val q = questionOf(step)
+    val q = if (lectures[page] != null) null else questionOf(step)
 
     val units = model.units(lang)
     val floorIdx = units.indexOfFirst { it.id == unit.id }.coerceAtLeast(0)
@@ -188,23 +188,14 @@ private fun LessonBody(
     val progress = (page + if (q == null || st.submitted) 1 else 0).toFloat() / steps.size
     LaunchedEffect(progress) { world.build = slot to progress.toDouble() }
 
-    notes?.let { k ->
-        val i = lecturePages[k]
-        LectureView(
-            model, lang, lectures[i]!!, lectureUis[i], lesson.title, "讲义 · ${k + 1}/${lecturePages.size}",
-            onClose = { notes = null }, onBack = { if (k > 0) notes = k - 1 else notes = null },
-            onDone = { notes = if (k + 1 < lecturePages.size) k + 1 else null }, review = true,
-        )
-        return
-    }
-    lectures[page]?.let { lec ->
-        LectureView(
-            model, lang, lec, lectureUis[page], lesson.title, "老师讲课 · ${page + 1}/${steps.size}",
-            onClose = onClose, onBack = if (page > 0) ({ page-- }) else null,
-            onDone = { if (page == steps.size - 1) onFinish(lesson) else { page++; sfx?.play(Sound.Step) } },
-            doneLabel = if (page == steps.size - 1) "砌上这块砖" else "去练习",
-        )
-        return
+    // a lecture on this page (or, from the 讲义 button, one read back): taught in the same panel, beat by beat
+    val review = notes != null
+    val lecPage = notes?.let { lecturePages[it] } ?: page
+    val lec = lectures[lecPage]
+    val lui = lectureUis[lecPage]
+    val lecScroll = rememberScrollState()
+    LaunchedEffect(lecPage, review, lui.shown, lui.phase, lui.sub.values.count { it.submitted }) {
+        if (lec != null && !review && (lui.shown > 1 || lui.phase == 1)) lecScroll.animateScrollTo(lecScroll.maxValue)
     }
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
         // close, the lesson's sign and the skip brick over the sky; the storey shows through below them
@@ -214,7 +205,7 @@ private fun LessonBody(
             Box(Modifier.weight(1f), contentAlignment = Alignment.TopCenter) {
                 Column(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(3), bottom = up(5)), horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    Text("${page + 1} / ${steps.size}", style = pixelStyle(11f, Color(0xFFFFE6B8), shadow = true))
+                    Text(notes?.let { "讲义 · ${it + 1}/${lecturePages.size}" } ?: "${page + 1} / ${steps.size}", style = pixelStyle(11f, Color(0xFFFFE6B8), shadow = true))
                 }
             }
             Spacer(Modifier.width(up(4)))
@@ -234,18 +225,19 @@ private fun LessonBody(
             val line = when {
                 answered && (q?.s("t") == "free" || q?.s("t") == "write") -> mentorLine(lang, ok, page).first to (if (ok) "要点都写到了！" else "对照要点再看看。")
                 answered -> mentorLine(lang, ok, page)
-                step.s("t") == "teach" -> (step.s("title") ?: sectionOf(step).label) to ""
+                step.s("t") == "teach" || step.s("t") == "lecture" -> (step.s("title") ?: sectionOf(step).label) to ""
                 else -> promptFor(q) to ""
             }
             world.foremanSays(line.first, line.second)
         }
         Spacer(Modifier.height(up(70)))
-        key(page) {
+        key(page, notes) {
             Column(Modifier.weight(1f).padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(5))) {
-                Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = up(5))) {
+                Column(Modifier.fillMaxSize().verticalScroll(if (lec != null) lecScroll else rememberScrollState()).padding(horizontal = up(5))) {
                     Spacer(Modifier.height(up(2)))
-                    SectionWindow(step, page, steps.size) {
-                        StepContent(step, st, states, steps, lang, model)
+                    SectionWindow(steps[lecPage], lecPage, steps.size) {
+                        if (lec != null) LectureContent(model, lang, lec, lui, review) { world.react(it) }
+                        else StepContent(step, st, states, steps, lang, model)
                     }
                     if (q != null && st.submitted) {
                         Spacer(Modifier.height(up(4)))
@@ -260,7 +252,13 @@ private fun LessonBody(
             Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(5), end = up(5), top = up(4), bottom = up(3)),
             horizontalArrangement = Arrangement.spacedBy(up(4)),
         ) {
-            PixelButton({ if (page > 0) page-- }, Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = page > 0) {
+            PixelButton({
+                when {
+                    review -> notes = notes!!.let { if (it > 0) it - 1 else null }
+                    lec != null && lectureBack(lui) -> {}
+                    page > 0 -> page--
+                }
+            }, Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = review || page > 0 || (lec != null && (lui.shown > 1 || lui.phase == 1))) {
                 PxIcon("back")
             }
             val last = page == steps.size - 1
@@ -272,7 +270,10 @@ private fun LessonBody(
                 q?.s("t") == "o" -> st.order.size == q["p"].strList().size
                 else -> st.text.isNotBlank()
             }
+            val lecLabel = if (lec != null && !review) lectureLabel(lec, lui, false) else null
             val label = when {
+                review -> if (notes!! + 1 < lecturePages.size) "下一份讲义" else "看完了"
+                lecLabel != null -> lecLabel
                 waiting && isChoice -> "选一个答案"
                 waiting -> "检查"
                 last && exitOnly -> "交卷"
@@ -282,6 +283,8 @@ private fun LessonBody(
             BrickButton(
                 {
                     when {
+                        review -> notes = notes!!.let { if (it + 1 < lecturePages.size) it + 1 else null }
+                        lecLabel != null -> if (lectureNext(lec!!, lui)) sfx?.play(Sound.Page)
                         waiting && q != null -> { evaluate(q, st); sfx?.play(if (st.correct == true) Sound.Correct else Sound.Wrong) }
                         last && exitOnly -> {
                             val qs = steps.indices.filter { questionOf(steps[it]) != null }
@@ -291,7 +294,8 @@ private fun LessonBody(
                         else -> { page++; sfx?.play(Sound.Step) }
                     }
                 },
-                Modifier.weight(1f).heightIn(min = up(32)), enabled = canCheck, frame = if (last && !waiting) "green" else "orange",
+                Modifier.weight(1f).heightIn(min = up(32)), enabled = if (review) true else if (lecLabel != null) !lecLabel.startsWith("先") else canCheck,
+                frame = if (!review && lecLabel == null && last && !waiting) "green" else "orange",
             ) { Text(label, style = pixelStyle(16f, Color.White, shadow = true)) }
         }
     }
@@ -310,7 +314,7 @@ private fun LessonBody(
 private data class Sec(val label: String, val color: Color, val light: Color, val dark: Color)
 
 private fun sectionOf(step: JsonObject): Sec {
-    val act = step.s("act") ?: when (step.s("t")) { "teach" -> "理解"; else -> "练习" }
+    val act = step.s("act") ?: when (step.s("t")) { "teach", "lecture" -> "理解"; else -> "练习" }
     return when (step.s("sec")) {
         "retrieve" -> Sec(act, Color(0xFF4F7BD8), Color(0xFF86A8F0), Color(0xFF2E54A8))
         "input" -> Sec(act, Color(0xFF4FA85A), Color(0xFF8FE08A), Color(0xFF2E7A3E))

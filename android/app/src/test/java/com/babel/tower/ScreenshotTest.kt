@@ -185,7 +185,7 @@ class ScreenshotTest {
     @Test fun lessonTeach() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
         set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 9) }
-        until(10_000) { rule.onAllNodesWithText("老师讲课", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        until(10_000) { rule.onAllNodesWithText("10 / ", substring = true).fetchSemanticsNodes().isNotEmpty() }
         settle(1500)
         shot("08_lesson_teach")
     }
@@ -200,30 +200,34 @@ class ScreenshotTest {
       ],
       "check":[{"t":"c","q":"自我介绍时，哪句最自然？","o":["私はリンです。","私はリンさんです。","リンは私です。"],"a":0,"why":["对，话题是“我”，说自己不加さん。","说自己不加さん。","这样说意思变成“林就是我”，像在回答“谁是林？”"]}]}"""
 
+    /** A lesson whose first page is the sample lecture, followed by an ordinary question. */
+    private fun lectureLesson(): Lesson {
+        val raw = """{"steps":[$SAMPLE,{"t":"c","sec":"practice","q":"「我是学生」","o":["私は学生です。","私が学生です。"],"a":0}]}"""
+        return Lesson("ja-1.1", "はじめまして", kotlinx.serialization.json.Json.parseToJsonElement(raw) as kotlinx.serialization.json.JsonObject)
+    }
+
     @Test fun lecture() {
-        val m = model()
-        val lec = com.babel.tower.ui.lectureOf(kotlinx.serialization.json.Json.parseToJsonElement(SAMPLE) as kotlinx.serialization.json.JsonObject)!!
-        val ui = com.babel.tower.ui.LectureUi()
-        set(m) { com.babel.tower.ui.LectureView(m, "ja", lec, ui, "はじめまして", "老师讲课 · 9/35", {}, {}, {}, doneLabel = "去练习") }
+        val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
+        set(m) { LessonScreen(m, u, 0, {}, {}, preset = lectureLesson()) }
         settle(2000)
         shot("30_lecture_1")
-        ui.shown = 2; settle(1500)
+        rule.onNodeWithText("接着讲", substring = true).performClick(); settle(1500)
         shot("31_lecture_table")
-        ui.shown = 3; settle(1500)
+        rule.onNodeWithText("接着讲", substring = true).performClick(); settle(1500)
         rule.onNodeWithText("こちらは山田先生です。").performScrollTo().performClick(); settle(1500)
         shot("32_lecture_pause")
-        ui.shown = 4; ui.phase = 1; settle(1500)
+        rule.onNodeWithText("接着讲", substring = true).performClick(); settle(800)
+        rule.onNodeWithText("讲完了 · 考考我").performClick(); settle(1200)
         rule.onNodeWithText("私はリンです。").performScrollTo().performClick(); settle(1500)
         shot("33_lecture_check")
     }
 
     @Test fun lectureNotes() {
-        val m = model()
-        val lec = com.babel.tower.ui.lectureOf(kotlinx.serialization.json.Json.parseToJsonElement(SAMPLE) as kotlinx.serialization.json.JsonObject)!!
-        m.progress.setLanguage("en")
-        set(m) { com.babel.tower.ui.LectureView(m, "en", lec, com.babel.tower.ui.LectureUi(), "Hello!", "讲义 · 1/3", {}, {}, {}, review = true) }
-        settle(2000)
-        shot("34_lecture_notes_en")
+        val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
+        set(m) { LessonScreen(m, u, 0, {}, {}, preset = lectureLesson(), startPage = 1) }
+        settle(1500)
+        rule.onNodeWithContentDescription("讲义").performClick(); settle(1500)
+        shot("34_lecture_notes")
     }
 
     @Test fun lessonTranslate() {

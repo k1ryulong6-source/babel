@@ -215,14 +215,6 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             birds.clear()
             return
         }
-        if (place == "classroom") {
-            // the teacher by the board; the pet listens from the front row
-            val role = when (st.lang) { "ja" -> "sensei"; "es" -> "profe"; else -> "teacher" }
-            actors.add(Actor("teacher", role, Pose(tool = "pointer"), x = 28.0, dir = 1).apply { fy = 149.0 })
-            actors.add(Actor("pet", pet = C.pet, x = 160.0, dir = -1, sp = .008, st = "sit", t = 6000.0).apply { lo = 150.0; hi = 176.0; fy = 151.0 })
-            birds.clear()
-            return
-        }
         if (place == "studyroom") {
             // the reading room: someone wanders with a book, someone browses the shelves, the pet naps on its cushion
             val (r, _) = C.ramp[1]
@@ -442,16 +434,6 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
             if (a.role == "kid") aa = if (leg % 2 == 1) 4f to -7f else 2f to -5f
             if (a.x > 214 || a.x < -18) { a.dir *= -1; a.x = a.x.coerceIn(-18.0, 214.0) }
             a.lf = fr
-        } else if (a.k == "teacher") {
-            // talking: points at the board, mouth moving; otherwise rests the pointer and nods now and then
-            dir = 1; tool = "pointer"
-            if (now < talkUntil) {
-                val b = floor(now / 520).toInt()
-                aa = if (b % 3 == 0) 5f to -9f else 6f to -13f; mouth = fr % 3 != 0; nod = if (b % 5 == 4) 1 else 0
-            } else {
-                aa = 4f to -6f; nod = if (floor(now / 2600).toInt() % 4 == 3) 1 else 0
-            }
-            if (cheer > 0) { front = true; happy = true; aa = 6f to -13f; bb = -5f to -13f; tool = null; dy = -(fr % 2) * 2.0 }
         } else if (a.k == "mason") {
             if (cheer > 0) { front = true; happy = true; aa = 6f to -13f; bb = -5f to -13f; dy = -(fr % 2) * 2.0 }
             else if (worry > 0) { front = true; aa = 2f to -14f; nod = 1; tool = null; if (fr % 5 == 0 && fr != a.lf) emit(a.x + 5, a.y - 26, "sweat", hc("#7FD4F0"), .01, -.01, 400.0); a.lf = fr }
@@ -746,7 +728,7 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         stepRepair()
         overlays.removeAll { it.kind != Overlay.HOLD && now - it.t > (if (it.kind == Overlay.SAY) 2300 else if (it.kind == Overlay.PLUS) 1200 else 2400) }
         if (trip != null) { drawTrip(wh); stepParts(dt); return }
-        if (place == "kilnroom" || place == "studyroom" || place == "classroom") { drawRoom(dt, wh); stepParts(dt); return }
+        if (place == "kilnroom" || place == "studyroom") { drawRoom(dt, wh); stepParts(dt); return }
         drawSky(st.lang, 0.0)
         for (b in birds) {
             b.x += b.v * dt; b.y += b.vy * dt
@@ -801,15 +783,6 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         val l = st.lang
         val top = h5(cam)
         val study = place == "studyroom"
-        if (place == "classroom") {
-            draw(img("c_room_$l"), 0.0, top, 195.0, 180.0)
-            var yy = top + 180
-            val floor = img("k_bench")
-            while (yy < wh) { draw(floor, 0.0, yy, 195.0, 48.0); yy += 48 }
-            val items = actors.sortedBy { actorPos(it); it.y }
-            for (a in items) drawActor(a, dt, wh)
-            return
-        }
         val rh = if (study) 240.0 else 210.0
         draw(img(if (study) "s_room_$l" else "k_room_$l"), 0.0, top, 195.0, rh)
         var y = top + rh
@@ -842,10 +815,6 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         val items = actors.sortedBy { actorPos(it); it.y }
         for (a in items) drawActor(a, dt, wh)
     }
-
-    /** The teacher in the classroom talks (points at the board, mouth moving) for [ms]. */
-    private var talkUntil = 0.0
-    fun talk(ms: Double) { talkUntil = now + ms }
 
     /** The foreman (the mason on the storey) says something; it stays until replaced. */
     fun foremanSays(a: String, b: String) {
@@ -1027,7 +996,6 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
         }
         for (bd2 in birds) if (hypot(bd2.x - x, bd2.y - y) < 14) { birds.forEach { it.vy = -.05; it.v = .05 }; onSound("bird"); return }
         if (place != "tower") {
-            if (place == "classroom") return
             val top = if (place == "kilnroom" || place == "studyroom") cam - 20 else G + 8 - 150 + cam
             if (y > top + 40 && y < top + 150 && abs(x - CX) < 60) { onSound("ui_brick"); sign(if (place == "kiln" || place == "kilnroom") "砖窑" else "书房", if (place == "kiln" || place == "kilnroom") "新词在这里烧成砖" else "读文章、查词的地方") }
             return
