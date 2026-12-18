@@ -1,4 +1,4 @@
-# 西班牙语全程课程规划（v0.2，主笔：Claude；Gemini 评分审改后修订）
+# 西班牙语全程课程规划（v1.0 正式版，主笔：Claude；Gemini 两轮评分审改）
 
 2026-12-18 用户：「把西语的课纲重新写一下。」本文取代现有西语五个学期（es.1–es.5，36 单元，课纲 docs/ES1–ES5_PLAN.md）的结构，体例照英语课纲 docs/EN_COURSE.md（v0.3）。课时格式一律按 docs/LESSON_V3.md（老师讲课式，一课最多 2 个语法点）。
 
@@ -15,9 +15,9 @@
 1. 主线按欧标等级逐级往上（Pre-A1 → C2），再加一学期文学与经典西语，和日语「母语级＋文学古典」、英语 en.9 对齐。
 2. 考试是支线，不是主线。DELE／SIELE 做成可选的「考试专项」，学到对应等级后解锁。
 3. 一课最多两个语法点（v3），西语动词变位多，变位表单独占课，不和用法挤在一课。
-6. 发音不单独拖两周：es.0 只用 1 个单元讲发音核心，第一周就能开口说整句；清浊、软化、seseo 等拆成「发音微训」插进后面的课。
 4. 学习者是中国成年人，多数没学过西语，但大多学过英语。所以零基础部分写全，并且在讲课里利用英语知识（同源词、和英语的相同与不同），但不以懂英语为前提。
 5. 语法点分级参考塞万提斯学院《课程计划》（PCIC）的等级划分（只参考等级，不照抄其文本）。
+6. 发音不单独拖两周：es.0 只用 1 个单元讲发音核心，第一周就能开口说整句；清浊、软化、seseo 等拆成「发音微训」插进后面的课。
 
 ## 1. 全程路线
 
@@ -36,7 +36,7 @@
 | es.8 | C1 · 学术、职业与新闻 | C1 | 8,000 | DELE C1 | 公文与法律、学术表达、论证阅读、评论、演讲、语气的细微差别 |
 | es.9 | C2 · 母语级 | C2 | 10,000 | DELE C2 | 语域、言外之意、俚语、习语与典故、幽默、各地西语、编辑文风 |
 | es.10 | 文学与经典西语 | C2+ | 10,000＋约 300 文学古词 | — | 小说叙事、19 世纪小说、诗律、黄金世纪西语、《堂吉诃德》、黄金世纪诗歌戏剧、西语简史 |
-| es.T | 考试专项（支线，可选） | B1–C1 | — | DELE B1／B2（先做）、C1 与 SIELE（以后定） | 新写 |
+| es.T | 考试专项（支线，可选） | B1–C1 | — | 先做 DELE B1／B2，其次 SIELE，再定 DELE C1／C2 | 新写 |
 
 基准口音和用法：西班牙半岛西语为主（保留 vosotros，app 的 TTS 用 es-ES），拉美的差别从第一学期起随讲随提（0.2.2 seseo 和 ustedes、2.5.1 完成时用法、3.5.5 拉美日常词），es.7.5 和 es.9.7 专门讲。
 
@@ -61,14 +61,14 @@
 
 | 单元 | 1 | 2 | 3 | 4 | 5 | 6 阅读 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.1 不规则现在时（二） | tener、venir、decir 的双重不规则（词根变化＋-go）／oír | -zco 动词（conocer, conducir, traducir）／-uir 动词（construir, incluir） | saber 和 conocer（sé／conozco：会、知道和认识） | ser, ir, estar, dar 等单音节动词／现在时不规则总表 | hacer, poner, salir 的常用搭配（hacer la compra, poner la mesa, salir con） | 新室友 |
+| 1.1 不规则现在时（二） | tener、venir、decir 的双重不规则（词根变化＋-go）／oír | -zco 动词（conocer, conducir, traducir）／-uir 动词（construir, incluir） | saber 和 conocer（sé／conozco：会、知道和认识） | ser, ir, estar, dar, ver 等完全或高度不规则的动词／现在时不规则总表 | hacer, poner, salir 的常用搭配（hacer la compra, poner la mesa, salir con） | 新室友 |
 | 1.2 自反动词与作息 | 自反动词变位和代词位置（me levanto, te duchas） | 自反和非自反（lavar／lavarse, llamar／llamarse, ir／irse） | 作息叙述：primero, luego, después／antes de、después de + 不定式 | 时间段 por la mañana／de la mañana／a mediodía | 频率和时长：dos veces a la semana／tardar en + 不定式 | 一个人的一天 |
 | 1.3 描述人和物 | ser + 外貌性格／estar + 情绪状态 | ser 和 estar 意思不同的形容词（ser listo／estar listo, ser aburrido／estar aburrido） | 形容词的阴阳规则（-o／-a, -e, 辅音结尾, 国籍形容词 español／española） | 颜色和衣服／形容词短尾 buen, mal, gran, primer | llevar 表穿戴和描述衣着 | 寻人启事 |
 | 1.4 吃喝与购物 | 可数和不可数／量词 un kilo de, una botella de, un trozo de | mucho／poco／bastante／demasiado：作形容词（变性数）和副词（不变） | 大数 100–1.000.000 和价格（cien／ciento, quinientos, mil, un millón de） | 点餐和购物的套话（¿Qué le pongo? Para mí… ¿Cuánto es?） | 直接宾语代词 lo／la／los／las 入门（¿El vestido? Lo quiero en azul.） | 菜单和购物清单 |
 | 1.5 比较 | más／menos … que | tan … como／tanto（-a, -os, -as）… como | mejor, peor, mayor, menor | 最高级 el más … de／绝对最高级 -ísimo | igual que, el mismo que, diferente de | 两个城市 |
 | 1.6 义务、能力与天气 | tener que／hay que／deber | poder（能力、许可、请求）和 saber + 不定式（学会的技能）的区别 | 天气：hace calor／hay niebla／está nublado／llueve | estar + 副动词（进行时）／不规则副动词（leyendo, durmiendo, pidiendo） | 进行时和一般现在时（西语进行时比英语、中文的「在」都用得少） | 天气预报与周末计划 |
 | 1.7 代词和限定词 | 介词后的代词（para mí, contigo, conmigo） | algo／nada, alguien／nadie, algún／ningún／双重否定（No veo a nadie） | todo, otro（不说 un otro）, cada, varios | 物主代词长式 mío／tuyo／suyo（Es mío／un amigo mío） | 间接宾语代词 me／te／le／nos／os／les／同类动词 interesar, molestar, doler | 一次搬家 |
-| 1.8 A1 综合 · 现在完成时入门 | 现在完成时 he／has／ha + 分词（今天、这周发生的事） | 不规则分词（hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto） | 完成时 + ya／todavía no／alguna vez／nunca（经历） | 打电话、发短信、写便条（¿De parte de quién?） | A1 错句诊所（ser／estar、性数一致、gustar 的主语、多余的主语代词） | 学期复习：一封感谢信 |
+| 1.8 A1 综合 · 现在完成时入门 | 现在完成时 he／has／ha + 分词（今天、这周发生的事） | 不规则分词（hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto） | 完成时 + ya／todavía no／alguna vez／nunca（经历） | 打电话、发短信、写便条（¿De parte de quién?） | A1 错句诊所（ser／estar、自反代词的位置、muy／mucho、完成时的不规则分词） | 学期复习：一封感谢信 |
 
 ### es.2 A2（一）· 讲过去
 
@@ -77,7 +77,7 @@
 | 2.1 简单过去时（规则） | -ar 动词简单过去时（pretérito indefinido）变位／重音决定意思（hablo／habló） | -er、-ir 动词变位／拼写变化 -car, -gar, -zar（busqué, llegué, empecé） | 时间标记 ayer, anoche, el año pasado, hace + 时间, en 2019 | 过去叙事的时间连接词（al día siguiente, más tarde, entonces, al cabo de） | 讲周末（口语微训：听辨 -o／-ó 的重音） | 托莱多的一天 |
 | 2.2 简单过去时（不规则） | ser 和 ir 同形（fui, fue）／dar, ver | 强变化词根（一）u 组：tuve, estuve, pude, puse, supe | 强变化词根（二）i 组和 j 组：hice, quise, vine／dije, traje, conduje（-jeron） | 第三人称词根变 e → i, o → u（pidió, durmió）／i → y（leyó, oyó, construyó） | 生平叙述：nació, se casó, murió, en los años ochenta | 一篇名人小传 |
 | 2.3 未完成过去时 | 变位（只有 ser, ir, ver 不规则） | 过去的习惯／soler + 不定式 | 过去的描述：人、地方、天气、钟点（Era…, Hacía…, Eran las…） | antes … ahora …／ya no／todavía | estaba + 副动词（过去进行） | 外婆家的老房子 |
-| 2.4 两种过去时 | 背景和事件（Hacía sol cuando salimos） | 被打断的动作／mientras 和 cuando | 同一个动词两种过去时意思不同（conocí／conocía, supe／sabía, quise／quería, pude／podía） | 讲故事：un día, de repente, en ese momento, al final／有明确时长的用简单过去（Viví allí tres años） | 无人称 haber 的各个时态：había（背景存在）和 hubo（事件发生：Hubo un accidente）／habrá, ha habido（单数，不说 habían muchos） | 一次小事故 |
+| 2.4 两种过去时 | 背景和事件（Hacía sol cuando salimos） | 被打断的动作／mientras 和 cuando | 同一个动词两种过去时意思不同（conocí／conocía, supe／sabía, quise／quería, pude／podía） | 讲故事：un día, de repente, en ese momento, al final／有明确时长的用简单过去（Viví allí tres años） | 无人称 haber 的各个时态：había（背景存在）和 hubo（事件发生：Hubo un accidente）／ha habido（永远用单数，不说 habían muchos；habrá 只预告，3.1.2 正式讲） | 一次小事故 |
 | 2.5 三种过去时 | 现在完成和简单过去（西班牙：hoy／esta semana 用完成；拉美多用简单过去） | 经历和结果用完成时，已结束的时段用简单过去 | 三种过去时综合选择（时间标记总表） | llevar + 时间 + 副动词／desde hace／hace … que | A2 听说微训：讲最近发生的一件事 | 在马德里的第一周 |
 | 2.6 宾格与与格代词 | 直接宾语代词进阶／指人的宾语前加 a（Veo a María） | 间接宾语代词和重复的 le（Le di el libro a Ana） | 双代词 me lo, te la, se lo（le／les → se） | 代词位置：动词前，或接在不定式、副动词后（lo quiero ver／quiero verlo） | leísmo 和 lo／le 的地区差别（认读为主） | 生日礼物 |
 | 2.7 por、para 与介词 | para：目的、对象、期限、方向、观点 | por：原因、经过、途径、交换、时间段、频率 | por 和 para 对比 | 动词＋固定介词（pensar en, soñar con, depender de, acordarse de, enamorarse de） | 介词＋不定式：al + 不定式（Al llegar…）, sin + 不定式, por + 不定式（Por llegar tarde…）, para + 不定式 | 一张写给房东的便条 |
@@ -87,7 +87,7 @@
 
 | 单元 | 1 | 2 | 3 | 4 | 5 | 6 阅读 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.1 将来时 | 规则将来时变位 | 不规则将来（tendré, podré, haré, diré, saldré, vendré, querré, sabré, pondré） | 将来时、ir a + 不定式、现在时表将来的对比 | 将来时表对现在的推测（¿Dónde estará? Tendrá treinta años.） | dentro de, para + 时间／si + 现在时, 将来时（真实条件） | 十年后的我 |
+| 3.1 将来时 | 规则将来时变位 | 不规则将来（tendré, podré, haré, diré, saldré, vendré, querré, sabré, pondré）／无人称 habrá（Habrá mucha gente） | 将来时、ir a + 不定式、现在时表将来的对比 | 将来时表对现在的推测（¿Dónde estará? Tendrá treinta años.） | dentro de, para + 时间／si + 现在时, 将来时（真实条件） | 十年后的我 |
 | 3.2 条件式 | 条件式变位（不规则词根同将来时） | 礼貌请求：¿Podría…? ¿Le importaría…? Me gustaría… | 建议：Deberías…／Yo que tú…／Yo en tu lugar… | 条件式表对过去的推测（Serían las tres） | 条件式表过去的将来（Me dijo que vendría；转述在 5.2 系统讲） | 一封求助邮件 |
 | 3.3 肯定命令式 | tú 形式（规则同第三人称现在时）／8 个不规则（ten, ven, pon, sal, haz, di, ve, sé） | usted／ustedes 形式：借第一人称现在时词根＋换元音（hablo → hable, tengo → tenga） | vosotros 形式（-ad, -ed, -id）／拉美用 ustedes | 命令式＋代词（dímelo, siéntate, sentaos）和加重音符号的规则 | 命令式的语用：请求、指令、邀请、让对方别客气（Pasa, pasa） | 奶奶的菜谱 |
 | 3.4 否定命令式与禁止 | 否定命令式：和 usted 形式同一条规律（借第一人称词根＋换元音：no hables, no comas, no tengas） | 否定命令式的不规则（no vayas, no seas, no hagas, no digas） | 否定命令＋代词前置（no me lo digas） | 禁止和规定：Prohibido + 不定式, No se puede…, Hay que…／a + 不定式（¡A comer!） | 指令语篇：说明书、告示、操作指南 | 合租公约 |
@@ -197,7 +197,8 @@
 | --- | --- | --- | --- |
 | DELE B1 | 阅读、听力、写作、口语各 1–2 单元＋模拟冲刺（6 单元） | 学完 es.5 | 新写；讲题型和解题思路，例文按 B1 词汇 |
 | DELE B2 | 同上，加限时和评分标准解读（8 单元） | 学完 es.7 | 新写 |
-| DELE C1／C2、SIELE | 以后再定 | — | — |
+| SIELE | 以后定（排在 DELE B1／B2 之后先做） | 学完 es.7 | 新写；机考题型，听力涵盖各地口音 |
+| DELE C1／C2 | 以后再定 | — | — |
 
 考试专项的讲课部分写「解题思路讲解」，题目按 DELE 题型自编，不使用塞万提斯学院的真题原文（版权）。
 
@@ -279,12 +280,12 @@
 6. 核心词要在本学期词册里，缺的先补词库再写课。
 7. 听说贯穿全程：每课例句和每篇阅读课文配 TTS；每单元第 6 课至少 1 道听音作答题；新变位出现时顺带讲重音（hablo／habló、cantara／cantará）；在 A2（2.1.5、2.5.5）、B1（4.7.5、5.1.5）穿插显性听说微训。express 题里至少 1 道口头复述或回应。
 8. 写作逐级加量：单元复习的 write 题，A1 写 30–50 词，A2 写 60–80 词，B1 写 120–150 词，B2 写 200–250 词，C1 以上写 300 词以上。期末综合单元的前几课优先用「错句诊所」形式组织，不机械重讲。
-9. 变位表：每个新时态的形式课都要给完整变位表 `table`，标出重音位置和拼写变化；不规则动词按规律分组，不一次列几十个。词根变化动词（0.8、1.1）和 -ir 词根变化的虚拟式（4.1.5）要画出「靴子模式」：重音落在词根上才变，nosotros、vosotros 重音在词尾所以不变，讲清这条底层逻辑，不让学生死背。
+9. 变位表：每个新时态的形式课都要给完整变位表 `table`，标出重音位置和拼写变化；不规则动词按规律分组，不一次列几十个。直陈式现在时的词根变化动词（0.8、1.1）和 -ar、-er 动词的虚拟式现在时（4.1.2：piense／pensemos, vuelva／volvamos）要画出「靴子模式」：重音落在词根上才变，nosotros、vosotros 重音在词尾所以不变，讲清这条底层逻辑，不让学生死背。4.1.5 要专门对照指出例外：-ir 词根变化动词的虚拟式在 nosotros、vosotros 仍会缩成 i／u（pidamos, durmamos, sintamos），和简单过去第三人称（pidió, durmió）、副动词（pidiendo, durmiendo）同源。
 10. 音频依赖（要在写课前准备好）：TTS 至少两个音色，西班牙（es-ES）为主、拉美（es-MX）一个。0.2.2（[θ] 和 seseo 对比）、3.5.5、7.5 都要用拉美音色；9.7.5 多口音听辨需要更多音色或真实录音素材，没有就改成认读课。
 
 ## 6. 写作顺序和分工
 
-- 本课纲先交 Gemini 评分并给修改意见，Claude 按意见改出正式版，用户认可后开写（2026-12-18 用户定）。v0.1 Gemini 评 8.2／10，v0.2 已按意见改完。
+- 本课纲先交 Gemini 评分并给修改意见，Claude 按意见改出正式版，用户认可后开写（2026-12-18 用户定）。v0.1 Gemini 评 8.2／10，v0.2 复评 9.3／10，按复评意见改完定为 v1.0 正式版，可以开写。
 - 写课分工照现行规则（Gemini 主笔或 Claude 初稿＋Gemini 润色，再过校验器和 Claude 检阅），排进「把课程改成老师讲课式教材」线程的写课队列，按本课纲重排西语队列。
 - 词库：等课写到对应学期再按 §4 扩；课里缺的核心词先记进每个单元的待补词表。
 
@@ -308,3 +309,4 @@
   7. 命令式讲法：3.3.2 和 3.4.1 直接给「借第一人称词根＋换元音」的操作规律，4.1.5 再点破这就是虚拟式现在时。
   8. 拉美提前：3.5.5 加一课拉美日常词和 ustedes 认读；§5 第 10 条写明 TTS 至少要 es-ES 和 es-MX 两个音色。
   9. §4.1 写明 C1／C2 词册不要求和主线同步，补词库工期估算；§5 第 3 条补三类常见错误（漏 a、英语式介词、muy／mucho），第 9 条补「靴子模式」；§7 考试支线改为 DELE B1／B2 之后优先 SIELE。
+- 2026-12-18 v1.0（Gemini 复评 9.3／10，「改完即可定稿开写」）：§5.9 靴子模式只适用于直陈式现在时和 -ar／-er 虚拟式，4.1.5 对照 -ir 虚拟式的 i／u 例外；§0 原则编号理顺；1.1.4 改成「完全或高度不规则的动词」并加 ver；2.4.5 的 habrá 只预告、正式放进 3.1.2；1.8.5 错句诊所换成 es.1 新坑（ser／estar、自反代词位置、muy／mucho、不规则分词），不再和 0.8.5 重复；§1 和 es.T 的考试支线与 §7 对齐（DELE B1／B2 → SIELE → DELE C1／C2）。定为正式课纲。
