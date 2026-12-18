@@ -1,0 +1,4136 @@
+{
+ "id": "es.2.5",
+ "title": "三种过去时",
+ "goal": "es.2 A2（一）· 讲过去：现在完成和简单过去（西班牙：hoy／esta semana 用完成；拉美多用简单过去）；经历和结果用完成时，已结束的时段用简单过去；三种过去时综合选择（时间标记总表）；llevar + 时间 + 副动词／desde hace／hace … que；A2 听说微训：讲最近发生的一件事",
+ "lessons": [
+  {
+   "id": "es.2.5.1",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.5",
+   "title": "现在完成时与简单过去时：未结束时段与地域差异",
+   "summary": "系统对比西班牙语现在完成时（he hecho）与简单过去时（hice）的核心时间分界：掌握西班牙标准中「今天/这周/今年等未结束时段用现在完成时、昨天/上周/去年等已结束时段用简单过去时」的核心规律，并清晰了解拉丁美洲多用简单过去时的地域习惯。",
+   "goals": [
+    "能熟练运用现在完成时（haber 现在时 + 过去分词，含常见不规则分词）搭配 hoy、esta mañana、esta semana、este año 等未结束时间框",
+    "能准确区分未结束时段（现在完成时）与已切断过去时段（ayer、anoche、el mes pasado 等用简单过去时）的界限",
+    "能理解西班牙半岛与拉丁美洲在「今日已发生事件」上的时态偏好差异，既听得懂拉美口语，也能写出规范的西班牙标准句"
+   ],
+   "prereq": [
+    "es.2.4.6"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：下面哪句话把「昨天发生的事」和「这周发生的事」的无人称 haber 用得完全准确？",
+     "o": [
+      "Ayer hubo mucho viento y esta semana ha habido dos tormentas.",
+      "Ayer ha habido mucho viento y esta semana hubo dos tormentas.",
+      "Ayer hubo mucho viento y esta semana han habido dos tormentas.",
+      "Ayer había mucho viento y esta semana hubieron dos tormentas."
+     ],
+     "a": 0,
+     "why": [
+      "正确！ayer（昨天，已结束）配简单过去时 hubo；esta semana（这周，未结束）配现在完成时单数 ha habido。",
+      "错。把昨天已结束时段和这周未结束时段的时态刚好颠倒了，ayer 应用 hubo，esta semana 优先用 ha habido。",
+      "错。无人称 haber 的现在完成时永远保持第三人称单数 ha habido，不能写成复数 *han habido。",
+      "错。esta semana 不宜用 *hubieron，而且无人称 haber 永远只能用单数形式，没有复数 *hubieron。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "热身填空：El lunes pasado yo _______ (ir) al dentista, pero hoy no _______ (salir) de casa.（上周一我去了牙医那里，但今天我还没出过门。）",
+     "a": [
+      "fui / he salido",
+      "fui, he salido"
+     ],
+     "e": "el lunes pasado（上周一，已结束）用简单过去时 fui；hoy（今天，未结束）在西班牙标准用法中搭配现在完成时 he salido。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）",
+     "beats": [
+      {
+       "say": "欢迎开启「2-5 三种过去时」单元！前面四个单元里，你已经把简单过去时（hice）和未完成过去时（hacía）练得非常熟练了。现在，咱们要把西班牙语过去叙事的第三位主角——「现在完成时（pretérito perfecto compuesto）」，也就是 he hecho、has comido、ha llegado 这一套——正式请上舞台中央！其实你在 A1 阶段以及上一单元的 ha habido 里早就见过它的身影了，今天咱们先花一分钟把它的结构擦亮，再重点搞懂它和简单过去时之间最关键的那条「时间盒子分界线」。"
+      },
+      {
+       "say": "先快速过一遍形态，确保手里兵器顺手：现在完成时由两部分组成——助动词 haber 的一般现在时（he, has, ha, hemos, habéis, han）加上动词的过去分词（participio）。规则动词的过去分词非常省心：-ar 动词去词尾加 -ado（hablar → hablado, trabajar → trabajado），-er 和 -ir 动词去词尾加 -ido（comer → comido, vivir → vivido）。注意，做现在完成时的时候，过去分词永远以 -o 结尾，永远不随主语变阴阳性或复数（她们吃过饭了是 Ellas han comido，绝不是 *han comidas）。当然，还有九个最高频的不规则过去分词值得你随口背熟：hacer → hecho、decir → dicho、ver → visto、escribir → escrito、volver → vuelto、abrir → abierto、poner → puesto、romper → roto、morir → muerto。"
+      },
+      {
+       "say": "形态热身完毕，现在进入今天最核心的问题：在西班牙语里，同样是「已经做完了的事」，为什么有时候说 Hoy he trabajado mucho（我今天干了很多活），有时候却必须说 Ayer trabajé mucho（我昨天干了很多活）？秘诀就在一个形象的比喻——「时间盒子合上了没有」！请你把手里的日历摊开来看：只要说话的那一刻，你提到的时间段「还没有走完、盒盖还敞开着」，说话人自己仍然身处这个时间盒子里，那么在西班牙标准用法中，就要用「现在完成时」！比如 hoy（今天还没过完）、esta mañana（今天上午，即便现在已是下午，因为属于「今天」这个大盒子，西班牙人照样用现在完成时）、esta tarde（今天下午）、esta semana（这周还没过完）、este mes（这个月还在进行中）、este año（今年还没结束），还有 hace un momento（刚才）和 últimamente（最近）。"
+      },
+      {
+       "say": "来感受一下这种「盒盖敞开」的语感：比如今天是周三，你周一去看了场电影，如果按「周一（el lunes）」算，那是前天；但只要你开口用了「这周（esta semana）」这个还没合上盖的大盒子，西班牙语就会很自然地说 Esta semana he ido al cine（我这周去看了电影）。再比如今天已经是十一月，你回想今年二月去过一次巴塞罗那，只要你说的词是 este año（今年），因为今年还没过完，同样用现在完成时：Este año he viajado a Barcelona（我今年去巴塞罗那旅游了）。是不是特别讲逻辑？它根本不管那件事离现在是五分钟还是十个月，只看你选用的那个时间框「包不包含现在这一刻」！",
+       "ex": [
+        [
+         "Hoy he desayunado café con tostadas.",
+         "我今天早饭吃了咖啡配烤面包。",
+         "hoy 属于未结束时间框，用现在完成时 he desayunado"
+        ],
+        [
+         "Esta mañana he hablado con mi profesora.",
+         "今天早上我和我的老师聊了天。",
+         "esta mañana 仍在「今天」盒子里，西班牙标准用 he hablado"
+        ],
+        [
+         "Esta tarde hemos visto una película muy divertida.",
+         "今天下午我们看了一部很有趣的电影。",
+         "ver 的不规则过去分词 visto，配 esta tarde 用 hemos visto"
+        ],
+        [
+         "Esta semana he trabajado desde casa tres días.",
+         "这周我有三天在家办公。",
+         "esta semana 尚未结束，用现在完成时 he trabajado"
+        ],
+        [
+         "Este mes han abierto una cafetería nueva en mi calle.",
+         "这个月我家街上新开了一家咖啡馆。",
+         "abrir 的不规则过去分词 abierto，配 este mes 用 han abierto"
+        ],
+        [
+         "Este año hemos aprendido mucho español.",
+         "今年我们学了很多西班牙语。",
+         "este año 尚未走完，用 hemos aprendido"
+        ],
+        [
+         "Este fin de semana he descansado bastante.",
+         "这个周末我休息得挺充分的。",
+         "周日晚上说「这个周末」仍属未结束框，用 he descansado"
+        ],
+        [
+         "Últimamente ha llovido muy poco en el sur.",
+         "最近南方下雨很少。",
+         "últimamente（最近）一路连接到现在，用 ha llovido"
+        ],
+        [
+         "Hace cinco minutos he recibido tu mensaje.",
+         "五分钟前我收到了你的消息。",
+         "西班牙口语中「刚才几分钟前」常视为当下延续，用 he recibido"
+        ],
+        [
+         "Hoy no he hecho ejercicio porque tenía mucho trabajo.",
+         "我今天没锻炼，因为当时工作很多。",
+         "hacer 不规则分词 hecho，配 hoy 用 no he hecho"
+        ],
+        [
+         "¿Qué has dicho? No te he oído bien.",
+         "你刚才说什么？我没听清你。",
+         "decir → dicho，oír → oído（注意 í 分音重音）"
+        ],
+        [
+         "Esta semana me he escrito varios correos con Laura.",
+         "这周我和劳拉互发了好几封邮件。",
+         "escribir → escrito；自复代词 me 必须放在助动词 he 之前"
+        ],
+        [
+         "Hoy hemos vuelto temprano de la oficina.",
+         "我们今天早早从办公室回来了。",
+         "volver → vuelto，不规则过去分词，配 hoy 用 hemos vuelto"
+        ],
+        [
+         "¿Has puesto las llaves encima de la mesa?",
+         "你把钥匙放在桌上了吗？",
+         "poner → puesto，结果与当下相关，用 has puesto"
+        ]
+       ],
+       "bad": [
+        [
+         "*Esta semana hemos comidos en un restaurante italiano.",
+         "Esta semana hemos comido en un restaurante italiano.",
+         "现在完成时里的过去分词永远以 -o 结尾，不随主语单复数或阴阳性变化，因此必须是 hemos comido，不能加复数写成 *comidos。"
+        ],
+        [
+         "*Hoy he escribido un informe muy largo para la clase.",
+         "Hoy he escrito un informe muy largo para la clase.",
+         "escribir 属于高频不规则过去分词，正确形式是 escrito，不能按规则动词生造出 *escribido；类似还有 hecho、visto、abierto。"
+        ],
+        [
+         "*Esta mañana me levanté a las siete y todavía tengo sueño（按西班牙标准检验）.",
+         "Esta mañana me he levantado a las siete y todavía tengo sueño.",
+         "在西班牙标准用法中，esta mañana 属于尚未结束的「今天」时间盒，且代词 me 要放在助动词 he 前面，应说 me he levantado。"
+        ]
+       ]
+      },
+      {
+       "say": "掌握了「时间盒子有没有合上」这条核心思路，咱们立刻来做一道现场快测，看看你能不能在西班牙标准语境里准确配出未结束时间盒的动词形式。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "现场检验（按西班牙标准）：想表达「这个月我们已经去过两次博物馆了」，哪一句完全正确？",
+        "o": [
+         "Este mes hemos ido dos veces al museo.",
+         "Este mes fuimos dos veces al museo.",
+         "Este mes hemos idos dos veces al museo.",
+         "Este mes íbamos dos veces al museo."
+        ],
+        "a": 0,
+        "why": [
+         "正确！este mes（这个月）属于尚未结束的时间框，西班牙标准用现在完成时 hemos ido，且过去分词 ido 保持单数阳性 -o 不变。",
+         "错。虽然在拉美口语中可以这样说，但在西班牙标准语法下，este mes 这类未结束时间框应当使用现在完成时 hemos ido。",
+         "错。现在完成时中的过去分词永远不变性数，不能因为主语是 nosotros 而把 ido 错写成复数 *idos。",
+         "错。íbamos 是未完成过去时，用来描述过去的反复旧习惯，不用于交代「这个月去了两次」的明确次数。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，在现在完成时里，如果遇到自复动词（比如 levantarse 起床、ducharse 洗澡）或者宾格代词（lo / la / me / te），代词应该放在哪里呀？能不能夹在 he 和过去分词中间？』」问得太实用了！请记住一条死规矩：助动词 haber（he/has/ha...）和过去分词（levantado/visto/dicho）是一对连体双胞胎，中间谁都不能插队！否定词 no、自复代词 me/te/se/nos 和宾格代词 lo/la 统统必须排在助动词前面。比如：Hoy me he levantado pronto（我今天起得早，绝不是 *he me levantado）；No lo he visto hoy（我今天没看见他，绝不是 *he no visto lo）。记牢「代词、no 都靠前，助动分词紧相连」，语序就永远不会乱！",
+       "note": "九大高频不规则过去分词「三三分组记忆法」：很多同学刚学现在完成时，最容易在写不规则过去分词时卡壳，把它们分成三个三词小组会好记很多——第一组「-cho / -to 动作日常」：hacer → hecho（做）、decir → dicho（说）、ver → visto（看）；第二组「-to 生活开关」：escribir → escrito（写）、poner → puesto（放）、romper → roto（打破）；第三组「-erto / -uelto 进出状态」：abrir → abierto（打开）、volver → vuelto（返回）、morir → muerto（去世）。此外，还有两个容易漏重音的元音词干分词：leer → leído、oír → oído、traer → traído，都要给 í 戴上分音重音帽子。平时复习时，用今天发生的三件小事（比如今天写了什么、看了什么、做了什么）造三句简短的 Hoy he...，三天就能把这组不规则分词刻进语感里。"
+      },
+      {
+       "say": "未结束框三句口诀：时间盒子没合盖，西班牙标准用完成；今天这周与今年，he has ha 配分词稳；no 与代词全靠前，分词永保 -o 尾真。弄清了「盒盖敞开」的现在完成时，下面咱们把「盒盖合死」的简单过去时拉过来正面对比，顺便把西班牙和拉丁美洲的真实用法差异一次性讲透！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四句按西班牙标准表达「未结束时间框」的句子里，哪一句在分词拼写和代词位置上完全正确？",
+       "o": [
+        "Esta semana no me he puesto esa chaqueta todavía.",
+        "Esta semana no he me puesto esa chaqueta todavía.",
+        "Esta semana no me he ponido esa chaqueta todavía.",
+        "Esta semana me no he puesto esa chaqueta todavía."
+       ],
+       "a": 0,
+       "why": [
+        "正确！否定词 no 排第一，自复代词 me 紧跟在助动词 he 之前，poner 的不规则过去分词为 puesto，语序与形态全对。",
+        "错。自复代词 me 不能插在助动词 he 和过去分词 puesto 中间，必须前置到助动词 he 之前。",
+        "错。poner 的过去分词是不规则的 puesto，不能按规则变化生造出 *ponido。",
+        "错。否定词 no 必须放在代词 me 的前面，语序应为 no me he puesto，而不是 *me no he puesto。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用括号中动词的现在完成时填空：Hoy nosotros _______ (abrir) todas las ventanas porque hace buen tiempo.",
+       "a": [
+        "hemos abierto"
+       ],
+       "e": "hoy 是未结束时间框，nosotros 对应助动词 hemos，abrir 的不规则过去分词是 abierto（不变复数），合起来为 hemos abierto。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "合上盖的过去（简单过去时）与西班牙、拉美的地域偏好",
+     "beats": [
+      {
+       "say": "刚才我们把「盒盖还没合上」的时间段（hoy, esta mañana, esta semana, este mes, este año）交给了现在完成时。现在请把日历往前翻一页：只要你提到的那个时间盒子「已经彻底合上盖、和现在之间切开了一道清晰的边界」，那么无论是西班牙还是拉丁美洲，全西班牙语世界高度一致——统统必须用「简单过去时（pretérito indefinido）」！"
+      },
+      {
+       "say": "哪些词是标准的「合盖封口词」呢？其实你早就耳熟能详了：ayer（昨天）、anoche（昨晚）、anteayer（前天）、el lunes pasado（上周一）、la semana pasada（上周）、el mes pasado（上个月）、el año pasado（去年）、en 2021（在 2021 年）、aquel día（那天）、hace dos días / hace un mes（两天前 / 一个月前）。注意一个细节：即便这件事离现在不算远，只要你在句子里说出了 ayer 或 anoche，昨晚就已经彻底翻篇了，西班牙人也绝不会说 *Ayer he ido al cine，必须说 Ayer fui al cine（我昨天去了电影院）！"
+      },
+      {
+       "say": "来听几组最过瘾的「同一件事，盒盖开合决定时态」对子：Hoy he comido en casa（我今天在家吃的饭——今天没过完）vs. Ayer comí en un restaurante（我昨天在餐厅吃的饭——昨天已结束）；Esta semana he dormido poco（我这周睡得少——这周还在走）vs. La semana pasada dormí muy bien（我上周睡得很好——上周已翻篇）；Este año hemos viajado a Lisboa（今年我们去了里斯本）vs. El año pasado viajamos a Roma（去年我们去了罗马）。你看，只要先盯住句子里的「时间词」，判断盒盖是开着还是合着，选现在完成时还是简单过去时就像开关电灯一样清脆！"
+      },
+      {
+       "say": "接下来要聊一个让你走出课本、真正听懂真实西语世界的重磅知识点——「西班牙 vs. 拉丁美洲的地域差异」！前面咱们讲的「hoy / esta mañana / esta semana 用现在完成时」，是西班牙半岛中部和南部（比如马德里、塞维利亚、瓦伦西亚）的标准用法，也是 DELE 考试教材和多数欧洲西语课程重点考查的体系。但是！当你看墨西哥电影、听阿根廷播客、或者跟哥伦比亚、智利、乌拉圭的朋友聊天时，你会惊讶地发现：他们聊「今天早上吃了什么」「刚才发生了什么」，口语里绝大多数时候直接用「简单过去时」！比如墨西哥朋友会自然地问你：¿Ya comiste hoy?（你今天吃了吗？）、Esta mañana me levanté tarde（我今天早上起晚了）、Esta semana fui al médico（我这周去看了医生）——甚至西班牙西北部的加利西亚和加那利群岛也有类似习惯。这并不是他们说错了，而是西班牙语世界天然存在的一大地域特色：西班牙标准严格区分「未结束用完成、已结束用简过」，而拉美多地偏爱把「凡是已经完成的具体动作」一律交给简单过去时。咱们学习策略特别明确：平时听力和聊天时，两种都听得懂、不犯晕；自己做题、考试和在本课程里输出时，熟练运用西班牙标准的「时间盒开合」规则，这样走到哪儿都游刃有余！",
+       "ex": [
+        [
+         "Ayer cené con mis compañeros de trabajo.",
+         "昨天我和同事们一起吃了晚饭。",
+         "ayer 已彻底结束，全球西语统一用简单过去时 cené"
+        ],
+        [
+         "Anoche vi un documental sobre México.",
+         "昨晚我看了一部关于墨西哥的纪录片。",
+         "anoche 盒盖合上，用简单过去时 vi（不说 *he visto）"
+        ],
+        [
+         "La semana pasada fuimos a la montaña.",
+         "上周我们去了山里。",
+         "la semana pasada 已翻篇，用简单过去时 fuimos"
+        ],
+        [
+         "El mes pasado compré un ordenador nuevo.",
+         "上个月我买了一台新电脑。",
+         "el mes pasado 封口过去，用简单过去时 compré"
+        ],
+        [
+         "En 2022 empecé a estudiar español.",
+         "2022 年我开始学西班牙语。",
+         "过去具体年份 en 2022，用简单过去时 empecé"
+        ],
+        [
+         "Hace tres días recibí tu paquete.",
+         "三天前我收到了你的包裹。",
+         "hace tres días（几天前）已切断，用简单过去时 recibí"
+        ],
+        [
+         "Hoy he corrido cinco kilómetros, pero ayer no corrí.",
+         "我今天跑了五公里，但昨天没跑。",
+         "西班牙标准同句对比：hoy 用 he corrido，ayer 用 corrí"
+        ],
+        [
+         "Esta semana hemos tenido mucho trabajo; la semana pasada fue más tranquila.",
+         "这周我们工作很多；上周比较清闲。",
+         "同句对比：esta semana 用 hemos tenido，la semana pasada 用 fue"
+        ],
+        [
+         "Este verano ha hecho calor, pero el verano pasado llovió más.",
+         "今年夏天很热，但去年夏天雨水更多。",
+         "este verano 未结束用 ha hecho，el verano pasado 用 llovió"
+        ],
+        [
+         "（西班牙）¿Qué has hecho esta mañana?",
+         "（西班牙）你今天早上干什么了？",
+         "西班牙标准对「今天早上」典型用现在完成时"
+        ],
+        [
+         "（拉美）¿Qué hiciste esta mañana?",
+         "（拉美）你今天早上干什么了？",
+         "拉美日常对「今天早上」多用简单过去时，完全自然"
+        ],
+        [
+         "（西班牙）Esta semana he hablado con mi jefe.",
+         "（西班牙）这周我和老板聊过了。",
+         "西班牙标准：esta semana 盒盖未合，用 he hablado"
+        ],
+        [
+         "（拉美）Esta semana hablé con mi jefe.",
+         "（拉美）这周我和老板聊过了。",
+         "拉美口语：已完成的具体动作直接用 hablé"
+        ],
+        [
+         "El viernes pasado no pude ir, pero esta semana sí he podido.",
+         "上周五我没能去，但这周我办到了。",
+         "双时段呼应：上周五用 pude，这周用 he podido"
+        ]
+       ],
+       "bad": [
+        [
+         "*Ayer he visitado el Museo del Prado con mi prima.",
+         "Ayer visité el Museo del Prado con mi prima.",
+         "ayer（昨天）是已经彻底合上盖的过去时间，即便在西班牙也不能用现在完成时 *he visitado，必须使用简单过去时 visité。"
+        ],
+        [
+         "*El año pasado hemos viajado a Portugal en coche.",
+         "El año pasado viajamos a Portugal en coche.",
+         "el año pasado（去年）与现在彻底切断，无论西班牙还是拉美都必须使用简单过去时 viajamos，不能写成现在完成时 *hemos viajado。"
+        ],
+        [
+         "*Anoche he visto a Carlos en el metro.",
+         "Anoche vi a Carlos en el metro.",
+         "anoche（昨晚）属于已经结束的过去时间点，表示昨晚具体发生的动作必须用简单过去时 vi，而不能用现在完成时 *he visto。"
+        ]
+       ]
+      },
+      {
+       "say": "弄清了「盒盖合上全球统一用简过」以及西班牙和拉美的地域习惯之后，咱们立刻来做一道实战辨析题，检验一下你能不能一眼揪出真正违反语法的病句。",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "地域与规则辨析：以下四句话里，哪一句在西班牙和拉丁美洲都属于「明确语法错误」？",
+        "o": [
+         "Ayer he comprado unas entradas para el teatro.",
+         "Esta mañana he comprado el pan en la esquina.",
+         "Esta mañana compré el pan en la esquina.",
+         "Ayer compré unas entradas para el teatro."
+        ],
+        "a": 0,
+        "why": [
+         "正确（这就是错句）！ayer 是已经彻底结束的过去时间，无论西班牙还是拉美都不能搭配现在完成时 *he comprado，必须说 Ayer compré。",
+         "错（这句是对的）。在西班牙标准用法中，esta mañana 属于尚未结束的「今天」，用现在完成时 he comprado 完全规范。",
+         "错（这句也是对的）。在拉丁美洲绝大多数地区，用简单过去时 compré 搭配 esta mañana 是最常见、最自然的表达。",
+         "错（这句也是对的）。ayer 搭配简单过去时 compré 在全球所有西班牙语区都是标准写法。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才您说拉美多用简单过去时，那是不是说拉美朋友就完全不用现在完成时（he hecho）啦？』」好问题！当然不是！拉丁美洲同样常用现在完成时，只不过他们主要把它留给「人生经历（¿Has estado alguna vez en Perú? 你去过秘鲁吗？）」以及「从过去一直延续到现在、还没结束的情况（Últimamente he trabajado mucho 最近我一直很忙；Todavía no ha llegado 他还没到）」——这正好就是下一课（2-5 第 2 课）咱们要重点展开的「经历与结果用完成时」！你看，西班牙语世界的各种变体其实底层逻辑一脉相通，只是把「今天/这周」这条边界线划在了稍微不同的刻度上。",
+       "note": "写作文与考试的「一致性小锦囊」：了解西班牙和拉美的差异之后，很多同学会问「那我自己写作文或考口语时该选哪一套呀？」。最稳妥、最容易拿高分的建议是「选定一套、全篇统一」：在本课程练习和 DELE 等国际考试里，推荐优先采用西班牙标准的「时间盒开合法」——凡是看到 hoy、esta mañana、esta tarde、esta semana、este mes、este año、últimamente，一律稳妥用现在完成时；凡是看到 ayer、anoche、el lunes pasado、la semana pasada、el mes pasado、el año pasado、en + 过去年份、hace + 几天/几月，一律干脆用简单过去时。与此同时，平时看拉美剧集或听拉美播客时，听见 Hoy comí 或 Esta semana fui 能够立刻会心一笑、顺畅理解，你就既拥有了规范的笔头功底，又具备了面向整个西语世界的真实听力视野。"
+      },
+      {
+       "say": "合盖与地域三句口诀：昨日上周与去年，全球统一简过去；今天这周盒未盖，西班牙标准用完成；拉美口语爱简过，两套听懂选一精。下面咱们把本课所有时间标记和地域对照装进一张速查总表，彻底理清！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "按西班牙标准用法，下面哪一句把两个时间框的时态切换写得完全正确？",
+       "o": [
+        "El mes pasado gasté demasiado, pero este mes he ahorrado bastante.",
+        "El mes pasado he gastado demasiado, pero este mes ahorré bastante.",
+        "El mes pasado gasté demasiado, pero este mes ahorraba bastante.",
+        "El mes pasado he gastado demasiado, pero este mes he ahorrado bastante."
+       ],
+       "a": 0,
+       "why": [
+        "正确！el mes pasado（上个月，已结束）用简单过去时 gasté；este mes（这个月，未结束）用现在完成时 he ahorrado。",
+        "错。把上个月和这个月的时态完全颠倒了，el mes pasado 不能用现在完成时 *he gastado。",
+        "错。后半句讲这个月已经省下不少钱的结果，在西班牙标准里应使用现在完成时 he ahorrado，而非未完成过去时。",
+        "错。前半句的 el mes pasado 是已彻底结束的过去时段，不能搭配现在完成时 *he gastado。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "按西班牙标准填空：Anoche nosotros _______ (ver) una obra de teatro, y hoy _______ (hablar) de ella todo el día.",
+       "a": [
+        "vimos / hemos hablado",
+        "vimos, hemos hablado"
+       ],
+       "e": "anoche（昨晚，已结束）用简单过去时 vimos；hoy（今天，未结束）在西班牙标准里用现在完成时 hemos hablado。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "总对照：时间盒子开合表与西班牙／拉美习惯对比",
+     "beats": [
+      {
+       "say": "经过今天这两大段拆解，你已经彻底搞明白了现在完成时（he hecho）和简单过去时（hice）的第一道分水岭：先看「时间盒盖合上了没有」，再看「地域偏好」。只要记住「过去已翻篇的盒子全球都用简单过去时，未结束的盒子西班牙标准用现在完成时」，你就已经解开了 A2 阶段最常考的一道时态谜题。"
+      },
+      {
+       "say": "下面这张总表把高频时间标记、西班牙标准时态、拉美常见习惯和例句全部并排放在一起。做题前瞄一眼，保证你既不会把 ayer 错写成现在完成时，也不会在听拉美录音时对 hoy + 简单过去时感到疑惑。",
+       "table": {
+        "h": [
+         "时间盒子类型与高频词",
+         "西班牙标准（课程主线）",
+         "拉美日常常见习惯"
+        ],
+        "r": [
+         [
+          "未结束·今日（hoy, esta mañana, esta tarde）",
+          "现在完成时：Hoy he estudiado.",
+          "多用简单过去时：Hoy estudié."
+         ],
+         [
+          "未结束·近期（esta semana, este mes, este año）",
+          "现在完成时：Este año ha viajado.",
+          "常用简单过去时：Este año viajó."
+         ],
+         [
+          "刚才（hace un momento / hace cinco minutos）",
+          "常用现在完成时：Ha salido hace un minuto.",
+          "多用简单过去时：Salió hace un minuto."
+         ],
+         [
+          "已结束·昨日（ayer, anoche, anteayer）",
+          "简单过去时：Ayer trabajé mucho.",
+          "简单过去时：Ayer trabajé mucho."
+         ],
+         [
+          "已结束·过往（la semana pasada, el año pasado, en 2020）",
+          "简单过去时：En 2020 viví allí.",
+          "简单过去时：En 2020 viví allí."
+         ],
+         [
+          "已结束·几天前（hace dos días / hace un mes）",
+          "简单过去时：Llegó hace dos días.",
+          "简单过去时：Llegó hace dos días."
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收（按西班牙标准）：下面哪一组句子的时态选择完全符合时间盒开合规律？",
+        "o": [
+         "Esta mañana he desayunado pronto, pero ayer desayuné muy tarde.",
+         "Esta mañana desayuné pronto, pero ayer he desayunado muy tarde.",
+         "Esta semana hemos ido al parque y la semana pasada hemos ido a la playa.",
+         "Ayer ha llovido todo el día, pero hoy no llovía nada."
+        ],
+        "a": 0,
+        "why": [
+         "正确！esta mañana（今天上午，盒盖未合）用现在完成时 he desayunado；ayer（昨天，盒盖已合）用简单过去时 desayuné。",
+         "错。后半句 ayer（昨天）已经彻底结束，绝不能写成现在完成时 *he desayunado。",
+         "错。后半句 la semana pasada（上周）属于已结束时段，必须用简单过去时 fuimos，而不能用 *hemos ido。",
+         "错。前半句 ayer 不能搭配现在完成时 *ha llovido，且后半句讲今天还没下雨的结果应用 no ha llovido。"
+        ]
+       }
+      },
+      {
+       "say": "动笔练题之前，最后念一遍咱们的小口诀：「今日这周盒未合，西班牙用完成时；昨日上周盒已封，全球统一简过去」。现在咱们马上进入实战练习，把这套切换练得干净利落吧！",
+       "note": "下一课预告与复习建议：今天我们先把现在完成时和简单过去时的「时间盒开合规则」以及西班牙与拉美的地域特点摸透了。课后复习时，不妨拿一张纸写下今天已经做完的两件事（用 Hoy he...）和昨天做完的两件事（用 Ayer + 简单过去时），尤其刻意挑几个不规则过去分词（hecho, visto, escrito, vuelto, puesto）来练笔。下一课（2-5 第 2 课）我们将深入现在完成时的另一大核心舞台——即使句子里根本没有 hoy 或 esta semana，只要你在聊「人生经历（alguna vez, nunca, ya, todavía no）」或「过去动作留到现在的结果」，为什么依然要请出现在完成时！学完下一课，你就能把现在完成时的全部核心场景彻底打通，不管是聊当天琐事还是聊走南闯北的人生故事都能切换自如。在此之前，先花几分钟把本课的九个不规则过去分词多念两遍，让它们牢牢印在脑海里。"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词（按西班牙标准）：El domingo pasado nosotros _______ a casa de mis abuelos, pero esta semana todavía no _______ tiempo de visitarlos.",
+     "o": [
+      "fuimos / hemos tenido",
+      "hemos ido / tuvimos",
+      "fuimos / tuvimos",
+      "hemos ido / hemos tenido"
+     ],
+     "a": 0,
+     "why": [
+      "正确！el domingo pasado（上周日，已结束）用简单过去时 fuimos；esta semana 搭配 todavía no（这周至今还没）用现在完成时 hemos tenido。",
+      "错。把上周日和这周的时态写反了，el domingo pasado 是已切断的过去，不能用 *hemos ido。",
+      "错。在西班牙标准下，esta semana 搭配 todavía no（至今还没）明确指向未结束时段，应当用 hemos tenido。",
+      "错。前半句 el domingo pasado 已经彻底结束，无论哪个西语区都不能搭配现在完成时 *hemos ido。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "动词填空（按西班牙标准）：Hoy yo _______ (escribir) tres correos importantes, pero ayer solo _______ (escribir) uno.",
+     "a": [
+      "he escrito / escribí",
+      "he escrito, escribí"
+     ],
+     "e": "第一空配 hoy（未结束），用现在完成时，escribir 的不规则过去分词是 escrito（he escrito）；第二空配 ayer（已结束），用简单过去时 escribí（别漏 í 重音）。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "句子改错（按西班牙标准）：下面这段小日记里有三处错误（涉及过去分词拼写、代词位置和已结束时间框），请改写成完全规范的西班牙语。\n*Ayer he visto una exposición muy buena, y esta mañana he me levantado temprano para escribir el resumen que ya he escribido a medias.",
+     "a": [
+      "Ayer vi una exposición muy buena, y esta mañana me he levantado temprano para escribir el resumen que ya he escrito a medias."
+     ],
+     "e": "三处修正：ayer 已结束改为简单过去时 vi；自复代词 me 不能夹在助动词和分词之间，改为 me he levantado；escribir 的不规则过去分词是 escrito，不能写 *escribido。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "半自由对比造句（按西班牙标准）：请用西班牙语写两组「昨天 vs. 今天」或「上周 vs. 这周」的对比句（总共约 30–40 词），并且至少用上 2 个不规则过去分词（如 hecho, visto, escrito, puesto, vuelto, abierto, dicho）。",
+     "hint": "参考骨架：1) Ayer trabajé / fui / vi…, pero hoy he hecho / he escrito…  2) La semana pasada no pude / comí…, pero esta semana he vuelto / he abierto…",
+     "rubric": [
+      "清晰对照两组已结束时间框（ayer / la semana pasada + 简单过去时）与未结束时间框（hoy / esta semana + 现在完成时）",
+      "准确使用至少 2 个不规则过去分词（如 hecho, visto, escrito, vuelto 等），且分词均保持 -o 尾不变",
+      "代词与否定词位置（均置于助动词前）及重音符号规范无误"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "口语微对话：想象你在马德里留学，晚上给国内的朋友发一条 3–4 句的语音消息，先说说你「上个月或上周做过的一件大事」，再聊聊你「今天和这周刚做了些什么」（先写出你要说的西语，再大声念两遍）。\n要求：按西班牙标准，上周/上个月用简单过去时，今天/这周用现在完成时。",
+     "hint": "参考节奏：La semana pasada visité / fui a… Me encantó porque… Esta semana he tenido muchas clases y hoy he hecho…",
+     "rubric": [
+      "自然涵盖已结束时段（简单过去时）与未结束时段（现在完成时），时间词与时态一一对应",
+      "包含至少 1 个自复动词或宾格代词在现在完成时中的正确前置（如 me he levantado / lo he visto）或 1 个不规则过去分词",
+      "口语自然流畅，朗读时能清晰区分简单过去时的重音词尾和现在完成时的节奏"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "实战写作（60–80 词，按西班牙标准）：以「Mi semana hasta ahora（我到目前为止的这一周）」为题，写一篇简短的生活周记。\n必须包含：\n1. 先用 2–3 句简单过去时回顾「上周或上周末（la semana pasada / el fin de semana pasado / ayer）」发生的具体事情；\n2. 再用 3–4 句现在完成时介绍「这周、今天早上和今天（esta semana / esta mañana / hoy）」你已经完成的事情，至少包含 2 个不规则过去分词（如 hecho, visto, escrito, vuelto, abierto, puesto）；\n3. 至少包含 1 处自复动词或否定词与现在完成时的规范语序（如 no me he levantado / no lo he terminado）。",
+     "hint": "结构建议：开头两句写上周或昨天（El fin de semana pasado… Ayer… + 简单过去时）；主体三四句切换到这周和今天（En cambio, esta semana he… Esta mañana me he… Hoy he hecho/visto…），最后一句简短总结感受。",
+     "rubric": [
+      "字数在 60–80 词左右，结构清晰，自然衔接「已结束的过去」与「未结束的本周/今日」",
+      "严格遵循西班牙标准时间盒规则，无 *ayer he hecho 类错误，包含 ≥ 2 个正确不规则过去分词",
+      "代词与否定词位置正确，过去分词均保持 -o 结尾，西语拼写与重音符号准确"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "自查并定稿你的周记：\n1. 「时间盒体检」：把文中所有时间词圈出来——ayer / anoche / la semana pasada 后面是不是全用了简单过去时？hoy / esta mañana / esta semana 后面是不是全用了现在完成时？\n2. 「分词体检」：检查所有过去分词是不是都保持 -o 结尾（没有误加 -s 或 -a），以及不规则分词（hecho, visto, escrito, vuelto 等）有没有拼错；\n3. 「语序体检」：确认所有 no 和 me / te / se / lo / la 都牢牢排在助动词 haber 前面，没有插进助动词和分词中间；\n4. 「重音体检」：核对简单过去时的重音（如 compré, volví, empezó）以及 leído / oído 的分音重音。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 1（按西班牙标准）：哪一句最准确地表达了「我今年去过三次海边，但去年一次都没去」？",
+     "o": [
+      "Este año he ido tres veces a la playa, pero el año pasado no fui ninguna vez.",
+      "Este año fui tres veces a la playa, pero el año pasado no he ido ninguna vez.",
+      "Este año he idos tres veces a la playa, pero el año pasado no fui ninguna vez.",
+      "Este año he ido tres veces a la playa, pero el año pasado no iba ninguna vez."
+     ],
+     "a": 0,
+     "why": [
+      "正确！este año（今年未结束）在西班牙标准里用现在完成时 he ido；el año pasado（去年已结束）用简单过去时 no fui。",
+      "错。后半句 el año pasado 是已彻底结束的年份，绝不能用现在完成时 *no he ido。",
+      "错。过去分词在现在完成时里永远保持单数阳性 -o 尾，不能写成复数 *idos。",
+      "错。后半句讲去年一整年「一次都没去」的封口统计结果，应该用简单过去时 no fui，而不是未完成过去时 no iba。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "C",
+     "q": "出口检测 2（按西班牙标准）：填空——Esta mañana Clara _______ (volver) de su viaje y nos _______ (decir) que todo salió genial.",
+     "a": [
+      "ha vuelto / ha dicho",
+      "ha vuelto, ha dicho"
+     ],
+     "e": "esta mañana 属于未结束的「今天」时间盒，两空均用第三人称单数现在完成时；volver 的不规则分词是 vuelto，decir 的不规则分词是 dicho。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 3：关于西班牙与拉丁美洲在现在完成时和简单过去时上的地域差异，下面哪一项说法最准确？",
+     "o": [
+      "两地对 ayer、el año pasado 都用简单过去时；但对 hoy、esta mañana，西班牙标准用现在完成时，拉美日常多用简单过去时。",
+      "西班牙只用现在完成时不用简单过去时，拉丁美洲只用简单过去时完全不用现在完成时。",
+      "在拉丁美洲，说 Ayer he comido tacos 是完全标准且最常见的日常表达。",
+      "在西班牙标准语法里，只要动作发生在五分钟以前，就必须一律改用简单过去时。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！这是两地差异最准确的概括：已结束过去全球统一用简单过去时；未结束的今日/本周，西班牙偏爱现在完成时，拉美多用简单过去时。",
+      "错。两地都同时使用这两种过去时，只是对「今天/这周」这类近时段的默认选择不同。",
+      "错。无论西班牙还是拉美，ayer（昨天）都是已结束时间，不能搭配现在完成时 *he comido。",
+      "错。在西班牙标准中，hace cinco minutos（五分钟前）和今天上午都属于「今天」这个未结束时间盒，常用现在完成时。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "次日复习 1（按西班牙标准）：哪一句表达「今天我还没看新闻，但昨晚我看了一会儿电视」完全正确？",
+      "o": [
+       "Hoy todavía no he visto las noticias, pero anoche vi un rato la tele.",
+       "Hoy todavía no he vido las noticias, pero anoche vi un rato la tele.",
+       "Hoy todavía no vi las noticias, pero anoche he visto un rato la tele.",
+       "Hoy no he todavía visto las noticias, pero anoche vi un rato la tele."
+      ],
+      "a": 0,
+      "why": [
+       "正确！hoy 配 todavía no 用现在完成时 he visto（ver 不规则分词），anoche（昨晚已结束）用简单过去时 vi。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 2 段。",
+       "错。ver 的不规则过去分词是 visto，不能按规则变化生造出 *vido。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 2 段。",
+       "错。anoche（昨晚）已经彻底结束，不能用现在完成时 *he visto，且 hoy 在西班牙标准里应用现在完成时。回看「合上盖的过去（简单过去时）与西班牙、拉美的地域偏好」第 2 段。",
+       "错。助动词 he 和过去分词 visto 中间不能插入副词 todavía，应把 todavía no 整体放在 he 前面。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 6 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "次日复习 2（按西班牙标准）：填空——Este mes nosotros _______ (hacer) dos exámenes, y el mes pasado _______ (hacer) tres.",
+      "a": [
+       "hemos hecho / hicimos",
+       "hemos hecho, hicimos"
+      ],
+      "e": "este mes（未结束）用现在完成时 hemos hecho（hacer 不规则分词 hecho）；el mes pasado（已结束）用简单过去时 hicimos。回看「总对照：时间盒子开合表与西班牙／拉美习惯对比」第 2 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "rw",
+      "q": "次日复习 3（按西班牙标准）：改错——*La semana pasada he roto mis gafas y hoy he me comprado unas nuevas.",
+      "a": [
+       "La semana pasada rompí mis gafas y hoy me he comprado unas nuevas."
+      ],
+      "e": "la semana pasada 已结束应改为简单过去时 rompí；hoy 未结束用现在完成时，但自复代词 me 必须放在助动词 he 之前，改为 me he comprado。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 6 段。"
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "一周复习 1：下面哪句话在西班牙标准下完全无误？",
+      "o": [
+       "Hace dos días hablé con Sofía, y hoy me ha escrito otra vez.",
+       "Hace dos días he hablado con Sofía, y hoy me escribió otra vez.",
+       "Hace dos días hablé con Sofía, y hoy ha me escrito otra vez.",
+       "Hace dos días hablé con Sofía, y hoy me ha escribido otra vez."
+      ],
+      "a": 0,
+      "why": [
+       "正确！hace dos días（两天前，已切断）用简单过去时 hablé；hoy 用现在完成时，代词 me 前置且 escribir 分词为 escrito。回看「总对照：时间盒子开合表与西班牙／拉美习惯对比」第 2 段。",
+       "错。hace dos días（两天前）是已彻底结束的过去，不能使用现在完成时 *he hablado。回看「合上盖的过去（简单过去时）与西班牙、拉美的地域偏好」第 2 段。",
+       "错。间接宾语代词 me 不能插在助动词 ha 和过去分词 escrito 中间，必须放在 ha 之前。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 6 段。",
+       "错。escribir 的不规则过去分词是 escrito，不能写成 *escribido。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "一周复习 2（按西班牙标准）：填空——¿Dónde _______ (poner, tú) mi cuaderno? Esta mañana lo _______ (dejar, yo) aquí.",
+      "a": [
+       "has puesto / he dejado",
+       "has puesto, he dejado"
+      ],
+      "e": "两句均与当下及今天上午（esta mañana）直接相关，用现在完成时：poner 不规则分词 puesto → has puesto；dejar 规则分词 dejado → he dejado。回看「未结束的时间盒子：西班牙标准里的现在完成时（hoy / esta semana）」第 3 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "一周复习 3（按西班牙标准）：把这句中文翻译成地道西班牙语——「去年我们去了瓦伦西亚，今年我们已经去过塞维利亚两次了。」（提示：el año pasado, Valencia, este año, Sevilla, dos veces）",
+      "a": [
+       "El año pasado fuimos a Valencia y este año hemos ido a Sevilla dos veces.",
+       "El año pasado fuimos a Valencia, y este año ya hemos ido dos veces a Sevilla."
+      ],
+      "e": "el año pasado 已结束用简单过去时 fuimos；este año 未结束用现在完成时 hemos ido（分词 ido 不变复数）。回看「合上盖的过去（简单过去时）与西班牙、拉美的地域偏好」第 3 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.5.2",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.5",
+   "title": "人生经历与当下结果用完成时，已结束时段用简单过去",
+   "summary": "掌握现在完成时的另外两大核心舞台——表达「迄今为止的人生经历（alguna vez, nunca, ya, todavía no）」与「过去动作留到现在的结果（He perdido las llaves）」，并学会在聊天中从「泛泛经历（完成时）」流畅切入「具体那次细节（简单过去时）」。",
+   "goals": [
+    "能熟练运用 alguna vez、nunca、varias veces、ya、todavía no 等信号词配合现在完成时谈论人生经历与完成进度",
+    "能用现在完成时表达「没有时间副词、但结果直接影响现在」的日常突发状况（如 He perdido las llaves / Se ha roto el vaso）",
+    "能在真实对话和写作中自然完成「先用现在完成时问/答经历 → 再用简单过去时追问/展开具体那次细节」的时态切换"
+   ],
+   "prereq": [
+    "es.2.5.1"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆（按西班牙标准）：下面哪句话的时间盒开合与过去分词拼写完全正确？",
+     "o": [
+      "Esta semana hemos vuelto tarde dos veces, pero ayer volvimos a las seis.",
+      "Esta semana hemos volvido tarde dos veces, pero ayer volvimos a las seis.",
+      "Esta semana volvimos tarde dos veces, pero ayer hemos vuelto a las seis.",
+      "Esta semana hemos vuelto tarde dos veces, pero ayer hemos vuelto a las seis."
+     ],
+     "a": 0,
+     "why": [
+      "正确！esta semana（未结束）用现在完成时 hemos vuelto（volver 不规则分词 vuelto），ayer（已结束）用简单过去时 volvimos。",
+      "错。volver 的过去分词是不规则的 vuelto，不能按规则动词写成 *volvido。",
+      "错。后半句 ayer（昨天）已经彻底结束，不能搭配现在完成时 *hemos vuelto。",
+      "错。后半句 ayer 属于已结束的过去时间，无论西班牙还是拉美都必须用简单过去时 volvimos。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "热身填空（按西班牙标准）：Hoy todavía no _______ (hacer, yo) la compra, pero ayer _______ (ir, yo) al mercado.",
+     "a": [
+      "he hecho / fui",
+      "he hecho, fui"
+     ],
+     "e": "第一空配 hoy 和 todavía no，用现在完成时 he hecho（hacer 不规则分词 hecho）；第二空配 ayer，用简单过去时 fui。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "不提具体日期也用完成时：人生经历与留到现在的结果",
+     "beats": [
+      {
+       "say": "上一课咱们用「时间盒子有没有合盖」分清了 hoy 和 ayer。可实际开口聊天时，很多句子里压根儿就没有 hoy、esta semana 或者 ayer 这些时间词！比如朋友问你「你去过秘鲁吗？」，或者你一摸口袋大喊「糟了，我把钥匙弄丢了！」。这时候日历盒看不见了，该选现在完成时还是简单过去时呢？答案藏在两条非常直观的原则里：谈「迄今为止的人生经历」，或者说「结果直接留在眼下的事」，统统请出现在完成时！"
+      },
+      {
+       "say": "先来看第一大舞台——「人生经历（experiencias de la vida）」。只要你还活着，你的人生这本大相册就还没有合上！所以当你泛泛询问或分享「这辈子到现在为止，有没有做过某件事、做过几次」，哪怕那件事发生在十年前，只要你没有说出具体的过去年份或日期，西班牙语就会把它装进「至今为止」这个敞开的大盒子里，使用现在完成时！最常和它并肩出场的五个王牌信号词分别是：alguna vez（曾经/有没有一次）、nunca / jamás（从未）、ya（已经）、todavía no / aún no（还没有）、以及次数词 una vez / dos veces / muchas veces（一次/两次/很多次）。比如：¿Has estado alguna vez en Argentina?（你曾经去过阿根廷吗？）、Nunca he probado el ceviche（我从来没尝过酸橘汁腌鱼）、Ya he leído esa novela dos veces（那本小说我已经读过两遍了）。"
+      },
+      {
+       "say": "再来看第二大舞台——「过去动作，结果直接留在眼下（resultado presente）」。想像两个生活场景：第一，你站在自家大门口翻遍背包，转头对室友说 He perdido las llaves（我把钥匙弄丢了）——这句话里一个时间词都没有，但重点不是「几点丢的」，而是「我现在手里没钥匙、进不去门！」。第二，厨房里哐当一声，你喊 Se ha roto un plato（摔碎了一个盘子——碎瓷片现在还躺在地板上呢！）。第三，出门前朋友问 ¿Has cerrado la ventana?（你关好窗户了吗？——关心的是现在窗户关着没）。这种「动作刚刚或此前发生，但后果正摆在眼前影响当下」的句子，西班牙语最爱用现在完成时来把「过去动作」和「此时此刻」牢牢钩在一起。"
+      },
+      {
+       "say": "还要顺便提醒一个极高频的易错小细节：问别人「你去过某个地方吗」，西班牙语最地道常用的动词是 estar（¿Has estado en Madrid? 你去过马德里吗？），而不是 *¿Has ido en Madrid?！因为 estar en 表示「曾在某地待过/到访过」，如果你用 ir，后面必须配介词 a（¿Has ido alguna vez a un concierto de flamenco? 你去看过弗拉门戈音乐会吗？）。另外，否定词 nunca（从未）位置特别灵活：放在动词前面时直接说 Nunca he viajado en barco（我从未坐船旅行过）；放到动词后面时前面必须补上 no：No he viajado nunca en barco，两句意思完全一样！",
+       "ex": [
+        [
+         "¿Has estado alguna vez en México?",
+         "你曾经去过墨西哥吗？",
+         "问人生经历用 alguna vez + 现在完成时，去过某地用 estar en"
+        ],
+        [
+         "Nunca he comido paella en Valencia.",
+         "我从来没在瓦伦西亚吃过海鲜饭。",
+         "nunca 置于助动词前，表示至今为止从未有过的经历"
+        ],
+        [
+         "No hemos probado nunca ese postre.",
+         "我们从来没尝过那道甜点。",
+         "nunca 置于分词后，助动词前必须搭配否定词 no"
+        ],
+        [
+         "He visto esa película tres veces y me encanta.",
+         "那部电影我已经看过三遍了，我非常喜欢。",
+         "迄今累计次数 tres veces + 现在完成时 he visto"
+        ],
+        [
+         "¿Ya has terminado el informe?",
+         "你已经写完报告了吗？",
+         "ya（已经）询问当下完成进度，用现在完成时"
+        ],
+        [
+         "Todavía no he leído el último capítulo.",
+         "我还没有读最后一章。",
+         "todavía no（至今还没）必配现在完成时"
+        ],
+        [
+         "Aún no ha llegado el paquete que pedí.",
+         "我订的包裹还没有到。",
+         "aún no 与 todavía no 同义，连接当下状态"
+        ],
+        [
+         "¡Qué desastre! He perdido las llaves de casa.",
+         "真倒霉！我把家门钥匙弄丢了。",
+         "无时间词，强调「现在进不去门」的眼下结果"
+        ],
+        [
+         "Cuidado, se ha roto un vaso en la cocina.",
+         "小心，厨房里摔碎了一个杯子。",
+         "romper 不规则分词 roto，碎玻璃还在地上，结果在当下"
+        ],
+        [
+         "¿Has cerrado bien la puerta antes de salir?",
+         "你出门前把门关紧了吗？",
+         "关心现在门是否关着，用现在完成时 has cerrado"
+        ],
+        [
+         "Mi móvil se ha quedado sin batería.",
+         "我的手机没电了。",
+         "强调此刻手机关机用不了的现状，用 se ha quedado"
+        ],
+        [
+         "La ciudad ha cambiado mucho en los últimos años.",
+         "这座城市最近几年变化很大。",
+         "变化结果一直保留到今天，用现在完成时 ha cambiado"
+        ],
+        [
+         "¿Alguna vez has dormido en una tienda de campaña?",
+         "你曾经在帐篷里睡过觉吗？",
+         "alguna vez 也可放句首，配现在完成时问经历"
+        ],
+        [
+         "Por fin hemos encontrado un piso luminoso.",
+         "我们终于找到了一套采光很好的公寓。",
+         "刚刚达成的喜讯且结果正持续，用 hemos encontrado"
+        ]
+       ],
+       "bad": [
+        [
+         "*¿Has ido alguna vez en Barcelona?",
+         "¿Has estado alguna vez en Barcelona?",
+         "表达「曾经去过/待过某座城市」时，搭配介词 en 必须用动词 estar（has estado en），或者改用 ir a；不能把 ir 和 en 混搭成 *ir en。"
+        ],
+        [
+         "*No nunca he probado la comida peruana.",
+         "Nunca he probado la comida peruana. / No he probado nunca la comida peruana.",
+         "西班牙语里 no 和 nunca 不能紧挨着一起放在动词前面：nunca 放动词前就不加 no，只有把 nunca 挪到动词后面时，前面才必须加 no。"
+        ],
+        [
+         "*Todavía no terminé los deberes de español.",
+         "Todavía no he terminado los deberes de español.",
+         "todavía no（至今还没有）天然把时间轴一路拉到现在这一刻，在标准西语里应搭配现在完成时 he terminado，而非已切断的简单过去时。"
+        ]
+       ]
+      },
+      {
+       "say": "弄明白「人生经历」和「留到现在的结果」之后，咱们立刻做一道现场快测，检验一下你能不能把信号词和动词搭配选得准准的。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "现场检验：你想问新认识的西班牙朋友「你曾经去过日本吗？」，哪一句最地道准确？",
+        "o": [
+         "¿Has estado alguna vez en Japón?",
+         "¿Fuiste alguna vez en Japón?",
+         "¿Has ido alguna vez en Japón?",
+         "¿Estabas alguna vez en Japón?"
+        ],
+        "a": 0,
+        "why": [
+         "正确！询问迄今为止的人生经历用 alguna vez 配现在完成时，且表达「去过某地」搭配介词 en 必须用动词 estar（has estado en）。",
+         "错。既把询问泛泛经历的时态错用成了简单过去时，又把动词 ir 和介词 en 错搭成了 *ir en。",
+         "错。ir 后面必须接表示方向的介词 a（ir a Japón），搭配表示所在地的介词 en 时必须用 estar（has estado en Japón）。",
+         "错。estabas 是未完成过去时，用来描写过去持续背景，不能用来配合 alguna vez 询问人生经历。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才您说「我把钥匙弄丢了」用 He perdido las llaves，那如果我昨天丢了钥匙，但半小时后又找到了，现在钥匙好好地揣在我兜里，那我还能说 He perdido las llaves 吗？』」你的悟性太高了！当然不能！如果钥匙后来找到了、那件事已经成为昨天的完整插曲、结果不再停留在现在，你就必须切成简单过去时：Ayer perdí las llaves, pero al final las encontré（昨天我弄丢了钥匙，但最后找到了）。你看，现在完成时像一根把过去和现在拴在一起的绳子：绳子还紧绷着（现在依然没钥匙），用 He perdido；绳子剪断了（昨天丢了又找回来了，翻篇了），用 perdí！",
+       "note": "「经历与结果」五大高频信号词速查卡：凡是你在听力或阅读题里一眼扫到下面这五个词，十有八九都在召唤现在完成时——1）alguna vez（曾经，常用于疑问句）；2）nunca / jamás（从未，注意「前不加 no、后必加 no」）；3）ya（已经，常用于肯定或疑问）；4）todavía no / aún no（至今还没有，必用于否定）；5）hasta ahora / en mi vida（到目前为止 / 我这辈子）。另外别忘了「结果留当下」的无时间词句型：He olvidado el paraguas（我忘带伞了，现在正淋雨）、Ha subido el precio（涨价了，现在很贵）、Se ha estropeado la lavadora（洗衣机坏了，现在洗不了衣服）。记熟这些日常高频句，你开口聊天马上就能说出地道的生活感。复习时还可以把这五个信号词各自配上一件你自己的真实经历大声念一遍，印象会格外深刻。"
+      },
+      {
+       "say": "经历结果三句口诀：人生经历盒未关，alguna vez 配完成；nunca 放前不加 no，todavía no 链今朝；动作后果留眼下，不提日期也完成。掌握了泛泛聊经历的本领之后，下面咱们来看真实对话里最精彩的一步——怎么从「你去过吗（完成时）」自然切进「你哪年去的、玩了什么（简单过去时）」！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "下面哪一句的语序、介词与现在完成时搭配全部正确？",
+       "o": [
+        "No he estado nunca en Sevilla, pero me gustaría ir.",
+        "No nunca he estado en Sevilla, pero me gustaría ir.",
+        "Nunca he ido en Sevilla, pero me gustaría ir.",
+        "Todavía he no estado en Sevilla, pero me gustaría ir."
+       ],
+       "a": 0,
+       "why": [
+        "正确！nunca 放在分词后面时，助动词 he 前面搭配 no，且去过某城用 estar en Sevilla，完全地道规范。",
+        "错。no 和 nunca 不能重叠放在动词前面，应当删掉 no（Nunca he estado...）或把 nunca 移到分词后面。",
+        "错。搭配介词 en 表示「去过某地」必须用 estar（he estado en），不能把 ir 和 en 搭配成 *he ido en。",
+        "错。否定词 no 不能夹在助动词 he 和过去分词 estado 中间，必须排在助动词前面（Todavía no he estado）。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用括号中动词的现在完成时填空：¡Qué pena! Se _______ (romper) mi taza favorita y no tengo otra aquí.",
+       "a": [
+        "ha roto"
+       ],
+       "e": "杯子摔碎的结果直接留在眼下（现在手头没有别的杯子），用第三人称单数现在完成时，romper 的不规则过去分词是 roto，填 ha roto。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "对话里的「经典切换」：先问经历（完成时），再聊那次细节（简过）",
+     "beats": [
+      {
+       "say": "现在咱们来模拟一段全西班牙语世界每天都在发生的真实对话——也是 DELE A2 口语考试里几乎必考的经典套路！想象你在咖啡馆认识了一位新朋友，你们聊起旅行、电影或者美食。开头第一句，你肯定不会直接问「你 2021 年去过秘鲁吗？」，而是先泛泛打听人生经历：「¿Has estado alguna vez en Perú?（你曾经去过秘鲁吗？）」——这里盒盖敞开，用「现在完成时」。"
+      },
+      {
+       "say": "好，重点来了！对方回答你：「Sí, he estado una vez（是的，我去过一次）」——依然是泛泛确认经历，用「现在完成时」。可紧接着下一句，话题就会立刻聚焦到「具体是哪一次、什么时候去的、当时干了什么」！一旦对话里冒出了 ¿Cuándo?（什么时候？）、en 2022（2022 年）、el verano pasado（去年夏天）、con quién（和谁一起）或者开始按时间顺序展开那次旅行的经过，镜头立刻从「整个人生相册」拉近到「那张已经封存的旧照片」，时态必须干脆利落地切进「简单过去时」！比如：—¿Cuándo fuiste?（你什么时候去的？）—Fui en 2022 con dos amigos. Visitamos Cusco, subimos a Machu Picchu y comimos de maravilla（我 2022 年和两个朋友去的。我们逛了库斯科，爬了马丘比丘，吃得特别好）。"
+      },
+      {
+       "say": "这个「先完成时定主题 → 再简单过去时讲细节」的两步节奏，在西班牙语里无处不在！不光聊旅行，聊电影、聊书、聊美食、聊丢东西全都遵循这套逻辑。比如聊书：—¿Has leído Cien años de soledad?（你读过《百年孤独》吗？—现在完成时）—Sí, lo he leído dos veces. La primera vez lo leí en la universidad y me impresionó mucho（是的，我读过两遍。第一遍是大学时读的，当时震撼很大—具体到「第一遍在大学时」，立刻切成简单过去时 leí 和 me impresionó！）。再比如聊眼下的小麻烦：—¿Por qué estás tan cansado? —Porque he dormido fatal esta noche. Ayer me acosté a las dos y me desperté a las cinco（因为我昨晚/今夜没睡好［结果留在现在：正困着］。昨天我两点才睡，五点就醒了［展开具体经过：简单过去时］）。"
+      },
+      {
+       "say": "同样要留神反方向的陷阱：只要句子里已经把时间锁死在某个「已结束的时段」（比如 en mi infancia 在我童年时、cuando era estudiante 读大学时、en 2019、el invierno pasado），就算句中带有 alguna vez、varias veces 或 nunca 这种词，也不能无脑用现在完成时！比如「去年我从来没迟到过」：El año pasado nunca llegué tarde（去年已经彻底合上盖了，所以即便有 nunca，也必须用简单过去时 llegué！）；对比「我这辈子从来没迟到过」：Nunca he llegado tarde en mi vida（人生还在继续，用现在完成时 he llegado！）。把这条「已结束时段一票否决完成时」的铁律刻在心里，你的时态判断就再也不会被个别副词带偏！",
+       "ex": [
+        [
+         "—¿Has estado alguna vez en Granada? —Sí, fui en 2021.",
+         "——你去过格拉纳达吗？——去过，我 2021 年去的。",
+         "问泛泛经历用 has estado，答具体年份立刻切简单过去时 fui"
+        ],
+        [
+         "—¿Has probado el gazpacho? —Sí, lo probé el verano pasado en Sevilla.",
+         "——你尝过冷汤吗？——尝过，去年夏天在塞维利亚尝的。",
+         "先问经历用 has probado，交代具体那次用 probé"
+        ],
+        [
+         "He visto esa serie, pero el último episodio lo vi ayer.",
+         "那部剧我看过，不过最后一集我是昨天看的。",
+         "前半句泛说看过用 he visto，后半句锚定 ayer 用 vi"
+        ],
+        [
+         "¿Ya has hablado con Marta? ¿Qué te dijo?",
+         "你已经和玛尔塔聊过了吗？她跟你说什么了？",
+         "确认是否已谈过用 has hablado，追问当时具体说了什么常用 dijo"
+        ],
+        [
+         "He perdido el paraguas; creo que lo dejé en el autobús.",
+         "我把雨伞弄丢了；我想我把它落在了公交车上。",
+         "结果留眼下用 he perdido，回溯落下的具体动作用 dejé"
+        ],
+        [
+         "Mi hermano ha vivido en varios países; en 2019 vivió en Chile.",
+         "我哥哥在好几个国家住过；2019 年他住在智利。",
+         "泛说人生阅历用 ha vivido，点名 2019 年用 vivió"
+        ],
+        [
+         "Nunca he esquiado, pero en 2020 intenté patinar sobre hielo.",
+         "我从来没滑过雪，但 2020 年我试过滑冰。",
+         "迄今从未用 nunca he esquiado，2020 年具体尝试用 intenté"
+        ],
+        [
+         "El año pasado nunca falté a clase.",
+         "去年我一次课也没缺过。",
+         "已结束时段 el año pasado 一票否决，配 nunca 用简单过去时 falté"
+        ],
+        [
+         "El mes pasado fui al cine tres veces.",
+         "上个月我去了三次电影院。",
+         "虽有次数词 tres veces，但框在已结束的 el mes pasado 里，用 fui"
+        ],
+        [
+         "Este mes he ido al cine tres veces.",
+         "这个月我已经去了三次电影院。",
+         "对比：次数词框在未结束的 este mes 里，用 he ido"
+        ],
+        [
+         "—¿Has hecho alguna vez un viaje solo? —Sí, hace dos años viajé a Portugal.",
+         "——你曾经独自旅行过吗？——是的，两年前我去了葡萄牙。",
+         "经典口语问答：经历（has hecho）→ 两年前那次（viajé）"
+        ],
+        [
+         "He comprado un libro nuevo; lo encontré en una librería del centro.",
+         "我买了一本新书；我是在市中心一家书店找到它的。",
+         "亮出眼下新书用 he comprado，交代买到它的经过用 encontré"
+        ],
+        [
+         "Ayer perdí la cartera, pero por suerte un señor la encontró.",
+         "昨天我丢了钱包，但幸好一位先生捡到了。",
+         "昨天已完结且找回，与眼下无延续困扰，全用简单过去时"
+        ],
+        [
+         "Todavía no he ido a Bilbao, pero mis padres fueron en octubre.",
+         "我还没去过毕尔巴鄂，但我父母十月份去了。",
+         "前半句 todavía no 用 he ido，后半句具体过去月份用 fueron"
+        ]
+       ],
+       "bad": [
+        [
+         "*—¿Has estado en Italia? —Sí, he ido en 2022 con mi familia.",
+         "—¿Has estado en Italia? —Sí, fui en 2022 con mi familia.",
+         "回答里一旦给出了具体已结束年份 en 2022，就不能继续沿用问句里的现在完成时 *he ido，必须果断切换成简单过去时 fui。"
+        ],
+        [
+         "*El año pasado nunca he viajado en avión.",
+         "El año pasado nunca viajé en avión.",
+         "虽然句中有 nunca，但前面的 el año pasado 已经把时间框彻底封死在去年，已结束时段必须使用简单过去时 viajé。"
+        ],
+        [
+         "*¿Cuándo has llegado a Madrid el mes pasado?",
+         "¿Cuándo llegaste a Madrid el mes pasado?",
+         "用 cuándo 追问过去某件已结束事件的具体发生时间，并带有 el mes pasado 时，必须使用简单过去时 llegaste，不能用 *has llegado。"
+        ]
+       ]
+      },
+      {
+       "say": "掌握了「先用完成时开话题，再用简单过去时聊那次细节」这套对话节奏后，咱们来做一道实景对话题，看看你能不能把两句的时态衔接得严丝合缝。",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "对话切换考：补全下面这段咖啡馆聊天——\n—¿_______ alguna vez un volcán?（你曾经见过火山吗？）\n—Sí, _______ uno en Tenerife hace tres años.（见过，三年前我在特内里费见过一座。）",
+        "o": [
+         "Has visto / vi",
+         "Viste / he visto",
+         "Has visto / he visto",
+         "Viste / vi"
+        ],
+        "a": 0,
+        "why": [
+         "正确！问句用 alguna vez 问迄今为止的人生经历，用现在完成时 Has visto；答句给出具体已结束时间 hace tres años，切换成简单过去时 vi。",
+         "错。把问句的人生经历和答句的三年前具体时间刚好颠倒了，hace tres años 不能用 *he visto。",
+         "错。答句明确给出了 hace tres años（三年前），时间盒已经彻底合上，不能继续用现在完成时 *he visto。",
+         "错。问句中用 alguna vez 询问泛泛人生经历，在西班牙标准语境下应当使用现在完成时 Has visto。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果对方问我「¿Has estado en París?」，我不想马上说具体哪一年，只想先说「是的，我去过两次」，然后再补充「第一次是 2018 年去的」，那这两句是不是一前一后正好各用一种时态呀？』」太棒了，你完全摸透了母语者的思维！这两句连起来说就是：Sí, he estado dos veces. La primera vez fui en 2018（是的，我去过两次。第一次我是 2018 年去的）。第一句「去过两次」依然属于迄今累计的人生经历，用 he estado；第二句一落到「第一次、2018 年」，镜头立刻定格到那一次已封存的行程，自然切进 fui！学会这套「先总括、再细讲」的切换，你在任何西语面试或聚会聊天里都会听起来特别老练。",
+       "note": "口语与写作「经历 → 细节」万能展开公式：以后在 DELE A2 口语考试或日常闲聊里，别人抛给你任何一句 ¿Has + 过去分词 + alguna vez…?，你都可以用这套三步公式轻松答出一段漂亮的小独白——第一步（确认经历，用现在完成时）：Sí, he + 过去分词 + una/dos veces（是的，我做过一/两次），或者 Todavía no he + 过去分词，pero me gustaría（我还没做过，但很想试试）；第二步（切入那次具体经历，用简单过去时）：La última vez / En 2022 / El verano pasado + 简单过去时（交代时间、同伴和主要做了什么）；第三步（顺带撒一点背景细节，用未完成过去时）：Hacía buen tiempo / Era un lugar precioso（交代当时天气或感受）。三句话就把我们学过的全部三种过去时自然串联起来了，考官听了都会忍不住点赞！平时练口语时，随便挑旅行、美食、看电影三个常见话题，按这套三步公式各说一遍，你就能轻松把两套时态切得又快又准。"
+      },
+      {
+       "say": "对话切换三句口诀：泛问经历用完成，一问何时切简过；已封时段一票否，去年从未用简过；先总后细双时态，西语聊天最地道。下面咱们把本课所有「经历、结果 vs. 具体时段」的判定要点放进总对照表，一目了然地收尾！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "下面哪一句正确运用了「已结束时段一票否决完成时」以及「结果留眼下用完成时」的原则？",
+       "o": [
+        "El invierno pasado no nevó nunca aquí, pero hoy ha nevado muchísimo.",
+        "El invierno pasado no ha nevado nunca aquí, pero hoy nevó muchísimo.",
+        "El invierno pasado nunca he visto la nieve, pero hoy la vi.",
+        "El invierno pasado no nevaba nunca aquí, pero hoy nevaba muchísimo."
+       ],
+       "a": 0,
+       "why": [
+        "正确！el invierno pasado（去年冬天）已彻底结束，虽有 nunca 仍必须用简单过去时 nevó；hoy 未结束且积雪留眼下，用 ha nevado。",
+        "错。el invierno pasado 是已结束时段，不能因为有 nunca 就误用现在完成时 *ha nevado。",
+        "错。同样把已结束时段 el invierno pasado 错配了现在完成时 *he visto。",
+        "错。去年整个冬天「一次也没下过雪」是封口统计结果，应用简单过去时 nevó；hoy 也不应用未完成过去时 nevaba。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用括号中动词的恰当过去时填空：—¿_______ (probar, tú) alguna vez el mate? —Sí, lo _______ (probar, yo) cuando viajé a Buenos Aires en 2023.",
+       "a": [
+        "Has probado / probé",
+        "Has probado, probé"
+       ],
+       "e": "问句用 alguna vez 问迄今为止的人生经历，填 Has probado；答句锚定具体已结束时间 en 2023 和 viajé，立刻切换成简单过去时 probé（别漏 é 重音）。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "总对照：经历与眼下结果（完成时）vs. 具体过往时段（简过）",
+     "beats": [
+      {
+       "say": "现在把今天学的两块拼图拼在一起：判断用现在完成时还是简单过去时，除了上一课看「hoy vs. ayer」，今天我们又拿到了第二把标尺——「你是在说迄今为止的人生经历、摆在眼下的结果，还是在回顾某个已经翻篇的具体过去时间？」只要绳子还连着现在，就用现在完成时；只要画面定格在已经封口的过去，就用简单过去时。"
+      },
+      {
+       "say": "对照下面这张五场景实战速查表，把每一行的「提问/开头方式」和「对应的时态」扫一遍，下次再碰到 alguna vez、nunca、todavía no 和 cuándo / en 2022 同框出现时，你就能在脑海里清晰分流、零失误切换。",
+       "table": {
+        "h": [
+         "表达意图与语境线索",
+         "选用时态",
+         "典型例句"
+        ],
+        "r": [
+         [
+          "迄今为止的人生经历（alguna vez, nunca, varias veces）",
+          "现在完成时",
+          "¿Has estado alguna vez en Perú? / Nunca he ido."
+         ],
+         [
+          "当前完成进度（ya, todavía no, aún no）",
+          "现在完成时",
+          "Ya he comido. / Todavía no ha llegado el tren."
+         ],
+         [
+          "无时间词，但结果正影响眼下",
+          "现在完成时",
+          "He perdido las llaves (ahora no puedo entrar)."
+         ],
+         [
+          "从经历切入具体那次（¿Cuándo?, en 2022, aquel día）",
+          "简单过去时",
+          "—¿Cuándo fuiste? —Fui en 2022 con mi hermana."
+         ],
+         [
+          "已结束时段内带 nunca / 次数词（el año pasado...）",
+          "简单过去时",
+          "El año pasado nunca falté / fui tres veces."
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收：下面哪一组对话把「经历/进度」和「具体过去」切换得完全准确？",
+        "o": [
+         "—¿Ya has visto la nueva exposición? —Sí, la vi el sábado pasado con Ana.",
+         "—¿Ya viste la nueva exposición? —Sí, la he visto el sábado pasado con Ana.",
+         "—¿Has ido alguna vez en Chile? —Sí, estuve allí en 2021.",
+         "—¿Ya has terminado el libro? —Todavía no lo terminé, me faltan veinte páginas."
+        ],
+        "a": 0,
+        "why": [
+         "正确！问句用 ya 询问当下是否已经看过，用现在完成时 has visto；答句锚定 el sábado pasado（上周六已结束），切换成简单过去时 vi。",
+         "错。答句出现了已结束时间 el sábado pasado，绝不能用现在完成时 *la he visto。",
+         "错。问句中把动词 ir 和介词 en 错搭成了 *has ido en Chile，应改为 has estado en Chile。",
+         "错。答句用 todavía no（至今还没有）且说还差二十页，紧扣当下状态，应用现在完成时 Todavía no lo he terminado。"
+        ]
+       }
+      },
+      {
+       "say": "做题前再在心里默念一遍今天的收官口诀：「人生经历与结果，完成时态牵今朝；一问何时哪一年，干脆利落切简过」。现在咱们马上进入实战演练，把这套「双时态切换术」彻底练熟吧！",
+       "note": "下一课预告与复习建议：恭喜你把现在完成时的两大王牌用法——「未结束时间盒」和「人生经历/当下结果」——全部拿下！课后复习时，不妨自己跟自己演一段三十秒的小对话：先用 ¿Has estado alguna vez en…? 或 ¿Has probado alguna vez…? 提一个问题，再自己用「Sí, he + 分词… + 具体年份/去年 + 简单过去时」回答，顺手练熟 estar en 和 nunca 的位置。下一课（2-5 第 3 课）我们将迎来整个 A2 过去时模块的终极总汇演——「三种过去时综合选择（时间标记总表）」，把现在完成时、简单过去时和未完成过去时三强放在同一张舞台上正面交锋，帮你彻底打通西班牙语过去时体系！在进入下一课之前，不妨先回头把本课最容易混淆的两个点再确认一遍：一是去过某地配介词 en 要用 estar，二是一旦句子里出现具体过去年份或 el año pasado，无论有没有 nunca 都要坚决切回简单过去时。"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词：—¿_______ alguna vez a un concierto de música clásica? —Sí, _______ el año pasado con mis padres y nos encantó.",
+     "o": [
+      "Has ido / fui",
+      "Fuiste / he ido",
+      "Has estado / fui",
+      "Has ido / he ido"
+     ],
+     "a": 0,
+     "why": [
+      "正确！问句搭配介词 a（a un concierto）且用 alguna vez 问经历，用现在完成时 Has ido；答句有 el año pasado，用简单过去时 fui。",
+      "错。答句出现已结束年份 el año pasado，不能使用现在完成时 *he ido。",
+      "错。第一空后面是介词 a（a un concierto），应搭配动词 ir（Has ido），而不是搭配介词 en 的 estar。",
+      "错。答句给出了 el año pasado（去年），必须从现在完成时切换为简单过去时 fui。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "动词填空：No puedo abrir la puerta porque _______ (olvidar, yo) las llaves en la oficina; creo que las _______ (dejar, yo) encima de mi mesa antes de salir.",
+     "a": [
+      "he olvidado / dejé",
+      "he olvidado, dejé"
+     ],
+     "e": "第一空强调「现在打不开门」的眼下结果，用现在完成时 he olvidado；第二空回溯离开办公室前「放钥匙」的那个具体过去动作，用简单过去时 dejé。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "句子改错：下面这段问答里有三处错误（涉及介词搭配、nunca 语序和已结束时段），请改写成完全正确的西班牙语。\n*—¿Has ido alguna vez en Valencia? —No nunca he estado allí, pero mi hermana ha ido en 2023.",
+     "a": [
+      "—¿Has estado alguna vez en Valencia? —Nunca he estado allí, pero mi hermana fue en 2023.",
+      "—¿Has estado alguna vez en Valencia? —No he estado nunca allí, pero mi hermana fue en 2023."
+     ],
+     "e": "三处修正：搭配 en Valencia 改用 estar（Has estado）；no 和 nunca 不能同置于动词前（改为 Nunca he estado 或 No he estado nunca）；en 2023 为已结束年份，改用简单过去时 fue。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "半自由编写小对话：请你以「旅行或美食经历」为主题，写一段 4 句左右的西班牙语双人小对话（总共约 35–45 词）。\n要求：\n1. A 先用 ¿Has + 过去分词 + alguna vez…? 询问人生经历；\n2. B 先用现在完成时确认经历（或用 nunca / todavía no 否定），再切入具体过去时间（如 en 2022 / el verano pasado），用简单过去时展开 1–2 个细节。",
+     "hint": "参考模板：A: ¿Has probado alguna vez…? / ¿Has estado alguna vez en…?  B: Sí, he… una vez. Fui / Lo probé en… y me gustó mucho porque…",
+     "rubric": [
+      "A 的问句准确使用 alguna vez + 现在完成时，去过某地正确使用 estar en 或 ir a",
+      "B 流畅完成「现在完成时确认经历 → 简单过去时展开具体年份/那次细节」的切换，无 *en 2022 he ido 类错误",
+      "动词变位、过去分词、nunca/代词位置与重音符号准确规范"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "口语微独白：想象朋友问你「¿Has hecho algún viaje inolvidable en tu vida?（你这辈子有过难忘的旅行吗？）」，请准备 4 句口语回答并大声说两遍（先写下你要说的话）。\n要求：先用现在完成时总结你去过哪些地方或还没去过哪里（用上 ya / nunca / todavía no 中的至少一个），再用简单过去时具体讲一次发生在过去某年的难忘行程。",
+     "hint": "参考节奏：Sí, he viajado a varios lugares, pero todavía no he estado en… El viaje más inolvidable fue en… cuando fui a… Allí visité… y comí…",
+     "rubric": [
+      "前半部分准确运用现在完成时与经历/进度副词（alguna vez / nunca / ya / todavía no）",
+      "后半部分在引出具体过去年份或那次旅行时干脆切换为简单过去时，逻辑清晰连贯",
+      "口语表达自然，大声朗读时重音和语调（尤其是疑问/感叹与简过词尾）准确流畅"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "实战写作（60–80 词）：以「Experiencias y recuerdos（我的经历与回忆）」为题，用西班牙语写一篇简短的个人分享。\n必须包含：\n1. 至少 2 句现在完成时谈论你迄今为止的人生经历（用上 alguna vez / varias veces / nunca / todavía no 中的至少两个）；\n2. 至少 1 句现在完成时表达一件「近期或眼下留有结果」的小事（如刚刚学会、刚读完、刚买了或刚弄丢某物）；\n3. 从上述某项经历自然切入，用至少 2 句简单过去时具体展开「某一年或某次已结束时段」的细节（如 en 2022, el verano pasado 等）。",
+     "hint": "写作结构：第 1–2 句总说人生经历（He estado en… varias veces, pero nunca he… / Todavía no he…）；第 3–4 句展开其中一次具体往事（En 2023 fui a… Allí conocí / visité…）；第 5–6 句聊一件结果留在眼下的事（Últimamente he aprendido… / Hoy he terminado…）。",
+     "rubric": [
+      "字数在 60–80 词左右，结构自然，做到「泛泛经历/当下结果（完成时）」与「具体过去时段（简单过去时）」清晰分层",
+      "准确使用至少 2 个经历/进度信号词，且没有任何「已结束具体时段误用完成时」的错误",
+      "过去分词（含不规则分词）、代词与 nunca 语序、estar en / ir a 搭配及重音符号规范准确"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "自查与打磨你的短文，逐项确认后定稿：\n1. 「一票否决核对」：凡是出现具体过去年份（en 2022）、el año pasado、ayer 的句子，是不是全部用了简单过去时（哪怕里面有 nunca 或 tres veces）？\n2. 「经历与结果核对」：谈人生经历（varias veces / nunca / todavía no）以及影响眼下的结果句，是不是都用了现在完成时？\n3. 「高频坑点核对」：检查有没有误写 *ir en（应为 estar en）、*no nunca + 动词、或者把过去分词加了复数 -s；\n4. 「重音核对」：逐一确认简单过去时重音（fui 无重音，visité / comí / conocí 有重音）及 aún / todavía 的重音。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 1：你发现自己的眼镜不在包里，现在看不清黑板，想对同桌说「我把眼镜落在家里了」，哪一句最地道？",
+     "o": [
+      "He dejado las gafas en casa y ahora no veo bien la pizarra.",
+      "Dejaba las gafas en casa y ahora no veo bien la pizarra.",
+      "He dejadas las gafas en casa y ahora no veo bien la pizarra.",
+      "Ayer he dejado las gafas en casa y ahora no veo bien la pizarra."
+     ],
+     "a": 0,
+     "why": [
+      "正确！落眼镜的动作导致「现在看不清黑板」这一眼下结果，无已结束时间词，用现在完成时 He dejado 最地道。",
+      "错。dejaba 是未完成过去时，表示过去经常把眼镜落在家里的习惯，不符合今天眼下的突发状况。",
+      "错。现在完成时的过去分词永远保持 -o 尾不变，不能随阴性复数 las gafas 写成 *dejadas。",
+      "错。ayer 是已彻底结束的时间词，不能和现在完成时 *he dejado 搭配使用。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "C",
+     "q": "出口检测 2：填空——Nunca _______ (estar, yo) en Colombia, pero mi mejor amigo _______ (vivir) en Bogotá dos años, de 2020 a 2022.",
+     "a": [
+      "he estado / vivió",
+      "he estado, vivió"
+     ],
+     "e": "前半句 nunca 表示迄今为止的人生经历，用现在完成时 he estado；后半句有明确已结束起止年份 de 2020 a 2022 和时长 dos años，用简单过去时 vivió。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 3：以下四句话中，哪一句完全没有时态或语法错误？",
+     "o": [
+      "¿Has leído alguna vez un libro en español? Yo leí el primero el verano pasado.",
+      "¿Leíste alguna vez un libro en español? Yo he leído el primero el verano pasado.",
+      "El año pasado he estado en Portugal dos veces y me gustó muchísimo.",
+      "No nunca he comido sushi, pero quiero probarlo pronto."
+     ],
+     "a": 0,
+     "why": [
+      "正确！问句用 alguna vez 问人生经历（Has leído），后句锚定已结束时段 el verano pasado 切回简单过去时（leí），精准流畅。",
+      "错。后半句出现了已结束时段 el verano pasado，不能搭配现在完成时 *he leído。",
+      "错。虽然有 dos veces，但前面 el año pasado 把时段彻底封死在去年，必须用简单过去时 estuve。",
+      "错。no 和 nunca 不能连用放在动词前，应删去 no（Nunca he comido）或把 nunca 放到分词后。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "次日复习 1：哪一组问答准确演示了「从泛泛经历切入具体那次」？",
+      "o": [
+       "—¿Has estado alguna vez en Lisboa? —Sí, estuve allí en 2023.",
+       "—¿Has ido alguna vez en Lisboa? —Sí, he estado allí en 2023.",
+       "—¿Estabas alguna vez en Lisboa? —Sí, estuve allí en 2023.",
+       "—¿Has estado alguna vez en Lisboa? —Sí, he estado allí en 2023."
+      ],
+      "a": 0,
+      "why": [
+       "正确！问句用 alguna vez 配现在完成时 Has estado en，答句给出具体年份 en 2023，干脆切入简单过去时 estuve。回看「对话里的「经典切换」：先问经历（完成时），再聊那次细节（简过）」第 2 段。",
+       "错。问句误把 ir 与 en 混搭，答句在 en 2023 前又错用了现在完成时 *he estado。回看「不提具体日期也用完成时：人生经历与留到现在的结果」第 4 段。",
+       "错。问句用未完成过去时 estabas 不能用来配合 alguna vez 询问人生经历。回看「不提具体日期也用完成时：人生经历与留到现在的结果」第 2 段。",
+       "错。答句出现了已结束具体年份 en 2023，必须从现在完成时切换为简单过去时 estuve。回看「对话里的「经典切换」：先问经历（完成时），再聊那次细节（简过）」第 4 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "次日复习 2：填空——El mes pasado nunca _______ (llegar, yo) tarde a la oficina, pero esta semana ya _______ (llegar, yo) tarde dos veces.",
+      "a": [
+       "llegué / he llegado",
+       "llegué, he llegado"
+      ],
+      "e": "第一空虽有 nunca，但 el mes pasado 已结束，用简单过去时 llegué（注意护音 u）；第二空配未结束时段 esta semana 与 ya，用现在完成时 he llegado。回看「对话里的「经典切换」：先问经历（完成时），再聊那次细节（简过）」第 4 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "rw",
+      "q": "次日复习 3：改错——*Todavía no compré el billete de tren, así que no sé a qué hora salgo.",
+      "a": [
+       "Todavía no he comprado el billete de tren, así que no sé a qué hora salgo."
+      ],
+      "e": "todavía no（至今还没有）且直接影响当下（「所以现在还不知道几点出发」），应使用现在完成时 he comprado。回看「不提具体日期也用完成时：人生经历与留到现在的结果」第 3 段。"
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "一周复习 1：以下四句话中，哪一句的现在完成时和简单过去时分工最准确？",
+      "o": [
+       "He roto la pantalla del móvil; se me cayó ayer en las escaleras.",
+       "Rompí la pantalla del móvil ayer y todavía no la compré.",
+       "He roto la pantalla del móvil ayer en las escaleras.",
+       "Nunca he rompido nada en tu casa."
+      ],
+      "a": 0,
+      "why": [
+       "正确！前半句交代手机屏碎了的眼下现状（He roto），后半句回溯昨天在楼梯上摔落的具体事件（se me cayó ayer），配合精准。回看「总对照：经历与眼下结果（完成时）vs. 具体过往时段（简过）」第 2 段。",
+       "错。后半句带有 todavía no（至今还没买），在标准西语里应使用现在完成时 no la he comprado。回看「不提具体日期也用完成时：人生经历与留到现在的结果」第 2 段。",
+       "错。句中带有已结束时间 ayer（昨天），不能使用现在完成时 *He roto，应改为 Rompí。回看「对话里的「经典切换」：先问经历（完成时），再聊那次细节（简过）」第 4 段。",
+       "错。romper 的不规则过去分词是 roto，不能按规则动词写成 *rompido。回看「不提具体日期也用完成时：人生经历与留到现在的结果」第 3 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "一周复习 2：填空——¿Ya _______ (poner, vosotros) la mesa? La cena está lista.",
+      "a": [
+       "habéis puesto"
+      ],
+      "e": "ya 询问眼下晚饭前的准备进度，vosotros 对应助动词 habéis，poner 的不规则过去分词为 puesto，填 habéis puesto。回看「不提具体日期也用完成时：人生经历与留到现在的结果」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "一周复习 3：把下面两句中文翻译成地道西班牙语——「我从来没学过法语，但我去年夏天在巴黎待过一周。」（提示：francés, el verano pasado, París, una semana）",
+      "a": [
+       "Nunca he estudiado francés, pero el verano pasado estuve una semana en París.",
+       "No he estudiado nunca francés, pero el verano pasado estuve en París una semana."
+      ],
+      "e": "前半句谈迄今为止从未有过的经历，用现在完成时 Nunca he estudiado（或 No he estudiado nunca）；后半句配已结束时段 el verano pasado 和明确时长 una semana，用简单过去时 estuve。回看「总对照：经历与眼下结果（完成时）vs. 具体过往时段（简过）」第 2 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.5.3",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.5",
+   "title": "三种过去时综合选择：时间标记总表与实战决策树",
+   "summary": "把现在完成时（he hecho）、简单过去时（hice）与未完成过去时（hacía）正式请到同一张舞台上正面交锋：建立「三步决策树」与完整时间标记总表，拆解 siempre/nunca 等「跨时态变形词」陷阱，学会在一段自然叙述里流畅串联三种过去时。",
+   "goals": [
+    "能用「三步决策树」快速判断任意过去语境该选现在完成时、简单过去时还是未完成过去时",
+    "能熟练识别三大时态各自的核心时间标记，并避开 siempre、nunca、varias veces 等跨时态副词的常见陷阱",
+    "能在同一段 70 词左右的西语叙述中自然融合旧常态（未完成）、转折往事（简过）与近期进展（完成时）"
+   ],
+   "prereq": [
+    "es.2.5.2"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：下面哪组对话最准确地演示了「先用完成时问经历，再用简单过去时答具体年份」？",
+     "o": [
+      "—¿Has estado alguna vez en Granada? —Sí, estuve allí en 2022 con mis primos.",
+      "—¿Estuviste alguna vez en Granada? —Sí, he estado allí en 2022 con mis primos.",
+      "—¿Has ido alguna vez en Granada? —Sí, fui allí en 2022 con mis primos.",
+      "—¿Has estado alguna vez en Granada? —Sí, estaba allí en 2022 con mis primos."
+     ],
+     "a": 0,
+     "why": [
+      "正确！问迄今为止的经历用 alguna vez 配现在完成时 Has estado en；答句出现已结束年份 en 2022，切换到简单过去时 estuve。",
+      "错。答句出现了已彻底结束的年份 en 2022，不能使用现在完成时 *he estado。",
+      "错。搭配介词 en 表示「去过某座城市」应使用动词 estar（Has estado en），不能把 ir 和 en 混用。",
+      "错。答句交代 2022 年去过那里的单次完整旅行，应用简单过去时 estuve，而不是表背景状态的 estaba。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "热身填空：Antes yo _______ (vivir) en un pueblo pequeño, pero el año pasado _______ (mudarse, yo) a la capital.（以前我住在一个小镇上，但去年我搬到了首都。）",
+     "a": [
+      "vivía / me mudé",
+      "vivía, me mudé"
+     ],
+     "e": "antes 描述过去的长期旧常态，第一空用未完成过去时 vivía；el año pasado 点出去年搬家的转折事件，第二空用简单过去时 me mudé。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "三强同台：同一个动词，三种过去时的「三步决策树」",
+     "beats": [
+      {
+       "say": "学到今天，你已经把西班牙语 A2 阶段最核心的三座过去时大山全部握在手里了：现在完成时（he hecho）、简单过去时（hice）和未完成过去时（hacía）。分开做题的时候，你可能觉得每一种都很清楚；可一旦它们三个同时出现在同一篇阅读或同一张考卷里，大脑是不是偶尔会突然卡壳，不知道先看哪一条规则？今天咱们就给你装上一套清晰好用的「三步决策树」，让任何过去时选择题都能按步骤轻松拍板！"
+      },
+      {
+       "say": "第一步，先问自己：「这句话是在画过去的背景、习惯、天气、年龄或正在进行的过程吗？」只要答案是「是」——也就是你看到的信号词是 antes（以前）、cuando era niño（小时候）、todos los días / siempre（过去每天/总是）、mientras（正……的时候），或者你在描写当时天气（hacía frío）、钟点（eran las ocho）、人物外貌和场景存在（había mucha gente）——根本不用犹豫，直接选「未完成过去时（hacía / vivía / iba）」！它负责给你铺底色、放慢镜头。"
+      },
+      {
+       "say": "如果第一步的答案是「不是背景或习惯，而是一件已经发生过的事」，那就立刻走进第二步，问自己：「这件事的时间盒子还敞开着、或者结果还拴在现在吗？」如果你看到了 hoy、esta mañana、esta semana、este mes、este año、últimamente（按西班牙标准），或者看到了谈人生经历与当下进度的 alguna vez、nunca、ya、todavía no，又或者没有时间词但后果正摆在眼前（比如 He perdido las llaves 现在进不了门），那就稳妥选「现在完成时（he hecho / he vivido / he ido）」！"
+      },
+      {
+       "say": "如果前两步都排除了——既不是背景习惯，时间盒子又已经彻底合上盖——那第三步就是水到渠成的答案：「简单过去时（hice / viví / fui）」！它的铁杆信号词包括 ayer、anoche、la semana pasada、el mes pasado、el año pasado、en 2021、hace dos días，以及打破平静的 de repente、al final，还有「不管多久只要封口」的明确时长（tres años, toda la tarde, de 2018 a 2020）。把同一个动词 vivir（居住）放进这三种时态里连读一遍，画面感立刻拉满：Cuando era niño, vivía en el campo（未完成：童年常态背景）；Viví en Madrid tres años, de 2019 a 2022（简单过去：已封口的过去阶段）；Este año he vivido muchas experiencias nuevas（现在完成：今年尚未结束的收获）。三种视角，泾渭分明！",
+       "ex": [
+        [
+         "Antes iba al gimnasio todos los lunes.",
+         "以前我每周一都去健身房。",
+         "未完成过去时：antes + todos los lunes，过去的旧习惯"
+        ],
+        [
+         "El lunes pasado fui al gimnasio con Pablo.",
+         "上周一我和巴勃罗去了健身房。",
+         "简单过去时：el lunes pasado，已结束的具体那一次"
+        ],
+        [
+         "Esta semana ya he ido al gimnasio dos veces.",
+         "这周我已经去过两次健身房了。",
+         "现在完成时：esta semana + ya，本周未结束的累计进度"
+        ],
+        [
+         "Cuando vivía en Bilbao, llovía casi siempre.",
+         "我住在毕尔巴鄂的时候，几乎总在下雨。",
+         "未完成过去时：回忆旧居住地与常态天气"
+        ],
+        [
+         "Ayer llovió toda la tarde sin parar.",
+         "昨天雨下了一整个下午没停。",
+         "简单过去时：ayer + 明确封口时长 toda la tarde"
+        ],
+        [
+         "Hoy ha llovido un poco por la mañana.",
+         "今天上午下了点雨。",
+         "现在完成时：hoy 未结束时间框（西班牙标准）"
+        ],
+        [
+         "De pequeño no comía verduras nunca.",
+         "小时候我从来不吃蔬菜。",
+         "未完成过去时：de pequeño（小时候）的长期饮食习惯"
+        ],
+        [
+         "Anoche comimos en un restaurante mexicano.",
+         "昨晚我们在一家墨西哥餐厅吃了饭。",
+         "简单过去时：anoche 昨晚已结束的具体一顿饭"
+        ],
+        [
+         "¿Has comido alguna vez tacos al pastor?",
+         "你曾经吃过烤猪肉玉米饼吗？",
+         "现在完成时：alguna vez 询问迄今为止的人生经历"
+        ],
+        [
+         "Mientras estudiaba, escuchaba música suave.",
+         "我学习的时候，一边听着轻柔的音乐。",
+         "未完成过去时：mientras 引导两条并行的过去持续动作"
+        ],
+        [
+         "Estudié francés durante cuatro años en el instituto.",
+         "我在中学学了四年法语。",
+         "简单过去时：durante cuatro años 明确封口时长"
+        ],
+        [
+         "Este mes he estudiado dos horas cada día.",
+         "这个月我每天都学了两小时。",
+         "现在完成时：este mes 尚未结束的近期累计"
+        ],
+        [
+         "En aquella plaza había una fuente muy antigua.",
+         "那个广场上以前有一座很古老的喷泉。",
+         "未完成过去时：había 描绘过去场所的静态存在"
+        ],
+        [
+         "Ayer hubo un apagón, pero hoy no ha habido problemas.",
+         "昨天停了一次电，但今天没出任何问题。",
+         "同句对比：ayer 用 hubo，hoy 用现在完成时 ha habido"
+        ]
+       ],
+       "bad": [
+        [
+         "*De niño fui al parque todos los domingos con mi abuelo.",
+         "De niño iba al parque todos los domingos con mi abuelo.",
+         "de niño 和 todos los domingos 共同构成童年时期的反复日常习惯，应当用未完成过去时 iba，而不是表示单次事件的简单过去时 fui。"
+        ],
+        [
+         "*En 2021 he trabajado en una librería cerca del puerto.",
+         "En 2021 trabajé en una librería cerca del puerto.",
+         "en 2021 是已经彻底结束的过去年份，盒盖已经合上，不能用现在完成时 *he trabajado，必须改用简单过去时 trabajé。"
+        ],
+        [
+         "*Esta semana estudiaba mucho y ya terminaba el proyecto.",
+         "Esta semana he estudiado mucho y ya he terminado el proyecto.",
+         "esta semana 搭配 ya（已经完成）交代本周至今已经达成的成果，应当使用现在完成时 he estudiado 和 he terminado，而非未完成过去时。"
+        ]
+       ]
+      },
+      {
+       "say": "记牢「一查背景习惯（未完成）→ 二查未闭与经历（完成时）→ 三归已闭事件（简过）」这套三步决策树，咱们马上来实战演练一道三选一快测。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "三步决策树检验（按西班牙标准）：把同一个动词 hacer 放进下面三句话里，哪一组填空全部正确？\n1) Cuando era estudiante, siempre _______ deporte por la mañana.\n2) Ayer _______ una tarta de chocolate.\n3) Todavía no _______ la maleta para el viaje.",
+        "o": [
+         "hacía / hice / he hecho",
+         "hice / hacía / he hecho",
+         "hacía / he hecho / hice",
+         "he hecho / hice / hacía"
+        ],
+        "a": 0,
+        "why": [
+         "正确！第 1 句学生时代习惯用未完成 hacía；第 2 句 ayer 已结束用简单过去时 hice；第 3 句 todavía no 链到现在用现在完成时 he hecho。",
+         "错。第 1 句和第 2 句正好颠倒了：学生时代总做的习惯用 hacía，昨天做的蛋糕用 hice。",
+         "错。第 2 句有 ayer 不能用 *he hecho，第 3 句有 todavía no 必须用现在完成时 he hecho。",
+         "错。第 1 句学生时代习惯不能用现在完成时，第 3 句 todavía no 也不能用未完成过去时 hacía。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果一句话里同时出现「我以前总是……，但昨天……，而且今天已经……」，那岂不是一句话就能把三种过去时全串在一起啦？』」太会融会贯通了！西班牙语母语者聊天和写日记时，确实特别喜欢用这种「三段时光轴」把生活讲得有滋有味：比如 Antes bebía mucho café（以前我老喝咖啡——未完成旧常态），el mes pasado decidí dejarlo（上个月我决定戒掉它——简单过去转折事件），y esta semana solo he tomado té（这周我就只喝了茶——现在完成最新进展）。你看，三种过去时根本不是互相打架的对手，而是各司其职的三位好搭档！",
+       "note": "三步决策树「三十秒排雷顺序」：每次做综合填空题或者写作文拿不准过去时态时，请严格按顺序问自己三个问题——第一问：这是在画静态场景、天气、年龄、心理，还是在说过去反复习惯或「正在做某事被打断」的背景？如果是，立刻选未完成过去时（-aba / -ía），流程结束。第二问：如果不是背景习惯，那这句话是不是落在未结束的时间框（hoy / esta semana / este año）、迄今人生经历（alguna vez / nunca / ya / todavía no）或眼下结果里？如果是，立刻选现在完成时（he / has / ha + 分词），流程结束。第三问：前两问都不是——它属于已结束的具体时间（ayer / en 2022）、突发节点（de repente）或封口时长（tres años / toda la tarde）——果断选简单过去时！补充一条常见避坑提醒：在做综合语篇填空时，很多同学习惯只盯着紧挨着空格的那两三个词，结果漏掉了段落开头早就交代好的大背景时间。养成「先扫全句和上一句的时间锚点，再按三步顺序逐一排查」的习惯，哪怕碰到同一个动词在同一段话里连续出现三次，你也能清楚分辨哪一次该铺背景、哪一次该写节点、哪一次该拉回今天，把三类过去时的边界掌握得明明白白。"
+      },
+      {
+       "say": "三步决策三句口诀：一查背景与习惯，未完过去来铺展；二查今周与经历，现在完成牵今朝；三看封口已翻篇，简单过去一锤定。下面咱们进入进阶拆坑环节，看看哪几个「跨时态变形词」最容易迷惑人，再一起学怎么在整段短文里自如串联三种过去时！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "下面哪一句的三时态串联（「旧常态 → 过去转折 → 本周进展」）完全准确无误？",
+       "o": [
+        "Antes dormía poco, el mes pasado cambié de horario y esta semana he dormido ocho horas cada noche.",
+        "Antes dormí poco, el mes pasado cambiaba de horario y esta semana he dormido ocho horas cada noche.",
+        "Antes dormía poco, el mes pasado he cambiado de horario y esta semana dormí ocho horas cada noche.",
+        "Antes he dormido poco, el mes pasado cambié de horario y esta semana dormía ocho horas cada noche."
+       ],
+       "a": 0,
+       "why": [
+        "正确！antes 旧常态用未完成 dormía，el mes pasado 转折决定用简单过去时 cambié，esta semana 最新成果用现在完成时 he dormido。",
+        "错。antes 表过去习惯应用 dormía，el mes pasado 表一次性改变作息应用简单过去时 cambié。",
+        "错。el mes pasado 是已彻底结束的过去时段，不能搭配现在完成时 *he cambiado。",
+        "错。antes 描述过去的旧习惯应用未完成过去时 dormía，esta semana 成果应用现在完成时 he dormido。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用括号中动词的恰当过去时填空（按西班牙标准）：Cuando era niño _______ (leer, yo) muchos cómics, ayer _______ (leer, yo) un artículo interesante, y este mes ya _______ (leer, yo) dos novelas.",
+       "a": [
+        "leía / leí / he leído",
+        "leía, leí, he leído"
+       ],
+       "e": "童年习惯用未完成 leía；ayer 用简单过去时 leí；este mes 配 ya 用现在完成时 he leído（三处都要注意分音重音 í）。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "拆解「跨时态变形词」陷阱与三时态段落串联法",
+     "beats": [
+      {
+       "say": "很多同学背完时间标记表以后，最容易掉进一种「机械条件反射」的坑——比如一看见 siempre（总是）就条件反射填未完成过去时，一看见 nunca（从不）就条件反射填现在完成时，一看见 veces（几次）就彻底犯晕。今天我要给你揭示一个特别重要的真相：有一小批高频副词是「变色龙」，它们本身不绑定唯一时态，必须跟着句子的「大时间框架」一起变色！"
+      },
+      {
+       "say": "第一位变色龙是 siempre（总是）和 nunca（从不）。看它们在三种大时间框里怎么跟着切换：1）如果大框架是「童年或以前（de niño / antes）」，表示过去的长期常态，选「未完成过去时」——De niño siempre desayunaba leche con galletas（小时候我早饭总是喝牛奶配饼干）；2）如果大框架是「迄今为止的人生或直到现在（en mi vida / hasta ahora）」，选「现在完成时」——Siempre he querido visitar Japón（我一直以来都很想去日本）、Nunca he probado el pulpo（我至今从未尝过章鱼）；3）如果大框架被锁死在「某个已结束的过去阶段（el año pasado / en aquel viaje）」，选「简单过去时」——En aquel viaje nunca tuvimos problemas（那次旅行中我们一次问题也没遇到）、El año pasado siempre llegué puntual（去年一整年我每次都准时到）。"
+      },
+      {
+       "say": "第二位变色龙是「次数词（una vez, dos veces, varias veces, muchas veces）」。道理完全一样，全看你把这几次装在哪个时间盒子里！装在「这周/这个月/今年/迄今为止」这个敞开盒子里，用「现在完成时」：Este mes he ido al dentista dos veces（这个月我已经看了两次牙医）；装在「上周/去年/2021 年」这个合盖盒子里，用「简单过去时」：El año pasado fui a Madrid tres veces（去年我去了三次马德里）；而如果它不强调精确总数、只是泛泛回忆「以前常常多次……（muchas veces 相当于 a menudo）」，还可以配合「未完成过去时」：Cuando vivía cerca del mar, muchas veces paseaba por la arena al atardecer（以前住在海边时，我常常傍晚在沙滩上散步）。"
+      },
+      {
+       "say": "第三位需要留神的是「hace + 时间」的远近切分：当 hace 后面跟的是「刚刚过去的几分钟（hace un momento / hace cinco minutos）」，在西班牙标准口语里人们常常把它归入「当下延续」，用现在完成时（Ha llamado hace cinco minutos 他五分钟前打过电话）；而一旦 hace 后面跨过了昨天或更远（hace dos días / hace una semana / hace tres años），时间盒彻底合上，全球统一必须用简单过去时（Llegó hace dos días 他两天前到的）。把这三条「变色龙避坑法则」装进脑子，再复杂的综合语篇也难不倒你！",
+       "ex": [
+        [
+         "De joven siempre llevaba una libreta en el bolsillo.",
+         "年轻时我口袋里总是揣着一个小本子。",
+         "siempre + de joven（过去常态）→ 未完成过去时 llevaba"
+        ],
+        [
+         "Siempre he pensado que aprender idiomas abre puertas.",
+         "我一直以来都觉得学外语能打开新大门。",
+         "siempre + 迄今一直如此 → 现在完成时 he pensado"
+        ],
+        [
+         "El curso pasado siempre entregué los trabajos a tiempo.",
+         "上学年我每次都按时交了作业。",
+         "siempre + 已结束学年 el curso pasado → 简单过去时 entregué"
+        ],
+        [
+         "Antes nunca salía sin reloj.",
+         "以前我从来不会不戴表就出门。",
+         "nunca + antes（旧习惯）→ 未完成过去时 salía"
+        ],
+        [
+         "Nunca he subido a una montaña tan alta.",
+         "我至今从未爬过这么高的山。",
+         "nunca + 迄今人生经历 → 现在完成时 he subido"
+        ],
+        [
+         "Durante aquella semana nunca salió el sol.",
+         "在那一周期间，太阳一次也没出来过。",
+         "nunca + 已结束封口时段 aquella semana → 简单过去时 salió"
+        ],
+        [
+         "Este verano hemos ido a la piscina muchas veces.",
+         "今年夏天我们已经去过很多次泳池了。",
+         "muchas veces + 未结束 este verano → 现在完成时 hemos ido"
+        ],
+        [
+         "El verano pasado fuimos a la playa cinco veces.",
+         "去年夏天我们去了五次海边。",
+         "明确次数 + 已结束 el verano pasado → 简单过去时 fuimos"
+        ],
+        [
+         "Cuando era pequeño, muchas veces jugaba con mis primos.",
+         "小时候我常常和表兄弟姐妹一起玩。",
+         "muchas veces + 童年回忆（相当于经常）→ 未完成 jugaba"
+        ],
+        [
+         "Mi jefe ha salido hace un momento.",
+         "我老板刚才出去了。",
+         "西班牙标准：hace un momento（刚才）常用现在完成时"
+        ],
+        [
+         "Mi hermano volvió de París hace tres días.",
+         "我哥哥三天前从巴黎回来了。",
+         "hace tres días 已跨过昨天，全球统一用简单过去时 volvió"
+        ],
+        [
+         "Antes trabajaba en un hotel y me levantaba a las seis.",
+         "以前我在酒店工作，每天六点起床。",
+         "段落串联第一段（旧常态）：未完成过去时"
+        ],
+        [
+         "En septiembre cambié de empleo y empecé en una escuela.",
+         "九月份我换了工作，在一家学校入职了。",
+         "段落串联第二段（已结束转折）：简单过去时"
+        ],
+        [
+         "Esta semana he conocido a muchos alumnos simpáticos.",
+         "这周我认识了很多友善的学生。",
+         "段落串联第三段（本周最新进展）：现在完成时"
+        ]
+       ],
+       "bad": [
+        [
+         "*Siempre trabajé en esta empresa desde que empecé（至今仍在职）.",
+         "Siempre he trabajado en esta empresa.",
+         "表达「从过去一直延续至今的经历或状态」时，在西班牙语里必须用现在完成时 he trabajado，不能用表示已切断过去的 trabajé。"
+        ],
+        [
+         "*Mi primo ha llegado de México hace cuatro días.",
+         "Mi primo llegó de México hace cuatro días.",
+         "hace cuatro días（四天前）已经跨越昨天、彻底脱离当前时段，必须使用简单过去时 llegó，而不能用现在完成时 *ha llegado。"
+        ],
+        [
+         "*En 2020 he viajado dos veces por trabajo.",
+         "En 2020 viajé dos veces por trabajo.",
+         "虽然有次数词 dos veces，但年份 en 2020 已经彻底封口结束，必须使用简单过去时 viajé，不能误用现在完成时 *he viajado。"
+        ]
+       ]
+      },
+      {
+       "say": "认清了 siempre、nunca、次数词和 hace + 时间这几只「时态变色龙」，咱们马上来做一道进阶拆坑题，看看你能不能透过表面副词一眼看穿大时间框架。",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "变色龙拆坑考：下面三句话里都有 nunca，哪一组填空把大时间框架判断得全部正确？\n1) En mi vida _______ (comer, yo) algo tan picante.\n2) El año pasado _______ (tener, nosotros) ningún retraso.\n3) Cuando era niño, _______ (ver, yo) la tele después de las nueve.",
+        "o": [
+         "nunca he comido / nunca tuvimos / nunca veía",
+         "nunca comí / nunca hemos tenido / nunca veía",
+         "nunca he comido / nunca hemos tenido / nunca vi",
+         "nunca veía / nunca tuvimos / nunca he visto"
+        ],
+        "a": 0,
+        "why": [
+         "正确！第 1 句 en mi vida 迄今人生用现在完成时 nunca he comido；第 2 句 el año pasado 已封口用简单过去时 nunca tuvimos；第 3 句童年习惯用未完成 nunca veía。",
+         "错。第 1 句 en mi vida 应用现在完成时，第 2 句 el año pasado 绝不能用现在完成时 *hemos tenido。",
+         "错。第 2 句 el año pasado 已结束必须用 tuvimos，第 3 句童年常态应用未完成 veía。",
+         "错。第 1 句和第 3 句的时态框架颠倒了，en mi vida 用完成时、cuando era niño 用未完成过去时。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，在一段完整的西语小故事里，有没有可能先用现在完成时开头，再切到简单过去时，中间还穿插未完成过去时呀？』」当然可以，而且这正是母语者最自然的叙事方式！来听一段只有四句话的经典「三时态融合范本」：Esta semana me ha pasado algo muy curioso（这周我遇到了一件很有意思的事——现在完成时引出本周话题）。El martes iba en el metro leyendo un libro（周二我正坐地铁看书——未完成过去时铺设周二当时的背景）cuando, de repente, una chica me preguntó por el título（突然一个女孩问我书名——简单过去时切入突发事件）。Resultó que era mi antigua compañera de clase, y hoy hemos quedado para tomar un café（结果她是我以前的老同学，而且我们今天已经约好一起喝咖啡了——简单过去时 + 未完成描写 + 现在完成时回到今天！）。读完这一小段，是不是觉得三种过去时配合起来简直像一首流畅的三重奏？",
+       "note": "写作文「三时态段落串联体检法」：以后写 A2 综合日记、书信或经历分享时，可以主动给自己设定一个「三色检验」——读完初稿，检查全文是不是自然分布着三种过去时的分工：第一种色块（未完成过去时）负责交代「以前怎样、当时天气心情、正在做什么」；第二种色块（简单过去时）负责交代「具体哪一天发生了什么转折、持续了多久、最后结果怎样」；第三种色块（现在完成时）负责交代「今天/这周/至今为止的新进展、人生经历或眼下留下的结果」。哪怕你在同一段里遇到 siempre、nunca 或 dos veces 这类变色龙副词，只要先回头看一眼所在句子的「大时间框架」，就能准确选出对应时态，不被单个副词牵着走。平时朗读范文时，也可以试着用不同颜色的笔标出三种时态的动词，很快就能建立起自然语感。"
+      },
+      {
+       "say": "避坑串联三句口诀：siempre nunca 变色龙，紧盯大框不盲从；刚才几分用完成，几天几年前简过；旧态未完转折简，今周结果接完成。下面咱们把全套三种过去时的时间标记汇成一张「终极总表」，作为你随时可翻的案头速查卡！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四句话里，哪一句正确处理了「hace + 时间」与「次数词」的时态选择？",
+       "o": [
+        "Mi amigo llegó hace una semana, y desde entonces hemos salido tres veces.",
+        "Mi amigo ha llegado hace una semana, y desde entonces salimos tres veces.",
+        "Mi amigo llegaba hace una semana, y desde entonces hemos salido tres veces.",
+        "Mi amigo llegó hace una semana, y el año pasado hemos salido tres veces."
+       ],
+       "a": 0,
+       "why": [
+        "正确！hace una semana（一周前）已彻底切断，用简单过去时 llegó；desde entonces（从那时起到现在）一路连至当下，用现在完成时 hemos salido。",
+        "错。hace una semana（一周前）不能搭配现在完成时 *ha llegado，必须用简单过去时 llegó。",
+        "错。一周前抵达是一次具体封口事件，不能用未完成过去时 llegaba。",
+        "错。后半句 el año pasado（去年）已彻底结束，不能用现在完成时 *hemos salido。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用括号中动词的恰当过去时填空：Siempre _______ (querer, yo) aprender a tocar la guitarra, así que el mes pasado _______ (comprarse, yo) una y esta semana ya _______ (practicar, yo) cinco horas.",
+       "a": [
+        "he querido / me compré / he practicado",
+        "he querido, me compré, he practicado"
+       ],
+       "e": "第一空「一直以来都很想」连至今，用现在完成时 he querido；第二空 el mes pasado 已结束，用简单过去时 me compré；第三空 esta semana 配 ya，用现在完成时 he practicado。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "终极时间标记总表：三种过去时全景对照",
+     "beats": [
+      {
+       "say": "把本单元前三课以及整个 A2 上半程学过的全部过去时知识压缩进一张表，就是下面这份「三种过去时终极时间标记总表」。无论你是备考 DELE A2，还是在日常生活里写邮件、讲故事，只要把这三行核心定位和对应信号词刻在脑海里，西班牙语的过去时世界就对你彻底透明了。"
+      },
+      {
+       "say": "请逐行核对这张总表的四栏内容——时态名称、核心视角、专属时间标记，以及最容易踩坑的「变色龙副词」在每种时态里的真实用法。",
+       "table": {
+        "h": [
+         "时态",
+         "核心视角",
+         "典型时间标记",
+         "典型例句"
+        ],
+        "r": [
+         [
+          "现在完成时（he hecho）",
+          "未结束时段／迄今经历／眼下结果",
+          "hoy, esta mañana, esta semana, este mes, este año, últimamente, alguna vez, ya, todavía no, hasta ahora",
+          "Esta semana he trabajado mucho y todavía no he descansado."
+         ],
+         [
+          "简单过去时（hice）",
+          "已结束事件／突发节点／明确封口时长",
+          "ayer, anoche, el lunes pasado, la semana pasada, el año pasado, en 2022, hace dos días, de repente, tres años",
+          "Ayer salí pronto, pero el año pasado trabajé diez horas al día."
+         ],
+         [
+          "未完成过去时（hacía）",
+          "过去习惯常态／环境描写／进行背景",
+          "antes, de niño, cuando era joven, todos los días, a menudo, normalmente, mientras, entonces（那时）",
+          "Antes vivía cerca del parque y mientras corría escuchaba música."
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "终极总表验收（按西班牙标准）：下面哪一段三句话的微日记里，三种过去时全部用对了？",
+        "o": [
+         "Cuando vivía en Sevilla, iba al río todos los días. El año pasado me mudé a Madrid y hoy he encontrado un parque precioso cerca de casa.",
+         "Cuando viví en Sevilla, iba al río todos los días. El año pasado me he mudado a Madrid y hoy encontré un parque precioso cerca de casa.",
+         "Cuando vivía en Sevilla, fui al río todos los días. El año pasado me mudé a Madrid y hoy he encontrado un parque precioso cerca de casa.",
+         "Cuando vivía en Sevilla, iba al río todos los días. El año pasado me mudaba a Madrid y hoy he encontrado un parque precioso cerca de casa."
+        ],
+        "a": 0,
+        "why": [
+         "正确！回忆过去居住与每天习惯用未完成 vivía / iba，去年搬家转折用简单过去时 me mudé，今天新发现（结果留眼下）用现在完成时 he encontrado。",
+         "错。el año pasado 已结束绝不能用现在完成时 *me he mudado，且第一句无封口回忆背景应用 vivía。",
+         "错。todos los días（每天）表示过去反复日常习惯，应当用未完成过去时 iba，而不是单次事件 fui。",
+         "错。去年搬到马德里是一次已完成的转折事件，应当用简单过去时 me mudé，而不是未完成过去时 me mudaba。"
+        ]
+       }
+      },
+      {
+       "say": "最后把全课精华浓缩成一句顺口溜：「背景习惯用未完，今周经历用完成，昨日封口简过去，变色副词看大框！」现在咱们立刻进入综合实战，把三种过去时一起练到炉火纯青！",
+       "note": "下一课预告与复习建议：今天你正式拿下了西班牙语 A2 过去时体系的「全景地图」！课后建议你把上面那张总表抄在小卡片上，挑一个自己熟悉的生活主题（比如学习语言、运动习惯、居住城市或读书爱好），用「以前常……（未完成）→ 去年/上个月发生了……（简单过去）→ 这周/今天已经……（现在完成）」的格式连写三句话，每天换一个主题练一遍，不出三天你的三时态切换就会像母语一样流畅。写完之后还可以大声朗读两遍，刻意感受未完成过去时的绵长背景感、简单过去时的利落落点感，以及现在完成时把往事牵回眼前的亲近感，这样听力和写作就能同步进步。下一课（2-5 第 4 课）我们将学习一个西班牙语里特别地道、用来表达「某件事从过去一直做到现在已经多久了」的经典结构：llevar + 时间 + 副动词，以及 desde hace 和 hace … que！"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "三时态语境选词（按西班牙标准）：Cuando _______ pequeño, me encantaba dibujar; en 2021 _______ un curso de acuarela y este año ya _______ tres cuadros.",
+     "o": [
+      "era / hice / he pintado",
+      "fui / hacía / he pintado",
+      "era / he hecho / pinté",
+      "era / hice / pintaba"
+     ],
+     "a": 0,
+     "why": [
+      "正确！小时候背景用未完成 era；2021 年上课已结束用简单过去时 hice；今年配 ya 累计成果用现在完成时 he pintado。",
+      "错。小时候状态背景应用未完成 era，2021 年上的一门课应用简单过去时 hice。",
+      "错。en 2021 是已结束年份，不能搭配现在完成时 *he hecho；este año 配 ya 在西班牙标准里应用 he pintado。",
+      "错。este año 配 ya 和明确数量 tres cuadros 表示今年已经画完的成果，应用现在完成时 he pintado，而非未完成 pintaba。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "三时态综合填空（按西班牙标准）：Antes no _______ (saber, yo) cocinar nada, pero el verano pasado _______ (aprender, yo) varias recetas y esta semana _______ (preparar, yo) la cena todos los días.",
+     "a": [
+      "sabía / aprendí / he preparado",
+      "sabía, aprendí, he preparado"
+     ],
+     "e": "antes 旧状态用未完成 sabía；el verano pasado 已结束用简单过去时 aprendí；esta semana 未结束时段用现在完成时 he preparado。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "综合改错（按西班牙标准）：下面这段小短文里有三处时态错误，请改写成完全正确的西班牙语。\n*De niña siempre fui a la playa en agosto, pero el año pasado hemos ido a la montaña; este verano todavía no decidimos adónde ir.",
+     "a": [
+      "De niña siempre iba a la playa en agosto, pero el año pasado fuimos a la montaña; este verano todavía no hemos decidido adónde ir."
+     ],
+     "e": "三处修正：de niña siempre 表童年反复习惯，改为未完成过去时 iba；el año pasado 已结束，改为简单过去时 fuimos；este verano 配 todavía no，改为现在完成时 hemos decidido。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "三时态微段落写作（35–45 词，按西班牙标准）：请以「我的运动 / 饮食 / 学习习惯变化」为主题，写一段包含全部三种过去时的三句小段落。\n要求：\n1. 第 1 句用 antes / cuando era... + 未完成过去时描述过去的旧习惯；\n2. 第 2 句用 el año pasado / el mes pasado + 简单过去时描述改变发生的具体转折；\n3. 第 3 句用 esta semana / este mes / ya / todavía no + 现在完成时描述最近的成果或现状。",
+     "hint": "参考模板：Antes siempre / nunca + 未完成过去时… Sin embargo, el mes pasado + 简单过去时… Desde entonces / Esta semana ya he + 过去分词…",
+     "rubric": [
+      "准确且自然地在同一段里串联未完成过去时（旧常态）、简单过去时（已结束转折）与现在完成时（近期进展）",
+      "时间标记与对应时态完全匹配，没有出现已结束时段误用完成时或习惯误用简单过去时的错误",
+      "动词变位、过去分词与重音符号规范准确"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "口语三时态微独白：想象在一次西语角活动上，大家轮流用 30 秒分享「一件自己一直想做、终于在最近开始尝试的事」。请先写下 4 句口语稿，再大声连贯说两遍。\n要求：用上 siempre he querido（现在完成）、antes + 未完成过去时、具体过去时间 + 简单过去时（如 el mes pasado / hace dos semanas）以及 esta semana + 现在完成时。",
+     "hint": "参考节奏：Siempre he querido aprender… Antes no tenía tiempo porque trabajaba… Pero el mes pasado decidí empezar y me apunté a… Esta semana ya he tenido dos clases y me encanta.",
+     "rubric": [
+      "完整涵盖四种目标句型，三种过去时切换丝滑自然",
+      "正确处理 siempre he querido（迄今一直想）与具体过去时间（简单过去时）的分界",
+      "大声朗读流利清晰，重音位置与语调起伏自然"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "实战写作（70–85 词，按西班牙标准）：以「Mi historia con el español（我与西班牙语的故事）」或「Un gran cambio en mi vida（我生活中的一次大变化）」为题，写一篇完整短文。\n必须综合运用全部三种过去时：\n1. 未完成过去时（至少 2 处）：交代过去原本的状态、习惯或背景（如 antes, cuando era..., mientras...）；\n2. 简单过去时（至少 3 处）：交代具体某一年或某个月的转折事件、明确时长经历或一次难忘插曲（如 en 2023, el año pasado, durante seis meses）；\n3. 现在完成时（至少 2 处）：交代这周、这个月、今年或迄今为止已经取得的收获与还没完成的愿望（如 este año, ya, todavía no, nunca）。",
+     "hint": "结构蓝图：第 1–2 句写以前的旧常态（未完成过去时）；第 3–4 句写具体某年/某月的起步与经历（简单过去时，可夹一句当时感受的未完成）；第 5–6 句切回今年/这周与迄今成果（现在完成时 + ya / todavía no）。",
+     "rubric": [
+      "字数在 70–85 词左右，完整且自然地融合了未完成过去时、简单过去时与现在完成时三种过去时",
+      "每处时间标记（包括 siempre/nunca/次数词/明确时长）都与所选时态严格对应，零跨框混用",
+      "动词变位（含不规则简过与不规则过去分词）、代词位置及重音符号规范无误"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "用「三步决策树」逐句体检并定稿你的短文：\n1. 「背景习惯检」：描写以前常态、当时环境或心理的动词，是不是都用了未完成过去时？\n2. 「封口时段检」：所有带具体过去年份（en 2023）、el año pasado、ayer、hace dos semanas 或明确时长（tres meses）的句子，是不是全部用了简单过去时？\n3. 「未闭与经历检」：所有带 hoy / esta semana / este año / todavía no / ya / siempre（迄今一直）的句子，是不是都用了现在完成时，且分词保持 -o 尾？\n4. 「重音检」：仔细核对 -ía / -ábamos、-é / -í / -ó 以及 leído / oído 的重音符号。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 1（按西班牙标准）：下面哪句话把「变色龙副词 siempre」放进了正确的过去时态里？（我一直以来都很喜欢旅行，去年我去了三个国家。）",
+     "o": [
+      "Siempre me ha gustado viajar; el año pasado visité tres países.",
+      "Siempre me gustaba viajar; el año pasado he visitado tres países.",
+      "Siempre me gustó viajar; el año pasado visitaba tres países.",
+      "Siempre me he gustado viajar; el año pasado visité tres países."
+     ],
+     "a": 0,
+     "why": [
+      "正确！「一直以来都喜欢」延续至今用现在完成时 me ha gustado（主语为 viajar，第三人称单数 ha）；el año pasado 用简单过去时 visité。",
+      "错。后半句 el año pasado（去年）已彻底结束，不能用现在完成时 *he visitado。",
+      "错。前半句延续至今的喜好宜用现在完成时 me ha gustado，后半句去年去了三个国家是封口事件，应用 visité。",
+      "错。gustar 的主语是动词原形 viajar（单数概念），助动词必须用第三人称单数 ha，不能随 me 误写成 *he。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "C",
+     "q": "出口检测 2（按西班牙标准）：填空——Mientras yo _______ (esperar) el tren ayer, _______ (encontrar, yo) a Clara; hace un momento ella me _______ (enviar) las fotos.",
+     "a": [
+      "esperaba / encontré / ha enviado",
+      "estaba esperando / encontré / ha enviado",
+      "esperaba, encontré, ha enviado",
+      "estaba esperando, encontré, ha enviado"
+     ],
+     "e": "第一空 mientras 引导昨天等车背景，用未完成 esperaba（或 estaba esperando）；第二空昨天偶遇是打断事件，用简单过去时 encontré；第三空 hace un momento（刚才）在西班牙标准用现在完成时 ha enviado。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 3（按西班牙标准）：以下四句中，哪一句完全符合「三种过去时时间标记总表」的规则？",
+     "o": [
+      "Antes trabajaba los sábados, pero hace dos meses cambié de trabajo y este mes he tenido todos los fines de semana libres.",
+      "Antes trabajé los sábados, pero hace dos meses he cambiado de trabajo y este mes tuve todos los fines de semana libres.",
+      "Antes trabajaba los sábados, pero hace dos meses he cambiado de trabajo y este mes he tenido todos los fines de semana libres.",
+      "Antes trabajaba los sábados, pero hace dos meses cambié de trabajo y este mes tenía todos los fines de semana libres."
+     ],
+     "a": 0,
+     "why": [
+      "正确！antes 过去常态用 trabajaba，hace dos meses（两月前已切断）用简单过去时 cambié，este mes（本月未结束）用现在完成时 he tenido。",
+      "错。antes 旧习惯应用 trabajaba，hace dos meses 不能用现在完成时 *he cambiado。",
+      "错。hace dos meses（两个月前）已经彻底脱离当前时段，必须使用简单过去时 cambié，而不能用 *he cambiado。",
+      "错。este mes（这个月）交代本月至今的累计成果，在西班牙标准里应使用现在完成时 he tenido，而非未完成 tenía。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "次日复习 1（按西班牙标准）：哪一句正确处理了「hace + 时间」的远近区别？",
+      "o": [
+       "El profesor ha salido hace cinco minutos, pero el examen terminó hace dos días.",
+       "El profesor salió hace cinco minutos, pero el examen ha terminado hace dos días.",
+       "El profesor ha salido hace cinco minutos, pero el examen ha terminado hace dos días.",
+       "El profesor salía hace cinco minutos, pero el examen terminaba hace dos días."
+      ],
+      "a": 0,
+      "why": [
+       "正确！hace cinco minutos（五分钟前，刚才）在西班牙标准里常用现在完成时 ha salido；hace dos días（两天前，已跨越昨天）必须用简单过去时 terminó。回看「拆解「跨时态变形词」陷阱与三时态段落串联法」第 4 段。",
+       "错。后半句 hace dos días（两天前）已彻底切断，不能使用现在完成时 *ha terminado。回看「拆解「跨时态变形词」陷阱与三时态段落串联法」第 4 段。",
+       "错。后半句 hace dos días 是两天前的已结束事件，必须改用简单过去时 terminó。回看「终极时间标记总表：三种过去时全景对照」第 2 段。",
+       "错。两处都是有明确时间节点的已完结动作，不能使用表示背景习惯的未完成过去时 salía 和 terminaba。回看「三强同台：同一个动词，三种过去时的「三步决策树」」第 4 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "次日复习 2（按西班牙标准）：填空——De pequeño siempre _______ (ir, nosotros) al pueblo en agosto, en 2023 _______ (ir, nosotros) a Galicia, y este año todavía no _______ (decidir, nosotros) el destino.",
+      "a": [
+       "íbamos / fuimos / hemos decidido",
+       "íbamos, fuimos, hemos decidido"
+      ],
+      "e": "童年反复习惯用未完成 íbamos（别漏重音 í）；具体已结束年份 en 2023 用简单过去时 fuimos；este año 配 todavía no 用现在完成时 hemos decidido。回看「终极时间标记总表：三种过去时全景对照」第 2 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "rw",
+      "q": "次日复习 3（按西班牙标准）：改错——*El invierno pasado nunca he esquiado, pero esta semana fui a la sierra dos veces.",
+      "a": [
+       "El invierno pasado nunca esquié, pero esta semana he ido a la sierra dos veces."
+      ],
+      "e": "el invierno pasado 已结束，虽有 nunca 仍用简单过去时 esquié；esta semana 未结束，在西班牙标准里改用现在完成时 he ido。回看「拆解「跨时态变形词」陷阱与三时态段落串联法」第 2 段。"
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "一周复习 1（按西班牙标准）：下面哪一段关于「电影」的三句连贯表达，三种过去时全部精准无误？",
+      "o": [
+       "Antes veía muchas películas de acción. Anoche vi una comedia excelente y este mes ya he visto cinco películas en el cine.",
+       "Antes vi muchas películas de acción. Anoche he visto una comedia excelente y este mes ya veía cinco películas en el cine.",
+       "Antes veía muchas películas de acción. Anoche veía una comedia excelente y este mes ya he visto cinco películas en el cine.",
+       "Antes he visto muchas películas de acción. Anoche vi una comedia excelente y este mes ya he visto cinco películas en el cine."
+      ],
+      "a": 0,
+      "why": [
+       "正确！antes 旧习惯用未完成 veía，anoche 昨晚已结束用简单过去时 vi，este mes 配 ya 与累计数量用现在完成时 he visto。回看「终极时间标记总表：三种过去时全景对照」第 2 段。",
+       "错。anoche（昨晚）绝不能用现在完成时 *he visto，且 antes 习惯应用 veía。回看「三强同台：同一个动词，三种过去时的「三步决策树」」第 4 段。",
+       "错。anoche 看了一部极佳的喜剧是昨晚单次已完结事件，应用简单过去时 vi，而非未完成 veía。回看「三强同台：同一个动词，三种过去时的「三步决策树」」第 4 段。",
+       "错。antes 描述过去的旧观影习惯，应当用未完成过去时 veía，而不是现在完成时 *he visto。回看「三强同台：同一个动词，三种过去时的「三步决策树」」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "一周复习 2（按西班牙标准）：填空——Hacía mucho viento cuando _______ (salir, yo) ayer, y hoy todavía no _______ (parar) de soplar.",
+      "a": [
+       "salí / ha parado",
+       "salí, ha parado"
+      ],
+      "e": "第一空昨天出门是打断刮风背景的事件，用简单过去时 salí；第二空 hoy 配 todavía no（今天至今还没停），用现在完成时 ha parado。回看「终极时间标记总表：三种过去时全景对照」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "一周复习 3（按西班牙标准）：把下面三句中文翻译成地道自然的西语小段落——「以前我不太喜欢跑步。去年春天我参加了一次五公里跑，这周我已经跑了三次了。」（提示：antes, correr, la primavera pasada, participar en una carrera de cinco kilómetros, esta semana, tres veces）",
+      "a": [
+       "Antes no me gustaba mucho correr. La primavera pasada participé en una carrera de cinco kilómetros, y esta semana ya he corrido tres veces.",
+       "Antes no me gustaba correr mucho. La primavera pasada participé en una carrera de cinco kilómetros y esta semana he corrido tres veces."
+      ],
+      "e": "以前不喜欢跑步是旧常态（未完成 no me gustaba）；去年春天参加比赛是已结束事件（简单过去时 participé）；这周已跑三次是未结束时段累计（现在完成时 he corrido）。回看「三强同台：同一个动词，三种过去时的「三步决策树」」第 6 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.5.4",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.5",
+   "title": "表达「已经做了多久」：llevar + 副动词、desde hace 与 hace … que",
+   "summary": "掌握西班牙语表达「从过去一直持续到现在已经多久了」的三大地道核心句型——llevar + 时间 + 副动词（含否定 llevar + 时间 + sin + 原形）、desde hace + 时长、hace + 时长 + que + 现在时，并清晰分辨 desde（接起点）与 desde hace（接时长）以及 hace 的过去时用法。",
+   "goals": [
+    "能熟练运用 llevar + 时间段 + 副动词与否定结构 llevar + 时间段 + sin + 原形表达持续至今的活动或空白期",
+    "能自由互换 llevar + 时间 + 副动词、现在时 + desde hace + 时长与 Hace + 时长 + que + 现在时三种等价表达",
+    "能准确区分 desde（接具体起点）与 desde hace（接时间长度），并分清「持续至今（现在时）」与「多久以前做过（简单过去时）」"
+   ],
+   "prereq": [
+    "es.2.5.3"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆（按西班牙标准）：下面哪句话把三种过去时串联得完全正确？",
+     "o": [
+      "Antes vivía en un pueblo, en 2022 me mudé a Valencia y este año he conocido a mucha gente.",
+      "Antes viví en un pueblo, en 2022 me mudaba a Valencia y este año he conocido a mucha gente.",
+      "Antes vivía en un pueblo, en 2022 me he mudado a Valencia y este año conocí a mucha gente.",
+      "Antes he vivido en un pueblo, en 2022 me mudé a Valencia y este año conocía a mucha gente."
+     ],
+     "a": 0,
+     "why": [
+      "正确！antes 旧常态用未完成 vivía，en 2022 已结束转折用简单过去时 me mudé，este año 未结束进展用现在完成时 he conocido。",
+      "错。antes 描述过去长期居住状态应用 vivía，2022 年搬家是一次性事件应用 me mudé。",
+      "错。en 2022 是已彻底结束的年份，不能搭配现在完成时 *me he mudado。",
+      "错。antes 旧常态不能用 *he vivido，且 este año 交代今年至今结识很多人应用现在完成时 he conocido。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "热身填空：回顾副动词拼写——leer → _______，dormir → _______，vivir → _______。",
+     "a": [
+      "leyendo / durmiendo / viviendo",
+      "leyendo, durmiendo, viviendo"
+     ],
+     "e": "leer 属于元音词干变 y（leyendo），dormir 词干 o 变 u（durmiendo），vivir 规则加 -iendo（viviendo）；副动词今天将和 llevar 紧密搭档。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）",
+     "beats": [
+      {
+       "say": "想象一个西班牙语聊天里每天都要被问到十遍的问题：「你学西班牙语多久了？」「你在这座城市住多久了？」。学过英语的同学，第一反应往往想照搬英语的现在完成进行时，拼出类似 *He estado estudiando español por dos años 这样生硬的句子。先停一下！在西班牙语里，表达「一个动作从过去开始，一直持续到现在还没停，已经做了多久」，母语者根本不爱用过去时，而是直接用「一般现在时」配三大专属结构！今天第一段，咱们先把西班牙口语里出场率最高、听起来最像本地人的头号王牌请上台：llevar + 时间段 + 副动词！"
+      },
+      {
+       "say": "llevar 本来的意思是「携带、穿着」，但在这个结构里它摇身一变，成了「（这段时间）已经持续了……」的专用领航动词。公式非常干净利落：「主语 + llevar（一般现在时：llevo, llevas, lleva, llevamos, lleváis, llevan）+ 时间长度 + 副动词（-ando / -iendo）」。比如：Llevo dos años estudiando español（我已经学了两年西班牙语了——两年前开始，现在还在学！）；Llevamos media hora esperando el autobús（我们已经等了半小时公交了——现在还在站台上站着！）；Elena lleva cinco meses trabajando en esta empresa（埃莱娜已经在这家公司工作五个月了）。你看，llevar 负责跟着主语变人称，后面的副动词永远保持 -ando / -iendo 原样不变，是不是既简短又顺口？"
+      },
+      {
+       "say": "更妙的还在后头！如果你想表达的是「我已经有多久没做某件事了」（比如「我已经三天没睡好觉了」「我们俩已经两周没见面了」「他已经戒烟一年了」），请把下面这个非常实用的否定变体刻在脑海里：「llevar + 时间段 + sin + 动词原形」！一定要看清细节：肯定句后面接「副动词（estudiando）」，而否定句绝不是在前面加 *no（切记不要说 *No llevo dos años estudiando 或 *Llevo dos años no estudiando），而是用介词 sin（没有）+ 动词原形（dormir / fumar / vernos）！来听三句地道例句：Llevo tres días sin dormir bien（我已经三天没睡好觉了）；Llevamos dos semanas sin vernos（我们已经两周没见面了）；Mi padre lleva un año sin fumar（我爸爸已经一年没抽烟了）。"
+      },
+      {
+       "say": "最后附送两个小彩蛋：第一，当你在说「已经在某个地方待了多久」时，西班牙语甚至可以优雅省略 viviendo 或 estando，直接说「llevar + 时间段 + en + 地点」，比如 Llevo tres años en Madrid（我已经在马德里待了三年了）、Llevamos diez minutos aquí（我们在这儿已经十分钟了）。第二，想问别人「你做某事已经多久了」，直接把疑问词 ¿Cuánto tiempo...? 放句首：¿Cuánto tiempo llevas estudiando español?（你学西语多久了？）、¿Cuánto tiempo llevas viviendo aquí?（你在这里住多久了？）。学会这句，下次跟西语朋友寒暄，开场白立刻自然十倍！",
+       "ex": [
+        [
+         "Llevo dos años estudiando español.",
+         "我已经学了两年西班牙语了。",
+         "标准肯定公式：llevo + 时间段 + 副动词 estudiando"
+        ],
+        [
+         "¿Cuánto tiempo llevas viviendo en Barcelona?",
+         "你在巴塞罗那住了多久了？",
+         "提问持续时长：¿Cuánto tiempo + llevar + 副动词？"
+        ],
+        [
+         "Llevamos casi una hora esperando en la cola.",
+         "我们已经在队里等了差不多一个小时了。",
+         "nosotros 变 llevamos，副动词 esperando 不变"
+        ],
+        [
+         "Mi hermana lleva seis meses trabajando en un hospital.",
+         "我姐姐已经在一家医院工作六个月了。",
+         "第三人称单数 lleva + 时间段 + trabajando"
+        ],
+        [
+         "Llevan diez años tocando en el mismo grupo.",
+         "他们在同一个乐队里已经演奏十年了。",
+         "第三人称复数 llevan + diez años + tocando"
+        ],
+        [
+         "Llevo toda la mañana leyendo este informe.",
+         "我整个上午都在读这份报告（现在还在读）。",
+         "时间段也可用 toda la mañana / todo el día"
+        ],
+        [
+         "Llevo tres días sin dormir bien por el calor.",
+         "因为太热，我已经三天没睡好觉了。",
+         "否定公式：llevo + 时间段 + sin + 动词原形 dormir"
+        ],
+        [
+         "Llevamos dos meses sin ver a nuestros primos.",
+         "我们已经两个月没见到表兄弟姐妹了。",
+         "否定用 sin + 原形 ver，不用副动词"
+        ],
+        [
+         "Carlos lleva un año sin fumar y se siente genial.",
+         "卡洛斯已经一年没抽烟了，感觉好极了。",
+         "表达「戒掉/没做某事多久」最地道的句型"
+        ],
+        [
+         "Llevo una semana sin salir de casa por la gripe.",
+         "因为流感，我已经一周没出门了。",
+         "sin + 原形 salir，干净利落"
+        ],
+        [
+         "Llevo cuatro años en esta ciudad.",
+         "我在这座城市已经待了四年了。",
+         "表地点时可省略 viviendo，直接 llevar + 时间 + en"
+        ],
+        [
+         "¿Cuánto tiempo lleváis aquí esperando?",
+         "你们在这儿已经等了多久了？",
+         "vosotros 变 lleváis（注意重音 á）"
+        ],
+        [
+         "Llevo media hora buscándote por toda la plaza.",
+         "我在整个广场上已经找了你半个小时了。",
+         "宾格代词 te 可贴在副动词末尾（加分音重音 á）或前置"
+        ],
+        [
+         "Llevamos media tarde hablando de este proyecto.",
+         "我们大半个下午都在聊这个项目。",
+         "强调持续至今仍在进行的对话"
+        ]
+       ],
+       "bad": [
+        [
+         "*Llevo dos años no comiendo carne.",
+         "Llevo dos años sin comer carne.",
+         "llevar 结构表达「多久没做某事」时，不能用 *no + 副动词，必须改用介词 sin 加上动词原形（sin comer），这是固定搭配。"
+        ],
+        [
+         "*Llevo tres meses estudiar español en esta academia.",
+         "Llevo tres meses estudiando español en esta academia.",
+         "肯定句里 llevar + 时间段后面必须接副动词（-ando / -iendo），不能直接接动词原形 *estudiar，应改为 estudiando。"
+        ],
+        [
+         "*He llevado dos años viviendo en Sevilla（现在仍住着）.",
+         "Llevo dos años viviendo en Sevilla.",
+         "动作从两年前一直持续到今天且仍在继续，西班牙语要用 llevar 的一般现在时（Llevo），而不用现在完成时 *he llevado。"
+        ]
+       ]
+      },
+      {
+       "say": "看清了肯定句用「副动词」、否定句用「sin + 原形」的分工后，咱们立刻做一道现场检验题，看看你能不能避开常见拼写和搭配陷阱。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "现场快测：想表达「我们已经三个星期没去健身房了」，哪一句最地道正确？",
+        "o": [
+         "Llevamos tres semanas sin ir al gimnasio.",
+         "Llevamos tres semanas no yendo al gimnasio.",
+         "No llevamos tres semanas yendo al gimnasio.",
+         "Llevamos tres semanas sin yendo al gimnasio."
+        ],
+        "a": 0,
+        "why": [
+         "正确！表达「已经有多久没做某事」必须用固定结构 llevar + 时间段 + sin + 动词原形（sin ir）。",
+         "错。llevar 持续结构里不能用 *no + 副动词表示否定，应改用 sin + 动词原形。",
+         "错。把 no 放到 llevamos 前面意思会变成「我们去的时长还没到三周」，而不是「已经三周没去了」。",
+         "错。介词 sin 后面必须直接跟动词原形 ir，绝不能接副动词 *yendo。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果我想把「我已经等了半小时」搬到过去的故事里，说「我当时已经等了半小时公交车，突然朋友打来电话」，这时候 llevar 怎么变呀？』」真会举一反三！太简单了——把 llevar 从一般现在时换成「未完成过去时（llevaba, llevabas, llevaba, llevábamos...）」就行！比如：Llevaba media hora esperando el autobús cuando me llamó mi amigo（我当时已经等了半小时公交车，这时朋友给我打了电话）。你看，现在还在持续用 llevo，过去当时正持续着用 llevaba，逻辑丝滑得像一套积木！",
+       "note": "「llevar + 副动词」与代词位置小贴士：当副动词是自复动词（如 levantarse, prepararse）或带有宾格/与格代词（lo, la, te, nos）时，代词同样有两个合法位置——既可以前置在 llevar 前面（Te llevo buscando media hora 我已经找了你半小时了），也可以粘在副动词末尾并补上重音符号（Llevo media hora buscándote）。而遇到否定结构「llevar + 时间 + sin + 原形」时，自复代词或宾格代词要紧紧贴在原形末尾（Llevamos dos semanas sin vernos 我们两周没见了；Llevo meses sin leerlo 我好几个月没读它了）。另外提醒一点，初学者在说「我学西语两年了」时很容易受中文或英文影响，顺嘴说出 *He estudiado español por dos años 或 *He estado estudiando，但在西班牙语日常交谈里，母语者几乎一边倒地偏爱简短轻快的 llevar + 时间 + 副动词。平时练习时，不妨把每天起床、通勤、上班、健身这些身边小事都套进 llevar 句型里造两句话，既能顺手巩固不规则副动词（如 durmiendo, leyendo, pidiendo），也能让你的口语听起来自然流畅。把这一正一反两种代词位置记熟，再配合反复张嘴造句，你的口语听起来就会非常地道自然，交流时也更加自信从容。"
+      },
+      {
+       "say": "llevar 持续三句口诀：持续至今用现时，llevo 时间副动词；多久没做别用 no，sin 加原形最地道；地点省略副动词，过去持续换 llevaba。拿下了最地道的 llevar 结构，下面咱们再来认识另外两位同样高频、且能和它自由互换的好搭档：desde hace 和 hace … que！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四句话中，哪一句的 llevar 持续结构完全正确？",
+       "o": [
+        "Mi abuelo lleva cuarenta años viviendo en el mismo barrio.",
+        "Mi abuelo lleva cuarenta años vivir en el mismo barrio.",
+        "Mi abuelo ha llevado cuarenta años viviendo en el mismo barrio.",
+        "Mi abuelo lleva dos semanas sin saliendo de casa."
+       ],
+       "a": 0,
+       "why": [
+        "正确！第三人称单数一般现在时 lleva + 时间段 cuarenta años + 副动词 viviendo，表示住了四十年且现在仍住在那里。",
+        "错。肯定句中 llevar + 时间段后面必须接副动词 viviendo，不能接动词原形 *vivir。",
+        "错。持续至今的居住状态应用一般现在时 lleva，不用现在完成时 *ha llevado。",
+        "错。否定结构 sin 后面必须接动词原形 salir（sin salir），不能接副动词 *saliendo。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用 llevar 结构的恰当形式填空：Nosotros _______ (llevar) cinco días _______ (sin / ver) el sol porque llueve mucho.（因为老下雨，我们已经五天没见到太阳了。）",
+       "a": [
+        "llevamos / sin ver",
+        "llevamos, sin ver"
+       ],
+       "e": "主语 nosotros 对应 llevamos；表达「五天没见到」用否定固定结构 sin + 动词原形 ver，填 llevamos 和 sin ver。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "两大等价搭档：desde hace + 时长、hace … que 与 desde + 起点",
+     "beats": [
+      {
+       "say": "学会了 llevar + 时间 + 副动词以后，你已经能说 Llevo dos años estudiando español 了。可如果你在西班牙语新闻、自我介绍或书信里，想要把同一句话换个优雅的方式表达，或者遇到那些平时不太适合变成副动词的状态动词（比如 conocer 认识、tener 拥有、saber 知道、estar 在），这时候该请谁出场呢？答案就是另外两位同样用「一般现在时」的得力搭档：desde hace 和 hace … que！"
+      },
+      {
+       "say": "先看第一位搭档：「动词（一般现在时）+ desde hace + 时间长度」。公式直接把动作放最前面，尾巴挂上 desde hace 和时长：Estudio español desde hace dos años（我学西班牙语已经两年了）；Conozco a Laura desde hace diez años（我认识劳拉已经十年了——你看，conocer 这种状态动词不好说 *llevo conociendo，换成 desde hace 立刻通顺地道！）；Vivo en este piso desde hace seis meses（我在这套公寓里已经住了六个月了）。提问同样简单：¿Desde hace cuánto tiempo estudias español?（你学西语多久了？）。"
+      },
+      {
+       "say": "再看第二位搭档：「Hace + 时间长度 + que + 动词（一般现在时）」。它和 desde hace 意思完全等价，只是把「时间长度」提到了句首强调！比如：Hace dos años que estudio español（我学西班牙语已经两年了）；Hace diez años que conozco a Laura（我认识劳拉已经十年了）；Hace una hora que te espero（我已经等你一个小时了）。这里有两条必须死守的细节：第一，句首的 Hace 永远用第三人称单数，哪怕后面是 diez años（十年），也绝不能写成 *Hacen diez años！第二，如果把 Hace + 时间 放到动词后面（且不加 que），或者配上了「简单过去时」，意思就彻底变了——Hace dos años llegué a Madrid（我两年前到了马德里——动作已结束，不是持续至今！）；对比 Hace dos años que vivo en Madrid（我在马德里已经住了两年了——现在还住着！）。"
+      },
+      {
+       "say": "最后，咱们必须顺手把一个最容易让 A2 学习者张冠李戴的兄弟分清楚：「desde（从……起）」vs.「desde hace（已经……久了）」！记住一句话就能一刀切开：desde 后面永远接「具体的时间起点」（比如 desde 2021 从 2021 年起、desde enero 从一月起、desde el lunes 从周一起、desde las ocho 从八点起、desde que llegué 从我到达起）；而 desde hace 后面永远接「一段时间的长度」（比如 desde hace tres años 已经三年了、desde hace dos meses 已经两个月了、desde hace una hora 已经一小时了）。切记别把它们串门混用成 *desde tres años 或 *desde hace 2021！",
+       "ex": [
+        [
+         "Estudio español desde hace dos años.",
+         "我学西班牙语已经两年了。",
+         "现在时 + desde hace + 时长 dos años"
+        ],
+        [
+         "Hace dos años que estudio español.",
+         "我学西班牙语已经两年了。",
+         "Hace + 时长 + que + 现在时，与上句完全等价"
+        ],
+        [
+         "Conozco a mi mejor amigo desde hace quince años.",
+         "我认识我最好的朋友已经十五年了。",
+         "状态动词 conocer 配 desde hace 比 llevar 更自然"
+        ],
+        [
+         "Hace tres meses que trabajamos en esta oficina.",
+         "我们在这间办公室里已经工作三个月了。",
+         "Hace 永远单数，不随 tres meses 变复数"
+        ],
+        [
+         "Tengo este coche desde hace cinco años.",
+         "这辆车我已经开了（拥有）五年了。",
+         "状态动词 tener + desde hace + 时长"
+        ],
+        [
+         "Hace mucho tiempo que no vamos al teatro.",
+         "我们好久没去剧院了。",
+         "Hace + 时长 + que + no + 现在时，表「很久没做」"
+        ],
+        [
+         "No hablo con Sergio desde hace un mes.",
+         "我已经一个月没跟塞尔希奥说过话了。",
+         "否定现在时 + desde hace + 时长，等价于 llevar sin"
+        ],
+        [
+         "¿Desde hace cuánto tiempo vives en este barrio?",
+         "你在这个街区住了多久了？",
+         "用 desde hace cuánto tiempo 提问持续时长"
+        ],
+        [
+         "¿Hace cuánto tiempo que tocas el piano?",
+         "你弹钢琴多久了？",
+         "用 Hace cuánto tiempo que 提问持续时长"
+        ],
+        [
+         "Vivo en Valencia desde 2022.",
+         "我从 2022 年起就住在瓦伦西亚。",
+         "desde 接具体起点年份 2022，不加 hace"
+        ],
+        [
+         "Trabaja en ese restaurante desde enero.",
+         "他从一月份起就在那家餐厅工作。",
+         "desde 接具体起点月份 enero，不加 hace"
+        ],
+        [
+         "Te espero aquí desde las cuatro de la tarde.",
+         "我从下午四点起就在这儿等你了。",
+         "desde 接具体钟点起点 las cuatro"
+        ],
+        [
+         "Llegué a Valencia hace tres años.",
+         "我三年前到了瓦伦西亚。",
+         "对比：简单过去时 + hace 时长 =「多久以前发生（已结束）」"
+        ],
+        [
+         "Hace tres años que vivo en Valencia.",
+         "我在瓦伦西亚已经住了三年了。",
+         "对比：Hace 时长 que + 现在时 =「持续至今已经多久」"
+        ]
+       ],
+       "bad": [
+        [
+         "*Hacen tres años que estudio español en la universidad.",
+         "Hace tres años que estudio español en la universidad.",
+         "时间表达结构里的 hace 是无人称用法，永远保持第三人称单数 hace，不能受后面复数名词 tres años 影响写成 *hacen。"
+        ],
+        [
+         "*Trabajo en esta escuela desde hace 2021.",
+         "Trabajo en esta escuela desde 2021.",
+         "2021 是一个具体的时间起点而非时间长度，前面只能用介词 desde，不能写成 *desde hace 2021；要说时长才用 desde hace cinco años。"
+        ],
+        [
+         "*Vivo en Madrid desde tres años.",
+         "Vivo en Madrid desde hace tres años.",
+         "tres años 是一段时间的长度，在西班牙语里表示「持续了三年」必须用 desde hace tres años，不能漏掉 hace 写成 *desde tres años。"
+        ]
+       ]
+      },
+      {
+       "say": "把 desde（接起点）、desde hace（接时长）和 Hace … que（单数 hace + 现在时）三条规则理顺之后，咱们立刻来做一道实战挑错题。",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "精准辨析：想表达「我从 2021 年起就认识马丽亚了，算起来已经认识五年了」，哪一句完全正确？",
+        "o": [
+         "Conozco a María desde 2021; hace cinco años que la conozco.",
+         "Conozco a María desde hace 2021; hacen cinco años que la conozco.",
+         "Conozco a María desde 2021; hace cinco años la conocí y todavía hoy.",
+         "He conocido a María desde 2021; desde cinco años la conozco."
+        ],
+        "a": 0,
+        "why": [
+         "正确！具体起点 2021 前用 desde；时长 cinco años 前用单数 hace + que + 一般现在时 conozco，两半全对。",
+         "错。起点年份 2021 不能用 *desde hace，且无人称 hace 不能写成复数 *hacen。",
+         "错。后半句用简单过去时 conocí 表示五年前初次结识，不能像这样生硬拼上 y todavía hoy 来代替持续结构。",
+         "错。持续至今的认识状态应使用一般现在时 conozco，且时长 cinco años 前不能漏掉 hace（*desde cinco años）。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才您说「我认识劳拉已经十年了」不能用 llevar + 副动词，那到底哪些动词适合用 llevar，哪些动词更适合用 desde hace 或 hace … que 呀？』」这个问题特别有水平！记住一个小窍门：凡是「正在持续进行的动态活动」（比如 estudiar 学习、trabajar 工作、vivir 居住、esperar 等待、aprender 学习、correr 跑步、salir 交往、tocar 演奏），三种结构（llevar + 副动词、desde hace、hace … que）可以随便互换，口语里 llevar 最地道；而凡是「静态状态动词」（比如 ser 是、estar 在、tener 拥有、conocer 认识、saber 知道、gustar 喜欢），一般不变成副动词，直接用 desde hace 或 hace … que 就最自然（如 Tengo este perro desde hace tres años 这只狗我养了三年了；Me gusta el cine desde hace mucho tiempo 我喜欢电影很久了）！",
+       "note": "「一意三写」高分转换练习法：准备一张小纸条，挑一句自己真实的生活状态（比如学西语、住某城、练乐器或等公交），一口气写出它的三种等价西班牙语表达——1）Llevo + 时间 + 副动词（Llevo ocho meses aprendiendo español）；2）现在时 + desde hace + 时间（Aprendo español desde hace ocho meses）；3）Hace + 时间 + que + 现在时（Hace ocho meses que aprendo español）；如果知道具体开始的月份或年份，再顺手补上第 4 句 desde + 起点（Aprendo español desde abril）。写完后请重点检查三处细节：第一，hace 无论后面跟着单数一年还是复数十年，都必须保持单数 hace；第二，表达具体起点年份或月份时只写 desde，表达时间长度时才写 desde hace；第三，一旦把动词换成简单过去时，句意就立刻从「持续至今」变成「多久以前发生过并已结束」，请一定别把这两类句子弄混！每天拿一件小事练一次「一意四写」，不出三天你就能在口语和写作里随手切换句式，既地道又绝不重复单调。如果在自我介绍、面试或 DELE A2 口试里能把 llevar、desde hace 和 desde 交替用起来，考官一眼就能看出你的表达层次感。举个最实用的小技巧：自我介绍第一句用 llevar + 副动词交代目前最核心的持续活动，第二句用 desde hace 补充一项长期状态（比如认识某人、养宠物或喜欢某项运动），第三句用 desde 精准点出开始的具体年份或月份，三句话既不重复用词，又能把时间脉络交代得清清楚楚，而且无论是在口语对话还是书信写作里都能派上大用场，建议今晚就拿自己的真实经历练一遍。"
+      },
+      {
+       "say": "搭档辨析三句口诀：现在时配 desde hace，hace 单数 que 提前；具体起点用 desde，时间长度 desde hace；状态动词不副动，持续至今全现时。下面咱们把这四个持续结构装进一张全景总表，彻底打通！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "比较下面两句话的意思，哪一项解读完全准确？\nA) Llegué a España hace dos años.\nB) Hace dos años que vivo en España.",
+       "o": [
+        "A 表示「我两年前到了西班牙」（单次已结束动作）；B 表示「我已经在西班牙住了两年了」（持续至今）。",
+        "A 表示「我已经在西班牙待了两年」；B 表示「我两年前离开西班牙了」。",
+        "A 和 B 的意思完全一模一样，都可以用来表达「我现在不住在西班牙了」。",
+        "B 有语法错误，因为 hace dos años 后面只能用简单过去时 viví，不能用现在时 vivo。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！hace + 时长搭配简单过去时（llegué）表示「多久前发生」，而 Hace + 时长 + que + 现在时（vivo）表示「持续至今已经多久」。",
+        "错。把两句的意思完全看反了，B 句的现在时 vivo 明确说明现在仍然住在西班牙。",
+        "错。B 句使用一般现在时 vivo，说明说话人此时此刻依然住在西班牙，并不是已经不住了。",
+        "错。B 句是西班牙语最标准的「持续至今」句型之一，Hace + 时长 + que 接一般现在时完全正确。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用 desde 或 desde hace 填空：Trabajo en esta librería _______ septiembre, pero conozco a su dueño _______ cinco años.",
+       "a": [
+        "desde / desde hace",
+        "desde, desde hace"
+       ],
+       "e": "septiembre（九月）是具体时间起点，第一空填 desde；cinco años（五年）是时间长度，第二空填 desde hace。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "「持续至今」四大结构互换与避坑总表",
+     "beats": [
+      {
+       "say": "把今天学的全部工具并排放进一张桌面上，你会发现西班牙语表达「某件事从过去一直延续到现在」其实非常整齐：它们全员都用「一般现在时」，区别只在于你手里拿着的是「时间长度」（用 llevar / desde hace / hace … que）还是「具体起点」（用 desde），以及你想要表达的是肯定持续还是一段「空白期」（用 llevar + 时间 + sin + 原形）。"
+      },
+      {
+       "say": "扫一眼下面这张五合一对照明细表，顺便把最后一行「过去已完成（hace + 时长 + 简单过去时）」和前四行「持续至今（一般现在时）」并排对比，把这两类最容易混淆的 hace 句型彻底分开。",
+       "table": {
+        "h": [
+         "核心句型",
+         "后面接什么",
+         "经典例句与语义"
+        ],
+        "r": [
+         [
+          "llevar（现在时）+ 时长 + 副动词",
+          "时间长度 + 活动副动词",
+          "Llevo dos años estudiando español.（已学两年，还在学）"
+         ],
+         [
+          "llevar（现在时）+ 时长 + sin + 原形",
+          "时间长度 + 否定空白期",
+          "Llevo tres días sin dormir bien.（已三天没睡好）"
+         ],
+         [
+          "动词（现在时）+ desde hace + 时长",
+          "时间长度（所有动词皆可）",
+          "Conozco a Ana desde hace diez años.（认识已十年）"
+         ],
+         [
+          "Hace（单数）+ 时长 + que + 现在时",
+          "时间长度（句首强调）",
+          "Hace diez años que conozco a Ana.（认识已十年）"
+         ],
+         [
+          "动词（现在时）+ desde + 具体起点",
+          "年份/月份/星期/钟点",
+          "Vivo aquí desde 2022 / desde enero.（从起点至今）"
+         ],
+         [
+          "对比：简单过去时 + hace + 时长",
+          "已结束的过去时间点",
+          "Llegué aquí hace dos años.（两年前到的，已结束）"
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收：下面哪一组两句话「意思完全等价，且都没有任何语法错误」？",
+        "o": [
+         "Llevo seis meses viviendo aquí. ＝ Vivo aquí desde hace seis meses.",
+         "Llevo seis meses sin fumar. ＝ No fumo desde seis meses.",
+         "Hace dos años que estudio chino. ＝ Estudié chino hace dos años.",
+         "Hacen tres años que trabajo aquí. ＝ Llevo tres años trabajando aquí."
+        ],
+        "a": 0,
+        "why": [
+         "正确！两句都表示「我在这里已经住了六个月了（现在仍住着）」，分别用了 llevar + 时长 + 副动词和现在时 + desde hace + 时长，完全等价。",
+         "错。右边漏掉了 hace（*desde seis meses），时间长度前必须说 desde hace seis meses。",
+         "错。左边表示「学中文已经两年且现在还在学」，右边 Estudié chino hace dos años 表示「两年前学过中文（已结束）」，意思不同。",
+         "错。左边把无人称 hace 错写成了复数 *Hacen，应为单数 Hace tres años que..."
+        ]
+       }
+      },
+      {
+       "say": "最后把全课最精炼的四句顺口溜带进练习场：「持续至今用现时，llevar 副动最地道；多久没做 sin 原形，起点 desde 时长 hace；hace 单数别变复，简过才是几年前」。现在咱们马上开练！",
+       "note": "下一课预告与复习建议：今天你掌握了西班牙语里最能提升地道度的「时间延续三件套」（llevar + 副动词 / desde hace / hace … que），以及 desde 接起点的分界线。课后复习时，不妨看着镜子用今天这几种结构一口气自我介绍四句话：你学西语多久了、在现在的城市住了多久、认识最好的朋友多久了、以及最近有没有哪件事已经好几天没做了（用 llevar + 时间 + sin + 原形）。说的时候顺便把对应的提问句（¿Cuánto tiempo llevas...? / ¿Desde hace cuánto tiempo...?）也大声问出来，这样下次和朋友聊天就能有来有往，也能提前熟悉听力里最常出现的几种提问方式，避免一时反应不过来。下一课（2-5 第 5 课）是本单元的「A2 听说微训：讲最近发生的一件事」，我们会专门模拟真实听力与口语场景，把三种过去时和今天学的持续结构一起放进自然对话里实战打磨，让你听得更清、说得更顺！"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词：_______ cuatro años que estudio medicina y _______ dos semanas _______ descansar un solo día.",
+     "o": [
+      "Hace / llevo / sin",
+      "Hacen / llevo / no",
+      "Desde hace / llevo / sin",
+      "Hace / he llevado / sin"
+     ],
+     "a": 0,
+     "why": [
+      "正确！第一空句首强调时长用单数 Hace；第二、三空表达「已经两周没休息过一天」用 llevo + 时间段 + sin + 原形 descansar。",
+      "错。无人称 hace 永远保持单数不能写 *Hacen，且 llevar 否定结构用 sin + 原形而不是 *no。",
+      "错。句首搭配 que 引导从句的结构是 Hace + 时长 + que，不能在前面多加 desde。",
+      "错。持续至今的空白期应用一般现在时 llevo，而不是现在完成时 *he llevado。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "同义改写填空：把「Trabajo en esta empresa desde hace tres años.」改写成 llevar 结构——_______ tres años _______ en esta empresa.",
+     "a": [
+      "Llevo / trabajando",
+      "Llevo, trabajando"
+     ],
+     "e": "把「现在时 + desde hace + 时长」转换为 llevar 结构时，主语 yo 对应 Llevo，trabajar 变为副动词 trabajando。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "句子改错：下面这段自我介绍里有三处典型错误，请改写成完全地道的西班牙语。\n*Hacen dos años que vivo en Granada, pero conozco a mi compañero de piso desde hace 2023 y llevo una semana no yendo a clase por un resfriado.",
+     "a": [
+      "Hace dos años que vivo en Granada, pero conozco a mi compañero de piso desde 2023 y llevo una semana sin ir a clase por un resfriado."
+     ],
+     "e": "三处修正：*Hacen → Hace（无人称永单数）；*desde hace 2023 → desde 2023（具体年份起点只用 desde）；*llevo una semana no yendo → llevo una semana sin ir（否定用 sin + 原形）。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "半自由「一意三写 + 空白期」造句：请先挑一件你从过去一直坚持到现在的事（如学外语、住某地、运动或练乐器），分别用 llevar + 时间 + 副动词、desde hace 和 Hace … que 写出三句等价的西班牙语；再补充第 4 句，用 llevar + 时间 + sin + 原形写一件你最近一段时间没做的事（总共约 35–45 词）。",
+     "hint": "参考模板：1) Llevo … estudiando/viviendo…  2) Estudio/Vivo… desde hace …  3) Hace … que estudio/vivo…  4) Por otro lado, llevo … sin …",
+     "rubric": [
+      "前三句准确实现同一持续动作在 llevar + 副动词、desde hace 与 Hace … que 三种结构之间的等价转换，均使用一般现在时且 hace 保持单数",
+      "第 4 句正确使用 llevar + 时间段 + sin + 动词原形表达空白期，没有误用 *no + 副动词",
+      "副动词拼写、名词单复数及重音符号规范准确"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "口语微访谈：假设一位西班牙播客主持人问你两个问题：「¿Cuánto tiempo llevas estudiando español y desde cuándo vives en tu ciudad actual?（你学西语多久了？从什么时候起住在现在的城市？）」请写下 3–4 句自然的口语回答并大声说两遍。\n要求：至少用上一次 llevar + 时间 + 副动词、一次 desde + 具体起点（如年份或月份）以及一次 llevar + 时间 + sin + 原形。",
+     "hint": "参考思路：Llevo … estudiando español y me gusta mucho. Vivo en mi ciudad desde … Además, conozco a mi mejor amigo desde hace … Eso sí, llevo … sin tomar vacaciones.",
+     "rubric": [
+      "准确回答两个问题，合理混用 llevar + 副动词、desde（接起点）与 llevar + sin + 原形",
+      "没有混淆 desde 与 desde hace，所有持续至今的动词均保持一般现在时",
+      "口语自然流利，朗读时节奏清晰、重音准确"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "实战写作（60–80 词）：以「Mi vida en los últimos meses（我最近几个月的生活）」为题，给远方的西语笔友写一封简短的近况小信。\n必须包含：\n1. 至少 1 处 llevar + 时间 + 副动词（交代你一直在坚持做的事）；\n2. 至少 1 处 llevar + 时间 + sin + 原形（交代你已经多久没做某事，如没旅行、没见某人或没熬夜）；\n3. 至少 1 处 desde hace + 时长或 Hace + 时长 + que + 现在时（推荐搭配 conocer / tener / vivir / trabajar）；\n4. 至少 1 处 desde + 具体起点（如 desde enero / desde 2023）以及 1 处简单过去时 + hace + 时长（交代多久前发生的一件具体往事，形成对比）。",
+     "hint": "信件结构：先问候，再交代你从某年起住在哪里或工作（desde + 起点）、学某件事多久了（Llevo…）；接着聊一件已经多久没做的事（Llevo … sin …）和一件多久前发生的具体插曲（Hace dos semanas fui / empecé…）；最后用 Hace … que 邀请朋友见面。",
+     "rubric": [
+      "字数在 60–80 词左右，完整且自然地涵盖五项要求（llevar 肯定、llevar sin 否定、desde hace/Hace…que、desde 起点、简过 + hace 对比）",
+      "严格区分一般现在时（持续至今）与简单过去时（多久前已发生），hace 永用单数，desde 与 desde hace 零混用",
+      "西语书信语气亲切自然，副动词、原形与重音符号拼写无误"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "逐项体检并定稿你的近况小信：\n1. 「起点 vs. 时长核对」：确认 desde 后面是不是具体起点（如 2023 / enero / el lunes），desde hace 后面是不是时间长度（如 tres meses / dos años）；\n2. 「llevar 正反核对」：肯定句是不是「llevar + 时间 + 副动词」，否定句是不是「llevar + 时间 + sin + 原形」；\n3. 「单数 hace 核对」：确认全文没有出现 *hacen，且「持续至今」的 Hace … que 后面用的是现在时，而「多久以前发生」用的是简单过去时；\n4. 「拼写与重音核对」：检查副动词（如 leyendo, durmiendo）和动词变位重音。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 1：想表达「我从一月份起就在这家公司上班，但已经两个月没休假了」，哪一句完全正确？",
+     "o": [
+      "Trabajo en esta empresa desde enero, pero llevo dos meses sin descansar.",
+      "Trabajo en esta empresa desde hace enero, pero llevo dos meses sin descansar.",
+      "Trabajo en esta empresa desde enero, pero llevo dos meses no descansando.",
+      "He trabajado en esta empresa desde enero, pero llevo dos meses sin descansando."
+     ],
+     "a": 0,
+     "why": [
+      "正确！enero 是具体时间起点，用 desde enero；「两个月没休息」用固定否定结构 llevo dos meses sin descansar。",
+      "错。enero 是具体月份起点，不能在前面加 hace 写成 *desde hace enero。",
+      "错。llevar 否定持续结构不能用 *no + 副动词，必须用 sin + 动词原形 descansar。",
+      "错。持续至今的工作状态用一般现在时 trabajo，且 sin 后面必须接原形 descansar，不能接副动词 *descansando。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "C",
+     "q": "出口检测 2：填空——_______ (hacer) tres años que _______ (conocer, yo) a Diego, pero _______ (llevar, nosotros) dos meses sin vernos.",
+     "a": [
+      "Hace / conozco / llevamos",
+      "Hace, conozco, llevamos"
+     ],
+     "e": "第一空句首时间表达永用单数 Hace；第二空持续至今的状态动词用一般现在时 conozco；第三空 nosotros 对应 llevamos（配 sin vernos）。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "出口检测 3：以下四句话里，哪一句的语法和语义完全正确？",
+     "o": [
+      "Empecé a estudiar piano hace cinco años y todavía llevo practicando todos los días.",
+      "Empecé a estudiar piano hace cinco años y toco el piano desde hace cinco años.",
+      "Empiezo a estudiar piano hace cinco años y llevo cinco años tocando.",
+      "Empecé a estudiar piano desde hace cinco años y hago cinco años que toco."
+     ],
+     "a": 1,
+     "why": [
+      "错。llevar + 副动词表达持续时长时，中间必须带上时间段（如 llevo cinco años practicando），不能直接说 *todavía llevo practicando 漏掉时长。",
+      "正确！前半句用简单过去时 empecé + hace cinco años 表示「五年前开始学」；后半句用现在时 toco + desde hace cinco años 表示「已经弹了五年了」。",
+      "错。表示「五年前开始」的已结束动作应用简单过去时 empecé，不能用一般现在时 empiezo。",
+      "错。五年前开始的动作应用 hace cinco años（不加 desde），且句首「已经五年」用无人称 Hace（不能按主语 yo 错变成 *hago）。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "次日复习 1：哪一句最地道地表达了「我爸爸已经五年没抽烟了」？",
+      "o": [
+       "Mi padre lleva cinco años sin fumar.",
+       "Mi padre lleva cinco años no fumando.",
+       "Mi padre ha llevado cinco años sin fumar.",
+       "Mi padre lleva cinco años sin fumando."
+      ],
+      "a": 0,
+      "why": [
+       "正确！表达「已经有多久没做某事」的标准结构是 llevar（一般现在时）+ 时间段 + sin + 动词原形（sin fumar）。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 3 段。",
+       "错。llevar 持续结构里不能用 *no + 副动词来表示否定，必须改用 sin + 动词原形。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 3 段。",
+       "错。持续至今的状态应用一般现在时 lleva，不能用现在完成时 *ha llevado。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 1 段。",
+       "错。介词 sin 后面必须直接跟动词原形 fumar，不能接副动词 *fumando。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 3 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "次日复习 2：填空——Vivo en esta casa _______ 2020 y tengo este gato _______ tres años.",
+      "a": [
+       "desde / desde hace",
+       "desde, desde hace"
+      ],
+      "e": "2020 是具体时间起点，填 desde；tres años 是时间长度，填 desde hace。回看「两大等价搭档：desde hace + 时长、hace … que 与 desde + 起点」第 4 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "rw",
+      "q": "次日复习 3：改错——*Hacen diez meses que estudio japonés y llevo un mes sin practicarlo mucho -> 只需改正前半句的动词错误。",
+      "a": [
+       "Hace diez meses que estudio japonés y llevo un mes sin practicarlo mucho."
+      ],
+      "e": "时间结构 Hace + 时长 + que 中的 hace 是无人称动词，无论后面是单数还是复数 diez meses，都必须保持第三人称单数 Hace。回看「两大等价搭档：desde hace + 时长、hace … que 与 desde + 起点」第 3 段。"
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "一周复习 1：下面哪句话把「过去某刻持续了多久」和「突发打断」结合得完全正确？",
+      "o": [
+       "Llevaba veinte minutos esperando el tren cuando anunciaron el retraso.",
+       "Llevo veinte minutos esperando el tren cuando anunciaron el retraso.",
+       "Llevé veinte minutos esperando el tren cuando anunciaron el retraso.",
+       "Llevaba veinte minutos esperar el tren cuando anunciaron el retraso."
+      ],
+      "a": 0,
+      "why": [
+       "正确！把 llevar 持续结构搬进过去故事里时，用未完成过去时 llevaba + 时间 + 副动词铺设背景，配简单过去时 anunciaron 打断。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 6 段。",
+       "错。后半句 cuando anunciaron 是过去故事，前半句不能用一般现在时 llevo，应改为未完成过去时 llevaba。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 6 段。",
+       "错。描述被打断前当时已经持续等待的背景过程，应用未完成过去时 llevaba 而非简单过去时 llevé。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 6 段。",
+       "错。肯定句中 llevar + 时间段后面必须接副动词 esperando，不能接动词原形 *esperar。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "一周复习 2：填空——¿Cuánto tiempo _______ (llevar, tú) _______ (leer) esa novela?",
+      "a": [
+       "llevas / leyendo",
+       "llevas, leyendo"
+      ],
+      "e": "提问持续时长用 ¿Cuánto tiempo llevas + 副动词？注意 leer 的不规则副动词变 y，写成 leyendo。回看「地道口语王牌：llevar + 时间 + 副动词（及否定 sin + 原形）」第 4 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "一周复习 3：把下面两句中文翻译成地道西班牙语——「我三年前搬到了这里，所以现在我在这里已经住了三年了。」（提示：mudarse aquí, hace tres años, llevar / desde hace）",
+      "a": [
+       "Me mudé aquí hace tres años, así que llevo tres años viviendo aquí.",
+       "Me mudé aquí hace tres años, así que vivo aquí desde hace tres años.",
+       "Me mudé aquí hace tres años, así que hace tres años que vivo aquí."
+      ],
+      "e": "前半句「三年前搬来」是已结束过去事件，用简单过去时 me mudé + hace tres años；后半句「已经住了三年」持续至今，用 llevar + 副动词、desde hace 或 Hace … que + 现在时。回看「「持续至今」四大结构互换与避坑总表」第 2 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.5.5",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.5",
+   "title": "A2 听说微训：讲最近发生的一件事",
+   "summary": "通过真实听力抓信号与四步口语骨架，训练听懂并流畅讲述最近发生的一件小事，综合运用三种过去时、持续表达与自然对话回应。",
+   "goals": [
+    "在正常语速听力中准确分辨现在时与简单过去时的重音落点，听出 ha + 分词连读并抓住事件的时间、背景与转折",
+    "用「开场引子 → 背景铺垫 → 突发转折 → 结果感受」四步口语骨架与常见过渡词，连贯讲述最近发生的一件真实小事",
+    "在听别人讲近况时自然接话与追问，完成一次约 45 秒的 A2 主题口语微叙述与书面整理"
+   ],
+   "prereq": [
+    "es.2.5.3",
+    "es.2.5.4"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "say": "Esta semana me ha pasado algo muy curioso. El jueves iba en el metro y me encontré con mi antigua profesora de español.",
+     "q": "听上面这段开场录音，说话人主要想表达什么信息？",
+     "o": [
+      "这周遇到一件趣事：周四坐地铁时偶遇了以前的西语老师。",
+      "这周天天和以前的西语老师一起坐地铁去上课。",
+      "上个月在地铁站丢了东西，后来被西语老师捡到了。",
+      "她已经好几年没坐过地铁了，今天第一次坐地铁。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！录音先用现在完成时 Esta semana me ha pasado algo muy curioso 抛出本周话题，再用未完成 iba 铺垫坐地铁背景，最后用简单过去时 me encontré 交代偶遇事件。",
+      "错。录音说的是周四坐地铁时偶遇（me encontré），并不是天天一起去上课。",
+      "错。录音里没有提到丢东西或捡东西，关键动词是 me encontré con（偶遇了）。",
+      "错。录音中没有出现 llevar sin 或多年没坐地铁的表达，重点是周四的一次偶遇。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "热身回忆：用括号里动词的恰当形式补全这句常见的「持续背景 + 突发转折」开场白：Llevaba veinte minutos _______ (esperar) el tren cuando _______ (llegar) un mensaje de Marta.",
+     "a": [
+      "esperando / llegó",
+      "esperando, llegó"
+     ],
+     "e": "前空 llevar + 时间段后接副动词 esperando（当时已经等了二十分钟）；后空 cuando 引出突发节点，用第三人称单数简单过去时 llegó。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "听力抓信号：重音辨时态、连读识完成、三层听懂小故事",
+     "beats": [
+      {
+       "say": "很多同学学完三种过去时以后，看文字题做得头头是道，可一戴上耳机听母语者聊「最近发生的事」，脑子里却容易突然一片空白。为什么会这样呢？并不是你词汇量不够，而是西班牙语口语里的时态线索往往藏在非常细小的「声音细节」里。这一讲咱们专门给耳朵装上一副高清放大镜，从最容易听岔的重音、连读和叙事分层三个角度，带你练出听懂 A2 叙事短文的真功夫。"
+      },
+      {
+       "say": "第一副放大镜叫「听重音辨时态」。在西班牙语里，许多高频动词的一般现在时第一人称单数（yo）和简单过去时第三人称单数（él / ella），拼写几乎一模一样，唯一的听觉区别就在「重音落点」！请把耳朵凑近听这几组经典搭档：hablo（我说，重音在前面 HA-blo）vs. habló（他说了，重音猛地砸在末尾 ha-BLÓ）；llego（我到，LLE-go）vs. llegó（他到了，lle-GÓ）；compro（我买，COM-pro）vs. compró（他买了，com-PRÓ）；trabajo（我工作，tra-BA-jo）vs. trabajó（他工作了，tra-ba-JÓ）。听力里只要听见尾音上扬、重重落在一个干脆利落的 ó 上，心里就要立刻亮灯：这是「他/她刚刚完成的一件过去动作」，绝不是「我现在正在做」。"
+      },
+      {
+       "say": "第二副放大镜叫「听连读识现在完成时」。母语者聊「今天、这周、最近」发生的事时，现在完成时的助动词 he / has / ha / hemos 读得通常又轻又快，而且常常直接和后面的过去分词黏连成一个音节！比如 ha estado（待过）听起来常常像「a-es-TA-do」连成一片，he ido（我去过）会滑成轻快的「ei-do」，me ha dicho（他跟我说了）听起来更像「mea-DI-cho」。如果你总指望听见一板一眼停顿清楚的 ha——dicho，反而容易漏掉关键信息。真正高效的听法，是把注意力锁在「时间词 + 结尾 -ado / -ido / 不规则分词（dicho, hecho, visto, puesto, vuelto）」上：一旦听见 esta semana、hoy 或 últimamente 后面紧跟着分词尾音，就算助动词轻得像一阵风，你也能稳妥听出这是现在完成时。"
+      },
+      {
+       "say": "第三副放大镜叫「三层抓骨架听法」。当你听一段 30 到 50 秒的西语日常叙事录音时，不要试图逐字翻译每一个介词，而是像看电影分镜一样，专门在脑海里接住三层核心信息：第一层「时间钩子」（说话人是不是用 esta semana / ayer / el sábado 划定了时间框？）；第二层「背景画面与人称」（未完成过去时 -aba / -ía 正在交代天气、地点、当时在干什么，或者 llevar 交代已经持续了多久？）；第三层「转折落点与结局」（de repente、entonces、al final 后面的简单过去时到底发生了什么，最后心情如何？）。只要这三层信息接稳了，即使中间冒出一两个生词，整段录音的大意和细节考题你依然能清晰把握。",
+       "ex": [
+        [
+         "Hablo con Ana todos los días. / Habló con Ana ayer.",
+         "我每天跟安娜说话。／他昨天跟安娜说了话。",
+         "重音对比：HA-blo（现在时我）vs. ha-BLÓ（简过他）"
+        ],
+        [
+         "Llego a casa a las ocho. / Llegó a casa a las ocho.",
+         "我八点到家。／他八点到的家。",
+         "重音对比：LLE-go（现在时）vs. lle-GÓ（简单过去时）"
+        ],
+        [
+         "Compro el pan aquí. / Compró el pan aquí.",
+         "我在这儿买面包。／他在这儿买了面包。",
+         "重音对比：COM-pro（现在时）vs. com-PRÓ（简单过去时）"
+        ],
+        [
+         "Me ha dicho que llega tarde.",
+         "他跟我说他会迟到。",
+         "口语连读：me ha 常滑读成 mea，紧盯分词 dicho"
+        ],
+        [
+         "Esta mañana he ido al médico.",
+         "今天早上我去看医生了。",
+         "时间钩子 esta mañana + 连读 he ido，交代今早经历"
+        ],
+        [
+         "Últimamente hemos tenido mucho trabajo.",
+         "最近我们工作很多。",
+         "时间钩子 últimamente + hemos tenido，交代近期状态"
+        ],
+        [
+         "¿Has visto las llaves en la mesa?",
+         "你看见桌上的钥匙了吗？",
+         "疑问句轻读 has，重音落在不规则分词 visto 上"
+        ],
+        [
+         "El domingo hacía sol y paseábamos por el centro.",
+         "周日天气晴朗，我们正在市中心散步。",
+         "第二层背景画面：未完成过去时 hacía / paseábamos"
+        ],
+        [
+         "Llevaba diez minutos esperando cuando empezó a llover.",
+         "我当时已经等了十分钟，这时下起雨来。",
+         "持续背景 llevaba esperando + 突发转折 empezó"
+        ],
+        [
+         "De repente, se apagó la luz de toda la calle.",
+         "突然，整条街的灯都灭了。",
+         "第三层转折信号词 de repente + 简单过去时 se apagó"
+        ],
+        [
+         "Entonces llamé a mi vecino para pedir ayuda.",
+         "于是我给邻居打电话求助。",
+         "推进动作信号词 entonces + 简单过去时 llamé"
+        ],
+        [
+         "Al final todo salió bien y nos reímos mucho.",
+         "最后一切顺利，我们笑得很开心。",
+         "结局信号词 al final + 简单过去时 salió / nos reímos"
+        ],
+        [
+         "Todavía no he recuperado mi paraguas.",
+         "我到现在还没找回我的雨伞。",
+         "结果拉回当下：todavía no + 现在完成时 he recuperado"
+        ],
+        [
+         "Nunca me había pasado algo parecido.",
+         "我以前还从没遇到过类似的事。",
+         "常见感叹收尾，先听懂整体惊讶语气即可"
+        ]
+       ],
+       "bad": [
+        [
+         "*听到「Llegó tarde」时，按首音节重音理解成「我迟到了」。",
+         "Llegó 的重音清晰落在末尾 ó 上，是第三人称单数简单过去时「他/她迟到了」。",
+         "西班牙语听力里尾音重读的 -ó 通常是 él/ella/usted 的简单过去时，而第一人称一般现在时 llego 的重音在倒数第二个音节上。"
+        ],
+        [
+         "*听到「Me ha escrito hoy」时，漏听轻读的 ha，以为只说了 escrito。",
+         "结合时间词 hoy 与分词 escrito，还原出完整结构 me ha escrito（今天给我发消息了）。",
+         "自然语速下 me 和 ha 会连读成一个短音节，听现在完成时要靠时间信号词和分词尾音 -ado/-ido/-to 联合锁定。"
+        ],
+        [
+         "*听叙事录音时死盯每一个生词，错过 de repente 和 al final 后的主事件。",
+         "允许放过个别修饰生词，紧跟时间钩子、背景未完成和转折简单过去三层主线。",
+         "A2 听力题考查的通常是何时、何地、发生了什么转折与最终结果，抓稳过渡词和动词时态比逐字抠生词有效得多。"
+        ]
+       ]
+      },
+      {
+       "say": "装好这三副听力放大镜，咱们马上实战听一句短录音，测测你对重音落点和时态信息的敏感度。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "say": "Ayer mi hermano compró una bicicleta nueva, pero hoy todavía no ha salido a probarla porque está lloviendo.",
+        "q": "听上面这段录音，以下哪一项陈述与录音内容完全一致？",
+        "o": [
+         "说话人的哥哥昨天买了辆新自行车，但今天因为下雨还没骑出去试过。",
+         "说话人自己昨天买了辆新自行车，今天早上已经骑着去上班了。",
+         "说话人的哥哥以前每天都骑新自行车，今天突然卖掉了。",
+         "说话人的哥哥正在商店里挑自行车，打算明天再去买。"
+        ],
+        "a": 0,
+        "why": [
+         "正确！录音中 compró 尾音重读表示哥哥昨天买了车，后半句 hoy todavía no ha salido 说明今天因为下雨（está lloviendo）还没出门试骑。",
+         "错。主语是 mi hermano 并且动词是第三人称单数 compró，不是说话人自己，且今天还没出去试骑。",
+         "错。录音说的是昨天刚买（compró una bicicleta nueva），没有提到以前每天骑或卖掉。",
+         "错。买车动作已经在昨天完成（Ayer ... compró），并不是正在商店挑车。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，我听录音时常常前半句还在想上一个词的意思，后半句一晃就过去了，平时自己练习有没有什么好办法把反应速度提上来？』」当然有，而且方法特别简单有效！推荐你用「两遍精听 + 一遍影子跟读」法：第一遍盲听，手里拿笔只写三个词——时间、核心事件、结果，绝不暂停；第二遍再听，专门核对动词的尾音重音（是 -o 还是 -ó，是 -aba 还是 -é）以及过渡词（mientras, de repente, al final）；第三遍看着文本大声跟读两遍，刻意把重音和连读模仿出来。记住，你嘴巴读顺的连读，耳朵下一次听见时就能立刻识别出来！",
+       "note": "听力提速实操清单：练习西班牙语 A2 叙事听力时，建议给自己建立一份「高频声学信号表」。第一栏记重音对立组（hablo / habló, paso / pasó, tomo / tomó, miro / miró），每天朗读两遍，让耳朵对尾音骤然抬高形成本能警觉；第二栏记高频连读短语（me ha pasado, te he dicho, ha habido, hemos estado, se ha roto），读的时候不要刻意拆开停顿，顺着母语者的气流连着念；第三栏记叙事路标词（esta semana, de repente, mientras tanto, al final, menos mal que），只要在录音里听到这些路标，就立刻把注意力集中到紧随其后的动词上。坚持每次听完一段 40 秒小故事后，先用中文或西语复述「时间 + 背景 + 转折 + 结果」四要素，再去核对原文，两周之内你就能明显感觉到听力理解变得从容很多。"
+      },
+      {
+       "say": "听力抓信号三句口诀：尾音重读辨简过，轻快连读锁分词；路标词后盯主干，背景转折分三层。耳朵练灵敏了，下一讲咱们就轮到自己张嘴，学一套好用的「四步口语讲故事骨架」！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "在听力中遇到一句快速连读的「Esta mañana me ha llamado Pablo y me ha contado una noticia increíble」，你最应该抓住哪一组声学线索来判断时态？",
+       "o": [
+        "时间钩子 esta mañana 加上过去分词尾音 llamado、contado，判断为现在完成时。",
+        "只听开头的 me，就能判断出整句话用的是未完成过去时。",
+        "听出 noticia 这个名词，就能确定动作一定发生在去年。",
+        "因为 ha 读得很轻，所以这句话应该按一般现在时来理解。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！即使助动词 ha 在口语中与 me 连读得又轻又快，时间词 esta mañana 和分词 llamado / contado 的清晰尾音足以帮我们准确锁定现在完成时。",
+        "错。代词 me 可以出现在任何时态里，无法单独用来判断时态。",
+        "错。名词 noticia（消息）本身不含时间信息，真正限定时间的是句首的 esta mañana。",
+        "错。口语连读弱化并不改变语法时态，过去分词 llamado 和 contado 明确表示已经完成的动作。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "声学辨析填空：同样拼写字母的动词，重音在前表示「我工作（一般现在时）」写作 trabajo，重音在末尾表示「他昨天工作了（简单过去时）」应该加上重音符号写作 _______。",
+       "a": [
+        "trabajó"
+       ],
+       "e": "一般现在时第一人称单数 trabajo 重音在倒数第二音节，简单过去时第三人称单数 trabajó 重音在末尾 ó 上，必须标出重音符号。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "口语四步骨架：把最近发生的小事讲得自然又生动",
+     "beats": [
+      {
+       "say": "听懂了别人的小故事，接下来就轮到你开口讲自己的经历啦！很多同学在 A2 口语考试或者跟朋友聊天时，一被问到「¿Qué tal la semana? ¿Te ha pasado algo interesante últimamente?（这周过得怎么样？最近有什么好玩的事吗？）」，脑子里明明有素材，却只会干巴巴地蹦出一两句短句就卡壳冷场。别担心，今天咱们直接送你一套母语者天天在用的「四步讲故事骨架」，照着搭积木，三十秒就能讲出一段完整流畅的西班牙语！"
+      },
+      {
+       "say": "第一步是「抛钩子开场」（用现在完成时引出近期话题）。聊天开头最怕生硬，西班牙语里最自然的破冰句是：¿Sabes qué me ha pasado esta semana?（你知道我这周遇到什么事了吗？）、Pues mira, hoy he tenido un día rarísimo（哎你看，我今天过了特别奇怪的一天），或者 Esta semana me ha ocurrido algo muy gracioso（这周我遇到了一件很好笑的事）。这一步只需要一句话，用现在完成时把听众的胃口吊起来，同时顺理成章地把话题锚定在「最近」。"
+      },
+      {
+       "say": "第二步是「铺背景画面」（用未完成过去时或 llevar 交代前情）。勾住对方注意力之后，先用一两句话交代「具体哪天、当时你在哪儿、正在做什么、或者已经持续了多久」：比如 El miércoles por la tarde iba hacia la estación y llovía bastante（周三下午我正往车站走，当时雨下得挺大），或者 Llevaba media hora buscando una cafetería abierta porque tenía mucha hambre（因为我很饿，当时已经找了半小时开着的咖啡馆）。你看，背景一铺开，画面感立刻就立起来了。"
+      },
+      {
+       "say": "第三步和第四步合称「转折落点 + 结局感受」（简单过去时推进主事件，最后用感受或现在完成时收尾）。在转折处务必放上一个响亮的过渡词：De repente（突然）、En ese momento（就在那时）、Entonces（于是）——比如 De repente, me encontré con un amigo al que llevaba dos años sin ver（突然，我偶遇了一位已经两年没见的朋友）。接着用 Al final（最后）或 Menos mal que（幸好）交代收尾和情绪：Al final cenamos juntos cerca de la estación y nos lo pasamos genial. Lo mejor es que ya hemos quedado para el domingo（最后我们在车站附近一起吃了晚饭，玩得特别开心。最棒的是我们已经约好周日再聚了）。最后顺手收藏几句「捧场回应金句」，当别人给你讲故事时，你可以自然接话：¡No me digas!（不会吧！）、¿En serio?（真的吗？）、¡Qué suerte!（真幸运！）、¡Qué faena!（真倒霉/真扫兴！）、¿Y qué hiciste después?（那你后来怎么办了？）。有讲有接，对话立刻活起来！",
+       "ex": [
+        [
+         "¿Sabes qué me ha pasado esta semana?",
+         "你知道我这周遇到什么事了吗？",
+         "第一步开场钩子：疑问句 + 现在完成时吊胃口"
+        ],
+        [
+         "Pues mira, ayer tuve una tarde bastante movida.",
+         "哎你看，我昨天下午过得挺折腾的。",
+         "口语自然起手式 pues mira + 简单过去时"
+        ],
+        [
+         "El martes salía del trabajo y hacía muchísimo viento.",
+         "周二我正下班出门，当时刮着很大的风。",
+         "第二步铺背景：未完成过去时 salía / hacía"
+        ],
+        [
+         "Llevaba veinte minutos esperando el autobús sin paraguas.",
+         "我当时没带伞，已经等了二十分钟公交车。",
+         "第二步铺背景：llevaba + 时长 + 副动词"
+        ],
+        [
+         "De repente, paró un coche y era mi compañera Clara.",
+         "突然停下来一辆车，原来是我同事克拉拉。",
+         "第三步转折：de repente + 简过 paró + 未完 era"
+        ],
+        [
+         "Entonces me preguntó si quería subir y acepté encantado.",
+         "于是她问我要不要上车，我高兴地答应了。",
+         "推进动作：entonces + 简单过去时 preguntó / acepté"
+        ],
+        [
+         "Al final llegué a casa seco y mucho antes de lo previsto.",
+         "最后我浑身干爽地到了家，比预计早得多。",
+         "第四步结局：al final + 简单过去时 llegué"
+        ],
+        [
+         "Menos mal que Clara pasó por esa calle.",
+         "幸好克拉拉正好路过那条街。",
+         "高频感叹句 menos mal que（幸好）收尾"
+        ],
+        [
+         "Lo mejor es que hoy ya le he invitado a un café para darle las gracias.",
+         "最棒的是今天我已经请她喝咖啡道谢了。",
+         "把结局拉回今天：lo mejor es que + 现在完成时"
+        ],
+        [
+         "¡No me digas! ¿Y cómo lo resolviste?",
+         "不会吧！那你后来是怎么解决的？",
+         "听众惊喜回应 + 简单过去时追问"
+        ],
+        [
+         "¿En serio? ¡Qué suerte tuviste!",
+         "真的吗？你运气真好！",
+         "听众积极反馈：¿En serio? + ¡Qué suerte!"
+        ],
+        [
+         "¡Qué faena! ¿Y perdiste el tren?",
+         "真扫兴！那你错过火车了吗？",
+         "听众同情回应：¡Qué faena! + 追问细节"
+        ],
+        [
+         "¡Qué casualidad! Hacía mucho que no os veíais, ¿no?",
+         "真巧呀！你们好久没见了吧？",
+         "听众共情回应：¡Qué casualidad!（真巧）"
+        ],
+        [
+         "Bueno, al menos todo terminó bien.",
+         "好吧，至少最后一切都顺利结束了。",
+         "自然收束话题的万能回应句"
+        ]
+       ],
+       "bad": [
+        [
+         "*Ayer fui al parque. Hacía sol. Vi a Luis. Hablamos. Volví a casa.",
+         "Ayer fui al parque porque hacía sol. Mientras paseaba, de repente vi a Luis y al final estuvimos hablando una hora.",
+         "全篇都是孤立短句会显得生硬机械，加入 porque、mientras、de repente、al final 等连接词，故事立刻变得连贯生动。"
+        ],
+        [
+         "*Esta semana me pasó algo curioso... ayer he encontrado mi libro.",
+         "Esta semana me ha pasado algo curioso: ayer encontré mi libro en la biblioteca.",
+         "按西班牙标准，esta semana 开头用现在完成时 me ha pasado，切入具体昨天的动作 ayer 时要切换成简单过去时 encontré。"
+        ],
+        [
+         "*听到朋友说「Ayer perdí las llaves」时，笑着回复「*¡Qué suerte!」。",
+         "遇到丢钥匙这类糟心事，应回复「¡Qué faena! ¿Y pudiste entrar en casa?」。",
+         "¡Qué suerte! 表示「真幸运」，用于好消息；遇到倒霉或麻烦事要用 ¡Qué faena! 或 ¡Qué mala suerte! 表达同情。"
+        ]
+       ]
+      },
+      {
+       "say": "掌握了四步骨架和自然回应词之后，咱们马上听一句朋友的吐槽，看看你能不能选出最贴切、最地道的口语接话！",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "say": "Esta mañana salí con prisa y me dejé el móvil en casa. Menos mal que mi vecina lo encontró en el buzón.",
+        "q": "朋友刚对你说了上面这段话，下面哪一句回应最自然、最贴合语境？",
+        "o": [
+         "¡No me digas! Qué suerte que lo encontrara tu vecina. ¿Ya lo tienes contigo?",
+         "¡Qué faena! Entonces mañana comprarás un buzón nuevo.",
+         "Llevo dos años sin usar el móvil y no pasa nada.",
+         "Sí, todos los días me dejo las llaves en la estación."
+        ],
+        "a": 0,
+        "why": [
+         "正确！先用 ¡No me digas! 表达惊讶，再肯定幸好被邻居找到，最后自然追问手机现在是不是已经拿回来了，完全符合真实对话逻辑。",
+         "错。邻居帮着找回了手机，并不是要买新信箱（buzón），这句答非所问。",
+         "错。朋友在分享今早忘带手机的惊险小事，直接扯到自己两年不用手机既不关心对方也偏离话题。",
+         "错。录音说的是朋友把手机落在家附近、被邻居在信箱找到，并不是自己每天把钥匙忘在车站。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，我口语考试只有四十五秒，紧张的时候大脑容易短路，有没有办法在开口前十秒钟快速打好腹稿？』」当然有！记住「四个词草稿法」：开口前不用在脑子里写整篇作文，只要在心里默念四个路标词——1）Esta semana / Ayer（定时间）；2）Iba / Estaba / Llevaba（定背景画面）；3）De repente（定一个核心小意外）；4）Al final / Menos mal（定结局和感受）。只要这四个路标在心里排好队，哪怕中途忘了某个高级形容词，你也能顺着路标用最朴实的词把故事从容顺畅说完，绝不会冷场！",
+       "note": "A2 口语微叙述「45 秒提分自查清单」：准备讲最近发生的一件事时，尽量挑一件真实且有小转折的日常小事（比如偶遇老友、差点误车、做饭忘放盐、在旧书店淘到好书），不必强求惊天动地的大事件。讲完之后对着录音回听一遍，检查四项指标：第一，开头有没有用时间词或钩子句（¿Sabes qué me ha pasado...? / El fin de semana pasado...）交代清楚时间框？第二，有没有至少用到两种过去时配合（比如未完成过去时铺背景 + 简单过去时讲转折）？第三，有没有用上 2 到 3 个自然过渡词（mientras, de repente, entonces, al final, menos mal que）把句子粘在一起？第四，结尾有没有交代一句自己的真实感受或对今天的影响（Me alegré mucho / Todavía me río cuando lo recuerdo）？满足这四点，你的 A2 口语故事就会非常出彩。最后再送你一个特别好用的防卡壳小技巧：平时等车、散步或洗碗的时候，随便花半分钟在心里用西班牙语复盘一下今天或昨天发生的一件小事——不用追求辞藻华丽，只要把「开场钩子、背景画面、突发转折、结局感受」这四块积木按顺序拼出来，再顺手给朋友补上一句自然回应（如 ¡Qué suerte! 或 ¡Qué faena!），坚持一周左右，你会发现开口讲西语故事变得越来越轻松自然，再也不会因为紧张而突然大脑空白。"
+      },
+      {
+       "say": "口语讲故事三句口诀：完成钩子引近况，未完持续铺画框；突然转折简过去，幸好结局回今朝。下面咱们把本课的「听力信号 + 口语骨架」合二为一，整理成一张随时能用的听说速查表！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "按照「开场钩子 → 背景铺垫 → 突发转折 → 结局收尾」的顺序，下面哪一段四句话排列得最流畅合理？",
+       "o": [
+        "Esta semana me ha pasado algo muy gracioso. El lunes esperaba el metro escuchando música. De repente, vi a mi prima en el andén de enfrente. Al final desayunamos juntas y llegamos contentísimas al trabajo.",
+        "Al final desayunamos juntas. De repente, vi a mi prima. Esta semana me ha pasado algo muy gracioso. El lunes esperaba el metro.",
+        "El lunes esperaba el metro. Al final desayunamos juntas. Esta semana me ha pasado algo muy gracioso. De repente, vi a mi prima.",
+        "De repente, vi a mi prima. Al final desayunamos juntas. El lunes esperaba el metro. Esta semana me ha pasado algo muy gracioso."
+       ],
+       "a": 0,
+       "why": [
+        "正确！严格遵循「本周开场钩子（现在完成时）→ 周一等车背景（未完成过去时）→ 突然看见表姐（简单过去时）→ 最后一起吃早饭（简单过去时收尾）」的自然叙事流。",
+        "错。把结局 al final 放到了第一句，把开场钩子插在中间，时间顺序和叙事逻辑全乱了。",
+        "错。先交代了结局又回头抛开场钩子，听众会摸不着头脑。",
+        "错。把突发事件和结局都说完才铺背景、抛钩子，完全违背了讲故事的自然顺序。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "补全下面两处常用的口语过渡词（从 de repente / al final 中选填）：Llevaba diez minutos buscando mis gafas por toda la casa; _______, me miré en el espejo y vi que las llevaba puestas. _______ me reí muchísimo.",
+       "a": [
+        "de repente / Al final",
+        "de repente, Al final",
+        "de repente / al final"
+       ],
+       "e": "第一空引出「突然照镜子发现眼镜就戴在脸上」的转折节点，填 de repente；第二空引出「最后笑得不行」的结局，填 Al final。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "A2 听说双通道速查卡：听辨陷阱与讲故事骨架",
+     "beats": [
+      {
+       "say": "听力和口语从来不是两条平行线，而是同一套语言系统的进与出：耳朵听清的重音与连读，正好是你开口说地道西语时的节奏指南；嘴巴练熟的四步骨架和路标词，反过来就是你做听力题时抓重点的雷达。咱们把这节课两大部分浓缩到下面这张对照卡里，方便你练习前随时扫一眼。"
+      },
+      {
+       "say": "请逐行核对卡片里的四个环节：左侧是你在听力里要捕捉的声音线索，中间是开口讲述时对应的语法工具，右侧是直接能套用的地道口语示范。",
+       "table": {
+        "h": [
+         "叙事环节",
+         "听力声学线索",
+         "口语骨架与示范"
+        ],
+        "r": [
+         [
+          "1. 开场引出近况",
+          "听时间词（esta semana / hoy）+ 轻读 ha 与分词尾音（-ado/-ido）",
+          "¿Sabes qué me ha pasado esta semana?（现在完成时抛钩子）"
+         ],
+         [
+          "2. 铺设背景与时长",
+          "听绵长的 -aba / -ía 或 llevaba + 副动词（-ando/-iendo）",
+          "El jueves llovía y llevaba media hora esperando el autobús."
+         ],
+         [
+          "3. 切入突发转折",
+          "听路标 de repente / entonces + 尾音重读 -é / -ó 的简单过去时",
+          "De repente, llegó un amigo en coche y me llevó a casa."
+         ],
+         [
+          "4. 结局感受与回应",
+          "听 al final / menos mal que 以及感叹语调",
+          "Al final todo salió bien. — ¡Qué suerte! / ¡Qué faena!"
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "综合速查验收：如果你想在 30 秒内用西语向朋友讲述「昨天正在超市排队结账，突然停电了，幸好两分钟后灯就亮了」，下面哪一组时态与路标词的搭配最准确？",
+        "o": [
+         "Ayer estaba haciendo cola（背景）→ De repente se fue la luz（转折）→ Menos mal que volvió enseguida（结局）",
+         "Ayer hice cola（背景）→ Todos los días se iba la luz（转折）→ Hace dos años que volvió（结局）",
+         "Hoy he estado haciendo cola（背景）→ De repente se iba la luz（转折）→ Ayer ha vuelto enseguida（结局）",
+         "Ayer hacía cola（背景）→ Mientras tanto volvía la luz（转折）→ Nunca he ido al supermercado（结局）"
+        ],
+        "a": 0,
+        "why": [
+         "正确！昨天正在排队用未完成 estaba haciendo cola，突然停电用 de repente + 简单过去时 se fue，幸好很快恢复用 menos mal que + 简单过去时 volvió，环环相扣。",
+         "错。todos los días（每天）和 hace dos años que（已经两年了）完全偏离了昨天超市停电的语境。",
+         "错。停电是一次突发事件应用简单过去时 se fue 而非 se iba，且 ayer 不能搭配现在完成时 *ha vuelto。",
+         "错。缺乏突发转折动词，且结尾「从未去过超市」与前文昨天去超市自相矛盾。"
+        ]
+       }
+      },
+      {
+       "say": "把这张「四步听说速查卡」装进口袋，咱们马上进入今天的听说微训实战：从听力选择、完整听写、句式改写，到你亲口讲述、动笔写下最近发生的一件小事！",
+       "note": "下一课预告与跟读建议：今天你完成了本单元专门的听说微训，打通了「听重音抓主线」和「四步骨架讲近况」两个通道。做完接下来的听写和口语练习后，建议把你自己写的那段 60 到 80 词的小故事大声朗读三遍，第一遍放慢速度检查每一个重音符号（特别是简单过去时的 -é 和 -ó），第二遍试着把 me ha / te he / se ha 读得轻快连贯，第三遍脱稿对着计时器在 45 秒内自然讲完。下一课（2-5 第 6 课）是本单元的收官综合精读与听力课《在马德里的第一周》，我们将把整单元学过的三种过去时和持续表达全部放进一篇生动有趣的真实游记里综合验收，帮你在阅读和听力中真正融会贯通，同时为下一单元的代词学习打下扎实基础！记得把今天练熟的四步口语骨架和重音听辨习惯一起带进下一课，你会发现整段长文章听起来轻松得多！"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "say": "El sábado pasado íbamos a la playa en coche y llevábamos una hora en la carretera. De repente, empezó a hacer un ruido extraño y tuvimos que parar en un taller. Menos mal que el mecánico lo arregló en veinte minutos.",
+     "q": "听上面这段关于上周六经历的录音，以下哪一项总结完全准确？",
+     "o": [
+      "上周六开车去海边开了约一小时，车突然发出怪声不得不去修车厂，幸好技师二十分钟就修好了。",
+      "上周六去海边玩了二十分钟，突然下起大雨，他们只好把车留在海边坐火车回家。",
+      "上周六汽车还没出发就坏了，技师修了一个小时也没修好。",
+      "他们这周每天都开车去海边，已经连续去了一周，从未遇到任何问题。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！录音依次交代了背景（íbamos a la playa / llevábamos una hora）、突发状况（de repente empezó a hacer un ruido extraño / tuvimos que parar）以及结局（menos mal que lo arregló en veinte minutos）。",
+      "错。录音中没有提到下大雨或坐火车回家，二十分钟是修好车所花的时间。",
+      "错。他们已经在路上开了一个小时（llevábamos una hora en la carretera），而且技师二十分钟就顺利修好了。",
+      "错。时间锚点是上周六（El sábado pasado）的一次具体经历，并非这周每天去。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "dict",
+     "ev": "B",
+     "say": "Esta semana me ha pasado algo muy curioso en el tren.",
+     "q": "精听听写：仔细听下面这句常用于故事开头的西班牙语，完整听写出原句（注意首字母大写、重音符号与句号）。",
+     "a": "Esta semana me ha pasado algo muy curioso en el tren.",
+     "e": "注意 esta semana 搭配现在完成时 me ha pasado（口语里 me ha 容易连读），以及常用开场短语 algo muy curioso（一件很有趣的事）。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "口语润色改写：把下面三句干巴巴的短句，用「mientras（当……时）+ de repente（突然）+ al final（最后）」改写成一段连贯自然的叙事句，同时修正时态错误。\n原句：Ayer caminé por el parque. Empezó a llover. Entré en una librería.",
+     "a": [
+      "Ayer, mientras caminaba por el parque, de repente empezó a llover y al final entré en una librería.",
+      "Mientras caminaba ayer por el parque, de repente empezó a llover y al final entré en una librería."
+     ],
+     "e": "「正在公园散步」是下雨时的进行背景，应把简单过去时 caminé 改为未完成过去时 caminaba，再用 mientras、de repente 和 al final 串联成流畅故事。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "情景接话微练：你的西班牙朋友刚刚发语音说「¡No sabes qué faena! Ayer salía del gimnasio cuando me di cuenta de que había perdido la cartera, pero hoy un chico me ha llamado para devolvérmela.」请你用 2–3 句自然西班牙语回复他（表达惊讶或庆幸 + 追问一个细节）。",
+     "hint": "可用表达：¡No me digas! / ¡Qué susto! / ¡Qué suerte has tenido! / ¿Y cómo encontró tu número? / ¿Ya has quedado con él?",
+     "rubric": [
+      "先对朋友先丢钱包后找回的经历做出贴切的情绪回应（如 ¡No me digas! / ¡Qué suerte! / Menos mal）",
+      "至少提出一个符合语境的自然追问（如对方怎么联系上你的、钱包里东西都还在吗、有没有请对方喝咖啡等）",
+      "动词时态与人称正确，标点（含倒问号 ¿ 和倒感叹号 ¡）规范"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "say": "¿Te ha pasado algo interesante o curioso esta semana? Cuéntamelo en unos treinta segundos.",
+     "q": "30 秒口语微叙述：听完上面老师的提问，用西班牙语讲一件「你最近（这周或上周末）发生的真实小事」，先在脑子里用「开场钩子 → 背景铺垫 → 突发转折 → 结局感受」四步过一遍，然后写出你准备口述的 4–5 句话。",
+     "hint": "模板参考：Esta semana me ha pasado algo curioso. El [星期] estaba [副动词] / iba a... De repente, [简单过去时]. Al final, [简单过去时] y me sentí...",
+     "rubric": [
+      "完整涵盖四步叙事骨架（近期开场钩子 + 场景背景 + 突发转折 + 结局感受）",
+      "正确配合使用至少两种过去时（例如现在完成时引题、未完成铺背景、简单过去时讲转折）",
+      "恰当使用至少 2 个口语过渡词（如 pues mira, mientras, de repente, entonces, al final, menos mal que）"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "综合写作：给你的西班牙语笔友写一条 60–85 词的语音文字稿（或短消息），向他/她讲述「最近发生的一件让你印象深刻的小事」（可以是偶遇老友、一次小意外、一顿惊喜的饭局或一次难忘的周末活动）。要求：\n1）用现在完成时开场引出近期话题；\n2）用未完成过去时（或 llevar + 时间 + 副动词）铺垫当时背景；\n3）用简单过去时与至少两个过渡词（如 mientras, de repente, entonces, al final, menos mal que）讲清经过与结果；\n4）结尾询问对方最近过得怎么样。",
+     "hint": "可参考开头：¡Hola! ¿Sabes qué me ha pasado esta semana? El jueves salía de clase y llevaba días pensando en...",
+     "rubric": [
+      "词数在 60–85 词之间，故事完整清晰、有具体细节与真实感受",
+      "三种过去时分工准确（近期钩子用现在完成时、背景用未完成或 llevar 持续、具体节点与结果用简单过去时），重音符号无误",
+      "自然使用至少两个叙事过渡词，且结尾有向笔友互动问候的句子"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "对照下面三项标准逐句自查并修改你的 o1 短消息：\n1）检查每一个简单过去时第一、第三人称单数动词（如 llegué, salió, encontré, pasó）有没有漏写重音符号；\n2）确认背景画面（当时天气、正在做什么、已经等了多久）用了未完成过去时或 llevar + 副动词，而不是通篇堆砌简单过去时；\n3）大声朗读一遍，补足或润色过渡词（mientras, de repente, al final, menos mal que），让语气听起来像真正在给朋友发语音一样自然。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "say": "Esta semana he tenido mucha suerte. El martes perdí el paraguas en el autobús, pero ayer el conductor me lo devolvió.",
+     "q": "听上面这段收官录音，以下哪一项信息是正确的？",
+     "o": [
+      "说话人周二在公交车上丢了伞，昨天司机把伞还给了他，所以他觉得这周运气很好。",
+      "说话人昨天在公交车上捡到了一把伞，准备明天还给司机。",
+      "说话人每天坐公交车都会丢伞，这周已经丢了两次。",
+      "说话人周二把伞借给了司机，今天还没拿回来。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！录音先用 Esta semana he tenido mucha suerte 给出本周评价，再交代周二丢伞（perdí）和昨天司机归还（me lo devolvió）的经过。",
+      "错。是说话人自己丢了伞（perdí），并且由司机还给了他（me lo devolvió）。",
+      "错。录音只提到周二这一次丢伞经历，并非每天都丢。",
+      "错。perdí 是「弄丢了」而非「借给了」，而且昨天就已经拿回来了。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "B",
+     "q": "时态与过渡词综合填空：El viernes _______ (llover) mucho cuando _______ (salir, yo) de la oficina, pero _______ (menos mal que / de repente) un amigo me llevó en coche.",
+     "a": [
+      "llovía / salí / menos mal que",
+      "llovía, salí, menos mal que"
+     ],
+     "e": "第一空下雨是离开办公室时的背景天气，用未完成过去时 llovía；第二空走出办公室是单次节点，用简单过去时 salí；第三空表达庆幸，填 menos mal que（幸好）。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "下面哪一句最适合用来「给朋友讲完本周小故事之后，自然地把结局拉回今天并收尾」？",
+     "o": [
+      "Al final todo salió genial, y hoy ya hemos quedado para repetirlo el próximo mes.",
+      "Antes siempre quedábamos todos los domingos en aquel parque pequeño.",
+      "El año pasado también llovía muchísimo durante toda la primavera.",
+      "Hacen dos semanas que no hablaba con él ayer por la tarde."
+     ],
+     "a": 0,
+     "why": [
+      "正确！先用 al final + 简单过去时 salió 交代故事结局，再用 hoy ya + 现在完成时 hemos quedado 把故事自然牵回当下，收尾完整地道。",
+      "错。这句只是一般性的过去习惯回忆，没有交代本次故事的结局或当下影响。",
+      "错。去年春天下雨与本周故事的结局毫无关联，不适合作为收尾。",
+      "错。无人称 hace 不能写成复数 *Hacen，且 ayer 与持续结构混用造成语法冲突。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "say": "Ayer mi amiga Sofía pasó por mi casa y me trajo un libro de relatos.",
+      "q": "听录音：句中 pasó 的重音落在末尾 ó 上，说明主语和时态分别是？",
+      "o": [
+       "第三人称单数 Sofía，简单过去时（昨天顺路来过我家）。",
+       "第一人称单数 yo，一般现在时（我路过她家）。",
+       "第一人称单数 yo，未完成过去时（我以前常去她家）。",
+       "第三人称复数 ellos，现在完成时（他们今天来过）。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！pasó 尾音重读且配时间词 ayer，是第三人称单数简单过去时；回看「听力抓信号：重音辨时态、连读识完成、三层听懂小故事」第 2 段。",
+       "错。第一人称一般现在时 paso 重音在前面的 PA，不会重读尾音 ó；回看「听力抓信号：重音辨时态、连读识完成、三层听懂小故事」第 2 段。",
+       "错。未完成过去时应为 pasaba，与录音里的 pasó 明显不同；回看「听力抓信号：重音辨时态、连读识完成、三层听懂小故事」第 2 段。",
+       "错。现在完成时应带助动词 ha/han 和分词 pasado，并非 pasó；回看「听力抓信号：重音辨时态、连读识完成、三层听懂小故事」第 2 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "填入恰当的叙事过渡词（从 de repente / menos mal que 中选择）：Estaba cocinando la cena y, _______, se cortó la luz en todo el edificio.",
+      "a": [
+       "de repente"
+      ],
+      "e": "「正在做晚饭时突然整栋楼停电」需要表达突发转折的信号词 de repente；回看「口语四步骨架：把最近发生的小事讲得自然又生动」第 4 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "朋友告诉你「Esta mañana he perdido el autobús y he llegado veinte minutos tarde a la reunión」，你最适合先用哪句回应？",
+      "o": [
+       "¡Qué faena! ¿Y tu jefe te dijo algo?",
+       "¡Qué suerte! Me alegro muchísimo por ti.",
+       "¡Enhorabuena! Qué noticia tan buena.",
+       "¡Qué rico! Yo también quiero probarlo."
+      ],
+      "a": 0,
+      "why": [
+       "正确！朋友错过公交又迟到了，用 ¡Qué faena!（真倒霉/真扫兴）表达同情并自然追问老板反应最得体；回看「口语四步骨架：把最近发生的小事讲得自然又生动」第 4 段。",
+       "错。¡Qué suerte!（真幸运）用于好消息，不能用来回应别人迟到的烦心事；回看「口语四步骨架：把最近发生的小事讲得自然又生动」第 4 段。",
+       "错。¡Enhorabuena!（祝贺你）用于升职、考过等喜事，用在这里完全不合时宜；回看「口语四步骨架：把最近发生的小事讲得自然又生动」第 4 段。",
+       "错。¡Qué rico! 用于称赞食物好吃，与错过公交和开会迟到毫无关系；回看「口语四步骨架：把最近发生的小事讲得自然又生动」第 4 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "把四步讲故事骨架套进一段简短口述里，下面哪一句正确完成了「现在完成时开场 → 未完成铺背景 → 简单过去时转折」的衔接？",
+      "o": [
+       "Esta semana he tenido una sorpresa: el miércoles paseaba por el centro cuando me encontré con mi hermano.",
+       "Esta semana tuve una sorpresa: el miércoles paseé por el centro cuando me encontraba con mi hermano.",
+       "La semana pasada he tenido una sorpresa: el miércoles paseaba por el centro cuando me he encontrado con mi hermano.",
+       "Esta semana tenía una sorpresa: el miércoles he paseado por el centro cuando me encontré con mi hermano."
+      ],
+      "a": 0,
+      "why": [
+       "正确！esta semana 用现在完成时 he tenido 开场，周三正在散步用未完成 paseaba，突然偶遇用简单过去时 me encontré；回看「A2 听说双通道速查卡：听辨陷阱与讲故事骨架」第 2 段。",
+       "错。正在散步的背景应用未完成 paseaba，偶遇的突发动作应用简单过去时 me encontré，两者颠倒了；回看「A2 听说双通道速查卡：听辨陷阱与讲故事骨架」第 2 段。",
+       "错。la semana pasada 和具体周三的偶遇在西班牙标准里不能用现在完成时；回看「A2 听说双通道速查卡：听辨陷阱与讲故事骨架」第 2 段。",
+       "错。具体已过去的周三散步不能用现在完成时 *he paseado，开场惊喜也不宜用未完成 tenía；回看「A2 听说双通道速查卡：听辨陷阱与讲故事骨架」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "用括号中动词的正确形式填空：Llevaba media hora _______ (esperar) en la puerta cuando, de repente, _______ (aparecer) el taxi.",
+      "a": [
+       "esperando / apareció",
+       "esperando, apareció"
+      ],
+      "e": "llevaba + 时长后接副动词 esperando 表示过去持续等待的背景，de repente 后接简单过去时 apareció 表突发出现；回看「A2 听说双通道速查卡：听辨陷阱与讲故事骨架」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "把下面两句简单句改写成带「menos mal que（幸好）」的自然口语收尾句：Olvidé mi chaqueta en casa y hacía frío. Un compañero me prestó un jersey.",
+      "a": [
+       "Olvidé mi chaqueta en casa y hacía frío, pero menos mal que un compañero me prestó un jersey.",
+       "Aunque olvidé mi chaqueta en casa y hacía frío, menos mal que un compañero me prestó un jersey."
+      ],
+      "e": "用 pero menos mal que 引出令人庆幸的转机结局，是西班牙语讲故事收尾的高频地道表达；回看「口语四步骨架：把最近发生的小事讲得自然又生动」第 4 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.5.6",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.5",
+   "title": "在马德里的第一周",
+   "summary": "通过精读与精听单元综合短文《在马德里的第一周》，全面复盘现在完成时、简单过去时、未完成过去时与持续表达在真实语篇中的配合运用。",
+   "goals": [
+    "读懂并听懂约 180 词的 A2 综合日记短文《在马德里的第一周》，准确把握事件脉络、人物感受与地区语用细节",
+    "在完整语篇中精准辨析三种过去时（现在完成、简单过去、未完成过去）以及 llevar / desde hace / desde 的分工与呼应",
+    "仿照课文结构，写出并润色一篇 70–95 词的「新环境的第一周」西班牙语小记"
+   ],
+   "prereq": [
+    "es.2.5.4",
+    "es.2.5.5"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "say": "Llevo siete días en Madrid y esta semana ya he caminado por casi todo el centro.",
+     "q": "听上面这句课文导语录音，说话人现在的状态是？",
+     "o": [
+      "已经在马德里待了七天，并且这周已经几乎逛遍了市中心。",
+      "七天前离开了马德里，打算下周再回去逛市中心。",
+      "在马德里住了七年，但从来没去过市中心。",
+      "正准备去马德里玩七天，还没买好机票。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！Llevo siete días en Madrid 表示持续至今已在马德里待了七天，esta semana ya he caminado 表示本周至今已经几乎走遍市中心。",
+      "错。llevar 的一般现在时表示目前仍在马德里，并不是七天前离开了。",
+      "错。siete días 是七天而非七年，且 ya he caminado 表示已经走遍了市中心。",
+      "错。录音说的是已经在马德里度过七天，并不是还没出发。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "课前热身：用括号中动词的恰当形式补全下面这句话（按西班牙标准）：Hace dos años que _______ (estudiar, yo) español, pero ayer _______ (hablar, yo) con un vecino durante media hora sin usar el diccionario.",
+     "a": [
+      "estudio / hablé",
+      "estudio, hablé"
+     ],
+     "e": "前空 Hace dos años que 表达「已经学了两年且现在还在学」，必须用一般现在时 estudio；后空 ayer 锁定已结束的昨天，用简单过去时 hablé。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "精读上半篇《在马德里的第一周》：持续开场、初到背景与小插曲",
+     "beats": [
+      {
+       "say": "欢迎来到第二阶段第五单元的收官精读课！前五课咱们一块一块打磨好了现在完成时、简单过去时、未完成过去时，还有表达持续至今的 llevar 与 desde hace，甚至专门练了听力和口语骨架。今天咱们不再做零散单句，而是把这些工具全部放进一篇地道的留学生日记《在马德里的第一周》（Mi primera semana en Madrid）里。作者叫小林，他刚到马德里上语言课满七天，正在给国内的好朋友写一封充满生活气息的长信。咱们先静下心来，逐句精读前半篇，看看这四种时间工具在真实文章里是怎么严丝合缝地咬合在一起的。"
+      },
+      {
+       "say": "先来看日记第一段（初到马德里的开场白）：「¡Hola, Elena! Ya llevo una semana viviendo en Madrid y todavía me cuesta creerlo. Estudio español desde hace dos años, pero esta es la primera vez que vivo en un país hispanohablante. Llegué el domingo pasado por la tarde en un vuelo muy largo.」读完这三句话，请你像拆手表一样细看里面的时态切换：第一句用 llevo una semana viviendo（一般现在时 llevar + 时长 + 副动词）定下「此刻已经住满一周、而且正在继续」的基调；第二句换用 Estudio español desde hace dos años，避免连续重复 llevar，让行文更灵动；第三句笔锋一转交代到达那一天——el domingo pasado（上周日）是已经彻底翻篇的时间点，立刻干脆利落地切到简单过去时 Llegué！短短三句话，持续结构与简单过去时配合得自然极了。"
+      },
+      {
+       "say": "接着读第二段（到达当天的画面与意外插曲）：「Cuando salí del aeropuerto, hacía muchísimo calor y el cielo estaba completamente azul. Mientras caminaba hacia la residencia con dos maletas enormes, de repente se rompió una rueda de la maleta azul. ¡Qué faena! Estaba muy cansado y no sabía qué hacer. Menos mal que un señor muy amable vio el problema, paró a mi lado y me ayudó a llevarla hasta la puerta.」这一段堪称西班牙语「未完成过去时 + 简单过去时」的双人舞典范！你仔细数一数：天气很热（hacía calor）、天空湛蓝（estaba azul）、拖着大箱子正往宿舍走（caminaba）、当时又累又不知所措（estaba cansado / no sabía）——凡是负责铺设当时环境、进行背景和心理状态的动词，全员稳坐未完成过去时；而走出机场（salí）、轮子突然摔坏（se rompió）、好心大叔看见并停下帮忙（vio / paró / ayudó）——凡是推动情节一步步往前的具体动作节点，全员干脆利落地用简单过去时！"
+      },
+      {
+       "say": "还要特别留心这一段里的三个地道高分细节：第一，作者在轮子坏掉后自然插了一句口语感叹 ¡Qué faena!（真倒霉/真扫兴！），紧接着又用 Menos mal que（幸好）引出好心人的帮助，读起来就像朋友坐在你对面聊天；第二，llevo una semana viviendo en Madrid 里也可以直接省略 viviendo 说成 llevo una semana en Madrid，但加上 viviendo 会多一层「正在这座城市里生活体验」的画面感；第三，se rompió una rueda 用了带自复代词 se 的 romper（轮子自己坏了、断了），这是西班牙语描述物品意外损坏时最地道的说法，比生硬说「我弄坏了轮子」自然得多。",
+       "ex": [
+        [
+         "Ya llevo una semana viviendo en Madrid.",
+         "我已经在马德里住满一周了。",
+         "持续至今：llevar 一般现在时 + 时长 + 副动词"
+        ],
+        [
+         "Todavía me cuesta creerlo.",
+         "我到现在还是觉得有点难以置信。",
+         "地道搭配 costar + 原形，表示「觉得做某事很难」"
+        ],
+        [
+         "Estudio español desde hace dos años.",
+         "我学西班牙语已经两年了。",
+         "同段换用 desde hace，避免连续重复 llevar"
+        ],
+        [
+         "Esta es la primera vez que vivo en un país hispanohablante.",
+         "这是我第一次在说西班牙语的国家生活。",
+         "常用表达 la primera vez que + 现在时，hispanohablante 意为「讲西语的」"
+        ],
+        [
+         "Llegué el domingo pasado por la tarde.",
+         "我是上周日下午到的。",
+         "已结束的具体时间 el domingo pasado → 简单过去时 Llegué"
+        ],
+        [
+         "Cuando salí del aeropuerto, hacía muchísimo calor.",
+         "当我走出机场时，天气特别热。",
+         "动作节点 salí（简过）+ 天气背景 hacía（未完成）"
+        ],
+        [
+         "El cielo estaba completamente azul.",
+         "天空一片蔚蓝。",
+         "静态环境描写：estar 的未完成过去时 estaba"
+        ],
+        [
+         "Mientras caminaba hacia la residencia con dos maletas enormes...",
+         "当我拖着两个巨大的行李箱朝宿舍走去时……",
+         "mientras 引出进行中的背景动作：未完成过去时 caminaba"
+        ],
+        [
+         "De repente se rompió una rueda de la maleta azul.",
+         "突然，蓝色行李箱的一个轮子坏了。",
+         "突发转折 de repente + se rompió（物品意外损坏）"
+        ],
+        [
+         "Estaba muy cansado y no sabía qué hacer.",
+         "我当时特别累，也不知道该怎么办。",
+         "过去身心状态与心理活动：未完成过去时 estaba / sabía"
+        ],
+        [
+         "Menos mal que un señor muy amable vio el problema.",
+         "幸好一位非常热心的先生看到了这个麻烦。",
+         "转折庆幸 menos mal que + 简单过去时 vio"
+        ],
+        [
+         "Paró a mi lado y me ayudó a llevarla hasta la puerta.",
+         "他在我身边停下来，帮我把箱子拎到了门口。",
+         "一连串推进事件：paró / ayudó 全用简单过去时"
+        ],
+        [
+         "Me dio la bienvenida a la ciudad con una gran sonrisa.",
+         "他带着灿烂的微笑欢迎我来到这座城市。",
+         "dar la bienvenida a（欢迎某人来到……），简单过去时 dio"
+        ],
+        [
+         "Aquel primer encuentro me quitó todos los nervios.",
+         "那次初次相遇一下子打消了我所有的紧张。",
+         "quitar los nervios（消除紧张），总结当天事件用简单过去时 quitó"
+        ]
+       ],
+       "bad": [
+        [
+         "*Cuando salía del aeropuerto, hizo mucho calor y el cielo estuvo azul.",
+         "Cuando salí del aeropuerto, hacía mucho calor y el cielo estaba azul.",
+         "走出机场是单次时间节点用简单过去时 salí，而当时的炎热天气和蔚蓝天空是静态环境背景，应当用未完成过去时 hacía 和 estaba。"
+        ],
+        [
+         "*Llevo una semana vivir en Madrid y estudio desde dos años.",
+         "Llevo una semana viviendo en Madrid y estudio desde hace dos años.",
+         "肯定句 llevar + 时间段后必须接副动词 viviendo 而非原形，时间长度 dos años 前必须加 hace 写作 desde hace dos años。"
+        ],
+        [
+         "*Mientras caminé hacia la residencia, de repente se rompía una rueda.",
+         "Mientras caminaba hacia la residencia, de repente se rompió una rueda.",
+         "mientras 引导正在进行的背景动作应用未完成过去时 caminaba，de repente 引导突发意外轮子摔坏应用简单过去时 se rompió。"
+        ]
+       ]
+      },
+      {
+       "say": "读懂了上半篇初到马德里的场景与小插曲，咱们马上听一段围绕上半篇内容的短录音，检验一下你能不能把背景和事件细节分清楚。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "say": "Cuando llegué a la residencia el domingo, hacía calor y estaba agotado porque se había roto una rueda de mi maleta, pero un vecino me ayudó a subirla.",
+        "q": "听上面这段回忆录音，关于说话人周日到达宿舍时的情况，哪一项是正确的？",
+        "o": [
+         "当时天气很热、他累坏了，行李箱轮子也坏了，不过一位热心人帮他把箱子搬了上去。",
+         "当时下着大雨，他独自一个人修好了行李箱轮子并走回了机场。",
+         "他周日根本没找到宿舍，只好在机场大厅里住了一晚。",
+         "那位热心人借给了他一个新行李箱，但他礼貌地拒绝了。"
+        ],
+        "a": 0,
+        "why": [
+         "正确！录音清楚交代了周日到达时的炎热天气（hacía calor）、疲惫状态（estaba agotado）、箱子轮子坏掉以及热心邻居帮忙搬上去（me ayudó a subirla）。",
+         "错。录音说的是天很热（hacía calor）且有人帮忙搬箱子，并没有下大雨或回机场。",
+         "错。说话人周日顺利到达了宿舍（llegué a la residencia），并非在机场过夜。",
+         "错。邻居是帮他把箱子搬了上去，并不是借给他新箱子。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才第二段里写「Estaba muy cansado y no sabía qué hacer」，如果我把 no sabía 换成简单过去时 no supe，意思会变吗？』」哇，问到点子上了！在西班牙语里，saber、conocer、poder、querer 这几个动词放在未完成过去时和简单过去时里，语义会有微妙差别：no sabía qué hacer（未完成过去时）描绘的是「当时心里一片茫然、不知道怎么办的持续心理状态」，这正是小林站在街边手足无措的画面；而 no supe qué hacer（简单过去时）则更偏向「在那一瞬间彻底卡住、最终没想出办法的结果」。在 A2 阶段，描绘当时心理状态时大胆用未完成过去时（no sabía / tenía miedo / estaba nervioso），是最安全也最自然的选择！",
+       "note": "精读上半篇语法拆解笔记：在阅读长篇西班牙语日记或游记时，养成「边读边划时间轴」的习惯非常管用。上半篇虽然只有两小段，却藏着两条清晰的时间线：第一条是「此刻写信的立足点」（Ya llevo una semana viviendo / Estudio desde hace dos años / todavía me cuesta creerlo），全都使用一般现在时，把读者牢牢锚定在「到达马德里满一周的今天」；第二条是「回溯上周日初到的具体经历」（Llegué el domingo pasado → salí → hacía calor / estaba azul / caminaba → de repente se rompió → estaba cansado / no sabía → vio / paró / ayudó），在这条过去线上，未完成过去时像画布一样托住背景，简单过去时像画笔一样勾出动作。只要你在读文章时能分清作者此刻是站在「今天立足点」还是回到了「某天旧场景」，任何复杂段落的时态逻辑都会一目了然，读完之后还能直接拿这套时间轴当模板，写自己的旅行见闻和留学日记，既自然又有条理。"
+      },
+      {
+       "say": "上半篇精读三句口诀：立足今朝现时起，llevar 搭配 desde hace；回溯周日简过去，天气心境未完铺；突然转折再简过，幸好收尾最自然。下面咱们继续读下半篇，看看小林这一周在马德里都经历了哪些新鲜事！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "在上半篇课文里，为什么「Llegué el domingo pasado」用简单过去时，而紧接着的「hacía muchísimo calor」却用未完成过去时？",
+       "o": [
+        "因为到达是已结束的具体时间节点，而当时天气炎热是围绕该节点的静态环境背景。",
+        "因为 llegar 是规则动词只能用简单过去时，而 hacer 没有简单过去时形式。",
+        "因为天气发生在今天，而到达发生在上周日。",
+        "因为西班牙语里只要主语是第一人称就用简单过去时，天气一律只能用未完成过去时。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！el domingo pasado 到达是一次具体完成的节点事件（简单过去时），当时很热是烘托到达时刻的环境背景（未完成过去时）。",
+        "错。hacer 完全有简单过去时（hizo），这里选 hacía 是出于背景描写的语用需要，而不是没有简过形式。",
+        "错。两者都发生在上周日走出机场的同一时刻，并不是今天和上周日的区别。",
+        "错。第一人称完全可以用未完成过去时（如 caminaba, estaba），天气如果强调已结束的一整天也可以用 hizo。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "根据上半篇语法逻辑填空：Mientras yo _______ (caminar) hacia la residencia, un señor muy amable _______ (ver) mi maleta rota y me ayudó.",
+       "a": [
+        "caminaba / vio",
+        "caminaba, vio"
+       ],
+       "e": "mientras 引出正在行走的进行背景，用第一人称未完成过去时 caminaba；看到坏箱子是紧随其后的单次发现动作，用第三人称简单过去时 vio（单音节无重音符号）。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻",
+     "beats": [
+      {
+       "say": "上周日刚到马德里的小插曲化险为夷之后，小林在这一周里彻底融入了新生活。咱们接着精读信件的下半篇，看看作者怎么把镜头从「上周日」顺畅拉回到「这一周至今」，并且一口气用上现在完成时、否定持续结构 llevar + 时间 + sin + 原形，以及咱们第一课学过的「西班牙 vs. 拉美」真实语用彩蛋！"
+      },
+      {
+       "say": "来读第三段（本周收获与眼下成就）：「Desde el lunes voy a clases de español por la mañana y por la tarde exploro la ciudad. Esta semana ya he visitado el Parque del Retiro, el Museo del Prado y el mercado de San Miguel. Nunca he probado unos churros con chocolate tan ricos como los de ayer. ¡Y lo mejor de todo: llevo tres días sin usar el traductor del móvil en las tiendas! Todavía no he ido a Toledo, pero hoy he quedado con dos compañeros de clase para organizar una excursión el próximo sábado.」请细细品味这一段的高密度精华：开头用 Desde el lunes（具体起点「从周一起」+ 一般现在时）交代日常规律；紧接着用 Esta semana ya he visitado（本周未结束 + ya）和 Nunca he probado（迄今为止的人生体验）展示现在完成时的两大核心舞台；中间那句 llevo tres días sin usar el traductor（我已经三天没在商店里用手机翻译器了），正是上一课刚学的「否定空白期」绝妙示范；最后用 Todavía no he ido 和 hoy he quedado 把悬念与最新约会拉到此时此刻！"
+      },
+      {
+       "say": "再读最后一段（课堂趣闻与温暖结尾）：「En mi clase hay estudiantes de todo el mundo y también una profesora mexicana muy divertida. Ayer me di cuenta de algo curioso: los madrileños casi siempre dicen «esta semana he aprendido mucho», mientras que mi compañera de México dice «esta semana aprendí mucho». ¡Las dos formas son correctas y me encanta escuchar esa diferencia en vivo! En fin, hace solo siete días que estoy aquí, pero ya me siento como en casa. ¿Qué tal tu semana? ¿Te ha pasado algo interesante últimamente? Un abrazo grande, Lin.」看到这里你是不是会心一笑？这一段直接把咱们第一课讲的「西班牙半岛偏爱现在完成时 vs. 拉丁美洲多用简单过去时」变成了活生生的真实场景！而且最后一句 hace solo siete días que estoy aquí（我才来这里七天）又优雅地用 hace … que 和开头第一句的 llevo una semana 形成首尾呼应！"
+      },
+      {
+       "say": "把整篇《在马德里的第一周》从头到尾贯通起来，你会发现写好一篇 A2 水平的地道西语短文，根本不需要堆砌晦涩难懂的大词，秘诀在于「让时间线条清晰流动」：用 llevar / desde hace / desde 交代当前持续状态，用未完成过去时铺设画面与心情，用简单过去时推进具体哪一天的事件，再用现在完成时汇总这周成果、人生体验与眼下约定。四种工具轮番登场，文章读起来自然既有层次感又有温度。",
+       "ex": [
+        [
+         "Desde el lunes voy a clases de español por la mañana.",
+         "从周一起我每天上午去上西班牙语课。",
+         "具体起点 desde el lunes + 一般现在时 voy"
+        ],
+        [
+         "Esta semana ya he visitado el Parque del Retiro y el Museo del Prado.",
+         "这周我已经参观了丽池公园和普拉多博物馆。",
+         "西班牙标准：esta semana + ya → 现在完成时 he visitado"
+        ],
+        [
+         "Nunca he probado unos churros con chocolate tan ricos.",
+         "我以前从没尝过这么好吃的油条配热巧克力。",
+         "迄今人生经历：nunca + 现在完成时 he probado"
+        ],
+        [
+         "Llevo tres días sin usar el traductor del móvil.",
+         "我已经三天没用手机翻译器了。",
+         "否定持续结构：llevar + 时长 + sin + 动词原形 usar"
+        ],
+        [
+         "Todavía no he ido a Toledo.",
+         "我还没去过托莱多呢。",
+         "todavía no 标志词 + 现在完成时 he ido"
+        ],
+        [
+         "Hoy he quedado con dos compañeros de clase.",
+         "今天我约了两位同班同学。",
+         "quedar con alguien（与某人约好见面），hoy 配现在完成时"
+        ],
+        [
+         "Ayer me di cuenta de algo muy curioso.",
+         "昨天我注意到一个很有意思的现象。",
+         "darse cuenta de（意识到、注意到），ayer 配简单过去时 me di"
+        ],
+        [
+         "Esta semana he aprendido mucho.（西班牙马德里常见）",
+         "这周我学到了很多东西。",
+         "西班牙本土对未结束时段 esta semana 偏爱现在完成时"
+        ],
+        [
+         "Esta semana aprendí mucho.（拉丁美洲常见）",
+         "这周我学到了很多东西。",
+         "拉美多地对近期已做完的动作同样自然使用简单过去时"
+        ],
+        [
+         "Me encanta escuchar esa diferencia en vivo.",
+         "我很喜欢在现实生活里亲耳听到这种差异。",
+         "en vivo（现场、现实生活中），动词原形作主语配单数 encanta"
+        ],
+        [
+         "En fin, hace solo siete días que estoy aquí.",
+         "总之，我才来这里七天。",
+         "过渡收尾词 en fin + Hace + 时长 + que + 现在时 estoy"
+        ],
+        [
+         "Ya me siento como en casa.",
+         "我已经感觉像在家里一样自在了。",
+         "高频地道表达 sentirse como en casa（宾至如归、像在家一样）"
+        ],
+        [
+         "¿Te ha pasado algo interesante últimamente?",
+         "你最近有没有遇到什么有意思的事？",
+         "书信结尾互动问候：últimamente + 现在完成时"
+        ],
+        [
+         "Un abrazo grande y escríbeme pronto.",
+         "给你一个大大的拥抱，记得早点给我回信。",
+         "西班牙语私人书信最常用的温暖落款"
+        ]
+       ],
+       "bad": [
+        [
+         "*Desde hace el lunes voy a clases de español por la mañana.",
+         "Desde el lunes voy a clases de español por la mañana.",
+         "el lunes 是具体的时间起点而非时间长度，前面只能用介词 desde，不能多加 hace 写成 *desde hace el lunes。"
+        ],
+        [
+         "*Llevo tres días sin usando el traductor en las tiendas.",
+         "Llevo tres días sin usar el traductor en las tiendas.",
+         "表达「已经多久没做某事」时，介词 sin 后面必须直接跟动词原形 usar，不能接副动词 *usando。"
+        ],
+        [
+         "*Hacen solo siete días que estoy aquí, pero ya me siento en casa.",
+         "Hace solo siete días que estoy aquí, pero ya me siento como en casa.",
+         "时间结构里的 hace 永远保持第三人称单数 hace，不随复数 siete días 变成 *hacen；「像在家一样」习惯写作 como en casa。"
+        ]
+       ]
+      },
+      {
+       "say": "读完了下半篇，咱们再来听一段小林发给朋友的补充语音，检查一下你能不能准确听懂里面的否定持续结构和本周计划！",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "say": "Todavía no he visitado Toledo, pero llevo cuatro días hablando solo en español y ya no tengo nada de miedo.",
+        "q": "听上面这段补充语音，下面哪一项理解完全正确？",
+        "o": [
+         "他还没去过托莱多，但已经连续四天只说西班牙语了，现在一点也不害怕了。",
+         "他已经在托莱多住了四天，每天都不敢开口说西班牙语。",
+         "他四天前去了一趟托莱多，觉得当地的西班牙语很难听懂。",
+         "他已经四天没说西班牙语了，打算明天去托莱多练习口语。"
+        ],
+        "a": 0,
+        "why": [
+         "正确！录音中 Todavía no he visitado Toledo 表示还没去托莱多，llevo cuatro días hablando solo en español 表示已连续四天只讲西语，ya no tengo nada de miedo 表示一点也不怕了。",
+         "错。录音明确说「还没参观过托莱多（Todavía no he visitado Toledo）」，并不是住在托莱多。",
+         "错。说话人并没有去过托莱多，四天指的是连续只说西语的时长。",
+         "错。录音是肯定句 llevo cuatro días hablando（连续四天都在说），而不是否定句 sin hablar。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，文章里写「Nunca he probado unos churros con chocolate tan ricos como los de ayer」，为什么前面用现在完成时 he probado，句尾却可以出现 ayer 呀？』」这个问题眼光特别毒辣！请你把句子拆成两部分看：主句说的是「我迄今为止的人生中从未尝过如此美味的油条（Nunca he probado...）」，时间框是「直到今天的整个人生」，所以动词用现在完成时完全合规；而句尾的 los de ayer（昨天吃的那一份）只是名词短语里的定语，用来指代昨天那顿具体的油条，它并没有去限定主句动词的时间框！能发现这个细节，说明你的西班牙语语感已经稳步迈向中级啦！",
+       "note": "精读下半篇与单元写作迁移指南：回顾整篇《在马德里的第一周》，你会看到一篇高分 A2 叙事信件最优雅的「四段结构」——第一段「持续立足 + 抵达节点」（用 llevar / desde hace 交代来这里多久了，用简单过去时交代哪天到的）；第二段「难忘的一件小插曲」（用未完成过去时铺设天气、环境和心情，用 de repente + 简单过去时讲清小意外与转机）；第三段「近期成果与最新进展」（用 esta semana / ya / todavía no + 现在完成时盘点去了哪里、还没做什么，顺手炫一句 llevar + 时间 + sin + 原形）；第四段「眼下感受 + 互动收尾」（用 hace … que 或一般现在时总结当下心情，再反问朋友近况）。一会儿的综合写作题，直接套用这套四段结构，就能轻松写出一篇结构饱满、时态精准的优质短文。另外还要提醒一个特别容易被忽略的阅读习惯：以后读西班牙语博客、小说或者朋友发来的长消息时，除了看懂故事大意，不妨顺手挑出两三句让你觉得「咦，这句话怎么这么地道」的表达抄在笔记本里——比如今天的 me cuesta creerlo（难以置信）、darse cuenta de（意识到）、sentirse como en casa（宾至如归）以及 llevo tres días sin usar el traductor（已经三天没用翻译器了）。把这些活生生的短语和对应的时态打包记在一起，远远比孤零零背单词表管用得多，下次自己开口或动笔时自然就会脱口而出，文章也会显得更有生活气息。"
+      },
+      {
+       "say": "下半篇精读三句口诀：起点 desde 接周一，本周成果完成时；多久没做 sin 原形，西拉差异听懂齐；七天至今 hace 单，首尾呼应好文章。下面咱们用最后一张单元全景总表，为整个第五单元画上一个圆满句号！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "关于下半篇课文里提到的西班牙（马德里）与拉丁美洲（墨西哥）同学的说法差异，以下哪一项陈述最准确？",
+       "o": [
+        "表达「这周学到了很多」时，马德里人常说 esta semana he aprendido mucho，墨西哥同学常说 esta semana aprendí mucho，两种说法在各自地区都地道正确。",
+        "只有西班牙的 he aprendido 是对的，拉丁美洲用简单过去时属于语法错误。",
+        "拉丁美洲人在任何时候都不用现在完成时，西班牙人在任何时候都不用简单过去时。",
+        "墨西哥同学说 aprendí mucho 是因为她指的是去年学的内容，不是这周。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！这是西班牙语世界最具代表性的地区用法差异之一，两者都是标准规范的西班牙语表达，学习者既要会按西班牙标准区分，也要能听懂拉美用法。",
+        "错。拉丁美洲广泛使用简单过去时表达近期已完成事件，完全符合西班牙语规范，绝非错误。",
+        "错。两地都会使用这两种时态，只是在「今天、这周」这类近期时段上的使用偏好不同。",
+        "错。句子里明确带有时间状语 esta semana（这周），指的就是本周学习收获。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "综合改写填空（补全下半篇两处核心结构）：_______ (llevar, yo) tres días _______ (sin / usar) el traductor, y todavía no _______ (ir, yo) a Toledo.",
+       "a": [
+        "Llevo / sin usar / he ido",
+        "Llevo, sin usar, he ido"
+       ],
+       "e": "前两空为否定持续结构「三天没用」，填 Llevo 和 sin usar（sin 后接原形）；第三空 todavía no 搭配现在完成时，填 he ido。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "单元收官总览：《在马德里的第一周》四大时间工具全景复盘",
+     "beats": [
+      {
+       "say": "恭喜你一路走完第二阶段第五单元的全部六课！回头看看《在马德里的第一周》这篇不到两百词的小短文，咱们整单元学过的四大时间表达法——现在完成时、简单过去时、未完成过去时，以及持续至今结构——在里面无一缺席、各显神通。最后咱们把课文里的原句按功能归类进一张总表，帮你把整个「讲过去」板块的知识彻底焊牢。"
+      },
+      {
+       "say": "仔细核对下面四行原句与对应的语法使命，确认每一类工具的「出场条件」你都已经了然于胸。",
+       "table": {
+        "h": [
+         "时间工具",
+         "在课文中的使命",
+         "《在马德里的第一周》原句示范"
+        ],
+        "r": [
+         [
+          "持续至今结构（一般现在时）",
+          "交代持续时长、空白期或具体起点",
+          "Llevo una semana viviendo en Madrid. / Estudio desde hace dos años. / Llevo tres días sin usar el traductor."
+         ],
+         [
+          "未完成过去时（-aba / -ía）",
+          "铺设过去天气、环境、进行背景与心理",
+          "Hacía muchísimo calor, el cielo estaba azul y caminaba hacia la residencia. Estaba cansado y no sabía qué hacer."
+         ],
+         [
+          "简单过去时（-é / -ó 等）",
+          "推进具体已结束日子的动作与突发转折",
+          "Llegué el domingo pasado. De repente se rompió una rueda, pero un señor vio el problema y me ayudó."
+         ],
+         [
+          "现在完成时（he + 分词）",
+          "汇总本周成果、迄今经历与眼下约定",
+          "Esta semana ya he visitado el Retiro. Nunca he probado unos churros tan ricos. Todavía no he ido a Toledo."
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "单元总验收：下面哪一段四句话完整且零错误地用齐了「持续至今 + 未完成背景 + 简单过去转折 + 现在完成成果」四件套？",
+        "o": [
+         "Llevo cinco días en Barcelona. El lunes llovía mucho cuando llegué al hotel, pero un recepcionista muy simpático me prestó un paraguas. Esta semana ya he visitado la Sagrada Familia.",
+         "He llevado cinco días en Barcelona. El lunes llovió mucho cuando llegaba al hotel, y ayer ya he visitado la Sagrada Familia.",
+         "Llevo cinco días vivir en Barcelona. El lunes llovía mucho cuando llegué al hotel, y el año pasado he visitado la Sagrada Familia.",
+         "Vivo en Barcelona desde cinco días. El lunes llovía mucho cuando llegué al hotel, pero esta semana nunca visitaba la Sagrada Familia."
+        ],
+        "a": 0,
+        "why": [
+         "正确！Llevo cinco días en Barcelona（持续至今）+ llovía（未完成天气背景）+ llegué / me prestó（简单过去节点）+ Esta semana ya he visitado（现在完成成果），四件套全部准确。",
+         "错。持续至今应用 Llevo 而非 *He llevado，且 ayer（昨天）在西班牙标准里不能搭配现在完成时 *he visitado。",
+         "错。llevar + 时间段后不能接原形 *vivir，且 el año pasado 已结束年份不能用现在完成时 *he visitado。",
+         "错。时间长度 cinco días 前漏掉了 hace（*desde cinco días），且 esta semana 搭配结果应用现在完成时而非未完成 *visitaba。"
+        ]
+       }
+      },
+      {
+       "say": "把这张「四件套全景表」装进大脑，咱们立刻进入本单元的终极实战验收——听写、语篇改写、情景口述与《我的第一周》短文写作，等你大显身手！",
+       "note": "单元收官总结与下单元预告：到这里，你已经完整攻克了 A2 西班牙语最核心、也是最容易让学习者卡壳的「过去时体系」（简单过去时、未完成过去时、现在完成时以及持续至今的表达）。以后无论是听西班牙语播客、读游记新闻，还是在旅行和工作里跟朋友分享经历，你都已经拥有了把时间线讲清楚的完整装备。进入下一单元（2-6《宾格与与格代词》）之前，建议你把今天写的《我的第一周》朗读一遍并收藏起来——因为从下单元开始，我们要学怎么用 lo, la, le, se lo 这些轻巧灵活的代词，把你写的西班牙语句子升级得像母语者一样简洁流畅！回头看看这整个第五单元，从第一课分辨西班牙和拉美的现在完成时，到综合选择时间标记、用 llevar 和 desde hace 讲清持续时长，再到今天完整读懂并听懂《在马德里的第一周》，你已经把 A2 阶段最硬的一块语法骨头稳妥啃下来了。带着这份底气继续往前走吧！"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "say": "Desde el martes voy a una escuela cerca del Retiro. Esta semana ya he conocido a gente de cinco países y ayer probé las tapas de un bar pequeño que me recomendó mi profesora.",
+     "q": "听上面这段关于马德里生活近况的录音，以下哪一项陈述与录音完全相符？",
+     "o": [
+      "说话人从周二起在丽池公园附近上学，这周已经认识了五个国家的人，昨天还去了老师推荐的小酒馆尝了小吃。",
+      "说话人每周二都在丽池公园里开派对，昨天自己做了一大桌小吃请五个国家的朋友吃。",
+      "说话人昨天刚认识一位老师，打算下周二去五个国家旅游。",
+      "说话人已经在马德里住了五年，但从来没尝过当地的小吃。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！录音依次交代了 Desde el martes（从周二起在丽池附近上学）、Esta semana ya he conocido（认识了五个国家的人）以及 ayer probé（昨天尝了老师推荐的小酒馆小吃）。",
+      "错。录音说的是去丽池附近的学校上课（una escuela cerca del Retiro）并去老师推荐的小酒馆品尝，不是开派对或自己做饭。",
+      "错。五个国家是同学来自的地方（gente de cinco países），并不是去五个国家旅游。",
+      "错。录音中没有提到住了五年，且昨天刚刚尝了小吃（ayer probé las tapas）。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "dict",
+     "ev": "B",
+     "say": "Llevo tres días sin usar el traductor en las tiendas.",
+     "q": "精听听写：仔细听上面这句课文原句，完整听写出西班牙语句子（注意首字母大写、重音符号 días 与句号）。",
+     "a": "Llevo tres días sin usar el traductor en las tiendas.",
+     "e": "重点核对否定持续结构 Llevo + 时长 + sin + 动词原形（usar），以及 días 上的分音重音符号 í。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "综合纠错改写：下面这段留学日记里有 3 处本单元典型的语法错误，请全部找出来并写出正确完整的句子。\n原句：Hacen dos semanas que vivo en Valencia. El lunes pasado he ido a la playa mientras hacía viento, y llevo cinco días sin hablando inglés.",
+     "a": [
+      "Hace dos semanas que vivo en Valencia. El lunes pasado fui a la playa mientras hacía viento, y llevo cinco días sin hablar inglés.",
+      "Hace dos semanas que vivo en Valencia. El lunes pasado fui a la playa mientras hacía viento y llevo cinco días sin hablar inglés."
+     ],
+     "e": "三处修正分别为：1）无人称 hace 只能用单数（*Hacen → Hace）；2）el lunes pasado 已结束必须用简单过去时（*he ido → fui）；3）sin 后接动词原形（*sin hablando → sin hablar）。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "语境对话续写：假设你是课文里的小林，收到好友 Elena 的回信问你「¡Qué buena pinta tiene tu semana en Madrid! ¿Cuál fue el momento más divertido de estos días y qué te queda por hacer este fin de semana?（你在马德里的这一周听起来真不错！这几天最有趣的瞬间是什么，这个周末还打算做什么？）」请用 3–4 句西班牙语回复她。",
+     "hint": "可用结构：El momento más divertido fue el [星期] cuando...（简单过去 + 未完成）；Todavía no he [分词], así que este fin de semana voy a...",
+     "rubric": [
+      "清晰回答了两个问题：交代一个具体有趣的瞬间（简单过去时与未完成过去时配合准确）和周末尚未完成并计划去做的事",
+      "至少自然用出一处现在完成时（如 todavía no he... / esta semana he...）或持续结构（llevar / desde hace）",
+      "语气温馨自然，符合好友通信语境，重音与标点规范"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "say": "Piensa en tu primera semana en una ciudad, una escuela o un trabajo nuevo. ¿Cómo empezó todo y qué has aprendido hasta ahora?",
+     "q": "45 秒口语微叙述：听完上面老师的提问，回忆并构思「你在某个新环境（新城市、新学校、新公司或一次长途旅行）的第一周」，用 4–5 句西班牙语口述：你当时待了多久/已经待了多久、第一天的小插曲，以及你收获了什么。",
+     "hint": "可用骨架：Llevo [时长] en... / Hace [时长] llegué a... El primer día hacía... / estaba... De repente... Esta semana / Desde entonces ya he aprendido...",
+     "rubric": [
+      "包含持续表达（llevar / desde hace / hace … que）与至少两种过去时的准确配合",
+      "有具体生动的第一天背景或小插曲（而非空洞的形容词罗列）",
+      "至少使用 2 个自然连接词（如 cuando, mientras, de repente, menos mal que, en fin）"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "单元收官写作《新环境的第一周》：仿照《在马德里的第一周》，给朋友写一封 70–95 词的西班牙语短邮件（真实经历或想象去某座西语城市交换/工作一周均可）。要求必须包含以下四项要素：\n1）至少 1 处持续至今结构（llevar + 时间 + 副动词／sin + 原形、desde hace 或 hace … que）；\n2）一段带「未完成过去时铺背景 + 简单过去时讲节点」的初到小插曲；\n3）至少 2 处现在完成时（交代本周已完成的成果、人生初次经历或尚未做的事）；\n4）自然的书信开头问候与温暖结尾。",
+     "hint": "参考结构：¡Hola, [名字]! Ya llevo una semana en... Llegué el... Cuando salí..., hacía... De repente... Esta semana ya he... Todavía no he... ¿Qué tal tu semana? Un abrazo.",
+     "rubric": [
+      "词数在 70–95 词之间，书信格式完整（称呼 + 正文 + 互动结尾与落款），内容真实具体",
+      "四类时间工具（持续结构、未完成过去时、简单过去时、现在完成时）全部准确出场且分工清晰",
+      "动词变位、重音符号、desde / desde hace 区分及标点（含 ¿ ¡）无明显语法硬伤"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "对照单元「四件套体检清单」逐句修订你的 o1 邮件：\n1）核对持续结构：llevar 是否用一般现在时？肯定后是否接副动词、否定后是否接 sin + 原形？hace 是否保持单数？desde（起点）和 desde hace（时长）有没有混用？\n2）核对过去时边界：昨天/上周日等封口时间是否都用了简单过去时？天气、心情、正在进行的动作是否用了未完成过去时？本周成果、ya / todavía no / nunca 是否用了现在完成时？\n3）核对所有带重音符号的高频词（llegué, salí, rompió, hacía, días, todavía）并补上过渡词让信件读起来更流畅。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "say": "Hace diez días que llegué a Sevilla y llevo toda la semana practicando español con mis compañeros de piso. Todavía no he ido a Córdoba, pero ayer cenamos juntos cerca del río.",
+     "q": "听上面这段收官录音，以下哪一项信息与录音内容不符？",
+     "o": [
+      "说话人已经去过科尔多瓦了，并且昨天是在科尔多瓦吃晚饭的。",
+      "说话人十天前到了塞维利亚。",
+      "说话人这一整周都在和室友练习说西班牙语。",
+      "说话人昨天和室友在河边一起吃了晚饭。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！这道题选「不符」项：录音明确说 Todavía no he ido a Córdoba（我还没去过科尔多瓦），所以该项与录音内容矛盾。",
+      "错（该项符合录音）。录音开头 Hace diez días que llegué a Sevilla 清楚说明十天前到了塞维利亚。",
+      "错（该项符合录音）。llevo toda la semana practicando español con mis compañeros de piso 与此项完全一致。",
+      "错（该项符合录音）。录音结尾 ayer cenamos juntos cerca del río 与此项完全一致。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "B",
+     "q": "单元收官四空联填（按西班牙标准）：_______ (llevar, yo) una semana aquí. El domingo _______ (hacer) sol cuando _______ (llegar, yo), y esta semana ya _______ (conocer, yo) a mucha gente simpática.",
+     "a": [
+      "Llevo / hacía / llegué / he conocido",
+      "Llevo, hacía, llegué, he conocido"
+     ],
+     "e": "第一空持续至今用一般现在时 Llevo；第二空周日到达时的天气背景用未完成 hacía；第三空到达节点用简单过去时 llegué；第四空 esta semana 配 ya 用现在完成时 he conocido。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "以下四个句子均出自留学生日记草稿，哪一句完全没有任何语法错误？",
+     "o": [
+      "Estudio español desde 2024, pero llevo dos semanas sin hablar mi idioma materno en clase.",
+      "Estudio español desde hace 2024, y llevo dos semanas sin hablando mi idioma materno en clase.",
+      "Hacen dos semanas que estoy en Granada, y ayer he visitado la Alhambra por primera vez.",
+      "Cuando vivía en Madrid el año pasado, todos los domingos fui al parque del Retiro."
+     ],
+     "a": 0,
+     "why": [
+      "正确！具体年份起点 2024 用 desde，否定持续结构「两周没说母语」用 llevo dos semanas sin hablar（sin + 原形），完全无误。",
+      "错。年份 2024 是起点不能用 *desde hace，且介词 sin 后不能接副动词 *hablando。",
+      "错。无人称 hace 不能写成复数 *Hacen，且 ayer 在西班牙标准里不能搭配现在完成时 *he visitado。",
+      "错。todos los domingos（每周日）是过去反复日常习惯，应当用未完成过去时 iba，而不是简单过去时 fui。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "say": "Mientras caminaba hacia el museo, de repente empezó a llover y entré en una cafetería.",
+      "q": "听上面这句录音，为什么句中同时出现了 caminaba、empezó 和 entré 两种过去时？",
+      "o": [
+       "caminaba（未完成）交代正在走路的背景，empezó 和 entré（简单过去）交代突然下雨并进咖啡馆的动作节点。",
+       "caminaba 表示上周，empezó 表示昨天，entré 表示今天。",
+       "因为 caminar 是规则动词只能用未完成，empezar 和 entrar 是不规则动词只能用简单过去。",
+       "说话人不小心把两种时态混用了，三个动词本来应该全用简单过去时。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！mientras 引出进行中的背景动作 caminaba，de repente 引出打断背景的突发事件 empezó 和紧接着的反应 entré；回看「精读上半篇《在马德里的第一周》：持续开场、初到背景与小插曲」第 3 段。",
+       "错。三个动词发生在同一段连续场景里，并不是跨了上周、昨天和今天三个日期；回看「精读上半篇《在马德里的第一周》：持续开场、初到背景与小插曲」第 3 段。",
+       "错。时态选择取决于背景与节点的语用分工，而非动词是否规则；回看「精读上半篇《在马德里的第一周》：持续开场、初到背景与小插曲」第 3 段。",
+       "错。这是西班牙语叙事中最经典、最标准的「背景未完成 + 转折简过」搭配，并非混用；回看「精读上半篇《在马德里的第一周》：持续开场、初到背景与小插曲」第 3 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "用 desde 或 desde hace 补全句子：Voy a esta academia _______ octubre, pero conozco a mi profesor _______ tres años.",
+      "a": [
+       "desde / desde hace",
+       "desde, desde hace"
+      ],
+      "e": "octubre（十月）是具体时间起点，填 desde；tres años（三年）是时间长度，填 desde hace；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 2 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "想表达「我已经五天没喝咖啡了」，下面哪一句语法完全正确？",
+      "o": [
+       "Llevo cinco días sin tomar café.",
+       "Llevo cinco días sin tomando café.",
+       "Llevo cinco días no tomando café.",
+       "He llevado cinco días sin tomar café."
+      ],
+      "a": 0,
+      "why": [
+       "正确！否定持续结构固定为 llevar（一般现在时）+ 时长 + sin + 动词原形（sin tomar）；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 2 段。",
+       "错。介词 sin 后面必须直接接动词原形 tomar，不能接副动词 *tomando；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 2 段。",
+       "错。llevar 结构表达「多久没做」不用 *no + 副动词，必须用 sin + 原形；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 2 段。",
+       "错。持续至今的状态应用一般现在时 Llevo，无需使用现在完成时 *He llevado；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 2 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "下面哪一句正确表达了西班牙与拉丁美洲在「本周事件」上的常见时态选择？",
+      "o": [
+       "西班牙多说 Esta semana he aprendido mucho，拉丁美洲多说 Esta semana aprendí mucho，两者都地道正确。",
+       "西班牙多说 Esta semana aprendía mucho，拉丁美洲多说 Esta semana he aprendido mucho。",
+       "西班牙和拉丁美洲都把 esta semana 归为已结束过去，必须统一用简单过去时。",
+       "西班牙语语法规定 esta semana 后面只能用一般现在时，不能用任何过去时。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！西班牙半岛对未结束的 esta semana 偏爱现在完成时，拉美多地则更常使用简单过去时，两者均规范地道；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 3 段。",
+       "错。aprendía 是未完成过去时，不能用来交代本周已经取得的学习成果，且两地偏好也说反了；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 3 段。",
+       "错。西班牙标准把 esta semana 视为仍在进行中的未结束时间框，习惯使用现在完成时；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 3 段。",
+       "错。汇报本周已经完成的收获自然需要使用过去时态，并非只能用一般现在时；回看「精读下半篇《在马德里的第一周》：本周收获、否定持续与西语地区趣闻」第 3 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "综合填空：Hace solo dos meses que _______ (vivir, nosotros) en este barrio, pero todavía no _______ (visitar, nosotros) el museo local.",
+      "a": [
+       "vivimos / hemos visitado",
+       "vivimos, hemos visitado"
+      ],
+      "e": "前空 Hace + 时长 + que 表达持续至今，用一般现在时 vivimos；后空 todavía no 标志词搭配现在完成时 hemos visitado；回看「单元收官总览：《在马德里的第一周》四大时间工具全景复盘」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "把下面两句拆开的句子按课文风格改写成一句「Llevo + 时间 + 副动词 + pero todavía no + 现在完成时」的流畅长句：Vivo en Madrid desde hace diez días. No fui al Palacio Real todavía.",
+      "a": [
+       "Llevo diez días viviendo en Madrid, pero todavía no he ido al Palacio Real.",
+       "Llevo diez días en Madrid, pero todavía no he ido al Palacio Real."
+      ],
+      "e": "将持续居住改写为 Llevo diez días viviendo en Madrid，并把后半句配 todavía no 修正为西班牙标准的现在完成时 todavía no he ido；回看「单元收官总览：《在马德里的第一周》四大时间工具全景复盘」第 2 段。"
+     }
+    ]
+   }
+  }
+ ]
+}
