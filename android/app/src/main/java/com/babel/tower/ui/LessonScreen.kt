@@ -453,18 +453,22 @@ private fun InputBox(value: String, onChange: (String) -> Unit, enabled: Boolean
 internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
     val sfx = LocalSfx.current
     val t = q.s("t")
-    q.s("say")?.let { say ->
+    val voice = q.s("voice")
+    q.s("say")?.takeIf { t != "dict" }?.let { say ->
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = up(4))) {
-            SpeakButton { model.speaker.say(say, lang) }
+            SpeakButton { model.speaker.say(say, lang, voice) }
             Spacer(Modifier.width(up(4)))
             Text(if (st.submitted) say else "先听，再回答（点喇叭可以重播）", style = bodyStyle(14f, if (st.submitted) C.Ink else C.Sub), modifier = Modifier.weight(1f))
         }
-        LaunchedEffect(say) { model.speaker.say(say, lang) }
+        LaunchedEffect(say) { model.speaker.say(say, lang, voice) }
     }
     when (t) {
         "dict" -> {
+            // what is read out: the question's `say` line if it has one, else the answer itself; it plays once on open
+            val line = q.s("say") ?: q.s("a") ?: q["a"].strList().firstOrNull().orEmpty()
+            LaunchedEffect(line) { if (!st.submitted) model.speaker.say(line, lang, voice) }
             Row(verticalAlignment = Alignment.CenterVertically) {
-                SpeakButton { model.speaker.say(q.s("a") ?: q["a"].strList().firstOrNull().orEmpty(), lang) }
+                SpeakButton { model.speaker.say(line, lang, voice) }
                 Spacer(Modifier.width(up(4)))
                 Text("听写：听句子，把它写下来", style = pixelStyle(13f), modifier = Modifier.weight(1f))
             }

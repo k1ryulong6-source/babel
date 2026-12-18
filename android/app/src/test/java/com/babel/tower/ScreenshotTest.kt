@@ -230,6 +230,19 @@ class ScreenshotTest {
         shot("34_lecture_notes")
     }
 
+    /** A listening (dict) question with a Latin American voice, and a Japanese one: both render and play on open. */
+    @Test fun dictListening() {
+        val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
+        val raw = """{"steps":[{"t":"dict","sec":"practice","say":"¿Dónde está la estación?","a":"¿Dónde está la estación?","voice":"es-MX","zh":"车站在哪里？"},
+            {"t":"dict","sec":"practice","a":"わたしは学生です。","zh":"我是学生。"}]}"""
+        val l = Lesson("ja-1.1", "听写", kotlinx.serialization.json.Json.parseToJsonElement(raw) as kotlinx.serialization.json.JsonObject)
+        set(m) { LessonScreen(m, u, 0, {}, {}, preset = l) }
+        settle(1500)
+        rule.onNodeWithText("听写：听句子，把它写下来").assertExists()
+        rule.onNodeWithText("提示：车站在哪里？").assertExists()
+        shot("35_dict_es_mx")
+    }
+
     @Test fun lessonTranslate() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
         set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 19) }
