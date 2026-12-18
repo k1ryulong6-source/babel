@@ -57,6 +57,7 @@ import kotlinx.serialization.json.JsonObject
 data class Beat(
     val say: String, val ex: List<List<String>> = emptyList(), val table: List<List<String>> = emptyList(),
     val bad: List<List<String>> = emptyList(), val note: String? = null, val pause: JsonObject? = null,
+    val voice: String? = null,   // accent for this beat's example speakers, e.g. "es-MX" when two accents are compared
 )
 
 /** A grammar point as the teacher teaches it (spec: docs/LESSON_V3.md §2.1 on the course branch). */
@@ -67,7 +68,7 @@ fun lectureOf(step: JsonObject): Lecture? = when (step.s("t")) {
     "lecture" -> Lecture(
         step.s("title").orEmpty(), step.s("board") ?: step.s("title").orEmpty(), step.s("kind") == "contrast",
         step.arr("beats")?.mapNotNull { it as? JsonObject }?.map { b ->
-            Beat(b.s("say").orEmpty(), b["ex"].rows(), b["table"].rows(), b["bad"].rows(), b.s("note"), b.obj("pause"))
+            Beat(b.s("say").orEmpty(), b["ex"].rows(), b["table"].rows(), b["bad"].rows(), b.s("note"), b.obj("pause"), b.s("voice"))
         }.orEmpty(),
         step.arr("check")?.mapNotNull { it as? JsonObject } ?: listOfNotNull(step.obj("check")),
     )
@@ -178,7 +179,7 @@ private fun BeatView(model: AppModel, lang: String, b: Beat, pause: StepUi?, rev
             b.ex.forEachIndexed { i, row ->
                 if (i > 0) Spacer(Modifier.height(up(3)))
                 Row(verticalAlignment = Alignment.Top) {
-                    SpeakButton { model.speaker.say(stripHtml(row.getOrElse(0) { "" }), lang) }
+                    SpeakButton { model.speaker.say(stripHtml(row.getOrElse(0) { "" }), lang, b.voice) }
                     Spacer(Modifier.width(up(4)))
                     Column(Modifier.weight(1f).padding(top = up(1))) {
                         Text(rich(row.getOrElse(0) { "" }), style = bodyStyle(16f))
