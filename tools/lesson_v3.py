@@ -99,7 +99,11 @@ def check_lesson(L):
             if s.get("t") == "free":
                 express += 1
             if s.get("t") == "write":
-                express += s.get("n", 0)
+                n = s.get("n", 0)
+                if not isinstance(n, int) or not 1 <= n <= 6:
+                    errs.append(f"{w}: write 的 n 是写几条（1–6），现在是 {n}；词数要求写进 prompt")
+                    n = 1 if not isinstance(n, int) or n < 1 else 6
+                express += n
     if express < 4:
         errs.append(f"{lid}: 独立表达 {express} 次，少于 4")
     if not any(s.get("t") == "revise" for s in steps):
