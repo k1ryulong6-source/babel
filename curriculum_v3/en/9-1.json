@@ -1,0 +1,4343 @@
+{
+ "id": "en.9.1",
+ "title": "小说的叙事",
+ "goal": "en.9 文学与经典英语：第一人称和第三人称叙述者；自由间接引语：叙述里混进人物的声音；不可靠叙述者；意识流的句法；对话描写：引语动词和标点",
+ "lessons": [
+  {
+   "id": "en.9.1.1",
+   "title": "第一人称和第三人称叙述者",
+   "en": "First-Person and Third-Person Narrators in Fiction",
+   "goal": "系统辨识英语小说的核心叙事视角——第一人称（主角型与见证型、经历之我与讲述之我）与第三人称（全知、贴近有限视角、客观镜头视角），读懂不同视角如何塑造亲疏距离、悬念与反讽，并能把同一场景在两种视角间精准改写而不出现视角乱跳。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "先热身进入文学英语单元：在文学阅读与评论中，下面哪一组术语准确区分了「作者本人的声音」与「小说里负责讲故事的角色声音」？",
+     "o": [
+      "author（作者）vs. narrator（叙述者）——哪怕是第一人称「我」，叙述者也不等同于作者本人",
+      "author 与 narrator 在任何小说里都是完全同一个人，可以随意互换",
+      "narrator 只存在于电影旁白里，英文小说里没有叙述者"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓住了小说叙事学的基石：author 是现实中的创作者，narrator 是作品内部的讲述声音，把二者分开是读懂一切文学叙事的第一步。",
+      "✗ 把第一人称叙述者直接等同于作者本人，是文学阅读最常见的误区。",
+      "✗ 任何小说文本都有叙述者，只是显隐程度不同。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "再回顾高阶语域与视角意识：英文小说里，如果叙述者只写人物的动作和对话、完全不直接透露任何人的内心想法，读者靠什么读懂人物情绪？",
+     "o": [
+      "通过细微的身体动作、停顿、语气与对话潜台词（subtext）自行推断人物的真实心理",
+      "说明作者忘记写心理描写，这是一篇未完成的残稿",
+      "只能靠查书末的词典注释才能知道人物在想什么"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 理解透彻：克制外在描写、让读者自己补全潜台词，正是现代英语短篇小说极具张力的核心叙事手法。",
+      "✗ 这并非漏写，而是刻意选择的客观镜头叙事策略。",
+      "✗ 小说的情感力量恰恰来自文本自身的细节与留白，而非词典注释。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "先读两句经典公版小说开篇",
+     "t": "c",
+     "lines": [
+      [
+       "Herman Melville, Moby-Dick (1851): 'Call me Ishmael.'",
+       "赫尔曼·梅尔维尔《白鲸》（1851）：「叫我以实玛利吧。」"
+      ],
+      [
+       "Jane Austen, Pride and Prejudice (1813): 'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'",
+       "简·奥斯汀《傲慢与偏见》（1813）：「凡是有钱的单身汉，总想娶位太太，这已经成了一条举世公认的真理。」"
+      ]
+     ],
+     "q": "把这两句传世开篇并排细读，两者在叙事视角与读者距离上最鲜明的差别是？",
+     "o": [
+      "《白鲸》用第一人称直接对读者开口，亲近却带着神秘留白；《傲慢与偏见》用第三人称全知视角俯瞰社会众生，冷静而充满反讽",
+      "两句都使用了第一人称主角视角，没有任何差别",
+      "《傲慢与偏见》的叙述者是书里一位叫「真理」的具体人物"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 敏锐到位：Call me Ishmael 用祈使句直接拉近与读者的距离（却又暗留「只叫我这个名字，未必是我真名」的悬念）；奥斯汀则用高空俯瞰的全知口吻调侃世俗婚恋观。",
+      "✗ 前者是第一人称，后者是典型的第三人称全知视角。",
+      "✗ 全知叙述者站在故事之外，并非书中的具体角色。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "再对比同一幕的两种写法（仿写）",
+     "t": "c",
+     "lines": [
+      [
+       "Version A (仿写 · 贴近第三人称): Nora stared at the sealed envelope on the hall table. Her hands were steady, though a cold knot tightened in her stomach—she knew Marcus had already read the letter.",
+       "版本 A（仿写 · 贴近第三人称）：诺拉盯着门厅桌上的封口信封。她的手很稳，胃里却拧紧了一个冰冷的结——她知道马库斯已经读过这封信了。"
+      ],
+      [
+       "Version B (仿写 · 客观镜头): Nora stood by the hall table and looked down at the sealed envelope. She picked it up, set it back down without opening it, and turned off the lamp.",
+       "版本 B（仿写 · 客观镜头）：诺拉站在门厅桌旁，低头看着那封封口的信封。她拿起来，没拆又放回去，接着关掉了台灯。"
+      ]
+     ],
+     "q": "对比这两段关于同一场景的仿写，版本 A 与版本 B 在视角处理上的核心不同在于？",
+     "o": [
+      "版本 A 钻进了诺拉的内心感受与猜测（贴近第三人称）；版本 B 像架设一台冷峻的摄像机，只记录可见动作，把她的紧张留给读者自行体会",
+      "版本 A 是第一人称，版本 B 是第二人称",
+      "版本 B 删掉了所有动词，因此无法推进情节"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓住了精髓：两者都用第三人称 she，但镜头深度完全不同——版本 A 进入单一人物内心（close third），版本 B 停留在外部可观察行为（objective / camera-eye）。",
+      "✗ 两段的主语都是第三人称 Nora / she。",
+      "✗ 版本 B 恰恰靠一连串精准动作动词（stood / looked / picked up / set down / turned off）传递出强烈的克制张力。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "act": "第一讲",
+     "t": "lecture",
+     "title": "第一人称叙述（I）：亲近感、视野局限与「两个我」的张力",
+     "beats": [
+      {
+       "say": "欢迎进入第九学期——文学与经典英语！从今天起，我们不再只把英语当作日常沟通工具，而是像专业文学读者一样，拆开经典英文小说的精密机械，看看大师们如何用视角、句法、节奏和反讽拨动人心。第一课聚焦小说最根本的建筑决定：谁在讲故事（point of view / POV）？先看第一人称叙述（first-person narration）。一旦作者选定「I」，读者就立刻被拉进叙述者的耳边，听着一个独一无二的声音向自己倾诉——就像梅尔维尔在《白鲸》开篇只用三个词 \"Call me Ishmael\" 就抓住了读者，或者夏洛蒂·勃朗特在《简·爱》（1847）开篇写 \"There was no possibility of taking a walk that day\"，一句便把我们带进那个阴冷压抑的下午。",
+       "ex": [
+        [
+         "First-person narration creates immediate intimacy by letting readers hear a character's unfiltered voice.",
+         "第一人称叙述通过让读者直面人物未经雕琢的声音，立刻建立起亲近感。",
+         "immediate intimacy ＝ 瞬时的亲近代入感"
+        ],
+        [
+         "In Jane Eyre, the opening line 'There was no possibility of taking a walk that day' locks us directly into young Jane's cramped world.",
+         "在《简·爱》中，开篇句「那天根本不可能出去散步」直接把我们锁进了年幼简·爱局促压抑的世界。",
+         "经典公版原句（Charlotte Brontë, 1847）"
+        ]
+       ]
+      },
+      {
+       "say": "第一人称最大的魅力是「声音与代入感」，而它最严格、也最能制造悬念的约束，则是「认知局限（epistemic limitation）」：只要用了「我」，叙述者就只能讲自己亲眼看到、亲耳听到、听人转述或自己猜想的事——他绝不可能直接钻进对面角色的脑子里！如果一段第一人称小说写成了 \"I smiled at Clara, and she secretly wished I would leave\"，这就犯了新手大忌：除非克拉拉后来亲口告诉你，否则「我」凭什么知道她心里偷偷希望你走？高手会改成 \"I smiled at Clara; she glanced twice at the wall clock and folded her napkin\"——只写「我」观察到的蛛丝马迹，反而比直白宣告更有心理压迫感！",
+       "ex": [
+        [
+         "A first-person narrator cannot directly enter another character's mind and must rely on observable clues.",
+         "第一人称叙述者不能直接进入他人内心，只能依靠可观察的线索做推断。",
+         "第一人称的核心规则：受限于「我」的感官与认知"
+        ],
+        [
+         "（仿写）I handed him the receipt; he didn't look up, though his jaw tightened slightly.",
+         "（仿写）我把收据递给他；他没有抬头，只是下颌微微绷紧了一瞬。",
+         "通过外部微动作呈现他人心理，守住第一人称边界"
+        ]
+       ]
+      },
+      {
+       "say": "读高阶英文第一人称小说，一定要练出一双能看出「两个我」的眼睛！文学评论界把这叫做「经历之我（the experiencing I）」与「讲述之我（the narrating I）」。很多经典回忆体小说——比如狄更斯的《大卫·科波菲尔》（1850，开篇原句：\"Whether I shall turn out to be the hero of my own life, or whether that station will be held by anybody else, these pages must show.\"）——都是成年后的「讲述之我」回望当年懵懂无知的「经历之我」。当年的「我」以为某位大人慷慨可靠，如今的「我」却早已看穿真相！这两个「我」之间的时间差与认知落差，就是回忆体小说最动人的温情与反讽来源。",
+       "ex": [
+        [
+         "Charles Dickens, David Copperfield (1850): 'Whether I shall turn out to be the hero of my own life, or whether that station will be held by anybody else, these pages must show.'",
+         "狄更斯《大卫·科波菲尔》（1850）：「我自己究竟能否成为自己生活的主角，还是那个位置会由别人占据，这几页书稿自会分晓。」",
+         "经典公版原句：成年「讲述之我」的从容回望"
+        ],
+        [
+         "（仿写）At ten I thought my uncle's silence meant wisdom; looking back now, I hear how exhausted he was.",
+         "（仿写）十岁时我以为舅舅的沉默代表睿智；如今回望，我才听出那背后藏着怎样的疲惫。",
+         "「经历之我」与「讲述之我」的视角落差"
+        ]
+       ]
+      },
+      {
+       "say": "第一人称还有一种极其聪明的变体，叫「旁观见证型叙述者（first-person peripheral / witness narrator）」。故事的真正主角并不是「我」，「我」只是站在主角身边记录、观察、仰望或反思的见证人！英语文学史上最著名的两位见证型「我」，一位是柯南·道尔笔下的华生医生（Dr. Watson）——通过凡人华生的惊叹与困惑，福尔摩斯的超凡推理才显得既神秘又可信；另一位是菲茨杰拉德《了不起的盖茨比》（The Great Gatsby）里的尼克·卡拉威（Nick Carraway）——正是借由尼克既置身其中又抽身旁观的目光，盖茨比才保留了悲剧传奇般的距离美。",
+       "ex": [
+        [
+         "By narrating through Dr. Watson, Arthur Conan Doyle keeps Sherlock Holmes's deductions surprising until the final reveal.",
+         "借由华生医生来叙述，柯南·道尔得以把福尔摩斯的推理悬念保留到最后揭晓。",
+         "见证型第一人称制造悬念的绝妙机制"
+        ],
+        [
+         "A peripheral narrator stands close enough to witness the drama yet far enough to judge it with perspective.",
+         "旁观见证型叙述者站得既足够近以目睹风波，又足够远以保持审视距离。",
+         "peripheral narrator ＝ 旁观见证型叙述者"
+        ]
+       ]
+      },
+      {
+       "say": "同时，第一人称的「语言质感（voice）」本身就是人物性格的直接展台！同一个下雨天，十岁孩子眼里的句式简短跳跃，老派绅士眼里的句式克制考究，满腹怨气的小职员眼里的用词尖刻多疑。读英文第一人称小说时，别光追情节「发生了什么」，更要留意叙述者选了什么形容词、跳过了什么细节、对什么话题突然话多——往往就在那些「没说出口的偏心」里，藏着整部小说最深的秘密（这也为我们第 3 课要讲的「不可靠叙述者」埋下了伏笔）。",
+       "ex": [
+        [
+         "In first-person fiction, every word choice reveals the narrator's temperament, blind spots, and class background.",
+         "在第一人称小说里，每一个措辞都在暴露叙述者的性情、盲区与阶层背景。",
+         "voice（叙述声音）本身就是核心叙事信息"
+        ],
+        [
+         "（仿写）Notice what the narrator rushes past in one clause—that is often the memory he least wants to face.",
+         "（仿写）留意叙述者一笔带过的那个从句——那往往是他最不愿直面的记忆。",
+         "高阶文学精读的「留白侦探法」"
+        ],
+        [
+         "First-person present tense ('I open the door and freeze') heightens urgency, while past tense invites reflection.",
+         "第一人称现在时强化紧迫现场感，而过去时则更利于事后回望与反思。",
+         "叙事时态与第一人称效果的配合"
+        ]
+       ],
+       "note": "学术术语对齐：narrator（叙述者）、point of view / POV（视角）、epistemic limit（认知边界）、experiencing I vs. narrating I（经历之我 vs. 讲述之我）、peripheral narrator（旁观见证型叙述者）。"
+      },
+      {
+       "say": "把阅读和写作第一人称小说最容易踩的三个坑集中排雷：第一条是把第一人称叙述者「I」的观点直接等同于作者本人的立场，忘记了「叙述者是被创造出来的虚构角色」；第二条是在第一人称写作中不小心写出了「我」根本不可能知道的他人内心想法，打破视角真实感；第三条是混淆「经历之我」和「讲述之我」，导致十岁孩子口中突然蹦出不符合年龄的学术长句，却又没有交代是成年后的回望。对照下面三组示例，精准纠偏。",
+       "bad": [
+        [
+         "（把第一人称叙述者误当成作者本人）In Moby-Dick, Melville says 'Call me Ishmael' because Melville's real nickname was Ishmael.",
+         "In Moby-Dick, Melville creates a fictional first-person narrator who introduces himself with 'Call me Ishmael.'",
+         "文学分析中务必严格区分 author（梅尔维尔）与 narrator（以实玛利），不可混为一谈。"
+        ],
+        [
+         "（第一人称越界直接写他人秘密心理）I asked Leo if he was ready, and deep inside he secretly resented me for taking the promotion.",
+         "I asked Leo if he was ready; he forced a tight smile and avoided my eyes, making me wonder if he still resented the promotion.",
+         "第一人称只能写自己观察到的外部细节和自己的推测（making me wonder），不能直接宣称他人心底的秘密。"
+        ],
+        [
+         "（没交代回望距离就让幼童说出成年哲理）I was seven and stood in the kitchen, realizing the socioeconomic fragility of post-war suburbs.",
+         "At seven I only knew the kitchen felt quiet when the bills arrived; it took me twenty years to understand how fragile those suburbs were.",
+         "清楚拉开「当年七岁的体验」与「二十年后的回望」，既真实又充满沧桑层次感。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：如果一部小说用了第一人称，可作者又想让读者知道另一条线上发生的秘密，那该怎么办？经典作家早就发明了三招高明解法：第一招是「书信与日记嵌入」（比如《简·爱》或《德古拉》里通过别人寄来的信件补全视角）；第二招是「多第一人称交替」（每一章换一个「我」，比如福克纳的《我弥留之际》）；第三招就是我们马上要在第二讲拆解的——改用第三人称！弄清每种视角的长板与边界，你就懂得了作家做选择的真正匠心。",
+       "pause": {
+        "t": "c",
+        "q": "停下来检验第一人称视角规则：下面哪一句仿写严格遵守了第一人称的「认知边界」，没有越界窥探他人内心？",
+        "o": [
+         "I offered Hannah the spare umbrella; she hesitated for a beat, glanced at the rain, and said she preferred walking alone.",
+         "I offered Hannah the spare umbrella, and in her secret heart she silently despised my politeness.",
+         "I sat across from David while he thought about his childhood dog in a village I had never heard of."
+        ],
+        "a": 0,
+        "why": [
+         "✓ 回看第 2、6 段：只写「我」亲眼看到的停顿、眼神与亲耳听到的回答，完全守住第一人称感官边界。",
+         "✗ 「我」无法直接读取汉娜内心深处没说出口的厌恶。",
+         "✗ 「我」更不可能凭空知道大卫正在回忆一个「我从未听说过的村庄里的狗」。"
+        ]
+       }
+      },
+      {
+       "say": "第一讲用三句话收住：第一，第一人称叙述（I）带来极强的声音魅力与亲近感，但叙述者绝不等同于作者，且严格受限于自身感官与认知边界。第二，精读回忆体小说时，要敏锐捕捉「经历之我」与「讲述之我」之间的时间差与反讽张力。第三，留意旁观见证型「我」（如华生医生）如何在保持神秘距离的同时推进核心故事。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在柯南·道尔的福尔摩斯探案故事里，作者选择让华生医生而不是福尔摩斯本人担任第一人称叙述者，最核心的叙事好处是？",
+       "o": [
+        "利用旁观见证型叙述者的有限认知，把福尔摩斯的推理过程与答案留到最后揭晓，极大增强悬念与惊奇感",
+        "因为福尔摩斯不会写英文",
+        "为了证明华生医生就是作者柯南·道尔本人"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 回看「第一人称叙述（I）：亲近感、视野局限与『两个我』的张力」第 4 段：如果由福尔摩斯自己当「我」，读者一开始就会看穿所有线索，悬念荡然无存；借华生之眼看案情才步步惊心。",
+        "✗ 并非识字能力问题，而是精妙的叙事策略。",
+        "✗ 华生是虚构叙述者，并非作者本人。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "句子 \"At twelve I thought my grandfather's strict rules meant he was cold; decades later, I finally see how fiercely he was trying to protect us\" 展现了第一人称小说的哪一种经典结构？",
+       "o": [
+        "「经历之我（experiencing I）」与「讲述之我（narrating I）」之间的时间差与认知反差",
+        "第三人称全知视角的高空俯瞰",
+        "完全客观不带任何情感的摄像机视角"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 回看「第一人称叙述（I）：亲近感、视野局限与『两个我』的张力」第 3 段：十二岁时的误解与数十年后的顿悟形成强烈情感张力，正是两个「我」的典型运用。",
+        "✗ 句中使用第一人称 I，并非第三人称。",
+        "✗ 句中包含鲜明的内心反思与情感体悟，并非纯客观镜头。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "act": "第二讲",
+     "t": "lecture",
+     "title": "第三人称叙述（He / She / They）：全知、有限视角与客观镜头",
+     "beats": [
+      {
+       "say": "如果说第一人称像「第一视角运动相机」，把镜头死死绑在一个人额头上，那第三人称（third-person narration）就像一支拥有全套变焦镜头的专业摄影队！很多人以为「第三人称」只有一种，其实在英语文学史与创意写作里，第三人称精准分成三大流派：全知视角（omniscient /ɑmˈnɪʃənt/）、贴近有限视角（third-person limited / close third）以及客观镜头视角（objective / camera-eye）。分清这三把镜头，你读任何一部 19 世纪长篇或 20 世纪现代短篇，都能一眼看透作家的调度手艺！",
+       "ex": [
+        [
+         "Third-person narration spans a wide spectrum, from godlike omniscience to a tight, single-character lens.",
+         "第三人称叙述横跨很宽的光谱，从上帝般的全知俯瞰到紧贴单一人物的视角镜头。",
+         "a wide spectrum ＝ 宽广的叙事光谱"
+        ],
+        [
+         "Choosing between omniscient and close third changes how much irony or suspense a scene can carry.",
+         "在全知与贴近第三人称之间做选择，会直接改变一个场景能承载多少反讽或悬念。",
+         "视角选择决定反讽与悬念的强度"
+        ]
+       ]
+      },
+      {
+       "say": "第一把镜头是「第三人称全知视角（third-person omniscient）」。这是 18、19 世纪经典长篇（奥斯汀、狄更斯、托尔斯泰、乔治·艾略特）最辉煌的招牌。全知叙述者像站在云端的智者，既知道每个人物藏在心底的小算盘，也知道过去与未来，甚至可以随时跳出来对人性或社会发表一句优雅犀利的点评！重温一下简·奥斯汀《傲慢与偏见》那句传世开篇：\"It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\" 只有高高在上的全知叙述者，才能用如此庄严的「普遍真理」口吻，一本正经地调侃乡绅太太们急着嫁女儿的小心思！",
+       "ex": [
+        [
+         "Jane Austen, Pride and Prejudice (1813): 'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'",
+         "简·奥斯汀《傲慢与偏见》（1813）：「凡是有钱的单身汉，总想娶位太太，这已经成了一条举世公认的真理。」",
+         "经典公版原句：全知叙述者的优雅反讽"
+        ],
+        [
+         "（仿写）Arthur believed his apology had smoothed things over; across the hall, however, his sister was already packing her trunk.",
+         "（仿写）亚瑟以为自己的道歉已经平息了风波；然而在走廊那头，他妹妹早已在收拾行李箱了。",
+         "全知视角轻松跨越空间，制造强烈的戏剧反讽"
+        ]
+       ]
+      },
+      {
+       "say": "第二把镜头是当代英语小说最受宠爱的主力——「第三人称有限视角 / 贴近第三人称（third-person limited / close third）」。从亨利·詹姆斯、乔伊斯到绝大多数现代英语畅销与纯文学小说，都极其偏爱它！它的妙处在于「鱼与熊掌兼得」：表面上用 he / she 叙述，保持了一点冷静客观的余地；但镜头却紧紧锁在「当前这一场景里唯一一位焦点人物（focalizer）」的肩膀后面，我们只看他所看、感他所感，甚至连叙述的用词都会染上这个人物的脾气与偏见！（下一课我们会专门深挖它衍生出的绝技——自由间接引语！）",
+       "ex": [
+        [
+         "Close third-person narration keeps the grammar of 'he' or 'she' while letting readers experience the scene through one mind.",
+         "贴近第三人称保留了 he 或 she 的语法形式，却让读者透过单一人物的心智体验整个场景。",
+         "close third ＝ 贴近第三人称（当代英语小说最主流视角）"
+        ],
+        [
+         "（仿写）Daniel stepped into the brightly lit studio and felt his cheap coat shrink on his shoulders.",
+         "（仿写）丹尼尔走进灯火通明的画室，觉得身上那件廉价外套在肩头缩紧了。",
+         "通过单一焦点人物的体感与自卑滤镜写景"
+        ]
+       ]
+      },
+      {
+       "say": "第三把镜头是极其冷峻克制的「第三人称客观视角（third-person objective / camera-eye）」，20 世纪美国作家海明威（Ernest Hemingway）把它练到了炉火纯青的「冰山理论（iceberg theory）」境界！在这种视角下，叙述者像一台绝不发表评论、绝不透视内心的电影摄影机：不写「他很紧张」「她暗自生气」，只写「他把咖啡杯转了半圈」「她把车票折成细长条又展开」。因为叙述者彻底闭嘴，读者必须调动全部注意力去品读对话里的停顿和动作里的暗流，反而激发出比直白抒情强烈十倍的情感回响！",
+       "ex": [
+        [
+         "Objective third-person narration reports only visible actions and spoken words, leaving motives unspoken.",
+         "客观第三人称只记录可见动作与说出的话语，把心理动机留白不言。",
+         "objective / camera-eye ＝ 客观镜头视角"
+        ],
+        [
+         "（仿写）'Is the train always late?' he asked. She checked her watch, smoothed her sleeve, and did not answer.",
+         "（仿写）「火车总是晚点吗？」他问。她看了看表，抚平袖口，没有回答。",
+         "零心理动词，全凭动作与沉默传递冷战张力"
+        ]
+       ]
+      },
+      {
+       "say": "写或读贴近第三人称小说时，还有一个行家一眼就能揪出来的专业术语——叫「视角乱跳（head-hopping）」。意思是：本来作者用的是贴近第三人称，正在通过玛丽的眼睛写一场吵架，结果下一句毫无过渡地突然钻进对面约翰的脑子里写「约翰心想她今天真固执」，再下一句又跳进旁边服务员的内心！全知视角之所以不叫 head-hopping，是因为全知叙述者始终保持高空俯瞰的统一声线与清晰转换；而贴近第三人称如果毫无章法地在同一段落里在几颗脑袋间乱蹦，读者会立刻晕头转向、代入感彻底碎裂。规范做法是：一个场景（或一章）牢牢锁死一位视角人物，换人时另起章节或用场景分隔线。",
+       "ex": [
+        [
+         "Unintentional head-hopping jars readers out of a close-third scene by jumping abruptly between characters' private thoughts.",
+         "无意间的视角乱跳会因为突然在不同人物的私密念头间蹦来蹦去，把读者震出贴近第三人称的沉浸感。",
+         "head-hopping ＝ 视角乱跳（现代小说写作常见忌讳）"
+        ],
+        [
+         "When switching focalizers in third-person limited fiction, seasoned writers wait for a chapter or scene break.",
+         "在有限第三人称小说里切换视角人物时，老练的作者会等到换章或换场景再切。",
+         "focalizer ＝ 视角焦点人物"
+        ],
+        [
+         "Omniscient narration commands a broad panoramic sweep, whereas close third thrives on psychological depth.",
+         "全知视角擅长宏阔全景，而贴近第三人称胜在幽微心理深度。",
+         "两大第三人称视角的各自强项"
+        ],
+        [
+         "In close third-person narration, the prose borrows the focalizer's vocabulary and biases without switching to 'I.'",
+         "在贴近第三人称叙述中，叙述文字会自然沾染焦点人物的措辞与偏见，却不必切回第一人称 I。",
+         "贴近第三人称的语言染色特征"
+        ],
+        [
+         "A camera-eye narrator never tells us that a character is angry; it simply shows the slammed door and the untouched coffee.",
+         "客观镜头叙述者从不直说人物在生气，它只展示摔上的房门和一口未动的咖啡。",
+         "客观镜头「展示而非告知」的典型写法"
+        ],
+        [
+         "Switching focalizers cleanly at a chapter break preserves immersion far better than head-hopping mid-paragraph.",
+         "在章节切换处清晰更换焦点人物，远比在段落中途视角乱跳更能维持沉浸感。",
+         "多视角小说的规范切换方式"
+        ]
+       ],
+       "note": "辨识小技巧：拿到一段陌生英文小说节选，只需问两个问题就能定出视角——第一，主语是 I 还是 he/she？第二，这一段里一共直接进入了「0 个、1 个、还是 2 个以上」人物的内心想法？0 个＝客观镜头，1 个＝有限第三人称，2 个以上且自带高空点评＝全知视角。"
+      },
+      {
+       "say": "把辨识和运用第三人称视角最容易踩的三个坑集中排雷：第一条是以为所有用 he/she 的小说都是「上帝全知视角」，忽略了现代文学绝大多数其实是紧贴一人的有限第三人称；第二条是在写贴近第三人称短篇时犯了 head-hopping，同一小段里既钻进男主脑子又钻进女主脑子；第三条是在分析客观镜头小说时误以为「人物没感情」，其实情感全都压在水面下的对话与微动作里。对照下面三组示例，把判断练准。",
+       "bad": [
+        [
+         "（贴近第三人称段落里出现视角乱跳 head-hopping）Liam worried his speech sounded dull. In the front row, Claire silently wished she had stayed home to finish her book.",
+         "Liam worried his speech sounded dull. In the front row, Claire stifled a yawn and glanced at her phone.",
+         "既然本场锁定利亚姆的有限视角，就只能写利亚姆亲眼看到克莱尔憋住哈欠、看手机，而不能钻进克莱尔心里写她想回家看书。"
+        ],
+        [
+         "（把所有第三人称一律误判为全知视角）Because this story uses 'she,' it must be written in third-person omniscient point of view.",
+         "Although this story uses 'she,' it restricts every observation and thought to Clara alone, making it third-person limited.",
+         "判断有限还是全知，看的不是人称代词 he/she，而是叙述者是否只锁在单一人物的认知范围内。"
+        ],
+        [
+         "（在客观镜头写法里不小心溜进心理直述）She stared at the locked door, feeling bitterly betrayed by her brother's silence.",
+         "She stood in front of the locked door for a full minute, dropped the keys into her coat pocket, and walked back down the stairs.",
+         "纯客观镜头视角应删去 feeling bitterly betrayed 等心理标签，让动作本身替情绪发声。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然贴近第三人称和第一人称都只锁在一个人物的脑子里，那现代作家到底什么时候选「I」、什么时候选「close third（he/she）」呢？给你一把极准的判断尺子：如果你想让读者完全沉浸在某种极其独特、偏执、幽默或充满秘密的个人口吻里（比如《麦田里的守望者》或《白鲸》），用第一人称「I」最带感；如果你想保持贴身心理代入，同时又需要灵活切换多条人物线（比如下一章换另一个主角视角），或者想在叙述语言里保留一点比人物本人更优雅、更克制的文学美感，选贴近第三人称就游刃有余！",
+       "pause": {
+        "t": "c",
+        "q": "停下来做一次视角诊断：读下面这句仿写——\"Elena adjusted her glasses and smiled politely, though she privately suspected the painting was a forgery; across the room, the dealer noticed nothing at all.\" 这句话使用的是？",
+        "o": [
+         "第三人称全知视角（既进入了埃琳娜的私密怀疑，又跳出她的视野直接交代对面画商毫不知情）",
+         "第一人称旁观见证视角",
+         "第三人称纯客观镜头视角"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 回看第 2、5 段：句中同时直接知晓两位人物的心理与认知状态（埃琳娜暗自怀疑 ＋ 画商浑然不觉），属于典型的第三人称全知视角。",
+         "✗ 句中没有第一人称 I。",
+         "✗ 句中直接写了 privately suspected 和 noticed nothing，超出了纯客观镜头的外部动作范围。"
+        ]
+       }
+      },
+      {
+       "say": "第二讲用三句话收住：第一，第三人称分为全知（omniscient）、贴近有限（close third）和客观镜头（objective）三大流派，不能混为一谈。第二，判断视角看「进了几个人的脑子」以及「叙述者是否站出来点评」，而不是只看代词 he/she。第三，写贴近第三人称时要严防视角乱跳（head-hopping），把控好镜头焦点，故事才稳。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "某篇现代英文短篇小说全程使用第三人称 he，但整篇只写男主角能看到、听到的细节和他的心理活动，从不进入其他角色的脑海。这种视角在英文文学术语里称作？",
+       "o": [
+        "third-person limited（或 close third，第三人称有限视角）",
+        "first-person peripheral（第一人称旁观视角）",
+        "third-person objective（第三人称纯客观镜头视角）"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 回看「第三人称叙述（He / She / They）：全知、有限视角与客观镜头」第 3 段：用 he/she 却严格锁定单一人物的认知与心理，正是 third-person limited / close third 的标准定义。",
+        "✗ 未使用第一人称 I。",
+        "✗ 纯客观视角绝不进入包括主角在内的任何人物心理。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "下面哪一项准确指出了创意写作里常被批评的 \"head-hopping（视角乱跳）\" 问题？",
+       "o": [
+        "在贴近第三人称的同一场景里，毫无过渡地突然从 A 人物的内心想法跳进 B 人物的私密念头，破坏读者沉浸感",
+        "在小说里合理地用两个不同章节分别呈现两位主角的视角",
+        "在小说开篇使用第一人称回忆童年往事"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 回看「第三人称叙述（He / She / They）：全知、有限视角与客观镜头」第 5、6 段：无章法地在同一场景内频繁切换心理焦点人物，会让读者产生镜头眩晕感。",
+        "✗ 分章清晰切换焦点人物是成熟的多视角结构，不属于 head-hopping。",
+        "✗ 第一人称回忆往事与视角乱跳无关。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "act": "中英对比",
+     "title": "中英文小说视角传统的流变：从「说书人全知」到英语现代小说的「贴身镜头」",
+     "beats": [
+      {
+       "say": "把中国古典小说传统和英语小说传统对照着看，你会发现一条极其迷人的平行线！中国古典章回小说（《水浒传》《三国演义》《红楼梦》）脱胎于街头说书传统，默认采用的就是高度自由的「全知说书人视角」——「却说那武松」「花开两朵，各表一枝」，说书人随时可以钻进每个人的肚子，也可以随时跳出来评点一句「看官有所不知」。而 18、19 世纪的英国小说（菲尔丁、奥斯汀、狄更斯）起初同样偏爱全知视角，甚至常常直接称呼读者为 \"Dear Reader\"（亲爱的读者）！两种古老叙事传统在「讲故事的说书人感」上竟然不谋而合。",
+       "ex": [
+        [
+         "Nineteenth-century English novelists often addressed a 'Dear Reader' directly, echoing the omniscient storyteller of classic Chinese chapter fiction.",
+         "十九世纪英国小说家常直接呼唤「亲爱的读者」，与中国古典章回小说里的全知说书人遥相呼应。",
+         "中英古典小说全知传统的跨文化呼应"
+        ],
+        [
+         "Jane Austen's narrator steps back to comment with cool irony, guiding our judgment without announcing every moral.",
+         "简·奥斯汀的叙述者退后一步以冷静反讽点评世态，不必说教便引导了读者的判断。",
+         "19 世纪英语全知叙述者的典型声线"
+        ]
+       ]
+      },
+      {
+       "say": "但进入 20 世纪以后，英语现代小说经历了一场影响深远的「镜头收缩革命」：作家们（以亨利·詹姆斯、乔伊斯、伍尔夫和海明威为代表）越来越少让全知说书人站在舞台中央指点江山，而是把「叙述者」藏到幕后，极度强调「展示而非告知（show, don't tell）」以及严格的「有限视角纪律（no head-hopping）」。正因为习惯了中文传统散文与古典小说里自由穿梭的全知视角，许多中国学习者在用英文写故事或读英语现代短篇时，常常会遇到两个小摩擦：自己写英文故事时，容易在同一段里不知不觉跳进两三个人的内心；读海明威式的客观英文短篇时，又容易纳闷「怎么光写倒酒、看表、聊天气，什么都没解释就结束了？」——其实，真正惊涛骇浪的情节全都藏在镜头留白里。",
+       "ex": [
+        [
+         "Modern English short fiction often hides its biggest emotional turns beneath ordinary gestures and unfinished sentences.",
+         "现代英语短篇小说常常把最剧烈的情感转折藏在寻常举动与未说完的句子之下。",
+         "理解英语现代短篇「展示而非告知」的审美习惯"
+        ],
+        [
+         "When revising English fiction, check each scene to make sure the camera does not wander unannounced into a second mind.",
+         "修改英文小说草稿时，逐场检查镜头是否未经铺垫就溜进了第二个人的脑海。",
+         "中文背景写作者排雷 head-hopping 的实用习惯"
+        ]
+       ]
+      },
+      {
+       "say": "学完今天这第一课，送你一把贯穿整个第九学期文学精读的「视角扫描三步法」：每打开一篇英文小说节选，先花十秒钟做三项扫描——第一，认人称（I 还是 he/she？）；第二，测镜深（进了 0 个、1 个、还是多个人的脑袋？有没有成年「讲述之我」的回望口吻？）；第三，听声线（叙述者的用词是冷静客观、幽默反讽，还是带着明显的个人偏心？）。养成这十秒习惯，你从第一段就能看穿作者搭好的舞台机关，再也不会只停留在「看懂故事情节」的浅层阅读里了。",
+       "ex": [
+        [
+         "Before tracing the plot, scan three narrative choices: pronoun, focal depth, and narrative voice.",
+         "在梳理情节之前，先扫描三项叙事选择：人称代词、镜头深度与叙述声线。",
+         "文学精读的「视角扫描三步法」"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "停下来用「视角扫描三步法」实战判断：下面哪一段仿写属于严格克制的「第三人称客观镜头视角（camera-eye）」？",
+        "o": [
+         "Tom set the unopened telegram beside his teacup, folded the morning paper along its crease, and walked out into the rain.",
+         "Tom stared at the telegram, his chest aching with dread because he feared his brother had missed the ship.",
+         "I watched Tom set down the telegram, and I wondered why his hands were shaking."
+        ],
+        "a": 0,
+        "why": [
+         "✓ 回看第 2、3 段与第二讲第 4 段：全程用第三人称，只记录可见动作（放稳电报、叠好报纸、走入雨中），零心理直述，留白张力十足。",
+         "✗ 直接进入了汤姆的内心恐惧（aching with dread / feared），属于贴近第三人称。",
+         "✗ 使用了第一人称 I，属于第一人称见证视角。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "练习 1",
+     "t": "f",
+     "q": "补全下面这句英文文学批评中的高频术语（意为「第三人称全知视角」，只填一个形容词，首字母为 o）：Jane Austen's Pride and Prejudice opens with a witty third-person _____ narrator who surveys society from above.",
+     "ans": [
+      "omniscient"
+     ],
+     "e": "omniscient /ɑmˈnɪʃənt/ 由词根 omni-（全）＋ scient（知）构成，third-person omniscient narrator 即「第三人称全知叙述者」。回看「第三人称叙述（He / She / They）：全知、有限视角与客观镜头」第 1、2 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "练习 2",
+     "t": "rw",
+     "q": "下面这句第一人称仿写越界直接写出了他人内心秘密，请把它改写成严格遵守第一人称认知边界的地道句子（通过「我」观察到的外部微动作和猜测来表现）：\"I told Maya we lost the account, and deep down she secretly blamed me for ignoring her earlier warning.\"",
+     "sample": "I told Maya we had lost the account; she went quiet for a long moment and stared at her notebook, making me suspect she blamed me for ignoring her earlier warning.",
+     "keys": [
+      "Maya",
+      "blamed"
+     ],
+     "e": "第一人称「我」无法直接读取玛雅心底的秘密，必须改由「我」亲眼所见的沉默、眼神以及「我」自己的主观猜测（making me suspect / I suspected）来呈现。回看「第一人称叙述（I）：亲近感、视野局限与『两个我』的张力」第 2、6 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "练习 3",
+     "t": "tr",
+     "q": "把下面这句体现「经历之我」与「讲述之我」时间落差的中文译成富有文学韵味的英文：\"十五岁那年，我以为父亲的沉默是冷漠；二十年后的今天再回首，我才听懂那沉默里藏着怎样的克制与担忧。\"",
+     "sample": "At fifteen, I mistook my father's silence for coldness; looking back twenty years later, I finally hear the restraint and quiet worry hidden inside it.",
+     "keys": [
+      "silence",
+      "looking back"
+     ],
+     "e": "用 mistook A for B（当年误把……当成……）对比 looking back twenty years later（二十年后再回首），精准呈现「经历之我」与「讲述之我」的认知落差。回看「第一人称叙述（I）：亲近感、视野局限与『两个我』的张力」第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "练习 4",
+     "t": "c",
+     "q": "下面一段贴近第三人称（以 Clara 为焦点）的草稿存在视角乱跳（head-hopping）问题：\"Clara gripped the microphone nervously. In the back row, Owen silently wished the meeting would end before six.\" 哪种改法能干净修好这个问题？",
+     "o": [
+      "保留 Clara 的视角，把后半句改成 Clara 亲眼所见的外部细节（如 \"In the back row, Owen glanced twice at the wall clock and zipped his backpack.\"）",
+      "在后半句再多加两位听众的内心独白",
+      "把前半句的 Clara 改成第一人称 I，后半句保持不变"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 修复精准：把欧文的内心愿望替换为克拉拉能直接观察到的看表与拉背包动作，立刻消除视角乱跳。回看「第三人称叙述（He / She / They）：全知、有限视角与客观镜头」第 5、6 段。",
+      "✗ 继续增加更多人物内心只会让贴近第三人称彻底失控。",
+      "✗ 改成第一人称后，直接写欧文内心愿望依然越界违规。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "真实场景写一写",
+     "t": "write",
+     "q": "请以同一个简单生活场景——「两人在火车站月台上沉默告别」——为核心，分别用三种不同叙事视角各写一段 3–4 句的英文微小说（共 9–12 句）：\n1. 【第一人称回忆体（I）】写出「经历之我」当时的感受，并用至少一句体现数年后「讲述之我」的回望顿悟；注意严守认知边界，不直接写对方脑内想法。\n2. 【贴近第三人称（close third）】只锁死其中一人的内心与感官细节，不出现视角乱跳（head-hopping）。\n3. 【第三人称客观镜头（camera-eye）】彻底删掉所有心理描写与形容情绪的词（如 sad / nervous / felt），只凭动作、眼神与一句简短对话传递离别情绪。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "按清单自查",
+     "t": "revise",
+     "of": "o1",
+     "checklist": [
+      "第 1 段是否清晰区分了当年的「经历之我」与如今的「讲述之我」，且没有越界直接写出对方的内心想法？",
+      "第 2 段是否严格锁定单一焦点人物的感官和心理，完全没有跳进另一人的脑海？",
+      "第 3 段是否彻底删除了 felt / thought / sad / nervous 等心理直述词，只靠可见动作与对话制造留白张力？",
+      "三段英文的时态、冠词与句子节奏是否自然流畅、富有画面感？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "离课检测 1",
+     "t": "c",
+     "q": "关于小说叙事视角的以下说法，哪一项完全符合英文叙事学共识？",
+     "o": [
+      "第一人称叙述者不等同于作者本人，且受限于自身认知；第三人称则根据镜头深浅分为全知、贴近有限与客观镜头三种主要模式",
+      "只要小说里用了 he 或 she，叙述者就自动拥有上帝全知视角",
+      "在贴近第三人称里，每句话换一个人物的内心想法会让故事更有沉浸感"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 精准概括本课核心框架：严格区分作者与叙述者，并按人称与镜头深度准确识别各类视角。",
+      "✗ 使用 he/she 也可能是贴近有限视角或纯客观镜头视角。",
+      "✗ 在贴近第三人称中无序跳换心理焦点属于 head-hopping，会严重破坏沉浸感。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "离课检测 2",
+     "t": "free",
+     "q": "用 2–3 句英文比较「第三人称全知视角（omniscient）」与「第三人称客观镜头视角（objective / camera-eye）」各自最适合营造什么样的文学效果。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "口语输出",
+     "t": "free",
+     "mode": "speak",
+     "q": "开口说 30–45 秒英文：挑一本你读过或熟悉的小说（英文或中文皆可），用今天学到的术语（如 first-person narrator、experiencing I、peripheral narrator、third-person omniscient 或 close third）简短分析它采用了什么视角，以及这个视角为什么让故事更动人。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天快查：像华生医生记录福尔摩斯探案那样，叙述者「我」并非故事真正主角而是身旁的见证人，这种视角称作？",
+      "o": [
+       "旁观见证型第一人称（first-person peripheral / witness narrator）",
+       "第三人称全知视角（third-person omniscient）",
+       "第二人称指令视角"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 准确无误：peripheral / witness narrator 借身旁见证人的有限视野，为真正主角保留神秘感与悬念。",
+       "✗ 华生使用的是第一人称 I，并非第三人称。",
+       "✗ 并非第二人称。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "隔天填空：补全贴近第三人称写作中需要避免的「视角乱跳」英文专业术语（带连字符的复合词，首字母为 h）：Jumping randomly from one character's thoughts to another's in the same scene is called _____.",
+      "ans": [
+       "head-hopping"
+      ],
+      "e": "head-hopping 指在有限第三人称的同一场景里毫无章法地在不同人物内心之间跳来跳去，会破坏读者的心理代入感。"
+     },
+     {
+      "t": "c",
+      "q": "隔天辨析：读一段第三人称英文小说时，怎样最快区分它是「有限视角（limited）」还是「客观镜头视角（objective）」？",
+      "o": [
+       "看叙述者是否直接进入了一位人物的内心想法与感受：进入一人内心是有限视角，完全不进任何人内心、只写外部动作和对话是客观镜头视角",
+       "看句子是不是都用过去时",
+       "看段落长度是否超过五百词"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 抓住了最核心的分水岭：心理透视深度（1 人 vs. 0 人）。",
+       "✗ 两种视角都可以用过去时或现在时。",
+       "✗ 与段落长度无关。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周复盘：为什么说简·奥斯汀《傲慢与偏见》的开篇句 \"It is a truth universally acknowledged...\" 是第三人称全知视角的典范？",
+      "o": [
+       "叙述者站在故事之外高空俯瞰整个社会，以冷静反讽的权威口吻评论人性，这是单一局限人物无法拥有的宏观视野",
+       "因为句子里出现了第一人称 I",
+       "因为句子只描写了人物的肢体动作而没有任何评论"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 精准到位：高空俯瞰加优雅反讽的普遍断言，正是全知叙述者的标志性魅力。",
+       "✗ 原句并未出现第一人称 I。",
+       "✗ 恰恰相反，全句就是一句高度凝练的叙述者评论。"
+      ]
+     },
+     {
+      "t": "tr",
+      "q": "一周复盘翻译：把「在第一人称小说里，叙述者永远不能直接读懂他人的秘密想法，只能从对方的神情和沉默里去猜。」译成地道英文。",
+      "sample": "In first-person fiction, the narrator can never directly read another character's secret thoughts and can only guess from their expressions and silence.",
+      "keys": [
+       "first-person",
+       "narrator"
+      ],
+      "e": "first-person fiction / narrator 搭配 read another character's secret thoughts，精准概括第一人称认知边界。"
+     },
+     {
+      "t": "c",
+      "q": "一周复盘综合判断：下面哪一组「叙事视角 × 典型效果」配对全部准确？",
+      "o": [
+       "第一人称回忆体（时间差与自我反思）／ 贴近第三人称（心理深度兼顾换场灵活）／ 客观镜头视角（冷峻留白与潜台词张力）",
+       "第一人称（可随意进入十个路人内心）／ 第三人称全知（严禁发表任何评论）／ 客观镜头（大段直白心理独白）",
+       "旁观见证型第一人称（提前剧透所有推理答案）／ 视角乱跳（提升文学沉浸感）"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 三组叙事视角与其核心美学效果全部精准对应。",
+       "✗ 三项特征全部说反了。",
+       "✗ 见证型视角旨在保留悬念，视角乱跳则会破坏沉浸感。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.1.2",
+   "title": "自由间接引语：叙述里混进人物的声音",
+   "en": "Free Indirect Discourse: Blending Character Voice into Narration",
+   "goal": "系统掌握英语小说核心叙事技巧——自由间接引语（Free Indirect Discourse），分清直接引语、间接引语与自由间接引语在人称、时态、时空指示词与感叹语气上的语法特征，读懂经典作家如何借它同时制造亲密共情与细腻反讽，并能把普通心理汇报改写成自然的自由间接引语。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "先回顾上一课的第三人称视角：在「贴近第三人称有限视角」（close third-person limited）里，叙述者最显著的特点是什么？",
+     "o": [
+      "虽然使用 he/she 讲述，但镜头紧贴单一人物的感官、偏见与情绪，叙述语言常染上该人物的口吻",
+      "叙述者必须像法庭速记员一样完全客观，不允许流露任何人物情绪",
+      "叙述者每一段都要切换到不同人物的内心，以便展示所有人的秘密"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 记得很准：贴近第三人称有限视角保留了 he/she 的外壳，却把感知和评价权交给单一人物，这正是今天要学的自由间接引语最常生长的土壤。",
+      "✗ 只写外在动作不写内心的是客观镜头视角，而不是贴近有限视角。",
+      "✗ 在同一场景里随意切换不同人物内心会造成视角乱跳，违背有限视角原则。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "再回顾英语语法里的间接引语（reported speech）：把直接思考 She thought, \"I will leave tomorrow.\" 改成标准间接引语时，通常要怎么变化？",
+     "o": [
+      "去掉引号，保留引导词 thought，人称 I 变 she，will 变 would，tomorrow 通常改为 the next day",
+      "保留引号，但把动词 will 改成过去式 would，其余所有词保持不变",
+      "去掉引号和 thought，直接把原句原封不动地照抄进叙述段里"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 语法功底扎实：标准间接引语需要引导动词、去掉引号，并且把人称、时态和时间指示词全部向叙述者的过去时间轴后移。",
+      "✗ 保留引号属于直接引语，不能在引号内随意篡改人物原话的时态。",
+      "✗ 如果只去引号和 thought 却不调整人称和时态，就会变成直白的内心独白，而不是标准间接引语。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "先看三句不同写法的对比",
+     "t": "c",
+     "lines": [
+      [
+       "1. Direct thought (仿写): She looked at the rainy street and thought, 'Why did I come here today? What a waste of time!'",
+       "1. 直接内心引语（仿写）：她望着雨中的街道心想：「我今天为什么要来这里？真是浪费时间！」"
+      ],
+      [
+       "2. Indirect thought (仿写): She looked at the rainy street and wondered why she had come there that day, thinking it was a waste of time.",
+       "2. 间接内心引语（仿写）：她望着雨中的街道，纳闷自己那天为什么要到那里去，觉得这真是浪费时间。"
+      ],
+      [
+       "3. Free indirect discourse (仿写): She looked at the rainy street. Why had she come here today? What a waste of time!",
+       "3. 自由间接引语（仿写）：她望着雨中的街道。她今天干嘛要来这儿呢？真是白费工夫！"
+      ]
+     ],
+     "q": "细读第 3 句自由间接引语，它在形式上最耐人寻味的地方在哪里？",
+     "o": [
+      "既没有引号也没有 she thought，用着第三人称和过去完成时，却保留了人物自己的问句、感叹句以及 here/today 等当下视角词",
+      "它把人称改回了第一人称 I，同时把所有动词都改成了一般现在时",
+      "它比第 2 句更像客观新闻报道，彻底抹去了人物的抱怨情绪"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓住了核心机制：第 3 句在语法骨架上属于叙述者（she + had come），在语气、标点和时空感受上却属于人物（Why...? / here / today / What a waste!），两道声音完美叠在了一起。",
+      "✗ 第 3 句依然使用 she 和过去完成时 had come，并没有改回第一人称或现在时。",
+      "✗ 恰恰相反，第 3 句比第 2 句更鲜活、更贴近人物当下的烦躁情绪。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "再读两段经典公版小说里的真实笔法",
+     "t": "c",
+     "lines": [
+      [
+       "Virginia Woolf, Mrs Dalloway (1925): 'Mrs. Dalloway said she would buy the flowers herself.' ... 'What a lark! What a plunge!'",
+       "弗吉尼亚·伍尔夫《达洛维夫人》（1925）：「达洛维夫人说她自己去买花。」……「多么痛快！多么畅快地纵身一跃！」"
+      ],
+      [
+       "James Joyce, The Dead (1914): 'Lily, the caretaker's daughter, was literally run off her feet.'",
+       "詹姆斯·乔伊斯《死者》（1914）：「看门人的女儿莉莉简直忙得脚不沾地。」"
+      ]
+     ],
+     "q": "在乔伊斯《死者》开篇这句里，为什么文学评论家特别指出 literally run off her feet 是自由间接引语的经典例子？",
+     "o": [
+      "因为冷静的叙述者不会把 literally 用作夸张口语，这个带着夸张感的口语短语其实是从女仆莉莉自己的日常腔调里渗进叙述句里的",
+      "因为莉莉当时真的摔倒在楼梯上，叙述者在做严谨的医学事实记录",
+      "因为这句话使用了双引号，属于标准的直接对话引用"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 洞察敏锐：字面上「脚离开地面」并不成立，用 literally 来加强夸张正是莉莉这样年轻女仆的日常口吻；乔伊斯没加引号，却让人物的腔调悄悄接管了叙述者的措辞。",
+      "✗ 这里并不是字面意义的摔倒，而是表达宴会前招待客人的极度忙碌。",
+      "✗ 原句在小说里是一句不带引号的第三人称叙述，并非直接对话。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "act": "精讲一",
+     "t": "lecture",
+     "title": "自由间接引语的语法密码：双重声音如何同框",
+     "beats": [
+      {
+       "say": "学英文小说阅读时，你一定遇到过这种神奇的句子：明明是第三人称叙述，没有引号，也没有写「她心想」，可读着读着，你却清清楚楚听见人物自己在心里嘀咕、抱怨甚至欢呼。这种把叙述者的声音和人物的内心声音叠在同一句话里的技法，英文叫 Free Indirect Discourse，简称 FID，中文常译作「自由间接引语」或「自由间接体」。它最早在简·奥斯汀笔下走向成熟，后来成为现当代英语小说最核心的心理叙事武器。要真正读懂它，得先拆开它的语法密码。",
+       "note": "核心术语：Free Indirect Discourse / Free Indirect Style（自由间接引语），又称「双声话语」（dual voice），指第三人称叙述不借引号与引导动词，直接融入人物的内心语气与判断。",
+       "ex": [
+        [
+         "Direct (仿写): He thought, 'I must finish this letter tonight.'",
+         "直接引语（仿写）：他心想：「我今晚必须写完这封信。」",
+         "带引导动词与引号，用第一人称与现在时"
+        ],
+        [
+         "Indirect (仿写): He thought that he had to finish that letter that night.",
+         "标准间接引语（仿写）：他心想那天晚上自己必须把那封信写完。",
+         "去掉引号但保留 thought that，时态与时间词全部后移"
+        ],
+        [
+         "FID (仿写): He must finish this letter tonight.",
+         "自由间接引语（仿写）：他今晚非把这封信写完不可。",
+         "去掉引导词，保留第三人称，却直接保留人物当下的 tonight 与紧迫感"
+        ]
+       ]
+      },
+      {
+       "say": "自由间接引语为什么既叫「自由」又叫「间接」？所谓「间接」，指的是它依然忠实守住第三人称叙述的语法外壳：主语保持 he 或 she，绝不突然切回第一人称 I；动词时态依然跟着主叙述走，通常是过去时、过去将来时或过去完成时，比如 would、could、had done。而所谓「自由」，指的是它彻底挣脱了 he thought that 或 she wondered whether 这类报告框架的束缚。报告壳子一拿掉，人物自己的问句语序、感叹句、自我打断和口语词就获得了直接登场的自由，读起来既连贯又鲜活。",
+       "ex": [
+        [
+         "FID with question (仿写): Why had she agreed to this foolish dinner?",
+         "疑问句型自由间接引语（仿写）：她干嘛要答应这场愚蠢的晚宴呢？",
+         "保留过去完成时疑问语序，不加 she wondered"
+        ],
+        [
+         "FID with exclamation (仿写): What a dreadful room it was!",
+         "感叹句型自由间接引语（仿写）：这房间真是糟透了！",
+         "感叹句直接进入第三人称叙述，情绪扑面而来"
+        ]
+       ]
+      },
+      {
+       "say": "这里有一个非常关键、很多中国读者容易漏掉的识别信号，叫「时空指示词错位」。按照中学英语课本里的标准间接引语规则，只要主句是过去时，现在（now）就得改成当时（then），明天（tomorrow）要改成第二天（the next day），今晚（tonight）改成那天晚上（that night），这里（here）改成那里（there）。可在自由间接引语里，作家偏偏把过去时动词和「当下指示词」配在一起，写出像 Tomorrow would settle everything 或 Now, at last, he could breathe 这样的句子。过去时提醒你故事正在被讲述，而 tomorrow 和 now 又把你直接拉回人物此刻的心跳现场。",
+       "note": "语法公式：叙述者负责「人称（he/she）＋ 时态（过去时/过去完成时）」，人物负责「当下指示词（now/today/tomorrow/tonight/here/this）＋ 语气（疑问/感叹/情态词）」。",
+       "ex": [
+        [
+         "FID with 'tomorrow' (仿写): Tomorrow would settle everything, once and for all.",
+         "过去时配 tomorrow（仿写）：明天就能一劳永逸地把一切解决。",
+         "would（过去将来）＋ tomorrow（当下视角词）是典型双声错位"
+        ],
+        [
+         "FID with 'now' (仿写): Now, at last, he could breathe.",
+         "过去时配 now（仿写）：现在，他总算能喘口气了。",
+         "now 配 could 让读者身临其境体验松一口气的瞬间"
+        ]
+       ]
+      },
+      {
+       "say": "除了时空指示词错位，还有一类极隐蔽却极其传神的信号，就是「主观情态副词与口语渗入」。冷静客观的全知叙述者通常只陈述事实，不会动不动说 surely（肯定吧）、of course（当然了）、perhaps（也许吧）或 typical（真是一贯如此）。可人物在心里自我安慰、心存侥幸或暗自抱怨时，最爱把这些副词挂在嘴边。比如 Surely they would not notice one missing coin，单看语法是陈述句，可句首一个 surely 立刻泄露了人物提心吊胆的侥幸心理；又比如乔伊斯《死者》开篇写女仆莉莉 was literally run off her feet，冷静旁白绝不会把 literally 当夸张口语用，正是莉莉自己的日常腔调悄悄渗进了叙述句里。",
+       "ex": [
+        [
+         "FID with 'surely' (仿写): Surely they would not notice one missing coin.",
+         "情态副词 surely 流露侥幸心理（仿写）：他们肯定不会注意到少了一枚硬币吧。",
+         "surely 暴露人物一厢情愿的心理防线"
+        ],
+        [
+         "FID with 'of course' (仿写): Of course, she had been right from the start.",
+         "of course 流露人物的固执自得（仿写）：当然了，她打一开始就是对的。",
+         "主观判断词悄悄替代客观叙述"
+        ],
+        [
+         "James Joyce, The Dead (1914): 'Lily, the caretaker's daughter, was literally run off her feet.'",
+         "乔伊斯《死者》（1914）：「看门人的女儿莉莉简直忙得脚不沾地。」",
+         "经典公版原句：人物口语腔调渗入第三人称叙述"
+        ]
+       ]
+      },
+      {
+       "say": "此外，标点与短语碎片也是自由间接引语的重要帮手。现实中人在脑海里说话时，常常突然打断自己、反悔、吐槽或发出短促感叹。像伍尔夫在《达洛维夫人》里写 What a lark! What a plunge!，或者在仿写里写 The train was late again — typical! 以及 No, she would not cry; not in front of them.，这些破折号、分号、否定词 No 和零碎短评，全都不需要加引号，却把人物的呼吸节奏、咬牙坚持和满肚子牢骚直接端到读者面前。",
+       "ex": [
+        [
+         "Virginia Woolf, Mrs Dalloway (1925): 'What a lark! What a plunge!'",
+         "伍尔夫《达洛维夫人》（1925）：「多么痛快！多么畅快地纵身一跃！」",
+         "经典公版原句：无引导动词的感叹句直接呈现人物喜悦"
+        ],
+        [
+         "FID with colloquial idiom (仿写): The train was late again — typical!",
+         "口语短评渗入叙述（仿写）：火车又晚点了——真是一贯如此！",
+         "破折号后接口语短评 typical!，瞬间带出抱怨口吻"
+        ],
+        [
+         "FID with self-interruption (仿写): No, she would not cry; not in front of them.",
+         "自我打断式自由间接引语（仿写）：不行，她不会哭的；至少不在他们面前哭。",
+         "No 与分号补充把人物克制泪水的心理过程演活"
+        ]
+       ]
+      },
+      {
+       "say": "把初学者读、写自由间接引语最容易踩的三个坑集中排雷：第一条是在第三人称自由间接引语里突然滑回第一人称 I，破坏了双声叙事的语法外壳；第二条是把标准间接引语的引导词 that 和直接问句语序混在一起，写出既不规范也不自由的夹生句；第三条是阅读时缺乏警惕，把自由间接引语里人物的主观偏见误当成作者本人的客观盖章事实。对照下面三组示例，精准纠偏。",
+       "bad": [
+        [
+         "She stood by the window. Why did I say that to him? (在第三人称自由间接引语里突然冒出第一人称 I)",
+         "She stood by the window. Why had she said that to him?",
+         "自由间接引语必须守住第三人称和过去时骨架；突然切回 I 会变成直接内心独白，若没加引号或斜体容易让读者困惑。"
+        ],
+        [
+         "He wondered that why would she leave tomorrow? (把间接引语引导词和直接问句语序混在一起)",
+         "Why would she leave tomorrow? 或 He wondered why she would leave the next day.",
+         "要么去掉引导词写成自由间接引语 Why would she leave tomorrow?，要么保留引导词并用陈述语序。"
+        ],
+        [
+         "把自由间接引语里人物的偏见当作作者本人的客观真理来引用（例如以为人物想的 'Of course he was a liar' 就是作者盖章的事实）",
+         "先识别该句属于人物视角，再对照人物的实际处境与其他线索判断是否带有偏见或反讽",
+         "自由间接引语里的话带着人物的主观滤镜，往往正是作者埋设认知偏差和戏剧反讽的地方。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：如果句子里既没有引号，也没有 she thought，我怎么知道这句话是叙述者的客观判断，还是人物自己的主观想法呢？好问题！实战阅读中可以用三步快速自检：第一看措辞温度，它像冷静旁白还是像人物自己的口癖或夸张口吻；第二看上下文锚点，前一句是否刚给了人物的视线、听觉或动作停顿；第三看有没有反问、感叹、当下指示词或「理所当然」式的自辩。一旦这三样出现其一，就说明镜头已经稳稳贴进了人物的脑袋里。",
+       "note": "阅读自检三问：① 措辞像冷静旁白还是像人物口癖？② 前一句是否刚给了人物的视线或动作锚点？③ 句子里是否藏着当下指示词、反问、感叹或自我辩护？",
+       "pause": {
+        "t": "c",
+        "q": "快速验证一下：下面哪一句最典型地运用了自由间接引语？",
+        "o": [
+         "He stared at the locked gate. Tomorrow was supposed to be his fresh start — what a joke!",
+         "He stared at the locked gate and thought that the next day had been supposed to be his fresh start.",
+         "He stared at the locked gate and whispered, 'Tomorrow is supposed to be my fresh start.'"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 判断准确：保留第三人称 his 与过去时 was，却融入了人物的当下词 Tomorrow 和强烈感叹 what a joke!，没有任何引导动词或引号。",
+         "✗ 这句使用了 thought that 且将时间后移为 the next day，属于规整的标准间接引语。",
+         "✗ 这句带引号且使用第一人称 my 与现在时 is，属于直接引语。"
+        ]
+       }
+      },
+      {
+       "say": "精讲一用三句话收住：第一，自由间接引语的语法骨架是第三人称与过去时，同时卸下引导动词与引号，释放人物的真实语气。第二，抓住「过去时配当下指示词（now/today/tomorrow）」「情态副词（surely/of course）」「疑问与感叹」三大信号，就能一眼识破双声同框。第三，写作时守住人称与时态一致，阅读时分清人物滤镜与作者立场。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在英语小说中，为什么 Now she would finally be free 这类把 now 和过去将来时 would 配对的句子不是语法错误？",
+       "o": [
+        "因为自由间接引语刻意把叙述者的过去时态与人物此刻的当下指示词叠在一起，营造身临其境的心理贴近感",
+        "因为英文里的 now 本来就只能和过去时连用，不能和现在时连用",
+        "因为 would 在这里表示过去常常，和自由间接引语无关"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 完全吃透了：时态属于讲述层，指示词属于体验层，这种错位正是自由间接引语的标志性特征。",
+        "✗ now 在日常语法里最常与现在时连用，配过去时是叙事文学的特殊用法。",
+        "✗ 这里的 would 表示站在人物当下望向未来的「就要」，并非习惯动作。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "如果把 She thought that he was surely mistaken 改成更有画面感和贴近感的自由间接引语，哪一项最到位？",
+       "o": [
+        "Surely he was mistaken.",
+        "She thought, 'Surely he is mistaken.'",
+        "She was of the opinion that he had made a mistake."
+       ],
+       "a": 0,
+       "why": [
+        "✓ 干净利落：拿掉 She thought that，把体现人物主观推测的副词 surely 推到句首，同时保留 he was 的第三人称过去时外壳。",
+        "✗ 这是带引号的直接内心引语，而不是自由间接引语。",
+        "✗ 这句不仅保留了报告框架，还用官僚腔把人物的鲜活语气稀释掉了。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "act": "精讲二",
+     "t": "lecture",
+     "title": "共情与反讽的两副面孔：奥斯汀、伍尔夫与乔伊斯怎么用它",
+     "beats": [
+      {
+       "say": "弄清语法外壳之后，我们进入真正迷人的文学层面：作家费尽心思把叙述者和人物的两道声音混在一起，到底能做到什么普通叙述做不到的事？答案藏在一枚硬币的两面——一面是「深度共情」，另一面是「不动声色的反讽」。因为两道声音同处一句，叙述者只要贴得够近，读者就能直接钻进人物的喜怒哀乐；可只要叙述者在措辞分寸里悄悄留出一丝缝隙，读者又能同时退后一步，看清人物浑然不觉的盲点与荒唐。",
+       "note": "双重文学效果：近距贴合带来共情（empathy / intimacy），隐性抽离带来反讽（irony / distance）；同一技巧能在两者之间无痕滑动。",
+       "ex": [
+        [
+         "Empathy through panic (仿写): The footsteps stopped outside the door. Don't breathe. Just don't move a muscle.",
+         "紧张共情仿写：脚步声在门外停住了。别出声，一根手指也别动。",
+         "镜头紧贴人物的窒息瞬间，制造高度代入感"
+        ],
+        [
+         "Irony through pomposity (仿写): A man of his standing could scarcely be expected to wait in line like a common clerk.",
+         "自大反讽仿写：像他这样有身份的人，怎么能指望他和普通小职员一样排队呢。",
+         "顺着人物的傲慢口吻叙述，反而把自负暴露无遗"
+        ]
+       ]
+      },
+      {
+       "say": "先细看反讽这一面，简·奥斯汀是英语文学史上把自由间接引语推向巅峰的先驱。在《爱玛》（1815）开篇，她写爱玛「美貌、聪慧、富有，家境安逸，性情愉悦，活了将近二十一岁，几乎没遇过什么烦心事」。表面上看是客观赞美，可紧接着整本书里，爱玛对自己做媒本事的盲目自信、对自己高人一等眼光的沾沾自喜，不断渗进第三人称叙述里。奥斯汀从不跳出来板着脸训斥爱玛虚荣，只是用端庄优雅的叙述口吻顺着爱玛的逻辑往下说，让读者在会心一笑中看穿她的自欺。",
+       "ex": [
+        [
+         "Jane Austen, Emma (1815): 'Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived nearly twenty-one years in the world with very little to distress or vex her.'",
+         "简·奥斯汀《爱玛》（1815）：「爱玛·伍德豪斯美貌、聪慧、富有，家境安逸，性情愉悦，似乎集世间最美好的福气于一身；活了将近二十一岁，几乎没有什么事曾令她烦恼或气恼。」",
+         "经典公版原句：温和端庄的叙述中暗埋反讽伏笔"
+        ],
+        [
+         "Austen-style ironic FID (仿写): Naturally, everyone in the room would appreciate her guidance, once they saw how sensible it was.",
+         "奥斯汀式反讽仿写：等屋里的人看出她的指点多么明智，大家自然都会感激她的。",
+         "Naturally 顺着人物自得心理往下推，反讽感自然浮现"
+        ],
+        [
+         "Austen-style self-deception (仿写): It was not vanity at all; it was merely a clear-eyed recognition of her own taste.",
+         "奥斯汀式自我辩护仿写：这压根不是虚荣，只不过是对自己品味的清醒认知罢了。",
+         "用看似理性的措辞包装虚荣，制造精妙喜剧反差"
+        ]
+       ]
+      },
+      {
+       "say": "再看共情与抒情流动这一面。到了二十世纪初，弗吉尼亚·伍尔夫在《达洛维夫人》（1925）里把自由间接引语变成了捕捉光影与心跳的魔术棒。开篇第一句 Mrs. Dalloway said she would buy the flowers herself 还是沉稳的第三人称转述，没隔几行，叙述就轻盈地滑进了 What a lark! What a plunge! ——那是克拉丽莎推开法式落地窗、迎面撞上伦敦六月清晨微风时的生命喜悦。没有生硬的「她感到很快乐」，读者像坐上滑翔伞一样，直接滑进了她的感官与记忆。",
+       "ex": [
+        [
+         "Woolf-style lyrical FID (仿写): How bright the street looked after the shower! Every shop window seemed to be winking at her.",
+         "伍尔夫式抒情仿写：阵雨过后，街道显得多么明亮！每扇橱窗仿佛都在朝她眨眼。",
+         "外景被人物明快的心情彻底染色"
+        ],
+        [
+         "Emotional shift mid-sentence (仿写): He opened the envelope with steady hands — and oh, the relief that flooded his chest!",
+         "句中滑入情绪仿写：他用稳当的手拆开信封——啊，涌上胸口的那阵如释重负！",
+         "前半句客观动作，破折号后立刻滑入真挚共情"
+        ]
+       ]
+      },
+      {
+       "say": "詹姆斯·乔伊斯则开辟了第三条路径：把人物所属阶层、年龄和地域的日常口语悄悄渗进叙述，批评家休·肯纳甚至专门给它起了个名字，叫「查尔斯叔叔原则」（Uncle Charles Principle）。人物未必在激烈感叹或自问，甚至可能只是一个平静的陈述句，但叙述者借用了这个人物平时最爱说的套话、口癖和价值判断，比如 Mr. Byrne was a proper gentleman, no doubt about it，或者 A brown coat in July? Well, some people simply had no sense of occasion。不用大段人物介绍，读者三句话就摸清了这个人的见识、脾气和生活圈层。",
+       "ex": [
+        [
+         "Joyce-style idiom bleed (仿写): Mr. Byrne was a proper gentleman, no doubt about it, even if his boots could use a polish.",
+         "乔伊斯式口语渗透仿写：伯恩先生是个体面绅士，这毫无疑问，哪怕他的靴子确实该擦一擦了。",
+         "proper gentleman、no doubt about it 透出市井街坊口吻"
+        ],
+        [
+         "Social judgment in FID (仿写): A brown coat in July? Well, some people simply had no sense of occasion.",
+         "旁观挑剔仿写：七月天穿棕色大衣？好吧，有些人就是一点场合感也没有。",
+         "借 Well 与挑剔评价刻画爱讲究礼数的旁观者性格"
+        ]
+       ]
+      },
+      {
+       "say": "在具体的心理戏剧场景里，自由间接引语还能精准演出猜疑、懊悔、妥协等细腻情绪波动。比如写猜疑：Why was she smiling like that? She knew something; she had to know. 短促追问加分号递进，把坐立不安演得淋漓尽致；写懊悔：Five minutes earlier, and he would have caught the ferry. Five miserable minutes! 重复核心数字配合感叹，胜过十句「他非常后悔」；写无奈妥协：Very well, then. If nobody wanted to listen, he would keep his peace. 淡淡两句，透出压抑许久的委屈与退让。",
+       "ex": [
+        [
+         "Suspicion in FID (仿写): Why was she smiling like that? She knew something; she had to know.",
+         "猜疑心理仿写：她干嘛那样笑？她肯定知道什么；她一定知道。",
+         "从疑问滑向偏执笃定，心理推进极快"
+        ],
+        [
+         "Regret in FID (仿写): Five minutes earlier, and he would have caught the ferry. Five miserable minutes!",
+         "懊悔心理仿写：只要早五分钟，他就能赶上渡轮。就差这该死的五分钟！",
+         "重复 Five minutes 强化挥之不去的懊恼"
+        ],
+        [
+         "Quiet resignation in FID (仿写): Very well, then. If nobody wanted to listen, he would keep his peace.",
+         "平静妥协仿写：那好吧。既然没人想听，他闭嘴就是了。",
+         "Very well, then 带出人物忍气吞声的口吻"
+        ],
+        [
+         "Anchor + FID + Pullback (仿写): Clara set down her teacup. Could he really have forgotten the date? Across the garden, a crow lifted from the fence.",
+         "进出节奏示范（仿写）：克拉拉放下茶杯。他难道真的忘了日子吗？花园那头，一只乌鸦从篱笆上振翅飞起。",
+         "动作锚点 → 自由间接引语 → 外景收束的经典三步结构"
+        ]
+       ]
+      },
+      {
+       "say": "运用自由间接引语写段落时，最容易出现三个节奏与分寸上的毛病：第一是在整段里堆满感叹号和反问句，却没有任何外在动作或空间锚点，让读者悬在半空觉得吵闹；第二是明明已经写出了漂亮的自由间接引语，却又画蛇添足地补上多余的心理标签（如 she asked herself anxiously），把好不容易营造出的沉浸感打破；第三是误以为自由间接引语只能用来嘲讽人物，忘了它同样擅长传递克制而深沉的共情。看清下面三组对比，就能避开这些弯路。",
+       "bad": [
+        [
+         "在整整一段里堆砌五六个感叹句和反问句，完全没有外在动作或感官锚点",
+         "用简短的外在动作句（如放下杯子、推开窗、听见脚步）夹住两三句自由间接引语，张弛有度",
+         "没有外在支点，读者会失去空间感，自由间接引语也会变成干瘪的情绪宣泄。"
+        ],
+        [
+         "在自由间接引语里依然硬塞多余的心理标签（例如 Why had he lied to her? she asked herself anxiously.）",
+         "Why had he lied to her?",
+         "既然已经用问句和语气把焦虑演出来了，再补一句 she asked herself anxiously 反而把沉浸感打破了。"
+        ],
+        [
+         "误以为自由间接引语只能用来讽刺人物，不能表达真诚的悲伤或喜悦",
+         "根据人物处境与措辞温度灵活运用：既可写奥斯汀式的温和讽刺，也可写伍尔夫式的真挚共情",
+         "反讽还是共情，不取决于技巧本身，而取决于人物的想法与现实处境之间有没有落差。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然自由间接引语这么好用，是不是整篇小说从头到尾都写自由间接引语最好呢？恰恰相反！高明的作家都很懂得「进出节奏」。如果一直黏在人物的感叹和自问里，文章会显得浮躁、没有画面支点；最稳妥的办法是采用三步呼吸结构：先用一句简洁冷静的外在动作把读者稳在现场（比如她放下茶杯、他盯着锁着的铁门），再滑进两三句自由间接引语放出内心声音，最后用一句平静的外景或环境声响拉回距离。一进一出，文字既有温度又有余韵。",
+       "note": "经典写作节奏：外在动作锚点（anchoring action）→ 滑入自由间接引语（心理与声音）→ 回到感官细节或客观收束（pulling back）。",
+       "pause": {
+        "t": "c",
+        "q": "细读这句仿写：A man of his standing could scarcely be expected to wait in line like a common clerk. 这里的自由间接引语主要制造了哪种效果？",
+        "o": [
+         "细腻的反讽——叙述者表面顺着他的傲慢口吻说话，反而把他的自负暴露无遗",
+         "纯粹的客观赞美——说明叙述者真心认为他不该排队",
+         "紧张的悬疑氛围——暗示队里藏着危险人物"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 读得很准：of his standing、scarcely be expected、common clerk 全是这个人物脑子里端架子的措辞，叙述者不加点评地借来一用，讽刺感自然浮现。",
+         "✗ 如果把这种浮夸口吻当成叙述者的真心赞美，就错过了奥斯汀式自由间接引语最妙的反讽层。",
+         "✗ 句中没有任何悬疑或危险线索，焦点全在人物的阶级优越感上。"
+        ]
+       }
+      },
+      {
+       "say": "精讲二用三句话收住：第一，自由间接引语是一枚双面硬币，贴近现实处境时产生深度共情，与现实出现认知落差时产生奥斯汀式的微妙反讽。第二，奥斯汀善用反讽，伍尔夫善用抒情滑动，乔伊斯善用市井口语渗入，三位大师展示了同一种技法的三种高度。第三，写作时务必讲究「动作锚点 → 滑入内心 → 外景收束」的进出节奏，让双声叙事张弛有度。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在伍尔夫《达洛维夫人》的开篇里，从 Mrs. Dalloway said she would buy the flowers herself 过渡到 What a lark! What a plunge!，这种写法最突出的文学作用是？",
+       "o": [
+        "让文本从平稳的外在转述无痕滑进人物扑面而来的感官喜悦，消除叙述者与人物之间的生硬隔阂",
+        "把小说从第三人称彻底改成了舞台剧本对白",
+        "故意制造语法混乱，让读者看不清谁在说话"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 感受准确：这种丝滑的进出正是现代主义小说用自由间接引语捕捉流动情绪的拿手好戏。",
+        "✗ 文本依然是小说散文叙述，并没有切换成剧本格式。",
+        "✗ 读者完全清楚那是达洛维夫人的内心感叹，这是精密的艺术控制而非混乱。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为了避免自由间接引语写得浮躁、缺少现场感，最推荐的段落结构是哪一种？",
+       "o": [
+        "先给一个具体外在动作或感官锚点，再滑入两三句自由间接引语，最后回到外景或平静细节收束",
+        "整段全部用感叹号和问号，不要出现任何动作描写",
+        "在每一句自由间接引语后面都加上 she thought to herself 以防读者误解"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 节奏感拿捏得很好：外在锚点稳住空间，自由间接引语打开内心，收束拉回余韵。",
+        "✗ 全段堆满感叹和反问很快会让读者疲劳，也丢失了叙事画面。",
+        "✗ 反复加 she thought to herself 会退回笨重的间接引语，破坏自由间接引语的灵动。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "act": "辨析",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "易混对比：直接内心引语 vs. 间接引语 vs. 自由间接引语",
+     "beats": [
+      {
+       "say": "很多同学学完自由间接引语后，在实际阅读和写作里还是容易把它和另外两种引语混在一起。我们先看「直接内心引语」（Direct Thought）：He thought, 'I will never forgive her.' 它的标志是有明确引导动词加引号或斜体，人称用第一人称 I，时态用人物当下的现在时或将来时。它的优点是干净利落、边界分明，像给想法打了一束聚光灯；缺点是如果频繁出现，引号和 he thought 会不断打断叙事流动，显得像在做笔录。",
+       "note": "直接内心引语：引导动词 + 引号/斜体 + 第一人称 + 现在/将来时；适合强调一句斩钉截铁的念头，但频繁使用易打断节奏。",
+       "ex": [
+        [
+         "Direct (仿写): She looked at the bill and thought, 'How can coffee cost this much today?'",
+         "直接内心引语（仿写）：她看着账单心想：「如今咖啡怎么会贵成这样？」",
+         "带引号、引导词与现在时 can，边界最分明"
+        ]
+       ]
+      },
+      {
+       "say": "再看「标准间接引语」（Indirect Thought）：He thought that he would never forgive her. 它去掉了引号，把人称改成 he，把 will 改成 would，有时还要把 today 改成 that day。它的好处是节省篇幅、适合快速概括一整段复杂的心理活动，或者在需要拉开冷静距离时使用。但它的短板同样明显：人物自己的语气、停顿、口癖和情绪温度几乎全被叙述者过滤掉了，读起来像第三方的会议纪要。",
+       "note": "标准间接引语：引导动词 + that/whether + 第三人称 + 时态与指示词全后移；适合高效概括，但会稀释人物的鲜活语气。",
+       "ex": [
+        [
+         "Indirect (仿写): She looked at the bill and wondered how coffee could cost so much that day.",
+         "标准间接引语（仿写）：她看着账单，纳闷那天咖啡怎么会卖得那么贵。",
+         "保留 wondered 且时间词后移为 that day，语气偏冷静"
+        ]
+       ]
+      },
+      {
+       "say": "最后看「自由间接引语」（Free Indirect Discourse）：He would never forgive her — not after tonight. 它取了前两者的精华：保留第三人称 he 和过去将来时 would，让文章维持连贯的第三人称流动，同时拿掉 he thought that，把人物自己的当下词 tonight、破折号停顿和咬牙切齿的语气原汁原味保留下来。三者没有高低贵贱之分：想快速交代背景用间接引语，想刻画一记重锤般的决心用直接引语，想让叙述与心灵水乳交融、甚至暗藏反讽，就交给自由间接引语。",
+       "note": "三选一原则：快速概括选间接引语；精准定格单句念头选直接引语；要沉浸流动、双声张力或隐性反讽，选自由间接引语。",
+       "ex": [
+        [
+         "FID (仿写): She looked at the bill. How could coffee cost this much today?",
+         "自由间接引语（仿写）：她看着账单。如今咖啡怎么能贵成这样？",
+         "拿掉 wondered，过去时 could 配当下词 today，声音鲜活"
+        ],
+        [
+         "Mixed rhythm (仿写): She paid without a word. Eight pounds for a lukewarm cup! Outside, the wind slapped her coat.",
+         "混合节奏示范（仿写）：她一言不发付了钱。一杯温吞咖啡居然要八英镑！门外，风拍打着她的外套。",
+         "外在动作与自由间接引语自然交织"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "如果你想快速用一句话概括主角整晚都在担心明天的面试、同时保持叙述者的冷静距离，不需要放大他当下的焦虑语气，最合适的是？",
+        "o": [
+         "标准间接引语（例如 He spent the evening worrying that he would fail the interview the next day.）",
+         "连续四五句带感叹号的自由间接引语",
+         "把整晚的内心独白全放进双引号里"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 选得恰当：标准间接引语最擅长高效压缩时间、概括心理状态并保持叙述者的冷静距离。",
+         "✗ 连续感叹的自由间接引语会把瞬间焦虑放大，不适合用来概括整晚。",
+         "✗ 把整晚想法都放进双引号会拖慢节奏，失去概括力。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "练习一：辨识信号",
+     "t": "c",
+     "q": "细读下面这段仿写，哪一句正式从「外在客观叙述」滑入了「自由间接引语」？\n(1) Nora folded the letter twice and slipped it into her pocket. (2) Her brother had always been careless with money. (3) Still, surely he could have written before borrowing the whole sum! (4) The kettle began to whistle behind her.",
+     "o": [
+      "第 (3) 句——Still 和 surely 以及感叹号明显带出了诺拉压不住的怨气与主观责备",
+      "第 (1) 句——折信和放进口袋属于人物的内心声音",
+      "第 (4) 句——水壶鸣笛是自由间接引语最典型的语法信号"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓得很准：第 (1) 句是外在动作锚点，第 (2) 句处于叙述与回忆的过渡带，第 (3) 句借 Still、surely 和感叹号让诺拉的声音彻底接管叙述，第 (4) 句再拉回外在听觉收束。",
+      "✗ 第 (1) 句是纯粹可见的外在身体动作，负责稳住场景空间。",
+      "✗ 第 (4) 句是环境声音细节，起到拉回叙事距离的收束作用。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "练习二：改写为自由间接引语",
+     "t": "rw",
+     "q": "把下面这句偏平淡的标准间接引语，改写成一句更鲜活的自由间接引语（去掉引导动词 she wondered，保留第三人称与过去完成时，可用疑问句并保留 today 或 here）：\n原句：She stood on the empty platform and wondered why she had trusted his promise that day.",
+     "ans": [
+      "She stood on the empty platform. Why had she trusted his promise today?",
+      "She stood on the empty platform. Why had she ever trusted his promise today?"
+     ],
+     "e": "改写的关键是先用第一句外在动作稳住场景，再拿掉 and wondered，把 that day 拉回人物当下的 today，并用过去完成时疑问句 Why had she trusted... 直接放出人物的懊恼语气。回看「自由间接引语的语法密码：双重声音如何同框」第 2 段和第 3 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "练习三：精准填空",
+     "t": "f",
+     "q": "补全下面这句奥斯汀式带反讽味的自由间接引语，在横线处填入一个最能体现人物「理所当然、自以为是」语气的常见情态副词（提示：s 开头，意为「当然、肯定」）：\nHe adjusted his silk cravat. ______ the committee would see at once that his proposal was superior.",
+     "ans": [
+      "Surely"
+     ],
+     "e": "Surely 放在自由间接引语句首，既不破坏第三人称和过去将来时 would，又能立刻暴露人物一厢情愿的笃定与自负，制造出细腻的反讽空间。回看「自由间接引语的语法密码：双重声音如何同框」第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "练习四：汉译英",
+     "t": "tr",
+     "q": "把下面这段中文翻译成带自由间接引语的英文（不要用 he thought 或引号，用外在动作开头，再用感叹句写出人物的嫌弃）：\n「他推开那扇生锈的门。真是个寒酸的地方！」",
+     "ans": [
+      "He pushed open the rusty door. What a shabby place it was!",
+      "He pushed open the rusty door. What a shabby place!"
+     ],
+     "e": "前句用简短的过去时动作 He pushed open the rusty door 建立空间锚点，后句不加任何心理汇报词，直接用 What a shabby place (it was)! 把人物当下的嫌弃融进第三人称叙述。回看「共情与反讽的两副面孔：奥斯汀、伍尔夫与乔伊斯怎么用它」第 4 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "微写作：写出双声段落",
+     "t": "write",
+     "n": 3,
+     "q": "请用英文写一个 4–6 句的小说场景段落（仿写），描写一个人物在宴会、车站或面试间外等待的瞬间。要求：\n1. 全段使用第三人称过去时，但至少包含 2 句不带引号、不带 he/she thought 的自由间接引语；\n2. 至少使用 1 处「过去时 + 当下指示词（now / today / tonight / here）」或情态副词（surely / of course）；\n3. 用「外在动作锚点 → 滑入自由间接引语 → 外在细节收束」的进出节奏来组织全段。"
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "自查与打磨",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面清单逐条检查你刚才写好的段落，删去多余的心理标签或误用的人称切换，然后给出打磨后的定稿：",
+     "checklist": [
+      "是否全程保持第三人称（he/she）与过去时骨架，没有不小心滑成第一人称 I？",
+      "自由间接引语部分是否彻底去掉了引号以及 he thought / she wondered 等引导框架？",
+      "是否真的带有该人物鲜明的语气（疑问、感叹、口语词或偏见），而不是平淡的客观说明？",
+      "段落开头和结尾是否有具体的外在动作或感官细节作为锚点与收束？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "出口检测",
+     "t": "c",
+     "q": "读下面两句仿写并判断：\nA. She checked her watch. Five minutes left — surely the train could not be cancelled tonight!\nB. She checked her watch and thought that there were five minutes left and the train could not be cancelled that night.\n关于 A 和 B 的比较，哪一项说法最准确？",
+     "o": [
+      "A 是自由间接引语，借碎片句、surely、tonight 和感叹号让焦急直接贴脸；B 是标准间接引语，语气更平缓、叙述距离更远",
+      "B 是自由间接引语，因为 B 的句子更长、语法更完整",
+      "A 有严重语法错误，因为 tonight 不能和过去时 could 同时出现在一句里"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 总结精准：A 拿掉引导框架并保留人物的当下时间词与感叹语气，B 则把人物的急躁全部收进叙述者的冷静转述里。",
+      "✗ 句子长短不是判断标准，是否去掉报告框架并保留人物声音才是关键。",
+      "✗ 过去时配当下指示词 tonight 恰恰是自由间接引语的经典标志，并非语病。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "反讽改写挑战",
+     "t": "free",
+     "q": "请写 2 句英文自由间接引语（仿写），表现一个其实并不擅长厨艺的人，却在心里笃定自己今晚做的菜一定会惊艳全场，让读者一眼看穿其中的奥斯汀式反讽。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "口头朗读与赏析",
+     "t": "free",
+     "mode": "speak",
+     "q": "请大声朗读你刚才在微写作中定稿的那段英文，读到自由间接引语部分时刻意放缓或加重人物的情绪语气；读完后用 2–3 句中文口头说明：你在哪一句滑进了人物内心，又靠哪一个词让读者听出了人物自己的声音。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "次日巩固：自由间接引语在语法上最核心的「混血」特征是什么？",
+      "o": [
+       "沿用叙述者的第三人称与过去时，却保留人物自己的问句、感叹、口吻以及 now/today/here 等当下指示词",
+       "把第三人称改成第一人称，但去掉所有标点符号",
+       "保留引号和 said，但把所有动词改为一般现在时"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 牢记了这个混血公式，以后读英美小说就能一眼认出双声叙事。",
+       "✗ 自由间接引语依然是第三人称，也不会去掉标点。",
+       "✗ 带引号和 said 属于直接引语，不是自由间接引语。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "次日填空：将标准间接引语 He wondered if she would call him that night 改写成更贴近人物焦急心态的自由间接引语，补全句尾的时间词：\nWould she call him ______?",
+      "ans": [
+       "tonight"
+      ],
+      "e": "把间接引语里的 that night 换回人物当下的 tonight，并去掉 He wondered if，就能立刻把读者拉进人物等待电话的焦灼时刻。回看「自由间接引语的语法密码：双重声音如何同框」第 3 段。"
+     },
+     {
+      "t": "c",
+      "q": "次日辨析：为什么乔伊斯在《死者》里写 Lily was literally run off her feet 常被当作自由间接引语的范例？",
+      "o": [
+       "因为 literally 的口语夸张用法属于女仆莉莉自己的腔调，悄悄渗进了第三人称叙述者的句子里",
+       "因为这句话里出现了第一人称代词 I",
+       "因为这句话是全书唯一一句使用过去时的句子"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 抓住了精髓：哪怕整句都是陈述句、没有感叹号，只要人物特有的口语或偏见渗进叙述措辞，就构成了自由间接引语。",
+       "✗ 原句使用第三人称 Lily 和 her，并未出现 I。",
+       "✗ 全篇小说主时态本来就是过去时，这不是原因。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周复习：下面哪一种场景最适合使用自由间接引语，而不是标准间接引语？",
+      "o": [
+       "既想贴近人物自我安慰的小心思，又想让读者敏锐察觉他其实在自欺欺人",
+       "需要用半句话迅速交代主角在巴黎度过了平静的三年",
+       "需要逐字记录法庭证人在听证会上的正式宣誓证词"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 运用得当：这种既贴近又暗藏反讽的双重张力，正是自由间接引语不可替代的强项。",
+       "✗ 跨度几年的快速概括更适合用简洁的标准叙述或间接引语。",
+       "✗ 正式证词需要逐字忠实呈现，应使用直接引语。"
+      ]
+     },
+     {
+      "t": "rw",
+      "q": "一周改写：把下面的标准间接引语改成带反问语气的自由间接引语（去掉 he thought that，保留过去时，把 that afternoon 改为 this afternoon）：\nHe stared at the rain and thought that he could not possibly walk five miles that afternoon.",
+      "ans": [
+       "He stared at the rain. How could he possibly walk five miles this afternoon?",
+       "He stared at the rain. Could he really walk five miles this afternoon?"
+      ],
+      "e": "先保留外在动作锚点 He stared at the rain，再把压抑的间接转述释放成过去时反问句并换上当下时间词 this afternoon，人物的无奈感就会立刻跳出来。回看「易混对比：直接内心引语 vs. 间接引语 vs. 自由间接引语」第 3 段。"
+     },
+     {
+      "t": "c",
+      "q": "一周综合：写作自由间接引语段落时，为了不让行文显得吵闹失焦，最稳妥的做法是？",
+      "o": [
+       "用简短的外在动作或感官细节作为开头锚点和结尾收束，把自由间接引语自然夹在中间",
+       "在每一句自由间接引语里都加入双引号，以免读者分不清",
+       "整段完全避免使用任何标点符号，模仿无停顿的独白"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 掌握了进出节奏：动作锚点稳住现实画面，中间滑入内心声音，结尾再轻轻拉回，文字既有沉浸感又有章法。",
+       "✗ 加上双引号就变成了直接引语，不再是自由间接引语。",
+       "✗ 自由间接引语依靠问号、感叹号和破折号传达语气，无标点独白属于另一类意识流手法。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.1.3",
+   "title": "不可靠叙述者",
+   "en": "The Unreliable Narrator: Reading Between the Lines",
+   "goal": "系统辨识英语小说中「不可靠叙述者」（Unreliable Narrator）的主要类型与语言破绽——包括过度辩解、前后矛盾、天真盲区与选择性隐瞒，读懂爱伦·坡、菲茨杰拉德与马克·吐温等经典公版文本里的叙事裂缝，并能写出一段暗藏弦外之音的第一人称自述。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "先回顾本单元第一课的核心区分：在第一人称小说里，叙述者「我」说的话是否自动代表作者本人的客观立场？",
+     "o": [
+      "不是——叙述者是作品内部的角色声音，他的记忆、偏见和自私都可能扭曲他讲述的事实",
+      "是的——只要小说用 I 来写，就说明作者在向读者作百分之一百诚实的自传汇报",
+      "只有第三人称叙述者会撒谎，第一人称叙述者不会隐瞒事实"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 记得很稳：把作者与叙述者分开，正是识破「不可靠叙述者」的前提。",
+      "✗ 第一人称往往恰恰是最容易夹带私心、偏见和自我美化的视角。",
+      "✗ 恰恰相反，不可靠叙述者最常以第一人称「我」的口吻登场，因为人最擅长替自己辩护。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "再回顾上一课的自由间接引语：当叙述句里出现人物一厢情愿的判断（如 Surely everyone admired him）时，读者为什么能嗅出反讽？",
+     "o": [
+      "因为人物的主观自我感觉与故事里的客观现实之间出现了明显落差",
+      "因为英语里只要出现 surely 就说明整句话是假话",
+      "因为作者在句末加了括号注释提醒读者不要相信"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓住了反讽的本质：主观认知与客观事实之间的裂缝，也是我们今天识别不可靠叙述者的核心探针。",
+      "✗ surely 只是表达主观笃定，是否反讽必须结合上下文的事实落差来判断。",
+      "✗ 成熟的小说从不用括号提醒，而是让细节自己露出马脚。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "先读两句最著名的「自证清白」式开篇",
+     "t": "c",
+     "lines": [
+      [
+       "Edgar Allan Poe, The Tell-Tale Heart (1843): 'True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?'",
+       "埃德加·爱伦·坡《泄密的心》（1843）：「没错！——紧张——我一直非常、非常可怕地紧张；可你凭什么说我疯了？」"
+      ],
+      [
+       "Edgar Allan Poe, The Tell-Tale Heart (1843): 'How, then, am I mad? Hearken! and observe how healthily—how calmly I can tell you the whole story.'",
+       "埃德加·爱伦·坡《泄密的心》（1843）：「那我怎么能算疯呢？听着！瞧瞧我能多么健全、多么冷静地把整件事讲给你听。」"
+      ]
+     ],
+     "q": "光是读完这两句开场白，读者为什么立刻会对这位叙述者的「冷静」起疑心？",
+     "o": [
+      "他嘴上拼命强调自己「健全、冷静」，可接连不断的破折号、重复强调、感叹号和质问语气本身就暴露了极度的亢奋与失控",
+      "因为他使用了过去完成时 had been，说明他记性不好",
+      "因为他没有报出自己的姓名和职业，说明他在编造科幻故事"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 嗅觉很敏锐：这就是典型的「此地无银三百两」——他声称的状态（calmly）和他的语言节奏（破碎、重复、激昂）迎面相撞，开篇两句就宣告了自己不可靠。",
+      "✗ 使用 had been 只是交代从过去持续到现在的状态，本身不是疯狂的证据。",
+      "✗ 匿名叙述者在短篇小说里很常见，真正暴露问题的是言行自相矛盾。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "再读一句更隐蔽、更体面的自我标榜",
+     "t": "c",
+     "lines": [
+      [
+       "F. Scott Fitzgerald, The Great Gatsby (1925): 'I am one of the few honest people that I have ever known.'",
+       "F·斯科特·菲茨杰拉德《了不起的盖茨比》（1925）：「我是我所认识的极少数诚实的人之一。」"
+      ]
+     ],
+     "q": "《了不起的盖茨比》的叙述者尼克语气斯文、自称最诚实，为什么很多读者读到后面仍把他视为某种「隐性不可靠叙述者」？",
+     "o": [
+      "越是郑重其事标榜自己「不评判、最诚实」的叙述者，越容易在无意识中用自己的阶层偏见和情感好恶替读者筛选信息",
+      "因为尼克在书里是个连字都不认识的文盲",
+      "因为这句话在语法上有错误，说明尼克英文不好"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 看透了表象：与爱伦·坡笔下明显的精神失控不同，尼克式的不可靠藏在体面、温和与自我标榜之下，需要读者在后续情节里逐一核对他的偏心与盲区。",
+      "✗ 尼克受过常春藤教育，表达流畅且富有修辞感，并非文盲。",
+      "✗ 这句话语法完全地道，问题出在人物的自我评价与实际行为之间存在耐人寻味的缝隙。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "act": "精讲一",
+     "t": "lecture",
+     "title": "不可靠叙述者的四大类型：他为什么说不准真相",
+     "beats": [
+      {
+       "say": "「不可靠叙述者」（Unreliable Narrator）这个术语由美国文学批评家韦恩·布斯在 1961 年的经典著作《小说修辞学》里正式提出，指的是叙述者讲述的事实、价值判断或因果解释，与作品背后隐含作者想让读者看清的真相产生了可察觉的偏差。初学者常以为不可靠叙述者就是「爱撒谎的坏人」，其实这种理解太窄了。在英语文学长廊里，不可靠的来源至少有四种截然不同的心理与认知机制，蓄意撒谎只是其中最浅的一层。",
+       "note": "核心定义：不可靠叙述者（Unreliable Narrator）并非仅指「蓄意说谎者」，而是泛指一切因精神、认知、情感或道德局限而导致讲述偏离真相的叙述者。",
+       "ex": [
+        [
+         "Edgar Allan Poe, The Tell-Tale Heart (1843): 'True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?'",
+         "爱伦·坡《泄密的心》（1843）：「没错！——紧张——我一直非常、非常可怕地紧张；可你凭什么说我疯了？」",
+         "经典公版原句：精神扭曲型不可靠叙述者的开篇自证"
+        ],
+        [
+         "F. Scott Fitzgerald, The Great Gatsby (1925): 'I am one of the few honest people that I have ever known.'",
+         "菲茨杰拉德《了不起的盖茨比》（1925）：「我是我所认识的极少数诚实的人之一。」",
+         "经典公版原句：体面克制却暗藏偏见的隐性不可靠叙述者"
+        ]
+       ]
+      },
+      {
+       "say": "第一种类型叫「精神扭曲型」（the madman / disturbed narrator），最经典的代表就是爱伦·坡的《泄密的心》。他并非存心编造假故事来骗人，而是深陷偏执妄想，把病态的杀意当成周密冷静的理智，把老人的普通病眼想象成令他浑身发冷的秃鹫之眼，甚至在警察来访时把自己的心跳幻听成地板下震耳欲聋的指控。读这类小说时，读者能清楚看见他逻辑严密的表面下早已崩塌的理性根基。",
+       "ex": [
+        [
+         "Over-protesting calm (仿写): I did not lose my temper — I merely raised my voice enough to clear the dust from the room.",
+         "过度辩解仿写：我并没有发脾气——我只不过稍微提高了点音量，好把屋里的灰震一震。",
+         "嘴上极力维持冷静人设，措辞却暴露情绪失控"
+        ],
+        [
+         "Hostile misreading of others (仿写): Everyone fell silent the moment I entered, clearly struck dumb with admiration.",
+         "误读他人反应仿写：我一进门，屋里所有人立刻鸦雀无声，显然是被钦佩之情震得说不出话。",
+         "把旁人的尴尬或恐惧扭曲成对自己的钦佩"
+        ]
+       ]
+      },
+      {
+       "say": "第二种类型叫「刻意隐瞒与自辩型」（the liar / self-justifier）。他精神完全正常，脑子清醒得很，但为了替自己开脱、保住体面或塑造光鲜人设，故意在讲述中做选择性剪辑：对自己不利的关键事实一笔带过，对自己的过错轻描淡写，把责任悄悄推给旁人甚至推给倒霉的家具。比如把偷走的表说成「借了三个冬天」，把争吵后对方换锁轻飘飘说成「好聚好散」，字里行间全是精明的自我粉饰。",
+       "ex": [
+        [
+         "Selective omission (仿写): We parted on the best of terms, though for some reason he changed the locks the very next morning.",
+         "选择性隐瞒仿写：我们是好聚好散的，尽管不知出于什么原因，他第二天一早就把门锁全换了。",
+         "刻意略去冲突，却无意漏出对方次日换锁的铁证"
+        ],
+        [
+         "Minimizing wrongdoing (仿写): It was hardly a theft — I simply borrowed the watch for three winters without troubling him with paperwork.",
+         "轻描淡写过错仿写：这哪算得上偷呢——我不过是把表借走了三个冬天，免得拿借条去烦他罢了。",
+         "用 simply borrowed 美化偷窃，借口荒唐得不攻自破"
+        ],
+        [
+         "Blame-shifting (仿写): If the vase had not been standing so arrogantly near the edge of the table, my elbow would never have touched it.",
+         "推卸责任仿写：要不是那个花瓶那么傲慢地摆在桌边，我的胳膊肘压根不会碰到它。",
+         "把自己的莽撞怪到「傲慢的花瓶」头上"
+        ]
+       ]
+      },
+      {
+       "say": "第三种类型叫「天真盲区型」（the naive narrator），常常由孩童、涉世未深的年轻人或初来乍到的局外人担任。代表人物是马克·吐温《哈克贝利·费恩历险记》（1884）里的哈克。他质朴善良，绝不想骗任何人，却因为年少无知和时代环境的灌输，真心以为帮黑奴吉姆逃跑是「犯罪下地狱」。读者却能透过他的天真眼睛，看穿当时蓄奴制度的荒谬与他本人超越世俗规则的赤子良知。这种不可靠既温暖又锋利。",
+       "ex": [
+        [
+         "Mark Twain, Adventures of Huckleberry Finn (1884): 'You don't know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain't no matter.'",
+         "马克·吐温《哈克贝利·费恩历险记》（1884）：「你要是没读过一本叫《汤姆·索亚历险记》的书，大概就不认识我；不过那也没啥要紧。」",
+         "经典公版原句：质朴鲜活的少年口吻建立起独特的天真视角"
+        ],
+        [
+         "Naive child narrator (仿写): Uncle Arthur is very generous; he always lets Mother pay for his train tickets so she feels useful.",
+         "天真儿童视角仿写：亚瑟舅舅大方得很；他总是让妈妈替他付火车票钱，好让妈妈觉得自己派得上用场。",
+         "孩子把大人的敷衍话当了真，成年读者一眼看穿占便宜"
+        ]
+       ]
+      },
+      {
+       "say": "第四种类型叫「体面偏见型」（the biased / self-deceiving observer），这是现代小说里最耐读也最难一眼看穿的一种。就像《了不起的盖茨比》里的尼克，他受过良好教育、说话温文尔雅、一开篇就郑重宣称自己「不轻易评判别人、是最诚实的人之一」。可读者顺着整本书读下去，会发现他其实一直在用自己的阶层品味、审美偏好和情感偏私替读者筛选镜头——对偏爱的人柔光滤镜，对厌恶的人冷嘲热讽。他连自己都骗过去了。",
+       "note": "四大类型速记：① 精神扭曲型（妄想失衡）；② 刻意自辩型（剪辑事实推责）；③ 天真盲区型（年少无知反衬世道）；④ 体面偏见型（温和优雅却暗藏双标）。",
+       "ex": [
+        [
+         "Self-deceiving observer (仿写): I never meddle in other people's marriages, which is why I only read her diary to make sure she was happy.",
+         "自欺式观察者仿写：我从不插手别人的婚姻，所以我偷看她的日记仅仅是为了确认她过得开心。",
+         "给自己不体面的越界行为贴上高尚关心的标签"
+        ],
+        [
+         "Self-contradiction (仿写): I scarcely remember her face now, except for the faint scar by her left eyebrow and the exact shade of her green scarf.",
+         "前后矛盾仿写：我现在几乎记不清她的脸了，只记得她左眉边那道淡淡的疤，还有她那条绿围巾确切的色调。",
+         "嘴上装云淡风轻，记忆细节却暴露深切执念"
+        ],
+        [
+         "Defensive address to reader (仿写): You may frown if you like, but any sensible person in my boots would have burned the letter too.",
+         "拉拢读者站队仿写：你爱皱眉就皱眉吧，但换作任何一个明事理的人站在我的位置，也会把那封信烧了的。",
+         "急于拉拢读者当共谋，反而暴露心虚"
+        ],
+        [
+         "Factual anchor vs. spin (仿写): The neighbours called the police twice that week, merely because they had no appreciation for late-night trumpet practice.",
+         "事实与辩解剥离仿写：邻居那周报了两次警，纯粹是因为他们不懂得欣赏深夜的小号练习。",
+         "「邻居报两次警」是真事实，「不懂欣赏」是荒唐辩解"
+        ]
+       ]
+      },
+      {
+       "say": "阅读和仿写不可靠叙述者时，有三个特别容易踩中的误区：第一是脸谱化，以为不可靠叙述者必然是坏人或疯子，从而错过了天真型与体面偏见型的精妙层次；第二是走向极端，一旦发现叙述者不可靠，就把文本里的全部事实一概推翻，脱离原文凭空脑补阴谋论；第三是在自己创作时忍不住让叙述者直接坦白「我在撒谎」，亲手毁掉了「他以为自己圆过去了，读者却一眼看穿」的反讽张力。对照下面三组示例精准避坑。",
+       "bad": [
+        [
+         "以为不可靠叙述者就等于「坏人」或「精神病」，忽略天真型与体面偏见型",
+         "根据叙述者的认知局限、情感偏私或心理防卫机制来细分类型",
+         "像哈克贝利·费恩这样善良真诚的叙述者同样可以因为天真而不可靠，这种不可靠反而最能引发温暖的共鸣与社会批判。"
+        ],
+        [
+         "看到叙述者不可靠，就把文本里的全部事实一概推翻，凭空脑补毫无证据的阴谋论",
+         "抓住文本里其他人物的反应、时间矛盾和具体物证，有理有据地还原隐藏真相",
+         "文学细读讲究文本证据，真正的线索一定埋在叙述者不经意漏出的客观细节里。"
+        ],
+        [
+         "在自己写不可靠叙述者时，直接让人物承认 'I am a terrible liar and I am fooling you'",
+         "让人物真心为自己辩护，同时借旁人的反应（如换锁、沉默、躲避）悄悄拆穿他",
+         "不可靠叙述者的魅力在于「他以为自己圆过去了，读者却一眼看穿了」；主动坦白就失去了反讽张力。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：如果叙述者不可靠，那我读小说的时候是不是得把他说过的每一句话都当成假的？当然不是！如果全盘皆假，整篇故事就没有支点可以立足了。高明的读法叫做「分层剥离」：区分「客观可核查的外部细节」和「叙述者的主观定性」。比如叙述者说「我不过是顺手把门反锁了，免得她乱跑」，门被反锁大概率是真的，而「顺手」和「为她好」则是他给自己贴的金。学会把事实和滤镜剥开，你就拿到了阅读不可靠叙事的钥匙。",
+       "note": "阅读核心法则：不要全盘否定叙述者，而是把「发生了什么（动作与他人的反应）」与「他怎么解释（借口与定性）」分层剥离。",
+       "pause": {
+        "t": "c",
+        "q": "细读这句仿写：Uncle Arthur is very generous; he always lets Mother pay for his train tickets so she feels useful. 这位叙述者最接近哪一类不可靠叙述者？",
+        "o": [
+         "天真盲区型——年幼或涉世未深的叙述者真心相信舅舅的说辞，读者却一眼看出舅舅在占妈妈便宜",
+         "精神扭曲型——叙述者出现了严重的幻觉",
+         "刻意撒谎型——叙述者故意编造假话陷害舅舅"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 判断非常精准：叙述者没有任何恶意，只是把大人的敷衍借口当了真，反而让读者替妈妈感到心酸和好笑。",
+         "✗ 句中没有精神失控或幻觉迹象，只是认知尚未成熟。",
+         "✗ 叙述者是在真心夸赞舅舅，并非存心陷害。"
+        ]
+       }
+      },
+      {
+       "say": "精讲一用三句话收住：第一，不可靠叙述者的本质是叙述者讲述与文本深层真相之间存在偏差，涵盖精神扭曲、刻意自辩、天真盲区与体面偏见四大类型。第二，阅读时不要全盘否定，而是用「分层剥离法」留住客观动作与旁人反应、过滤主观美饰。第三，写作不可靠叙述者要让他真心替自己辩护，把识破的乐趣留给读者。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "读到不可靠叙述者说 We parted on the best of terms, though for some reason he changed the locks the very next morning 时，最稳妥的细读方式是？",
+       "o": [
+        "采信「对方次日一早换锁」这一客观行为，质疑「我们好聚好散」这一主观定性",
+        "把两半句都当成假话，认为故事里根本没有换锁这回事",
+        "完全相信「我们好聚好散」，认为换锁纯粹是巧合"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 掌握了分层剥离法：具体动作（changed the locks）往往是叙述者无意漏出的真证据，而形容词评价（on the best of terms）则是他的自我粉饰。",
+        "✗ 全盘否定会让故事失去所有支点，换锁正是作者故意留给读者的铁证。",
+        "✗ 忽略如此明显的行为反常，就会错失整句话的幽默与警示。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "以下哪种表述最符合韦恩·布斯对「不可靠叙述者」的经典定义？",
+       "o": [
+        "叙述者的事实陈述或价值判断与作品背后隐含的真相及尺度存在可察觉的偏差",
+        "小说里凡是使用第一人称 I 的叙述者全部都属于不可靠叙述者",
+        "只要叙述者在故事中途睡着了，就叫不可靠叙述者"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 定义准确：关键在于叙述者与文本深层真相之间的「偏差」，而不单纯是人称或道德好坏。",
+        "✗ 许多第一人称叙述者相当可靠，不能一概而论。",
+        "✗ 正常的情节空白或睡眠不属于叙事不可靠。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "act": "精讲二",
+     "t": "lecture",
+     "title": "抓出马脚的五大语言信号：如何识破字里行间的裂缝",
+     "beats": [
+      {
+       "say": "既然不可靠叙述者往往不会在额头上贴一张「我在骗你」的纸条，我们在读英文原著时，到底靠哪些具体的语言信号来抓住他的马脚？把经典英语小说里的破绽归拢起来，主要有五个高频信号，像侦探手里的五把放大镜。只要同一篇小说里接连出现其中两三个，你就该立刻警觉起来，把叙述者端出的每一句漂亮话都放在灯光下仔细照一照。",
+       "note": "五大侦测信号：① 过度自证；② 细节矛盾；③ 旁人反常反应；④ 轻重倒置与措辞美化；⑤ 强行拉拢读者与回避话题。",
+       "ex": [
+        [
+         "F. Scott Fitzgerald, The Great Gatsby (1925): 'In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since.'",
+         "菲茨杰拉德《了不起的盖茨比》（1925）：「在我年纪还轻、阅历不深的时候，父亲教导过我一句话，我至今仍念念不忘。」",
+         "经典公版原句：温和自谦的姿态下暗藏阶层优越感与叙事筛选"
+        ],
+        [
+         "Over-protesting (仿写): Believe me, I had no wish to hurt him; I am the mildest man alive.",
+         "过度自证仿写：相信我，我压根没想伤害他；我是世上最温和的人。",
+         "Believe me 与最高级自我标榜常是心虚的起点"
+        ]
+       ]
+      },
+      {
+       "say": "第一把放大镜是「过度自证」（over-protesting）。现实里真正冷静诚实的人很少一上来就反复发誓「我没疯」「我最温和」「我压根没拿」。就像爱伦·坡笔下反复质问 why will you say that I am mad，或者有人否认盗窃时却脱口而出「我肯定没有在晚上八点十四分趁克拉拉倒茶时拿走那把银勺」——越是用力否认、细节越是精确得反常，越说明他心里有鬼。第二把放大镜是「细节自我打脸」（self-contradiction）：前一句刚说我从来不在乎钱，下一句却顺嘴漏出自己从 2012 年起把姐姐欠的每一分钱都记在工整账本里，细节直接戳穿了人设。",
+       "ex": [
+        [
+         "Self-contradiction (仿写): I have never cared about money, though I did keep a neat ledger of every penny my sister owed me since 2012.",
+         "细节打脸仿写：我从来不在乎钱，尽管从 2012 年起姐姐欠我的每一分钱我都记在一本工整的账本里。",
+         "账本细节与「不在乎钱」正面冲突"
+        ],
+        [
+         "Over-precision in denial (仿写): I certainly did not take the silver spoon at 8:14 p.m. while Clara was pouring tea.",
+         "否认时过度精确仿写：我肯定没有在晚上八点十四分、趁克拉拉倒茶的时候拿走那把银勺。",
+         "连具体分钟和动作都记得清清楚楚，恰恰暴露作案人身份"
+        ]
+       ]
+      },
+      {
+       "say": "第三把放大镜是「旁人的反常反应」（unexplained reactions of others）。叙述者可以随心所欲粉饰自己的动机，却常常管不住别人甚至小动物在现场流露出的恐惧、躲闪或沉默。比如他说我一回家狗就躲到沙发底下，大概是出于害羞的敬意；又或者她第三次拒绝了我的邀请，这恰恰证明她有多害怕自己对我的感情。把叙述者离谱的脑补拿掉，只看狗躲沙发底、她三次拒绝这些实打实的外部反应，真相立刻大白。",
+       "ex": [
+        [
+         "Others' reaction (仿写): The dog always hides under the sofa when I come home, probably out of shy respect.",
+         "旁人/动物反常反应仿写：我一回家狗就躲到沙发底下，大概是出于害羞的敬意吧。",
+         "宠物畏缩躲藏的客观动作拆穿了主人的自我美化"
+        ],
+        [
+         "Logical leap (仿写): She refused my third invitation, which only proved how deeply she feared her own feelings for me.",
+         "自恋逻辑跳跃仿写：她第三次拒绝了我的邀请，这恰恰证明她有多害怕自己对我的感情。",
+         "把明确拒绝强行扭曲成爱意，典型的自恋偏执逻辑"
+        ]
+       ]
+      },
+      {
+       "say": "第四把放大镜是「轻重倒置、委婉美化与语气冲撞」（minimization & euphemism）。自辩型不可靠叙述者最爱用轻飘飘的副词 merely（仅仅）、simply（只不过）、hardly（几乎不算）给严重过错盖薄纱，比如把躲在窗帘后偷听四十分钟说成 merely stood behind the curtain to check the draft，把推人下台阶说成 hardly an attack，甚至用被动语态 Mistakes were made 把自己的责任藏得无影无踪。还有一种极醒目的变异是「语气与行为正面冲撞」，比如 I calmly smashed every teacup，副词 calmly 和动词 smashed 放在一起，荒诞感不言自明。",
+       "ex": [
+        [
+         "Euphemism with 'merely' (仿写): I did not spy on them — I merely stood behind the curtain for forty minutes to check the draft.",
+         "用 merely 美化仿写：我没有偷窥他们——我只是在窗帘后面站了四十分钟，检查一下漏不漏风。",
+         "弱化副词 merely 配上四十分钟偷听，喜剧反讽拉满"
+        ],
+        [
+         "Euphemism with 'hardly' (仿写): Pushing him down two stairs was hardly an attack; he was walking far too slowly.",
+         "用 hardly 淡化仿写：把他推下两级台阶哪算什么袭击；是他走得实在太慢了。",
+         "用 hardly 淡化暴力并倒打一耙怪对方走得慢"
+        ],
+        [
+         "Passive voice evasion (仿写): Mistakes were made with the company funds, though I have never been one for dull bookkeeping.",
+         "被动语态推责仿写：公司资金方面出了一些差错，不过我一向不擅长枯燥的记账。",
+         "无主语被动语态把挪用或失职悄悄隐身"
+        ],
+        [
+         "Tone vs. content clash (仿写): I calmly smashed every teacup in the cabinet so the kitchen would look tidier.",
+         "语气与行为冲撞仿写：我冷静地把橱柜里每个茶杯都砸碎了，好让厨房显得整洁些。",
+         "calmly 与 smashed 正面相撞，瞬间暴露失控"
+        ]
+       ]
+      },
+      {
+       "say": "除了上述四点，还有一个在长篇叙事里特别隐蔽的信号，叫「生硬岔开话题」（sudden topic dodge）。叙述者讲到真正要害的地方突然刹车，客气地说「至于码头上发生了什么，实在不值一提，免得让你听烦；我还是给你讲讲那天迷人的日落吧」。越是急着转移视线、装作轻描淡写一带而过的空白，越往往是全篇最见不得光的核心隐情。有经验的英文读者看到叙述者突然转去夸风景、谈天气，或者客气地替你「省时间」，立刻就会竖起耳朵：他在替谁打掩护？那个被跳过的五分钟里，到底是谁动了手、谁说了谎？把被掩盖的空白补回来，故事才会露出真正的全貌。",
+       "ex": [
+        [
+         "Sudden topic dodge (仿写): As for what happened at the pier, it is hardly worth boring you with; let me tell you about the lovely sunset instead.",
+         "生硬岔开话题仿写：至于码头上发生了什么，实在不值一提，免得让你听烦；我还是给你讲讲那天迷人的日落吧。",
+         "刻意按住关键事件不讲，反而把读者的好奇心全吸过去"
+        ],
+        [
+         "Pulling reader in (仿写): You would have opened that envelope too, wouldn't you? It was practically begging to be read.",
+         "拉拢读者仿写：换作你也会拆开那个信封的，对吧？它简直在求着人读呢。",
+         "用反意疑问句强行把读者拉下水当共谋"
+        ],
+        [
+         "Flattering the reader (仿写): A reader of your intelligence will immediately see that I had no choice.",
+         "奉承读者拉站队仿写：像你这样聪明的读者立刻就能明白，我当时别无选择。",
+         "用戴高帽式的奉承迫使读者认同他的辩解"
+        ]
+       ]
+      },
+      {
+       "say": "实战读英文原著时，新手最容易在三个地方被不可靠叙述者牵着鼻子走：一是只盯他漂亮的自我形容词（比如 mildest / honest），忘了核对前后具体动词；二是把 merely、hardly 当成普通副词一眼滑过去，没察觉他在把大事化小；三是顺着他的话锋跳过他刻意回避的空白。对照下面三条避坑指南，练出侦探般的细读直觉。",
+       "bad": [
+        [
+         "只看叙述者的漂亮自我形容（如 'I am the mildest man alive'），不去核对前后具体行为",
+         "把形容词先放一边，专门盯住动词、时间细节和旁人反应",
+         "形容词最容易撒谎，具体的动作细节和旁人的躲避反应最难藏住破绽。"
+        ],
+        [
+         "忽略 merely、simply、hardly 等轻描淡写的副词，以为它们只是普通的语气词",
+         "看到叙述者用 merely / hardly 形容严重事件时立刻停下来反问：实际发生了什么？",
+         "这些弱化副词是自辩型不可靠叙述者最爱用的「降噪棉」，用来把大事化小。"
+        ],
+        [
+         "看到叙述者突然岔开话题（'it is hardly worth boring you with'）就顺着他翻过去",
+         "把叙述者刻意一笔带过的地方画上重点线——那往往正是全篇最核心的隐情",
+         "在文学叙事里，被叙述者刻意跳过或轻描淡写的空白，往往藏着最大的秘密。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：那第五把放大镜「强行拉拢读者」具体长什么样？你留意英语小说里直接冲读者喊话的句子，比如 You would have done the same, wouldn't you? 或 A reader of your intelligence will immediately see...。这种反意疑问句、奉承话和「明事理的人都会懂」的道德绑架，本质上是叙述者心虚、急着找共谋的心理防御。下次读英文小说，一旦叙述者突然伸手搭你肩膀拉你站队，别急着点头，先往后退半步看看他到底在掩盖什么。",
+       "note": "信号五：急切拉拢读者（You see... / wouldn't you? / A reader of your intelligence...），往往暴露心虚与自我辩护冲动。",
+       "pause": {
+        "t": "c",
+        "q": "细读这句仿写：I have never cared about money, though I did keep a neat ledger of every penny my sister owed me since 2012. 这里最核心的破绽信号是哪一种？",
+        "o": [
+         "细节自我打脸——嘴上宣称从不在乎钱，行动上却把十几年来每一分钱都记在工整账本里",
+         "天真盲区——叙述者年纪太小不懂什么是钱",
+         "生硬岔开话题——叙述者突然转去描写天气"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 一眼识破：前半句的自我标榜（never cared about money）被后半句无比精细的账本细节彻底拆穿。",
+         "✗ 能记十几年工整账本显然不是年幼无知，而是嘴硬心细、斤斤计较。",
+         "✗ 整句话一直围绕金钱展开，并没有岔开话题。"
+        ]
+       }
+      },
+      {
+       "say": "精讲二用三句话收住：第一，识别不可靠叙述者要盯紧五大信号——过度自证、细节打脸、旁人反常反应、弱化副词美化以及拉拢读者与岔开话题。第二，永远少信形容词自夸，多信具体动词、物证与旁人躲避的动作。第三，叙述者越急着跳过、辩白或拉你站队的地方，往往越藏着故事真正的钥匙；多问一句「作者是不是在借他的嘴露马脚」，你就从被动听故事升级成了主动破案的文学读者。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "当一位第一人称叙述者突然说 As for what happened at the pier, it is hardly worth boring you with; let me tell you about the lovely sunset instead 时，敏锐的读者应该想到什么？",
+       "o": [
+        "他在刻意岔开话题，码头上发生的事很可能对他极为不利，是值得紧盯的关键隐情",
+        "码头上确实什么也没发生，作者只是想凑字数写风景",
+        "这说明小说已经正式结束了"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 读出了潜台词：用「免得让你听烦」来迅速跳过关键事件，是不可靠叙述者经典的回避策略。",
+        "✗ 精心构思的小说不会无缘无故提起码头再刻意按住不讲，这种回避本身就在吸引读者注意。",
+        "✗ 这只是叙事中的转移视线，远非故事结束。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在句子 I did not spy on them — I merely stood behind the curtain for forty minutes to check the draft 中，merely 起到什么修辞暴露作用？",
+       "o": [
+        "叙述者试图用弱化副词把「躲在窗帘后偷听四十分钟」这种明显失格的行为轻描淡写，反而更显可笑与心虚",
+        "merely 证明他真的只是个热心的修理工",
+        "merely 说明他只站了不到一分钟"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 拆解到位：用轻飘飘的 merely 包装长达四十分钟的偷窥，措辞与事实的荒诞反差直接暴露了不可靠。",
+        "✗ 没有哪个正常人会躲在窗帘后站四十分钟只为检查漏风。",
+        "✗ 句中明写着 for forty minutes，与一分钟完全相反。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "act": "辨析",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "易混对比：不可靠叙述者 vs. 视角有限的可靠叙述者",
+     "beats": [
+      {
+       "say": "学到这一步，很多同学会犯一个很常见的过度解读错误：只要看到第一人称或有限视角叙述者「不知道全部真相」，就立刻给他扣上「不可靠叙述者」的帽子。其实这两者差别很大。「视角有限」（limited knowledge）指的是叙述者受限于物理位置或时间——他不在另一个房间，自然不知道门后发生了什么，比如侦探小说里的华生医生，他还没破案时看不透谜底，但他对所见所闻的汇报是诚实、公允、不扭曲的。",
+       "note": "视角有限的可靠叙述者：信息不全是因为「没看见、还没到时间」，而非因为认知扭曲或刻意粉饰。",
+       "ex": [
+        [
+         "Limited but reliable (仿写): The envelope was sealed when I left it on his desk, so I had no way of knowing what was inside.",
+         "有限但可靠（仿写）：我把信封留在他桌上时还是封着的，所以我无从得知里面写着什么。",
+         "客观物理限制导致不知情，叙述本身诚实可靠"
+        ]
+       ]
+      },
+      {
+       "say": "真正的「不可靠叙述者」（unreliable narrator）则不同：信息明明已经摆在他眼前，甚至就是他亲手做的，但他的讲述因为偏执、虚荣、自欺、天真或私心，把摆在眼前的事实解释歪了。华生看不到凶手藏在暗格里，那是信息差；爱伦·坡笔下的主角亲手杀了人却坚称自己冷静理智、把心跳声听成震耳欲聋的指控，或者某位主角偷看日记却自称从不插手他人隐私，那才是不可靠。",
+       "note": "不可靠叙述者：问题不在「没看见」，而在「看见了却歪曲解释、隐瞒关键或自我欺骗」。",
+       "ex": [
+        [
+         "Unreliable (仿写): I never pry into private correspondence, though the glue on his envelope was so weak it practically opened itself.",
+         "不可靠叙述者（仿写）：我从不窥探私人信件，尽管他那信封的胶水实在太差，几乎自己就裂开了。",
+         "把主动拆信推给「胶水太差」，典型的自辩歪曲"
+        ]
+       ]
+      },
+      {
+       "say": "判断二者有一个简单好用的试金石：把叙述者换成另一个理性、诚实、站在同一地点的人。如果换一个人站在那儿，依然不可能知道真相，那就是普通的有限视角悬念；如果换一个正常人站在那儿，立刻就能看出不对劲、或者绝不会那样替自己辩解，那这位叙述者就是妥妥的不可靠叙述者。拿稳这把尺子，以后读文学作品就不会动不动把正常悬念误判成不可靠叙事了。",
+       "note": "快速试金石：换一个正常诚实的旁观者站在同一位置——同样看不见 = 有限视角；一眼能看穿荒谬 = 不可靠叙述者。",
+       "ex": [
+        [
+         "Limited but reliable (仿写): I stood across the noisy street and could not catch a single word of their argument.",
+         "有限但可靠（仿写）：我站在嘈杂的马路对面，他们争吵的内容我一个字也没听清。",
+         "正常人站在嘈杂马路对面同样听不清"
+        ],
+        [
+         "Unreliable (仿写): I could not hear a word across the street, yet I knew with complete certainty that they were plotting against me.",
+         "不可靠叙述者（仿写）：隔着马路我一个字也没听见，可我无比笃定他们正在密谋对付我。",
+         "在毫无听觉证据的情况下妄断阴谋，明显偏执不可靠"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "侦探小说里，助手如实记录案发现场的脚印和证词，只是在最后一章之前始终没猜出凶手是谁。这位助手属于？",
+        "o": [
+         "视角有限但可靠的叙述者——他受限于推理能力与信息差，但没有扭曲或隐瞒所见事实",
+         "精神扭曲型的不可靠叙述者",
+         "刻意撒谎型的不可靠叙述者"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 分寸准确：没猜出谜底属于正常的信息与推理限制，只要他对观察到的证据忠实客观，就是可靠的有限视角叙述者。",
+         "✗ 推理慢半拍和精神扭曲毫无关系。",
+         "✗ 他如实记录了所有脚印与证词，并不存在刻意撒谎。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "练习一：识破隐情",
+     "t": "c",
+     "q": "细读下面这段仿写，推断叙述者最可能在隐瞒什么真实情况？\n'I have always been the soul of patience with my apprentices. Truly, I barely touched the boy's shoulder when I showed him the door, and if he left his coat behind in the snow, that only shows how forgetful young people are today.'",
+     "o": [
+      "叙述者很可能粗暴地把学徒赶出了门，吓得对方连大衣都来不及拿就跑进了雪地",
+      "学徒只是记性不好，和叙述者相处得十分融洽",
+      "叙述者正准备把自己的大衣送给学徒"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 推断有理有据：自夸 soul of patience、用 barely 淡化动手（touched his shoulder）、再加上学徒在大雪天连大衣都顾不上拿就逃走的反常反应，三处线索一起指向了粗暴驱赶。",
+      "✗ 正常融洽告别绝不会在大雪天忘拿大衣，这是叙述者倒打一耙的借口。",
+      "✗ 文中没有任何赠送大衣的迹象。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "练习二：改写为暗藏破绽的自述",
+     "t": "rw",
+     "q": "把下面这句直白坦白的句子，改写成一句「嘴上否认、细节打脸」的不可靠叙述者自述（先用 I never... 否认，再用 though 引出暴露真相的具体动作）：\n直白原句：I am very jealous of my neighbor's new car, so I watch it from my window every morning.",
+     "ans": [
+      "I never feel the slightest envy over my neighbor's new car, though I do check from my window every morning just to make sure he parked straight.",
+      "I am not in the least jealous of my neighbor's new car, though I do watch it from my window every morning to be certain it is safe."
+     ],
+     "e": "改写的关键是把直白承认变成「否认＋借口」结构：前半句用 I never / not in the least 坚决撇清嫉妒，后半句用 though 保留每天早上趴窗盯车的具体动作，再给它套一个冠冕堂皇的借口。回看「抓出马脚的五大语言信号：如何识破字里行间的裂缝」第 2 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "练习三：精准填空",
+     "t": "f",
+     "q": "补全下面这句自辩型不可靠叙述者的英文句子，在横线处填入最常用来轻描淡写过错的弱化副词（提示：m 开头，意为「仅仅、只不过」）：\nI did not eavesdrop on their private talk — I ______ stood by the keyhole for twenty minutes to see if the latch needed oil.",
+     "ans": [
+      "merely"
+     ],
+     "e": "merely（仅仅、只不过）是不可靠叙述者最爱用的弱化副词之一，用它去修饰「在锁孔旁站二十分钟」这种荒唐行为，能立刻制造出不攻自破的喜剧反讽。回看「抓出马脚的五大语言信号：如何识破字里行间的裂缝」第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "练习四：汉译英",
+     "t": "tr",
+     "q": "把下面这句典型的不可靠叙述者自述翻译成地道英文（保留过度自证与旁人反常反应的反差）：\n「我一向是个随和的好邻居，尽管整条街的人一见我走过来就急忙过马路。」",
+     "ans": [
+      "I have always been an easygoing neighbor, though everyone on the street hurries to the other side the moment they see me coming.",
+      "I have always been a friendly, easygoing neighbor, although everyone on the street crosses to the other side as soon as they see me approaching."
+     ],
+     "e": "前半句用现在完成时 I have always been... 端出体面自评，后半句用 though 引出整条街邻居急忙躲到马路对面的具体动作，靠客观行为直接拆穿前半句的自我吹嘘。回看「抓出马脚的五大语言信号：如何识破字里行间的裂缝」第 3 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "微写作：设计一段不可靠自述",
+     "t": "write",
+     "n": 3,
+     "q": "请用第一人称英文写一段 5–7 句的小说独白（仿写），主题任选其一：(A) 一位声称自己「最讨厌八卦」却对邻居私事了如指掌的住户；(B) 一位坚称「昨晚晚宴非常成功」却不断漏出客人提前离席细节的主人。要求：\n1. 全程不能让叙述者主动承认自己在撒谎或自欺；\n2. 至少埋入 2 种本课学过的破绽信号（如过度自证、细节打脸、旁人反常反应、用 merely/hardly 淡化、或拉拢读者站队）；\n3. 让读者读完不用解释就能一眼还原幕后真相。"
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "自查与打磨",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面清单检查你写好的独白，把过于直白或说教的句子修掉，让破绽藏得更自然，然后给出定稿：",
+     "checklist": [
+      "叙述者是不是自始至终都在真心替自己说话，没有跳出来自嘲「其实我很虚伪」？",
+      "至少埋入了哪两个具体破绽信号？旁人的动作或具体细节是否足够清晰？",
+      "有没有善用 merely / simply / hardly / surely 或反意疑问句来增强自辩口吻？",
+      "读完之后，真相是不是不言自明，既不需要额外解释，也不至于晦涩到看不懂？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "出口检测",
+     "t": "c",
+     "q": "下面哪一句最能体现「不可靠叙述者」而不是普通的「有限视角」？",
+     "o": [
+      "I barely raised my hand during the meeting, so I have no idea why the chairman ordered security to escort me out.",
+      "I was stuck in traffic across town during the meeting, so I did not hear how the vote turned out.",
+      "The minutes of the meeting were locked in the safe, and I had no key to read them."
+     ],
+     "a": 0,
+     "why": [
+      "✓ 辨识敏锐：用 barely 轻描淡写自己的动作，紧接着漏出「主席叫保安把自己请出去」这一强烈反常反应，典型的自辩型不可靠叙述者。",
+      "✗ 堵车在城另一头导致不知道结果，是纯物理位置限制，属于可靠有限视角。",
+      "✗ 没钥匙打不开保险柜同样是客观信息限制，没有扭曲或隐瞒。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "细节拆穿练习",
+     "t": "free",
+     "q": "请写 2 句英文（仿写），模仿「天真盲区型」的孩童叙述者：孩子真心以为家里的某位大人非常厉害或慷慨，但字里行间的客观细节让成年读者立刻看出这位大人其实在偷懒或占便宜。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "口头朗读与拆解",
+     "t": "free",
+     "mode": "speak",
+     "q": "请用一本正经、略带委屈或自得的语气大声朗读你在微写作里定稿的那段英文独白；读完后用 2–3 句中文口头指出：你埋了哪两处语言破绽，以及读者靠什么细节就能看穿叙述者没说出口的真相。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "次日巩固：在爱伦·坡《泄密的心》开篇里，叙述者反复问 why will you say that I am mad 并声称自己很冷静，却满篇破折号与感叹号，这属于哪种破绽信号？",
+      "o": [
+       "过度自证且语气与声称内容正面冲突",
+       "客观信息不足导致的普通有限视角",
+       "叙述者主动向读者坦白自己在编故事"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记得很准：嘴上说冷静，语调却失控激昂，是过度自证型不可靠叙述者的经典写法。",
+       "✗ 这里不是信息不足，而是叙述者的精神状态本身已经失衡。",
+       "✗ 他不但没坦白，还竭力想说服听众自己完全清醒。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "次日填空：补全这句拉拢读者站队的不可靠自述，在横线处填入一个常见的反意疑问句结尾（两词，意为「对吧／难道不是吗」）：\nYou would have checked the drawer too, ______ you?",
+      "ans": [
+       "wouldn't"
+      ],
+      "e": "用 wouldn't you 构成反意疑问句，把读者硬拉进「换作你也会这样做」的共谋位置，是心虚的不可靠叙述者常用的防御话术。回看「抓出马脚的五大语言信号：如何识破字里行间的裂缝」第 4 段。"
+     },
+     {
+      "t": "c",
+      "q": "次日辨析：阅读不可靠叙述者时，区分「可信细节」与「不可信滤镜」的最好做法是？",
+      "o": [
+       "把具体发生的动作、物证与旁人反应，从叙述者的形容词自评和借口中剥离出来核对",
+       "把叙述者说过的每一个字都当成彻底相反的假话",
+       "完全按照叙述者的自我评价去理解所有人物"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 方法稳健：剥离事实与解释，既能看穿偏见，又能扎实抓住文本里的真实线索。",
+       "✗ 全盘反着猜没有依据，容易脱离文本胡乱猜测。",
+       "✗ 照单全收叙述者的自评就会落入他的叙事圈套。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周复习：如何快速区分「不可靠叙述者」与「视角有限的可靠叙述者」？",
+      "o": [
+       "假设把一个理性诚实的旁观者放到同一位置：同样看不见真相是有限视角，一眼能看穿荒谬或歪曲则是不可靠叙述者",
+       "看小说是不是用第一人称：第一人称一律不可靠，第三人称一律可靠",
+       "看故事里有没有发生谋杀案：有谋杀案就是不可靠叙述者"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 这把试金石非常管用，能帮你迅速分清物理信息差与主观认知扭曲。",
+       "✗ 可靠与否和人称没有机械对应关系。",
+       "✗ 许多家庭、爱情或成长题材小说同样有精彩的不可靠叙述者，并不限于悬疑谋杀。"
+      ]
+     },
+     {
+      "t": "rw",
+      "q": "一周改写：把下面这句直白的话改写成带「弱化副词 merely」的不可靠自辩（仿写）：\n原句：I read her private email while she was in the kitchen.",
+      "ans": [
+       "I did not pry into her email — I merely glanced at the open screen while she was in the kitchen to make sure the computer had not frozen.",
+       "I was not spying on her — I merely read a line or two of her email while she was in the kitchen by accident."
+      ],
+      "e": "先坚决否认偷看，再用 merely 把主动偷读包装成无意一瞥或善意检查，借荒唐借口让读者自动看出心虚。回看「抓出马脚的五大语言信号：如何识破字里行间的裂缝」第 3 段。"
+     },
+     {
+      "t": "c",
+      "q": "一周综合：关于马克·吐温笔下的哈克贝利·费恩这类「天真盲区型」不可靠叙述者，下列说法最准确的是？",
+      "o": [
+       "他心地真诚、不存心骗人，但因为年纪和世俗观念的局限，他的自我判断反而反衬出社会的荒诞与他本人的善良",
+       "他是一个冷酷狡猾的职业骗子",
+       "他的每一句话都是作者在开语法玩笑"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 理解深刻：天真型不可靠叙述者往往最能打动人心，因为读者能在他的自责里看见比世俗规则更高的良知。",
+       "✗ 哈克质朴善良，绝非冷酷骗子。",
+       "✗ 他的方言与天真判断服务于人物塑造和深刻社会批判，而非单纯的语法玩笑。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.1.4",
+   "title": "意识流的句法",
+   "en": "The Syntax of Stream of Consciousness",
+   "goal": "系统理解英语现代主义小说「意识流」（Stream of Consciousness）的核心句法特征——包括省略主谓的电报式碎片句、感官触发的联想跳跃、破折号与分号编织的流动长句以及无标点奔流，掌握读懂意识流文本的断句与追踪方法，并能仿写一段有内在联想脉络的英文意识流片段。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "先回顾本单元第二课：在自由间接引语（Free Indirect Discourse）里，句子通常保留了哪种语法骨架？",
+     "o": [
+      "保留第三人称（he/she）和过去时骨架，同时融入人物自己的语气、问句、感叹或当下指示词",
+      "必须去掉全部标点符号并把整段写成一句没有句号的长句",
+      "必须使用第二人称 you 来直接向读者发号施令"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 记得很清楚：自由间接引语大多仍遵守常规句子边界与第三人称语法，而今天的「意识流」会进一步打破常规句法，直接模拟人脑念头起伏的真实节奏。",
+      "✗ 去掉标点只是某些极端意识流独白的写法，并非自由间接引语的要求。",
+      "✗ 第二人称指令与自由间接引语无关。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "再回顾日常心理经验：当我们早上走在街上、同时闻到咖啡香又听见钟声时，脑海里的念头通常是怎样运转的？",
+     "o": [
+      "零散、跳跃、夹杂半截词组和旧记忆，常常由眼前的声音或气味触发，并不按论文的「首先、其次、因此」排列",
+      "严格按照「主题句＋三个论据＋总结句」的五段式议论文结构推进",
+      "每一个念头都自带完整的主语、谓语、宾语和严谨的时间状语"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 这正是现代主义作家发明「意识流」的出发点：现实中人的思绪本来就是流动、跳跃、碎片化的，传统工整句法反而掩盖了意识的真实质感。",
+      "✗ 议论文结构属于整理后的书面表达，不是大脑实时运转的原貌。",
+      "✗ 脑中闪过的念头经常省略主谓，只剩关键词和画面。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "先读一段伍尔夫的流动长句与一句乔伊斯的无标点尾声",
+     "t": "c",
+     "lines": [
+      [
+       "Virginia Woolf, Mrs Dalloway (1925): 'For having lived in Westminster—how many years now? over twenty,—one feels even in the midst of the traffic, or waking at night, Clarissa was positive, a particular hush, or solemnity; an indescribable pause...'",
+       "弗吉尼亚·伍尔夫《达洛维夫人》（1925）：「因为在威斯敏斯特住了——如今多少年了？二十多年了吧，——哪怕置身车水马龙之中，或者深夜醒来，克拉丽莎笃定，人也能感到一种特别的静谧，或庄严；一种难以言说的停顿……」"
+      ],
+      [
+       "James Joyce, Ulysses (1922): '...and yes I said yes I will Yes.'",
+       "詹姆斯·乔伊斯《尤利西斯》（1922）：「……是的我说的是的我愿意是的。」"
+      ]
+     ],
+     "q": "把伍尔夫和乔伊斯这两处经典公版名句放在一起读，它们共同打破了传统英语小说的哪一条写作习惯？",
+     "o": [
+      "打破了「一句一事、逻辑工整、标点规矩」的传统句法，改用插话、破折号、分号或省略标点来直接摹写思绪的起伏与奔涌",
+      "它们刻意拼错所有英文单词，让读者查不到词典",
+      "它们彻底取消了动词，整段文章只剩下名词"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓住了意识流句法的灵魂：伍尔夫用破折号插进自问自答、用分号延续流动感，乔伊斯则干脆抽掉标点让情感一口气涌出，两者都在用句法本身模拟思维的实时轨迹。",
+      "✗ 两段文本的单词拼写完全标准，变化的是句法组织与标点节奏。",
+      "✗ 句中清晰保留了 lived、feels、was、said、will 等动词，并非只有名词。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "再看一段模仿现代主义「电报式碎片意识流」的短例",
+     "t": "c",
+     "lines": [
+      [
+       "Telegraphic interior monologue (仿写): Rain on the glass. Keys? Coat pocket. Left the stove off — did I? Green tram passing, bell clanging, reminds me of Cork, damp wool, cold fingers. Don't forget bread.",
+       "电报式内心独白（仿写）：玻璃上的雨。钥匙呢？大衣口袋。炉子关了——关了吧？绿电车驶过，铃声叮当，让我想起科克，潮湿的羊毛，冰凉的手指。别忘买面包。"
+      ]
+     ],
+     "q": "读这段仿写时，虽然好几个句子连主语和谓语都省掉了，但为什么我们依然能顺畅看懂人物在干嘛、在想什么？",
+     "o": [
+      "因为这些碎片背后有一条清晰的感官联想链：看雨 → 摸钥匙 → 怀疑炉灶 → 听电车铃声触发旧城记忆 → 回到买面包的当下任务",
+      "因为作者在每句话后面都加了学术脚注",
+      "因为这些词全是随机乱排的，其实没有任何逻辑联系"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 读懂了意识流的底层密码：表面上句法破碎，骨子里靠感官刺激（雨、铃声、冷）和记忆联想（associative logic）串成一条完整的心理暗线。",
+      "✗ 文本里没有任何脚注，全靠读者的感官体验自动连线。",
+      "✗ 好的意识流绝不是胡言乱语的随机堆砌，每一次跳跃都有情绪或感官触发点。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "act": "精讲一",
+     "t": "lecture",
+     "title": "意识流的四大句法工具：思绪在纸上怎么流动",
+     "beats": [
+      {
+       "say": "「意识流」（Stream of Consciousness）这个词最早并不是文学家造的，而是美国心理学家威廉·詹姆斯在 1890 年《心理学原理》里提出的著名比喻：人的意识不像一段段规整拼接起来的链条，而像一条川流不息、深浅交错的河。二十世纪初，乔伊斯、伍尔夫、福克纳等英语现代主义小说家决心把这条「河」原汁原味搬上纸面。既然要摹写大脑实时流动的状态，传统主谓宾工整端庄的长句就显得太拘谨了，于是他们磨砺出四套辨识度极高的句法工具。",
+       "note": "词源与本质：Stream of Consciousness 源自心理学家 William James（1890）；文学上是一种叙事模式，通过非常规句法直接呈现人物前语言或半语言状态的连续心理活动。",
+       "ex": [
+        [
+         "Virginia Woolf, Mrs Dalloway (1925): 'The leaden circles dissolved in the air.'",
+         "伍尔夫《达洛维夫人》（1925）：「铅灰色的声波圆环消散在空气里。」",
+         "经典公版原句：大本钟声作为触发全城人物思绪涟漪的感官锚点"
+        ],
+        [
+         "James Joyce, Ulysses (1922): 'Kidneys were in his mind as he moved about the kitchen softly, righting her breakfast things on the humpy tray.'",
+         "乔伊斯《尤利西斯》（1922）：「他在厨房里轻手轻脚走动，把她的早餐用具在凹凸不平的托盘上摆正，脑子里惦记着腰花。」",
+         "经典公版原句：日常动作与脑海念头紧贴并行的开篇基调"
+        ]
+       ]
+      },
+      {
+       "say": "第一套工具是「电报式碎片句」（fragments & ellipsis）。现实中人在心里念叨时，绝不会一板一眼地说 I am wondering whether my keys are in my coat pocket，只会蹦出 Cold tile. Kettle dead. Keys? Coat pocket. 作家果断省去主语 I、省去系动词 be 和助动词，只留下名词短语、分词和祈使词。这些短促碎片读起来节奏紧促，像电影剪辑里一连串快速闪过的特写镜头，特别适合表现人物早晨赶时间、慌乱找东西或念头飞速闪回的真实状态。",
+       "ex": [
+        [
+         "Telegraphic fragments (仿写): Cold tile. Kettle dead. Matchbox empty again — typical Tuesday.",
+         "电报式碎片句（仿写）：冰凉的瓷砖。水壶凉透了。火柴盒又空了——典型的星期二。",
+         "省去主谓，靠名词短语快速堆出清晨烦躁感"
+        ],
+        [
+         "Self-correcting thought (仿写): Three letters on the mat — no, two letters and a gas bill, always bills.",
+         "念头实时自我修正（仿写）：门垫上三封信——不对，两封信加一张燃气账单，总是账单。",
+         "把大脑看清实物时的即时纠偏原样搬上纸面"
+        ]
+       ]
+      },
+      {
+       "say": "第二套工具是「意合连缀」（parataxis）与分词漂浮。传统说明文喜欢用 because、therefore、although、consequently 把世界梳理得井井有条，可大脑实时接收外界刺激时并不这样运转。意识流作家刻意弃用理性从属连词，改用逗号、现在分词或一连串并列的 and 把画面与情绪直接拼在一起：铃声响了，街道倾斜了，外套太沉，没人抬头。因果关系不再明说，而是藏在画面的紧贴并置里，让读者自己感到那股扑面而来的晕眩或恍惚。",
+       "note": "工具一与二：电报式碎片句（省略主谓，只留核心意象词）；意合连缀（parataxis，弃用 because/however 等逻辑连词，用逗号、分词或 and 直接并置印象）。",
+       "ex": [
+        [
+         "Participle drift (仿写): Walking past the bakery, smelling warm cinnamon, thinking of grandmother's apron, forgetting the rain.",
+         "分词漂浮连缀（仿写）：走过面包房，闻到暖暖的肉桂香，想起祖母的围裙，忘了外头的雨。",
+         "一串现在分词让步履、气味与回忆丝滑滑行"
+        ],
+        [
+         "Parataxis with 'and' (仿写): The bell rang and the street tilted and his coat felt too heavy and nobody looked up.",
+         "and 意合连缀（仿写）：铃声响了，街道倾斜了，他的外套显得太沉，没人抬头看一眼。",
+         "连用 and 不加因果词，制造感官过载的眩晕感"
+        ]
+       ]
+      },
+      {
+       "say": "第三套工具是「破折号与括号嵌套」（dashes & parenthetical interruptions），这是弗吉尼亚·伍尔夫最迷人的招牌笔法。在《达洛维夫人》里，人物想一件事想到一半，脑子里突然插进一句自问或一段旧日画面——比如她正打算五点前去买蓝丝带，句中忽然用两个破折号插进「不过去年冬天蓝色衬在她身上显得那么苍白，不是吗？」——说完之后，又自然地接回主句结尾。这种句中套句的结构，精准还原了人脑「主线还没说完，支线念头已经插队又折返」的立体质感。",
+       "ex": [
+        [
+         "Woolf-style dash interruption (仿写): She meant to buy blue ribbon — though blue had looked so pale on her last winter, hadn't it? — before the shops closed at five.",
+         "伍尔夫式破折号插话（仿写）：她本打算买蓝色丝带——不过去年冬天蓝色衬在她身上显得那么苍白，不是吗？——趁着五点商店关门之前。",
+         "两个破折号把记忆插曲嵌进完整主句之中"
+        ],
+        [
+         "Parenthetical time jump (仿写): He stood at the pier (how small the boats looked now compared with that August in Brighton) waiting for the foghorn.",
+         "括号时间跳跃（仿写）：他站在码头边（比起布莱顿那个八月，如今这些船显得多小啊）等着雾笛响起。",
+         "括号在物理当下里瞬间劈开一道通往旧时光的缝隙"
+        ],
+        [
+         "Clock time vs. mind time (仿写): Two ticks of the hall clock, and already she had lived through the whole summer of 1919.",
+         "物理时间与心理时间反差（仿写）：走廊挂钟才滴答两下，她却已经在脑海里重活了整个 1919 年的夏天。",
+         "现代主义核心母题：短短两秒钟声容得下整个夏天"
+        ]
+       ]
+      },
+      {
+       "say": "第四套工具是「感官与词语回声跳跃」以及极致的「无标点奔流」（unpunctuated flow）。一丝刺鼻的松节油味可以把人拉回十二岁时父亲的画架旁；酒保喊的一句 Time, please 可以立刻触发对流逝人生的感叹。而在乔伊斯《尤利西斯》终章莫莉的独白里，作家干脆撤掉了几乎全部句号和逗号，让回忆、情绪与呼吸如江水决堤般一口气涌向那句传世尾声 and yes I said yes I will Yes.，把半睡半醒间奔涌的生命肯定推到了极致。",
+       "ex": [
+        [
+         "James Joyce, Ulysses (1922): '...and yes I said yes I will Yes.'",
+         "乔伊斯《尤利西斯》（1922）：「……是的我说的是的我愿意是的。」",
+         "经典公版原句：无标点奔流中不断叠加的生命肯定"
+        ],
+        [
+         "Sensory trigger jump (仿写): A sharp whiff of turpentine — suddenly he was twelve again, standing beside his father's easel.",
+         "气味触发记忆跳跃（仿写）：一阵刺鼻的松节油味——转眼间他又成了十二岁的孩子，站在父亲画架旁。",
+         "嗅觉锚点直接撬开童年记忆闸门"
+        ],
+        [
+         "Verbal echo trigger (仿写): 'Time, please,' the barman called — time, yes, too much time and never enough of it.",
+         "词语回声触发联想（仿写）：「打烊了，各位，」酒保喊着「时间到了」——时间，是啊，太多时间，又总是不够。",
+         "借对话里的 time 一词完成声义联想滑行"
+        ],
+        [
+         "Unpunctuated rush (仿写): he said wait by the fountain and I waited till my shoes soaked through and the streetlamps came on orange in the mist",
+         "无标点奔流（仿写）：他说在喷泉边等我就一直等到鞋子全湿透路灯在雾里亮起橘黄的光",
+         "抽离标点制造回忆一气呵成的沉浸潮汐感"
+        ]
+       ]
+      },
+      {
+       "say": "学习和仿写意识流句法时，最容易掉进三个误区：第一是把意识流误解成「毫无逻辑地往纸上倒废话」，胡乱拼凑彼此毫无瓜葛的词；第二是不分场合，把碎片句和无标点长句直接搬进托福、雅思或商务邮件里，结果被当成基础语病扣分；第三是写作时从头到尾只用一种节奏，要么全是三词碎片让人喘不过气，要么全是密不透风的无标点长句让人窒息。看清下面三组对比，就能稳稳拿捏分寸。",
+       "bad": [
+        [
+         "把意识流理解成「完全不讲逻辑、随便往纸上倒废话」（例如：Blue banana. Car. Dinosaur. Algebra.）",
+         "每一次思绪跳跃都安排一个感官、声音、词语或情绪触发点，让读者能顺着暗线跟上",
+         "真正的意识流遵循的是「心理联想逻辑」（associative logic），不是毫无关联的词库乱拼。"
+        ],
+        [
+         "在托福、雅思或商务邮件里模仿意识流，写满残缺句和无标点长句",
+         "分清文体边界：实用写作守住标准句法，文学赏析与创意写作再欣赏和运用意识流破格",
+         "意识流是特定文学语域的艺术手法，混入正式实用文体只会被判作基础语法错误。"
+        ],
+        [
+         "写一段意识流时只用单一节奏（比如整整三百词全是三字碎片，或全是毫无呼吸感的无标点长句），让读者窒息",
+         "根据人物情绪调节节奏：慌乱时用短碎片，恍惚回忆时用破折号与分号舒展流动",
+         "句法长短本身就是情绪心电图，有张有弛才能把人物心理演活。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：这些写法在英语语法考试里是不是全都算病句？说得很准！在学术论文、标化考试或商务邮件里，把两句用逗号硬连在一起叫「逗号拼接错误」（comma splice），缺主语叫「残缺句」（sentence fragment），确实会扣分。但在文学写作里，大师们是先炉火纯青地掌握了标准句法，再为了精确的心理效果刻意破格。只有先懂规矩，你才看得懂作家在哪里「故意不按规矩出牌」，以及这一出牌到底制造了紧迫、恍惚还是情感决堤。",
+       "note": "文学破格原则：标准语法是底座，意识流句法是刻意的艺术偏离——残缺句制造紧迫与零碎，破折号制造分岔与回旋，无标点制造情绪洪流。",
+       "pause": {
+        "t": "c",
+        "q": "细读这句仿写：She meant to buy blue ribbon — though blue had looked so pale on her last winter, hadn't it? — before the shops closed at five. 句中两个破折号之间的内容在模拟什么心理现象？",
+        "o": [
+         "人物主线念头说到一半，记忆与自我怀疑突然中途插队，说完后又无缝接回原来的主句",
+         "叙述者在做客观的商业价格播报",
+         "这是印刷厂排版失误导致的错行"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 体会到位：破折号嵌套把「主线意图 → 支线回忆与犹豫 → 回到主线时间限制」的立体思维层层摊开，是伍尔夫式意识流的拿手好戏。",
+         "✗ 内容全是她对颜色是否衬肤色的私人回忆，毫无商业播报意味。",
+         "✗ 这是刻意设计的文学句法，用来摹写思维分岔。"
+        ]
+       }
+      },
+      {
+       "say": "精讲一用三句话收住：第一，意识流的本质是摹写非线性的真实心理之河，四大核心句法工具是电报式碎片句、意合连缀、破折号括号嵌套与无标点奔流。第二，表面句法可以打破常规，但内在必须靠感官、词语或情绪联想暗线串牢。第三，牢记文体边界，实用写作守规矩，文学阅读与创意写作再欣赏破格之美。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在英语意识流文学里，作家大量使用意合连缀（parataxis，如用逗号或 and 直接拼贴印象，少用 because/therefore），主要为了达到什么效果？",
+       "o": [
+        "弱化事后整理式的理性因果，还原大脑接收感官与念头时接踵而至、未经雕琢的原始流动感",
+        "因为现代主义作家不懂 because 和 therefore 怎么拼写",
+        "为了把小说改成字典词条列表"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 理解透彻：理性连词像事后复盘，去掉它们改用意合连缀，才能让读者直接体验念头扑面而来的现场感。",
+        "✗ 乔伊斯与伍尔夫都是语言大师，省略连词是高度自觉的文体选择。",
+        "✗ 意合连缀追求的是连绵流动，而不是呆板的字典词条。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "下面哪一句最能体现「电报式碎片句 + 感官触发联想」的意识流特点？",
+       "o": [
+        "Burnt toast. Smoke curling up. Suddenly back in that cramped attic flat on Baker Street.",
+        "Because the toast was burnt, smoke began to rise, which consequently reminded him of his old apartment.",
+        "The toast was burnt by him in the kitchen at 7:30 a.m."
+       ],
+       "a": 0,
+       "why": [
+        "✓ 韵味十足：省去主谓，靠「焦吐司 → 升腾的烟 → 突然跌回旧阁楼」三个感官画面直接完成时空跳跃。",
+        "✗ 这句用了 because、which consequently 等完整理性从句，属于传统说明式叙述。",
+        "✗ 这句是平淡的被动语态事实记录，毫无意识流动感。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "act": "精讲二",
+     "t": "lecture",
+     "title": "怎么读懂不迷路：拆解意识流文本的三步阅读法",
+     "beats": [
+      {
+       "say": "许多英语学习者一翻开《达洛维夫人》或《尤利西斯》，读不到两页就开始头晕目眩：句子又长又拐弯，一会儿还在伦敦街头买花，一会儿突然跳到三十年前乡间庄园的露台，根本抓不住主线。其实读意识流不需要拿红笔逐字画语法树，你只需要换一套更顺应思维流动的阅读姿势——我把它总结成简单好记的三步法：「找锚点、追跳板、听声音」。",
+       "note": "意识流三步阅读法：① 找现实锚点（此刻身在何处）；② 追联想跳板（什么触发了跳跃）；③ 听语气呼吸（出声朗读自然断句）。",
+       "ex": [
+        [
+         "Anchor identification (仿写): Big Ben struck eleven. Eleven already — and she hadn't even written to Arthur since the wedding in York.",
+         "锚点＋跳板示范（仿写）：大本钟敲了十一点。已经十一点了——自打约克那场婚礼以来，她连给亚瑟的信都还没写。",
+         "钟声是物理锚点，Eleven already 是跳向约克回忆的跳板"
+        ],
+        [
+         "Shifting back to anchor (仿写): ...red sails on the bay, salt on her lips — a bicycle bell jingled right behind her elbow and she stepped back onto the curb.",
+         "回到现实锚点示范（仿写）：……海湾上的红帆，唇上的咸味——一只自行车铃在她胳膊肘后叮铃一响，她退回了马路牙子上。",
+         "一声自行车铃把神游的意识利落拽回现实街头"
+        ]
+       ]
+      },
+      {
+       "say": "第一步是「找现实锚点」（find the physical anchor）。无论人物的思绪飘得多高多远，优秀的小说家通常都会在段落开头和结尾埋下几个实打实的「现实坐标」——比如大本钟敲响十一点、街角自行车铃叮铃一响、厨房里盘子清脆碰撞，或者一只麻雀跳上窗台。读的时候先圈出这些物理动作和环境声响，你就牢牢握住了人物的身体位置；哪怕下一秒思绪飞去三十年前，你也知道船锚抛在哪儿，绝不会彻底迷航。",
+       "ex": [
+        [
+         "Sound-driven shift (仿写): Clatter of plates from the kitchen — suddenly the whole boarding-house dinner table rose up before him.",
+         "声音触发回忆（仿写）：厨房传来盘子碰撞声——整个寄宿公寓的餐桌一下子浮现在他眼前。",
+         "先定住厨房碗碟声锚点，再随声音滑进旧日餐桌"
+        ],
+        [
+         "Interrupted perception (仿写): A sparrow hopped onto the sill — brown, quick, fearless — and made her forget what she had been angry about.",
+         "眼前细节打断情绪（仿写）：一只麻雀跳上窗台——褐色的、敏捷、无所畏惧——让她一时忘了自己刚才在生什么气。",
+         "物理世界的小动物瞬间打断并改写内心情绪"
+        ],
+        [
+         "Ending on a physical return (仿写): Enough of old ghosts; the rain had stopped and the street waited.",
+         "用物理现实利落收尾（仿写）：旧影子想够了；雨已经停了，街道正等着他。",
+         "用雨停与街道把意识段稳稳收束回现实"
+        ]
+       ]
+      },
+      {
+       "say": "第二步是「追联想跳板」（trace the associative trigger）。每当句子毫无预警地从当下跳进童年、旧爱或另一座城市，别急着自我怀疑，往回倒看两到五个词，你几乎总能摸到一块清晰的「跳板」。跳板最常见有三种：感官跳板（湿人行道的铁锈石灰味瞬间接通当年军列站台）、词语回声跳板（刚说完 Keep the change 立刻由「零钱」滑向人生的「改变」），以及动作重叠跳板（此刻斟茶的手势叠印出三十年前母亲斟茶的模样）。找到跳板，看似凌乱的跳跃立刻显出精妙诗意。",
+       "ex": [
+        [
+         "Sensory bridge (仿写): The wet pavement smelled of iron and lime, the exact smell of the station yard when the troop train pulled out.",
+         "气味跳板示范（仿写）：湿漉漉的人行道散着铁锈与石灰味，和当年军列驶出车站广场时的气味一模一样。",
+         "铁锈石灰气味充当连接当下与旧事的感官桥梁"
+        ],
+        [
+         "Word-echo bridge (仿写): 'Keep the change,' she murmured. Change — everything changed except that stubborn cracked clock on the mantelpiece.",
+         "词语回声跳板示范（仿写）：「不用找零了，」她低声说。改变（change）——一切都在变，唯独壁炉台上那座裂了缝的倔强座钟没变。",
+         "同一词的不同词义构成精巧的心理回声跳板"
+        ],
+        [
+         "Double-layered time (仿写): She poured the tea now, just as her mother had poured it thirty years ago, same tilted silver spout, same careful silence.",
+         "双层时间重叠（仿写）：她此刻斟着茶，正如三十年前母亲斟茶的模样，同样的斜口银壶，同样的谨慎沉默。",
+         "相同动作与物件让两代时间在茶壶口重合"
+        ]
+       ]
+      },
+      {
+       "say": "遇到伍尔夫那种长达七八行的破折号或括号嵌套句时，还有一招特别管用的辅助动作，叫「先遮插话抓主干」。比如 The parcel — wrapped in brown paper, tied with that rough twine only Mr. Hale still kept behind the counter — finally lay on the kitchen table. 初读很容易迷失在黑尔先生柜台后的麻绳里；你只要在心里把两个破折号之间的内容暂时盖住，主干 The parcel finally lay on the kitchen table 立刻清清楚楚，再把中间的记忆放回去品味，长句难度瞬间减半。",
+       "ex": [
+        [
+         "Tracking nested main clause (仿写): The parcel — wrapped in brown paper, tied with that rough twine only Mr. Hale still kept behind the counter — finally lay on the kitchen table.",
+         "穿透破折号抓主干示范（仿写）：那个包裹——包着牛皮纸，系着只有黑尔先生柜台后面还留着的那种粗糙麻绳——终于躺在了厨房餐桌上。",
+         "先连主干（The parcel finally lay...），再品中间回忆"
+        ],
+        [
+         "Pronoun track check (仿写): He watched the bus pull away; he should have run, he thought, stupid heavy shoes, always a step late.",
+         "代词与情绪追踪（仿写）：他目送公交车开走；刚才该跑两步的，他想，该死的笨重皮鞋，总是慢人一步。",
+         "分清现实动作（watched）与事后懊恼（should have run）"
+        ]
+       ]
+      },
+      {
+       "say": "学会抓主干和跳板之后，你还能听出意识流句子里的「情绪心电图」。作家会刻意调节句长来匹配心理状态：检票员走过来却摸不到车票的慌乱时刻，句子断成一连串急促短拍（Where's the ticket? Left pocket. Empty. Right pocket. Nothing.）；而雨夜伴着铁皮屋顶滴答声渐渐入睡的朦胧时刻，句子则用一连串柔和逗号与分词舒展铺开，读起来像摇篮曲一样缓缓漂浮。留心句法节奏，你就真正听懂了文本的心跳。长短句的切换从来不是偶然的语法随性，而是作家把呼吸、心跳和神思飘忽直接写进了标点与词序里；一旦你把这种节奏感读进耳朵，原本看似杂乱的段落就会变成一段起伏分明的心理乐谱。",
+       "ex": [
+        [
+         "Short panic rhythm (仿写): Where's the ticket? Left pocket. Empty. Right pocket. Nothing. Conductor coming down the aisle.",
+         "慌乱短句节奏（仿写）：票呢？左口袋。空的。右口袋。没有。检票员正顺着过道走过来。",
+         "极短残缺句连拍，把找不到票的窒息焦急推到顶点"
+        ],
+        [
+         "Dreamy drifting rhythm (仿写): Soft rain tapping on the tin roof, drifting into sleep, half-remembering a song from school, the green desks, the chalk dust in the sunbeam.",
+         "朦胧入睡长句节奏（仿写）：细雨轻敲铁皮屋顶，渐渐坠入睡意，半梦半醒想起上学时的一首歌，绿色的课桌，阳光光束里浮动的粉笔灰。",
+         "绵长逗号与分词连缀，营造昏沉飘浮的入梦感"
+        ],
+        [
+         "Reading unpunctuated text aloud (仿写): I told him the coat was too thin / he never listens / always rushing out into the wind / just like his father used to",
+         "无标点朗读断句示范（仿写）：我跟他说外套太薄了 / 他从来不听 / 总是急匆匆冲进风里 / 简直跟他父亲过去一模一样",
+         "出声朗读，靠主语切换与语调停顿自然切分意群"
+        ]
+       ]
+      },
+      {
+       "say": "读意识流小说时，有三个最常让读者卡壳或读偏的陷阱：第一是死磕破折号中间的修饰语，丢了全句主干；第二是碰见无标点段落只用眼睛死盯默看，越看越慌；第三是没有区分现实动作和脑内假设，把人物脑海里一闪而过的 he should have run 误读成他真的跑了。对照下面三条对策，阅读顺畅度会大幅提升。",
+       "bad": [
+        [
+         "一碰到超长破折号嵌套句就卡死在中间插话里，忘了去找句子开头的主语和后面的谓语",
+         "先在心里把破折号或括号里的插话暂时遮住，连出主干（主语＋谓语），再把插话放回去体会心理层叠",
+         "抓住主干就能保住意思不散，再读插话就能欣赏作家精妙的思维分岔。"
+        ],
+        [
+         "读无标点意识流时死盯屏幕默看、越看越焦虑，企图在脑子里硬补语法公式",
+         "轻声朗读出来，凭听觉语调和换气点把自然意群分开",
+         "人耳对口语停顿的敏感度远高于眼睛对无标点密排文字的容忍度。"
+        ],
+        [
+         "把意识流里的人物瞬时念头当成已经发生的客观行动（例如把 'he should have run' 误读成他真的跑了）",
+         "分清「物理动作锚点」（watched the bus pull away）和「脑内假设/回忆」（should have run）",
+         "意识流常把现实与想象紧挨着放，盯紧动词时态与感官锚点才不会搞混虚实。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：碰到像乔伊斯终章那样几页都没有标点的意识流段落，眼睛看过去密密麻麻一片，实在读不下去了怎么办？最立竿见影的办法就是第三步——「出声朗读」（read aloud）。意识流本质上是贴近口语与思维呼吸的「听觉文本」。你默看时会被缺少句号吓住，可只要放慢半拍轻声念出来，语调自然会在主语切换、情绪转折和记忆起伏的地方停顿换气，那些隐形的句子边界就会自己浮现出来。",
+       "note": "第三步：遇到无标点或超长破折号嵌套句时，放慢速度轻声朗读，借助语调与呼吸节奏还原隐形断句。",
+       "pause": {
+        "t": "c",
+        "q": "细读这句仿写：'Keep the change,' she murmured. Change — everything changed except that stubborn cracked clock on the mantelpiece. 这里思绪从付款跳到座钟，靠的是哪一种联想跳板？",
+        "o": [
+         "词语回声跳板——借着对话里的名词 change（零钱）的双关回声，滑向动词和人生意义上的「改变」",
+         "气味跳板——她闻到了钟表的味道",
+         "完全没有跳板，是胡乱拼接"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 捕捉得非常准：利用同一个词在不同词义间的回声（change 零钱 → change 变化）完成思绪滑动，是现代主义小说最迷人的内部粘合剂之一。",
+         "✗ 句中没有出现任何气味描写。",
+         "✗ 句子的跳转紧密围绕 change 一词展开，逻辑清晰而诗意。"
+        ]
+       }
+      },
+      {
+       "say": "精讲二用三句话收住：第一，读意识流记住三步法——先找物理现实锚点，再追感官或词语联想跳板，遇长句或无标点就出声朗读听出呼吸停顿。第二，碰见破折号嵌套句，先遮插话连出主干，再细品心理分岔。第三，分清物理动作与脑内假设，不把一闪而过的念头当成既成事实，就能既不迷路又充分感受现代主义句法的音乐性，把原本令人望而生畏的经典章节读成酣畅淋漓的沉浸体验。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "遇到下面这类伍尔夫式长破折号嵌套句时，最省力的拆解顺序是什么？\nThe parcel — wrapped in brown paper, tied with that rough twine only Mr. Hale still kept behind the counter — finally lay on the kitchen table.",
+       "o": [
+        "先跳过两个破折号之间，抓住主干 The parcel finally lay on the kitchen table，再回头品味中间的记忆联想",
+        "只读两个破折号中间的文字，把开头和结尾全部忽略",
+        "把整句话里的每个单词按字母顺序重新排列"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 方法高效：先稳住「包裹终于放在厨房桌上」这一现实主干，再看中间的牛皮纸与黑尔先生麻绳，画面和回忆层次立刻清晰。",
+        "✗ 跳过开头和结尾就不知道这个包裹到底发生了什么。",
+        "✗ 按字母排序会彻底破坏语序和句意。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "当你读到一段完全没有逗号和句号的乔伊斯式意识流独白时，最推荐的第一反应是？",
+       "o": [
+        "轻声朗读出来，跟着语调、主语切换和呼吸节奏自然切分意群",
+        "立刻合上书，认定是印刷厂漏印了全部标点",
+        "把整段翻译成文言文后再读"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 很实用：听觉能迅速帮我们恢复口语和思绪的自然停顿，比纯用眼睛死盯有效得多。",
+        "✗ 省略标点是作家刻意追求连绵流动感的设计，不是印刷失误。",
+        "✗ 强行改写文体反而丢掉了原句的呼吸和现代感。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "act": "辨析",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "易混对比：自由间接引语 vs. 意识流 vs. 内心独白",
+     "beats": [
+      {
+       "say": "学完第二课和本课后，很多同学会把「自由间接引语」（Free Indirect Discourse）、「内心独白」（Interior Monologue）和「意识流」（Stream of Consciousness）混成一团。其实它们像三个互有交集但侧重点不同的圈。先看「自由间接引语」：它是一种具体的语法与叙事技法，核心特征是第三人称＋过去时外壳＋人物主观语气，句子通常仍然比较完整，叙述者的声音始终在场，能制造共情也能制造反讽。",
+       "note": "自由间接引语：具体的语法技法（第三人称＋过去时＋融入人物语气），叙述者仍在场，句法通常较完整。",
+       "ex": [
+        [
+         "FID (仿写): Why had she ever bought that ridiculous green hat? Tomorrow she would return it.",
+         "自由间接引语（仿写）：她干嘛要买那顶可笑的绿帽子？明天她就把它退了。",
+         "第三人称、过去时、句法完整，叙述者与人物双声并存"
+        ]
+       ]
+      },
+      {
+       "say": "再看「内心独白」（Interior Monologue）：它指一段直接呈现人物脑海语言、几乎不加叙述者介入的独白，常见第一人称 I 和现在时，像把麦克风直接插进人物脑子里。它既可以是逻辑清晰的理性思考（比如哈姆雷特的独白那样条理分明），也可以是零散跳跃的。所以「内心独白」说的是「呈现方式」（直接让人物内心自己说），并不必然杂乱无章。",
+       "note": "内心独白：呈现方式（通常第一人称、无叙述者中介），内容既可以条理清晰，也可以零碎跳跃。",
+       "ex": [
+        [
+         "Orderly interior monologue (仿写): First I must answer his letter, then I will settle the account at the bank before noon.",
+         "有条理的内心独白（仿写）：我得先回他的信，然后在中午前去银行把账结清。",
+         "第一人称直出、条理清晰，属于内心独白而非跳跃式意识流"
+        ]
+       ]
+      },
+      {
+       "say": "最后看「意识流」（Stream of Consciousness）：它是最宽广的叙事模式与美学追求，核心在于「摹写前语言、非线性的感官与联想之流」，强调思绪如何被声音、气味、词语回声牵着走，并在句法上常常打破常规（碎片句、破折号插话、无标点奔流）。作家实现意识流时，既可以借用自由间接引语（如伍尔夫《达洛维夫人》），也可以借用极度松散的内心独白（如乔伊斯《尤利西斯》终章）。弄清这三者的关系，你的文学阅读工具箱就彻底打通了。",
+       "note": "三者关系：意识流是「模拟流动意识的叙事模式」，而自由间接引语（第三人称双声）和内心独白（第一人称直出）都是实现意识流的具体载体。",
+       "ex": [
+        [
+         "Stream of consciousness via monologue (仿写): Green hat — rain — mother's umbrella in Bath, broken spoke, why do I keep buying green things?",
+         "内心独白式意识流（仿写）：绿帽子——雨——母亲在巴斯的那把伞，断了的伞骨，我干嘛老买绿色的东西？",
+         "第一人称碎片联想流"
+        ],
+        [
+         "Stream of consciousness via FID (仿写): She touched the green brim — how like the moss on the old garden wall in Kent, wet after April showers! — and sighed.",
+         "自由间接引语式意识流（仿写）：她摸了摸绿帽檐——多像肯特郡旧花园墙上的青苔，四月阵雨后湿漉漉的！——轻轻叹了口气。",
+         "第三人称破折号嵌套式意识流"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "关于「自由间接引语」和「意识流」的关系，下面哪一项表述最准确？",
+        "o": [
+         "意识流是摹写流动性感官与联想思绪的叙事模式；作家既可以用自由间接引语来实现它（如伍尔夫），也可以用第一人称内心独白来实现它（如乔伊斯终章）",
+         "自由间接引语和意识流完全是同一个词，没有任何区别",
+         "只要用了自由间接引语，就一定不能有任何标点符号"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 概念清晰透彻：看清「美学模式」与「具体语法载体」的区别，读奥斯汀、伍尔夫和乔伊斯时就能精准定位各自的笔法。",
+         "✗ 像奥斯汀的自由间接引语逻辑严密、句法端庄，并不属于现代主义意识流。",
+         "✗ 自由间接引语通常保留丰富的标点，如问号、感叹号、破折号与分号。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "练习一：寻找跳板",
+     "t": "c",
+     "q": "细读下面这段意识流仿写，找出是什么「跳板」把人物的思绪从眼前的火车站拉回到了童年记忆？\n'Cold bench on Platform 4. A whistle blew — thin, high, piercing — and at once he was back by the harbour wall in autumn, gulls crying overhead, salt stinging his eyes. The doors hissed open.'",
+     "o": [
+      "听觉感官跳板——火车尖细刺耳的哨声（whistle）触发了关于海港秋风与海鸥鸣叫的听觉记忆",
+      "逻辑连词 because——作者用因为所以做了严谨推演",
+      "车厢广播里的天气预报"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓得很准：前有站台冷凳的物理锚点，中段借尖细哨声（thin, high, piercing）跃入海港海鸥记忆，末句再借车门嘶嘶打开（doors hissed open）拉回现实。",
+      "✗ 全段刻意不用 because 这类逻辑连词，靠意象并置和破折号完成跳跃。",
+      "✗ 文中没有出现广播或天气预报。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "练习二：改写为电报式意识流",
+     "t": "rw",
+     "q": "把下面这句工整平淡的传统句子，改写成 3–4 个节奏紧凑的「电报式碎片句」（仿写，省略主语 I 和多余的理性连词，保留焦急找钥匙的画面感）：\n原句：I checked my coat pocket because I wanted to find my keys, and then I realized that the pocket was empty and the train was already arriving.",
+     "ans": [
+      "Coat pocket. Empty. Keys gone — and the train already pulling in.",
+      "Keys? Coat pocket — empty. Train already pulling in."
+     ],
+     "e": "改写的核心是删掉 I checked、because I wanted、and then I realized 这些事后说明壳子，直接把人物目光和手指碰到的核心词（Keys? / Coat pocket / Empty / Train pulling in）切碎连推出来，慌乱感就会立刻逼近。回看「意识流的四大句法工具：思绪在纸上怎么流动」第 2 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "练习三：穿透嵌套抓主干",
+     "t": "f",
+     "q": "阅读下面这句伍尔夫风格的破折号嵌套句，补全它的核心语法主干（填入原句中的谓语动词短语，两词）：\nThe old brass key — heavier than she remembered, still smelling faintly of her grandfather's cedar drawer — finally ______ the rusted lock.\n主干提示：The old brass key finally ______ the rusted lock.（提示：表示「转动、打开」，如 t 开头动词过去式 + in，或单动词过去式；这里填原句最自然的单动词过去式，表示「转动并开了」：t 开头 6 字母，或直接填「转动」turned）",
+     "ans": [
+      "turned",
+      "opened"
+     ],
+     "e": "先把两个破折号之间的记忆插话（heavier than she remembered...）暂时遮住，主语 The old brass key 直接接上谓语动词 turned/opened，再接宾语 the rusted lock，长句结构一下子就清晰了。回看「怎么读懂不迷路：拆解意识流文本的三步阅读法」第 2 段和常见错误第 1 条。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "练习四：汉译英",
+     "t": "tr",
+     "q": "把下面这段带「现实锚点 → 感官跳板 → 回到现实」结构的意识流中文翻译成英文（尽量保留破折号和碎片感）：\n「杯里的黑咖啡凉了。苦味——像冬天考试前那张沾满墨水的课桌。外面公交车按响了喇叭。」",
+     "ans": [
+      "The black coffee in the cup had gone cold. Bitter — like that ink-stained desk before winter exams. Outside, a bus honked.",
+      "Cold black coffee in the cup. That bitterness — like the ink-stained desk before winter exams. Outside, a bus blew its horn."
+     ],
+     "e": "译文保留了三段式呼吸：先用冷咖啡定住当下，再用短词 Bitter 和破折号顺着味觉跳板滑进冬天考前的旧课桌，最后用外面公交车鸣笛声把意识拽回现实。回看「怎么读懂不迷路：拆解意识流文本的三步阅读法」第 2 段和第 3 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "微写作：写一段有锚点的意识流",
+     "t": "write",
+     "n": 3,
+     "q": "请用英文写一段 60–100 词的小说片段（仿写），描写人物在清晨通勤、雨天等车或整理旧抽屉时的十秒钟心理流动。要求：\n1. 开头先放一个清晰的物理感官锚点（声音、气味、温度或手中物件）；\n2. 中段运用至少 2 种本课学过的意识流句法工具（电报式碎片句、破折号嵌套插话、意合连缀或词语回声跳板），让思绪自然跳去一段旧记忆或担忧；\n3. 结尾用一个具体的现实动静把人物拉回当下。"
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "自查与打磨",
+     "t": "revise",
+     "of": "o1",
+     "q": "请先轻声把你写的英文读一遍，再对照下面清单逐项打磨，给出定稿：",
+     "checklist": [
+      "是否有一个清楚的物理开头锚点和结尾回归锚点，让读者不至于迷路？",
+      "思绪跳跃是否由具体的感官、声音或词语回声自然触发，而不是生硬乱跳？",
+      "有没有删掉多余的理性连接词（如 because / therefore / consequently）来增强流动感？",
+      "出声朗读时，短句和长句的呼吸节奏是否贴合人物此刻的情绪？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "出口检测",
+     "t": "c",
+     "q": "关于英语文学里的「意识流」（Stream of Consciousness），下面哪一项理解最准确？",
+     "o": [
+      "它通过碎片句、破折号插话、意合连缀或省略标点等句法偏离，借助感官与词语联想暗线来摹写人物连续流动的心理过程",
+      "它是作家因为来不及修改初稿而留下的随机病句堆砌",
+      "它只能在第三人称全知视角里使用，不能用于第一人称独白"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 把握住了全部核心：句法破格是表象，感官与心理联想暗线才是骨头。",
+      "✗ 经典意识流作品的每一个词和停顿都经过极精细的推敲。",
+      "✗ 意识流既可用于第一人称内心独白，也可借助自由间接引语在第三人称中展开。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "破折号嵌套仿写",
+     "t": "free",
+     "q": "请用英文写 1 个完整的伍尔夫式破折号嵌套长句（仿写）：主干写人物正在做一件很小的日常动作（如系围巾、寄信、倒水），在句中用两个破折号插入一段突然冒出来的旧记忆或自问，然后再接回主干结尾。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "口头朗读与节奏体悟",
+     "t": "free",
+     "mode": "speak",
+     "q": "请用连贯而富有呼吸感的语调大声朗读你在微写作里定稿的那段英文意识流；读完后用 2–3 句中文口头说明：你的现实锚点是什么、哪一个词充当了联想跳板，以及出声朗读时哪一处停顿最有画面感。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "次日巩固：在意识流写作里，作家用破折号在主句中间插入一段自问或回忆，再继续把主句说完，最主要的作用是？",
+      "o": [
+       "还原人脑主线思绪还没走完、支线联想已经插队又折返的立体流动过程",
+       "把原本的一句话拆成两道选择题",
+       "隐藏句子的主语让读者猜谜"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 体会准确：这种嵌套结构正是伍尔夫式意识流模拟思绪多轨并行的标志性手法。",
+       "✗ 破折号插话服务于心理真实感，并非出题格式。",
+       "✗ 主语通常清楚地留在句首，遮住插话就能一眼看见主干。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "次日填空：意识流写作常常减少 because、therefore 等理性逻辑连词，改用逗号或并列词直接拼贴印象，这种修辞句法在英文里叫 ______（提示：p 开头，9 个字母，意为「意合连缀」）。",
+      "ans": [
+       "parataxis"
+      ],
+      "e": "parataxis（意合连缀）指把短句或意象直接并列排开而不加从属逻辑连词，让读者自己感受画面接踵而至的流动与内在联系。回看「意识流的四大句法工具：思绪在纸上怎么流动」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "次日阅读策略：遇到一页几乎没有句号和逗号的意识流独白，最实用的切入办法是？",
+      "o": [
+       "轻声朗读出来，跟着语调、主语切换和情绪停顿自然划分意群",
+       "直接跳过这一页不看",
+       "先查出每个词的拉丁语词源"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 牢记听觉辅助法：无标点独白贴近口语与思维节拍，出声读比纯目视容易理解得多。",
+       "✗ 跳过往往会错过全篇最动人的情感高潮。",
+       "✗ 查拉丁词源无助于解决断句与节奏问题。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周复习：阅读意识流段落时，「三步阅读法」的正确顺序与核心抓手是？",
+      "o": [
+       "先找物理现实锚点，再追感官/词语/情绪联想跳板，遇到长段或无标点时出声朗读听出呼吸断句",
+       "先背诵整段原文，再数清一共多少个形容词，最后改写成议论文",
+       "把所有过去时全部改成一般现在时"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 这三步环环相扣：锚点防迷路、跳板解逻辑、朗读破长句。",
+       "✗ 机械数词或改成议论文会毁掉意识流的文学美感。",
+       "✗ 随意篡改时态会抹去现在与回忆的时间层次。"
+      ]
+     },
+     {
+      "t": "rw",
+      "q": "一周改写：把下面这句平铺直叙的话改写成带「感官跳板＋破折号」的意识流风格（仿写，去掉 because 和 reminded him of）：\n原句：He smelled wet pine needles in the park, and because of that smell he was reminded of the summer camp in Maine.",
+      "ans": [
+       "Wet pine needles along the path — suddenly, that summer camp in Maine, the damp tents and cold lake water.",
+       "The sharp scent of wet pine needles — and at once he was back at that summer camp in Maine."
+      ],
+      "e": "去掉 because of that smell 和 he was reminded of 这类解释性连接词，让「湿松针气味」通过破折号直接把记忆撞开，就能呈现意识流的即时流动感。回看「意识流的四大句法工具：思绪在纸上怎么流动」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "一周综合：下面关于「自由间接引语」「内心独白」「意识流」三者辨析，哪一句最准确？",
+      "o": [
+       "条理清晰的第一人称思考属于内心独白但不一定是意识流；而打破常规句法、摹写感官联想流动的写法，无论借用自由间接引语还是内心独白，都属于意识流",
+       "凡是第一人称小说全都是意识流",
+       "意识流绝不能使用第三人称 he 或 she"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 辨析非常扎实：分清了「人称载体」与「流动性联想句法」两个维度。",
+       "✗ 大多数传统第一人称小说（如《简·爱》）叙事条理分明，并非意识流。",
+       "✗ 伍尔夫《达洛维夫人》正是用第三人称自由间接引语写出意识流巅峰的代表作。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.1.5",
+   "title": "对话描写：引语动词和标点",
+   "en": "Writing Fiction Dialogue: Dialogue Tags, Action Beats, and Punctuation",
+   "goal": "系统掌握英语小说对话的标点规范与文学表达——精通引语标签（dialogue tags）与动作节拍（action beats）在逗号、句号和大小写上的严格区分，理解为何经典作家偏爱隐形的 said/asked 而克制花哨动词与副词，辨清打断（破折号）与犹豫（省略号）以及英美引号体例，并能写出自然传神的小说对话。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "先回顾本单元前面学过的叙事手法：在英语小说里，为什么作家常常让人物的微小动作和对话潜台词（subtext）自己说话，而不是反复用形容词直接解释情绪？",
+     "o": [
+      "具体动作与言外之意能让读者自己体会紧张或冷漠，比直白贴情绪标签更有代入感与克制力",
+      "因为英语里缺少表达喜怒哀乐的形容词和副词",
+      "因为小说编辑规定每页不准出现超过两个副词"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 记得很准：把情绪藏进对话节奏与动作细节里（Show, don't tell），正是今天学习英语对话标签与动作节拍的核心审美原则。",
+      "✗ 英语的情绪词汇非常丰富，作家选择克制是为了留出想象空间。",
+      "✗ 并没有机械的字数规定，而是出于阅读流畅度与文学质感的考量。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "再回顾直接引语的基本概念：下面哪一句属于小说里的「直接对话」（direct speech）？",
+     "o": [
+      "\"I am not going back,\" she said.",
+      "She said that she was not going back.",
+      "Why would she ever go back?"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 区分清晰：带引号、原样呈现人物出口话语与人称时态的才是直接对话。",
+      "✗ 第二句去掉了引号并后移了时态，属于间接转述。",
+      "✗ 第三句属于自由间接引语，呈现的是人物内心声音。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "先对比两版同一场争执的英文对话",
+     "t": "c",
+     "lines": [
+      [
+       "Version A (仿写): \"You forgot the key again!\" she shouted angrily. \"I did not!\" he retorted defensively. \"Then open the door,\" she hissed sarcastically.",
+       "版本 A（仿写）：「你又忘带钥匙了！」她生气地大喊。「我才没有！」他防卫地反驳。「那就开门啊，」她讽刺地嘶声说。"
+      ],
+      [
+       "Version B (仿写): \"You forgot the key again.\" She folded her arms. \"I did not.\" He slapped his empty coat pockets. \"Then open the door,\" she said.",
+       "版本 B（仿写）：「你又忘带钥匙了。」她抱起双臂。「我才没有。」他拍了拍空空如也的大衣口袋。「那就开门啊，」她说。"
+      ]
+     ],
+     "q": "把版本 A 和版本 B 并排细读，为什么出版编辑和小说作家几乎一致偏爱版本 B？",
+     "o": [
+      "版本 B 去掉了 shouted angrily、retorted defensively 这类重复堆砌的动词与副词，改用抱臂、拍空口袋等具体动作节拍配合简洁的 said，画面更鲜活、节奏更利落",
+      "版本 B 的字数更长，而且把所有句号都换成了感叹号",
+      "版本 A 违反了英语最基本的时态一致规则"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 眼光老到：版本 A 的台词本身已经火药味十足，再硬塞 angrily、defensively、sarcastically 反而画蛇添足；版本 B 用「拍空口袋」的动作瞬间演出心虚，最后一句平静的 said 更显冷峻。",
+      "✗ 版本 B 反而更克制，完全没有滥用感叹号。",
+      "✗ 版本 A 的时态没有语法错误，问题出在文体累赘、过度抢戏。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "再读一句奥斯汀的经典公版对话开篇",
+     "t": "c",
+     "lines": [
+      [
+       "Jane Austen, Pride and Prejudice (1813): \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last?\"",
+       "简·奥斯汀《傲慢与偏见》（1813）：「我亲爱的班纳特先生，」有一天他的太太对他说，「你听说了吗？尼日斐花园总算租出去了？」"
+      ]
+     ],
+     "q": "仔细观察奥斯汀这句经典对话里的标点与大小写，你能发现哪一条重要的英文对话排版规则？",
+     "o": [
+      "引语标签插在完整一句话的中间时，前半段引号内结尾用逗号，标签后也用逗号，且后半段开头的 have 保持小写",
+      "引语标签插在句中时，前后都必须使用句号，且后半段首字母必须大写",
+      "英文对话里逗号必须放在右引号的外面，绝不能放进引号里"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 观察细致：因为整句话在语法上是一句连续的话（My dear Mr. Bennet, have you heard...），中间插入 said his lady to him one day 只是一次短停顿，所以前后用逗号、have 小写。",
+      "✗ 如果前后用句号并大写，那是两句独立句子，而不是被中断的一句话。",
+      "✗ 在美式出版规范（及许多经典排版）里，逗号和句号正是放在右引号里面的。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "act": "精讲一",
+     "t": "lecture",
+     "title": "引语标签 vs. 动作节拍：标点与大小写的铁律",
+     "beats": [
+      {
+       "say": "很多英语水平已经很高的学习者，一旦自己动手写小说或故事对话，还是会在标点上频频出错，最常见的重灾区就是把「引语标签」（dialogue tag）和「动作节拍」（action beat）混为一谈。其实只要分清这两者的语法身份，所有逗号、句号和大小写规则都能迎刃而解，一点都不需要死记硬背。英语小说对白讲究「语法关系决定标点」：如果后面的部分在语法上直接负责「说出」引号里的话，两者就是一家人，共用一个大句子；如果后面的部分只是人物的一个肢体动作，两者就是各自独立的邻居，必须用句号划清界限。",
+       "note": "核心二分法：Dialogue Tag（引语标签，如 she said / he asked）是「说话动作」，和引号内容合成一个完整句子；Action Beat（动作节拍，如 She smiled. / He stood up.）是独立的肢体动作句。",
+       "ex": [
+        [
+         "Tag after statement (仿写): \"The ferry leaves at six,\" she said.",
+         "陈述句＋引语标签（仿写）：「渡轮六点开，」她说。",
+         "引号内用逗号，右引号紧跟其后，she 保持小写"
+        ],
+        [
+         "Action beat after statement (仿写): \"That's your problem.\" He turned back to the stove.",
+         "陈述句＋动作节拍（仿写）：「那是你的问题。」他转回炉灶旁。",
+         "turned back 不是发声动词，引号内用句号，He 大写"
+        ]
+       ]
+      },
+      {
+       "say": "先细看「引语标签」（dialogue tag）。凡是表示「说、问、答、低语、喊叫」这类发声动词——比如 said、asked、replied、whispered、muttered、called——它和引号里的台词在语法上属于同一个句子：引号里的台词就是动词的宾语。正因为是一整句话，美式标点里陈述句结尾不打句号而改打逗号，右引号紧贴逗号，后面的代词 she 或 he 保持小写。哪怕台词本身是问句或感叹句，引号内保留问号或感叹号，后面的 she asked、he called 依然小写，因为整句话要到 asked 后面的句号才真正结束。",
+       "note": "引语标签铁律：\"Statement,\" she said.（逗号＋小写）；\"Question?\" he asked.（问号＋小写）；若主语是人名（Mary asked），人名照常大写。",
+       "ex": [
+        [
+         "Tag after question (仿写): \"Did you lock the gate?\" he asked.",
+         "疑问句＋引语标签（仿写）：「你锁大门了吗？」他问。",
+         "问号保留在引号内，但 he 仍是同一句延续，必须小写"
+        ],
+        [
+         "Tag after exclamation (仿写): \"Watch the step!\" she called.",
+         "感叹句＋引语标签（仿写）：「小心台阶！」她喊道。",
+         "感叹号后接引语标签，she 同样保持小写"
+        ],
+        [
+         "Named speaker tag (仿写): \"Wait for the bell,\" Clara murmured.",
+         "人名作引语标签主语（仿写）：「等铃响，」克拉拉低语道。",
+         "专有名词 Clara 照常大写，引号内仍用逗号"
+        ]
+       ]
+      },
+      {
+       "say": "再来看最容易写错的「句中插入标签」。这里要分清两种截然不同的结构：第一种是把本来连续的一句话从中间劈开，比如 \"If it rains,\" he said, \"we can take the tram.\" 因为前后本是一句，所以前半段引号内用逗号，said 后面也用逗号，后半段的 we 保持小写；第二种是标签插在两句完全独立的句子之间，比如 \"I'm leaving,\" she said. \"Don't follow me.\" 前一句在 said 后面用句号收住，后一句重新开张，Don't 首字母大写。做题或写作时，先把中间的 he said 遮住念一遍，一眼就能分清是一句还是两句。",
+       "note": "句中插标签检验法：遮住中间标签，若前后连成一句则用「逗号＋逗号＋小写」；若本来就是两句则用「逗号＋句号＋大写」。",
+       "ex": [
+        [
+         "Mid-sentence tag (仿写): \"If it rains,\" he said, \"we can take the tram.\"",
+         "句中插入标签（仿写）：「要是下雨，」他说，「我们可以坐电车。」",
+         "前后逗号，后半段 we 小写"
+        ],
+        [
+         "Tag between two sentences (仿写): \"I'm leaving,\" she said. \"Don't follow me.\"",
+         "两句之间插标签（仿写）：「我要走了，」她说。「别跟着我。」",
+         "said 后用句号，Don't 首字母大写"
+        ],
+        [
+         "Jane Austen, Pride and Prejudice (1813): \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last?\"",
+         "奥斯汀经典句中标签：「我亲爱的班纳特先生，」有一天他的太太对他说，「你听说了吗？尼日斐花园总算租出去了？」",
+         "整句连续，前后逗号且 have 保持小写"
+        ]
+       ]
+      },
+      {
+       "say": "接着看「动作节拍」（action beat）。像 smiled、laughed、shrugged、nodded、frowned、sighed、folded her arms 这些词，描写的全都是身体动作，并不是「发声说话」——你不可能「微笑出一句话」，也不可能「耸肩出一句话」。因此动作节拍必须自立门户，和台词分成两句：引号结尾用句号，后面的 She 或 He 首字母大写。动作节拍既可以放在台词后面，也可以放在台词前面，甚至插在两句台词中间，既交代了是谁在说话，又给读者递上画面感与情绪停顿。",
+       "note": "动作节拍铁律：\"Statement.\" She smiled.（句号＋大写）。切忌把 smiled / nodded / shrugged / laughed 当成 said 来接逗号。",
+       "ex": [
+        [
+         "Action beat before statement (仿写): Clara set down the cup. \"You never meant to come.\"",
+         "动作节拍前置（仿写）：克拉拉放下杯子。「你压根就没打算来。」",
+         "先写动作再开口，不用 said 也清楚谁在说话"
+        ],
+        [
+         "Action beat with 'smiled' (仿写): \"You're late again.\" She smiled.",
+         "smiled 作动作节拍（仿写）：「你又迟到了。」她笑了笑。",
+         "引号内必须用句号，She 大写，不能写成逗号接 smiled"
+        ],
+        [
+         "Mid-dialogue beat (仿写): \"I saw Arthur.\" She paused to trim the wick. \"He asked after you.\"",
+         "两句台词间插动作节拍（仿写）：「我见到亚瑟了。」她停下来剪了剪灯芯。「他问起你了。」",
+         "动作节拍独立成句，自然拉出悬念停顿"
+        ]
+       ]
+      },
+      {
+       "say": "最后补齐对话标点里的两大情绪符号和一条排版铁律。如果人物话说到一半被人突然打断，或者自己猛然刹住话头，必须用长破折号 em-dash（—），紧紧贴在被打断的词后面，不加空格；如果人物声音越来越小、犹豫吞吐或思绪飘远，则用省略号（...）。在段落排版上，记住英语小说不可动摇的铁律——「换人说话必换行」（New speaker, new paragraph）。哪怕对方只回了一个单词 \"Fine.\" 或一声叹气动作，也必须另起一个自然段，让读者凭换行就能轻松追踪对话乒乓。",
+       "note": "三大实用细则：① 突然打断用破折号（—）；② 犹豫渐弱用省略号（...）；③ 换人说话必换行（New speaker, new paragraph）。",
+       "ex": [
+        [
+         "Interruption with em-dash (仿写): \"I only wanted to explain—\" / \"Save your breath,\" he said.",
+         "长破折号表突然打断（仿写）：「我只是想解释——」/「省省力气吧，」他说。",
+         "突然被截断必须用 em-dash，不能用省略号"
+        ],
+        [
+         "Trailing off with ellipsis (仿写): \"I suppose we could wait a little longer...\"",
+         "省略号表犹豫渐弱（仿写）：「我想我们也许还能再等一会儿……」",
+         "说话人自己迟疑拖尾才用省略号"
+        ]
+       ]
+      },
+      {
+       "say": "自己写英文对话时，最容易踩中的三个标点雷区都非常固定：第一是把 shrugged、smiled、nodded 这类肢体动作当成 said，前面错用逗号；第二是看见引号里有了问号或感叹号，就顺手把后面的 she asked 大写成 She asked；第三是分不清打断和犹豫，把被人猛然打断错写成省略号。把下面三条纠错对比看透，标点规范基本就稳了。",
+       "bad": [
+        [
+         "\"I don't care,\" he shrugged. (把非发声动作 shrugged 当作引语标签接了逗号)",
+         "\"I don't care.\" He shrugged.",
+         "人无法「耸肩出」一句话；shrugged 是独立的肢体动作节拍，前面引号内必须用句号，后面 He 大写。"
+        ],
+        [
+         "\"Where are you going?\" She asked. (问号后面把引语标签的 she 误大写了)",
+         "\"Where are you going?\" she asked.",
+         "虽然引号内有问号，但 she asked 仍是同一句的引语标签，代词 she 必须保持小写（若是人名如 Mary asked 则照常大写）。"
+        ],
+        [
+         "\"Wait a minute...\" / \"No!\" (用省略号表示被人突然打断)",
+         "\"Wait a minute—\" / \"No!\"",
+         "省略号（...）表示说话人自己迟疑、声音渐弱；被外力或对方突然截断必须用长破折号（—）。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然问号和感叹号后面接 she asked 要小写，那如果后面接的是一个动作节拍，比如 \"Are you sure?\" She stepped back.，这里的 She 又该大写还是小写呢？答案非常统一：照样按「标签 vs. 节拍」来判断！stepped back 是独立动作节拍，所以 She 必须大写；asked 是引语标签，所以 she 必须小写。用下面这道小自测检验一下你是不是真分清了。",
+       "pause": {
+        "t": "c",
+        "q": "快速检查标点：下面哪一句的英语小说对话标点完全符合美式出版规范？",
+        "o": [
+         "\"Are you really leaving?\" she asked. He nodded. \"By the noon train.\"",
+         "\"Are you really leaving?\" She asked, \"by the noon train.\"",
+         "\"I am fine,\" he sighed and poured more tea."
+        ],
+        "a": 0,
+        "why": [
+         "✓ 标点零失误：问号后接引语标签 she 小写；He nodded 是动作节拍独立成句；随后接他的台词首字母大写。",
+         "✗ 问号后接引语标签 she 不应大写，而且两人说话混在同一句里也不符合换人换行原则。",
+         "✗ sighed and poured more tea 是动作节拍，前面的逗号应改为句号且 He 大写。"
+        ]
+       }
+      },
+      {
+       "say": "精讲一用三句话收住：第一，引语标签（said / asked）和台词同属一句，用逗号或问叹号加小写代词；动作节拍（smiled / shrugged）自立门户，用句号加大写。第二，句中插标签遮住标签辨一句还是两句，决定后半段大小写。第三，突然打断用破折号，犹豫拖尾用省略号，换人开口一律另起新段。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "当一位角色的话被插进句中的引语标签分成两半（整句本来是一句完整陈述句）时，下面哪一种写法正确？",
+       "o": [
+        "\"This bridge,\" the guide said, \"was built in 1894.\"",
+        "\"This bridge,\" the guide said. \"Was built in 1894.\"",
+        "\"This bridge.\" The guide said, \"was built in 1894.\""
+       ],
+       "a": 0,
+       "why": [
+        "✓ 非常准确：整句原本是 This bridge was built in 1894，中间插入 the guide said 只需前后加逗号，后半段 was 保持小写。",
+        "✗ said 后加句号并把 Was 大写，会把后半段割成缺主语的残缺句。",
+        "✗ This bridge 单独加句号也不是完整句子，且与后面的标签割裂了。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在英语小说排版里，如果 A 说完一句话，紧接着 B 回答了一个词 \"Fine.\"，排版上应该怎么做？",
+       "o": [
+        "另起一个新自然段，哪怕 B 只说了一个词",
+        "把 A 和 B 的台词紧挨着写在同一段里以节省纸张",
+        "删掉引号直接并入上一段叙述"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 记住「换人说话必换行」（New speaker, new paragraph），这是让读者一眼分清谁在说话的铁律。",
+        "✗ 两人对话挤在同一段会让读者极难分辨每一句到底是谁说的。",
+        "✗ 随意删引号会把直接对话和叙述搅混。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "act": "精讲二",
+     "t": "lecture",
+     "title": "「隐形动词」said 的智慧：如何写出不抢戏的好对话",
+     "beats": [
+      {
+       "say": "搞定了标点规范，我们再来聊英语小说写作圈里流传最广、却也最容易被误解的一条原则：尽量只用 said 和 asked，少用花哨的引语动词，更要少用副词。很多同学在中小学英语作文里被教导「不要老重复 said，多换成 exclaimed、retorted、declared 显得词汇量大」。可你一旦翻开海明威、奥斯汀、石黑一雄或麦卡锡的小说，会惊讶地发现，大师们几乎满篇都是平平无奇的 said。原因不在词汇量，而在阅读心理学。",
+       "note": "「隐形动词」（invisible tag）原则：读者的大脑会自动滑过 said 和 asked，把全部注意力留在台词本身；而花哨动词会把读者从场景里拽出来。",
+       "ex": [
+        [
+         "Jane Austen, Pride and Prejudice (1813): \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last?\" / Mr. Bennet replied that he had not.",
+         "简·奥斯汀《傲慢与偏见》（1813）：开篇对话只用极简洁的 said 与 replied。",
+         "把全部幽默留给班纳特夫妇的话锋与反差"
+        ],
+        [
+         "Invisible 'said' (仿写): \"You knew all along,\" she said.",
+         "隐形 said 示范（仿写）：「你早就知道了，」她说。",
+         "冷静克制，把全部冲击力留给台词本身"
+        ]
+       ]
+      },
+      {
+       "say": "为什么 said 这么有效？编辑和语言心理学家把 said 称为「隐形动词」（invisible tag）——读者的眼睛扫过 he said，就像扫过逗号和句号一样毫不费力，全部聚光灯都打在人物说出的台词上。相反，一旦你写成 \"Pass the salt,\" he barked furiously，读者的注意力立刻被 barked furiously 抢走，甚至觉得作者不相信自己的台词够有力，非得在旁边贴一张情绪说明书。英语里管这种过度用动词加副词解释台词的毛病叫 Tom Swifty 陷阱，原本严肃的场面常常因此变得滑稽。",
+       "note": "Tom Swifty 陷阱：过度用动词＋副词解释台词（如 \"Get out!\" he roared angrily）不仅语义重复，还会把庄重的场景写得滑稽。",
+       "ex": [
+        [
+         "Overwritten vs. clean (仿写): 冗余：\"I hate this place!\" he yelled furiously. → 利落：\"I hate this place.\" He kicked the suitcase across the rug.",
+         "去冗余改写（仿写）：用把行李箱踢过地毯代替 yelled furiously。",
+         "零副词，画面感与怒气反而更鲜活"
+        ],
+        [
+         "Avoid adverb clutter (仿写): 冗余：\"Fine,\" he muttered reluctantly. → 利落：\"Fine.\" He reached for his coat without looking at her.",
+         "去掉副词 reluctantly（仿写）：改用不看对方伸手拿外套的动作传达勉强。",
+         "用具体肢体细节演活潜台词"
+        ]
+       ]
+      },
+      {
+       "say": "那是不是除了 said 和 asked，别的动词一律禁用呢？当然不是。当动词携带了「台词本身传达不出来的声音物理信息」时，比如 whispered（压低声音怕隔墙有耳）、shouted（隔着大风或马路喊话）、muttered（含糊自言自语），偶尔用一次非常精准。但如果你只是想表达人物生气、紧张、敷衍或口是心非，比花哨动词高明得多的武器，是用「动作节拍」代替引语标签：人物嘴上说替你高兴，眼睛却死死盯着茶杯，台词与动作的反差立刻把潜台词拉满。",
+       "note": "精准替代方案：① 纯提示说话人 → 用 said / asked；② 必须交代音量或发声方式 → 偶尔用 whispered / muttered / shouted；③ 传达情绪与潜台词 → 用动作节拍。",
+       "ex": [
+        [
+         "Earned volume verb (仿写): \"Keep your voice down,\" she whispered, glancing at the thin wall.",
+         "必要音量动词（仿写）：「小声点，」她低声说，瞥了一眼那堵薄墙。",
+         "whispered 补充了台词本身看不出的压低音量信息"
+        ],
+        [
+         "Action beat as subtext (仿写): \"Of course I'm happy for you.\" She kept her eyes fixed on the teacup.",
+         "动作节拍制造潜台词（仿写）：「我当然替你高兴。」她的视线始终盯着茶杯。",
+         "话语热情与目光回避的反差直接暴露口是心非"
+        ],
+        [
+         "Avoid impossible tags (仿写): 误用：\"No way,\" he grinned. → 修正：\"No way.\" He grinned.",
+         "避开假标签（仿写）：grinned 改为独立动作节拍。",
+         "既符合标点规范又保留神态画面"
+        ]
+       ]
+      },
+      {
+       "say": "掌握了隐形动词和动作节拍，你还可以像调音师一样控制对话的节奏快慢。两个人在房间里一问一答交锋时，并不需要每一句后面都跟 he said、she said。只要开头两句交代清楚谁先开口、谁接话，中间三四个回合完全可以不加任何标签，让对话像乒乓球一样快速弹跳，紧张感十足。等快要让读者数不清回合、或者情绪准备转折时，轻轻插一个动作节拍，既重新校准了说话人，又给场景添了呼吸与停顿。",
+       "note": "对话节奏三档调节：快节奏交锋 → 省去标签纯对话；中节奏推进 → 穿插隐形 said / asked；慢节奏或情绪转折 → 插入动作节拍制造停顿。",
+       "ex": [
+        [
+         "Unattributed rapid exchange (仿写): \"Did he call?\" / \"Twice.\" / \"And you didn't answer?\" / \"Why should I?\"",
+         "无标签快节奏交锋（仿写）：「他打来了吗？」「两次。」「你没接？」「我凭什么接？」",
+         "省去标签，对白像乒乓球一样紧凑推进"
+        ],
+        [
+         "Beat resetting speaker (仿写): \"You promised.\" / \"Things change.\" / Clara closed the ledger with a soft thud. \"Not like this, they don't.\"",
+         "用动作节拍重新锚定说话人并拉慢节奏（仿写）：克拉拉轻轻合上账本，发出一声闷响。「不能这样说变就变。」",
+         "一个动作既标明说话人又压低全场气氛"
+        ],
+        [
+         "Tag before long speech (仿写): \"Listen carefully,\" he said. \"If the clerk asks for the receipt, show him the stamped copy, not the yellow slip.\"",
+         "长台词把标签前置到第一句后（仿写）：让读者早早知道说话人，不必读完一整段才看见 he said。",
+         "提升长独白的阅读舒适度"
+        ]
+       ]
+      },
+      {
+       "say": "还有两种进阶技巧能让你的英文对话显得特别老练：一是靠鲜明的个人口吻区分说话人——如果一个人满口俚语、另一个人措辞古板正式，读者就算不看标签也能一听就分出谁在说话；二是用「台词加环境声」利落收尾一场戏，比如人物道完晚安，紧接着门闩在身后咔哒一声合上，余韵悠长，比长篇抒情高明得多。",
+       "ex": [
+        [
+         "Character voice without tags (仿写): \"Well now, ain't that a fine mess?\" / \"Indeed, sir, it appears to be an oversight.\"",
+         "靠鲜明口吻区分说话人（仿写）：俚语与正式腔并置，不写标签也一眼分清。",
+         "声音辨识度是最好的隐形标签"
+        ],
+        [
+         "Ending a scene on dialogue + silence (仿写): \"Goodnight, then,\" he said. The latch clicked behind him.",
+         "对话加环境声利落收尾（仿写）：「那晚安了，」他说。门闩在他身后咔哒一声合上。",
+         "把告别后的空寂留给读者的耳朵去体会"
+        ],
+        [
+         "Subtle pause mid-dialogue (仿写): \"I saw Arthur yesterday.\" She paused to trim the wick. \"He asked after you.\"",
+         "句间插节拍制造悬念停顿（仿写）：「我昨天见到亚瑟了。」她停下来剪了剪灯芯。「他问起你了。」",
+         "延迟揭晓后半句，拉紧对话张力"
+        ]
+       ]
+      },
+      {
+       "say": "写对话标签时，除了花哨动词加副词的堆砌，还有两个容易被忽略的毛病：一是把长达五六行的独白写完后才在末尾补一个小小的 he said，让读者悬空读完一大段；二是为了躲避重复人名，强行用外貌或职业代称当标签（比如 said the tall man / replied the blond detective），这种写法在英语文体学里叫「优雅变异病」（elegant variation），显得生硬又出戏。",
+       "bad": [
+        [
+         "\"Stop right there!\" he exclaimed loudly. / \"Never!\" she retorted defiantly. (堆砌花哨动词和同义副词)",
+         "\"Stop right there,\" he said. / \"Never.\" She took a step backward.",
+         "台词本身已经自带冲突，去掉 exclaimed loudly 和 retorted defiantly，改用简洁 said 与后退一步的动作节拍更高级。"
+        ],
+        [
+         "把一段长达五六行的独白写完之后，才在最后补一个小小的 he said",
+         "把 he said 放在独白第一句或第一小句后面，或者开头先用动作节拍交代说话人",
+         "读者读了一大段还不知道是谁在说话会非常出戏，尽早锚定说话人体验最好。"
+        ],
+        [
+         "为了避免重复，强行用角色职业或外貌代称当标签（例如 said the tall man / replied the blond detective）",
+         "直接用人名或代词（he said / Clara asked）",
+         "强行用外貌头衔替代人名在英语写作里叫「优雅变异病」（elegant variation），显得生硬又业余。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然要少用副词、多用动作节拍，那最出彩的动作节拍长什么样？答案是「反差感」——嘴上说的话和手里的动作故意拧着来，让读者自己去发现言外之意。试着用下面这道题挑出潜台词最耐人寻味的一句。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句最巧妙地利用「台词与动作节拍的反差」写出了人物的口是心非（subtext）？",
+        "o": [
+         "\"I'm not upset at all.\" She snapped the pencil clean in half.",
+         "\"I'm not upset at all,\" she lied angrily and furiously.",
+         "\"I am extremely upset right now,\" she said."
+        ],
+        "a": 0,
+        "why": [
+         "✓ 精彩极了：嘴上说一点也不难过，手里却把铅笔咔嚓折成两半，零副词却把压抑的怒火演得入木三分。",
+         "✗ 既用了 lied 又堆了 angrily and furiously，把潜台词全说破了，显得累赘。",
+         "✗ 直接把情绪说出口，失去了口是心非的潜台词张力。"
+        ]
+       }
+      },
+      {
+       "say": "精讲二用三句话收住：第一，把 said 和 asked 当成透明玻璃，让聚光灯完整留在人物台词上，只在必须补充音量信息时才换 whispered 或 shouted。第二，用具体动作节拍代替副词说教，尤其是用台词与动作的反差制造潜台词。第三，快交锋省标签、长独白早放标签、转折处插动作节拍，就能写出收放自如的英语小说对话。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "为什么英语小说编辑常把 said 称作「隐形动词」（invisible tag）？",
+       "o": [
+        "因为读者会自动滑过 said 只接收说话人信息，不会打断阅读沉浸感，把注意力完整留给台词本身",
+        "因为在英文书印刷时 said 这个词会用白色墨水印出来",
+        "因为英语里只有 said 这一个表示说话的动词"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 理解准确：好标签应该像玻璃一样透明，完成指路任务就悄然退场。",
+        "✗ 「隐形」指阅读心理上的低存在感，而非物理隐身。",
+        "✗ 英语发声动词极多，但多数在小说里容易过度抢戏。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在下面哪种情形下，把 said 换成 whispered 是完全合理且加分的？",
+       "o": [
+        "角色正躲在暗处或图书馆里，需要刻意压低音量以免被旁人听见",
+        "仅仅因为上一行刚用过一次 said，作者想炫耀词汇量",
+        "角色正在喧闹的足球场看台上冲对面大喊"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 把握住了使用边界：当动词补充了台词本身看不出的音量或环境约束时，替换才真正有价值。",
+        "✗ 单纯害怕重复 said 而乱换同义词，反而会破坏阅读流畅度。",
+        "✗ 喧闹看台上大喊和 whispered 语义完全相反。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "act": "辨析",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "易混对比：美式引号 vs. 英式引号 vs. 乔伊斯破折号体",
+     "beats": [
+      {
+       "say": "读英美不同出版社印出的英语小说时，你很快会发现一个让人眼花的现象：同样是对话，有的书用双引号，有的书用单引号，有的书干脆连引号都不用。先看最常见的「美式规范」（American style）：外层对话用双引号（\"...\"），对话里如果再引用别人的话，内层用单引号（'...'）。而且在美式排版里，逗号和句号无一例外都收在右引号里面，比如 \"Stay here,\" he said. 这是当代美国小说和网络写作最主流的标准。",
+       "note": "美式规范：外双内单（\"...'...'...\"），逗号与句号一律放在右引号内；问号与感叹号按逻辑归属决定内外。",
+       "ex": [
+        [
+         "US style (仿写): \"I heard him say, 'Leave it alone,'\" Clara told us.",
+         "美式体例（仿写）：外双内单，逗号收在引号内。",
+         "当代美国出版最通用标准"
+        ],
+        [
+         "Question mark logic (仿写): Did she really say, \"I quit\"? vs. She asked, \"Did you quit?\"",
+         "问号归属逻辑（仿写）：大句发问问号在外，引语发问问号在内。",
+         "问号与感叹号始终按逻辑归属摆放"
+        ]
+       ]
+      },
+      {
+       "say": "再看「英式规范」（British style）：现代英国文学出版社（如企鹅、费伯）普遍偏爱外层单引号（'...'），对话中嵌套引用再用双引号（\"...\"），恰好和美式反过来。而且英式排版更讲究「逻辑标点」（logical punctuation）：如果句末标点不属于引语本身，常常放在右引号外面，不过英国小说在对话标签处也常把逗号放在单引号内，如 'Stay here,' he said. 你在阅读时只要知道英美习惯不同、同一篇文章里保持前后统一即可。",
+       "note": "英式规范：外单内双（'...\"...\"...'），非小说类常遵循逻辑标点外置，小说对话多见 'Stay here,' he said. 关键是全篇体例一致。",
+       "ex": [
+        [
+         "UK style (仿写): 'I heard him say, \"Leave it alone,\"' Clara told us.",
+         "英式体例（仿写）：外单内双，简洁清爽。",
+         "英国文学读本最常见排版"
+        ]
+       ]
+      },
+      {
+       "say": "最后看一种在文学经典里特别值得提前认识的体例——「破折号引语体」（quotation dash），代表正是我们下一课要精读的詹姆斯·乔伊斯《都柏林人》。乔伊斯极讨厌满页像小苍蝇一样密密麻麻的引号（他戏称为 perverted commas），于是效仿法语和俄语小说，直接用行首一个长破折号（—）引出人物开口说话，句末不加闭合引号。第一次读可能会愣一下，只要记住「行首长破折号＝人物开口，换行新破折号＝换人说话」，读上两页就能彻底适应。",
+       "note": "乔伊斯破折号体：不用引号，行首用长破折号（—）标志对话开始（如 —Are you ready? he asked.），是阅读《都柏林人》《尤利西斯》的必备常识。",
+       "ex": [
+        [
+         "Joyce dash style (仿写): —Have you seen my umbrella? he asked. / —It's by the hall stand.",
+         "乔伊斯破折号体（仿写）：行首长破折号引出对白，换行即换人，无闭合引号。",
+         "读《都柏林人》和《尤利西斯》的必备体例常识"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "下节课翻开乔伊斯《都柏林人》原版时，你看到每段对话开头只有一个长破折号（—）、完全没有双引号，这意味着什么？",
+        "o": [
+         "这是乔伊斯刻意采用的欧陆式破折号引语体，行首破折号表示人物开口说话，换行加新破折号表示换人对话",
+         "这是电子书转换格式时丢失了全部引号的乱码",
+         "这表示里面的内容全是旁白，没有人开口说话"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 提前扫清了阅读障碍：认识破折号引语体，读《都柏林人》原著时就能一眼看清对话边界。",
+         "✗ 这是乔伊斯本人坚持采用的正式文学排版风格，并非乱码。",
+         "✗ 行首长破折号恰恰是直接对话的标志。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "练习一：找出标点陷阱",
+     "t": "c",
+     "q": "下面三句英文小说对话里，只有一句在美式出版规范下完全没有标点或大小写错误，请选出正确的一句：",
+     "o": [
+      "\"Don't touch that,\" he warned. She pulled her hand back.",
+      "\"Don't touch that,\" he frowned and stepped forward.",
+      "\"Why did you touch that?\" He asked."
+     ],
+     "a": 0,
+     "why": [
+      "✓ 火眼金睛：warned 是发声引语标签，用逗号＋小写 he；She pulled her hand back 是独立动作节拍，另起一句且首字母大写。",
+      "✗ frowned 是面部动作不是发声动词，前面引号内必须用句号，且 He 大写。",
+      "✗ 问号后的 he asked 仍是同一句的引语标签，代词 he 不应大写。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "练习二：改写去冗余",
+     "t": "rw",
+     "q": "把下面这句堆满副词且误用标点的对话，改写成符合美式标点规范、用动作节拍代替副词的利落版本（去掉 angrily 和 grinned 的逗号错用，保留台词意思）：\n原句：\"You never listen to me,\" she shouted angrily. \"I always listen,\" he grinned sarcastically.",
+     "ans": [
+      "\"You never listen to me,\" she said. \"I always listen.\" He grinned.",
+      "\"You never listen to me.\" She slammed her notebook shut. \"I always listen.\" He grinned."
+     ],
+     "e": "改写解决两个核心问题：一是把画蛇添足的 shouted angrily 精简为隐形 said 或摔笔记本等动作节拍；二是把不能接逗号的 grinned 改为独立动作节拍（引号内用句号，He 大写），并去掉直白说教的副词 sarcastically。回看「引语标签 vs. 动作节拍：标点与大小写的铁律」第 3 段和「「隐形动词」said 的智慧：如何写出不抢戏的好对话」第 3 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "练习三：精准补标点与大小写",
+     "t": "f",
+     "q": "按美式小说标点规范，补全下面被句中引语标签打断的一整句话，在横线处填入正确的两个词（注意标点与大小写）：\n\"If the train is late,\" Clara said, \"______ will miss the ferry.\"\n提示：横线处填第一人称复数主格代词，注意它是大写还是小写？",
+     "ans": [
+      "we"
+     ],
+     "e": "因为 If the train is late, we will miss the ferry 本来是一句连续的完整句子，中间插入 Clara said 只是一次停顿，所以前后用逗号，后半段开头的 we 必须保持小写。回看「引语标签 vs. 动作节拍：标点与大小写的铁律」第 2 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "练习四：汉译英",
+     "t": "tr",
+     "q": "把下面这段带动作节拍与突然打断的对话翻译成符合美式标点规范的英文（用长破折号 — 表示打断，smiled 作独立动作节拍）：\n「我只是想问——」\n「别问了。」她微微一笑。",
+     "ans": [
+      "\"I only wanted to ask—\" \"Don't ask.\" She smiled.",
+      "\"I just wanted to ask—\" \"Don't ask.\" She smiled."
+     ],
+     "e": "突然被打断用长破折号（—）紧贴在 ask 后收尾；回应句结尾用句号，把 She smiled 写成独立的动作节拍句，绝不能用逗号把 smiled 接在引号后。回看「引语标签 vs. 动作节拍：标点与大小写的铁律」第 3 段和第 4 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "微写作：写一场带潜台词的短对话",
+     "t": "write",
+     "n": 3,
+     "q": "请用英文写一段 6–8 行的两人对话（仿写），场景任选：机场送别、归还借来的旧书、或面试结束后的电梯间。要求：\n1. 全篇严格遵守「换人说话必换行」与美式引号标点规则；\n2. 至少使用 1 处「隐形动词 said/asked」、2 处具体传神的「动作节拍」（零情绪副词，如不用 angrily/nervously），以及 1 处破折号打断（—）或省略号犹豫（...）；\n3. 让其中一句对话和紧跟的动作节拍形成微妙反差，传达说不出口的潜台词。"
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "自查与打磨",
+     "t": "revise",
+     "of": "o1",
+     "q": "请像专业小说编辑一样逐行审校你刚写好的对话，检查每一处标点和标签，然后给出定稿：",
+     "checklist": [
+      "有没有不小心把 smiled / nodded / shrugged / sighed 等动作节拍接在了逗号后面？",
+      "问号或感叹号后面的引语标签（he asked / she said）代词是否保持了小写？",
+      "是否删光了冗余的情绪副词（angrily / sadly / nervously）和抢戏的花哨动词？",
+      "是否严格做到每次换人说话都另起一段，且至少有一处用动作节拍演出了潜台词？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "出口检测",
+     "t": "c",
+     "q": "下面哪一句把「引语标签」与「动作节拍」的标点区别掌握得最透彻？",
+     "o": [
+      "\"You forgot your coat,\" he said. / \"Keep it.\" She walked out into the rain.",
+      "\"You forgot your coat.\" he said. / \"Keep it,\" she walked out into the rain.",
+      "\"You forgot your coat,\" He said. / \"Keep it.\" she walked out into the rain."
+     ],
+     "a": 0,
+     "why": [
+      "✓ 完全正确：第一句用引语标签 he said，所以引号内逗号＋小写 he；第二句用动作节拍 She walked out，所以引号内句号＋大写 She。",
+      "✗ 两句的标点刚好全反了：said 前误用句号，walked 前误用逗号。",
+      "✗ He 不应大写，而独立句首的 she 反而漏了大写。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "潜台词动作改写",
+     "t": "free",
+     "q": "请把下面这句直白又累赘的对话改写成 1 句台词＋1 句具体动作节拍（仿写，禁用 nervously 和任何情绪副词，靠小动作演出紧张）：\n原句：\"No, officer, I have never seen that man before,\" he said nervously."
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "口头分角色朗读",
+     "t": "free",
+     "mode": "speak",
+     "q": "请分角色大声朗读你在微写作里定稿的那段英文对话，读到动作节拍处自然停顿半拍，读到破折号或省略号处做出对应的打断或渐弱语气；读完后用 2–3 句中文口头说明你最满意的一处动作节拍如何演出了潜台词。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "次日巩固：为什么 \"Not today,\" she sighed. 在英语小说出版标点规范里被视为错误？",
+      "o": [
+       "因为 sighed 是呼吸动作节拍而不是发声引语标签，前面引号内应改用句号且 She 大写",
+       "因为英语里不能用过去时 sighed",
+       "因为 Not today 后面必须加感叹号"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记得牢：只有真正「说出」话语的动词才能接逗号充当引语标签，动作节拍要独立成句。",
+       "✗ sighed 过去时完全正确，问题出在标点连接方式。",
+       "✗ 语气平淡时无需感叹号，改用句号即可。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "次日填空：人物说到一半被另一人突然截断话头时，美式英语对话规范里在被截断处使用的标点名称是 ______（提示：英文两词或带连字符，e 开头，意为「长破折号」，如 em-dash）。",
+      "ans": [
+       "em-dash",
+       "em dash"
+      ],
+      "e": "长破折号（em-dash，—）专门用来表现突然被打断或自己猛然止口，而省略号（ellipsis，...）用来表现犹豫、声音渐弱。回看「引语标签 vs. 动作节拍：标点与大小写的铁律」第 4 段。"
+     },
+     {
+      "t": "c",
+      "q": "次日辨析：在 \"Wait here!\" she called. 里，为什么感叹号后面的 she 依然要小写？",
+      "o": [
+       "因为 she called 是这句对话的引语标签，与引号里的内容共同构成同一句话",
+       "因为英语里的代词 she 永远不能大写",
+       "因为感叹号后面所有英文单词都必须小写"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 原理清晰：问号和感叹号虽看似句末标点，但在引语标签前仍属于同一句内部。",
+       "✗ 当 she 位于独立新句句首时（如动作节拍 She ran.）必须大写。",
+       "✗ 只有引语标签里的代词小写；若后面是独立新句，首字母照常大写。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周复习：为了写出干练、不抢戏的英语小说对话，以下哪一套策略最专业？",
+      "o": [
+       "以隐形的 said/asked 为主，快节奏交锋时适度省略标签，用具体动作节拍呈现情绪与潜台词，克制副词和花哨动词",
+       "每一句对话都换一个绝不重复的高难动词，并配上一个 -ly 副词",
+       "把所有人的对话合并写在同一大段里，不要换行"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 掌握了职业小说家的核心对话心法：透明标签、鲜活节拍、清晰分段。",
+       "✗ 强行换花哨动词加副词是最典型的业余写作痕迹。",
+       "✗ 换人说话必须换行，否则读者会瞬间迷失。"
+      ]
+     },
+     {
+      "t": "rw",
+      "q": "一周改写：把下面这句标点有误且副词冗余的句子改写成地道的美式小说对话（修正逗号与大小写，去掉 bitterly）：\n原句：\"You broke your promise,\" He nodded bitterly.",
+      "ans": [
+       "\"You broke your promise.\" He nodded.",
+       "\"You broke your promise.\" He gave a slow nod."
+      ],
+      "e": "nodded 是肢体动作节拍而非发声动词，因此引号内必须改用句号、He 保持大写，并删去多余的情绪副词 bitterly。回看「引语标签 vs. 动作节拍：标点与大小写的铁律」第 3 段。"
+     },
+     {
+      "t": "c",
+      "q": "一周综合：在乔伊斯《都柏林人》等经典文学版本里，遇到行首用长破折号（—）引出对话、全篇几乎看不到双引号时，应该如何理解？",
+      "o": [
+       "这是乔伊斯借鉴欧陆小说采用的破折号引语体，每个行首破折号标志着一次直接开口，换行加新破折号即换人说话",
+       "这表示全书没有直接对话，只有意识流独白",
+       "这是标点符号印错的盗版书特征"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 文化与排版常识扎实：这正好为下一课精读乔伊斯《都柏林人》做好了准备。",
+       "✗ 破折号后面正是实打实的直接对话。",
+       "✗ 这是乔伊斯正版经典的标志性排版体例。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.1.6",
+   "title": "公版短篇精读：乔伊斯《伊芙琳》节选",
+   "en": "Close Reading of Public-Domain Fiction: James Joyce's 'Eveline'",
+   "goal": "综合运用本单元学过的贴近第三人称有限视角、自由间接引语、感官锚点联想、破折号对话与潜台词细读法，深度精读詹姆斯·乔伊斯《都柏林人》（1914）名篇《伊芙琳》（Eveline）核心节选，读懂「顿悟」与「瘫痪」主题背后的英语叙事肌理，并完成一篇 300 词以上的英文文学赏析短文。",
+   "read": {
+    "title": "James Joyce, 'Eveline' from Dubliners (1914, selected excerpts)",
+    "lines": [
+     [
+      "She sat at the window watching the evening invade the avenue.",
+      "她坐在窗边，看着暮色漫入林荫大道。"
+     ],
+     [
+      "Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne.",
+      "她的头靠在窗帘上，鼻腔里满是积灰印花棉布的气味。"
+     ],
+     [
+      "She was tired.",
+      "她累极了。"
+     ],
+     [
+      "She had consented to go away, to leave her home. Was that wise?",
+      "她已经答应远走高飞，离开自己的家。这样做明智吗？"
+     ],
+     [
+      "She tried to weigh each side of the question.",
+      "她试图权衡这件事的利弊两面。"
+     ],
+     [
+      "In her home anyway she had shelter and food; she had those whom she had known all her life about her.",
+      "无论如何，在家里她有瓦遮头、有饭果腹；身边都是她认识了一辈子的人。"
+     ],
+     [
+      "Of course she had to work hard, both in the house and at business.",
+      "当然，不管在家里还是在店里，她都得拼命干活。"
+     ],
+     [
+      "What would they say of her in the Stores when they found out that she had run away with a fellow?",
+      "百货店里的人要是听说她跟着一个男人私奔了，会怎么议论她呢？"
+     ],
+     [
+      "Say she was a fool, perhaps; and her place would be filled up by advertisement.",
+      "大概会说她是个傻瓜吧；而她的职位，登一则广告很快就会有人顶上。"
+     ],
+     [
+      "A bell clanged upon her heart. She felt him seize her hand:",
+      "一声船铃铛然撞在她心上。她感到他一把抓住她的手："
+     ],
+     [
+      "—Come!",
+      "——来呀！"
+     ],
+     [
+      "All the seas of the world tumbled about her heart.",
+      "全世界所有的海水都在她心头翻涌倾覆。"
+     ],
+     [
+      "He was drawing her into them: he would drown her.",
+      "他正把她拖进海里去：他会淹死她的。"
+     ],
+     [
+      "She gripped with both hands at the iron railing.",
+      "她用双手死死抓紧了铁栏杆。"
+     ],
+     [
+      "—Come!",
+      "——来呀！"
+     ],
+     [
+      "No! No! No! It was impossible. Her hands clutched the iron in frenzy.",
+      "不！不！不！这不可能。她的双手近乎狂乱地攥紧铁栏。"
+     ],
+     [
+      "She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition.",
+      "她苍白的脸转向他，麻木被动，像一只无助的动物。她的眼里没有一丝爱意、告别或相认的神色。"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "热身串联全单元：在第三人称小说里，如果叙述句突然出现 Was that wise? 或 Of course she had to work hard 这样不带引号、不带 she thought 的句子，这运用了哪一种叙事技法？",
+     "o": [
+      "自由间接引语（Free Indirect Discourse）——保留第三人称与过去时外壳，却直接流露人物自己的犹豫和口吻",
+      "标准间接引语——因为保留了完整的 she thought that 报告框架",
+      "舞台剧本旁白——专为演员标注走位"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 串联得非常稳：这正是今天精读乔伊斯《伊芙琳》时最核心的解码钥匙。",
+      "✗ 句中完全省去了 she thought that 框架，不属于标准间接引语。",
+      "✗ 这是典型的小说散文叙事技法，不是剧本旁白。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回顾",
+     "t": "c",
+     "q": "再回顾上一课认识的乔伊斯排版习惯：在《都柏林人》原文里，如果一行开头突然出现一个长破折号（—Come!），这代表什么？",
+     "o": [
+      "人物开口说出的直接对话，乔伊斯刻意用行首破折号取代传统双引号",
+      "作者在这里忘记删除排版草稿线",
+      "这表示主人公在心里默念，没人发出声音"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 记得很准：认清破折号引语体，读到码头高潮段落时就能立刻分清恋人弗兰克的呼喊与伊芙琳内心的惊恐。",
+      "✗ 这是乔伊斯一贯坚持的欧陆式对话排版体例。",
+      "✗ 破折号引出的是弗兰克大声喊出的直接话语。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "初读第一段：窗边的暮色与疲惫",
+     "t": "c",
+     "lines": [
+      [
+       "She sat at the window watching the evening invade the avenue.",
+       "她坐在窗边，看着暮色漫入林荫大道。"
+      ],
+      [
+       "Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne.",
+       "她的头靠在窗帘上，鼻腔里满是积灰印花棉布的气味。"
+      ],
+      [
+       "She was tired.",
+       "她累极了。"
+      ]
+     ],
+     "q": "细读这三句开篇，乔伊斯用了 invade（入侵）、was leaned（被动靠着）和 dusty cretonne（积灰棉布）这些词，共同奠定了怎样的氛围？",
+     "o": [
+      "被动、窒息、尘封与深重的疲惫——连暮色都像入侵者一样逼近，而她甚至不是主动靠窗，是被疲惫压在积灰的旧生活里",
+      "欢快、热烈、充满节日狂欢气息",
+      "紧张刺激的侦探追逐开场"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 读得很细：动词 invade 带有一股不可抗拒的压迫感，被动语态 was leaned 与极短的 She was tired. 一下子勾勒出伊芙琳身陷旧日生活泥沼的无力感。",
+      "✗ 暮色、积灰和疲惫与节日狂欢截然相反。",
+      "✗ 开篇极度静止，几乎没有任何剧烈动作。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "初读第二段：脑海里的利弊天平",
+     "t": "c",
+     "lines": [
+      [
+       "She had consented to go away, to leave her home. Was that wise?",
+       "她已经答应远走高飞，离开自己的家。这样做明智吗？"
+      ],
+      [
+       "Of course she had to work hard, both in the house and at business.",
+       "当然，不管在家里还是在店里，她都得拼命干活。"
+      ],
+      [
+       "What would they say of her in the Stores when they found out that she had run away with a fellow? Say she was a fool, perhaps; and her place would be filled up by advertisement.",
+       "百货店里的人要是听说她跟着一个男人私奔了，会怎么议论她呢？大概会说她是个傻瓜吧；而她的职位，登一则广告很快就会有人顶上。"
+      ]
+     ],
+     "q": "在这一段里，哪个词最直观地透露出「这不是冷冰冰的旁白，而是伊芙琳自己站在十九岁都柏林姑娘的口吻里胡思乱想」？",
+     "o": [
+      "Was that wise?、Of course 以及带着市井口语感的 a fellow 与省略主语的 Say she was a fool, perhaps",
+      "动词 consented，因为它是全段唯一一个过去分词",
+      "名词 advertisement，因为只有新闻记者才认识这个词"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 捕捉敏锐：自问句、自我安慰式的 Of course、带着都柏林日常腔的 a fellow，还有口语省略句 Say she was a fool, perhaps，全都是典型的自由间接引语信号。",
+      "✗ consented 偏书面克制，真正暴露人物口吻的是紧随其后的问句和口语词。",
+      "✗ 在百货店工作的伊芙琳天天面对招聘启事，advertisement 正是她对自己可替代性的清醒刺痛。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "初听与细读第三段：码头上的铃声与铁栏",
+     "t": "c",
+     "say": "A bell clanged upon her heart. She felt him seize her hand: Come! All the seas of the world tumbled about her heart. He was drawing her into them: he would drown her. She gripped with both hands at the iron railing. Come! No! No! No! It was impossible. Her hands clutched the iron in frenzy. She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition.",
+     "lines": [
+      [
+       "A bell clanged upon her heart. She felt him seize her hand: —Come!",
+       "一声船铃铛然撞在她心上。她感到他一把抓住她的手：——来呀！"
+      ],
+      [
+       "All the seas of the world tumbled about her heart. He was drawing her into them: he would drown her.",
+       "全世界所有的海水都在她心头翻涌倾覆。他正把她拖进海里去：他会淹死她的。"
+      ],
+      [
+       "She gripped with both hands at the iron railing. —Come! No! No! No! It was impossible. Her hands clutched the iron in frenzy.",
+       "她用双手死死抓紧了铁栏杆。——来呀！不！不！不！这不可能。她的双手近乎狂乱地攥紧铁栏。"
+      ],
+      [
+       "She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition.",
+       "她苍白的脸转向他，麻木被动，像一只无助的动物。她的眼里没有一丝爱意、告别或相认的神色。"
+      ]
+     ],
+     "q": "听读这段高潮收尾，恋人弗兰克本来是想带她坐船去布宜诺斯艾利斯开始新生活，为什么她却觉得 he would drown her（他会淹死她）？",
+     "o": [
+      "这属于贴近有限视角与自由间接引语里的心理投射：未知远方与背叛家庭的巨大恐惧，在她惊恐的想象里把「渡海新生」扭曲成了「灭顶之灾」",
+      "因为弗兰克其实是个海盗，准备在码头上把她推下水",
+      "因为码头突然涨潮，海水真的淹没了整座都柏林城"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 读透了心理现实：在客观世界上弗兰克只是拉她登船，但在伊芙琳被恐惧吞没的主观意识里，大海成了吞噬自我的深渊——这就是乔伊斯高超的心理叙事。",
+      "✗ 文本里并没有把弗兰克写成谋杀犯，淹死感源于伊芙琳内心的恐慌与束缚。",
+      "✗ All the seas of the world tumbled about her heart 是纯粹的内心隐喻，并非真实海啸。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "act": "精讲一",
+     "t": "lecture",
+     "title": "透视《伊芙琳》的叙事架构：视角、自由间接引语与感官象征",
+     "beats": [
+      {
+       "say": "读完《伊芙琳》这十七句经典节选，你会发现前面五课学到的全部叙事工具，在乔伊斯笔下严丝合缝地拧成了一股绳。《伊芙琳》收录在 1914 年出版的短篇集《都柏林人》（Dubliners）里，讲的是十九岁的都柏林女孩伊芙琳在黄昏时犹豫要不要跟水手恋人弗兰克私奔去布宜诺斯艾利斯，最终却在码头铁栏杆前彻底僵住、无法迈出一步的故事。全文不过两千多词，却被公认为现代英语短篇小说的教科书，集中展现了乔伊斯最著名的两大母题——「瘫痪」（paralysis）与「顿悟」（epiphany）。",
+       "note": "背景坐标：James Joyce《都柏林人》（Dubliners, 1914）的核心母题是「瘫痪」（paralysis）与「顿悟」（epiphany）——人物看清了困局，却往往无力挣脱。",
+       "ex": [
+        [
+         "James Joyce, Eveline (1914): 'She sat at the window watching the evening invade the avenue.'",
+         "《伊芙琳》开篇第一句：她坐在窗边，看着暮色漫入林荫大道。",
+         "动词 invade 赋予暮色侵略性，暗合主人公被日常围困的被动处境"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne.'",
+         "第二句感官锚点：她的头靠在窗帘上，鼻腔里满是积灰印花棉布的气味。",
+         "被动语态 was leaned 与嗅觉意象 dusty cretonne 共同定调尘封与疲惫"
+        ]
+       ]
+      },
+      {
+       "say": "先细看开篇的「贴近第三人称有限视角」与感官锚点。乔伊斯的镜头从未离开过伊芙琳，甚至连她看到的外部世界都沾满了她的心理底色。第一句 watching the evening invade the avenue，为什么不用 fall 或 come 而用 invade（入侵）？因为对筋疲力尽的她来说，黑夜、责任和变化全像外敌一样步步紧逼。第二句不用主动的 she leaned her head，而用被动色彩浓厚的 Her head was leaned，紧接着把 odour of dusty cretonne（积灰印花棉布的气味）送进她的鼻腔，最后突然落下一句只有三个词的极短句 She was tired.，呼吸骤然下沉，疲惫感扑面而来。",
+       "note": "开篇细读要点：① invade 赋予暮色侵略性；② was leaned 凸显无力感；③ 三词短句 She was tired. 像一声沉重叹息；④ dusty cretonne 以嗅觉锚定陈旧与停滞。",
+       "ex": [
+        [
+         "James Joyce, Eveline (1914): 'She was tired.'",
+         "三词极短句：她累极了。",
+         "紧接在两个舒缓长句之后突然收短，节奏上直接演出筋疲力尽"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'She had consented to go away, to leave her home. Was that wise?'",
+         "她已经答应远走高飞，离开自己的家。这样做明智吗？",
+         "从客观交代滑入自由间接引语问句 Was that wise?，不加 she wondered 却尽显犹豫"
+        ]
+       ]
+      },
+      {
+       "say": "再看中段如何用「自由间接引语」展开内心拉锯。乔伊斯几乎不写 she thought that，而是让伊芙琳的声音直接接管第三人称叙述：Was that wise?、In her home anyway she had shelter and food、Of course she had to work hard、What would they say of her in the Stores when they found out that she had run away with a fellow?、Say she was a fool, perhaps。请留意她担心的顺序——她想到私奔，第一反应不是自由，而是店里同事会怎么议论她、经理会登广告找人顶替她。短短几句自由间接引语，把她被小市民体面与日常惯性死死绑住的精神世界剖得一清二楚。",
+       "note": "中段自由间接引语信号：疑问句（Was that wise? / What would they say...?）、情态短语（anyway / Of course / perhaps）、口语词（a fellow）及省略主语的口语延续句。",
+       "ex": [
+        [
+         "James Joyce, Eveline (1914): 'In her home anyway she had shelter and food; she had those whom she had known all her life about her.'",
+         "无论如何，在家里她有瓦遮头、有饭果腹；身边都是她认识了一辈子的人。",
+         "口语过渡词 anyway 透出她给自己找留下理由的自我安慰口吻"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'Of course she had to work hard, both in the house and at business.'",
+         "当然，不管在家里还是在店里，她都得拼命干活。",
+         "Of course 体现她对沉重劳作的习以为常与妥协口吻"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'What would they say of her in the Stores when they found out that she had run away with a fellow?'",
+         "百货店里的人要是听说她跟着一个男人私奔了，会怎么议论她呢？",
+         "run away with a fellow 带出爱尔兰日常市井口吻，暴露她对流言的在意"
+        ]
+       ]
+      },
+      {
+       "say": "来到第三段码头高潮，叙事节奏陡然加速，听觉锚点、破折号对话与心理隐喻同时引爆。一句 A bell clanged upon her heart，把现实中催促登船的船铃直接写成了铛然撞在她心上的重锤。紧接着恋人弗兰克用乔伊斯标志性的行首破折号喊出一声单字祈使句 —Come!，短促有力，却在她被恐惧淹没的主观意识里，把「渡海新生」扭曲成了「灭顶之灾」：All the seas of the world tumbled about her heart. He was drawing her into them: he would drown her. 冒号前后一转，客观上的拉她登船彻底变成了主观上的拖她溺水。",
+       "note": "码头高潮三大手法：听觉锚点（bell clanged）＋破折号单字对话（—Come!）＋有限视角心理投射（he would drown her）。",
+       "ex": [
+        [
+         "James Joyce, Eveline (1914): 'Say she was a fool, perhaps; and her place would be filled up by advertisement.'",
+         "大概会说她是个傻瓜吧；而她的职位，登一则广告很快就会有人顶上。",
+         "省略主语的口语碎片，并借 advertisement 刺痛她的可替代感"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'A bell clanged upon her heart.'",
+         "一声船铃铛然撞在她心上。",
+         "听觉锚点与隐喻合体，外在声音直接砸入内心"
+        ],
+        [
+         "James Joyce, Eveline (1914): '—Come!'",
+         "——来呀！",
+         "乔伊斯破折号单字对话，与她盘旋的内心恐慌形成紧张对冲"
+        ]
+       ]
+      },
+      {
+       "say": "全篇最冷静也最残酷的笔法，落在最后两句的镜头推拉上。当恐慌冲到顶点，连用三个感叹号 No! No! No! It was impossible.，自由间接引语像洪水决堤，双手狂乱攥紧铁栏杆；可就在下一秒，镜头猛然往后撤出一步，不再进入她的内心，只留下冰冷客观的外在特写：She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition. 从「爱意」退到「告别」，再退到连最起码的「相认」都没有，三个名词逐级归零，把情感彻底冻结后的精神瘫痪定格在码头上。",
+       "note": "结尾镜头缩放：极近心理狂澜（No! No! No! It was impossible.）→ 骤然拉远至客观特写（white face / passive, like a helpless animal），用情感真空制造震撼余韵。",
+       "ex": [
+        [
+         "James Joyce, Eveline (1914): 'All the seas of the world tumbled about her heart. He was drawing her into them: he would drown her.'",
+         "全世界所有的海水都在她心头翻涌倾覆。他正把她拖进海里去：他会淹死她的。",
+         "冒号连接的心理急转，典型有限视角主观投射"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'No! No! No! It was impossible. Her hands clutched the iron in frenzy.'",
+         "不！不！不！这不可能。她的双手近乎狂乱地攥紧铁栏。",
+         "情绪峰值紧接具体外在动作锚点"
+        ],
+        [
+         "James Joyce, Eveline (1914): 'She set her white face to him, passive, like a helpless animal. Her eyes gave him no sign of love or farewell or recognition.'",
+         "她苍白的脸转向他，麻木被动，像一只无助的动物。她的眼里没有一丝爱意、告别或相认的神色。",
+         "三重否定逐级剥离温度，冷峻定格「瘫痪」主题"
+        ]
+       ]
+      },
+      {
+       "say": "读《伊芙琳》这类极简现代主义短篇时，有三个最常见的误读坑：第一是写赏析时只顾着复述故事梗概，忘了紧扣具体措辞和句法；第二是把 he would drown her 字面理解成弗兰克想害死她，漏掉了贴近有限视角的心理滤镜；第三是把长短句节奏变化当成巧合滑过去。对照下面三条纠偏建议，你的文学细读眼光会立刻深一层。",
+       "bad": [
+        [
+         "写文学赏析时只复述剧情（例如：Eveline sat at the window, then she thought about her job, and finally she did not go with Frank.）",
+         "紧扣具体语言细节分析「作者怎么写」：指出 invade、dusty cretonne、Was that wise? 和三重否定如何服务于「瘫痪」主题",
+         "剧情复述（plot summary）不等于文学分析（literary analysis）；高分英文赏析必须把观点锚定在具体措辞、句法与叙事视角上。"
+        ],
+        [
+         "把 he would drown her 字面解读成「弗兰克是个想谋害伊芙琳的坏人」",
+         "结合贴近有限视角指出：这是伊芙琳面对未知远方时恐慌心理的主观投射",
+         "忽略叙事视角的滤镜，就会把人物的内心隐喻误判成客观情节事实。"
+        ],
+        [
+         "把长短句节奏变化当成偶然现象忽略不看",
+         "对比开篇两句舒缓长句与三词短句 She was tired.，以及高潮处 No! No! No! 与冷静长尾句的节奏反差",
+         "乔伊斯的句子长短与标点都是精密调音过的音乐，分析句法节奏能让赏析立刻高出半截。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么这么短的一句话 She was tired. 值得我们单独拿出来细品？因为小说里的句子长短从来不是随便切出来的，它直接控制读者的呼吸速度。试着用下面这道小检验感受一下开篇三句的节奏落点。",
+       "pause": {
+        "t": "c",
+        "q": "细读开篇三句里的 She was tired.，乔伊斯在两句较长的感官描写之后突然放进这句只有三个词的极短句，最主要的文体效果是？",
+        "o": [
+         "节奏骤然下沉收短，在呼吸感上直接模拟出伊芙琳被沉重日常压垮后的无力与叹息",
+         "说明乔伊斯写到第三句时想不出更长的词了",
+         "为了加快节奏，营造动作大片般的紧张追逐感"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 体会到了句法音乐性：两句拖沓绵长的句式配上一句戛然而止的 She was tired.，让读者在读出声的瞬间也跟着沉下气来。",
+         "✗ 极简短句是大师刻意打磨的节奏落点，并非词穷。",
+         "✗ 这里的短句不是动作片提速，而是能量耗尽后的下坠感。"
+        ]
+       }
+      },
+      {
+       "say": "精讲一用三句话收住：第一，《伊芙琳》开篇借 invade、被动语态 was leaned、积灰棉布气味和三词短句，把尘封与疲惫落进具体感官与呼吸节奏里。第二，中段靠自由间接引语和都柏林市井口语，无声揭开她对流言与安稳的依赖。第三，结尾用船铃、破折号呼喊、溺水心理隐喻与骤然拉远的冷峻特写，把「精神瘫痪」刻进读者心里。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在《伊芙琳》结尾句 Her eyes gave him no sign of love or farewell or recognition 里，乔伊斯刻意用三个并列名词（love / farewell / recognition）层层递减，最深刻的效果是？",
+       "o": [
+        "从「爱意」退到「告别」再退到连最起码的「相认」都没有，层层抽空情感与意志，定格彻底的精神麻木与瘫痪",
+        "说明伊芙琳突然得了严重的近视眼，看不清人脸",
+        "暗示她其实在心里热烈爱着弗兰克，只是害羞"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 赏析极有深度：love → farewell → recognition 是情感温度逐级归零的递减排列（anticlimax / stripping away），冷峻而令人心碎。",
+        "✗ 这里写的是心灵封闭导致的目光空洞，不是视力问题。",
+        "✗ 「像一只无助的动物」加上连相认神色都没有，表现的是恐惧压倒一切后的情感冻结，而非害羞。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "如果写一篇分析《伊芙琳》的英文文学短评，下面哪一个中心论点（thesis statement）最有力、最符合文学分析规范？",
+       "o": [
+        "Through close third-person narration, free indirect discourse, and recurring images of dust and sea, Joyce captures how fear and habit trap Eveline in emotional paralysis.",
+        "Eveline is a short story written by James Joyce in 1914 about a girl who lives in Dublin.",
+        "I think Eveline should have gone to Buenos Aires because staying home was boring."
+       ],
+       "a": 0,
+       "why": [
+        "✓ 标准的高阶文学论点：同时点明了「技法手段」（视角、自由间接引语、意象）和「主题效果」（情感与精神瘫痪），直接指明分析路线。",
+        "✗ 这只是维基百科式的背景事实介绍，没有提出可论证的文学见解。",
+        "✗ 这只是主观劝告人物该怎么做，脱离了对文本语言与叙事手法的分析。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "act": "精讲二",
+     "t": "lecture",
+     "title": "写好英文文学细读短评：从「复述剧情」升级到「文本细读」",
+     "beats": [
+      {
+       "say": "本课最后需要你写一篇 300 词以上的英文文学赏析短文，很多英语学习者读懂了小说，一落笔写赏析却容易掉进「剧情复述」的坑：第一段讲伊芙琳坐在窗边，第二段讲她想私奔，第三段讲她没上船——写完三百词，全在重复故事梗概。要写出真正有批评质感的英文文学细读（close reading），只需要掌握一个稳固的四步模型：主张—嵌引—拆词—回扣主题。每写一段都先提出关于叙事技法的观点，再嵌入短引语作为证据，接着细拆关键词，最后回扣全篇主题。",
+       "note": "英文细读四步模型（Claim → Embedded Quote → Word-Level Analysis → Thematic Link）：先提叙事观点，再自然嵌入短引语，接着拆解一两个关键词或句法，最后回扣全篇主题。",
+       "ex": [
+        [
+         "Literary present tense (仿写): In 'Eveline,' Joyce opens with a quiet domestic frame before exposing his protagonist's inner turmoil.",
+         "文学现在时示范（仿写）：在《伊芙琳》中，乔伊斯先搭起安静的居家画面，再揭示主人公的内心风暴。",
+         "用 opens、exposing 讨论文本技法"
+        ],
+        [
+         "Historical past vs. literary present (仿写): First published in 1914, Dubliners explores the quiet paralysis of everyday urban life.",
+         "历史过去时配文学现在时（仿写）：出版于 1914 年的《都柏林人》探索了日常都市生活的静默瘫痪。",
+         "现实出版年份用 published，作品探索的主题用 explores"
+        ]
+       ]
+      },
+      {
+       "say": "第一步是守住「文学现在时」（literary present tense）。英语文学评论有一条通用行规：讨论作家在文本里做了什么、人物在故事里经历了什么，一律用一般现在时，比如写 Joyce uses free indirect discourse 或 Eveline clings to the iron railing，而不是 Joyce used 或 Eveline clung。因为文学作品每次被打开都在此刻鲜活发生，只有交代现实历史年份（比如 Published in 1914）时才用过去时。守住这一条，你的英文赏析立刻显出专业行家味。",
+       "note": "文学现在时铁律：描述文本技法与情节用一般现在时（Joyce opens... / Eveline hesitates... / The metaphor suggests...），只有交代现实历史年份时才用过去时。",
+       "ex": [
+        [
+         "Embedding a single verb (仿写): By writing that the evening seems to \"invade\" the avenue, Joyce frames time itself as a hostile force.",
+         "嵌入单个动词拆解（仿写）：写暮色仿佛「入侵」林荫大道，乔伊斯把时间本身塑造成敌意力量。",
+         "只引 invade 一词，直接分析其赋予暮色的侵略感"
+        ],
+        [
+         "Analyzing sentence rhythm (仿写): After two languid opening sentences, the abrupt three-word clause \"She was tired\" lands like a heavy sigh.",
+         "分析句法节奏（仿写）：在两句舒缓开篇之后，戛然而止的三词短句像一声沉重叹息。",
+         "对比长短句呼吸落差"
+        ]
+       ]
+      },
+      {
+       "say": "第二步是「碎片嵌引」（embedding short quotes），不要整段整段生硬地粘贴长引语。挑出最有表现力的两到六个词，直接编进你自己的英文句子里，比如写 Joyce's choice of the verb \"invade\" turns dusk into an aggressive force，或者 Without a single reporting verb, the question \"Was that wise?\" lets Eveline's hesitation take over the third-person voice。短引语一嵌进去，紧接着就用 signals、mirrors、exposes、underscores 这些精准分析动词拆解它的词性、隐喻或节奏，论证锐度立刻出来。",
+       "note": "高分分析动词库：signals（标示）、mirrors（映照）、exposes（暴露）、underscores（凸显）、transforms... into...（将……转化为……）、shifts from... to...（从……滑向……）。",
+       "ex": [
+        [
+         "Analyzing free indirect discourse (仿写): Without a single reporting verb, the question \"Was that wise?\" lets Eveline's own hesitation take over the third-person voice.",
+         "分析自由间接引语（仿写）：不带任何引导动词，这句自问让伊芙琳的犹豫直接接管第三人称叙述。",
+         "点出技法名称并紧贴短引语解释效果"
+        ],
+        [
+         "Analyzing colloquial diction (仿写): The casual phrase \"run away with a fellow\" reflects the gossipy idiom of Dublin rather than a detached narrator.",
+         "分析口语渗入（仿写）：市井短语 a fellow 折射出都柏林的日常流言腔调，而非冷静旁白。",
+         "通过措辞语域证明视角贴近人物"
+        ],
+        [
+         "Analyzing sensory anchor (仿写): The \"odour of dusty cretonne\" anchors Eveline's stasis in physical sensation, turning dust into a quiet emblem of decay.",
+         "分析嗅觉锚点与象征（仿写）：积灰棉布的气味把停滞落入身体感官，让灰尘成为衰败的安静徽记。",
+         "从感官细节升华到全篇象征"
+        ]
+       ]
+      },
+      {
+       "say": "第三步是把高潮段的隐喻、标点和结尾抽离写出层次感。写码头段落时，你可以把三个细节串成一条清晰的情绪弧线：先拆弗兰克带破折号的单字呼喊 \"—Come!\" 如何刺破她的犹豫；再拆她幻想弗兰克 \"would drown her\" 如何体现有限视角下的恐惧扭曲；最后拆解从狂乱的 \"No! No! No!\" 骤然拉远到 \"no sign of love or farewell or recognition\" 的镜头推拉。这样一来，你的分析既有微观词句精度，又有宏观结构视野。写作时可以先把要引用的三四个短语列在草稿纸旁边，逐一标出它们各自对应的叙事技法和情绪变化，再按「由外而内、再由内骤然拉远」的顺序串成段落，整段论证自然环环相扣、绝不散乱。",
+       "ex": [
+        [
+         "Analyzing metaphor and perspective (仿写): When Eveline imagines that Frank \"would drown her,\" Joyce reveals how terror distorts an offer of rescue into a threat.",
+         "分析心理隐喻与有限视角（仿写）：当伊芙琳幻想弗兰克会淹死她，乔伊斯揭示了恐惧如何把拯救扭曲为威胁。",
+         "清晰区分客观情节与主观心理投射"
+        ],
+        [
+         "Analyzing Joyce's dash dialogue (仿写): Frank's stark, dash-introduced cry, \"—Come!\", cuts through Eveline's spiralling panic like an urgent command.",
+         "分析乔伊斯破折号对话（仿写）：弗兰克由破折号引出的简短呼喊像一道急促命令，刺破她盘旋的恐慌。",
+         "结合标点体例分析对话节奏"
+        ],
+        [
+         "Analyzing climax to pullback (仿写): Immediately after the frantic outburst \"No! No! No!\", the camera pulls back to a chilling external close-up.",
+         "分析镜头推拉（仿写）：在狂乱爆发之后，镜头骤然拉远至冰冷的外在特写。",
+         "把叙事距离变化讲得画面感十足"
+        ]
+       ]
+      },
+      {
+       "say": "最后落实到 300 词以上的「四段式蓝图」，帮你稳稳撑开篇幅而不啰嗦：第一段用 50 到 70 词交代作品并亮出中心论点（点明 2 到 3 个叙事手法如何服务于瘫痪主题）；第二段用 100 到 120 词精析开篇感官锚点、动词选择与中段自由间接引语；第三段用 100 到 120 词精析码头心理隐喻、破折号对话与结尾三重否定特写；第四段用 40 到 60 词凝练升华收尾。照这个骨架推进，轻松超过 300 词且段段有据。",
+       "note": "300+ 词四段蓝图：引言与论点（~60词）→ 开篇意象与中段自由间接引语（~110词）→ 码头隐喻、对话与结尾抽离（~110词）→ 凝练结语（~50词）。",
+       "ex": [
+        [
+         "Analyzing closing cadence (仿写): The final triad—\"no sign of love or farewell or recognition\"—strips away warmth one noun at a time.",
+         "分析结尾三重否定（仿写）：结尾三个并列名词逐个剥离所有情感温度。",
+         "拆解递减排列的冷峻力量"
+        ],
+        [
+         "Linking technique to theme (仿写): Rather than lecturing the reader about fear, Joyce lets syntax, diction, and silence enact Eveline's paralysis.",
+         "回扣主题示范（仿写）：乔伊斯不靠说教谈恐惧，而是让句法、措辞与沉默直接演活瘫痪。",
+         "把所有细节统一收束回核心主题"
+        ],
+        [
+         "Concise concluding sentence (仿写): Ultimately, the story's quiet power lies in showing how a cage built of habit can hold tighter than any locked door.",
+         "凝练结语示范（仿写）：归根结底，这篇小说安静的力量在于揭示由习惯筑成的牢笼比任何锁上的门都更难挣脱。",
+         "以克制意象收束全文，余韵悠长"
+        ]
+       ]
+      },
+      {
+       "say": "写英文文学细读短文时，新手最常在三个地方丢分：一是时态来回乱跳，一会儿现在时一会儿过去时；二是直接甩出一大段四五行的「孤儿引语」（dropped quote）却不做拆解；三是通篇空洞泛赞（如 very vivid / great writer），没有落到具体词句证据上。写完初稿时，对照下面三条逐项排雷。",
+       "bad": [
+        [
+         "时态混乱：一会儿写 Joyce uses，下一句又写成 Eveline sat and felt scared，再下一句又跳回 She is afraid",
+         "全篇分析文本内容与技法时统一使用文学现在时（Joyce uses / Eveline sits / she fears）",
+         "文学现在时是英文文学评论最基本的专业规范，时态统一能让论述显得沉稳可信。"
+        ],
+        [
+         "直接甩出一大段四五行的「孤儿引语」（dropped quote），前后没有任何过渡句，引完也不做拆解",
+         "把 2–6 个关键词无缝嵌进自己的分析句里，引完立刻解释这个词为什么妙",
+         "引语只是证据，不是代替你分析的懒人块；每引一个词，至少配两句拆解。"
+        ],
+        [
+         "通篇泛泛赞美（例如：Joyce is a great writer and his words are very vivid and touching.）",
+         "具体指明哪一个词、哪一种标点或视角切换产生了什么精确心理效果",
+         "空洞的夸奖没有信息量，真正的赏析永远落在可指认的文本证据上。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：怎样一眼分辨自己写出来的句子到底算「专业细读」还是「空洞泛赞」或「剧情复述」？记住一条检验：句子里有没有文学现在时分析动词、有没有嵌入原文短词、有没有点破它制造的深层张力？用下面这道题实战挑出最专业的一句。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句最符合英文文学细读的「文学现在时＋碎片嵌引＋拆词分析」规范？",
+        "o": [
+         "By describing dusk as invading the avenue, Joyce frames Eveline's domestic routine as a quiet siege rather than a refuge.",
+         "Joyce wrote that the evening invaded the avenue, which was very vivid and showed his great writing skill.",
+         "In the beginning Eveline sat by the window and smelled dust and she was very tired."
+        ],
+        "a": 0,
+        "why": [
+         "✓ 专业老道：使用文学现在时 frames，精准嵌入动词 invading，立刻点破「静默围困 vs. 避风港」的深层张力。",
+         "✗ 误用过去时，且 very vivid / great writing skill 属于空洞泛赞。",
+         "✗ 纯粹是在用过去时复述剧情，没有任何分析。"
+        ]
+       }
+      },
+      {
+       "say": "精讲二用三句话收住：第一，写英文文学细读遵循「主张—嵌引—拆词—回扣主题」四步模型，全程守住文学现在时。第二，用 2 到 6 个词的碎片嵌引代替大段照抄，并用 exposes、signals、frames 等动词直击语言效果。第三，按四段式蓝图合理分配篇幅，引言亮明论点、主体两段紧扣原文词句展开拆解、结尾克制升华主题，就能写出一篇扎实、锐利且超过 300 词的英文文学赏析短文，彻底告别平淡的剧情复述。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在写英文文学赏析时，关于动词时态（literary present tense）的正确做法是？",
+       "o": [
+        "讨论文本里的叙事技法与情节动作一律用一般现在时，仅在提及现实出版年份或作者生平时用一般过去时",
+        "只要原小说用过去时写的，文学赏析就必须全部用过去完成时",
+        "每一段轮流换一种时态，显得句式丰富"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 规则清晰：出版史用过去时（published in 1914），文本世界永远鲜活，用现在时（Joyce reveals / Eveline grips）。",
+        "✗ 无论原小说是过去时还是现在时，英文文学评论都统一用文学现在时。",
+        "✗ 随意切换时态会造成严重语病和阅读干扰。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为什么英文细读提倡「碎片嵌引」（embedding short quotes）而不是把一整段原文照搬进赏析里？",
+       "o": [
+        "嵌入短关键词能把读者的目光精准锁在你要拆解的动词、意象或标点上，让引语自然服务于你的论证",
+        "因为英文文章禁止引用超过三个词的句子",
+        "因为老师懒得看长句子"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 抓住了写作精髓：短引语像手术刀一样精准指认证据，避免大段照抄稀释你自己的分析声音。",
+        "✗ 并没有机械的三词上限，只是短而精的嵌引远比大段孤儿引语更有分析力。",
+        "✗ 核心在于提升论证密度和行文流畅度。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "act": "辨析",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "易混对比：复述剧情（Plot Summary）vs. 细读分析（Close Reading）",
+     "beats": [
+      {
+       "say": "很多同学写英文读后感时，总觉得自己已经在「分析」了，其实笔下写的大半仍是「复述剧情」（Plot Summary）。区分两者的办法很简单：复述剧情回答的是「发生了什么」（What happens?），常用 then、next、after that 这类时间顺序词把事件串起来，比如 Eveline sits by the window, then she worries about her job, and finally she refuses to board the ship。读者看完只知道故事梗概，却不知道这篇小说为何动人。哪怕你把故事情节记得再完整，如果通篇只是按顺序重讲一遍人物去了哪里、见了谁、说了什么，阅卷人或编辑看到的也只是信息搬运，而不是你对文本艺术机制的独立洞察。",
+       "note": "复述剧情（Plot Summary）：回答 What happens?，按时间先后流水账式交代情节，缺乏对语言、视角与结构的追问。",
+       "ex": [
+        [
+         "Plot summary (仿写): Eveline worries about what her coworkers at the Stores will think if she runs away with Frank.",
+         "剧情复述（仿写）：只交代了她担心同事议论这一件事。",
+         "停留在事件表面，没有分析怎么写"
+        ]
+       ]
+      },
+      {
+       "say": "「细读分析」（Close Reading）回答的则是「怎么写的，以及为什么这样写有效」（How does the language work, and why does it matter?）。它不按时间流水账跑，而是按叙事手段或意象主题组织段落，主语往往是 Joyce、the narrator、the verb \"invade\" 或 the abrupt syntax，谓语则是 signals、mirrors、exposes、contrasts 等分析动词。你只需用半句话轻轻带过情节背景，把八成篇幅留给拆解措辞、视角切换与留白。",
+       "note": "细读分析（Close Reading）：回答 How & Why?，以作者技法或文本细节为主语，用二成篇幅点情境，用八成篇幅拆解语言与主题张力。",
+       "ex": [
+        [
+         "Close reading (仿写): Through free indirect discourse—\"What would they say of her in the Stores\"—Joyce exposes how deeply social gossip polices Eveline's choices.",
+         "细读分析（仿写）：点出自由间接引语技法并嵌入原句。",
+         "直指市井流言对主人公选择的心理规训"
+        ],
+        [
+         "Plot summary (仿写): At the end, Frank calls her name, but Eveline holds the iron railing and does not look at him lovingly.",
+         "剧情复述（仿写）：流水账复述结尾动作。",
+         "只交代动作，未触及主题与视角变化"
+        ]
+       ]
+      },
+      {
+       "say": "下笔前可以给自己设一条小检验：把你写的段落里的「人物名字作主语的动作句」划出来，看看它们占了多大比例。如果满篇都是 Eveline sits / Eveline thinks / Frank calls / Eveline stays，那就滑回了剧情复述；如果大量句子在谈「乔伊斯如何借自由间接引语暴露她的顾虑」「船铃隐喻如何将未知扭曲成溺水恐惧」「结尾冷峻特写如何定格瘫痪」，那就真正迈进了高阶英文文学评论的大门。每次修改初稿时，挑出两句以人物名字开头的流水叙事句，把主语换成乔伊斯或某个关键动词，逼自己说出这个词到底制造了怎样的心理效果，文章的分析深度立刻会上一个台阶。",
+       "note": "自检金标准：主语别老是「人物做了什么」，多让「作家、动词、意象、标点、视角切换」做主语去解释文本如何制造震撼。",
+       "ex": [
+        [
+         "Close reading (仿写): By reducing Eveline to \"a helpless animal\" whose eyes show \"no sign of love or farewell or recognition,\" Joyce ends not on melodrama but on chilling emotional numbness.",
+         "细读分析（仿写）：拆解比喻与三重否定，点破乔伊斯弃煽情而取冷峻麻木的高明收尾。",
+         "把语言细节直接升华到文体与主题"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句属于真正的「细读分析」（Close Reading），而不是「剧情复述」（Plot Summary）？",
+        "o": [
+         "By shifting from Eveline's frantic \"No! No! No!\" to the detached image of her \"white face,\" Joyce dramatizes the exact moment panic freezes into paralysis.",
+         "Eveline shouts no three times because she is very scared, and then her face turns white and she stays on the pier.",
+         "Frank tells Eveline to come onto the boat twice, and she grabs the railing with both hands."
+        ],
+        "a": 0,
+        "why": [
+         "✓ 一目了然：主语是 Joyce，用文学现在时 dramatizes 拆解了从狂乱呼喊到冷峻特写的镜头切换如何演活「恐慌冻结为瘫痪」。",
+         "✗ 这是典型的按时间顺序复述情节，没有拆解叙事手法。",
+         "✗ 只陈述了谁喊了两声、谁抓了栏杆，属于纯剧情复述。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "练习一：全单元技法识别",
+     "t": "c",
+     "q": "把下面四句《伊芙琳》原文与它们各自最核心的叙事技法配对，哪一组配对完全准确？\n(A) Was that wise?\n(B) —Come!\n(C) All the seas of the world tumbled about her heart.\n(D) Her eyes gave him no sign of love or farewell or recognition.",
+     "o": [
+      "(A) 自由间接引语；(B) 乔伊斯破折号直接对话；(C) 贴近有限视角下的心理隐喻；(D) 镜头拉远后的冷峻客观特写",
+      "(A) 标准间接引语；(B) 意识流无标点独白；(C) 客观气象记录；(D) 第一人称自述",
+      "(A) 动作节拍；(B) 自由间接引语；(C) 不可靠自辩；(D) 书信体格式"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 融会贯通：四句话恰好串起了本单元学过的自由间接引语、对话体例、有限视角心理投射与镜头推拉节奏。",
+      "✗ (A) 省去了引导动词并非标准间接引语，(C) 是心理隐喻而非气象记录，(D) 是第三人称而非第一人称。",
+      "✗ 四项配对全部错位，未抓住每句的叙事功能。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "练习二：听写与节奏精听",
+     "t": "dict",
+     "say": "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired.",
+     "q": "听音频，逐字听写《伊芙琳》开篇三句经典原文（注意英式拼写 odour 与标点停顿，也可接受美式 odor）：",
+     "ans": [
+      "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired.",
+      "She sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odor of dusty cretonne. She was tired."
+     ],
+     "e": "听写时请特别留意三个赋予全篇基调的词：invade（暮色如入侵般逼近）、was leaned（被动语态的疲惫无力）以及 odour of dusty cretonne（积灰印花棉布的气味），以及最后骤然收短的三词句 She was tired.。回看「透视《伊芙琳》的叙事架构：视角、自由间接引语与感官象征」第 2 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "练习三：细读动词填空",
+     "t": "f",
+     "q": "补全下面这句规范的英文文学细读句子，在横线处填入一个最地道的文学现在时分析动词（提示：e 开头，意为「暴露、揭示」，第三人称单数形式）：\nThrough the colloquial question \"What would they say of her in the Stores,\" Joyce ______ how powerfully social gossip shapes Eveline's hesitation.",
+     "ans": [
+      "exposes",
+      "explores"
+     ],
+     "e": "用文学现在时分析动词 exposes（揭示、暴露），把乔伊斯作为主语，紧接嵌入式短引语，再点破市井流言对伊芙琳的心理规训，是标准的高阶细读句型。回看「写好英文文学细读短评：从「复述剧情」升级到「文本细读」」第 2 段和第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "练习四：从复述升级为细读",
+     "t": "rw",
+     "q": "把下面这句「剧情复述式」的平淡句子，改写成一句使用「文学现在时＋碎片嵌引＋拆词分析」的英文文学细读句（围绕 \"invade\" 或 \"dusty cretonne\" 展开）：\n原句：At the beginning of the story, Eveline sat by the window and watched the evening come, and she smelled dusty curtains.",
+     "ans": [
+      "At the opening of the story, Joyce's choice of \"invade\" and the \"odour of dusty cretonne\" traps Eveline in an atmosphere of passive exhaustion.",
+      "In the opening lines, Joyce uses the verb \"invade\" and the \"odour of dusty cretonne\" to show how Eveline feels overwhelmed by her stale domestic life."
+     ],
+     "e": "改写的关键是把过去时流水账（sat / watched / smelled）转换成文学现在时分析（traps / uses... to show），并将原句最有张力的关键词 \"invade\" 与 \"odour of dusty cretonne\" 嵌入句中直接点破其象征意义。回看「易混对比：复述剧情（Plot Summary）vs. 细读分析（Close Reading）」第 2 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "单元总输出：300 词以上英文文学细读短文",
+     "t": "write",
+     "n": 2,
+     "q": "请写一篇 300 词以上的英文文学赏析短文（Close Reading Essay），分析詹姆斯·乔伊斯《伊芙琳》（Eveline）本课节选如何运用叙事技巧展现主人公的「精神瘫痪」（paralysis）。要求：\n1. 全文 300 词以上，采用清晰的四段结构（引言与论点 → 开篇感官意象与中段自由间接引语 → 码头心理隐喻、破折号对话与结尾特写 → 凝练结语）；\n2. 全篇讨论文本内容与技法时统一使用文学现在时（literary present tense）；\n3. 至少自然嵌入 4 处本课节选中的短原词或短句（每处 2–8 词），并逐一拆解其视角、句法、标点或隐喻效果，避免大段复述剧情。"
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "自查与定稿",
+     "t": "revise",
+     "of": "o1",
+     "q": "请通读你写好的 300 词以上英文文学细读短文，对照下面清单逐项修订后给出定稿：",
+     "checklist": [
+      "全文总词数是否达到 300 词以上，且四段结构清晰、论点明确？",
+      "讨论文本与技法时是否全程守住了文学现在时（如 Joyce uses / Eveline clings），没有不小心滑回过去时复述剧情？",
+      "是否至少嵌入了 4 处原文短引语（如 \"invade\"、\"Was that wise?\"、\"—Come!\"、\"would drown her\" 等），且每处都配上了具体的词句拆解？",
+      "是否避免空洞泛赞（如 very vivid / great writer），把每一处语言细节都回扣到了「恐惧、习惯与精神瘫痪」的主题上？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "单元出口综合检测",
+     "t": "c",
+     "q": "回顾整篇《伊芙琳》节选，乔伊斯为什么先用自由间接引语（No! No! No! It was impossible.）贴近她的崩溃，最后一句却猛然拉远镜头写她「像一只无助的动物，眼里没有爱意、告别或相认」？",
+     "o": [
+      "一近一远的镜头推拉制造出强烈反差：先让读者亲历她的恐慌洪流，再骤然抽离展示情感彻底冻结后的麻木，把「瘫痪」主题推向高潮",
+      "因为乔伊斯写到最后一句时不小心忘了自己正在用贴近有限视角",
+      "为了证明弗兰克其实早就登船走了，码头上只剩她一个人"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 真正读懂了大师的镜头调度：情绪的最高峰往往不是嘶喊，而是狂澜过后突然降临的死寂与抽离。",
+      "✗ 这是极精密的叙事距离控制，而非忘掉视角。",
+      "✗ 结尾写她 set her white face to him，说明弗兰克仍在呼唤她，只是她内心已彻底封闭。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "单句精析挑战",
+     "t": "free",
+     "q": "请任选《伊芙琳》节选里的一句话（除开篇句外），用 3–4 句英文写出一段微型细读分析（使用文学现在时，嵌入 1–2 个原词，分析它如何体现视角、语气或节奏）。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "口头朗读与单元复盘",
+     "t": "free",
+     "mode": "speak",
+     "q": "请有感情地大声朗读《伊芙琳》节选的最后六句（从 A bell clanged upon her heart 到 recognition），注意读出船铃声、—Come!、No! No! No! 的急促起伏以及最后一句骤然冷却的平静；读完后用 3–4 句中文口头总结：学完整个「小说的叙事」单元，你以后读英文小说时最先会留意的两个叙事信号是什么？"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "次日巩固：在乔伊斯《伊芙琳》开篇 She sat at the window watching the evening invade the avenue 里，动词 invade 最突出的文学作用是？",
+      "o": [
+       "把暮色写得像步步逼近的入侵者，未提「恐惧」二字却已烘托出主人公被动、压抑的心理处境",
+       "说明都柏林当时正在发生真实的军事战争",
+       "只是为了押韵，没有任何含义"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记得很准：贴近有限视角下，连景物动词都染着人物的情绪底色。",
+       "✗ 这里是心理化景物描写，并非战争场景。",
+       "✗ 乔伊斯选词极讲究心理准确度，绝非凑韵。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "次日填空：撰写英文文学评论与细读短文时，讨论文本里的叙事技法与情节动作一律使用一般现在时，这种行规在英文里称为 literary ______ tense（填 1 个词，p 开头）。",
+      "ans": [
+       "present"
+      ],
+      "e": "literary present tense（文学现在时）是英语文学评论的通用规范，因为文本世界在每次阅读中都是此刻鲜活展开的。回看「写好英文文学细读短评：从「复述剧情」升级到「文本细读」」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "次日辨析：在《伊芙琳》码头高潮处，All the seas of the world tumbled about her heart. He was drawing her into them: he would drown her. 体现了哪种叙事效果？",
+      "o": [
+       "贴近有限视角与自由间接引语交织，把她对未知生活的极度恐惧投射成「被拖入大海淹死」的心理幻象",
+       "客观证明弗兰克蓄意谋杀伊芙琳",
+       "单纯交代那天海浪很高、轮船取消了"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 洞察到位：透过人物的主观扭曲，读者反而更真切地感受到她被困在旧生活里的惊恐。",
+       "✗ 文本里弗兰克只是焦急拉她登船，淹死感源自她的内心恐惧。",
+       "✗ 这是高度凝练的心理隐喻，并非天气报道。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周复习：把一篇平平无奇的英文「剧情复述」升级为高分「细读分析」，最立竿见影的三个改写动作是？",
+      "o": [
+       "统一改用文学现在时、把 2–6 词原句无缝嵌入分析句、让「作家／动词／视角／意象」作主语并回扣主题",
+       "把整篇小说原文抄一遍贴在正文里、全篇用过去完成时、结尾夸一句作者写得真好",
+       "把所有人物名字改成代号 A 和 B，并删掉全部引语"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 掌握了文学细读的核心手艺，这套方法适用于今后你读到的任何一篇英语短篇或长篇小说。",
+       "✗ 整段照抄、过去完成时和空洞夸奖都是文学赏析的大忌。",
+       "✗ 删掉引语会失去文本证据，分析就成了空中楼阁。"
+      ]
+     },
+     {
+      "t": "rw",
+      "q": "一周改写：把下面这句「剧情复述」改写成带文学现在时和嵌入式短引语的细读分析句：\n原句：Eveline grabbed the railing and shouted no three times because she was too scared to go.",
+      "ans": [
+       "As Eveline clutches the railing and cries \"No! No! No!\", Joyce uses staccato repetition to expose how sheer panic overwhelms her will.",
+       "Through the frantic outburst \"No! No! No!\" and her grip on the iron, Joyce dramatizes how terror freezes Eveline at the threshold of escape."
+      ],
+      "e": "把过去时剧情描述升级为文学现在时分析，嵌入 \"No! No! No!\" 并拆解其短促重复如何表现恐惧压倒意志，分析深度立刻拉升。回看「易混对比：复述剧情（Plot Summary）vs. 细读分析（Close Reading）」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "一周综合：学完「小说的叙事」全单元后，你在精读《伊芙琳》时同时看到了哪些叙事技法的协同配合？",
+      "o": [
+       "贴近第三人称有限视角、自由间接引语、感官锚点与心理隐喻、破折号对话，以及从极近崩溃骤然拉远至客观特写的镜头推拉",
+       "全知上帝视角说教、大量形容词副词堆砌以及标准新闻倒金字塔结构",
+       "第一人称喜剧自嘲与书信体日记穿插"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 全单元融会贯通：乔伊斯用短短一篇《伊芙琳》把现代英语小说最核心的叙事乐器全部奏响了。",
+       "✗ 乔伊斯恰恰以克制、客观、不靠说教而让细节说话著称。",
+       "✗ 《伊芙琳》是第三人称有限视角，不是第一人称或书信体。"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
