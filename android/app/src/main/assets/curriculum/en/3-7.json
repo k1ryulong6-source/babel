@@ -1,0 +1,6951 @@
+{
+ "id": "en.3.7",
+ "title": "商务主题词汇一",
+ "goal": "读懂采购、物流、财务与人事场景的商务文件，掌握询价与下单（request for quotation／purchase order）、报价的起订量与数量档单价、下单到交付与收件到修毕的时长（lead time／turnaround time）、缺货待补与停产停售、发货与送达、合批与分批发运、应收与应付、红字冲减与重开发票、内部调岗与外部招聘、试用期与离职通知期等术语的辨析与运用。",
+ "lessons": [
+  {
+   "id": "en.3.7.1",
+   "title": "Three Quotes, One Order",
+   "goal": "读一封询价邮件和三份报价单，区分 request for quotation 与 purchase order，按 minimum order quantity 排除不合适的报价，再查到对应数量档的 unit price；用对 quote・quantity・purchasing・requisition・manufacturer・tender。",
+   "pre": [
+    "en.2.1.3：商务邮件的固定句型（Please send … by …）",
+    "en.2.7.3：表格题先看表头，再按行列定位",
+    "en.2 词汇：supplier・purchase order・invoice"
+   ],
+   "scope": "词只练本课 6 个核心，其余（invitation・description・packaging 等）只要求读懂；要点 B：request for quotation 是先问价和条件，purchase order 才是正式下单；要点 C：从报价单取 minimum order quantity，先筛掉订购量不够的报价，再按数量档查 unit price。不涉及 lead time、分批发运和发票处理（见本单元后续各课）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 quote・quantity・purchasing・requisition・manufacturer・tender"
+    },
+    {
+     "id": "B",
+     "can": "用 request for quotation 表示询价、用 purchase order 表示正式下单"
+    },
+    {
+     "id": "C",
+     "can": "按 minimum order quantity 筛掉不合格的报价，再取对应数量档的 unit price"
+    }
+   ],
+   "core": [
+    "quote",
+    "quantity",
+    "purchasing",
+    "requisition",
+    "manufacturer",
+    "tender"
+   ],
+   "gloss": [
+    "invitation",
+    "description",
+    "packaging"
+   ],
+   "points": [
+    "词：quote（报价单：submit a quote）・quantity（数量）・purchasing（采购：the purchasing department）・requisition（申购单）・manufacturer（制造商）・tender（招标：a formal tender）。",
+    "要点 B：request for quotation（RFQ）只是问价和条件，还没有承诺购买；purchase order（PO）写明数量、单价和总额，才是正式下单。判断看有没有承诺付款。",
+    "要点 C：先看 minimum order quantity 是否不超过订购量，超过的先筛掉；再让订购量落进数量档（1–249、250–499、500 or more），取该档的 unit price；注意 Prices exclude delivery 这类附注。",
+    "比价顺序：先筛条件，再看价格——单价最低的报价可能因为起订量不够而不能用。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "en.2 学过：向公司供货的那一方叫什么？",
+     "o": [
+      "supplier",
+      "purchasing",
+      "tender"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "purchasing 是采购部门。",
+      "tender 是招标。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "We ___ (place) a large order with our main supplier last month.",
+     "a": [
+      "placed"
+     ],
+     "e": "last month → 一般过去时 placed。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一句表示已经正式下单？",
+     "o": [
+      "We placed a purchase order for 200 units.",
+      "We asked for the price of 200 units.",
+      "We paid the invoice for 200 units."
+     ],
+     "a": 0,
+     "why": [
+      "对，purchase order 是正式下单。",
+      "这是询价。",
+      "付款发生在下单之后。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这封邮件的目的是什么？",
+     "o": [
+      "请供应商报价并说明条件",
+      "正式订购 480 把椅子",
+      "公布招标结果"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是 request for quotation。",
+      "正式下单用 purchase order，本封还没有承诺购买。",
+      "邮件没有公布任何结果。"
+     ],
+     "lines": [
+      [
+       "Subject: Request for Quotation — Ergonomic Task Chairs (RFQ-2418)",
+       "主题：询价请求——人体工学办公椅（RFQ-2418）"
+      ],
+      [
+       "The purchasing department has received a requisition from the Riverside facilities team for 480 task chairs.",
+       "采购部已收到河畔办公区设施团队提出的 480 把办公椅申购单。"
+      ],
+      [
+       "Please send a written quotation by 14 March, stating the minimum order quantity, the unit price for each quantity tier, the item description and the packaging details.",
+       "请在 3 月 14 日前提交书面报价，注明最低起订量、各数量档的单价、商品说明和包装情况。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按 QT-0912，Northgate 订购 480 把时每把单价是多少？",
+     "o": [
+      "$131",
+      "$148",
+      "$119"
+     ],
+     "a": 0,
+     "why": [
+      "对，480 落在 250–499 档。",
+      "$148 是 1–249 档的价。",
+      "$119 要 500 把及以上。"
+     ],
+     "lines": [
+      [
+       "Quotation QT-0912 — Sitwell Seating (manufacturer)",
+       "报价单 QT-0912——Sitwell 座椅（制造商）"
+      ],
+      [
+       "Minimum order quantity: 200 units. 1–249 units: $148 each; 250–499 units: $131 each; 500 or more: $119 each. Prices exclude delivery.",
+       "最低起订量：200 把。1–249 把：每把 148 美元；250–499 把：每把 131 美元；500 把及以上：每把 119 美元。价格不含运费。"
+      ],
+      [
+       "This quotation is valid for 30 days and is not an invitation to place an order.",
+       "本报价格有效期 30 天，且不构成下单邀请。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "Corvan 的报价为什么被排除？",
+     "o": [
+      "起订量 500 把，高于所需的 480 把",
+      "单价 $126 比其他两家都高",
+      "报价已经超过有效期"
+     ],
+     "a": 0,
+     "why": [
+      "对，MOQ 不满足就先排除。",
+      "$126 低于 Harlow 的 $128，价格并不高。",
+      "文中没有提到有效期问题。"
+     ],
+     "lines": [
+      [
+       "Quotation QT-0947 — Corvan Ergonomics",
+       "报价单 QT-0947——Corvan 人体工学"
+      ],
+      [
+       "Minimum order quantity: 500 units. 500–999 units: $126 each; 1,000 or more: $112 each.",
+       "最低起订量：500 把。500–999 把：每把 126 美元；1,000 把及以上：每把 112 美元。"
+      ],
+      [
+       "Quotation QT-1023 — Harlow Manufacturing",
+       "报价单 QT-1023——Harlow 制造"
+      ],
+      [
+       "Minimum order quantity: 100 units. 100–399 units: $139 each; 400–799 units: $128 each; 800 or more: $115 each.",
+       "最低起订量：100 把。100–399 把：每把 139 美元；400–799 把：每把 128 美元；800 把及以上：每把 115 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "供应商凭哪份文件确认订单并安排生产？",
+     "o": [
+      "采购订单 PO-7731",
+      "询价请求 RFQ-2418",
+      "报价单 QT-1023"
+     ],
+     "a": 0,
+     "why": [
+      "对，PO 才是正式订单。",
+      "RFQ 只是询问价格。",
+      "报价单是卖方的报价，不是买方的订单。"
+     ],
+     "lines": [
+      [
+       "Purchase Order PO-7731 — Harlow Manufacturing",
+       "采购订单 PO-7731——Harlow 制造"
+      ],
+      [
+       "480 task chairs at $128 each; total $61,440. Delivery within six weeks. This order confirms the terms of quotation QT-1023.",
+       "480 把办公椅，每把 128 美元，合计 61,440 美元。六周内交货。本订单确认报价单 QT-1023 的条款。"
+      ],
+      [
+       "Because the value is below $100,000, no formal tender is required.",
+       "由于金额低于 10 万美元，无需正式招标。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "关于 RFQ-2418 和 PO-7731，哪项说法正确？",
+     "o": [
+      "RFQ 只询问价格和条件，PO 才是正式下单",
+      "两份文件都是正式订单",
+      "PO 是询价，RFQ 是订单"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "RFQ 没有承诺购买。",
+      "说反了。"
+     ],
+     "lines": [
+      [
+       "Request for Quotation RFQ-2418: please send a written quotation by 14 March.",
+       "询价请求 RFQ-2418：请在 3 月 14 日前提交书面报价。"
+      ],
+      [
+       "Purchase Order PO-7731: 480 task chairs at $128 each; total $61,440.",
+       "采购订单 PO-7731：480 把办公椅，每把 128 美元，合计 61,440 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "订购 480 把时，Harlow 的单价应查哪一档？",
+     "o": [
+      "400–799 档：$128",
+      "800 把及以上档：$115",
+      "100–399 档：$139"
+     ],
+     "a": 0,
+     "why": [
+      "对，480 落在 400–799。",
+      "480 没到 800。",
+      "480 已经超过 399。"
+     ],
+     "lines": [
+      [
+       "Minimum order quantity: 100 units. 100–399 units: $139 each; 400–799 units: $128 each; 800 or more: $115 each.",
+       "最低起订量：100 把。100–399 把：每把 139 美元；400–799 把：每把 128 美元；800 把及以上：每把 115 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "询价还是下单：request for quotation 与 purchase order",
+     "ask": {
+      "t": "c",
+      "q": "We have not chosen a supplier yet. We should send a ___.",
+      "o": [
+       "request for quotation",
+       "purchase order",
+       "invoice"
+      ],
+      "a": 0,
+      "why": [
+       "对，还没决定就先询价。",
+       "还没选定供应商，不能下单。",
+       "发票是交易之后才开的。"
+      ]
+     },
+     "body": [
+      "<b>request for quotation（RFQ）</b>：买方先问价格和条件，还没有承诺购买。We sent a request for quotation to five suppliers.",
+      "<b>purchase order（PO）</b>：买方正式下单，写明 quantity、unit price 和总额，对卖方有约束力。The purchase order confirms the terms of the quotation.",
+      "判断看动作：还在比较报价 → RFQ；已经选定供应商、承诺付款 → PO。"
+     ],
+     "ex": [
+      [
+       "We issued a request for quotation for 480 chairs.",
+       "我们就 480 把椅子发出了询价请求。"
+      ],
+      [
+       "The purchase order was sent to Harlow Manufacturing on 20 March.",
+       "采购订单于 3 月 20 日发给 Harlow 制造。"
+      ]
+     ],
+     "err": [
+      [
+       "request of quotation",
+       "request for quotation",
+       "固定搭配用 for"
+      ],
+      [
+       "make a purchase order",
+       "issue a purchase order",
+       "下单说 issue／place a purchase order"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "先看起订量，再查数量档单价",
+     "ask": {
+      "t": "c",
+      "q": "报价单写 Minimum order quantity: 500 units，而我们只需要 480 把。这份报价该怎么处理？",
+      "o": [
+       "先排除，因为订购量低于起订量",
+       "按 500 把那一档取单价",
+       "请供应商把起订量改成 480 把再看价"
+      ],
+      "a": 0,
+      "why": [
+       "对，这是筛报价的第一步。",
+       "500 把那一档要求至少买 500 把。",
+       "本课的任务是按现有报价筛选，不是议价。"
+      ]
+     },
+     "body": [
+      "<b>minimum order quantity（MOQ）</b>：供应商愿意接受的最小订购量；订购量低于它的报价先排除。",
+      "数量档要按区间读：1–249、250–499、500 or more；订购量落在哪一档，就取那一档的 <b>unit price</b>。",
+      "看清附注：Prices exclude delivery 表示单价不含运费，比价时要另算。"
+     ],
+     "ex": [
+      [
+       "Our order of 480 units falls in the 400–799 tier, so the unit price is $128.",
+       "我们 480 把的订单落在 400–799 档，所以单价是 128 美元。"
+      ],
+      [
+       "Corvan's quote was set aside because its minimum order quantity was 500 units.",
+       "Corvan 的报价被搁置，因为它的最低起订量是 500 把。"
+      ]
+     ],
+     "err": [
+      [
+       "the price of unit",
+       "the unit price",
+       "说 the unit price"
+      ],
+      [
+       "per units",
+       "per unit",
+       "per unit 不加 s"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The ___ department checks each requisition before it sends a request for quotation.",
+      "o": [
+       "purchasing",
+       "packaging",
+       "tender"
+      ],
+      "a": 0,
+      "why": [
+       "对，采购部。",
+       "packaging 是包装。",
+       "tender 是招标。"
+      ]
+     },
+     "body": [
+      "<b>quote</b>（报价单：submit a quote）・<b>quantity</b>（数量）・<b>purchasing</b>（采购：the purchasing department）。",
+      "<b>requisition</b>（申购单：a requisition from the facilities team）・<b>manufacturer</b>（制造商）・<b>tender</b>（招标：a formal tender）。",
+      "读懂：invitation（邀请）・description（商品说明）・packaging（包装）。"
+     ],
+     "ex": [
+      [
+       "Three manufacturers submitted quotes within a week.",
+       "三家制造商在一周内提交了报价。"
+      ],
+      [
+       "No formal tender is required for orders under $100,000.",
+       "金额低于 10 万美元的订单无需正式招标。"
+      ]
+     ],
+     "err": [
+      [
+       "ask a quotation",
+       "request a quotation",
+       "询价说 request／ask for a quotation"
+      ],
+      [
+       "a requisition of the facilities team",
+       "a requisition from the facilities team",
+       "用 from 表示提出方"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The purchasing department received a ___ from the facilities team for 480 chairs.",
+     "o": [
+      "requisition",
+      "tender",
+      "quote"
+     ],
+     "a": 0,
+     "why": [
+      "对，内部申购单。",
+      "招标不是内部申请。",
+      "quote 是供应商给的报价。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句是正式下单？",
+     "o": [
+      "We are pleased to place a purchase order for 480 chairs.",
+      "We would like to request a quotation for 480 chairs.",
+      "Please quote your best price for 480 chairs."
+     ],
+     "a": 0,
+     "why": [
+      "对，place a purchase order 是下单。",
+      "这是询价。",
+      "这也是询价。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "按 QT-1056，订购 420 把的单价是多少？",
+     "o": [
+      "$84",
+      "$96",
+      "$79"
+     ],
+     "a": 0,
+     "why": [
+      "对，420 落在 300–599 档。",
+      "$96 是 150–299 档。",
+      "$79 要 600 把及以上。"
+     ],
+     "lines": [
+      [
+       "Quotation QT-1056 — Alden Works",
+       "报价单 QT-1056——Alden 工厂"
+      ],
+      [
+       "Minimum order quantity: 150 units. 150–299 units: $96 each; 300–599 units: $84 each; 600 or more: $79 each.",
+       "最低起订量：150 把。150–299 把：每把 96 美元；300–599 把：每把 84 美元；600 把及以上：每把 79 美元。"
+      ]
+     ]
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Three manufacturers submitted ___ (报价) for the same chairs.",
+     "a": [
+      "quotes",
+      "quotations"
+     ],
+     "e": "quote 的复数是 quotes；写 quotation 也可以。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The ___ department compares the quotes before it issues a purchase order.",
+     "a": [
+      "purchasing"
+     ],
+     "e": "采购部是 the purchasing department。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Your quotation QT-1023 for 480 chairs looks acceptable to us.",
+     "ins": "改成正式下单，用 purchase order",
+     "a": [
+      "We are pleased to place a purchase order for 480 chairs under quotation QT-1023.",
+      "We have issued a purchase order for 480 chairs under quotation QT-1023.",
+      "We are placing a purchase order for 480 chairs under quotation QT-1023."
+     ],
+     "need": [
+      {
+       "re": "purchase order",
+       "label": "用 purchase order"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(make|do|give) (a )?purchase order",
+       "hint": "下单说 place／issue a purchase order"
+      },
+      {
+       "re": "request (of|on|about)",
+       "hint": "询价说 request for quotation，用 for"
+      }
+     ],
+     "e": "从「可以接受」改成「正式下单」：place／issue a purchase order for …"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The minimum order quantity for this quotation is 200 units.",
+     "zh": "这份报价的最低起订量是 200 把。",
+     "e": "照原文写，units 用复数。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们向三家制造商发出了询价请求，并在两周内收到报价。",
+     "a": [
+      "We sent a request for quotation to three manufacturers and received their quotes within two weeks.",
+      "We sent requests for quotation to three manufacturers and received quotes within two weeks.",
+      "We have sent requests for quotation to three manufacturers and received their quotes within two weeks."
+     ],
+     "need": [
+      {
+       "re": "requests? for quotation",
+       "label": "用 request for quotation"
+      },
+      {
+       "re": "quote",
+       "label": "用 quote"
+      }
+     ],
+     "errs": [
+      {
+       "re": "request (of|on|about) (a )?quot",
+       "hint": "固定搭配是 request for quotation，用 for"
+      },
+      {
+       "re": "enabl\\w* (us|them|you|him|her) (compare|order|choose|see|save)",
+       "hint": "enable 后面是 enable sb to do，别漏 to"
+      }
+     ],
+     "e": "询价用 request for quotation（多份即 requests for quotation）；卖方给的是 quotes。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "采购",
+     "q": "写一句：Corvan 的最低起订量是 500 把，所以我们把它排除。",
+     "need": [
+      {
+       "re": "[Mm]inimum order quantity",
+       "label": "用 minimum order quantity"
+      },
+      {
+       "re": "(exclud|(set|put|laid|left) [A-Za-z' ]{0,25}aside|rule[ds]? out|reject|drop)",
+       "label": "表示排除"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[2-9] unit\\b|\\b\\d{2,} unit\\b",
+       "hint": "数量大于 1 用复数 units"
+      },
+      {
+       "re": "unit'?s price",
+       "hint": "说 the unit price，不用所有格"
+      },
+      {
+       "re": "per units\\b",
+       "hint": "per unit 不加 s"
+      }
+     ],
+     "model": "We excluded Corvan's quote because its minimum order quantity was 500 units.",
+     "e": "先用 MOQ 判断，再决定收不收这份报价。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "按 QT-1023，订购 900 把椅子的货款（不含运费）是多少？",
+     "o": [
+      "$103,500",
+      "$115,000",
+      "$61,440"
+     ],
+     "a": 0,
+     "why": [
+      "对，900 × $115。",
+      "这是把单价当成了总额。",
+      "这是 480 把的总额。"
+     ]
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "订购 480 把时，哪份报价既符合起订量、单价又最低？",
+     "o": [
+      "Harlow：MOQ 100，单价 $128",
+      "Sitwell：MOQ 200，单价 $131",
+      "Corvan：MOQ 500，单价 $126"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "单价高于 Harlow。",
+      "MOQ 500 不符合 480 把。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The quotation ___ (include) a unit price for each quantity tier.",
+     "a": [
+      "includes"
+     ],
+     "e": "主语 the quotation 是单数，用 includes。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The purchasing department have received a requisition from the facilities team.",
+     "ins": "改正主谓一致",
+     "a": [
+      "The purchasing department has received a requisition from the facilities team."
+     ],
+     "need": [
+      {
+       "re": "department has received",
+       "label": "主谓一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "department have received",
+       "hint": "department 是单数，用 has"
+      }
+     ],
+     "e": "the purchasing department 是单数主语。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "由于金额低于十万美元，无需正式招标。",
+     "a": [
+      "Because the value is below $100,000, no formal tender is required.",
+      "Since the amount is under $100,000, no formal tender is required.",
+      "No formal tender is required because the value is below $100,000."
+     ],
+     "need": [
+      {
+       "re": "tender",
+       "label": "用 tender"
+      }
+     ],
+     "errs": [
+      {
+       "re": "tender (are|were) required",
+       "hint": "tender 是单数，用 is required"
+      }
+     ],
+     "e": "招标是 (a formal) tender。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "供应商管理",
+     "q": "写一句：我们要求所有供应商在报价单上注明最低起订量和单价。",
+     "need": [
+      {
+       "re": "[Mm]inimum order quantity",
+       "label": "用 minimum order quantity"
+      },
+      {
+       "re": "unit price",
+       "label": "用 unit price"
+      }
+     ],
+     "errs": [
+      {
+       "re": "unit'?s price",
+       "hint": "说 the unit price，不用所有格"
+      },
+      {
+       "re": "per units\\b",
+       "hint": "per unit 不加 s"
+      },
+      {
+       "re": "\\b[2-9] unit\\b|\\b\\d{2,} unit\\b",
+       "hint": "数量大于 1 用复数 units"
+      }
+     ],
+     "model": "We ask every supplier to state the minimum order quantity and the unit price on its quote.",
+     "e": "两个信息都要写进报价单。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "Before we place a purchase order, we usually ___.",
+     "o": [
+      "request a quotation from several suppliers",
+      "request a quotation to several suppliers",
+      "request a quotation of several suppliers"
+     ],
+     "a": 0,
+     "why": [
+      "对，先向多家供应商询价。",
+      "request 后面用 from。",
+      "不用 of。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "采购记录",
+     "n": 3,
+     "prompt": "写三句采购记录：① 用 request for quotation 说明你要向供应商询价 ② 用 purchase order 说明你已经正式下单 ③ 用本课一个核心词（quote・quantity・purchasing・requisition・manufacturer・tender）。",
+     "need": [
+      {
+       "re": "[Rr]equest for quotation",
+       "label": "① 用 request for quotation"
+      },
+      {
+       "re": "[Pp]urchase order",
+       "label": "② 用 purchase order"
+      },
+      {
+       "re": "quote|quantity|purchasing|requisition|manufacturer|tender",
+       "label": "③ 用本课的一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "request (of|on|about) (a )?quot",
+       "hint": "固定搭配是 request for quotation，用 for"
+      },
+      {
+       "re": "\\b(make|do|give) (a )?purchase order",
+       "hint": "下单说 place／issue a purchase order"
+      },
+      {
+       "re": "\\b[2-9] unit\\b|\\b\\d{2,} unit\\b",
+       "hint": "数量大于 1 用复数 units"
+      },
+      {
+       "re": "\\b[Tt]he (quote|quotation) (include|state|show|list|give)\\b",
+       "hint": "单数主语用 includes／states／shows"
+      },
+      {
+       "re": "enabl\\w* (us|them|you|him|her) (compare|order|choose|see|save)",
+       "hint": "enable 后面是 enable sb to do，别漏 to"
+      }
+     ],
+     "model": "① We will send a request for quotation to four manufacturers. ② We have placed a purchase order for 480 chairs. ③ The purchasing department keeps every quote for one year.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① 询价用 request for quotation，介词是 for",
+      "② 正式下单用 place／issue a purchase order for + 数量",
+      "③ 核心词搭配：a requisition from…；submit a quote；a formal tender",
+      "数量和金额写清楚：480 chairs at $128 each"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "比价",
+     "q": "写一句：我们只考虑最低起订量不超过 400 把的报价。",
+     "need": [
+      {
+       "re": "[Mm]inimum order quantity",
+       "label": "用 minimum order quantity"
+      },
+      {
+       "re": "(quote|quotation)",
+       "label": "提到报价"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[2-9] unit\\b|\\b\\d{2,} unit\\b",
+       "hint": "数量大于 1 用复数 units"
+      },
+      {
+       "re": "unit'?s price",
+       "hint": "说 the unit price，不用所有格"
+      }
+     ],
+     "model": "We only consider quotes with a minimum order quantity of 400 units or less.",
+     "e": "先按起订量过滤，再谈价格。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "A supplier's ___ is the smallest quantity it will sell in a single order.",
+     "o": [
+      "minimum order quantity",
+      "unit price",
+      "purchase order"
+     ],
+     "a": 0,
+     "why": [
+      "对，起订量。",
+      "unit price 是单价。",
+      "purchase order 是订单。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The ___ department forwards each approved requisition to the suppliers.",
+     "a": [
+      "purchasing"
+     ],
+     "e": "采购部转发已批准的申购单。",
+     "ev": "A"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "q": "We would like to know your prices and terms for 480 chairs.",
+     "ins": "用 request for quotation 改写成商务邮件句",
+     "a": [
+      "We would like to send a request for quotation for 480 chairs.",
+      "We are sending a request for quotation for 480 chairs.",
+      "We would like to send you a request for quotation covering 480 chairs."
+     ],
+     "need": [
+      {
+       "re": "request for quotation",
+       "label": "用 request for quotation"
+      }
+     ],
+     "errs": [
+      {
+       "re": "request (of|on|about) (a )?quot",
+       "hint": "固定搭配是 request for quotation，用 for"
+      }
+     ],
+     "e": "询价就是把 request for quotation 发给对方。",
+     "ev": "B"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "筛选",
+     "q": "写一句：Sitwell 的起订量只有 200 把，所以我们保留了它的报价。",
+     "need": [
+      {
+       "re": "[Mm]inimum order quantity",
+       "label": "用 minimum order quantity"
+      },
+      {
+       "re": "(keep|kept|retain|shortlist|consider)",
+       "label": "表示保留"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[2-9] unit\\b|\\b\\d{2,} unit\\b",
+       "hint": "数量大于 1 用复数 units"
+      },
+      {
+       "re": "unit'?s price",
+       "hint": "说 the unit price，不用所有格"
+      }
+     ],
+     "model": "We kept Sitwell's quote because its minimum order quantity was only 200 units.",
+     "e": "起订量够，报价才进入比价。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "B",
+     "zh": "我们已向 Harlow 制造发出采购订单，订购 480 把椅子。",
+     "a": [
+      "We have issued a purchase order to Harlow Manufacturing for 480 chairs.",
+      "We have sent a purchase order to Harlow Manufacturing for 480 chairs.",
+      "We issued a purchase order to Harlow Manufacturing for 480 chairs."
+     ],
+     "need": [
+      {
+       "re": "purchase order",
+       "label": "用 purchase order"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(make|do|give) (a )?purchase order",
+       "hint": "下单说 place／issue a purchase order"
+      },
+      {
+       "re": "\\b[2-9] chair\\b|\\b\\d{2,} chair\\b",
+       "hint": "数量大于 1 用复数 chairs"
+      }
+     ],
+     "e": "下单给某供应商：issue a purchase order to … for …"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Before buying forty monitors, the IT team sends a ___ to the purchasing department.",
+      "o": [
+       "requisition",
+       "quote",
+       "tender"
+      ],
+      "a": 0,
+      "why": [
+       "对，内部申购。",
+       "quote 来自供应商。",
+       "招标不用于内部申请。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：IT 设备采购"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：先比价后下单",
+      "q": "The buyer compares three quotes and then issues a ___.",
+      "a": [
+       "purchase order"
+      ],
+      "e": "比较报价之后才正式下单，用 purchase order。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：按起订量筛选",
+      "q": "写一句：这份报价被排除，因为起订量是 600 把，而我们需要 450 把。",
+      "need": [
+       {
+        "re": "[Mm]inimum order quantity",
+        "label": "用 minimum order quantity"
+       },
+       {
+        "re": "(exclud|(set|put|laid|left) [A-Za-z' ]{0,25}aside|rule[ds]? out|reject)",
+        "label": "表示排除"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[2-9] unit\\b|\\b\\d{2,} unit\\b",
+        "hint": "数量大于 1 用复数 units"
+       },
+       {
+        "re": "unit'?s price",
+        "hint": "说 the unit price，不用所有格"
+       }
+      ],
+      "model": "We excluded this quote because its minimum order quantity was 600 units, while we need only 450.",
+      "e": "600 > 450，先排除再看价格。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "A formal ___ is required for any contract worth more than $100,000.",
+      "o": [
+       "tender",
+       "quote",
+       "requisition"
+      ],
+      "a": 0,
+      "why": [
+       "对，大额合同要招标。",
+       "quote 是报价。",
+       "requisition 是内部申购单。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：大额合同"
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "新语境：数量档",
+      "q": "Our order of 620 chairs falls in the 500-or-more ___, so the unit price is $119.",
+      "a": [
+       "tier",
+       "range",
+       "bracket"
+      ],
+      "e": "数量档可以说 tier／range／bracket。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：采购流程",
+      "q": "写一句：我们先发出询价请求，收到三份报价后才正式下单。",
+      "need": [
+       {
+        "re": "[Rr]equest for quotation",
+        "label": "用 request for quotation"
+       },
+       {
+        "re": "[Pp]urchase order",
+        "label": "用 purchase order"
+       }
+      ],
+      "errs": [
+       {
+        "re": "request (of|on|about) (a )?quot",
+        "hint": "固定搭配是 request for quotation，用 for"
+       },
+       {
+        "re": "\\b(make|do|give) (a )?purchase order",
+        "hint": "下单说 place／issue a purchase order"
+       }
+      ],
+      "model": "We sent a request for quotation first and issued a purchase order only after receiving three quotes.",
+      "e": "先 RFQ，后 PO。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.7.2",
+   "title": "Six Weeks to Deliver, Forty-Eight Hours to Repair",
+   "goal": "读采购报价和维修工单，用 lead time／turnaround time 分清「下单到交付」和「收件到修毕」两种时长，用 on back order／discontinued 分清「暂时缺货待补」和「停产停售」；用对 request・delay・spare・acknowledge・urgent・extend。",
+   "pre": [
+    "en.3.7.1：quote・quantity・purchasing・requisition・manufacturer・tender；RFQ 与 PO 的区别",
+    "en.2.x：订单与库存词（out of stock、replacement、warranty）",
+    "en.1.7.3：时间介词 at／on／in，以及 from 表起点"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：lead time 从下单（receipt of your purchase order）算到交货，turnaround time 从收到送修件（receipt of the unit）算到修毕，两者起点不同、不能互换；要点 C：on back order 是暂时缺货、到货后按原型号补发，discontinued 是停产停售、只能换替代型号。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 request・delay・spare・acknowledge・urgent・extend"
+    },
+    {
+     "id": "B",
+     "can": "分清 lead time（下单至交付）和 turnaround time（收件至修毕），并说清各自从何时算起"
+    },
+    {
+     "id": "C",
+     "can": "用 on back order／discontinued 判断是暂时缺货待补还是停产停售"
+    }
+   ],
+   "core": [
+    "request",
+    "delay",
+    "spare",
+    "acknowledge",
+    "urgent",
+    "extend"
+   ],
+   "gloss": [
+    "inquiry",
+    "prompt",
+    "volume"
+   ],
+   "points": [
+    "词：request（申请：a repair request）・delay（延迟：a two-week delay）・spare（备用的：spare parts）・acknowledge（确认收到：acknowledge receipt）・urgent（加急的：an urgent repair）・extend（延长：extend the lead time）。",
+    "句型 B：lead time 从下单算到交货（from receipt of your purchase order）；turnaround time 从收到送修件算到修毕（from receipt of the unit）。两个都表时长，但起点不同；常与 extend／shorten 搭配。",
+    "句型 C：on back order 是暂时缺货、货到后还按原型号补发；discontinued 是停产停售、订不到，只能换替代型号（a replacement／an equivalent model）。看到 expected on … 是前者，看到 no longer made／replaced by 是后者。",
+    "判断顺序：先看这份文件是采购还是维修——采购看 lead time，维修看 turnaround time；再看货品状态决定能不能下单、要不要换型号。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "下列哪一份文件表示已经承诺付款、属于正式下单？",
+     "o": [
+      "purchase order",
+      "request for quotation",
+      "a supplier's quotation"
+     ],
+     "a": 0,
+     "why": [
+      "对，PO 写明数量、单价和总额，是承诺。",
+      "RFQ 只是问价和条件，还没有承诺。",
+      "报价单是供应商发出的，不是你下单。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "报价单写：1–249 每个 $18；250–499 每个 $16；500 or more 每个 $14。你订 300 个，单价是多少？",
+     "o": [
+      "$16",
+      "$18",
+      "$14"
+     ],
+     "a": 0,
+     "why": [
+      "对，300 落在 250–499 档。",
+      "$18 是 1–249 档。",
+      "$14 是 500 以上档。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Please submit a formal ___ (申购单) to the purchasing department first.",
+     "a": [
+      "requisition"
+     ],
+     "e": "申购单：requisition。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "供应商为什么建议在 5 月 30 日前下单？",
+     "o": [
+      "因为有两台电机在等补货，早下单才能十台一次交付",
+      "因为报价单 5 月 30 日到期",
+      "因为六周后价格会上涨"
+     ],
+     "a": 0,
+     "why": [
+      "对，文中说 if you need all ten in one delivery, please order by 30 May。",
+      "文中没有提到报价单的失效日期。",
+      "文中没有提到涨价。"
+     ],
+     "lines": [
+      [
+       "Thank you for your inquiry of 12 May. Our quotation for the ten replacement motors is attached.",
+       "感谢您 5 月 12 日的询价。十台替换电机的报价单见附件。"
+      ],
+      [
+       "The lead time for this model is six weeks from receipt of your purchase order. Two of the ten motors are on back order, so if you need all ten in one delivery, please order by 30 May.",
+       "这种型号的交货期是收到采购订单后六周。十台中有两台在等补货，所以如果希望十台一次交付，请在 5 月 30 日前下单。"
+      ],
+      [
+       "The older model you asked about has been discontinued and can no longer be ordered.",
+       "您询问的旧型号已经停产，不能再订购。"
+      ]
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这张维修工单承诺多久修好？",
+     "o": [
+      "收到设备后 48 小时内",
+      "三个工作日",
+      "六周之内"
+     ],
+     "a": 0,
+     "why": [
+      "对，promised turnaround time: 48 hours from receipt。",
+      "three working days 是这类维修的标准处理时长，不是本单承诺的。",
+      "六周是上一封报价里的交货期。"
+     ],
+     "lines": [
+      [
+       "SERVICE TICKET 4471 — Equipment: conveyor motor, Line 3. Received: 3 June, 09:20.",
+       "维修工单 4471——设备：3 号线传送带电机。收件时间：6 月 3 日 9:20。"
+      ],
+      [
+       "Promised turnaround time: 48 hours from receipt. The standard turnaround time for this repair is three working days.",
+       "承诺处理时长：收到后 48 小时内。这类维修的标准处理时长是三个工作日。"
+      ],
+      [
+       "Line 3 is down, so the ticket has been marked urgent and a technician will start work today.",
+       "3 号线已停机，所以工单被标为加急，技师今天就会动手。"
+      ]
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "密封组件（seal kit）现在应该怎么订？",
+     "o": [
+      "订替代型号 88-315",
+      "等 6 月 18 日补货后再订 88-310",
+      "改订 88-412-B"
+     ],
+     "a": 0,
+     "why": [
+      "对，它已停产，由 88-315 替代。",
+      "6 月 18 日是安装支架的补货日期，不是密封组件的。",
+      "88-412-B 是安装支架，与密封组件无关。"
+     ],
+     "lines": [
+      [
+       "Stock status, 5 June: part 88-412-B (mounting bracket) is on back order. More are expected on 18 June.",
+       "6 月 5 日库存状态：零件 88-412-B（安装支架）缺货待补，预计 6 月 18 日到货。"
+      ],
+      [
+       "Part 88-310 (seal kit) has been discontinued. It has been replaced by part 88-315, which is in stock.",
+       "零件 88-310（密封组件）已停产，由 88-315 替代，后者有现货。"
+      ]
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "客户在回信里最想确认的是什么？",
+     "o": [
+      "48 小时从哪一刻开始算",
+      "这次维修一共多少钱",
+      "能不能开增值税发票"
+     ],
+     "a": 0,
+     "why": [
+      "对，他问 from the courier collects it or when it arrives at your depot。",
+      "信里没有问价格。",
+      "信里没有提到发票。"
+     ],
+     "lines": [
+      [
+       "Thank you for the estimate. One question before we send the unit: does the 48-hour turnaround time start when the courier collects it from us, or when it arrives at your depot?",
+       "感谢报价。寄出设备前有一个问题：48 小时的处理时长是从快递上门取件算起，还是从设备到达你们维修中心算起？"
+      ],
+      [
+       "We will acknowledge receipt by email as soon as the unit is logged in. The turnaround time starts from that moment.",
+       "设备登记入库后我们会立刻用邮件确认收件，处理时长从那一刻开始计算。"
+      ]
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "这里的 six weeks 指的是哪一段时长？",
+     "o": [
+      "从下单到交货的预计时长",
+      "从收到送修件到修毕的处理时长",
+      "报价单的有效期"
+     ],
+     "a": 0,
+     "why": [
+      "对，from receipt of your purchase order 到交货，是 lead time。",
+      "那是 turnaround time，用于维修收件到修毕。",
+      "报价单有效期会写 valid until／valid for，不写 lead time。"
+     ],
+     "lines": [
+      [
+       "The lead time for this model is six weeks from receipt of your purchase order.",
+       "这种型号的交货期是收到采购订单后六周。"
+      ]
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "这 48 小时从哪一刻开始算？",
+     "o": [
+      "维修中心收到设备的那一刻",
+      "客户下订单的那一刻",
+      "供应商发货的那一刻"
+     ],
+     "a": 0,
+     "why": [
+      "对，from receipt 指收到送修件。",
+      "从下单算的是 lead time，用在采购里。",
+      "发货不是起点。"
+     ],
+     "lines": [
+      [
+       "Promised turnaround time: 48 hours from receipt.",
+       "承诺处理时长：收到后 48 小时内。"
+      ]
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "lead time：从下单到交付",
+     "ask": {
+      "t": "c",
+      "q": "A supplier writes 「Lead time: eight weeks.」 What does this tell you?",
+      "o": [
+       "从收到订单到交货大约要八周",
+       "把设备修好大约要八周",
+       "这份报价八周内有效"
+      ],
+      "a": 0,
+      "why": [
+       "对，起点是收到订单。",
+       "那是 turnaround time。",
+       "有效期写作 valid for eight weeks。"
+      ]
+     },
+     "body": [
+      "<b>lead time</b> 的起点是<b>下单</b>，常写成 from receipt of your purchase order；终点是<b>交货</b>。",
+      "<b>turnaround time</b> 的起点是<b>收到送修的设备或文件</b>，终点是<b>处理完毕、可以取回</b>，用于维修、检测、印刷这类「收件—处理—返还」的业务。",
+      "两者都表时长，但起点不同：看到 from receipt of your order 选 lead time，看到 from receipt of the unit 选 turnaround time。",
+      "常用搭配：extend／shorten the lead time by two weeks；a standard turnaround time of three working days。"
+     ],
+     "ex": [
+      [
+       "The lead time is six weeks from receipt of your purchase order.",
+       "交货期是收到采购订单后六周。"
+      ],
+      [
+       "Our standard turnaround time for this repair is three working days.",
+       "这类维修的标准处理时长是三个工作日。"
+      ]
+     ],
+     "err": [
+      [
+       "the lead time of the repair",
+       "the turnaround time of the repair",
+       "维修用 turnaround time"
+      ],
+      [
+       "turnaround time from your order",
+       "lead time from your order",
+       "从下单算的是 lead time"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "on back order 与 discontinued",
+     "ask": {
+      "t": "f",
+      "q": "The 40-watt adapter is ___ back order; more are expected on 18 June.",
+      "a": [
+       "on"
+      ],
+      "e": "固定说法 on back order。"
+     },
+     "body": [
+      "<b>on back order</b>：<b>暂时缺货、已订待补</b>。货到了仍按原型号补发，所以可以继续下单，只是要等。",
+      "<b>discontinued</b>：<b>停产停售</b>。厂商不再生产，也订不到，只能换替代型号（a replacement／an equivalent model）。",
+      "判断线索：句中有 expected on …／more are coming 就是 on back order；有 no longer made／replaced by 就是 discontinued。"
+     ],
+     "ex": [
+      [
+       "Two of the motors are on back order until 18 June.",
+       "有两台电机缺货待补，要到 6 月 18 日。"
+      ],
+      [
+       "The seal kit has been discontinued and replaced by part 88-315.",
+       "密封组件已停产，由 88-315 替代。"
+      ]
+     ],
+     "err": [
+      [
+       "in back order",
+       "on back order",
+       "用 on"
+      ],
+      [
+       "The model has discontinued.",
+       "The model has been discontinued.",
+       "产品自己不会停产，用被动"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "We ___ receipt of your unit by email within one working day.",
+      "o": [
+       "acknowledge",
+       "extend",
+       "delay"
+      ],
+      "a": 0,
+      "why": [
+       "对，acknowledge receipt 是「确认收到」。",
+       "extend 是延长。",
+       "delay 是延迟。"
+      ]
+     },
+     "body": [
+      "<b>request</b>（申请：a repair request）・<b>delay</b>（延迟：a two-week delay）・<b>spare</b>（备用的：spare parts）。",
+      "<b>acknowledge</b>（确认收到：acknowledge receipt of …）・<b>urgent</b>（加急的：an urgent repair）・<b>extend</b>（延长：extend the lead time）。",
+      "读懂：<b>inquiry</b>（询价）・<b>prompt</b>（迅速的：a prompt reply）・<b>volume</b>（数量：order volume）。"
+     ],
+     "ex": [
+      [
+       "We keep spare parts for every model we sell.",
+       "我们每种在售型号都备有备件。"
+      ],
+      [
+       "Please acknowledge receipt of this request within one working day.",
+       "请在一个工作日内确认收到本申请。"
+      ]
+     ],
+     "err": [
+      [
+       "acknowledge us receipt",
+       "acknowledge receipt",
+       "acknowledge 后面直接跟宾语"
+      ],
+      [
+       "a spare part of the machine",
+       "a spare part for the machine",
+       "用 for"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The ___ for this model is six weeks from receipt of your purchase order.",
+     "o": [
+      "lead time",
+      "turnaround time",
+      "delay time"
+     ],
+     "a": 0,
+     "why": [
+      "对，从下单到交货。",
+      "turnaround time 用于维修收件到修毕。",
+      "英语里没有 delay time 这个固定说法。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Please ___ receipt of the equipment by email so that we can start the clock.",
+     "o": [
+      "acknowledge",
+      "extend",
+      "delay"
+     ],
+     "a": 0,
+     "why": [
+      "对，acknowledge receipt 是「确认收到」。",
+      "extend 是延长。",
+      "delay 是延迟。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The seal kit is no longer made; it has been ___.",
+     "a": [
+      "discontinued"
+     ],
+     "e": "停产停售：discontinued。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Two of the motors are on ___ ___, but more are expected on 18 June.",
+     "a": [
+      "back order"
+     ],
+     "e": "暂时缺货待补：on back order。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Please acknowledge us receipt of the unit.",
+     "ins": "改正这句话",
+     "a": [
+      "Please acknowledge receipt of the unit."
+     ],
+     "need": [
+      {
+       "re": "acknowledge receipt",
+       "label": "acknowledge receipt"
+      }
+     ],
+     "errs": [
+      {
+       "re": "acknowledge (us|to us|for us)",
+       "hint": "acknowledge 后面直接跟宾语，不加 us 或 to us"
+      },
+      {
+       "re": "\\brecieve\\b|\\breciept\\b",
+       "hint": "拼写是 receipt"
+      }
+     ],
+     "e": "acknowledge receipt of …。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The lead time is four weeks since the order date.",
+     "ins": "改正这句话",
+     "a": [
+      "The lead time is four weeks from the order date."
+     ],
+     "need": [
+      {
+       "re": "from the order date",
+       "label": "from + 起点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "since the order date",
+       "hint": "起点用 from，不用 since"
+      },
+      {
+       "re": "\\bleadtime\\b",
+       "hint": "分开写：lead time"
+      }
+     ],
+     "e": "from + 起点时间。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The standard turnaround time is three working days from receipt of the unit.",
+     "zh": "标准处理时长是收到设备后三个工作日。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这种型号已经停产，请改用替代型号。",
+     "a": [
+      "This model has been discontinued; please use the replacement model.",
+      "This model has been discontinued, so please order the replacement model.",
+      "This model has been discontinued; please choose an equivalent model."
+     ],
+     "need": [
+      {
+       "re": "discontinued",
+       "label": "用 discontinued"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bis discontinue\\b",
+       "hint": "用过去分词 discontinued"
+      },
+      {
+       "re": "\\bhas discontinue\\b",
+       "hint": "说 has been discontinued"
+      }
+     ],
+     "e": "has been discontinued。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "采购",
+     "q": "写一句：这个型号要等补货，预计六周后到货。用 on back order。",
+     "need": [
+      {
+       "re": "on back order",
+       "label": "on back order"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bin back ?order\\b",
+       "hint": "用 on back order"
+      },
+      {
+       "re": "\\bbackorder\\b",
+       "hint": "写成 on back order"
+      }
+     ],
+     "model": "This model is on back order, and more are expected in six weeks.",
+     "e": "on back order + 到货时间。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The quotation ___ (send) to you yesterday, so the prices in it are two weeks old.",
+     "a": [
+      "was sent"
+     ],
+     "e": "被动语态过去时：was sent。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句话告诉你这件商品以后不会再供货？",
+     "o": [
+      "The item has been discontinued.",
+      "The item is on back order.",
+      "The item is temporarily out of stock."
+     ],
+     "a": 0,
+     "why": [
+      "对，停产停售。",
+      "on back order 是暂时缺货，还会补。",
+      "out of stock 也是暂时缺货。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "维修",
+     "q": "写一句：维修中心收到设备后 48 小时内修好。用 turnaround time。",
+     "need": [
+      {
+       "re": "turnaround time",
+       "label": "turnaround time"
+      }
+     ],
+     "model": "The turnaround time is 48 hours from receipt of the unit.",
+     "e": "turnaround time + from receipt。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "请确认收到维修申请，并告知处理时长。",
+     "a": [
+      "Please acknowledge receipt of the repair request and let us know the turnaround time.",
+      "Please acknowledge receipt of our repair request and tell us the turnaround time."
+     ],
+     "need": [
+      {
+       "re": "[Aa]cknowledge receipt",
+       "label": "acknowledge receipt"
+      },
+      {
+       "re": "turnaround time",
+       "label": "turnaround time"
+      }
+     ],
+     "errs": [
+      {
+       "re": "acknowledge (us|to us)",
+       "hint": "acknowledge 后面直接跟宾语"
+      }
+     ],
+     "e": "acknowledge receipt of …；the turnaround time。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The lead time has extended by two weeks because of the back order.",
+     "ins": "改正这句话",
+     "a": [
+      "The lead time has been extended by two weeks because of the back order."
+     ],
+     "need": [
+      {
+       "re": "has been extended",
+       "label": "被动语态"
+      }
+     ],
+     "errs": [
+      {
+       "re": "has extended by",
+       "hint": "lead time 是被延长的，用 has been extended"
+      }
+     ],
+     "e": "lead time 不会自己延长，用被动。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Because part 88-310 is ___, we now order part 88-315 instead.",
+     "o": [
+      "discontinued",
+      "on back order",
+      "urgent"
+     ],
+     "a": 0,
+     "why": [
+      "对，有替代型号说明不再生产。",
+      "on back order 只是暂时缺货，到货后还订同一型号。",
+      "urgent 是加急，与换型号无关。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "The ___ for the repair was 48 hours, counted from the day the unit arrived at our depot.",
+     "o": [
+      "turnaround time",
+      "lead time",
+      "delay"
+     ],
+     "a": 0,
+     "why": [
+      "对，收件到修毕。",
+      "lead time 从下单算起。",
+      "delay 只表示延误，不表示处理时长。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "给供应商的三句短讯",
+     "n": 3,
+     "prompt": "给供应商写三句短讯：① 用 lead time 说明下单到交货要多久 ② 用 on back order 或 discontinued 说明某个货品的状态 ③ 用本课一个核心词（request・delay・spare・acknowledge・urgent・extend）。",
+     "need": [
+      {
+       "re": "lead time",
+       "label": "① lead time"
+      },
+      {
+       "re": "on back order|discontinued",
+       "label": "② on back order 或 discontinued"
+      },
+      {
+       "re": "request|delay|spare|acknowledg|urgent|extend",
+       "label": "③ 本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bleadtime\\b",
+       "hint": "分开写：lead time"
+      },
+      {
+       "re": "\\bin back ?order\\b",
+       "hint": "用 on back order"
+      },
+      {
+       "re": "\\bis discontinue\\b",
+       "hint": "用 discontinued 或 has been discontinued"
+      },
+      {
+       "re": "acknowledge (us|to us)",
+       "hint": "acknowledge 后面直接跟宾语"
+      }
+     ],
+     "model": "①The lead time for this model is six weeks from receipt of the purchase order. ②Two of the motors are on back order until 18 June. ③Please acknowledge receipt of this message by Friday.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① lead time 有没有写清起点（from receipt of your purchase order）",
+      "② 暂时缺货用 on back order，停产用 has been discontinued",
+      "③ 核心词搭配：acknowledge receipt、spare parts、a two-week delay",
+      "三句是否各自完整、拼写正确"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "工作",
+     "q": "写一句：请供应商确认收到订单，并告知交货期。用 acknowledge 和 lead time。",
+     "need": [
+      {
+       "re": "[Aa]cknowledge",
+       "label": "acknowledge"
+      },
+      {
+       "re": "lead time",
+       "label": "lead time"
+      }
+     ],
+     "errs": [
+      {
+       "re": "acknowledge (us|to us)",
+       "hint": "acknowledge 后面直接跟宾语"
+      },
+      {
+       "re": "\\bleadtime\\b",
+       "hint": "分开写：lead time"
+      }
+     ],
+     "model": "Please acknowledge receipt of our order and confirm the lead time.",
+     "e": "acknowledge receipt of …；confirm the lead time。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "We keep two ___ motors in the storeroom so that an urgent repair can be finished the same day.",
+     "o": [
+      "spare",
+      "prompt",
+      "urgent"
+     ],
+     "a": 0,
+     "why": [
+      "对，spare 是备用的。",
+      "prompt 是迅速的。",
+      "urgent 是加急的，不能修饰备件。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which period starts when the customer's unit arrives at the repair center?",
+     "o": [
+      "turnaround time",
+      "lead time",
+      "delivery time"
+     ],
+     "a": 0,
+     "why": [
+      "对，收件到修毕。",
+      "lead time 从下单算起。",
+      "delivery time 指送货时间，不是收件到修毕的承诺。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "客服",
+     "q": "写一句：这款打印机已经停产，我们会推荐替代型号。用 discontinued。",
+     "need": [
+      {
+       "re": "discontinued",
+       "label": "discontinued"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bis discontinue\\b",
+       "hint": "用过去分词 discontinued"
+      },
+      {
+       "re": "\\bhas discontinue\\b",
+       "hint": "说 has been discontinued"
+      }
+     ],
+     "model": "This printer has been discontinued, so we will recommend a replacement model.",
+     "e": "has been discontinued。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The turnaround time is counted since the unit arrives at our depot.",
+     "ins": "改正这句话",
+     "a": [
+      "The turnaround time is counted from the time the unit arrives at our depot.",
+      "The turnaround time is counted from receipt of the unit at our depot.",
+      "The turnaround time is counted from when the unit arrives at our depot."
+     ],
+     "need": [
+      {
+       "re": "from (the time|receipt|when)",
+       "label": "from + 起点"
+      }
+     ],
+     "errs": [
+      {
+       "re": "since the unit",
+       "hint": "起点用 from，不用 since"
+      }
+     ],
+     "e": "from + 起点。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "维修",
+     "q": "写一句：请用邮件确认收到我们的维修申请。用 acknowledge。",
+     "need": [
+      {
+       "re": "acknowledge",
+       "label": "acknowledge"
+      }
+     ],
+     "errs": [
+      {
+       "re": "acknowledge (us|to us)",
+       "hint": "acknowledge 后面直接跟宾语"
+      },
+      {
+       "re": "\\backnowlege\\b",
+       "hint": "拼写是 acknowledge"
+      }
+     ],
+     "model": "Please acknowledge receipt of our repair request by email.",
+     "e": "acknowledge receipt of …。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "A ticket says 「turnaround time: three working days」. The unit was received on Monday morning. When should it be ready?",
+      "o": [
+       "Thursday",
+       "the following Monday",
+       "three weeks later"
+      ],
+      "a": 0,
+      "why": [
+       "对，周一起算三个工作日是周四。",
+       "从下单起算才是这种算法，本题是收件起算。",
+       "把工作日当成周了。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：维修柜台（原文是传送带电机）"
+     },
+     {
+      "t": "c",
+      "q": "The ticket was marked ___, so a technician started work the same afternoon.",
+      "o": [
+       "urgent",
+       "spare",
+       "prompt"
+      ],
+      "a": 0,
+      "why": [
+       "对，加急。",
+       "spare 是备用的。",
+       "prompt 是迅速的，不用来标记工单。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：维修派工"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：设备租赁条款",
+      "q": "The ___ time is counted from the day we receive your purchase order.",
+      "a": [
+       "lead"
+      ],
+      "e": "从下单起算 → lead time。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：网店客服",
+      "q": "写一句：这个颜色暂时缺货，下周补货。用 on back order。",
+      "need": [
+       {
+        "re": "on back order",
+        "label": "on back order"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bin back ?order\\b",
+        "hint": "用 on back order"
+       },
+       {
+        "re": "\\bbackorder\\b",
+        "hint": "写成 on back order"
+       }
+      ],
+      "model": "This color is on back order and will be available next week.",
+      "e": "暂时缺货待补。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Please ___ receipt of the quotation by email.",
+      "o": [
+       "acknowledge",
+       "extend",
+       "delay"
+      ],
+      "a": 0,
+      "why": [
+       "对，确认收到。",
+       "extend 是延长。",
+       "delay 是延迟。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：收到报价"
+     },
+     {
+      "t": "c",
+      "q": "Which statement is correct?",
+      "o": [
+       "Lead time runs from the order to the delivery.",
+       "Turnaround time runs from the order to the delivery.",
+       "Lead time runs from receipt of the unit to the repair."
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "这是 lead time 的定义。",
+       "这是 turnaround time 的定义。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：比较两种时长"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The lead time is counted since receipt of the purchase order.",
+      "ins": "改正这句话",
+      "a": [
+       "The lead time is counted from receipt of the purchase order."
+      ],
+      "need": [
+       {
+        "re": "from receipt",
+        "label": "from + 起点"
+       }
+      ],
+      "errs": [
+       {
+        "re": "since receipt",
+        "hint": "起点用 from"
+       }
+      ],
+      "e": "from + 起点。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：办公室采购",
+      "q": "写一句：那款打印机已经停产，请推荐一个替代型号。用 discontinued。",
+      "need": [
+       {
+        "re": "discontinued",
+        "label": "discontinued"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bis discontinue\\b",
+        "hint": "用 discontinued"
+       },
+       {
+        "re": "\\bhas discontinue\\b",
+        "hint": "说 has been discontinued"
+       }
+      ],
+      "model": "That printer has been discontinued, so please recommend a replacement model.",
+      "e": "has been discontinued。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.7.3",
+   "title": "Three Orders, One Truck",
+   "goal": "读懂物流追踪记录和客服邮件，判断货件是已经发出（dispatched）还是已经送达（delivered），以及多张订单是合批发运（consolidated shipment）还是同一订单被分批发运（split shipment）；用对 transport・distribute・arrival・packaging・rail・port。",
+   "pre": [
+    "en.3.7.2：lead time 与 turnaround time 的起止点，on back order 与 discontinued 的区别",
+    "en.2.6.3：现在完成被动 has been done 与一般过去被动 was done"
+   ],
+   "scope": "本课只练 6 个核心词，其余只要求读懂。要点 B：dispatch 指货已离开仓库（dispatched from our warehouse on 12 May），deliver 指已经送到订单地址（delivered on 14 May, signed for by …）；追踪记录里出现 dispatched 只说明货已发出，货可能还在途中，必须出现 delivered 或者签收记录，才算送达。要点 C：consolidated shipment 是几张不同订单合成一批发出，通常共用一个追踪号；split shipment 是同一张订单分几批发出，会有两个或更多批次。判断时，先看订单号与批次的对应关系。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 transport・distribute・arrival・packaging・rail・port"
+    },
+    {
+     "id": "B",
+     "can": "根据物流记录判断货件是已经发出（dispatched）还是已经送达（delivered）"
+    },
+    {
+     "id": "C",
+     "can": "根据订单号与批次的对应关系判断是 consolidated shipment 还是 split shipment"
+    }
+   ],
+   "core": [
+    "transport",
+    "distribute",
+    "arrival",
+    "packaging",
+    "rail",
+    "port"
+   ],
+   "gloss": [
+    "packet",
+    "weigh",
+    "length"
+   ],
+   "points": [
+    "词：transport（运输：transport goods by rail）・distribute（分发、配送：distribute the parcels to each branch）・arrival（到达：on arrival at the depot）・packaging（包装：damaged packaging）・rail（铁路：by rail）・port（港口：at the port）；读懂 packet・weigh・length。",
+    "要点 B：dispatch 指货已经离开仓库（dispatched from our warehouse on 12 May），deliver 指已经送到订单地址（delivered on 14 May, signed for by …）。记录里只有 dispatched 时，货可能还在途中；有 delivered 或者签收，才算已经送达。",
+    "要点 C：consolidated shipment 是几张订单合成一批、共用一个追踪号（three orders … under one tracking number）；split shipment 是一张订单分几批（25 of 40 desks … the remaining 15 will follow）。先数订单号和批次的对应关系，再选词。",
+    "写法：两处常用被动——was dispatched / has been dispatched、was delivered / has been delivered；说「从某地发出」用 from，说「送到某地」用 to 或 at。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "供应商说某个零件是 on back order，意思是？",
+     "o": [
+      "暂时缺货，到货后按原型号补发",
+      "已经停产，买不到",
+      "已经发出，正在路上"
+     ],
+     "a": 0,
+     "why": [
+      "对，on back order 是暂时缺货、货到后再补发。",
+      "那是 discontinued，只能换替代型号。",
+      "货已经发出是 dispatched。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Please ___ receipt of the goods by email.（用 acknowledge 的适当形式）",
+     "a": [
+      "acknowledge"
+     ],
+     "e": "acknowledge receipt 是「确认收到」。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "选出正确的被动形式：The parcel ___ already been sent.",
+     "o": [
+      "has",
+      "have",
+      "is"
+     ],
+     "a": 0,
+     "why": [
+      "对，单数主语用 has been sent。",
+      "parcel 是单数，不能用 have。",
+      "is been sent 这种形式不成立。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "订单 4471-A、4471-B、4471-C 最后是怎么发运的？",
+     "o": [
+      "合成一批，共用一个追踪号",
+      "分三批，各有各的追踪号",
+      "只发出了其中一张订单"
+     ],
+     "a": 0,
+     "why": [
+      "对，记录写 under one tracking number。",
+      "记录里只有一个追踪号 NL-88231。",
+      "三张订单都 dispatched 了。"
+     ],
+     "lines": [
+      [
+       "Northline Supply — Shipment Tracking",
+       "北线供应公司——货件追踪"
+      ],
+      [
+       "Orders 4471-A, 4471-B and 4471-C: dispatched from the Leeds warehouse on 12 May under one tracking number, NL-88231.",
+       "订单 4471-A、4471-B、4471-C：5 月 12 日从利兹仓库发出，共用一个追踪号 NL-88231。"
+      ],
+      [
+       "Order 5206: 25 of the 40 desks dispatched on 12 May (NL-88240); the remaining 15 will follow on 19 May (NL-88257).",
+       "订单 5206：40 张办公桌中的 25 张于 5 月 12 日发出（NL-88240）；其余 15 张将于 5 月 19 日发出（NL-88257）。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么 4471 的三张订单合成一批发出？",
+     "o": [
+      "收货地址相同，总重量适合装一个托盘",
+      "客户要求分三次送",
+      "这样做运费更高"
+     ],
+     "a": 0,
+     "why": [
+      "对，邮件说地址相同、总重量放得下一个托盘。",
+      "邮件说的是合成一批，不是分三次。",
+      "合成一批是为了省运费，不会更高。"
+     ],
+     "lines": [
+      [
+       "Customer service email, 14 May",
+       "客服邮件，5 月 14 日"
+      ],
+      [
+       "Your three orders were consolidated into one shipment because they were going to the same address and the total weight fitted on a single pallet.",
+       "您的三张订单被合并为一批发运，因为收货地址相同，总重量也装得下一个托盘。"
+      ],
+      [
+       "Order 5206 was different: we had only 25 desks in stock, so it became a split shipment.",
+       "订单 5206 则不同：我们库存只有 25 张桌子，所以它被分成两批发运。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "5 月 15 日查询时，NL-88231 是什么状态？",
+     "o": [
+      "已经发出，还在途中",
+      "已经送达并签收",
+      "还在仓库，尚未发出"
+     ],
+     "a": 0,
+     "why": [
+      "对，dispatched 12 May，expected at the depot on 16 May。",
+      "签收的是 NL-88240。",
+      "12 日已经 dispatched。"
+     ],
+     "lines": [
+      [
+       "Tracking update, 15 May",
+       "追踪更新，5 月 15 日"
+      ],
+      [
+       "NL-88231: dispatched 12 May — in transit, expected at the Bristol depot on 16 May.",
+       "NL-88231：5 月 12 日已发出——运输途中，预计 5 月 16 日到达布里斯托尔仓库。"
+      ],
+      [
+       "NL-88240: delivered 14 May, signed for by J. Patel.",
+       "NL-88240：5 月 14 日已送达，由 J. Patel 签收。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "物流团队的说明里，dispatched 和 delivered 分别指什么？",
+     "o": [
+      "已经离开仓库／已经送到订单地址",
+      "已经送到地址／已经离开仓库",
+      "两个词都指已经发出"
+     ],
+     "a": 0,
+     "why": [
+      "对，说明清楚分了两个阶段。",
+      "顺序反了。",
+      "说明明确区分了这两个阶段。"
+     ],
+     "lines": [
+      [
+       "A note from the logistics team",
+       "物流团队的说明"
+      ],
+      [
+       "In our records, dispatched means the goods have left the warehouse; delivered means they have reached the address on the order. A parcel can be dispatched on Monday and still be in transit on Thursday.",
+       "在我们的记录里，dispatched 表示货已离开仓库；delivered 表示货已送到订单上的地址。一个包裹可以周一发出、周四还在路上。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "5 月 13 日客户问「我的桌子到了吗」，这条记录支持哪个回答？",
+     "o": [
+      "已经发出，但还没送到",
+      "已经送到，请查收",
+      "还没有发出"
+     ],
+     "a": 0,
+     "why": [
+      "对，有 dispatched 没有 delivered。",
+      "记录里没有 delivered，也没有签收。",
+      "12 日已经 dispatched。"
+     ],
+     "lines": [
+      [
+       "Status: dispatched 12 May; delivery expected 16 May.",
+       "状态：5 月 12 日已发出；预计 5 月 16 日送达。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "三张订单由同一辆卡车、共用一个追踪号离开仓库，这属于？",
+     "o": [
+      "consolidated shipment",
+      "split shipment",
+      "on back order"
+     ],
+     "a": 0,
+     "why": [
+      "对，多张订单合成一批。",
+      "split shipment 是一张订单分成几批。",
+      "back order 是暂时缺货待补。"
+     ],
+     "lines": [
+      [
+       "Orders 6610, 6611 and 6612 left the warehouse on one truck under a single tracking number.",
+       "订单 6610、6611、6612 由同一辆卡车、共用一个追踪号离开仓库。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "dispatch 还是 deliver：看货走到哪一步",
+     "ask": {
+      "t": "c",
+      "q": "Your order was ___ on 14 May and signed for by the receptionist.",
+      "o": [
+       "delivered",
+       "dispatched",
+       "transported"
+      ],
+      "a": 0,
+      "why": [
+       "对，有人签收说明已经送到。",
+       "dispatched 只说明离开仓库，不会有人签收。",
+       "transported 只说运输，不表示送达。"
+      ]
+     },
+     "body": [
+      "<b>dispatch</b> 指货已离开仓库、交给承运方：The goods were dispatched from our warehouse on 12 May. 记录里常写 dispatched from … 或 has been dispatched。",
+      "<b>deliver</b> 指货已送到订单地址、通常有人签收：The parcel was delivered on 14 May and signed for by J. Patel.",
+      "判断只看两个线索：有没有离开仓库的时间（dispatch），有没有送达或签收的时间（deliver）。只有 dispatched 时，货可能还在路上。"
+     ],
+     "ex": [
+      [
+       "The order was dispatched on Monday and is still in transit.",
+       "订单周一已发出，目前还在途中。"
+      ],
+      [
+       "Your parcel was delivered to the reception desk at 9:40 a.m.",
+       "您的包裹上午 9:40 已送到前台。"
+      ]
+     ],
+     "err": [
+      [
+       "The parcel was dispatched to the customer and signed for.",
+       "The parcel was delivered to the customer and signed for.",
+       "有人签收说明已送达，用 delivered"
+      ],
+      [
+       "The goods have delivered yesterday.",
+       "The goods were delivered yesterday.",
+       "deliver 是及物动词，被动要 be + 过去分词"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "consolidated shipment 还是 split shipment：数订单号和批次",
+     "ask": {
+      "t": "f",
+      "q": "One order sent in two batches is a ___ shipment.",
+      "a": [
+       "split"
+      ],
+      "e": "一张订单分两批发，是 a split shipment。"
+     },
+     "body": [
+      "<b>consolidated shipment</b>：几张不同的订单因为地址相同或可以同车，合成一批发出，通常共用一个追踪号。Orders 4471-A, 4471-B and 4471-C went out as a consolidated shipment.",
+      "<b>split shipment</b>：同一张订单因为库存或包装限制，分成几批发出，会有两个或更多追踪号和批次。Order 5206 became a split shipment: 25 desks on 12 May, 15 on 19 May.",
+      "判断先数两件事：订单号有几个、批次和追踪号有几个。多张订单对一个批次是 consolidated；一张订单对多个批次是 split。"
+     ],
+     "ex": [
+      [
+       "The three orders were sent as a consolidated shipment to save on freight.",
+       "三张订单合批发运以节省运费。"
+      ],
+      [
+       "Because of the shortage, your order will arrive as a split shipment.",
+       "由于缺货，您的订单将分批发运。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "The container reached the ___ of Rotterdam on Friday.",
+      "o": [
+       "port",
+       "rail",
+       "packaging"
+      ],
+      "a": 0,
+      "why": [
+       "对，港口。",
+       "rail 是铁路，不能作 reached 的宾语放在这里。",
+       "packaging 是包装，与集装箱到港无关。"
+      ]
+     },
+     "body": [
+      "<b>transport</b>（运输：transport goods by rail）・<b>distribute</b>（分发、配送：distribute the parcels to each branch）・<b>arrival</b>（到达：on arrival at the depot）。",
+      "<b>packaging</b>（包装：damaged packaging）・<b>rail</b>（铁路：by rail）・<b>port</b>（港口：at the port）。",
+      "读懂即可：packet（小包）・weigh（重达）・length（长度）。"
+     ],
+     "ex": [
+      [
+       "We transport the chairs from the port to the depot by rail.",
+       "我们用铁路把椅子从港口运到仓库。"
+      ],
+      [
+       "Check the packaging on arrival.",
+       "到货时检查包装。"
+      ]
+     ],
+     "err": [
+      [
+       "arrive to the port",
+       "arrive at the port",
+       "arrive 接 at 或 in，不用 to"
+      ],
+      [
+       "by the rail",
+       "by rail",
+       "by + 交通方式不加冠词"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The tracking page says the parcel ___ from our warehouse yesterday, so it is on its way.",
+     "o": [
+      "was dispatched",
+      "was delivered",
+      "has delivered"
+     ],
+     "a": 0,
+     "why": [
+      "对，已离开仓库、还在路上。",
+      "delivered 表示已送到，与 on its way 矛盾。",
+      "deliver 是及物动词，没有宾语就不能这样用主动。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Because the two orders were going to the same address, they were sent as a ___.",
+     "o": [
+      "consolidated shipment",
+      "split shipment",
+      "single order"
+     ],
+     "a": 0,
+     "why": [
+      "对，两张订单合成一批。",
+      "split shipment 是一张订单分成几批。",
+      "两张订单不能叫 single order。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Order 5206 有 40 张桌子，先发 25 张、下周再发 15 张。这属于？",
+     "o": [
+      "a split shipment",
+      "a consolidated shipment",
+      "a single delivery"
+     ],
+     "a": 0,
+     "why": [
+      "对，一张订单分两批。",
+      "consolidated 是多张订单合成一批。",
+      "分了两次发，不是 single delivery。"
+     ]
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Your order ___ (deliver) on 3 June; the receptionist signed for it.",
+     "a": [
+      "was delivered",
+      "has been delivered"
+     ],
+     "e": "已送达用过去被动：was delivered。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We sent orders 21 and 22 together on one truck.",
+     "ins": "用 consolidated shipment 改写这句话",
+     "a": [
+      "Orders 21 and 22 were sent as a consolidated shipment.",
+      "Orders 21 and 22 were shipped as a consolidated shipment.",
+      "The two orders were sent as a consolidated shipment."
+     ],
+     "need": [
+      {
+       "re": "consolidated shipment",
+       "label": "用 consolidated shipment"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consolidate shipment",
+       "hint": "形容词用 consolidated：a consolidated shipment"
+      },
+      {
+       "re": "\\bsplit shipment\\b",
+       "hint": "两张订单合成一批，用 consolidated shipment"
+      }
+     ],
+     "e": "多张订单合成一批 = a consolidated shipment。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The shipment was dispatched on Monday and delivered on Thursday.",
+     "zh": "这批货周一发出，周四送达。",
+     "e": "照原文写，注意 dispatched 与 delivered 的 -ed。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这批货已从仓库发出，预计周五送达。",
+     "a": [
+      "The shipment has been dispatched from the warehouse and is expected to arrive on Friday.",
+      "The goods were dispatched from the warehouse and should arrive on Friday.",
+      "The shipment was dispatched from the warehouse and is expected to be delivered on Friday."
+     ],
+     "need": [
+      {
+       "re": "[Dd]ispatch",
+       "label": "用 dispatch"
+      },
+      {
+       "re": "[Aa]rrive|[Dd]eliver",
+       "label": "说送达"
+      }
+     ],
+     "errs": [
+      {
+       "re": "dispatch(ed)? to the warehouse",
+       "hint": "从仓库发出用 from the warehouse"
+      },
+      {
+       "re": "arrive to",
+       "hint": "arrive at 或 arrive in，不用 arrive to"
+      }
+     ],
+     "e": "发出用 dispatch from；送达用 arrive at / be delivered。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "因为库存不足，这张订单分两批发运。",
+     "a": [
+      "Because only part of the stock was available, the order was sent as a split shipment.",
+      "The order was sent as a split shipment because there was not enough stock.",
+      "Because there was not enough stock, the order left the warehouse in two batches as a split shipment."
+     ],
+     "need": [
+      {
+       "re": "split shipment",
+       "label": "用 split shipment"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in two shipment",
+       "hint": "复数写 two shipments，或写 two batches"
+      },
+      {
+       "re": "\\bsplit shipments\\b",
+       "hint": "一张订单分两批，是 a split shipment"
+      }
+     ],
+     "e": "一张订单分成几批 = a split shipment。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "物流",
+     "q": "写一句：告诉客户包裹周一已发出，预计周四送达。用 dispatch 和 deliver（或 arrive）。",
+     "need": [
+      {
+       "re": "[Dd]ispatch",
+       "label": "用 dispatch"
+      },
+      {
+       "re": "[Dd]eliver|[Aa]rrive",
+       "label": "说送达"
+      }
+     ],
+     "errs": [
+      {
+       "re": "dispatch(ed)? to",
+       "hint": "从某地发出用 dispatch from"
+      },
+      {
+       "re": "arrive to",
+       "hint": "arrive at 或 arrive in"
+      },
+      {
+       "re": "was dispatch\\b",
+       "hint": "被动要用过去分词 dispatched"
+      }
+     ],
+     "model": "The parcel was dispatched on Monday and is expected to be delivered on Thursday.",
+     "e": "dispatched 说已发出，be delivered 说预计送达。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "认",
+     "t": "c",
+     "q": "报价单上的 lead time 是 six weeks，这个六周从什么时候算起？",
+     "o": [
+      "从收到采购订单算起",
+      "从收到送修件算起",
+      "从付款完成算起"
+     ],
+     "a": 0,
+     "why": [
+      "对，lead time 从收到订单算到交货。",
+      "那是 turnaround time。",
+      "不是从付款算起。"
+     ]
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两张不同的订单因为地址相同，被装在同一辆车上发出。这属于？",
+     "o": [
+      "a consolidated shipment",
+      "a split shipment",
+      "a back order"
+     ],
+     "a": 0,
+     "why": [
+      "对，多张订单合成一批。",
+      "split shipment 是一张订单分成几批。",
+      "back order 是暂时缺货待补。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Neither the driver nor the loaders ___ at the dock when the truck arrived.",
+     "a": [
+      "were"
+     ],
+     "e": "neither … nor 连接一单一复时，谓语按靠近的一项（loaders）用复数 were。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The warehouse distributed the parcels to three branches.",
+     "ins": "改成被动语态",
+     "a": [
+      "The parcels were distributed to three branches.",
+      "The parcels were distributed to three branches by the warehouse."
+     ],
+     "need": [
+      {
+       "re": "[Tt]he parcels were distributed",
+       "label": "被动：were distributed"
+      }
+     ],
+     "errs": [
+      {
+       "re": "was distributed",
+       "hint": "主语 parcels 是复数，用 were"
+      },
+      {
+       "re": "were distribute\\b",
+       "hint": "被动用过去分词 distributed"
+      }
+     ],
+     "e": "distribute → were distributed。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "货物到达港口时，包装已经破损。",
+     "a": [
+      "The packaging was already damaged when the goods arrived at the port.",
+      "When the goods arrived at the port, the packaging was already damaged.",
+      "The packaging had been damaged by the time the goods reached the port."
+     ],
+     "need": [
+      {
+       "re": "[Pp]ackaging",
+       "label": "用 packaging"
+      },
+      {
+       "re": "[Pp]ort",
+       "label": "用 port"
+      }
+     ],
+     "errs": [
+      {
+       "re": "arrive to",
+       "hint": "到港用 arrive at the port"
+      }
+     ],
+     "e": "包装 = packaging；到港 = arrive at the port。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "仓库主管",
+     "q": "写一句：两张订单寄往同一地址，所以合成一批发出。用 consolidated shipment。",
+     "need": [
+      {
+       "re": "consolidated shipment",
+       "label": "用 consolidated shipment"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consolidate shipment",
+       "hint": "形容词用 consolidated"
+      },
+      {
+       "re": "\\bsplit shipment\\b",
+       "hint": "合批用 consolidated shipment"
+      }
+     ],
+     "model": "Because both orders were going to the same address, they were sent as a consolidated shipment.",
+     "e": "多张订单合一批 = a consolidated shipment。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "一张订单分成三个批次发出，叫作 ___。",
+     "o": [
+      "a split shipment",
+      "a consolidated shipment",
+      "a single shipment"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "consolidated 是多张订单合成一批。",
+      "分了三个批次，不是 single。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "客户服务",
+     "n": 3,
+     "prompt": "给客户写三条短讯：① 说明两批货都已发出（用 dispatch）② 说明这张订单因为库存不足分成两批发（用 split shipment）③ 用本课一个核心词提醒对方到货时检查（transport・distribute・arrival・packaging・rail・port）。",
+     "need": [
+      {
+       "re": "[Dd]ispatch",
+       "label": "① 用 dispatch"
+      },
+      {
+       "re": "split shipment",
+       "label": "② 用 split shipment"
+      },
+      {
+       "re": "[Tt]ransport|[Dd]istribut|[Aa]rrival|[Pp]ackaging|\\brail\\b|[Pp]ort",
+       "label": "③ 用一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consolidate shipment",
+       "hint": "形容词是 consolidated"
+      },
+      {
+       "re": "arrive to",
+       "hint": "arrive at 或 arrive in"
+      },
+      {
+       "re": "by the rail",
+       "hint": "by rail 不加冠词"
+      }
+     ],
+     "model": "① Both parcels were dispatched on Monday morning. ② Your order was sent as a split shipment because only half of the items were in stock. ③ Please check the packaging when the goods arrive.",
+     "e": "三句各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① dispatch 的被动写对了吗（was dispatched / have been dispatched）",
+      "② split shipment 用于一张订单分几批；多张订单合成一批用 consolidated shipment",
+      "③ 核心词搭配：by rail、on arrival、arrive at the port",
+      "三句是否各自说清了一件事实"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "客户服务",
+     "q": "写一句：向客户说明 tracking 记录上的 dispatched 和 delivered 各指什么。",
+     "need": [
+      {
+       "re": "[Dd]ispatch",
+       "label": "说明 dispatched"
+      },
+      {
+       "re": "[Dd]eliver",
+       "label": "说明 delivered"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdispatch(ed)? (is|means) (the same as )?deliver(ed)?\\b",
+       "hint": "两个词表示不同阶段：先 dispatched，后 delivered"
+      },
+      {
+       "re": "deliver(ed)? means (the goods )?(have )?(left|leave)",
+       "hint": "delivered 表示已送到，不是已离开"
+      }
+     ],
+     "model": "Dispatched means the goods have left our warehouse, and delivered means they have reached the address on your order.",
+     "e": "两个状态按时间顺序：先 dispatch，后 deliver。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Damaged ___ must be reported within 24 hours of arrival.",
+     "o": [
+      "packaging",
+      "rail",
+      "port"
+     ],
+     "a": 0,
+     "why": [
+      "对，包装破损要在到货 24 小时内报告。",
+      "rail 是铁路，不能说 damaged rail。",
+      "port 是港口，与句意无关。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "ev": "B",
+     "q": "The goods ___ (dispatch) on 12 May and reached the customer two days later.",
+     "a": [
+      "were dispatched",
+      "had been dispatched"
+     ],
+     "e": "已发出用过去被动：were dispatched。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "A",
+     "zh": "我们用铁路把货物运到港口。",
+     "a": [
+      "We transport the goods to the port by rail.",
+      "We transport the goods by rail to the port.",
+      "We ship the goods to the port by rail."
+     ],
+     "need": [
+      {
+       "re": "[Rr]ail",
+       "label": "用 rail"
+      },
+      {
+       "re": "[Pp]ort",
+       "label": "用 port"
+      }
+     ],
+     "errs": [
+      {
+       "re": "by the rail",
+       "hint": "by rail 不加冠词"
+      },
+      {
+       "re": "arrive to the port",
+       "hint": "到港用 arrive at the port"
+      }
+     ],
+     "e": "by rail；to the port。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "ev": "C",
+     "q": "The order left the warehouse in two separate deliveries.",
+     "ins": "用 split shipment 改写这句话",
+     "a": [
+      "The order was sent as a split shipment.",
+      "The order left the warehouse as a split shipment.",
+      "The order was shipped as a split shipment."
+     ],
+     "need": [
+      {
+       "re": "split shipment",
+       "label": "用 split shipment"
+      }
+     ],
+     "errs": [
+      {
+       "re": "split shipments",
+       "hint": "一张订单分两批，是 a split shipment"
+      },
+      {
+       "re": "consolidate shipment",
+       "hint": "这里是分批，用 split shipment"
+      }
+     ],
+     "e": "一张订单分两批 = a split shipment。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "物流",
+     "q": "写一句：三个小订单合成一批发出，只用一个追踪号。",
+     "need": [
+      {
+       "re": "consolidated shipment",
+       "label": "用 consolidated shipment"
+      }
+     ],
+     "errs": [
+      {
+       "re": "consolidate shipment",
+       "hint": "形容词用 consolidated"
+      }
+     ],
+     "model": "The three small orders were sent as a consolidated shipment under one tracking number.",
+     "e": "多张订单合一批 = a consolidated shipment。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：仓库入库核对（原文是出库追踪）",
+      "q": "On ___ at the depot, staff check every pallet against the delivery note.",
+      "o": [
+       "arrival",
+       "rail",
+       "port"
+      ],
+      "a": 0,
+      "why": [
+       "对，on arrival 是「到达时」。",
+       "rail 是铁路，与核对托盘无关。",
+       "port 是港口，这里说的是仓库。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：发货短信（原文是追踪网页）",
+      "q": "Your order ___ (dispatch) this morning and will arrive on Friday.",
+      "a": [
+       "was dispatched",
+       "has been dispatched"
+      ],
+      "e": "已发出：was dispatched 或 has been dispatched。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：回复客户要求合批发运的邮件",
+      "q": "写一句：告诉客户两张订单会合成一批发出，共用一个追踪号。用 consolidated shipment。",
+      "need": [
+       {
+        "re": "consolidated shipment",
+        "label": "用 consolidated shipment"
+       }
+      ],
+      "errs": [
+       {
+        "re": "consolidate shipment",
+        "hint": "形容词用 consolidated"
+       },
+       {
+        "re": "\\bsplit shipment\\b",
+        "hint": "两张订单合成一批，用 consolidated shipment"
+       }
+      ],
+      "model": "Both orders will be sent as a consolidated shipment under one tracking number.",
+      "e": "多张订单合一批。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "新语境：展会物料运输（原文是办公家具）",
+      "q": "The exhibition materials were ___ from the port to the venue by rail.",
+      "o": [
+       "transported",
+       "arrived",
+       "distributed"
+      ],
+      "a": 0,
+      "why": [
+       "对，transport 是运输。",
+       "arrive 是不及物动词，不能这样用被动。",
+       "distributed 是分发，这里说的是整批运到会场。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错（原文是记录陈述）",
+      "q": "The parcel has dispatched yesterday.",
+      "ins": "改正这句话",
+      "a": [
+       "The parcel was dispatched yesterday."
+      ],
+      "need": [
+       {
+        "re": "was dispatched",
+        "label": "过去被动"
+       }
+      ],
+      "errs": [
+       {
+        "re": "has dispatched",
+        "hint": "dispatch 是及物动词，用 was dispatched 或 has been dispatched"
+       }
+      ],
+      "e": "有 yesterday 用一般过去被动：was dispatched。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：写给供应商的邮件（要求合批发运）",
+      "q": "写一句：请把两张订单合成一批发运，以节省运费。用 consolidated shipment。",
+      "need": [
+       {
+        "re": "consolidated shipment",
+        "label": "用 consolidated shipment"
+       }
+      ],
+      "errs": [
+       {
+        "re": "consolidate shipment",
+        "hint": "形容词用 consolidated"
+       }
+      ],
+      "model": "Please send the two orders as a consolidated shipment to save on freight costs.",
+      "e": "多张订单合一批。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.7.4",
+   "title": "Who Owes Whom",
+   "goal": "读一封对账邮件和供应商的两项账务说明，按款项流向判断 accounts receivable 与 accounts payable，并根据是另开单据冲减原发票还是用新版本替换原发票选择 credit note 与 revised invoice；用对 accounts payable・bookkeeping・ledger・outstanding・receipt・reconcile。",
+   "pre": [
+    "en.3.7.1：询价与采购订单，知道 quote 与 purchase order 的区别",
+    "en.3.7.3：dispatch 与 deliver 的物流记录",
+    "en.2.7.3：读表格时先看表头和脚注"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：按款项流向区分 accounts receivable（客户欠本公司）和 accounts payable（本公司欠供应商）。要点 C：根据账务说明是另开单据冲减原发票金额（credit note）还是用新版本替换原发票（revised invoice）选择对应术语；不涉及税务申报和财务报表编制。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 accounts payable・bookkeeping・ledger・outstanding・receipt・reconcile"
+    },
+    {
+     "id": "B",
+     "can": "在对账情境中按款项流向区分 accounts receivable 与 accounts payable"
+    },
+    {
+     "id": "C",
+     "can": "根据账务说明是另开单据冲减原发票金额还是用新版本替换原发票，选择 credit note 与 revised invoice"
+    }
+   ],
+   "core": [
+    "accounts payable",
+    "bookkeeping",
+    "ledger",
+    "outstanding",
+    "receipt",
+    "reconcile"
+   ],
+   "gloss": [
+    "auditor",
+    "overhead",
+    "spreadsheet"
+   ],
+   "points": [
+    "词：accounts payable（应付账款：settle accounts payable）・bookkeeping（记账：monthly bookkeeping）・ledger（分类账：the sales ledger）・outstanding（未结清的：outstanding invoices）・receipt（收据：keep the receipt）・reconcile（核对：reconcile the statement with the ledger）。",
+    "accounts receivable 是客户欠本公司的钱，款项流入；accounts payable 是本公司欠供应商的钱，款项流出。判断先问「谁欠谁」，同一张发票在卖方是应收、在买方是应付。",
+    "credit note：另开一张单据，只冲减原发票的部分或全部金额，原发票仍保留；revised invoice：用新版本替换原发票，通常注明 replaces invoice no. …，新版本成为唯一有效单据。",
+    "对账时用 ledger 逐笔核对供应商对账单或银行流水，找出 outstanding 项目；bookkeeping 记录日常交易，receipt 是收付款凭证。说明里出现 reduce / short delivery 多为 credit note，出现 reissued / replaces / discard the earlier version 多为 revised invoice。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "物流记录只写着“dispatched from our warehouse on 12 May”，没有送达日期。可以确定什么？",
+     "o": [
+      "货已离开仓库，但可能还在途中",
+      "货已在 12 日送达",
+      "客户已签收"
+     ],
+     "a": 0,
+     "why": [
+      "对，dispatch 只说明货已发出。",
+      "dispatched 不等于 delivered。",
+      "记录里没有签收信息。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "A supplier's written offer to sell at a stated price is called a ___.",
+     "a": [
+      "quote",
+      "quotation"
+     ],
+     "e": "quote / quotation 是报价；正式下单用 purchase order。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一种文件只是询问价格和条件，还没有承诺购买？",
+     "o": [
+      "request for quotation",
+      "purchase order",
+      "invoice"
+     ],
+     "a": 0,
+     "why": [
+      "对，RFQ 只是询价。",
+      "PO 是正式下单。",
+      "发票用于结账。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "普丽娅要埃琳娜在周五前做什么？",
+     "o": [
+      "核对 Calder 的对账单和本公司分类账",
+      "向 Calder 追加订购脚轮",
+      "为 Larkfield Studio 开一张发票"
+     ],
+     "a": 0,
+     "why": [
+      "对，reconcile the statement with our ledger。",
+      "文中没有下新订单。",
+      "Larkfield 只是作为应收账款的例子出现。"
+     ],
+     "lines": [
+      [
+       "From: Priya Nair, Finance Manager. To: Elena Marsh, Bookkeeper. Subject: Calder statement — October.",
+       "财务经理普丽娅·奈尔写给记账员埃琳娜·马什，主题是 Calder 十月对账单。"
+      ],
+      [
+       "Please reconcile Calder Components' October statement with our ledger before Friday. Their total and ours differ by $496. I have flagged the two invoices on the reconciliation spreadsheet.",
+       "请在周五前把 Calder Components 的十月对账单和我们的分类账核对一下。对方总额和我们相差 496 美元。我已在这张对账表上标出涉及的两张发票。"
+      ],
+      [
+       "Start with invoice AC-2088. The rest of the statement matches our records.",
+       "先从发票 AC-2088 开始。对账单其余部分与我们的记录一致。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "Calder 会怎样处理多收的两箱脚轮？",
+     "o": [
+      "另开一张 credit note 冲减金额，原发票仍保留",
+      "用新版本替换 AC-2088",
+      "取消整张发票并退款"
+     ],
+     "a": 0,
+     "why": [
+      "对，Calder 明确说会 issue a credit note，并保留原发票。",
+      "那是 AC-2114 的处理方式。",
+      "文中没有说取消整张发票或退款。"
+     ],
+     "lines": [
+      [
+       "From: Daniel Cho, Accounts, Calder Components.",
+       "Calder Components 财务部的丹尼尔·周。"
+      ],
+      [
+       "Invoice AC-2088 charged you for 12 boxes of casters, but your goods receipt shows 10. We will issue a credit note for the two boxes. Invoice AC-2088 remains on your account as issued.",
+       "发票 AC-2088 按 12 箱脚轮收费，但你们的收货单显示只有 10 箱。我们会就这两箱另开一张贷项通知单。AC-2088 仍按原样留在你们账上。"
+      ],
+      [
+       "The credit note will be dated 31 October and can be applied to your next payment.",
+       "这张贷项通知单日期为 10 月 31 日，可用于抵扣下次付款。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "AC-2114 为什么用 revised invoice 而不是 credit note？",
+     "o": [
+      "新版本显示全部应付金额并完整替换原发票",
+      "因为原发票已经付款",
+      "因为差额太小，不能开 credit note"
+     ],
+     "a": 0,
+     "why": [
+      "对，修订发票显示全部应付金额，并完整替换原发票。",
+      "文中没有说已付款。",
+      "差额大小不是选择单据类型的依据。"
+     ],
+     "lines": [
+      [
+       "A second entry on the statement, invoice AC-2114, was prepared at last year's frame price. The agreed price for the 30 frames was $82 each, not $94.",
+       "对账单上的第二笔，发票 AC-2114，是按去年的框架价格开的。30 个框架的约定价格是每个 82 美元，不是 94 美元。"
+      ],
+      [
+       "We have reissued the document as AC-2114R at the correct price. The revised invoice replaces AC-2114 in full; please discard the earlier PDF.",
+       "我们已按正确价格重新开具 AC-2114R。修订后的发票完全替换 AC-2114，请作废此前的 PDF 文件。"
+      ],
+      [
+       "No credit note is needed here, because the replacement shows the full amount due.",
+       "这一笔不需要贷项通知单，因为替换后的发票显示的是完整的应付金额。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "对 Meridian 来说，下面哪一项属于 accounts payable？",
+     "o": [
+      "Calder 开来的框架发票",
+      "Meridian 开给 Larkfield Studio 的发票",
+      "Calder 将开出的 credit note"
+     ],
+     "a": 0,
+     "why": [
+      "对，供应商开给本公司的发票是应付账款。",
+      "这是本公司开给客户的发票，属于应收账款。",
+      "credit note 用来冲减应付金额，不是应付账款本身。"
+     ],
+     "lines": [
+      [
+       "Priya: One last check. Invoices we send to customers, like the one to Larkfield Studio, are accounts receivable. Invoices from Calder are accounts payable.",
+       "普丽娅：最后再确认一下。我们开给客户的发票，比如给 Larkfield Studio 的那张，是应收账款。Calder 开来的发票是应付账款。"
+      ],
+      [
+       "The credit note reduces the payable; the revised invoice replaces the old payable entry.",
+       "贷项通知单冲减应付金额；修订发票替换原来的应付记录。"
+      ],
+      [
+       "Elena: Understood. I will reconcile the ledger, attach the credit note to AC-2088, file AC-2114R with the receiving report, and send the folder to the auditor.",
+       "埃琳娜：明白。我会核对分类账，把贷项通知单附到 AC-2088 上，把 AC-2114R 和收货报告一起归档，再把文件夹发给审计员。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪份文件在不替换原发票的情况下减少应付金额？",
+     "o": [
+      "credit note",
+      "revised invoice",
+      "receipt"
+     ],
+     "a": 0,
+     "why": [
+      "对，credit note 只冲减金额，原发票继续有效。",
+      "revised invoice 会替换原发票。",
+      "receipt 只是收付款凭证。"
+     ],
+     "lines": [
+      [
+       "We will issue a credit note for the two boxes. Invoice AC-2088 remains on your account as issued.",
+       "我们会就这两箱另开一张贷项通知单。AC-2088 仍按原样留在你们账上。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "Meridian 开给 Larkfield Studio 的发票，对 Meridian 来说属于哪一类？",
+     "o": [
+      "accounts receivable",
+      "accounts payable",
+      "a credit note"
+     ],
+     "a": 0,
+     "why": [
+      "对，客户欠本公司的钱是应收账款。",
+      "应付账款是本公司欠供应商的钱。",
+      "这不是 credit note。"
+     ],
+     "lines": [
+      [
+       "Invoices we send to customers, like the one to Larkfield Studio, are accounts receivable.",
+       "我们开给客户的发票，比如给 Larkfield Studio 的那张，是应收账款。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "先看钱往哪边流：AR 还是 AP",
+     "ask": {
+      "t": "c",
+      "q": "A company receives a bill from its courier. For the company, this bill is part of ___.",
+      "o": [
+       "accounts payable",
+       "accounts receivable",
+       "its sales ledger"
+      ],
+      "a": 0,
+      "why": [
+       "对，本公司欠快递公司钱，属于应付账款。",
+       "应收账款是客户欠本公司的钱。",
+       "sales ledger 是记录销售的分类账，不决定欠款方向。"
+      ]
+     },
+     "body": [
+      "<b>accounts receivable</b>：客户欠本公司的钱，款项将流入；典型是本公司的销售发票和未收货款。",
+      "<b>accounts payable</b>：本公司欠供应商的钱，款项将流出；典型是供应商发票、运费账单和尚未支付的采购款。",
+      "判断不要只看单据名称，先问“谁欠谁”：同一笔交易在卖方是应收，在买方是应付。"
+     ],
+     "ex": [
+      [
+       "Meridian's invoice to Larkfield Studio is an account receivable.",
+       "Meridian 开给 Larkfield Studio 的发票是一笔应收账款。"
+      ],
+      [
+       "The Calder invoice is an account payable for Meridian.",
+       "Calder 的发票对 Meridian 来说是一笔应付账款。"
+      ]
+     ],
+     "err": [
+      [
+       "accounts receivables",
+       "accounts receivable",
+       "accounts receivable 是固定说法，receivable 不加 s"
+      ],
+      [
+       "accounts payables",
+       "accounts payable",
+       "accounts payable 也不加 s"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "credit note 还是 revised invoice",
+     "ask": {
+      "t": "f",
+      "q": "The supplier reissued the invoice with a new number and asks you to discard the old version. This is a ___.",
+      "a": [
+       "revised invoice"
+      ],
+      "e": "替换原发票的新版本是 revised invoice。"
+     },
+     "body": [
+      "<b>credit note</b>：另开一张单据，只冲减原发票的部分或全部金额；原发票继续有效，账上做一笔减项。",
+      "<b>revised invoice</b>：用新版本替换原发票，通常标出新编号或 replaces invoice no. …；新版本成为唯一有效单据。",
+      "判断线索：说明里出现 reduce / credit / short delivery，多为 credit note；出现 reissued / replaces / discard the earlier version，多为 revised invoice。"
+     ],
+     "ex": [
+      [
+       "We will issue a credit note for the two missing boxes.",
+       "我们会就少的两箱另开一张贷项通知单。"
+      ],
+      [
+       "The revised invoice replaces AC-2114 in full.",
+       "修订发票完整替换 AC-2114。"
+      ]
+     ],
+     "err": [
+      [
+       "a credit note replaces the invoice",
+       "a credit note reduces the invoice",
+       "credit note 冲减金额，不替换原发票"
+      ],
+      [
+       "a revise invoice",
+       "a revised invoice",
+       "形容词用 revised"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "Please ___ the supplier statement with our ledger.",
+      "o": [
+       "reconcile",
+       "receipt",
+       "outstanding"
+      ],
+      "a": 0,
+      "why": [
+       "对，reconcile A with B 表示把两边的记录核对一致。",
+       "receipt 是名词，不能作谓语。",
+       "outstanding 是形容词，不能作谓语。"
+      ]
+     },
+     "body": [
+      "<b>accounts payable</b>（应付账款）・<b>bookkeeping</b>（记账）・<b>ledger</b>（分类账）。",
+      "<b>outstanding</b>（未结清的：outstanding invoices）・<b>receipt</b>（收据：keep the receipt）・<b>reconcile</b>（核对：reconcile the statement with the ledger）。",
+      "读懂：spreadsheet（电子表格）・auditor（审计员）・overhead（经营费用）。"
+     ],
+     "ex": [
+      [
+       "The bookkeeper reconciles the ledger every month.",
+       "记账员每月核对分类账。"
+      ],
+      [
+       "Two invoices are still outstanding.",
+       "还有两张发票未结清。"
+      ]
+     ],
+     "err": [
+      [
+       "do a bookkeeping",
+       "do the bookkeeping",
+       "bookkeeping 前用 the，或说 keep the books"
+      ],
+      [
+       "reconcile with ledger",
+       "reconcile with the ledger",
+       "ledger 前加 the"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "A customer still owes $2,400 on an invoice. For the seller, this amount is ___.",
+     "o": [
+      "an account receivable",
+      "an account payable",
+      "a credit note"
+     ],
+     "a": 0,
+     "why": [
+      "对，卖方尚未收到的货款是应收账款。",
+      "应付账款是卖方欠供应商的钱。",
+      "credit note 是冲减单据。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which document reduces an invoice by $136 without replacing it?",
+     "o": [
+      "a credit note",
+      "a revised invoice",
+      "a purchase order"
+     ],
+     "a": 0,
+     "why": [
+      "对，credit note 另开一张，只冲减金额。",
+      "revised invoice 会替换原发票。",
+      "purchase order 是采购下单文件。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The clerk spent the morning ___ (reconcile) the supplier statement with the ledger.",
+     "a": [
+      "reconciling"
+     ],
+     "e": "spend time doing：spend the morning reconciling。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "At month-end, three invoices were still ___ (outstanding).",
+     "a": [
+      "outstanding"
+     ],
+     "e": "outstanding 作形容词，表示未结清。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The supplier sent a new invoice that replaces the old one. (用 revised invoice 改写)",
+     "ins": "用 revised invoice 改写",
+     "a": [
+      "The supplier sent a revised invoice.",
+      "The supplier issued a revised invoice.",
+      "The supplier sent a revised invoice that replaces the old one."
+     ],
+     "need": [
+      {
+       "re": "[Rr]evised [Ii]nvoice",
+       "label": "用 revised invoice"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(a|an|the|this|that) revise invoice\\b",
+       "hint": "形容词用 revised"
+      }
+     ],
+     "e": "revised invoice = 替换原发票的新版本。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The supplier will make a credit note for the two boxes.",
+     "ins": "改正搭配",
+     "a": [
+      "The supplier will issue a credit note for the two boxes.",
+      "The supplier will issue a credit note."
+     ],
+     "need": [
+      {
+       "re": "[Ii]ssue a [Cc]redit [Nn]ote",
+       "label": "说 issue a credit note"
+      }
+     ],
+     "errs": [
+      {
+       "re": "make a credit note",
+       "hint": "贷项通知单用 issue，不用 make"
+      },
+      {
+       "re": "do a credit note",
+       "hint": "说 issue a credit note"
+      }
+     ],
+     "e": "issue a credit note。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "Please reconcile the statement with the ledger before Friday.",
+     "zh": "请在周五前把对账单和分类账核对一下。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们开给客户的发票属于应收账款。",
+     "a": [
+      "The invoices we send to customers are accounts receivable.",
+      "Our invoices to customers are accounts receivable.",
+      "Invoices we issue to customers are accounts receivable."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ccounts [Rr]eceivable",
+       "label": "用 accounts receivable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]ccounts [Rr]eceivables",
+       "hint": "accounts receivable 不加 s"
+      }
+     ],
+     "e": "accounts receivable 是客户欠本公司的钱。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "月末结账",
+     "q": "写一句：每月记账时，把所有收据按日期归档。",
+     "need": [
+      {
+       "re": "[Bb]ookkeeping",
+       "label": "用 bookkeeping"
+      },
+      {
+       "re": "[Rr]eceipts?",
+       "label": "用 receipt"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Rr]eciept",
+       "hint": "收据拼作 receipt"
+      },
+      {
+       "re": "[Bb]ookkeepings",
+       "hint": "bookkeeping 不可数，不加 s"
+      }
+     ],
+     "model": "During the monthly bookkeeping, all receipts are filed by date.",
+     "e": "bookkeeping 是记账工作；receipt 是收据。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Last month the auditor ___ (find) two outstanding invoices.",
+     "a": [
+      "found"
+     ],
+     "e": "last month 用一般过去时。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "A note says: 'We have reissued the document at the correct price; the new version replaces the old one.' Which term fits?",
+     "o": [
+      "revised invoice",
+      "credit note",
+      "receipt"
+     ],
+     "a": 0,
+     "why": [
+      "对，reissued 的新版本替换旧版本，是 revised invoice。",
+      "credit note 不替换原发票。",
+      "receipt 是收据。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "供应商往来",
+     "q": "写一句：我们欠供应商的钱记在应付账款里。",
+     "need": [
+      {
+       "re": "[Oo]we",
+       "label": "说欠款"
+      },
+      {
+       "re": "[Aa]ccounts [Pp]ayable",
+       "label": "用 accounts payable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]ccounts [Pp]ayables",
+       "hint": "accounts payable 不加 s"
+      }
+     ],
+     "model": "The money we owe suppliers is recorded in accounts payable.",
+     "e": "accounts payable 是本公司欠供应商的钱。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这张收据显示我们已经付清那笔未结款项。",
+     "a": [
+      "The receipt shows that we have paid the outstanding amount.",
+      "This receipt shows that we have settled the outstanding amount.",
+      "The receipt shows we have paid the outstanding balance."
+     ],
+     "need": [
+      {
+       "re": "[Rr]eceipt",
+       "label": "用 receipt"
+      },
+      {
+       "re": "[Oo]utstanding",
+       "label": "用 outstanding"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Rr]eciept",
+       "hint": "收据拼作 receipt"
+      },
+      {
+       "re": "[Oo]utstanded",
+       "hint": "outstanding 是形容词，不用过去式"
+      }
+     ],
+     "e": "outstanding amount = 未结清的款项。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The supplier has reissued invoice 2114R. It replaces invoice 2114. (用 revised invoice 合并成一句)",
+     "ins": "用 revised invoice 合并成一句",
+     "a": [
+      "The supplier has issued a revised invoice, 2114R, which replaces invoice 2114.",
+      "The supplier has issued revised invoice 2114R, which replaces invoice 2114.",
+      "The supplier has issued a revised invoice (2114R) that replaces invoice 2114."
+     ],
+     "need": [
+      {
+       "re": "[Rr]evised [Ii]nvoice",
+       "label": "用 revised invoice"
+      },
+      {
+       "re": "[Rr]eplac",
+       "label": "说明替换关系"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(a|an|the|this|that) revise invoice\\b",
+       "hint": "形容词用 revised"
+      }
+     ],
+     "e": "用 which 连接替换关系。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "Which pair correctly describes the two accounts?",
+     "o": [
+      "accounts receivable: money customers owe us; accounts payable: money we owe suppliers",
+      "accounts receivable: money we owe suppliers; accounts payable: money customers owe us",
+      "accounts receivable: cash paid; accounts payable: cash received"
+     ],
+     "a": 0,
+     "why": [
+      "对，应收是客户欠本公司，应付是本公司欠供应商。",
+      "方向说反了。",
+      "这两个账户记录的是债权债务，不是已收已付的现金。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "A finance note says: 'The supplier has reissued the document at the agreed price; the new version replaces the original in full.' Which term applies?",
+     "o": [
+      "revised invoice",
+      "credit note",
+      "accounts payable"
+     ],
+     "a": 0,
+     "why": [
+      "对，新版本完整替换原发票，是 revised invoice。",
+      "credit note 只冲减金额，原发票仍保留。",
+      "accounts payable 是应付账款，不是单据类型。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "回复供应商财务",
+     "n": 3,
+     "prompt": "给供应商财务回三句：① 说明会把这笔 credit note 抵扣下次付款；② 确认 revised invoice 已归档并替换旧发票；③ 请对方确认 outstanding balance。",
+     "need": [
+      {
+       "re": "[Cc]redit [Nn]ote",
+       "label": "① 用 credit note"
+      },
+      {
+       "re": "[Rr]evised [Ii]nvoice",
+       "label": "② 用 revised invoice"
+      },
+      {
+       "re": "[Oo]utstanding",
+       "label": "③ 用 outstanding"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(a|an|the|this|that) revise invoice\\b",
+       "hint": "形容词用 revised"
+      },
+      {
+       "re": "[Aa]ccounts [Pp]ayables",
+       "hint": "accounts payable 不加 s"
+      },
+      {
+       "re": "[Rr]eciept",
+       "hint": "收据拼作 receipt"
+      }
+     ],
+     "model": "Thank you for the credit note for the two boxes; please apply it to our next payment. We have filed the revised invoice AC-2114R, which replaces AC-2114 in full. Could you confirm the outstanding balance on our account?",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① credit note 只冲减金额，和付款抵扣搭配：apply the credit note to …",
+      "② revised invoice 是替换原发票的新版本：replaces AC-2114 in full",
+      "③ outstanding 修饰 balance / invoices，不能说 outstanding to pay",
+      "三句是否分别完成一个任务，拼写是否正确"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "账务处理",
+     "q": "写一句：记账员把这张贷项通知单记到应付账款上。",
+     "need": [
+      {
+       "re": "[Cc]redit [Nn]ote",
+       "label": "用 credit note"
+      },
+      {
+       "re": "[Aa]ccounts [Pp]ayable",
+       "label": "用 accounts payable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]ccounts [Pp]ayables",
+       "hint": "accounts payable 不加 s"
+      }
+     ],
+     "model": "The bookkeeper records the credit note against accounts payable.",
+     "e": "record / apply a credit note against accounts payable。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "After the audit, two ___ invoices were still unpaid.",
+     "o": [
+      "outstanding",
+      "receipt",
+      "bookkeeping"
+     ],
+     "a": 0,
+     "why": [
+      "对，outstanding 表示尚未结清。",
+      "receipt 是收据。",
+      "bookkeeping 是记账工作。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "For Meridian, the invoice from Calder Components is ___.",
+     "o": [
+      "an account payable",
+      "an account receivable",
+      "a credit note"
+     ],
+     "a": 0,
+     "why": [
+      "对，供应商开给本公司的发票是应付账款。",
+      "应收账款是客户欠本公司的钱。",
+      "credit note 是冲减金额的单据。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "供应商更正",
+     "q": "写一句：供应商另开了一张贷项通知单，原发票保持不变。",
+     "need": [
+      {
+       "re": "[Cc]redit [Nn]ote",
+       "label": "用 credit note"
+      },
+      {
+       "re": "([Oo]riginal invoice|[Ii]nvoice (remains|stays|is|was|left)|unchanged|the same)",
+       "label": "说明原发票保留"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]ccounts [Pp]ayables",
+       "hint": "accounts payable 不加 s"
+      },
+      {
+       "re": "\\b(a|an|the|this|that) revise invoice\\b",
+       "hint": "形容词用 revised"
+      }
+     ],
+     "model": "The supplier issued a credit note, and the original invoice remains unchanged.",
+     "e": "credit note 另开一张，原发票不动。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The money our customers owe us is recorded in accounts payable.",
+     "ins": "改正这句话",
+     "a": [
+      "The money our customers owe us is recorded in accounts receivable.",
+      "Money our customers owe us is recorded in accounts receivable."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ccounts [Rr]eceivable",
+       "label": "改为 accounts receivable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Aa]ccounts [Rr]eceivables",
+       "hint": "accounts receivable 不加 s"
+      }
+     ],
+     "e": "customers owe us → accounts receivable。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "月末工作",
+     "q": "写一句：记账员每月核对分类账。",
+     "need": [
+      {
+       "re": "[Rr]econcil",
+       "label": "用 reconcile"
+      },
+      {
+       "re": "[Ll]edger",
+       "label": "用 ledger"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Ll]eger",
+       "hint": "分类账拼作 ledger"
+      }
+     ],
+     "model": "The bookkeeper reconciles the ledger every month.",
+     "e": "reconcile the ledger。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "At month-end, which word describes an invoice that has not been paid?",
+      "o": [
+       "outstanding",
+       "reconciled",
+       "revised"
+      ],
+      "a": 0,
+      "why": [
+       "对，outstanding 表示尚未支付。",
+       "reconciled 表示已经核对一致。",
+       "revised 表示修订过，不表示未付。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：月末结账"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：设计工作室",
+      "q": "For the design studio, the printer's bill is part of accounts ___.",
+      "a": [
+       "payable"
+      ],
+      "e": "供应商开来的账单属于 accounts payable。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：客户退货",
+      "q": "写一句：客户退货后，公司另开一张贷项通知单冲减原发票。",
+      "need": [
+       {
+        "re": "[Cc]redit [Nn]ote",
+        "label": "用 credit note"
+       },
+       {
+        "re": "([Oo]riginal invoice|[Ii]nvoice (remains|stays|is|was|left)|unchanged|the same)",
+        "label": "提到原发票"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Aa]ccounts [Pp]ayables",
+        "hint": "accounts payable 不加 s"
+       }
+      ],
+      "model": "After the customer returned the goods, the company issued a credit note to reduce the original invoice.",
+      "e": "credit note 冲减金额，原发票仍保留。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Before closing the books, the clerk must ___ the bank statement with the ledger.",
+      "o": [
+       "reconcile",
+       "receipt",
+       "outstanding"
+      ],
+      "a": 0,
+      "why": [
+       "对，reconcile A with B 表示核对。",
+       "receipt 是名词。",
+       "outstanding 是形容词，不能作谓语。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：银行对账"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改正方向错误",
+      "q": "Payments to suppliers are recorded in accounts receivable.",
+      "ins": "改正这句话",
+      "a": [
+       "Payments to suppliers are recorded in accounts payable."
+      ],
+      "need": [
+       {
+        "re": "[Aa]ccounts [Pp]ayable",
+        "label": "改为 accounts payable"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Aa]ccounts [Rr]eceivables",
+        "hint": "accounts receivable 不加 s"
+       }
+      ],
+      "e": "欠供应商的钱是 accounts payable。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：价格调整",
+      "q": "写一句：供应商用修订发票替换了旧发票。",
+      "need": [
+       {
+        "re": "[Rr]evised [Ii]nvoice",
+        "label": "用 revised invoice"
+       },
+       {
+        "re": "[Rr]eplac",
+        "label": "说明替换"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b(a|an|the|this|that) revise invoice\\b",
+        "hint": "形容词用 revised"
+       }
+      ],
+      "model": "The supplier replaced the old invoice with a revised invoice.",
+      "e": "revised invoice 取代旧发票。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.7.5",
+   "title": "Filling the Opening from Inside or Outside",
+   "goal": "读懂一份补空缺的运营备忘录和两封人事邮件，掌握 hire・probationary・internal・candidate・employer・apprentice，并能用 internal transfer／external hire 说明岗位是怎么补上的、用 probationary period／notice period 说明一个人是在职考察还是离职过渡。",
+   "pre": [
+    "en.2.5–en.2.7：probation、workforce、staffing、vacancy、applicant 等招聘词汇（本课只复现，不作为新词）",
+    "en.2.6.3：现在完成时的被动语态（has been advertised）",
+    "en.3.7.4：先问「谁欠谁」再定科目的对照方法"
+   ],
+   "scope": "词只练本课 6 个核心，opening・headhunter・interviewee 只要求读懂；要点 B：internal transfer 是现有员工在公司内部换岗，雇主、工资记录、入职日期都不变，也不新建员工档案；external hire 从公司外招人，要新建档案、新合同和新入职日期。要点 C：probationary period 在入职之初，人已在职、领薪、受评估，期满转正；notice period 在离职之前，人仍在职但已经提出离开。不涉及招聘广告写法、薪酬谈判和劳动合同条款细节。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 hire・probationary・internal・candidate・employer・apprentice"
+    },
+    {
+     "id": "B",
+     "can": "用 internal transfer／external hire 说明岗位是内部调动还是外部招聘补上的"
+    },
+    {
+     "id": "C",
+     "can": "用 probationary period／notice period 说明一个人处在入职考察期还是离职通知期"
+    }
+   ],
+   "core": [
+    "hire",
+    "probationary",
+    "internal",
+    "candidate",
+    "employer",
+    "apprentice"
+   ],
+   "gloss": [
+    "opening",
+    "headhunter",
+    "interviewee"
+   ],
+   "points": [
+    "词：hire（招聘、雇用：an external hire / hire a technician）・probationary（试用的：a probationary period of three months）・internal（内部的：internal candidates）・candidate（候选人：shortlist three candidates）・employer（雇主：the same employer）・apprentice（学徒：join the company as an apprentice）。",
+    "internal transfer：现有员工在公司内部换岗位，雇主、工资记录、入职日期都不变，只是部门或班次变了，headcount 不增加，也不新建员工档案。",
+    "external hire：从公司外招人，新人以前没在本公司工作过；公司新建员工档案、新合同和新入职日期，通常要登广告、面试并核对背景。判断只看两点：这个人以前是否在本公司工作过，公司是否为他新建档案。",
+    "probationary period 在入职之初，人已在职、领薪、受评估，期满 appointment becomes permanent；notice period 在离职之前，人仍在职但已提出离开。两者方向相反，同一名员工在同一时间只处在其中一个。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "上一课：本公司欠供应商的货款记在哪个科目？",
+     "o": [
+      "accounts payable",
+      "accounts receivable",
+      "credit note"
+     ],
+     "a": 0,
+     "why": [
+      "对，应付账款是本公司欠供应商的钱，款项流出。",
+      "这是客户欠本公司的钱，款项流入。",
+      "这是冲减发票金额的单据，不是科目。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "供应商另开一张单据，只冲减原发票的部分金额，原发票继续保留，这张单据是？",
+     "o": [
+      "a credit note",
+      "a revised invoice",
+      "a purchase order"
+     ],
+     "a": 0,
+     "why": [
+      "对，credit note 只冲减金额，原发票仍保留。",
+      "revised invoice 是用新版本替换原发票。",
+      "purchase order 是正式下单文件。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Please ___ the supplier's statement with the ledger before you pay.",
+     "a": [
+      "reconcile"
+     ],
+     "e": "reconcile A with B：把对账单和分类账核对一遍。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "公司打算怎样补上收货组组长的空缺？",
+     "o": [
+      "先在内部公示、看内部候选人，之后才考虑外部招聘",
+      "一上来就直接对外招聘",
+      "暂时不补这个岗位"
+     ],
+     "a": 0,
+     "why": [
+      "对，先内部、后外部。",
+      "备忘录说的是先看内部候选人。",
+      "岗位要补，只是顺序有先后。"
+     ],
+     "lines": [
+      [
+       "To: All staff, Northfield Distribution Centre",
+       "致北区配送中心全体员工"
+      ],
+      [
+       "From: Operations Office",
+       "发文：运营办公室"
+      ],
+      [
+       "Subject: Filling the Goods-In team leader opening",
+       "主题：补上收货组组长的空缺"
+      ],
+      [
+       "The opening has been advertised internally for five working days. We will look at internal candidates first and only then consider an external hire. We will not use a headhunter for this post.",
+       "这个空缺已在内部公示五个工作日。我们先看内部候选人，之后才考虑外部招聘。这个岗位不通过猎头。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪种做法不会在公司里新建一份员工档案？",
+     "o": [
+      "把现有员工调到这个岗位",
+      "从公司外招一个人进来",
+      "给新员工签一份新合同"
+     ],
+     "a": 0,
+     "why": [
+      "对，内部调岗不新建档案。",
+      "外部招聘要新建档案。",
+      "新合同意味着新的入职记录。"
+     ],
+     "lines": [
+      [
+       "An internal transfer moves an existing employee to another post in the same company. The employer, the payroll record and the start date stay the same; only the department changes.",
+       "内部调岗是把现有员工调到同一家公司的另一个岗位。雇主、工资记录和入职日期都不变，只有部门变了。"
+      ],
+      [
+       "An external hire is someone who has never worked for us. The company opens a new employee record, a new start date and a new contract.",
+       "外部招聘的对象是从来没在我们公司工作过的人。公司会新建员工档案、新的入职日期和新的合同。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "在三个月的 probationary period 里，彼得罗夫女士的身份是？",
+     "o": [
+      "已经是员工，照常领薪，只是工作会被评估",
+      "还不是员工，只是来实习",
+      "已经离职，正在履行通知期"
+     ],
+     "a": 0,
+     "why": [
+      "对，试用期内人已经在职。",
+      "信里说 you are already an employee。",
+      "她还没入职，谈不上离职。"
+     ],
+     "lines": [
+      [
+       "Dear Ms Petrov,",
+       "尊敬的彼得罗夫女士："
+      ],
+      [
+       "We are pleased to offer you the post of Goods-In team leader. Your appointment begins on 1 September and is subject to a probationary period of three months.",
+       "我们很高兴向您提供收货组组长一职。聘期自 9 月 1 日开始，并有三个月试用期。"
+      ],
+      [
+       "During the probationary period you are already an employee: you are paid, you are insured and your work is reviewed. When the three months end, the probationary period ends and the appointment becomes permanent.",
+       "试用期内您已经是员工：照常领薪、参保，工作也会被评估。三个月期满，试用期结束，聘期转为正式。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "八月里奥卡福先生的状态是？",
+     "o": [
+      "仍在上班，但已经提出退休并在通知期内",
+      "已经离开公司，不再上班",
+      "刚入职，还在试用期"
+     ],
+     "a": 0,
+     "why": [
+      "对，通知期内仍在职。",
+      "最后工作日是 8 月 31 日，之前仍在上班。",
+      "他工作了三十一年，是在退休。"
+     ],
+     "lines": [
+      [
+       "From: Daniel Okafor",
+       "发件人：丹尼尔·奥卡福"
+      ],
+      [
+       "I joined the company as an apprentice in 1995 and became team leader in 2008. After thirty-one years I have decided to retire. My contract requires a notice period of one month, so my last working day will be 31 August.",
+       "我 1995 年以学徒身份加入公司，2008 年当上组长。三十一年后我决定退休。合同规定离职通知期为一个月，所以我最后的工作日是 8 月 31 日。"
+      ],
+      [
+       "A notice period is not a trial. It is the time between telling your employer that you are leaving and your final day. I am still working, but I am on my way out.",
+       "通知期不是考察期。它是从告知雇主你要离开到最后一天之间的时间。我仍在工作，但已经在离开的路上。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«The post will be filled by internal transfer.» 这句话说明什么？",
+     "o": [
+      "一名现有员工转到这个岗位，公司不新增员工",
+      "公司从外面招一个新人进来",
+      "这个岗位被撤销了"
+     ],
+     "a": 0,
+     "why": [
+      "对，internal transfer 只动现有员工。",
+      "从外面招是 external hire。",
+      "句子说的是补上，不是撤销。"
+     ],
+     "lines": [
+      [
+       "The post will be filled by internal transfer. No new employee record will be opened.",
+       "这个岗位将由内部调动补上，不会新建员工档案。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Her probationary period ends in June, and her notice period begins in July.» 七月起她处在什么状态？",
+     "o": [
+      "已经提出离职，但仍上班到通知期结束",
+      "刚开始入职考察",
+      "已经离开公司"
+     ],
+     "a": 0,
+     "why": [
+      "对，notice period 在离职之前。",
+      "入职考察是 probationary period，六月已结束。",
+      "通知期结束才算正式离开。"
+     ],
+     "lines": [
+      [
+       "Her probationary period ends in June, and her notice period begins in July.",
+       "她的试用期六月结束，通知期七月开始。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "本课的词：进来的人从哪来",
+     "ask": {
+      "t": "c",
+      "q": "The company will ___ someone who has never worked for us.",
+      "o": [
+       "hire",
+       "transfer",
+       "promote"
+      ],
+      "a": 0,
+      "why": [
+       "对，从外部招人用 hire。",
+       "transfer 是调动现有员工。",
+       "promote 是晋升，不涉及从公司外进人。"
+      ]
+     },
+     "body": [
+      "<b>hire</b>（招聘、雇用：an external hire / hire a technician）・<b>internal</b>（内部的：internal candidates）・<b>candidate</b>（候选人：shortlist three candidates）。",
+      "<b>employer</b>（雇主：the same employer keeps the same record）・<b>probationary</b>（试用的：a probationary period of three months）・<b>apprentice</b>（学徒：join the company as an apprentice）。",
+      "读懂：opening（空缺岗位）・headhunter（猎头）・interviewee（参加面试的人）。"
+     ],
+     "ex": [
+      [
+       "The employer keeps the same payroll record.",
+       "雇主保留同一份工资记录。"
+      ],
+      [
+       "He joined the company as an apprentice in 1995.",
+       "他 1995 年以学徒身份加入公司。"
+      ]
+     ],
+     "err": [
+      [
+       "an external hire of a new employee",
+       "an external hire of someone from outside",
+       "external hire 的对象是从公司外进来的人"
+      ],
+      [
+       "a probationary period for three months",
+       "a probationary period of three months",
+       "时长用 of 引出"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "internal transfer 与 external hire",
+     "ask": {
+      "t": "f",
+      "q": "An ___ hire brings in someone who has never worked for the company.",
+      "a": [
+       "external"
+      ],
+      "e": "external hire：从公司外招人。"
+     },
+     "body": [
+      "<b>internal transfer</b>：现有员工在公司内部换岗位。雇主、工资记录、入职日期都不变，只是部门或班次变了，headcount 不增加，也不新建员工档案。",
+      "<b>external hire</b>：从公司外招人。新人有新的入职日期、新合同和新员工档案，通常还要登广告、面试、核对背景。",
+      "判断只看两件事：这个人<b>以前是否在本公司工作过</b>；公司是否为他<b>新建了档案和入职日期</b>。两条都是「是」，就是 external hire；两条都是「否」，就是 internal transfer。"
+     ],
+     "ex": [
+      [
+       "She moved to Goods-In by internal transfer.",
+       "她通过内部调动去了收货组。"
+      ],
+      [
+       "The vacancy was filled by an external hire.",
+       "这个空缺由外部招聘补上。"
+      ]
+     ],
+     "err": [
+      [
+       "internal transfer from another company",
+       "external hire from another company",
+       "从别的公司来的不是内部调动"
+      ],
+      [
+       "external transfer inside the company",
+       "internal transfer",
+       "公司内部调动说 internal transfer"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "probationary period 与 notice period",
+     "ask": {
+      "t": "c",
+      "q": "New staff are assessed during a three-month ___ period before the appointment becomes permanent.",
+      "o": [
+       "probationary",
+       "notice",
+       "internal"
+      ],
+      "a": 0,
+      "why": [
+       "对，入职考察用 probationary period。",
+       "notice period 在离职之前。",
+       "internal 不修饰 period 表示考察。"
+      ]
+     },
+     "body": [
+      "<b>probationary period</b>：入职后的考察期。人已经在职、照常领薪、参加保险，但聘期还没转正，期满后 the appointment becomes permanent。",
+      "<b>notice period</b>：从提出离职到最后一天之间的时间。人还在上班，但已经在离开；合同常写 a notice period of one month 或 one month's notice。",
+      "方向相反：probationary period 在<b>入职之初</b>，notice period 在<b>离职之前</b>。同一名员工在同一时间只处在其中一个——除非他在试用期内就辞职，那才会先结束 probationary period、再进入 notice period。"
+     ],
+     "ex": [
+      [
+       "Her probationary period ends in December.",
+       "她的试用期十二月结束。"
+      ],
+      [
+       "He is serving a one-month notice period.",
+       "他正在履行一个月的通知期。"
+      ]
+     ],
+     "err": [
+      [
+       "on a notice period for the first three months",
+       "on a probationary period for the first three months",
+       "入职考察用 probationary period"
+      ],
+      [
+       "serving a probationary period after resigning",
+       "serving a notice period after resigning",
+       "辞职后用 notice period"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "No new employee record is created, because the post is filled by ___.",
+     "o": [
+      "internal transfer",
+      "external hire",
+      "a notice period"
+     ],
+     "a": 0,
+     "why": [
+      "对，内部调动不新建档案。",
+      "外部招聘要新建档案。",
+      "通知期与建档无关。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Ms Lang resigned on 3 May, and her last day is 3 June. She is serving her ___.",
+     "o": [
+      "notice period",
+      "probationary period",
+      "internal transfer"
+     ],
+     "a": 0,
+     "why": [
+      "对，从辞职到最后一天是通知期。",
+      "试用期在入职之初。",
+      "调动与离职无关。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "His appointment was subject to a six-month ___ period.",
+     "a": [
+      "probationary"
+     ],
+     "e": "be subject to a probationary period：有试用期。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Staff who resign must work a ___ period of four weeks.",
+     "a": [
+      "notice"
+     ],
+     "e": "a notice period of four weeks：通知期四周。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The company hired a team leader from outside the company.",
+     "ins": "用 an external hire 改写",
+     "a": [
+      "The company made an external hire for the team leader post.",
+      "The company filled the team leader post with an external hire.",
+      "The company filled the team leader post by an external hire."
+     ],
+     "need": [
+      {
+       "re": "external hire",
+       "label": "用 external hire"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bexternal hire (a|an|the|someone)\\b",
+       "hint": "external hire 是名词短语，后面不直接接宾语"
+      },
+      {
+       "re": "\\bexternal hire for to\\b",
+       "hint": "检查介词搭配"
+      }
+     ],
+     "e": "hire someone → make an external hire。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The new team leader will be on a notice period for the first three months.",
+     "ins": "改正这句话",
+     "a": [
+      "The new team leader will be on a probationary period for the first three months."
+     ],
+     "need": [
+      {
+       "re": "probationary period",
+       "label": "用 probationary period"
+      }
+     ],
+     "errs": [
+      {
+       "re": "notice period",
+       "hint": "入职考察期是 probationary period，notice period 是离职通知期"
+      }
+     ],
+     "e": "入职之初是 probationary period。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "An internal transfer does not create a new employee record.",
+     "zh": "内部调岗不会新建员工档案。",
+     "e": "照原文写，注意 internal 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "公司决定从外部招聘一名新的组长，而不是内部调岗。",
+     "a": [
+      "The company decided to make an external hire for the new team leader post rather than an internal transfer.",
+      "The company decided to hire a new team leader externally rather than by internal transfer."
+     ],
+     "need": [
+      {
+       "re": "(external hire|hire .* externally|hire from outside|external candidate)",
+       "label": "用外部招聘的说法"
+      },
+      {
+       "re": "(rather than|instead of)",
+       "label": "表示「而不是」"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdecided hire\\b",
+       "hint": "decide 后面接 to do：decided to hire"
+      },
+      {
+       "re": "\\bexternal recruit\\b",
+       "hint": "名词短语用 an external hire"
+      }
+     ],
+     "e": "rather than 前后用同类结构。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "人事",
+     "q": "用一句话说明：一名现有员工通过内部调动得到新岗位，公司没有为他新建员工档案。",
+     "need": [
+      {
+       "re": "internal transfer",
+       "label": "用 internal transfer"
+      },
+      {
+       "re": "(no new|not create|did not create|didn't create|without a new|without creating)",
+       "label": "说明没有新建档案"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bthe company (have|are)\\b",
+       "hint": "the company 是单数，谓语用 has/is"
+      },
+      {
+       "re": "\\bcreated a new employee record for (he|she)\\b",
+       "hint": "介词后用宾格：for him / for her"
+      }
+     ],
+     "model": "He moved to the night shift by internal transfer, so no new employee record was created for him.",
+     "e": "by internal transfer 表示方式。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The post ___ (advertise) internally since Monday, and three colleagues have applied.",
+     "a": [
+      "has been advertised"
+     ],
+     "e": "since Monday → 现在完成时；岗位被公示用被动：has been advertised。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Ms Petrov joined in September and her probationary period ended in December. What is her status now?",
+     "o": [
+      "She is a permanent team leader.",
+      "She is serving her notice period.",
+      "She is still a candidate."
+     ],
+     "a": 0,
+     "why": [
+      "对，试用期满即转正。",
+      "她没有提出离职。",
+      "拿到聘书后她已不是候选人。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "离职",
+     "q": "写一句：一名员工已提出辞职，正在履行一个月的通知期。",
+     "need": [
+      {
+       "re": "notice period",
+       "label": "用 notice period"
+      }
+     ],
+     "errs": [
+      {
+       "re": "probationary period",
+       "hint": "已提出辞职的人不在试用期"
+      }
+     ],
+     "model": "He handed in his resignation and is now serving a one-month notice period.",
+     "e": "serve a notice period：履行通知期。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "两名内部候选人都申请了这个岗位。",
+     "a": [
+      "Two internal candidates applied for the post.",
+      "Both internal candidates applied for the position.",
+      "Two internal candidates have applied for the post."
+     ],
+     "need": [
+      {
+       "re": "internal candidate",
+       "label": "用 internal candidate"
+      },
+      {
+       "re": "appl(y|ied|ying)",
+       "label": "用 apply"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bapplied the (post|position)\\b",
+       "hint": "申请职位用 apply for"
+      },
+      {
+       "re": "\\bapply to the post\\b",
+       "hint": "申请职位用 apply for the post"
+      }
+     ],
+     "e": "apply for a post。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The internal transfer created a new employee record for her.",
+     "ins": "改正这句话（内部调岗不新建档案）",
+     "a": [
+      "The internal transfer did not create a new employee record for her.",
+      "The internal transfer created no new employee record for her."
+     ],
+     "need": [
+      {
+       "re": "(did not|didn't|no new)",
+       "label": "改成否定：不新建"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(transfer|transfers|transferring) created a new employee record\\b",
+       "hint": "内部调岗不新建员工档案，要改成否定"
+      }
+     ],
+     "e": "语义矛盾，用否定改写。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which sentence describes an external hire?",
+     "o": [
+      "A technician who has never worked for us signs a new contract.",
+      "A stock controller moves to the night shift in the same company.",
+      "A team leader finishes her probationary period."
+     ],
+     "a": 0,
+     "why": [
+      "对，新人＋新合同，是外部招聘。",
+      "这是 internal transfer。",
+      "试用期满只是转正，不涉及补空缺。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "The new team leader will be assessed during a three-month ___ period.",
+     "o": [
+      "probationary",
+      "notice",
+      "internal"
+     ],
+     "a": 0,
+     "why": [
+      "对，入职评估期。",
+      "通知期在离职之前。",
+      "internal 不能这样修饰 period。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "人事公告",
+     "n": 3,
+     "prompt": "为公司内部公告写三句：① 说明这个空缺将由内部调动补上 ② 说明如果没有合适的内部人选，公司会对外招聘 ③ 用本课一个核心表达（如 probationary period 或 candidate）。",
+     "need": [
+      {
+       "re": "internal transfer",
+       "label": "① 用 internal transfer"
+      },
+      {
+       "re": "external hire|hire externally|hire someone from outside",
+       "label": "② 用外部招聘的说法"
+      },
+      {
+       "re": "probationary period|candidate",
+       "label": "③ 用本课的一个核心表达"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bnotice period\\b",
+       "hint": "入职考察不是 notice period"
+      },
+      {
+       "re": "\\binternal transfer (a|an|the) (new )?(employee|candidate)\\b",
+       "hint": "内部调岗针对现有员工：internal transfer of an existing employee"
+      },
+      {
+       "re": "\\bexternal hire (a|an)\\b",
+       "hint": "external hire 是名词短语，后面不直接接宾语"
+      }
+     ],
+     "model": "①The post of Goods-In team leader will be filled by internal transfer. ②If no suitable internal candidate comes forward, we will make an external hire. ③An external hire begins with a three-month probationary period.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① internal transfer 只涉及现有员工，不新建员工档案",
+      "② 外部招聘用 an external hire，后面不直接接宾语",
+      "③ probationary period 是入职考察期，不要说成 notice period",
+      "三句各自说清一件事"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "转述",
+     "q": "迁移：写一句说明某人的试用期结束后转为正式员工。",
+     "need": [
+      {
+       "re": "probationary period",
+       "label": "用 probationary period"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bnotice period\\b",
+       "hint": "入职考察期不是 notice period"
+      }
+     ],
+     "model": "After her probationary period ended, she became a permanent team leader.",
+     "e": "become permanent：转为正式。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "No suitable internal applicant came forward, so the company will make an ___ hire.",
+     "o": [
+      "external",
+      "internal",
+      "probationary"
+     ],
+     "a": 0,
+     "why": [
+      "对，内部无人就对外招。",
+      "内部候选人已经排除。",
+      "probationary 修饰 period，不修饰 hire。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which of these is an internal transfer?",
+     "o": [
+      "A stock controller moves to the Goods-In team in the same company.",
+      "An accountant joins the company from another firm.",
+      "A candidate is interviewed for the first time."
+     ],
+     "a": 0,
+     "why": [
+      "对，同一家公司内部换岗。",
+      "从别的公司来是 external hire。",
+      "面试还不涉及岗位归属。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "入职说明",
+     "q": "写一句：新员工有三个月的试用期，期满后转为正式。",
+     "need": [
+      {
+       "re": "probationary period",
+       "label": "用 probationary period"
+      },
+      {
+       "re": "three|3|-month|months",
+       "label": "说出三个月的时长"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bnotice period\\b",
+       "hint": "入职考察期是 probationary period"
+      }
+     ],
+     "model": "New staff have a three-month probationary period before their appointment becomes permanent.",
+     "e": "be subject to a probationary period of three months。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The engineer was transferred internally, so the company created a new employee record for him.",
+     "ins": "改正这句话",
+     "a": [
+      "The engineer was transferred internally, so no new employee record was created for him.",
+      "The engineer was transferred internally, so the company did not create a new employee record for him."
+     ],
+     "need": [
+      {
+       "re": "(no new|did not create|didn't create)",
+       "label": "不新建档案"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcreated a new employee record for him\\b",
+       "hint": "内部调动不新建档案"
+      }
+     ],
+     "e": "internal transfer 不新建档案。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "离职安排",
+     "q": "写一句：她已提出辞职，将履行一个月的通知期。",
+     "need": [
+      {
+       "re": "notice period",
+       "label": "用 notice period"
+      },
+      {
+       "re": "resign|resignation|quit|leaving",
+       "label": "提到辞职"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bprobationary period\\b",
+       "hint": "辞职后是通知期，不是试用期"
+      }
+     ],
+     "model": "She has resigned and will serve a one-month notice period.",
+     "e": "serve a notice period。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "All new production staff complete a six-week ___ period before they are assessed for a permanent contract.",
+      "o": [
+       "probationary",
+       "notice",
+       "internal"
+      ],
+      "a": 0,
+      "why": [
+       "对，入职考察用 probationary period。",
+       "通知期在离职前。",
+       "internal 不表示考察期。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：工厂入职通知（原文是配送中心）"
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "新语境：离职流程",
+      "q": "After handing in her resignation, she worked a one-month ___ period.",
+      "a": [
+       "notice"
+      ],
+      "e": "a notice period of one month。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：招聘总结",
+      "q": "写一句：这个岗位由内部调动补上，没有从外部招人。",
+      "need": [
+       {
+        "re": "internal transfer",
+        "label": "用 internal transfer"
+       },
+       {
+        "re": "(no|not|without)",
+        "label": "说明没有外部招聘"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bexternal hire (a|an)\\b",
+        "hint": "external hire 后面不直接接宾语"
+       }
+      ],
+      "model": "The post was filled by internal transfer, and no external hire was made."
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The quarterly report counts a move between two departments of the same company as ___.",
+      "o": [
+       "an internal transfer",
+       "an external hire",
+       "a probationary period"
+      ],
+      "a": 0,
+      "why": [
+       "对，同一公司内部换岗。",
+       "外部招聘是从公司外进人。",
+       "考察期不是岗位变动。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：季度人力报告"
+     },
+     {
+      "t": "rw",
+      "ev": "A",
+      "ctx": "新语境：改错",
+      "q": "The candidate came from another company, so this was an internal transfer.",
+      "ins": "改正这句话",
+      "a": [
+       "The candidate came from another company, so this was an external hire."
+      ],
+      "need": [
+       {
+        "re": "external hire",
+        "label": "用 external hire"
+       }
+      ],
+      "errs": [
+       {
+        "re": "internal transfer",
+        "hint": "从别的公司来的是外部招聘"
+       }
+      ],
+      "e": "关键词：from another company。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：向同事解释",
+      "q": "用一句话说明 probationary period 和 notice period 的区别。",
+      "need": [
+       {
+        "re": "probationary",
+        "label": "提到 probationary period"
+       },
+       {
+        "re": "notice",
+        "label": "提到 notice period"
+       }
+      ],
+      "model": "A probationary period comes at the start of a job, while a notice period comes before you leave."
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.3.7.6",
+   "title": "单元阅读：Orders, Deliveries, Invoices, and Staffing for a New Warehouse",
+   "goal": "读懂新仓库筹备通知中关于订单、交付、发票和人员安排的内容，能根据记录判断货件是已发出还是已送达，区分 credit note 与 revised invoice，并用 consignment・certification・turnover 复述和转述要点。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "不新增句型；consignment・certification・turnover 是新核心词；carrier・overhead・proficiency 只要求读懂。本文是为本课写的仓库筹备通知，复习本单元前五课的采购、物流、账务和招聘词汇，重点是 dispatch／deliver 和 credit note／revised invoice 两组区别。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 consignment・certification・turnover 三个核心词"
+    },
+    {
+     "id": "B",
+     "can": "根据记录判断货件是已发出（dispatched）还是已送达（delivered）"
+    },
+    {
+     "id": "C",
+     "can": "区分 credit note 与 revised invoice，并说明原发票是否保留"
+    }
+   ],
+   "core": [
+    "consignment",
+    "certification",
+    "turnover"
+   ],
+   "gloss": [
+    "carrier",
+    "overhead",
+    "proficiency"
+   ],
+   "points": [
+    "内容：Ridgeway 新仓库 3 月 3 日启用 → 第一批货 2 月 14 日到达并签收 → 第二批 2 月 18 日发出、尚未送达 → 发票按错误数量档计费，供应商开 credit note 冲减差额、原发票保留 → 人员由内部调岗和外部招聘组成，试用期三个月，叉车司机须持证 → 旧仓员工流动率高 → 3 月 10 日起在新仓拣货，缺货转 back order，发货与送达分别通知客户。",
+    "词：consignment（一批运送的货物：the first consignment）・certification（资格证书：hold a current certification）・turnover（员工流动率：staff turnover；营业额：annual turnover）。读懂：carrier（承运商）・overhead（经常开支）・proficiency（熟练程度）。",
+    "要点 B：dispatch 表示货已离开仓库；deliver 表示已送到订单地址并通常签收。记录里只有 dispatched 时货可能还在途中；有 delivered 或签收才算送达。",
+    "要点 C：credit note 另开一张单据，只冲减原发票的部分或全部金额，原发票仍保留；revised invoice 用新版本替换原发票。判断先看原发票是否还在账上。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪份文件表示买方已经正式承诺购买？",
+     "o": [
+      "purchase order",
+      "request for quotation",
+      "catalog"
+     ],
+     "a": 0,
+     "why": [
+      "对。PO 写明数量、单价和总额，是正式下单。",
+      "RFQ 只是询价，还没有承诺购买。",
+      "产品目录只是商品信息。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The time from receipt of a unit to completion of the repair is called the ___ time.",
+     "a": [
+      "turnaround"
+     ],
+     "e": "turnaround time 从收到送修件算到修毕；lead time 从下单算到交货。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "一名员工从销售部调到客服部，仍属同一家公司。这属于 ___。",
+     "o": [
+      "an internal transfer",
+      "an external hire",
+      "a probationary period"
+     ],
+     "a": 0,
+     "why": [
+      "对。公司内部换岗位，雇主和员工档案不变。",
+      "外部招聘是从公司外招新人。",
+      "试用期是新员工的考察期。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "通知说新仓库什么时候启用？",
+     "o": [
+      "3 月 3 日",
+      "2 月 14 日",
+      "3 月 10 日"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "2 月 14 日是第一批货到达的日期。",
+      "3 月 10 日是开始在新仓拣货的日期。"
+     ],
+     "lines": [
+      [
+       "Northline Components will open its new regional warehouse in Ridgeway on 3 March.",
+       "诺斯莱恩部件公司将于3月3日在里奇韦启用新的区域仓库。"
+      ],
+      [
+       "The site will hold stock for customers across the northern counties and replace the smaller depot in Ashford.",
+       "该场地将为北部各郡的客户存放库存，并取代阿什福德较小的仓库。"
+      ],
+      [
+       "The company expects the move to cut annual overhead by about 6 percent.",
+       "公司预计这次搬迁将使年度经常开支减少约6%。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第二批货物现在是什么状态？",
+     "o": [
+      "已发出，但尚未送达",
+      "已送达并签收",
+      "还没有发出"
+     ],
+     "a": 0,
+     "why": [
+      "对。left the depot 表示已发出，has not been delivered 表示尚未送达。",
+      "第一批货才是到达并签收的。",
+      "left 表示已经离开，不是还没发出。"
+     ],
+     "lines": [
+      [
+       "A second consignment left the supplier's depot on 18 February, according to the carrier's tracking record.",
+       "根据承运商的跟踪记录，第二批货物已于2月18日离开供应商的仓库。"
+      ],
+      [
+       "It has not been delivered yet, and the carrier expects it to reach Ridgeway within five working days.",
+       "这批货尚未送达，承运商预计将在五个工作日内抵达里奇韦。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "发票多收的差额将怎么处理？",
+     "o": [
+      "供应商另开一张 credit note 冲减差额",
+      "供应商换一张新发票",
+      "供应商再寄一张全额发票"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "replace the invoice 是 revised invoice 的做法，通知说 rather than replace。",
+      "不是再寄全额发票。"
+     ],
+     "lines": [
+      [
+       "The invoice for the first consignment charged 260 pallets at the 1–249 unit price.",
+       "第一批货物的发票按1–249这一档的单价对260个托盘计费。"
+      ],
+      [
+       "The correct tier is 250–499, where the unit price is 4 percent lower.",
+       "正确的档位是250–499，该档单价低4%。"
+      ],
+      [
+       "The supplier will issue a credit note for the difference rather than replace the invoice.",
+       "供应商将就差额开一张贷记单，而不是更换发票。"
+      ],
+      [
+       "The original invoice stays in our ledger, and the credit note will be matched against it at the next reconciliation.",
+       "原发票仍留在我们的分类账中，下次对账时会把贷记单与它核对。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "另外 20 个岗位将怎么补上？",
+     "o": [
+      "从公司外部招聘",
+      "全部由阿什福德调来",
+      "由学徒填补"
+     ],
+     "a": 0,
+     "why": [
+      "对。filled from outside the company。",
+      "从阿什福德调来的是六名拣货员，不是这 20 个岗位。",
+      "通知没有提到学徒。"
+     ],
+     "lines": [
+      [
+       "Staffing will be a mix of internal transfers and external hires.",
+       "人员配置将由内部调岗和外部招聘组成。"
+      ],
+      [
+       "Six experienced pickers are moving from Ashford; their contracts, payroll records and start dates are unchanged.",
+       "六名有经验的拣货员将从阿什福德调来；他们的合同、工资记录和入职日期都不变。"
+      ],
+      [
+       "Another 20 positions, mostly forklift operators and inventory clerks, will be filled from outside the company.",
+       "另外20个岗位，主要是叉车司机和库存文员，将从公司外部招聘。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«left the supplier's depot on 18 February» 说明这批货处于什么状态？",
+     "o": [
+      "已发出，可能还在途中",
+      "已送到并签收",
+      "还没有离开供应商"
+     ],
+     "a": 0,
+     "why": [
+      "对。left the depot 相当于 was dispatched。",
+      "签收才算 delivered，记录说 has not been delivered。",
+      "left 表示已经离开。"
+     ],
+     "lines": [
+      [
+       "A second consignment left the supplier's depot on 18 February, according to the carrier's tracking record.",
+       "根据承运商的跟踪记录，第二批货物已于2月18日离开供应商的仓库。"
+      ],
+      [
+       "It has not been delivered yet, and the carrier expects it to reach Ridgeway within five working days.",
+       "这批货尚未送达，承运商预计将在五个工作日内抵达里奇韦。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«issue a credit note for the difference rather than replace the invoice» 是什么意思？",
+     "o": [
+      "原发票保留，另开一张单据冲减差额",
+      "原发票作废，换一张新发票",
+      "供应商再寄一张全额发票"
+     ],
+     "a": 0,
+     "why": [
+      "对。credit note 只冲减金额，原发票保留。",
+      "那是 revised invoice 的做法。",
+      "不是再开全额发票。"
+     ],
+     "lines": [
+      [
+       "The supplier will issue a credit note for the difference rather than replace the invoice.",
+       "供应商将就差额开一张贷记单，而不是更换发票。"
+      ],
+      [
+       "The original invoice stays in our ledger, and the credit note will be matched against it at the next reconciliation.",
+       "原发票仍留在我们的分类账中，下次对账时会把贷记单与它核对。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "dispatch 与 deliver",
+     "ask": {
+      "t": "c",
+      "q": "哪个词表示货已经离开仓库、但可能还在路上？",
+      "o": [
+       "dispatched",
+       "delivered",
+       "signed for"
+      ],
+      "a": 0,
+      "why": [
+       "对。dispatch 只说明货已发出。",
+       "delivered 表示已经送到。",
+       "signed for 表示已经签收。"
+      ]
+     },
+     "body": [
+      "<b>dispatch</b>：货已离开仓库或供应商，进入运输环节；常说 be dispatched from／on。",
+      "<b>deliver</b>：货已送到订单地址；收件人签收（sign for）是最有力的证据。",
+      "记录里只有 dispatched 时，货可能还在途中；要写 delivered 或 signed for，才算已经送达。"
+     ],
+     "ex": [
+      [
+       "The second consignment was dispatched on 18 February but has not been delivered.",
+       "第二批货物已于2月18日发出，但尚未送达。"
+      ],
+      [
+       "Goods are counted as delivered only when someone signs for them.",
+       "只有有人签收，货才算送达。"
+      ]
+     ],
+     "err": [
+      [
+       "The parcel was arrived on 14 February.",
+       "The parcel arrived on 14 February.",
+       "arrive 是不及物动词，不用被动。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "credit note 与 revised invoice",
+     "ask": {
+      "t": "f",
+      "q": "A ___ note reduces the amount owed but leaves the original invoice in the ledger.",
+      "a": [
+       "credit"
+      ],
+      "e": "credit note。"
+     },
+     "body": [
+      "<b>credit note</b>：另开一张单据，冲减原发票的部分或全部金额；原发票编号和记录都保留，对账时与它相抵。",
+      "<b>revised invoice</b>：用新版本替换原发票，新版本成为唯一有效的发票。",
+      "判断看原发票是否还在账上：还在就是 credit note，被替换就是 revised invoice。"
+     ],
+     "ex": [
+      [
+       "The supplier will issue a credit note for the 4 percent overcharge.",
+       "供应商将就多收的4%开一张贷记单。"
+      ],
+      [
+       "A revised invoice with the correct unit price was sent to us.",
+       "我们收到了一张单价正确的新版发票。"
+      ]
+     ],
+     "err": [
+      [
+       "The supplier will replace the invoice with a credit note.",
+       "The supplier will issue a credit note for the difference.",
+       "credit note 不替换原发票；要替换应说 revised invoice。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Which word means a load of goods sent together?",
+      "o": [
+       "consignment",
+       "certification",
+       "turnover"
+      ],
+      "a": 0,
+      "why": [
+       "对。",
+       "certification 是资格证书。",
+       "turnover 是流动率或营业额。"
+      ]
+     },
+     "body": [
+      "<b>consignment</b>（一批运送的货物：the first consignment of racking；a consignment of goods）。",
+      "<b>certification</b>（资格证书：hold a current certification；动词 certify）。",
+      "<b>turnover</b>（员工流动率：staff turnover；也指营业额：annual turnover）。读懂：carrier（承运商）・overhead（经常开支）・proficiency（熟练程度）。"
+     ],
+     "ex": [
+      [
+       "The first consignment arrived on 14 February.",
+       "第一批货物于2月14日到达。"
+      ],
+      [
+       "Staff turnover at the old depot has been high.",
+       "旧仓库的员工流动率一直很高。"
+      ]
+     ],
+     "err": [
+      [
+       "A consignment of goods are arriving today.",
+       "A consignment of goods is arriving today.",
+       "a consignment 作主语用单数。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确？",
+     "o": [
+      "The parcel was dispatched on 18 February and delivered two days later.",
+      "The parcel was arrived on 18 February.",
+      "The parcel has dispatched on 18 February."
+     ],
+     "a": 0,
+     "why": [
+      "对。dispatched 和 delivered 都用被动。",
+      "arrive 不及物，不用 was arrived。",
+      "has dispatched 是主动，包裹不会自己发出；应为 was dispatched。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "供应商开了一张 credit note。原发票会怎样？",
+     "o": [
+      "仍留在账上，与 credit note 相抵",
+      "从分类账中删除",
+      "被新版本替换"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "不会删除。",
+      "被新版本替换的是 revised invoice。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The first ___ of racking arrived on 14 February. (consign)",
+     "a": [
+      "consignment"
+     ],
+     "e": "consignment：一批运送的货物。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "All forklift operators must hold a current ___. (certify)",
+     "a": [
+      "certification"
+     ],
+     "e": "certification：资格证书；动词 certify。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The consignment has delivered on 14 February.",
+     "ins": "改成被动语态",
+     "a": [
+      "The consignment was delivered on 14 February."
+     ],
+     "need": [
+      {
+       "re": "was delivered",
+       "label": "用被动 was delivered"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "e": "货物作主语，要用 be + 过去分词；有具体日期用一般过去时。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The supplier issued a credit note to replace the original invoice.",
+     "ins": "这句话说的是「换掉原发票」，请改成正确的单据名",
+     "a": [
+      "The supplier issued a revised invoice to replace the original invoice.",
+      "The supplier issued a revised invoice replacing the original one."
+     ],
+     "need": [
+      {
+       "re": "revised invoice",
+       "label": "替换原发票用 revised invoice"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "e": "替换原发票的是 revised invoice；credit note 只冲减金额、原发票保留。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The first consignment arrived on 14 February and was signed for by the site supervisor.",
+     "zh": "第一批货物于2月14日到达，由现场主管签收。",
+     "e": "照原文写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "第二批货物已于2月18日发出，但尚未送达。",
+     "a": [
+      "The second consignment was dispatched on 18 February but has not been delivered yet.",
+      "The second consignment was dispatched on 18 February but has not yet been delivered."
+     ],
+     "need": [
+      {
+       "re": "[Dd]ispatch",
+       "label": "用 dispatch"
+      },
+      {
+       "re": "[Dd]eliver",
+       "label": "用 deliver"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "e": "已发出用 was dispatched；尚未送达用 has not been delivered yet。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "人力资源",
+     "q": "写一句：新仓库的员工流动率比旧仓库低。用 turnover。",
+     "need": [
+      {
+       "re": "[Tt]urnover",
+       "label": "用 turnover"
+      },
+      {
+       "re": "[Ll]ower[^.]*than|[Ll]ess[^.]*than|[Nn]ot as high as|[Bb]elow",
+       "label": "表达更低"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "model": "Staff turnover at the new warehouse is lower than at the old depot.",
+     "e": "staff turnover 员工流动率；比较用 lower than。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Any item that cannot be supplied from stock will be placed on ___ order.（第 2 课）",
+     "a": [
+      "back"
+     ],
+     "e": "on back order：暂时缺货，货到后补发。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "同一个客户的两张订单装进同一辆卡车一起发出，这属于 ___。",
+     "o": [
+      "a consolidated shipment",
+      "a split shipment",
+      "a back order"
+     ],
+     "a": 0,
+     "why": [
+      "对。合批发运。",
+      "split shipment 是同一订单分批发运。",
+      "back order 是缺货待补。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "人员调配",
+     "q": "写一句：六名员工将通过内部调岗从旧仓库调到新仓库，合同不变。用 internal transfer。",
+     "need": [
+      {
+       "re": "[Ii]nternal transfer",
+       "label": "用 internal transfer"
+      },
+      {
+       "re": "[Ss]ix|\\b6\\b",
+       "label": "六名"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "model": "Six employees will move to the new warehouse through an internal transfer, and their contracts will not change.",
+     "e": "internal transfer 内部调岗，员工档案和合同不变。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "第一批货物由现场主管签收。",
+     "a": [
+      "The first consignment was signed for by the site supervisor.",
+      "The site supervisor signed for the first consignment."
+     ],
+     "need": [
+      {
+       "re": "[Ss]igned for",
+       "label": "用 sign for（签收）"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "e": "sign for 签收；货物作主语时用被动 was signed for。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "New employees complete a three-month notice period before their contracts are confirmed.",
+     "ins": "这里说的是试用期，请改正",
+     "a": [
+      "New employees complete a three-month probationary period before their contracts are confirmed."
+     ],
+     "need": [
+      {
+       "re": "probationary period",
+       "label": "用 probationary period"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "e": "probationary period 试用期；notice period 是离职通知期。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "无法从库存供应的商品会怎样处理？",
+     "o": [
+      "转为 back order，下一批货到达后发出",
+      "直接取消订单",
+      "从阿什福德调货"
+     ],
+     "a": 0,
+     "why": [
+      "对。",
+      "通知没有说取消。",
+      "通知没有说从阿什福德调货。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句用得<b>不对</b>？",
+     "o": [
+      "The consignment was dispatched on 18 February.",
+      "The consignment has not been delivered yet.",
+      "The consignment has delivered to the customer."
+     ],
+     "a": 2,
+     "why": [
+      "正确。",
+      "正确。",
+      "错：货物作主语要用被动 has been delivered。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "仓库通知",
+     "n": 3,
+     "prompt": "给仓库团队写三条短讯（每条一句）：① 用 consignment・certification・turnover 中的一个说明情况 ② 说明第二批货已发出但尚未送达（用 dispatch／deliver）③ 说明多收的差额用 credit note 处理。",
+     "need": [
+      {
+       "re": "[Cc]onsignment|[Cc]ertification|[Tt]urnover",
+       "label": "① 用本课一个核心词"
+      },
+      {
+       "re": "[Dd]ispatch",
+       "label": "② 已发出"
+      },
+      {
+       "re": "[Dd]eliver",
+       "label": "② 送达状态"
+      },
+      {
+       "re": "[Cc]redit note",
+       "label": "③ 用 credit note"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "model": "The second consignment was dispatched on 18 February but has not been delivered yet. All new forklift operators must hold a current certification. The supplier will issue a credit note for the overcharge.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① consignment／certification／turnover 拼写和单复数",
+      "② dispatched 表示已发出，delivered 表示已送达；货物作主语用被动",
+      "③ credit note 只冲减差额，不替换原发票；日期用 on"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "客户服务",
+     "q": "给客户写一句：您的订单已于今天发出，预计周三送达。用 dispatch 和 deliver。",
+     "need": [
+      {
+       "re": "[Dd]ispatch",
+       "label": "用 dispatch"
+      },
+      {
+       "re": "[Dd]eliver",
+       "label": "用 deliver"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "model": "Your order was dispatched today and should be delivered by Wednesday.",
+     "e": "已发出用 was dispatched；预计送达用 should be delivered。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Staff turnover at Ashford has been high» 说明什么？",
+     "o": [
+      "很多员工离开了那个仓库",
+      "仓库卖出了很多库存",
+      "仓库的租金上涨了"
+     ],
+     "a": 0,
+     "why": [
+      "对。staff turnover 指员工流动率。",
+      "那是 stock turnover／sales。",
+      "turnover 在这里与租金无关。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句说明包裹已经送到？",
+     "o": [
+      "It has been delivered and signed for.",
+      "It has been dispatched.",
+      "It is on back order."
+     ],
+     "a": 0,
+     "why": [
+      "对。delivered 和 signed for 都表示已送达。",
+      "dispatched 只表示已发出。",
+      "back order 表示缺货待补。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The second consignment has been dispatched on 18 February, but it has not delivered yet.",
+     "ins": "改正时态和语态",
+     "a": [
+      "The second consignment was dispatched on 18 February, but it has not been delivered yet."
+     ],
+     "need": [
+      {
+       "re": "was dispatched",
+       "label": "具体过去时间用一般过去时"
+      },
+      {
+       "re": "been delivered",
+       "label": "货物作主语用被动"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "e": "有具体日期用 was dispatched；尚未送达用 has not been delivered。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "账务",
+     "q": "写一句：供应商多收了货款，将开一张 credit note 冲减差额。",
+     "need": [
+      {
+       "re": "[Cc]redit note",
+       "label": "用 credit note"
+      },
+      {
+       "re": "[Oo]vercharg|[Oo]verpa|[Oo]verbill|[Dd]ifference|[Dd]iscrepanc|[Ee]xcess|[Rr]efund|\\$?\\d",
+       "label": "说明多收的差额"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "model": "The supplier overcharged us, so it will issue a credit note for the difference.",
+     "e": "issue a credit note for the difference。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "仓库",
+     "q": "写一句：第一批货物已经到达新仓库。用 consignment。",
+     "need": [
+      {
+       "re": "[Cc]onsignment",
+       "label": "用 consignment"
+      },
+      {
+       "re": "[Aa]rriv|[Rr]each",
+       "label": "到达"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(was|were) arrived?\\b",
+       "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+      },
+      {
+       "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+       "hint": "具体日期用 on：on 18 February"
+      },
+      {
+       "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+       "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+      },
+      {
+       "re": "\\bgoods (is|was|has)\\b",
+       "hint": "goods 是复数：goods were／goods have"
+      },
+      {
+       "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+       "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+      },
+      {
+       "re": "\\bthree-months\\b",
+       "hint": "作定语用 three-month probationary period"
+      }
+     ],
+     "model": "The first consignment has arrived at the new warehouse.",
+     "e": "arrive 不及物，用 has arrived，不用 has been arrived。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "同事说 «We received three consignments this week.»，consignment 指什么？",
+      "o": [
+       "三批运送的货物",
+       "三张发票",
+       "三份用工合同"
+      ],
+      "a": 0,
+      "why": [
+       "对。三批运送的货物。",
+       "发票是 invoice。",
+       "用工合同是 contract。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：仓库晨会"
+     },
+     {
+      "t": "c",
+      "q": "招聘广告写 «Certification is required.»，意思是什么？",
+      "o": [
+       "必须持有相关资格证书",
+       "必须先经过试用期",
+       "必须接受内部调岗"
+      ],
+      "a": 0,
+      "why": [
+       "对。certification 指资格证书。",
+       "试用期是 probationary period。",
+       "内部调岗是 internal transfer。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：招聘广告"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The goods has been dispatched on 12 May.",
+      "ins": "改正主谓一致和时态",
+      "a": [
+       "The goods were dispatched on 12 May."
+      ],
+      "need": [
+       {
+        "re": "were dispatched",
+        "label": "goods 是复数，用 were dispatched"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b(was|were) arrived?\\b",
+        "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+       },
+       {
+        "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+        "hint": "具体日期用 on：on 18 February"
+       },
+       {
+        "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+        "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+       },
+       {
+        "re": "\\bgoods (is|was|has)\\b",
+        "hint": "goods 是复数：goods were／goods have"
+       },
+       {
+        "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+        "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+       },
+       {
+        "re": "\\bthree-months\\b",
+        "hint": "作定语用 three-month probationary period"
+       }
+      ],
+      "e": "goods 是复数；有具体日期用一般过去时。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：会计邮件",
+      "q": "写一句：供应商开了一张 credit note，冲减多收的金额。",
+      "need": [
+       {
+        "re": "[Cc]redit note",
+        "label": "用 credit note"
+       },
+       {
+        "re": "[Oo]vercharg|[Oo]verpa|[Oo]verbill|[Dd]ifference|[Dd]iscrepanc|[Ee]xcess|[Rr]efund|[Aa]mount|\\$?\\d",
+        "label": "说明冲减的金额"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b(was|were) arrived?\\b",
+        "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+       },
+       {
+        "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+        "hint": "具体日期用 on：on 18 February"
+       },
+       {
+        "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+        "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+       },
+       {
+        "re": "\\bgoods (is|was|has)\\b",
+        "hint": "goods 是复数：goods were／goods have"
+       },
+       {
+        "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+        "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+       },
+       {
+        "re": "\\bthree-months\\b",
+        "hint": "作定语用 three-month probationary period"
+       }
+      ],
+      "model": "The supplier issued a credit note for the overcharged amount.",
+      "e": "credit note 冲减多收的金额。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "«Annual turnover rose to $12 million.» 这里 turnover 指什么？",
+      "o": [
+       "营业额",
+       "员工流动率",
+       "库存量"
+      ],
+      "a": 0,
+      "why": [
+       "对。annual turnover 指全年营业额。",
+       "员工流动率常说 staff turnover。",
+       "库存量是 stock。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：业绩简报"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The parcel has delivered yesterday.",
+      "ins": "改成被动语态",
+      "a": [
+       "The parcel was delivered yesterday."
+      ],
+      "need": [
+       {
+        "re": "was delivered",
+        "label": "用被动 was delivered"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b(was|were) arrived?\\b",
+        "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+       },
+       {
+        "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+        "hint": "具体日期用 on：on 18 February"
+       },
+       {
+        "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+        "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+       },
+       {
+        "re": "\\bgoods (is|was|has)\\b",
+        "hint": "goods 是复数：goods were／goods have"
+       },
+       {
+        "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+        "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+       },
+       {
+        "re": "\\bthree-months\\b",
+        "hint": "作定语用 three-month probationary period"
+       }
+      ],
+      "e": "有 yesterday 用一般过去时；货物作主语用被动。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：发票更正",
+      "q": "写一句：供应商寄来一张单价正确的新版发票。用 revised invoice。",
+      "need": [
+       {
+        "re": "[Rr]evised invoice",
+        "label": "用 revised invoice"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b(was|were) arrived?\\b",
+        "hint": "arrive 是不及物动词：arrived，不用 was arrived"
+       },
+       {
+        "re": "\\bin \\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)\\b",
+        "hint": "具体日期用 on：on 18 February"
+       },
+       {
+        "re": "\\b(consignment|shipment|parcel|cargo) (has|have) (not )?delivered\\b",
+        "hint": "货物作主语要用被动：has been delivered／has not been delivered"
+       },
+       {
+        "re": "\\bgoods (is|was|has)\\b",
+        "hint": "goods 是复数：goods were／goods have"
+       },
+       {
+        "re": "\\b(has|have) been (dispatched|delivered|signed|issued|received) on \\d",
+        "hint": "有具体过去时间用一般过去时：was dispatched／was delivered"
+       },
+       {
+        "re": "\\bthree-months\\b",
+        "hint": "作定语用 three-month probationary period"
+       }
+      ],
+      "model": "The supplier sent a revised invoice with the correct unit price.",
+      "e": "revised invoice 替换原发票。"
+     }
+    ]
+   },
+   "read": {
+    "title": "Orders, Deliveries, Invoices, and Staffing for a New Warehouse",
+    "lines": [
+     [
+      "Northline Components will open its new regional warehouse in Ridgeway on 3 March.",
+      "诺斯莱恩部件公司将于3月3日在里奇韦启用新的区域仓库。"
+     ],
+     [
+      "The site will hold stock for customers across the northern counties and replace the smaller depot in Ashford.",
+      "该场地将为北部各郡的客户存放库存，并取代阿什福德较小的仓库。"
+     ],
+     [
+      "The company expects the move to cut annual overhead by about 6 percent.",
+      "公司预计这次搬迁将使年度经常开支减少约6%。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Deliveries to Ridgeway have already begun.",
+      "运往里奇韦的货物已经开始到达。"
+     ],
+     [
+      "The first consignment, 260 pallets of racking and shelving, arrived on 14 February and was signed for by the site supervisor.",
+      "第一批货物——260个托盘的货架和搁板——于2月14日到达，由现场主管签收。"
+     ],
+     [
+      "A second consignment left the supplier's depot on 18 February, according to the carrier's tracking record.",
+      "根据承运商的跟踪记录，第二批货物已于2月18日离开供应商的仓库。"
+     ],
+     [
+      "It has not been delivered yet, and the carrier expects it to reach Ridgeway within five working days.",
+      "这批货尚未送达，承运商预计将在五个工作日内抵达里奇韦。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "The invoice for the first consignment charged 260 pallets at the 1–249 unit price.",
+      "第一批货物的发票按1–249这一档的单价对260个托盘计费。"
+     ],
+     [
+      "The correct tier is 250–499, where the unit price is 4 percent lower.",
+      "正确的档位是250–499，该档单价低4%。"
+     ],
+     [
+      "The supplier will issue a credit note for the difference rather than replace the invoice.",
+      "供应商将就差额开一张贷记单，而不是更换发票。"
+     ],
+     [
+      "The original invoice stays in our ledger, and the credit note will be matched against it at the next reconciliation.",
+      "原发票仍留在我们的分类账中，下次对账时会把贷记单与它核对。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Staffing will be a mix of internal transfers and external hires.",
+      "人员配置将由内部调岗和外部招聘组成。"
+     ],
+     [
+      "Six experienced pickers are moving from Ashford; their contracts, payroll records and start dates are unchanged.",
+      "六名有经验的拣货员将从阿什福德调来；他们的合同、工资记录和入职日期都不变。"
+     ],
+     [
+      "Another 20 positions, mostly forklift operators and inventory clerks, will be filled from outside the company.",
+      "另外20个岗位，主要是叉车司机和库存文员，将从公司外部招聘。"
+     ],
+     [
+      "Every new employee completes a three-month probationary period, and all forklift operators must hold a current certification.",
+      "每位新员工都要完成为期三个月的试用期，所有叉车司机必须持有有效的资格证书。"
+     ],
+     [
+      "Proficiency with our warehouse system is preferred, but training will be provided.",
+      "熟悉我们的仓库系统者优先，但我们会提供培训。"
+     ],
+     [
+      "Staff turnover at Ashford has been high, and managers expect the new site to do better.",
+      "阿什福德的员工流动率一直很高，管理层希望新场地能有所改善。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "The first customer orders will be picked at Ridgeway from 10 March.",
+      "首批客户订单将从3月10日起在里奇韦拣货。"
+     ],
+     [
+      "Any item that cannot be supplied from stock will be placed on back order and sent as soon as the next delivery arrives.",
+      "任何无法从库存供应的商品将转为缺货待补，并在下一批货到达后立即发出。"
+     ],
+     [
+      "Customers receive a dispatch notice when a parcel leaves the building and a delivery confirmation once it has been signed for.",
+      "包裹离开仓库时客户会收到发货通知，签收后会收到送达确认。"
+     ],
+     [
+      "Invoice questions should go to the accounts team in Ashford until the Ridgeway office opens.",
+      "在里奇韦办公室启用之前，发票问题请咨询阿什福德的账务团队。"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,5956 @@
+{
+ "id": "es.4.2",
+ "title": "条件句三类",
+ "goal": "用 si 条件句区分可实现的条件、与现在相反的假设和与过去相反的假设，并在阅读与议论中运用混合条件句、de + 不定式、en caso de que、siempre que／con tal de que、a menos que／a no ser que、salvo que／excepto si、por si (acaso) 和 sin que + 虚拟式。",
+ "lessons": [
+  {
+   "id": "es.4.2.1",
+   "title": "Si tuviéramos los repuestos",
+   "goal": "读懂社区维修点的会议简讯，用 si + 虚拟式过去时和 de + 不定式设想与当前事实相反的条件，用简单条件式说明结果，并在维修和招募语境中用对六个核心词。",
+   "pre": [
+    "es.2.6.4：简单条件式的规则与不规则词干",
+    "es.2.8.4：si + 直陈式现在时，主句用将来时或命令式",
+    "es.4.1.1、es.4.1.5：虚拟式过去时的 -ra 和 -se 形式"
+   ],
+   "scope": "本课聚焦与当前事实相反的条件，练习 si + 虚拟式过去时和 de + 不定式，主句用简单条件式。可实现的条件作为复习，与过去事实相反的条件及混合条件句在下一课学习。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 reparar、repuesto、herramienta、voluntario、ampliar 和 coste"
+    },
+    {
+     "id": "B",
+     "can": "用 si + 虚拟式过去时提出与当前事实相反的条件，用简单条件式说明结果"
+    },
+    {
+     "id": "C",
+     "can": "用 de + 不定式提出假设，用简单条件式说明结果或给出换位建议"
+    }
+   ],
+   "core": [
+    "reparar",
+    "repuesto",
+    "herramienta",
+    "voluntario",
+    "ampliar",
+    "coste"
+   ],
+   "gloss": [
+    "desmontar",
+    "diagnóstico",
+    "desechar"
+   ],
+   "points": [
+    "句型 B 用 si + 虚拟式过去时提出假设，用简单条件式说明结果。Si tuviéramos repuestos, repararíamos las lámparas. 这里 tuviéramos 设想的是眼下有备件，-ra 和 -se 两套形式都可以。",
+    "句型 C 用 de + 不定式把条件说得更简洁，常见于简讯、报告和提案。De contar con más voluntarios, ampliaríamos el horario. 否定条件用 de no + 不定式。De ser tú, pediría una segunda opinión. 可以用来委婉地给建议。",
+    "条件放句首时，通常用逗号和结果隔开。条件紧跟结果时，通常连写。Ampliaríamos el horario si hubiera más voluntarios.",
+    "维修语境里，herramienta 是手段，repuesto 是换上去的备件。常用搭配有 reparar un aparato、el coste de los repuestos、contar con voluntarios 和 ampliar el horario。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复习简单条件式。哪个是 poder 的 nosotros 形式？",
+     "o": [
+      "podremos",
+      "podríamos",
+      "pudiéramos"
+     ],
+     "a": 1,
+     "why": [
+      "这是简单将来时。",
+      "条件式词干 podr- 加 -íamos。",
+      "这是虚拟式过去时。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "复习虚拟式过去时。«Nos pidieron que ___ (tener, nosotros) paciencia.»",
+     "a": [
+      "tuviéramos",
+      "tuviésemos",
+      "tuvieramos",
+      "tuviesemos"
+     ],
+     "need": [
+      {
+       "re": "^[Tt]uvi[eé](?:ra|se)mos$",
+       "label": "tener 的虚拟式过去时 nosotros 形式"
+      }
+     ],
+     "e": "两套形式都可以，规范拼写是 tuviéramos 或 tuviésemos。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一句用直陈式现在时把明天到货当作可实现的条件，再用将来时说明安排？",
+     "o": [
+      "Si llegan mañana, instalaremos los repuestos.",
+      "Si llegaran mañana, instalaríamos los repuestos.",
+      "Si los repuestos llegaran mañana, tendríamos tiempo para instalarlos."
+     ],
+     "a": 0,
+     "why": [
+      "llegan 是直陈式现在时，instalaremos 是将来时。",
+      "llegaran 搭配 instalaríamos，把到货表述为假设。",
+      "llegaran 搭配 tendríamos，同样把到货表述为假设。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么维修点在会上讨论开放时间？",
+     "o": [
+      "现有场次接待不了所有来访者",
+      "集市要求维修点改到工作日",
+      "来维修的人越来越少"
+     ],
+     "a": 0,
+     "why": [
+      "简讯说目前的开放时间不足以接待所有人。",
+      "集市只是维修点所在的场所。",
+      "简讯说有些来访者要等到下一场。"
+     ],
+     "lines": [
+      [
+       "El punto de reparación del mercado abre dos sábados al mes. Cada vez quedan más personas pendientes de la siguiente sesión.",
+       "集市的维修点每月开放两个周六，得等到下一场的人越来越多。"
+      ],
+      [
+       "En la reunión del lunes, la asociación incluyó el horario entre los asuntos que había que resolver.",
+       "在周一的会上，协会把开放时间列为需要解决的问题之一。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "维修点目前具备什么条件，又缺什么？",
+     "o": [
+      "有工具，也会拆卸，但缺合适的备件",
+      "有备件，但缺拆卸灯具的工具",
+      "有工具和备件，但没人会拆卸灯具"
+     ],
+     "a": 0,
+     "why": [
+      "维修人员说会拆灯，也有工具，缺的是合适的备件。",
+      "简讯明确说工具已经齐备。",
+      "简讯明确说维修人员会拆卸灯具。"
+     ],
+     "lines": [
+      [
+       "«Sabemos desmontar las lámparas y tenemos las herramientas necesarias, pero ahora nos faltan piezas», explicó una de las personas encargadas.",
+       "一位负责人解释说：“我们会拆灯，也有需要的工具，但现在缺零件。”"
+      ],
+      [
+       "«Si tuviéramos los repuestos adecuados, repararíamos también las lámparas que siguen pendientes».",
+       "“如果我们有合适的备件，那些还没修好的灯也能修了。”"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "另一位居民认为，怎样延长开放时间才不会让现有人员太累？",
+     "o": [
+      "让现有四个人每周多来一次",
+      "招募更多志愿者分担工作",
+      "缩短每次接待的时长"
+     ],
+     "a": 1,
+     "why": [
+      "她提到目前只有四个人，想避免加重现有人员的负担。",
+      "她设想人手增加后，就能分担工作并延长开放时间。",
+      "她谈的是人手和开放时间，简讯没有提到缩短接待。"
+     ],
+     "lines": [
+      [
+       "Otra vecina intervino: «De contar con más voluntarios, podríamos ampliar el horario sin sobrecargar a nadie. Ahora apenas somos cuatro».",
+       "另一位居民说：“要是有更多志愿者，我们就能延长开放时间，又不至于让任何人太累。现在我们才四个人。”"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这次会议实际决定先做什么？",
+     "o": [
+      "先增开一场，再看有多少人来",
+      "只接收当场就能修好的电器",
+      "先核算备件成本，暂时维持原有场次"
+     ],
+     "a": 2,
+     "why": [
+      "会议记录说暂时保留现有场次。",
+      "维修点仍会先检查送来的电器。",
+      "会议记录把核算常用备件的成本定为下一步。"
+     ],
+     "lines": [
+      [
+       "El acta recoge una decisión: se mantendrán las sesiones actuales mientras se calcula el coste de los repuestos más habituales.",
+       "会议记录写明了一项决定：在核算常用备件的成本期间，维持原有场次。"
+      ],
+      [
+       "Se seguirá haciendo un diagnóstico de los aparatos que lleguen, para que sus dueños puedan decidir si repararlos o desecharlos.",
+       "维修点将继续检查送来的电器，让物主决定是修理还是丢弃。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "结合简讯，«Si tuviéramos los repuestos adecuados» 里的 tuviéramos 指什么？",
+     "o": [
+      "回忆过去拥有备件的那段时间",
+      "设想目前就有合适的备件",
+      "说明明天确定会收到备件"
+     ],
+     "a": 1,
+     "why": [
+      "过去时形式在这里表达与现实的距离，背景是眼下缺备件。",
+      "作者设想改变当前的条件，再说明会有什么结果。",
+      "从句并未交代到货日期，送来的备件也尚未落实。"
+     ],
+     "lines": [
+      [
+       "Si tuviéramos los repuestos adecuados, repararíamos también las lámparas que siguen pendientes.",
+       "如果我们有合适的备件，那些还没修好的灯也能修了。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "句首的 «De contar con más voluntarios» 可以换成哪一项而保留原意？",
+     "o": [
+      "Porque contamos con más voluntarios",
+      "Para contar con más voluntarios",
+      "Si contáramos con más voluntarios"
+     ],
+     "a": 2,
+     "why": [
+      "porque 会把人手充足当作已知原因。",
+      "para 引出目的，意思是为了招到更多志愿者。",
+      "si contáramos 保留了人手目前不足这一背景下的假设。"
+     ],
+     "lines": [
+      [
+       "De contar con más voluntarios, podríamos ampliar el horario sin sobrecargar a nadie.",
+       "要是有更多志愿者，我们就能延长开放时间，又不至于让任何人太累。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 si 设想另一种现状",
+     "ask": {
+      "t": "c",
+      "q": "眼下场地太小。哪一句用本课句型设想有更多空间会怎样？",
+      "o": [
+       "Si hay más espacio, pondremos otra mesa.",
+       "Si hubiera más espacio, pondríamos otra mesa.",
+       "Si habría más espacio, pondríamos otra mesa."
+      ],
+      "a": 1,
+      "why": [
+       "hay 和 pondremos 把空间增加当作有可能落实的条件。",
+       "hubiera 给出假设，pondríamos 给出相应的结果。",
+       "这一结构的 si 从句要用虚拟式过去时 hubiera。"
+      ]
+     },
+     "body": [
+      "先确认现实，比如眼下没有足够的地方。用 <b>si + 虚拟式过去时</b> 暂时改变这个条件。",
+      "用 <b>简单条件式</b> 说明在该条件下会怎样。hubiera 或 hubiese 放在 si 从句里，pondríamos 放在结果部分。",
+      "条件在前时通常加逗号。也可以把结果说在前面，再补上 si 从句。"
+     ],
+     "ex": [
+      [
+       "Si la sala fuera más amplia, instalaríamos dos mesas de trabajo.",
+       "要是房间再宽敞一点，我们就能摆两张工作台。"
+      ],
+      [
+       "Atenderíamos a más personas si abriésemos también por la tarde.",
+       "要是下午也开放，我们就能接待更多人。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 de + 不定式提出条件",
+     "ask": {
+      "t": "f",
+      "q": "用 tener 的适当形式补全。«De ___ otra mesa, repartiríamos mejor el espacio.»",
+      "a": [
+       "tener"
+      ],
+      "need": [
+       {
+        "re": "^[Tt]ener$",
+        "label": "tener 的不定式"
+       }
+      ],
+      "e": "de 后接不定式 tener，结果用简单条件式 repartiríamos。"
+     },
+     "body": [
+      "<b>de + 不定式</b> 可以引出条件。在报告和提案里，这个结构能简洁地写出某个条件成立时的结果。",
+      "否定词放在不定式前，写作 <b>de no + 不定式</b>。条件中的动作由谁来做，往往可以从上下文判断，也可以写出主语。",
+      "给人建议时，可以用 <b>De ser tú, …</b> 或 <b>De estar en tu lugar, …</b> 表示换到对方的处境来考虑。"
+     ],
+     "ex": [
+      [
+       "De no haber sitio en el local, convocaríamos la reunión en el mercado.",
+       "要是活动室没有地方，我们就把会开在集市。"
+      ],
+      [
+       "De ser tú, yo preguntaría primero por el coste de la reparación.",
+       "如果我是你，我会先问一下维修费用。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "维修与招募的词语搭配",
+     "ask": {
+      "t": "c",
+      "q": "手头已有螺丝刀，眼下缺的是能替换损坏零件的东西。应补哪一个词？«Nos falta un ___ para esta lámpara.»",
+      "o": [
+       "voluntario",
+       "repuesto",
+       "coste"
+      ],
+      "a": 1,
+      "why": [
+       "voluntario 指自愿提供帮助的人。",
+       "repuesto 是用来替换坏件的备件。",
+       "coste 指成本。"
+      ]
+     },
+     "body": [
+      "<b>reparar un aparato</b> 是维修电器。<b>herramienta</b> 是操作用的工具，<b>repuesto</b> 是换上去的备件。",
+      "<b>contar con voluntarios</b> 指有志愿者可帮忙，<b>ampliar el horario</b> 指延长开放时间。",
+      "核算开支可说 <b>calcular el coste de los repuestos</b>。认读词 desmontar、diagnóstico 和 desechar 分别表示拆卸、故障诊断和丢弃。"
+     ],
+     "ex": [
+      [
+       "Para reparar estas lámparas hacen falta repuestos específicos.",
+       "要修这些灯，需要特定的备件。"
+      ],
+      [
+       "Con dos voluntarias más sería posible ampliar el horario del punto de reparación.",
+       "再有两名志愿者，就有可能延长维修点的开放时间。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "维修点眼下空间不足。哪一组能写出与当前事实相反的假设？«Si el taller ___ más espacio, ___ bicicletas de carga.»",
+     "o": [
+      "dispone de / admitirá",
+      "dispondría de / admitiera",
+      "dispusiera de / admitiría"
+     ],
+     "a": 2,
+     "why": [
+      "这组把空间增加写成一个开放的条件。",
+      "这组把简单条件式和虚拟式过去时的位置放反了。",
+      "dispusiera 给出假设，admitiría 说明结果。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句的 de + 不定式表示条件？",
+     "o": [
+      "Acabamos de recibir las herramientas.",
+      "De recibir las herramientas ahora, terminaríamos antes del cierre.",
+      "El coste de reparar el motor supera lo previsto."
+     ],
+     "a": 1,
+     "why": [
+      "acabar de 表示刚刚做了某事。",
+      "de recibir 相当于 si recibiéramos，提出眼下能收到工具的假设。",
+      "de reparar 说明是哪一项成本。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "用 poder 的简单条件式改写结果部分。«Si hubiera más herramientas, ___ (poder, nosotros) comprobar los dos aparatos a la vez.»",
+     "a": [
+      "podríamos",
+      "podriamos"
+     ],
+     "need": [
+      {
+       "re": "^[Pp]odr[ií]amos$",
+       "label": "poder 的简单条件式 nosotros 形式"
+      }
+     ],
+     "e": "结果用 podríamos，词干是 podr-。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把 si no faltaran repuestos 缩写成 de 结构，只填动词。«De no ___ (faltar) repuestos, aceptaríamos más encargos.»",
+     "a": [
+      "faltar"
+     ],
+     "need": [
+      {
+       "re": "^[Ff]altar$",
+       "label": "faltar 的不定式"
+      }
+     ],
+     "e": "de no faltar repuestos 保留了备件不短缺这一假设。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si podríamos usar el local de al lado, abriríamos los domingos.",
+     "ins": "目前借不到隔壁场地。改正 si 从句里的 poder，保留结果。",
+     "a": [
+      "Si pudiéramos usar el local de al lado, abriríamos los domingos.",
+      "Si pudiésemos usar el local de al lado, abriríamos los domingos.",
+      "Abriríamos los domingos si pudiéramos usar el local de al lado.",
+      "Abriríamos los domingos si pudiésemos usar el local de al lado.",
+      "Si nosotros pudiéramos usar el local de al lado, abriríamos los domingos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b[\\s\\S]*?\\b[Pp]udi[eé](?:ra|se)mos\\b",
+       "label": "si 从句用 pudiéramos 或 pudiésemos"
+      },
+      {
+       "re": "\\b[Aa]brir[ií]amos\\b",
+       "label": "结果保留 abriríamos"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ss]i\\s+(?:[Nn]osotros\\s+)?[Pp]odr[ií]amos\\s+usar\\s+el\\s+local\\s+de\\s+al\\s+lado\\s*,\\s*[Aa]brir[ií]amos\\b",
+       "hint": "这里的 si 从句需要 pudiéramos 或 pudiésemos。"
+      }
+     ],
+     "e": "poder 在假设条件里用 pudiéramos 或 pudiésemos，结果里的 abriríamos 保留。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si faltaran etiquetas, las pediríamos a otro taller.",
+     "ins": "用 de + 不定式改写条件，保留结果。",
+     "a": [
+      "De faltar etiquetas, las pediríamos a otro taller.",
+      "Las pediríamos a otro taller de faltar etiquetas.",
+      "De faltar etiquetas, pediríamos etiquetas a otro taller."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]e\\b[\\s\\S]*?\\b[Ff]altar\\b",
+       "label": "用 de + faltar"
+      },
+      {
+       "re": "\\b[Pp]edir[ií]amos\\b",
+       "label": "结果保留 pediríamos"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Dd]e\\s+[Ff]altaran\\s+etiquetas\\s*,\\s*las\\s+pedir[ií]amos\\b",
+       "hint": "de 引出条件时，这里用不定式 faltar。"
+      }
+     ],
+     "e": "把 si faltaran 换成 de faltar，las 仍指 etiquetas。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "把假设放句首，连成一句提案里的话。",
+     "p": [
+      "De disponer de un local mayor",
+      ", ",
+      "ampliaríamos el taller",
+      "."
+     ],
+     "a": "De disponer de un local mayor, ampliaríamos el taller.",
+     "e": "De disponer de un local mayor 用 de + 不定式提出假设。条件放在句首，用逗号与结果隔开。ampliaríamos 用简单条件式说明结果。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "备件的成本超过三十欧元。用 coste 和 repuesto。",
+     "a": [
+      "El coste de los repuestos supera los treinta euros.",
+      "El coste de los repuestos supera los 30 euros.",
+      "El coste de los repuestos es superior a treinta euros.",
+      "Los repuestos tienen un coste de más de treinta euros."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc]oste\\b",
+       "label": "用 coste"
+      },
+      {
+       "re": "\\b[Rr]epuestos?\\b",
+       "label": "用 repuesto"
+      }
+     ],
+     "e": "可以把 el coste de los repuestos 作为主语，也可以从 los repuestos 说起。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "社区剧团排练",
+     "q": "剧团目前排练时间不足。用 si 和 tener 的虚拟式过去时设想有更多时间，再用简单条件式说一句会怎么安排。条件和结果的顺序自定。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b[\\s\\S]*?\\b[Tt]uvi(?:era(?:s|is|n)?|ese(?:s|is|n)?|[eé](?:ra|se)mos)\\b",
+       "label": "用 si 和 tener 的虚拟式过去时"
+      },
+      {
+       "re": "\\b[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*(?:[aAeEiIíÍ]r|[Cc]abr|[Dd]ir|[Hh]abr|[Hh]ar|[Pp]odr|[Pp]ondr|[Qq]uerr|[Ss]abr|[Ss]aldr|[Tt]endr|[Vv]aldr|[Vv]endr)[ií]a(?:s|mos|is|n)?\\b",
+       "label": "用简单条件式说明结果"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ss]i\\s+(?:[Nn]osotros\\s+)?[Tt]endr[ií]amos\\s+m[aá]s\\s+tiempo\\s*,\\s*[Ee]nsayar[ií]amos\\b",
+       "hint": "设想时间充足时，条件部分写 si tuviéramos 或 si tuviésemos más tiempo。"
+      }
+     ],
+     "model": "Si tuviéramos más tiempo, ensayaríamos también los cambios de escena."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "供货方说备件明天可能到。把假设改成可实现的计划，只填条件从句的动词。«Si mañana ___ (recibir, nosotros) el recambio, lo instalaremos.»",
+     "a": [
+      "recibimos"
+     ],
+     "need": [
+      {
+       "re": "^[Rr]ecibimos$",
+       "label": "recibir 的直陈式现在时 nosotros 形式"
+      }
+     ],
+     "e": "明天到货是仍可实现的条件，用 si recibimos 搭配 instalaremos。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«De no haber repuestos compatibles, aplazaríamos la reparación.» 什么情况下会推迟维修？",
+     "o": [
+      "有兼容备件，但缺操作工具",
+      "没有兼容备件",
+      "找到兼容备件之后"
+     ],
+     "a": 1,
+     "why": [
+      "句中的条件只涉及备件是否有货。",
+      "de no haber 把备件短缺设为推迟维修的条件。",
+      "找到备件意味着这个否定条件未成立。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "展览宣传",
+     "q": "你负责展览宣传，眼下还没有授权。用 de 和 contar con autorización 设想有授权时的情况，再用简单条件式说明会采取的行动。",
+     "need": [
+      {
+       "re": "\\b[Dd]e\\b[\\s\\S]*?\\b[Cc]ontar\\b",
+       "label": "用 de + contar 提出条件"
+      },
+      {
+       "re": "\\b[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*(?:[aAeEiIíÍ]r|[Cc]abr|[Dd]ir|[Hh]abr|[Hh]ar|[Pp]odr|[Pp]ondr|[Qq]uerr|[Ss]abr|[Ss]aldr|[Tt]endr|[Vv]aldr|[Vv]endr)[ií]a(?:s|mos|is|n)?\\b",
+       "label": "用简单条件式说明行动"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Dd]e\\s+[Cc]ontara\\s+con\\s+la\\s+autorizaci[oó]n\\s*,\\s*[Dd]ifundir[ií]amos\\b",
+       "hint": "用 de 引出这个条件时，动词写作 contar。"
+      }
+     ],
+     "model": "Difundiríamos el programa completo de contar con la autorización del museo."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "协会需要更多志愿者，才能延长开放时间。用 voluntario 和 ampliar。",
+     "a": [
+      "La asociación necesita más voluntarios para ampliar el horario.",
+      "Para ampliar el horario, la asociación necesita más voluntarios.",
+      "Hacen falta más voluntarios para que la asociación amplíe el horario.",
+      "Para que la asociación amplíe el horario, hacen falta más voluntarios."
+     ],
+     "need": [
+      {
+       "re": "\\b[Vv]oluntari[oa]s?\\b",
+       "label": "用 voluntario"
+      },
+      {
+       "re": "\\b[Aa]mpl[ií][aáeéoó][A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*\\b",
+       "label": "用 ampliar"
+      }
+     ],
+     "e": "ampliar el horario 表示延长开放时间。也可以在 para que 从句里用 amplíe。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "De bajar el coste del material, compraríamos más herramientas.",
+     "ins": "材料成本眼下仍然很高。把 de 条件换成 si + 虚拟式过去时，保留结果。",
+     "a": [
+      "Si bajara el coste del material, compraríamos más herramientas.",
+      "Si bajase el coste del material, compraríamos más herramientas.",
+      "Si el coste del material bajara, compraríamos más herramientas.",
+      "Compraríamos más herramientas si bajara el coste del material.",
+      "Compraríamos más herramientas si el coste del material bajase."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b[\\s\\S]*?\\b[Bb]aja(?:ra|se)\\b",
+       "label": "用 si 和 bajara 或 bajase"
+      },
+      {
+       "re": "\\b[Cc]omprar[ií]amos\\b",
+       "label": "结果保留 compraríamos"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ss]i\\s+(?:el coste del material\\s+)?[Bb]ajar[ií]a\\b[^.!?]*,\\s*[Cc]omprar[ií]amos\\b",
+       "hint": "这里把 de bajar 换成 si bajara 或 si bajase。"
+      }
+     ],
+     "e": "从句的主语 el coste del material 可以在 bajara 或 bajase 前面或后面。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "看两则简讯。哪一项正确说明了两句的作用？",
+     "o": [
+      "第一句提出下午可执行的安排，第二句提出需要更大场地才能实现的设想",
+      "第一句回忆过去借桌子的事，第二句宣布场地已经扩大",
+      "两句都宣布马上会添置一张桌子"
+     ],
+     "a": 0,
+     "why": [
+      "第一句把借到桌子作为开放条件，第二句针对眼下场地狭小提出假设。",
+      "第一句面向今天下午，第二句明确说场地眼下很小。",
+      "第一句的安排取决于能否借到桌子，第二句只是设想。"
+     ],
+     "lines": [
+      [
+       "Si nos prestan una mesa esta tarde, la usaremos para clasificar los repuestos.",
+       "如果今天下午有人借给我们一张桌子，我们就用它给备件分类。"
+      ],
+      [
+       "El local es muy pequeño. De disponer de más espacio, instalaríamos una mesa fija para las herramientas.",
+       "活动室很小。要是有更大的空间，我们就会专设一张桌子放工具。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "简讯要设想工具充足后，维修点的处理能力会有什么变化。给 «De haber suficientes herramientas, …» 选一个结尾。",
+     "o": [
+      "reparáramos más lámparas.",
+      "repararíamos más lámparas.",
+      "reparamos más lámparas ayer."
+     ],
+     "a": 1,
+     "why": [
+      "reparáramos 是虚拟式过去时，适合放在本课的 si 条件从句里。",
+      "repararíamos 是简单条件式，说明假设成立时的处理能力。",
+      "ayer 把句子变成对昨天实际维修情况的叙述。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "社区维修点工作群",
+     "n": 3,
+     "prompt": "给社区维修点的工作群写三条短讯，每条独立成句。① 眼下没有第二间房，用 si 和 disponer 的虚拟式过去时设想有了房间会怎样。② 目前无法增加班次，用 de + poder 设想能加一个班次时会怎样。前两条的结果都用简单条件式，条件和结果的顺序自定。③ 用 repuesto 或 herramienta 说一项眼下实际的物资需求。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b[\\s\\S]*?\\b[Dd]ispus(?:iera(?:s|is|n)?|iese(?:s|is|n)?|i[eé](?:ra|se)mos)\\b",
+       "label": "第一条用 si 和 disponer 的虚拟式过去时"
+      },
+      {
+       "re": "\\b[Dd]e\\b[\\s\\S]*?\\b[Pp]oder\\b",
+       "label": "第二条用 de + poder"
+      },
+      {
+       "re": "(?:[\\s\\S]*?\\b[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*(?:[aAeEiIíÍ]r|[Cc]abr|[Dd]ir|[Hh]abr|[Hh]ar|[Pp]odr|[Pp]ondr|[Qq]uerr|[Ss]abr|[Ss]aldr|[Tt]endr|[Vv]aldr|[Vv]endr)[ií]a(?:s|mos|is|n)?\\b){2}",
+       "label": "两条假设各用一个简单条件式说明结果"
+      },
+      {
+       "re": "\\b(?:[Rr]epuestos?|[Hh]erramientas?)\\b",
+       "label": "用 repuesto 或 herramienta 表达当前需求"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?\\n])\\s*(?:①\\s*)?[Ss]i\\s+[Dd]ispondr[ií]amos\\s+de\\s+una\\s+segunda\\s+sala\\s*,",
+       "hint": "把 si 从句里的 dispondríamos 改成 dispusiéramos 或 dispusiésemos。"
+      },
+      {
+       "re": "(?:^|[.!?\\n])\\s*(?:②\\s*)?[Dd]e\\s+[Pp]udi[eé]ramos\\s+a[nñ]adir\\s+otro\\s+turno\\s*,",
+       "hint": "第二条的条件用 de poder añadir otro turno。"
+      }
+     ],
+     "model": "Si dispusiéramos de una segunda sala, separaríamos la recepción de la zona de trabajo.\nDe poder añadir otro turno, atenderíamos también por la tarde.\nAhora mismo hacen falta herramientas para las mesas de trabajo."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈回到上一屏，检查三条短讯，修改后重新提交。",
+     "check": [
+      "第一条的 si 从句用 disponer 的虚拟式过去时。",
+      "第二条的条件用 de + poder。",
+      "两条假设各有一个用简单条件式表达的结果，且结果与条件相符。",
+      "第三条用 repuesto 或 herramienta 说明具体需要什么。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "同行之间的建议",
+     "q": "一位同行犹豫要不要接受合作邀约。用 de + ser 或 de + estar 表示换到对方的处境，再用简单条件式给一句建议。",
+     "need": [
+      {
+       "re": "\\b[Dd]e\\b[\\s\\S]*?\\b(?:[Ss]er|[Ee]star)\\b",
+       "label": "用 de + ser 或 de + estar 表示换位"
+      },
+      {
+       "re": "\\b[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*(?:[aAeEiIíÍ]r|[Cc]abr|[Dd]ir|[Hh]abr|[Hh]ar|[Pp]odr|[Pp]ondr|[Qq]uerr|[Ss]abr|[Ss]aldr|[Tt]endr|[Vv]aldr|[Vv]endr)[ií]a(?:s|mos|is|n)?\\b",
+       "label": "用简单条件式提出建议"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Dd]e\\s+[Ff]uera\\s+[Tt][uú]\\s*,\\s*[Pp]edir[ií]a\\b",
+       "hint": "用 de ser tú 表示「如果我是你」。"
+      }
+     ],
+     "model": "De ser tú, pediría una segunda opinión antes de aceptar."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "工具已有，但要换掉的零件还没买到。选词补全。«Tenemos la herramienta, pero nos falta el ___.»",
+     "o": [
+      "coste",
+      "voluntario",
+      "repuesto"
+     ],
+     "a": 2,
+     "why": [
+      "coste 指这笔开支的金额。",
+      "voluntario 指来帮忙的人。",
+      "repuesto 指要换上的备件。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "简讯说眼下没有空房间。工作人员接着说 «Si hubiera una sala libre, atenderíamos a más gente.» 这句话传达了什么？",
+     "o": [
+      "他们回忆以前有空房间时接待了更多人",
+      "他们设想有空房间时能多接待一些人",
+      "他们确认明天会多出一间房来接待来访者"
+     ],
+     "a": 1,
+     "why": [
+      "hubiera 在这里引出对当前情况的假设。",
+      "hubiera 提出与现状相反的条件，atenderíamos 说明结果。",
+      "简单条件式在这里给出假设的结果，句子没有公布明天的安排。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "展馆空间",
+     "q": "展馆眼下空间不足。用 de + disponer 设想空间更充裕，再用简单条件式说一句展馆能做什么。",
+     "need": [
+      {
+       "re": "\\b[Dd]e\\b[\\s\\S]*?\\b[Dd]isponer\\b",
+       "label": "用 de + disponer 提出假设"
+      },
+      {
+       "re": "\\b[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*(?:[aAeEiIíÍ]r|[Cc]abr|[Dd]ir|[Hh]abr|[Hh]ar|[Pp]odr|[Pp]ondr|[Qq]uerr|[Ss]abr|[Ss]aldr|[Tt]endr|[Vv]aldr|[Vv]endr)[ií]a(?:s|mos|is|n)?\\b",
+       "label": "用简单条件式说明结果"
+      }
+     ],
+     "model": "De disponer de más espacio, el museo expondría las piezas de mayor tamaño."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Si el comedor tendría más mesas, cabríamos todos.",
+     "ins": "眼下食堂桌子不够。改正 si 从句，保留结果。",
+     "a": [
+      "Si el comedor tuviera más mesas, cabríamos todos.",
+      "Si el comedor tuviese más mesas, cabríamos todos.",
+      "Cabríamos todos si el comedor tuviera más mesas.",
+      "Cabríamos todos si el comedor tuviese más mesas.",
+      "Si tuviera más mesas el comedor, cabríamos todos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b[\\s\\S]*?\\b[Tt]uvi(?:era|ese)\\b",
+       "label": "si 从句用 tuviera 或 tuviese"
+      },
+      {
+       "re": "\\b[Cc]abr[ií]amos\\b",
+       "label": "结果保留 cabríamos"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ss]i\\s+el\\s+comedor\\s+[Tt]endr[ií]a\\s+m[aá]s\\s+mesas\\s*,\\s*[Cc]abr[ií]amos\\b",
+       "hint": "用 tuviera 或 tuviese 写出桌子更多这一假设。"
+      }
+     ],
+     "e": "设想食堂有更多桌子，条件部分用 tuviera 或 tuviese，结果用 cabríamos。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "志愿者招募",
+     "q": "给社区活动写一句招募留言，说明需要更多志愿者才能延长开放时间。用 voluntario 和 ampliar。",
+     "need": [
+      {
+       "re": "\\b[Vv]oluntari[oa]s?\\b",
+       "label": "用 voluntario"
+      },
+      {
+       "re": "\\b[Aa]mpl[ií][aáeéoó][A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*\\b",
+       "label": "用 ampliar"
+      }
+     ],
+     "model": "Nos hacen falta más voluntarias para ampliar el horario."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "tr",
+      "ctx": "木工教室",
+      "ev": "A",
+      "zh": "这些工具适合修理木椅。用 herramienta 和 reparar。",
+      "a": [
+       "Estas herramientas sirven para reparar sillas de madera.",
+       "Estas herramientas son adecuadas para reparar sillas de madera.",
+       "Con estas herramientas se pueden reparar sillas de madera."
+      ],
+      "need": [
+       {
+        "re": "\\b[Hh]erramientas?\\b",
+        "label": "用 herramienta"
+       },
+       {
+        "re": "\\b[Rr]epar[aáeéoó][A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*\\b",
+        "label": "用 reparar"
+       }
+      ],
+      "e": "herramientas 指手边的工具，reparar 后面可以直接接要修的物件。"
+     },
+     {
+      "t": "f",
+      "ctx": "排练室门禁",
+      "ev": "B",
+      "q": "我们现在不知道门禁密码。«Si ___ (saber, nosotros) el código, entraríamos.»",
+      "a": [
+       "supiéramos",
+       "supiésemos",
+       "supieramos",
+       "supiesemos"
+      ],
+      "need": [
+       {
+        "re": "^[Ss]upi[eé](?:ra|se)mos$",
+        "label": "saber 的虚拟式过去时 nosotros 形式"
+       }
+      ],
+      "e": "条件从句用 supiéramos 或 supiésemos。两种规范拼写都在 é 上标重音。"
+     },
+     {
+      "t": "rw",
+      "ctx": "音乐比赛评审",
+      "ev": "C",
+      "q": "Si el jurado tuviera más tiempo, escucharía las dos versiones.",
+      "ins": "用 de + tener 改写条件，保留评委会要做的事。",
+      "a": [
+       "De tener más tiempo, el jurado escucharía las dos versiones.",
+       "De tener el jurado más tiempo, escucharía las dos versiones.",
+       "El jurado escucharía las dos versiones de tener más tiempo."
+      ],
+      "need": [
+       {
+        "re": "\\b[Dd]e\\b[\\s\\S]*?\\b[Tt]ener\\b",
+        "label": "用 de + tener 提出条件"
+       },
+       {
+        "re": "\\b[Ee]scuchar[ií]a\\b",
+        "label": "结果保留 escucharía"
+       }
+      ],
+      "e": "由 el jurado 来听两版录音，条件的主语可由结果推知，也可以明写。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ctx": "运输报价单",
+      "ev": "A",
+      "q": "报价单里要说运输会花多少钱，应填哪一项？«Antes de aceptar el pedido, debemos calcular el ___ del envío.»",
+      "o": [
+       "diagnóstico",
+       "repuesto",
+       "coste"
+      ],
+      "a": 2,
+      "why": [
+       "diagnóstico 指诊断，这里要核算的是费用。",
+       "repuesto 指用来替换故障零件的备件。",
+       "el coste del envío 指寄送所需的费用。"
+      ]
+     },
+     {
+      "t": "free",
+      "ctx": "徒步途中辨路",
+      "ev": "B",
+      "q": "队伍现在不熟悉路线。用 si 和 conocer 的虚拟式过去时设想熟悉路线的情况，用简单条件式说一句会有什么结果。",
+      "need": [
+       {
+        "re": "\\b[Ss]i\\b[\\s\\S]*?\\b[Cc]onoc(?:iera(?:s|is|n)?|iese(?:s|is|n)?|i[eé](?:ra|se)mos)\\b",
+        "label": "用 si 和 conocer 的虚拟式过去时"
+       },
+       {
+        "re": "\\b[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]*(?:[aAeEiIíÍ]r|[Cc]abr|[Dd]ir|[Hh]abr|[Hh]ar|[Pp]odr|[Pp]ondr|[Qq]uerr|[Ss]abr|[Ss]aldr|[Tt]endr|[Vv]aldr|[Vv]endr)[ií]a(?:s|mos|is|n)?\\b",
+        "label": "用简单条件式说明结果"
+       }
+      ],
+      "model": "Llegaría antes si conociera el camino."
+     },
+     {
+      "t": "rw",
+      "ctx": "户外放映试音",
+      "ev": "C",
+      "q": "Podríamos hacer una prueba si alguien trajera un altavoz.",
+      "ins": "用 de + traer 改写，并保留「有人带来」这一条件和原来的结果。",
+      "a": [
+       "De traer alguien un altavoz, podríamos hacer una prueba.",
+       "Podríamos hacer una prueba de traer alguien un altavoz.",
+       "De traer un altavoz alguien, podríamos hacer una prueba."
+      ],
+      "need": [
+       {
+        "re": "\\b[Dd]e\\b[\\s\\S]*?\\b[Tt]raer\\b",
+        "label": "用 de + traer 提出条件"
+       },
+       {
+        "re": "\\b[Pp]odr[ií]amos\\b",
+        "label": "结果保留 podríamos"
+       }
+      ],
+      "e": "alguien 是 traer 的主语，podríamos 的主语是 nosotros。保留 alguien 可以让两个动作的执行者更清楚。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.4.2.2",
+   "title": "Si hubieran tramitado el expediente a tiempo",
+   "goal": "读懂一则关于出版资助的报道，用过去反事实和混合条件句说明一次遗漏本可怎样补救，以及它如何影响现在，并用对本课六个核心词。",
+   "pre": [
+    "es.2.6.4：简单条件式的变位",
+    "es.3.7.1：haber + 过去分词及常见不规则分词",
+    "es.4.1.5：虚拟式过去时的 -ra 和 -se 形式",
+    "es.4.2.1：si 引出的现在假设"
+   ],
+   "scope": "句型 B 练习 si + 虚拟式过去完成时、条件完成式，设想过去的另一种结果。句型 C 练习过去条件与现在结果，以及持续状态与过去结果的搭配。词汇围绕出版资助申请。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 convocatoria、expediente、tramitar、conceder、financiación、renunciar"
+    },
+    {
+     "id": "B",
+     "can": "用 si + 虚拟式过去完成时和条件完成式重述过去的因果关系"
+    },
+    {
+     "id": "C",
+     "can": "用混合条件句表达过去事件对现在的影响，或持续状态对过去事件的影响"
+    }
+   ],
+   "core": [
+    "convocatoria",
+    "expediente",
+    "tramitar",
+    "conceder",
+    "financiación",
+    "renunciar"
+   ],
+   "gloss": [
+    "comité",
+    "certificación",
+    "vigente"
+   ],
+   "points": [
+    "句型 B 用 hubiera 或 hubiese 等形式加过去分词设想过去的条件，用 habría 等形式加过去分词设想过去的结果。Si hubieran presentado el documento, habrían cumplido el requisito. 两个分句各自按主语变位，haber 后的分词用不变形式，如 las habrían presentado。",
+    "句型 C 可以表达过去的事情对现在的影响。条件用 si + 虚拟式过去完成时，结果用简单条件式。Si hubieran obtenido la ayuda, hoy podrían firmar los contratos.",
+    "句型 C 也可以从一种延续至今的状态设想过去的结果。Si contaran con asesoramiento permanente, habrían detectado el error a tiempo. 这里的状态在当时也相关。",
+    "词语搭配有 abrir una convocatoria（启动申报）、tramitar un expediente（办理申请材料）、conceder una ayuda（批准资助）、obtener financiación（获得资金）、renunciar a un proyecto（放弃项目）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Cuando se cerró el plazo, ya habíamos ___ (enviar) la solicitud.",
+     "a": [
+      "enviado"
+     ],
+     "e": "habíamos + 过去分词，表示在截止之前已提交。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复习简单条件式。哪项是 «poner» 的 vosotros 形式？",
+     "o": [
+      "pondréis",
+      "pondríais",
+      "poneríais"
+     ],
+     "a": 1,
+     "why": [
+      "这是简单将来时。",
+      "对，用不规则词干 pondr- 加 -íais。",
+      "条件式用不规则词干 pondr-。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Nos pidieron que ___ (nosotros, enviar，使用 -se 形式) la solicitud.",
+     "a": [
+      "enviásemos",
+      "enviasemos"
+     ],
+     "e": "nosotros 的 -se 形式是 enviásemos，正式书写要标重音。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这家出版合作社为什么申请资助？",
+     "o": [
+      "为了把童书译成加利西亚语",
+      "为了给译者开设培训课",
+      "为了翻修书店"
+     ],
+     "a": 0,
+     "why": [
+      "对，申请的用途是翻译童书。",
+      "报道提到的是翻译童书。",
+      "项目经费原本用于翻译。"
+     ],
+     "lines": [
+      [
+       "Una cooperativa editorial solicitó financiación para traducir al gallego tres libros infantiles. La convocatoria exigía una certificación vigente.",
+       "一家出版合作社申请资金，希望把三本童书译成加利西亚语。申报要求提供一份有效的证明。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "申请材料出了什么问题？",
+     "o": [
+      "合作社没有提交申请",
+      "所附证明已经过期",
+      "评审要求更换翻译语种"
+     ],
+     "a": 1,
+     "why": [
+      "合作社提交了材料，问题出在附件。",
+      "对，证明已经失效。",
+      "评审环节发现的是证明失效，项目仍计划译成加利西亚语。"
+     ],
+     "lines": [
+      [
+       "Cuando el comité revisó el expediente, la certificación adjunta ya no estaba vigente. «Si hubiéramos tramitado la renovación a tiempo, habríamos cumplido todos los requisitos», explica la editora.",
+       "评委会审查申请材料时，所附证明已经失效。编辑解释道：“要是我们及时办理了续期，就能满足所有条件了。”"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "目前这家合作社的翻译计划怎样了？",
+     "o": [
+      "已经签好了翻译合同",
+      "已经放弃全部翻译计划",
+      "还不能签合同，仍在找资金"
+     ],
+     "a": 2,
+     "why": [
+      "编辑说的是有资助的话现在就能签。",
+      "合作社仍在为项目找资金。",
+      "对，资助没批下来，签约要等资金落实。"
+     ],
+     "lines": [
+      [
+       "El comité no concedió la ayuda. «Si nos la hubieran concedido, hoy podríamos firmar los contratos de traducción. Por ahora buscamos otra fuente de financiación», añade la editora.",
+       "评委会没有批准资助。编辑补充说：“如果当时批准了，我们今天就能签翻译合同了。目前我们在寻找其他资金来源。”"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "编辑认为哪项长期安排本可以帮助他们避免这次失误？",
+     "o": [
+      "安排专人负责申报事务",
+      "减少计划翻译的书目",
+      "请评委会延长申报期限"
+     ],
+     "a": 0,
+     "why": [
+      "对，编辑把漏查有效期和长期缺少专人联系起来。",
+      "她说的是安排专人办理手续，翻译项目仍有待落实。",
+      "她谈的是合作社内部的分工。"
+     ],
+     "lines": [
+      [
+       "«Llevamos años sin una persona encargada de los trámites. Si contáramos con alguien dedicado a esa labor, habríamos detectado el error antes de que se cerrara el plazo», reconoce la editora. La cooperativa aún no ha renunciado al proyecto.",
+       "编辑承认：“我们多年来都没有专人负责手续。如果有专人，我们本来能在截止前发现这个错误。”合作社还没有放弃项目。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "结合报道，«Si hubiéramos tramitado la renovación a tiempo, habríamos cumplido todos los requisitos» 的两部分分别指什么时候？",
+     "o": [
+      "过去的条件、过去的结果",
+      "过去的条件、现在的结果",
+      "长期存在的条件、过去的结果"
+     ],
+     "a": 0,
+     "why": [
+      "对，续期和满足要求都要发生在当时。",
+      "cumplir los requisitos 指当时满足要求。",
+      "假设的是当时办理续期这件事。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Si nos la hubieran concedido, hoy podríamos firmar los contratos» 中，hoy 定位的是哪件事？",
+     "o": [
+      "当时批准资助",
+      "现在能签合同",
+      "今后再申请资助"
+     ],
+     "a": 1,
+     "why": [
+      "批准资助属于已经结束的评审。",
+      "对，hoy 和 podríamos firmar 一起把结果放在今天。",
+      "这句话设想的是签当前的合同。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "设想过去的另一种结果",
+     "ask": {
+      "t": "c",
+      "q": "要说“如果我们当时提交了证明，就能拿到资助”，条件中应填哪项？«Si ___ la certificación, habríamos obtenido la ayuda.»",
+      "o": [
+       "habríamos presentado",
+       "hubiéramos presentado",
+       "hemos presentado"
+      ],
+      "a": 1,
+      "why": [
+       "这是条件完成式，适合这里的结果分句。",
+       "对，hubiéramos + 分词构成虚拟式过去完成时。",
+       "这是陈述式现在完成时。"
+      ]
+     },
+     "body": [
+      "过去条件用 <b>si + 虚拟式过去完成时</b>。haber 有 -ra 和 -se 两套形式，如 hubiera presentado、hubiese presentado。",
+      "过去结果练习 <b>haber 的条件式 + 过去分词</b>。常用形式有 habría、habrías、habríamos、habríais、habrían。真实用语里，过去结果也可用 hubiera + 分词，如 hubiera sido distinto。",
+      "两个分句各自按各自的主语给 haber 变位。直接宾语即使是复数，haber 后的分词也不加复数词尾。"
+     ],
+     "ex": [
+      [
+       "Si el comité hubiese concedido la ayuda, habríamos firmado los contratos en mayo.",
+       "要是评委会当时批准了资助，我们本来会在五月签合同。"
+      ],
+      [
+       "Habríais recibido la carta si hubierais actualizado la dirección.",
+       "如果你们当时更新了地址，本来就能收到那封信。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "过去事件与现在结果",
+     "ask": {
+      "t": "f",
+      "q": "Si hubiesen obtenido la ayuda, hoy ___ (ellos, poder) contratar a dos traductores.",
+      "a": [
+       "podrían",
+       "podrian"
+      ],
+      "e": "结果是现在有能力聘人，用简单条件式 podrían。"
+     },
+     "body": [
+      "一次过去的事件可以影响现在。条件用 <b>hubiera/hubiese + 分词</b>，落在现在的假设结果用 <b>简单条件式</b>。",
+      "hoy、ahora 或 en este momento 能帮助读者定位结果时间。上下文已经说清时间时，也可以省去时间词。",
+      "同一个条件可接两种结果。Habrían firmado en mayo 说五月本来会签，hoy podrían firmar 说今天本来能签。"
+     ],
+     "ex": [
+      [
+       "Si la cooperativa hubiera obtenido financiación en abril, ahora tendría dos traductores en plantilla.",
+       "如果合作社四月拿到了资金，现在就会有两名在职译者。"
+      ],
+      [
+       "Hoy podríamos distribuir los libros si el comité nos hubiese concedido la ayuda.",
+       "要是评委会当时批准了我们的资助，我们今天就能发行这些书了。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "持续状态与过去结果",
+     "ask": {
+      "t": "c",
+      "q": "«Si contáramos con alguien dedicado a esa labor, habríamos detectado el error» 中，哪项是延续至今的情况？",
+      "o": [
+       "从之前到现在一直没有专人办手续",
+       "去年就已经发现错误",
+       "评委会今天批准了资助"
+      ],
+      "a": 0,
+      "why": [
+       "对，报道里的 llevamos años 说明这个情况持续多年。",
+       "发现错误是设想中本可以发生的过去结果。",
+       "报道说这笔资助没有获批。"
+      ]
+     },
+     "body": [
+      "如果一种状态现在仍然成立，且在当时也相关，可以用 <b>si + 虚拟式过去时</b>设想相反的状态，用 <b>条件完成式</b>给出过去结果。",
+      "对比 contáramos con asesoramiento（设想一直有顾问）和 hubiéramos contratado a una asesora en marzo（设想三月采取过一次行动）。",
+      "写作时可先交代长期情况，再点出已经过去的关键时刻，让读者看出两者的联系。"
+     ],
+     "ex": [
+      [
+       "La editorial carece de asesoría jurídica desde hace años. Si contara con ella, habría detectado la cláusula a tiempo.",
+       "这家出版社多年来一直缺少法律顾问。如果有顾问，当时本来就能及时发现那项条款。"
+      ],
+      [
+       "Habríamos archivado bien los expedientes el año pasado si nuestro sistema fuera más fácil de usar.",
+       "如果我们的系统更好用，去年我们本来就能把材料归好档。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪个搭配表示“批准资助”？",
+     "o": [
+      "tramitar una convocatoria",
+      "conceder una ayuda",
+      "renunciar a una ayuda"
+     ],
+     "a": 1,
+     "why": [
+      "tramitar 表示办理，这里问的是批准。",
+      "对，资助方 conceder una ayuda。",
+      "renunciar a una ayuda 是放弃资助。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "上周没有拿到资金，今天无法印刷。哪句把假设结果放在今天？",
+     "o": [
+      "Si hubieran obtenido financiación, habrían impreso los libros la semana pasada.",
+      "Si hubieran obtenido financiación la semana pasada, hoy podrían imprimir los libros.",
+      "Si contaran con financiación estable, habrían impreso los libros ayer."
+     ],
+     "a": 1,
+     "why": [
+      "结果落在上周。",
+      "对，资金是上周的事，印刷是今天本来能做的事。",
+      "结果落在昨天。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Si ___ (nosotros, tramitar) la renovación en marzo, habríamos llegado a tiempo.",
+     "a": [
+      "hubiéramos tramitado",
+      "hubiésemos tramitado",
+      "hubieramos tramitado",
+      "hubiesemos tramitado"
+     ],
+     "e": "一次过去的假设用 hubiéramos 或 hubiésemos 加 tramitado。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Si hubierais completado el expediente, ___ (vosotros, obtener，使用条件完成式) la ayuda.",
+     "a": [
+      "habríais obtenido",
+      "habriais obtenido"
+     ],
+     "e": "vosotros 的条件完成式用 habríais 加过去分词。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si el comité habría concedido la ayuda en mayo, habríamos firmado ese mismo mes.",
+     "ins": "改正 si 分句的时态。",
+     "a": [
+      "Si el comité hubiera concedido la ayuda en mayo, habríamos firmado ese mismo mes.",
+      "Si el comité hubiese concedido la ayuda en mayo, habríamos firmado ese mismo mes.",
+      "Habríamos firmado ese mismo mes si el comité hubiera concedido la ayuda en mayo.",
+      "Habríamos firmado ese mismo mes si el comité hubiese concedido la ayuda en mayo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Hh]abr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "保留过去结果的条件完成式"
+      }
+     ],
+     "e": "评委会当时批准资助是过去的假设，条件里用 hubiera 或 hubiese concedido。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si hubiéramos recibido la ayuda en abril, habríamos iniciado la traducción en mayo.",
+     "ins": "保留条件，用 tener 的简单条件式把结果改成“我们现在就有资金了”。",
+     "a": [
+      "Si hubiéramos recibido la ayuda en abril, ahora tendríamos financiación.",
+      "Si hubiésemos recibido la ayuda en abril, ahora tendríamos financiación.",
+      "Ahora tendríamos financiación si hubiéramos recibido la ayuda en abril.",
+      "Tendríamos financiación ahora si hubiésemos recibido la ayuda en abril."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "保留过去条件"
+      },
+      {
+       "re": "\\b[Tt]endr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "用 tener 的简单条件式说现在的结果"
+      }
+     ],
+     "e": "把过去结果 habríamos iniciado 换成现在结果 tendríamos financiación。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "p": [
+      "Si hubieran completado el expediente, ",
+      "el comité les habría concedido ",
+      "la ayuda."
+     ],
+     "a": "Si hubieran completado el expediente, el comité les habría concedido la ayuda.",
+     "e": "Si hubieran completado el expediente 设想过去已办齐申请材料，逗号后的 el comité les habría concedido la ayuda 用条件完成式说明过去本来会发生的结果。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "合作社放弃了第一笔资助。用 renunciar。",
+     "a": [
+      "La cooperativa renunció a la primera ayuda.",
+      "Renunció a la primera ayuda la cooperativa.",
+      "A la primera ayuda renunció la cooperativa.",
+      "Renunció a la primera ayuda."
+     ],
+     "e": "renunciar a 后面接放弃的事物。语境已说明是谁时，可以省去主语。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "出版项目复盘",
+     "q": "用 si 写一句过去反事实，设想我们当时及时提交了材料，就能赶上首轮评审。结果用条件完成式。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "用虚拟式过去完成时写条件"
+      },
+      {
+       "re": "\\b[Hh]abr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "用条件完成式写过去的结果"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\s+(?:present[oó]|envi[oó]|tramit[oó])\\b",
+       "hint": "haber 后面接过去分词，如 presentado、enviado、tramitado。"
+      }
+     ],
+     "model": "Si hubiéramos presentado el expediente a tiempo, habríamos entrado en la primera ronda de evaluación."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "Las certificaciones ya las habíamos ___ (adjuntar) cuando nos avisaron. 填分词。",
+     "a": [
+      "adjuntado"
+     ],
+     "e": "habíamos adjuntado 是陈述式过去完成时。宾语 las certificaciones 为阴性复数，haber 后仍用 adjuntado。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Si contáramos con una asesora, habríamos revisado la convocatoria con ella» 在什么背景下最合适？",
+     "o": [
+      "我们一直没有顾问，漏掉了上个月的一项申报要求",
+      "我们昨天聘了一名顾问，准备明天申报",
+      "我们一直有顾问，上个月已按时核对要求"
+     ],
+     "a": 0,
+     "why": [
+      "对，长期缺少顾问是持续情况，核对本可在上个月完成。",
+      "这个背景里的核对安排在明天。",
+      "这个背景已经具备顾问并做了核对。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "实验室值班复盘",
+     "q": "实验室一直缺少夜间值班人员，上周也没有及时发现设备故障。用一个混合条件句设想相反的情况。条件用 disponer de，过去结果用条件完成式。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Dd]ispus(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "用 disponer 的虚拟式过去时设想持续状态"
+      },
+      {
+       "re": "\\b[Hh]abr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "用条件完成式写过去的结果"
+      }
+     ],
+     "model": "Si el laboratorio dispusiera de personal de guardia por la noche, habría detectado la avería a tiempo la semana pasada."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "评委会没有批准这笔资助。用 conceder。",
+     "a": [
+      "El comité no concedió la ayuda.",
+      "No concedió la ayuda el comité.",
+      "El comité no concedió esa ayuda.",
+      "No concedió la ayuda.",
+      "La ayuda no la concedió el comité."
+     ],
+     "e": "conceder una ayuda 表示批准或给予资助。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "已知事实是 «Seguimos sin tener a nadie que revise los trámites. Ayer se nos pasó la fecha límite.»",
+     "ins": "用混合条件句设想，如果我们有专人核对手续，昨天就不会错过截止日期。",
+     "a": [
+      "Si contáramos con alguien que revisara los trámites, ayer no se nos habría pasado la fecha límite.",
+      "Si contásemos con alguien que revisase los trámites, no se nos habría pasado ayer la fecha límite.",
+      "Ayer no habríamos dejado pasar la fecha límite si contáramos con alguien que revisara los trámites.",
+      "No se nos habría pasado la fecha límite ayer si contásemos con alguien encargado de revisar los trámites."
+     ],
+     "e": "从一直缺人这项状态出发，设想昨天本来能避免的结果。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«La convocatoria se cerró el lunes; el expediente seguía incompleto.» 哪项概括准确？",
+     "o": [
+      "周一申报截止时，这份申请材料还不齐",
+      "周一才开放申报，材料已经齐全",
+      "周一公布了资助名单，这份申请已获批"
+     ],
+     "a": 0,
+     "why": [
+      "对，cerrarse 指申报截止，seguía 表示仍处于原来的状态。",
+      "se cerró 表示已截止。",
+      "expediente 指申请材料，句中没有说批准。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句说明“当时交齐材料，现在就能启动翻译”？",
+     "o": [
+      "Si hubiéramos completado el expediente, ahora podríamos iniciar la traducción.",
+      "Si contáramos con financiación estable, habríamos iniciado la traducción en mayo.",
+      "Si hubiéramos completado el expediente, habríamos iniciado la traducción en mayo."
+     ],
+     "a": 0,
+     "why": [
+      "对，hubiéramos completado 指过去的条件，ahora podríamos 指现在的结果。",
+      "这个条件是长期资金状态，结果落在过去。",
+      "这句的条件和结果都在过去。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "出版合作社给成员的简报",
+     "n": 3,
+     "prompt": "给合作社成员写三条独立短讯，主语和语序自定。① 用 si 写一个未发生的过去条件和过去结果，结果用条件完成式。② 用 si 写另一条过去条件，用 poder 或 tener 的简单条件式说明对现在的影响。③ 写一项接下来要做的事，用 convocatoria、expediente 或 financiación 中至少一个词。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b[\\s\\S]*\\b[Ss]i\\b",
+       "label": "①②各有一个 si 条件句"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "用虚拟式过去完成时写过去条件"
+      },
+      {
+       "re": "\\b[Hh]abr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "①用条件完成式写过去结果"
+      },
+      {
+       "re": "\\b(?:[Pp]odr|[Tt]endr)[íi]a(?:mos|is|s|n)?\\b",
+       "label": "②用 poder 或 tener 的简单条件式写现在结果"
+      },
+      {
+       "re": "\\b(?:[Cc]onvocatorias?|[Ee]xpedientes?|[Ff]inanciaci[oó]n(?:es)?)\\b",
+       "label": "用指定核心词写后续安排"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\s+(?:present[oó]|envi[oó]|tramit[oó])\\b",
+       "hint": "过去完成结构里的 haber 后面接分词，如 presentado。"
+      }
+     ],
+     "model": "① Si hubiéramos adjuntado la certificación vigente, habríamos cumplido los requisitos. ② Hoy podríamos firmar con los traductores si el comité nos hubiera concedido la ayuda. ③ Buscaremos otra convocatoria este mes."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "check": [
+      "①和②的 si 分句是否都用虚拟式过去完成时？",
+      "①的结果是否明确指过去，且用条件完成式？",
+      "②的结果是否明确指现在，且用了 poder 或 tener 的简单条件式？",
+      "③是否用指定核心词交代了下一步？"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "展览筹备邮件",
+     "q": "画廊上个月没有及时租到场地，因此眼下没有地方布展。用 si 写一句过去条件与现在结果相结合的假设，用 tener 的简单条件式说现在本来会有场地。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "用虚拟式过去完成时写过去条件"
+      },
+      {
+       "re": "\\b[Tt]endr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "用 tener 的简单条件式写现在结果"
+      }
+     ],
+     "model": "Ahora tendríamos dónde montar la exposición si hubiésemos alquilado un local a tiempo el mes pasado."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "申报已开放，办公室可以受理申请材料。哪项表达正确？«Abierta la convocatoria, la oficina ya puede ___ los expedientes.»",
+     "o": [
+      "renunciar",
+      "conceder",
+      "tramitar"
+     ],
+     "a": 2,
+     "why": [
+      "renunciar a 表示放弃。",
+      "conceder 的对象通常是资助、许可等。",
+      "对，tramitar los expedientes 表示办理这些申请材料。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪句用条件完成式设想去年本来可能出现的结果？",
+     "o": [
+      "Si hubiésemos obtenido financiación, habríamos traducido los libros el año pasado.",
+      "Si hubiésemos obtenido financiación, hoy podríamos traducir los libros.",
+      "Si tenemos financiación, traduciremos los libros el año que viene."
+     ],
+     "a": 0,
+     "why": [
+      "对，条件和结果都指过去，结果用 habríamos traducido。",
+      "结果落在现在。",
+      "这句谈的是将来的可能。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "场馆运营例会",
+     "q": "新展厅上个月没有按时开放，今天也就不能在那里接待访客。用 si 写一句混合条件句，结果用 poder 的简单条件式。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "用虚拟式过去完成时写过去条件"
+      },
+      {
+       "re": "\\b[Pp]odr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "用 poder 的简单条件式写现在结果"
+      }
+     ],
+     "model": "Si la sala nueva hubiera abierto a tiempo el mes pasado, hoy podríamos recibir allí a los visitantes."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Si hubierais enviadas las cartas a tiempo, habríais evitado la demora.",
+     "ins": "改正分词，保留原句的两种复合时态。",
+     "a": [
+      "Si hubierais enviado las cartas a tiempo, habríais evitado la demora.",
+      "Si hubieseis enviado las cartas a tiempo, habríais evitado la demora.",
+      "Habríais evitado la demora si hubierais enviado las cartas a tiempo.",
+      "Habríais evitado la demora si las hubieseis enviado a tiempo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 引出条件"
+      },
+      {
+       "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+       "label": "保留条件的虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Hh]abr[íi]a(?:mos|is|s|n)?\\b",
+       "label": "保留条件完成式的结果"
+      },
+      {
+       "re": "\\b[Ee]nviado\\b",
+       "label": "使用过去分词 enviado"
+      }
+     ],
+     "e": "用 enviado。宾语 las cartas 的阴性复数不改变 haber 后的分词。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "项目组内部消息",
+     "q": "用 renunciar a 写一句，说明你或你的团队决定放弃一项具体计划。",
+     "need": [
+      {
+       "re": "\\b[Rr]enunci[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "用 renunciar 写放弃计划"
+      },
+      {
+       "re": "\\b[Aa]\\b|\\b[Aa]l\\b",
+       "label": "用 a 或 al 引出放弃的事"
+      }
+     ],
+     "model": "Hemos decidido renunciar a la edición en papel por falta de financiación."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "青年创业补助",
+      "q": "«Podrán enviar su solicitud desde el lunes, cuando se abra la ___.» 填什么？",
+      "o": [
+       "expediente",
+       "financiación",
+       "convocatoria"
+      ],
+      "a": 2,
+      "why": [
+       "expediente 指一份申请的材料，题干说的是开放申报。",
+       "financiación 指资金。",
+       "对，abrir una convocatoria 表示启动申报。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "校报付印复盘",
+      "q": "Si ___ (nosotros, comprobar) los nombres antes del cierre, habríamos evitado la errata.",
+      "a": [
+       "hubiéramos comprobado",
+       "hubiésemos comprobado",
+       "hubieramos comprobado",
+       "hubiesemos comprobado"
+      ],
+      "e": "检查姓名本是截止前可以完成的事，用虚拟式过去完成时。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "旅行行程",
+      "q": "朋友们昨天没有预订车票，今天无法一起出发。用 si 写一句混合条件句，结果用 poder 的简单条件式。",
+      "need": [
+       {
+        "re": "\\b[Ss]i\\b",
+        "label": "用 si 引出条件"
+       },
+       {
+        "re": "\\b[Hh]ub(?:(?:iera|iese)(?:s|n|is)?|i[eé](?:ramos|semos))\\b",
+        "label": "用虚拟式过去完成时写昨天的条件"
+       },
+       {
+        "re": "\\b[Pp]odr[íi]a(?:mos|is|s|n)?\\b",
+        "label": "用 poder 的简单条件式写今天的结果"
+       }
+      ],
+      "model": "Hoy podrían salir juntos si hubieran reservado los billetes ayer."
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "大学研究伦理审查",
+      "zh": "秘书处正在办理这份申请的材料。用 tramitar 和 expediente。",
+      "a": [
+       "La secretaría está tramitando el expediente.",
+       "La secretaría tramita el expediente.",
+       "El expediente lo está tramitando la secretaría.",
+       "Está tramitando el expediente la secretaría.",
+       "Está tramitando el expediente."
+      ],
+      "e": "tramitar el expediente 表示办理一份申请的材料。"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "出版社校样审读",
+      "q": "Si hubiéramos revisar las pruebas, habríamos detectado la errata antes de imprimir.",
+      "ins": "改正 revisar 的形式，保留过去的条件和结果。",
+      "a": [
+       "Si hubiéramos revisado las pruebas, habríamos detectado la errata antes de imprimir.",
+       "Si hubiésemos revisado las pruebas, habríamos detectado la errata antes de imprimir.",
+       "Habríamos detectado la errata antes de imprimir si hubiéramos revisado las pruebas.",
+       "Habríamos detectado la errata antes de imprimir si hubiésemos revisado las pruebas."
+      ],
+      "e": "hubiéramos 或 hubiésemos 后接过去分词 revisado。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "档案馆日常索引",
+      "q": "档案馆一直没有好用的索引，昨天也没能迅速找到那份记录。用 si 写一句混合条件句。用 contar con 设想相反的持续状态，过去结果用条件完成式。",
+      "need": [
+       {
+        "re": "\\b[Ss]i\\b",
+        "label": "用 si 引出条件"
+       },
+       {
+        "re": "\\b[Cc]ont(?:(?:ara|ase)(?:s|n|is)?|[áa](?:ramos|semos))\\b",
+        "label": "用 contar 的虚拟式过去时写持续状态"
+       },
+       {
+        "re": "\\b[Hh]abr[íi]a(?:mos|is|s|n)?\\b",
+        "label": "用条件完成式写过去结果"
+       }
+      ],
+      "model": "Si el archivo contara con un buen índice, ayer habríamos encontrado enseguida ese documento."
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.4.2.3",
+   "title": "En caso de que falle la conexión",
+   "goal": "读懂校园电台的播出安排，能用 en caso de que 写应急预案，用 siempre que 或 con tal de que 说明许可或同意的前提，并准确使用本课六个核心词。",
+   "pre": [
+    "es.3.3：虚拟式现在时的规则和不规则变位",
+    "es.3.6.2：aunque 引出的让步关系",
+    "es.4.1：虚拟式过去时的 -ra 和 -se 形式，以及过去语境中的时态呼应"
+   ],
+   "scope": "句型 B 用 en caso de que＋虚拟式交代触发备用安排的情况。句型 C 用 siempre que 或 con tal de que＋虚拟式说明同意或许可的条件，并辨认 siempre que 表示实际反复发生的事情时的用法。两种句型都在当前安排和过去的叙述中练习。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 interrupción、respaldo、emitir、consentimiento、identidad、editar。"
+    },
+    {
+     "id": "B",
+     "can": "用 en caso de que＋虚拟式说明备用安排由什么情况触发。"
+    },
+    {
+     "id": "C",
+     "can": "用 siempre que 或 con tal de que＋虚拟式说明同意或许可的条件。"
+    }
+   ],
+   "core": [
+    "interrupción",
+    "respaldo",
+    "emitir",
+    "consentimiento",
+    "identidad",
+    "editar"
+   ],
+   "gloss": [
+    "emisora",
+    "podcast",
+    "oyente"
+   ],
+   "points": [
+    "用 en caso de que＋虚拟式把一种可能发生的情况写入预案。En caso de que falle la conexión, emitiremos la grabación. 连词里的 de 要保留。",
+    "用 siempre que＋虚拟式说明什么前提满足后才同意做某事。Siempre que 表示已知的反复情形时可用陈述式，如 Siempre que emitimos en directo, saludamos a los oyentes. 判断意思要结合上下文。",
+    "用 con tal de que＋虚拟式提出愿意接受某个安排的条件。con tal que 也是正确形式。",
+    "当前安排里，尚待发生的情况通常用虚拟式现在时。回到过去的决定或约定，常用虚拟式过去时，如 falle → fallara 或 fallase。",
+    "常用搭配有 una interrupción de la emisión（播出中断）、una copia de respaldo（备份）、emitir un episodio（播出一期节目）、dar su consentimiento（表示同意）、proteger la identidad（保护身份信息）和 editar el audio（编辑音频）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪一组都是 poder 的 nosotros 虚拟式过去时？",
+     "o": [
+      "pudiéramos / pudiésemos",
+      "podríamos / podíamos",
+      "podamos / podemos"
+     ],
+     "a": 0,
+     "why": [
+      "两种形式都以 pudi- 为词干，分别是 -ra 和 -se 形式。",
+      "podríamos 是条件式，podíamos 是陈述式未完成过去时。",
+      "podamos 是虚拟式现在时，podemos 是陈述式现在时。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Es importante que ustedes ___ (confirmar，虚拟式现在时) la hora.",
+     "a": [
+      "confirmen"
+     ],
+     "e": "这是对 ustedes 的要求。confirmar 的第三人称复数虚拟式现在时用 -en。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «Aunque llueva, haremos la entrevista.»。说话人对采访作了什么安排？",
+     "o": [
+      "只有下雨才采访。",
+      "即使下雨也照常采访。",
+      "下雨就取消采访。"
+     ],
+     "a": 1,
+     "why": [
+      "下雨在这里是可能遇到的情况。",
+      "aunque 引出让步。即使遇到下雨这一情况，采访计划仍然成立。",
+      "haremos 表明采访会进行。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "这则校园简讯说，听众什么时候可以发问题？",
+     "o": [
+      "采访之前",
+      "采访结束后",
+      "下一期节目开播时"
+     ],
+     "a": 1,
+     "why": [
+      "简讯把听众提问安排在采访之后。",
+      "Después de la entrevista 对应采访结束后。",
+      "简讯说的是第一期节目的互动安排。"
+     ],
+     "lines": [
+      [
+       "La emisora universitaria estrenará el viernes un podcast sobre el trabajo nocturno. El primer episodio se emitirá en directo e incluirá una entrevista a una trabajadora del turno de noche.",
+       "校园电台将于周五推出一档关于夜班工作的播客。第一期将直播，其中包括对一位夜班女职工的采访。"
+      ],
+      [
+       "Después de la entrevista, los oyentes podrán enviar preguntas.",
+       "采访结束后，听众可以发来问题。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "技术邮件为采访时可能出现的连接故障安排了什么？",
+     "o": [
+      "请嘉宾重新录完整节目。",
+      "暂停播出，等到下周再继续。",
+      "切换到事先录好的片段。"
+     ],
+     "a": 2,
+     "why": [
+      "邮件提到已经录好的片段。",
+      "邮件的预案是继续播出备用内容。",
+      "Emitiremos un fragmento grabado 说明届时会播放录好的片段。"
+     ],
+     "lines": [
+      [
+       "En caso de que falle la conexión durante la entrevista, emitiremos un fragmento grabado.",
+       "如果采访期间连接出故障，我们会播放一段预先录好的内容。"
+      ],
+      [
+       "Antes de entrar en el estudio, guardad una copia de respaldo en el ordenador de la emisora.",
+       "进录音室之前，请在电台的电脑上保存一份备份。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据编辑组的说明，播出备用片段需要先得到什么？",
+     "o": [
+      "受访者的书面同意",
+      "电台听众的投票结果",
+      "受访者所在企业的宣传资料"
+     ],
+     "a": 0,
+     "why": [
+      "Dé su consentimiento por escrito 表示受访者须书面同意。",
+      "说明把决定权交给受访者。",
+      "说明要求保护受访者的身份信息。"
+     ],
+     "lines": [
+      [
+       "Podremos emitir el fragmento siempre que la entrevistada dé su consentimiento por escrito.",
+       "只有受访者书面同意，我们才能播出这段内容。"
+      ],
+      [
+       "Ha pedido que se proteja su identidad. Antes de emitirlo, editaremos el audio para quitar su nombre y otros datos que permitan identificarla.",
+       "她要求保护自己的身份信息。播出前，我们会编辑音频，删去她的姓名及其他可能暴露其身份的信息。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "除了保护自己的身份，受访者还提出了什么条件？",
+     "o": [
+      "节目只能在晚上播出。",
+      "节目里也不能提到她所在的公司。",
+      "节目出现中断时就改期。"
+     ],
+     "a": 1,
+     "why": [
+      "夜班工作是节目主题。",
+      "Con tal de que tampoco se mencionara el nombre de su empresa 引出了她另外提出的条件。",
+      "切换录音是电台为中断准备的预案。"
+     ],
+     "lines": [
+      [
+       "La coordinadora recordó que el año anterior habían acordado pasar a una grabación en caso de que se produjera una interrupción.",
+       "协调员回忆说，前一年他们就商定，万一播出中断，就切换到录音。"
+      ],
+      [
+       "En esta edición, la entrevistada aceptó participar con tal de que tampoco se mencionara el nombre de su empresa.",
+       "这一期节目中，受访者答应参加，条件是也不提及她所在公司的名称。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«En caso de que falle la conexión» 在技术邮件里起什么作用？",
+     "o": [
+      "说明每次采访都会出现的现象。",
+      "交代发生哪种情况时会启用备用录音。",
+      "解释为什么采访已经中断。"
+     ],
+     "a": 1,
+     "why": [
+      "邮件用 falle 设想一种可能性。",
+      "En caso de que 引出预案的触发情况。",
+      "这里写的是采访期间可能遇到的情况。"
+     ],
+     "lines": [
+      [
+       "En caso de que falle la conexión durante la entrevista, emitiremos un fragmento grabado.",
+       "如果采访期间连接出故障，我们会播放一段预先录好的内容。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "下面两句的 siempre que 分别是什么意思？",
+     "o": [
+      "① 表示许可的条件，② 表示每次实际发生的情况。",
+      "两句都表示已经形成的习惯。",
+      "① 表示每次实际发生的情况，② 表示许可的条件。"
+     ],
+     "a": 2,
+     "why": [
+      "① 谈以往每次开麦的习惯，② 谈这次开麦前要满足的条件。",
+      "② 的 esté de acuerdo 是尚待满足的条件。",
+      "① 的 abrimos 是陈述式现在时，② 的 esté 是虚拟式现在时。"
+     ],
+     "lines": [
+      [
+       "① Siempre que abrimos el micrófono, saludamos a los oyentes.",
+       "① 每次打开麦克风，我们都会向听众问好。"
+      ],
+      [
+       "② Abriremos el micrófono siempre que la invitada esté de acuerdo.",
+       "② 只要嘉宾同意，我们就会打开麦克风。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "设定备用方案的触发情况",
+     "ask": {
+      "t": "f",
+      "q": "补全固定连词。En caso ___ que se pierda la señal, pasaremos a la grabación.",
+      "a": [
+       "de"
+      ],
+      "e": "接带变位动词的从句时，用完整的 en caso de que。"
+     },
+     "body": [
+      "<b>En caso de que＋虚拟式</b>常用在通知、技术邮件和预案中，意思接近“如果发生这种情况”。",
+      "从现在安排以后可能发生的情况，通常用虚拟式现在时。转述过去定下的预案时，常用虚拟式过去时，-ra 和 -se 两种形式都可以。",
+      "条件从句可以放在主句之前或之后。放在句首时，通常用逗号把两个分句隔开。"
+     ],
+     "ex": [
+      [
+       "En caso de que la señal se interrumpa, emitiremos una grabación.",
+       "万一信号中断，我们会播放录音。"
+      ],
+      [
+       "Acordaron que emitirían una grabación en caso de que la señal se interrumpiera.",
+       "他们商定，万一信号中断，就播放录音。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "给同意或许可加上条件",
+     "ask": {
+      "t": "c",
+      "q": "哪句最适合回应“可以使用我的采访，但必须隐去我的姓名”？",
+      "o": [
+       "Podéis usar mi entrevista aunque aparezca mi nombre.",
+       "Podéis usar mi entrevista con tal de que no aparezca mi nombre.",
+       "Siempre que usáis una entrevista, aparece el nombre de la persona entrevistada."
+      ],
+      "a": 1,
+      "why": [
+       "aunque 表示即使出现姓名也同意。",
+       "con tal de que 引出说话人同意使用采访的条件。",
+       "usáis 和 aparece 描述反复发生的情况。"
+      ]
+     },
+     "body": [
+      "<b>Siempre que＋虚拟式</b>可给许可、承诺或决定加上条件，意思是“只要……”。",
+      "<b>Con tal de que＋虚拟式</b>常用来说明在什么前提下愿意答应。也可以写 <b>con tal que</b>。",
+      "回顾过去达成的约定时，条件从句常用虚拟式过去时，如 aceptó con tal de que protegiéramos su identidad。",
+      "Siempre que 还可以表示“每当……”。描述已知、反复发生的事情时用陈述式。阅读时先看是在说习惯，还是在说明许可的前提。"
+     ],
+     "ex": [
+      [
+       "Emitiremos la entrevista siempre que la invitada dé su consentimiento.",
+       "只要嘉宾同意，我们就播出采访。"
+      ],
+      [
+       "La entrevistada aceptó participar con tal de que protegiéramos su identidad.",
+       "受访者答应参加，条件是我们保护她的身份信息。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "播出、备份与授权用语",
+     "ask": {
+      "t": "c",
+      "q": "«Antes de instalar la actualización, el técnico guardó una copia de ___.» 哪个核心词表示“备份”？",
+      "o": [
+       "consentimiento",
+       "identidad",
+       "respaldo"
+      ],
+      "a": 2,
+      "why": [
+       "consentimiento 表示同意或许可。",
+       "identidad 表示身份。",
+       "copia de respaldo 指原文件出问题时可以使用的备份。"
+      ]
+     },
+     "body": [
+      "<b>interrupción</b> 是“中断”，如 una interrupción de la emisión。<b>respaldo</b> 在技术语境里常见于 una copia de respaldo。",
+      "<b>emitir</b> 是“播出”，如 emitir un episodio。<b>editar</b> 是“编辑”，如 editar el audio。",
+      "<b>consentimiento</b> 是“同意、许可”，如 dar su consentimiento。<b>identidad</b> 是“身份”，如 proteger la identidad de la fuente。",
+      "认读词为 emisora（电台）、podcast（播客）和 oyente（听众）。"
+     ],
+     "ex": [
+      [
+       "Tras una breve interrupción, la emisora volvió a emitir el programa.",
+       "短暂中断后，电台恢复播出节目。"
+      ],
+      [
+       "La productora editó el audio para proteger la identidad de la fuente.",
+       "节目制作人编辑了音频，以保护消息来源的身份。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«En caso de que la conexión ___ durante el directo, pasaremos a la grabación.» 哪项适合这份当前的播出预案？",
+     "o": [
+      "se corta",
+      "se corte",
+      "se cortará"
+     ],
+     "a": 1,
+     "why": [
+      "se corta 是陈述式现在时。",
+      "se corte 是虚拟式现在时，适合引出可能发生的中断。",
+      "se cortará 是陈述式将来时。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句把拿到许可作为本次播出采访的前提？",
+     "o": [
+      "Emitiremos la entrevista aunque no nos den permiso.",
+      "Siempre que emitimos una entrevista, pedimos permiso.",
+      "Emitiremos la entrevista con tal de que nos den permiso."
+     ],
+     "a": 2,
+     "why": [
+      "这句说即使没拿到许可也会播出。",
+      "这句用陈述式描述平时的做法。",
+      "con tal de que nos den permiso 引出了本次播出的条件。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "En caso de que se ___ (interrumpir，虚拟式现在时) la emisión, pasaremos a la grabación.",
+     "a": [
+      "interrumpa"
+     ],
+     "e": "主语是后置的 la emisión，用第三人称单数 interrumpa。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Ayer acordaron que usarían una copia de respaldo en caso de que el archivo no se ___ (abrir，虚拟式过去时).",
+     "a": [
+      "abriera",
+      "abriese"
+     ],
+     "e": "从昨天商定预案的时间点出发，el archivo 用单数 abriera 或 abriese。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«La emisora emitirá el fragmento en caso que falle la conexión.» 补回固定连词里漏掉的一个词，重写整句。",
+     "a": [
+      "La emisora emitirá el fragmento en caso de que falle la conexión."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\b",
+       "label": "写出完整的 en caso de que"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+que\\s+falle\\s+la\\s+conexi[oó]n\\b",
+       "hint": "在 caso 和 que 之间补上 de。"
+      }
+     ],
+     "e": "固定连词是 en caso de que。falle 已经是所需的虚拟式。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«La invitada aceptó hablar con tal de que el equipo protege su identidad.» 把 protege 改成第三人称单数的虚拟式过去时，重写整句。con tal de que 和 con tal que 均可。",
+     "a": [
+      "La invitada aceptó hablar con tal de que el equipo protegiera su identidad.",
+      "La invitada aceptó hablar con tal de que el equipo protegiese su identidad.",
+      "La invitada aceptó hablar con tal que el equipo protegiera su identidad.",
+      "La invitada aceptó hablar con tal que el equipo protegiese su identidad."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+(?:de\\s+)?que\\b",
+       "label": "用 con tal de que 或 con tal que"
+      },
+      {
+       "re": "\\b[Pp]rotegie(?:ra|se)\\b",
+       "label": "写出 protegiera 或 protegiese"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+(?:de\\s+)?que\\s+el\\s+equipo\\s+protege\\s+su\\s+identidad\\b",
+       "hint": "转述嘉宾当时提出的条件，用 protegiera 或 protegiese。"
+      }
+     ],
+     "e": "从句以 el equipo 为主语，第三人称单数的两种过去时形式都可以。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Te dejaré contar mi historia con tal de que no ___ (dar，tú，虚拟式现在时) mi nombre.",
+     "a": [
+      "des"
+     ],
+     "e": "dar 的 tú 虚拟式现在时是 des。no des mi nombre 意为“别透露我的名字”。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "o",
+     "q": "把片段排成一条技术预案，先说可能遇到的情况，再交代备用做法。",
+     "p": [
+      "En caso de que ",
+      "falle la conexión, ",
+      "emitiremos ",
+      "la grabación."
+     ],
+     "a": "En caso de que falle la conexión, emitiremos la grabación.",
+     "e": "用 en caso de que falle la conexión 引出情况，逗号后写应对办法。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "校园电台技术群",
+     "q": "给技术组写一句话，交代文件打不开时怎么用备份。使用 en caso de que 和 respaldo。",
+     "need": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\b",
+       "label": "用 en caso de que 引出故障"
+      },
+      {
+       "re": "\\b[Rr]espaldos?\\b",
+       "label": "用 respaldo 说明备用做法"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\s+no\\s+se\\s+puede\\s+abrir\\s+el\\s+archivo\\b",
+       "hint": "这里在设想文件打不开的情况，把 puede 换成 pueda。"
+      }
+     ],
+     "model": "En caso de que no se pueda abrir el archivo, pondremos la copia de respaldo.",
+     "e": "no se pueda abrir 写出可能发生的故障，主句交代如何使用备份。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Habían previsto interrumpir la entrevista en caso de que ___ (haber，虚拟式过去时) problemas de sonido.",
+     "a": [
+      "hubiera",
+      "hubiese"
+     ],
+     "e": "haber 表示“有、出现”时是无人称用法。虽然 problemas 是复数，这里仍用 hubiera 或 hubiese。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«La invitada hablará con tal de que se suprima su nombre.» 这句话适合放进哪条采访记录？",
+     "o": [
+      "嘉宾同意发言，但要求去掉她的姓名。",
+      "嘉宾发现自己的姓名已被删去。",
+      "嘉宾同意公开姓名，也愿意发言。"
+     ],
+     "a": 0,
+     "why": [
+      "con tal de que 引出嘉宾愿意发言的条件。",
+      "se suprima 写的是待满足的要求。",
+      "她提出的要求是删去姓名。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "播客编辑会议",
+     "q": "用一句话告诉节目组，在取得受访者同意的前提下，可以播出她的讲述。使用 siempre que 和 consentimiento。",
+     "need": [
+      {
+       "re": "\\b[Ss]iempre\\s+que\\b",
+       "label": "用 siempre que 引出许可条件"
+      },
+      {
+       "re": "\\b[Cc]onsentimientos?\\b",
+       "label": "用 consentimiento 表达同意"
+      }
+     ],
+     "model": "Emitiremos el testimonio siempre que contemos con el consentimiento de la entrevistada.",
+     "e": "contar con el consentimiento 表示已经取得所需的同意。条件从句中的 contemos 是虚拟式现在时。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们编辑了音频，以保护受访者的身份。请使用 editar 和 identidad。",
+     "a": [
+      "Editamos el audio para proteger la identidad de la entrevistada.",
+      "Editamos el audio para proteger la identidad del entrevistado.",
+      "Editamos el audio para proteger la identidad de la persona entrevistada.",
+      "Hemos editado el audio para proteger la identidad de la entrevistada.",
+      "Hemos editado el audio para proteger la identidad del entrevistado.",
+      "Hemos editado el audio para proteger la identidad de la persona entrevistada.",
+      "Para proteger la identidad de la entrevistada, editamos el audio.",
+      "Para proteger la identidad del entrevistado, editamos el audio.",
+      "Para proteger la identidad de la persona entrevistada, hemos editado el audio.",
+      "Nosotros editamos el audio para proteger la identidad de la persona entrevistada.",
+      "Nosotras editamos el audio para proteger la identidad de la persona entrevistada."
+     ],
+     "e": "editar el audio 表示编辑音频。para proteger la identidad 说明目的，可以放在句首。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "«Participará si se oculta su identidad.» 这句话转述当事人同意参加的条件。把 si 换成 siempre que、con tal de que 或 con tal que，并写出整句。条件从句可前置。",
+     "a": [
+      "Participará siempre que se oculte su identidad.",
+      "Siempre que se oculte su identidad, participará.",
+      "Participará con tal de que se oculte su identidad.",
+      "Con tal de que se oculte su identidad, participará.",
+      "Participará con tal que se oculte su identidad.",
+      "Con tal que se oculte su identidad, participará."
+     ],
+     "need": [
+      {
+       "re": "\\b(?:[Ss]iempre\\s+que|[Cc]on\\s+tal\\s+(?:de\\s+)?que)\\b",
+       "label": "换用一个本课的条件连词"
+      },
+      {
+       "re": "\\b[Oo]culte\\b",
+       "label": "把 oculta 改成 oculte"
+      }
+     ],
+     "e": "Si se oculta 用陈述式。换用题目指定的连词来表达同意的条件时，从句用 se oculte。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "综合技术邮件和编辑说明。直播的连接出故障了，但受访者还没有书面同意播出那段备用录音。节目组能按原计划播出这段录音吗？",
+     "o": [
+      "可以，连接故障本身就提供了播出许可。",
+      "还不能，切换录音的情况已发生，但播出所需的授权还没拿到。",
+      "可以，只要电脑上已经存了备份。"
+     ],
+     "a": 1,
+     "why": [
+      "连接故障触发备用方案。编辑说明还要求取得授权。",
+      "技术邮件交代何时切换，编辑说明交代片段在什么条件下可以播出。",
+      "保存备份和取得书面同意是两件事。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "报道昨天的约定时，下面哪一项可以填入空格？«Ayer la invitada aceptó participar con tal de que su empresa no ___ en el episodio.»",
+     "o": [
+      "aparecía",
+      "aparecería",
+      "apareciera"
+     ],
+     "a": 2,
+     "why": [
+      "aparecía 是陈述式未完成过去时。",
+      "aparecería 是条件式。从句在这里转述嘉宾提出的条件。",
+      "apareciera 是虚拟式过去时，适合回顾当时的约定。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "社区电台读书会直播",
+     "n": 3,
+     "prompt": "社区电台要直播一场读书会。写三条各自可以独立发送的短讯，每条一句。① 给技术组，用 en caso de que 说明一种可能的故障和相应的备用做法。② 给节目组，用 siempre que 说明可以播出朗读的前提，并使用 consentimiento。③ 转述嘉宾昨天答应发言时提出的一项条件，用 con tal de que 或 con tal que，从句用虚拟式过去时。",
+     "need": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\b",
+       "label": "① 用 en caso de que 写预案"
+      },
+      {
+       "re": "\\b[Ss]iempre\\s+que\\b",
+       "label": "② 用 siempre que 写播出的前提"
+      },
+      {
+       "re": "\\b[Cc]onsentimientos?\\b",
+       "label": "② 用 consentimiento 表达授权"
+      },
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+(?:de\\s+)?que\\b",
+       "label": "③ 用 con tal de que 或 con tal que 转述条件"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\s+se\\s+corta\\s+la\\s+conexi[oó]n\\b",
+       "hint": "设想直播时可能断线，用 se corte。"
+      },
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+de\\s+de\\s+que\\b",
+       "hint": "写 con tal de que 时只留一个 de。"
+      },
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+(?:de\\s+)?que\\s+no\\s+mencionaremos\\s+su\\s+apellido\\b",
+       "hint": "转述昨天提出的条件，可用 no mencionáramos 或 no mencionásemos。"
+      }
+     ],
+     "model": "① En caso de que se corte la conexión, seguiremos por teléfono. ② Podremos emitir la lectura siempre que los autores den su consentimiento. ③ Ayer la invitada aceptó intervenir con tal de que no mencionáramos su apellido.",
+     "e": "三条短讯分别说明应急做法、播出前提和过去提出的条件。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，修订原来的三句，再提交一次。",
+     "check": [
+      "① 写全 en caso de que，检查从句的虚拟式，并交代如何应对。",
+      "② 用 siempre que＋虚拟式，说明谁给出 consentimiento，以及同意之后可以做什么。",
+      "③ 写清嘉宾答应了什么、提出了什么条件，并检查 -ra 或 -se 形式。",
+      "逐条单独读一遍，确认收件人只看其中一条也能理解。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "校园摄影展借展",
+     "q": "你愿意把一张照片借给学校展览，条件由你定。用 con tal de que 或 con tal que 写一句回复，说清楚你答应什么以及条件。",
+     "need": [
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+(?:de\\s+)?que\\b",
+       "label": "用 con tal de que 或 con tal que"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+de\\s+de\\s+que\\b",
+       "hint": "连词可以写 con tal de que，也可以写 con tal que。"
+      }
+     ],
+     "model": "Os presto la foto con tal de que no aparezca mi nombre en el cartel.",
+     "e": "Os presto la foto 给出答复，no aparezca mi nombre en el cartel 写出你愿意借出照片的条件。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "编辑部要去掉嘉宾的姓名和其他可辨认的信息。选出最合适的一组词。«La redacción ___ el audio para quitar el nombre y otros datos que revelen la ___ de la invitada.»",
+     "o": [
+      "emitirá / identidad",
+      "editará / interrupción",
+      "editará / identidad"
+     ],
+     "a": 2,
+     "why": [
+      "identidad 用得对。emitir 是播出，删减内容要用 editar。",
+      "editar 用得对。interrupción 指中断，这里说的是嘉宾的身份。",
+      "editar el audio 对应编辑音频，revelar la identidad 对应暴露身份。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪一句最适合作为这次直播的中断预案，明确只在直播中断时切换到备用录音？",
+     "o": [
+      "En caso de que se interrumpa la emisión, pondremos la grabación de respaldo.",
+      "Pondremos la grabación de respaldo aunque se interrumpa la emisión.",
+      "Siempre que se interrumpe la emisión, ponemos la grabación de respaldo."
+     ],
+     "a": 0,
+     "why": [
+      "en caso de que 把可能发生的中断设为启用备用录音的触发情况。",
+      "aunque 说明即使播出中断也会用这段录音。",
+      "陈述式 se interrumpe 和 ponemos 描述一贯的处理方式。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "展会场地借用",
+     "q": "给借用礼堂的团队写一句答复。你可以同意出借，但要说明使用者须满足的一项条件。用 siempre que、con tal de que 或 con tal que。",
+     "need": [
+      {
+       "re": "\\b(?:[Ss]iempre\\s+que|[Cc]on\\s+tal\\s+(?:de\\s+)?que)\\b",
+       "label": "用本课的条件连词说明出借前提"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Cc]on\\s+tal\\s+de\\s+de\\s+que\\b",
+       "hint": "con tal de que 中的 de 只写一次。"
+      }
+     ],
+     "model": "Podéis usar el auditorio con tal de que lo dejéis limpio.",
+     "e": "dejéis 是虚拟式现在时。把礼堂收拾干净是同意出借的条件。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "«El coordinador acordó que repetirían la lectura en caso de que el audio se pierde.» 保留原意和 en caso de que，把 pierde 改为第三人称单数的虚拟式过去时。可调整语序。",
+     "a": [
+      "El coordinador acordó que repetirían la lectura en caso de que el audio se perdiera.",
+      "El coordinador acordó que repetirían la lectura en caso de que el audio se perdiese.",
+      "El coordinador acordó que repetirían la lectura en caso de que se perdiera el audio.",
+      "El coordinador acordó que repetirían la lectura en caso de que se perdiese el audio.",
+      "El coordinador acordó que, en caso de que el audio se perdiera, repetirían la lectura.",
+      "El coordinador acordó que, en caso de que el audio se perdiese, repetirían la lectura.",
+      "El coordinador acordó que, en caso de que se perdiera el audio, repetirían la lectura.",
+      "El coordinador acordó que, en caso de que se perdiese el audio, repetirían la lectura."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\b",
+       "label": "保留 en caso de que"
+      },
+      {
+       "re": "\\b[Pp]erdie(?:ra|se)\\b",
+       "label": "使用 perdiera 或 perdiese"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\s+el\\s+audio\\s+se\\s+pierde\\b",
+       "hint": "在这个过去的预案中，把 pierde 改为 perdiera 或 perdiese。"
+      }
+     ],
+     "e": "重复朗读是当时定下的备用办法。音频丢失是预想的触发情况，用 se perdiera 或 se perdiese。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "线上讲座记录",
+     "q": "给线上讲座写一句事后记录，说明讲座短暂中断后，团队借助备份恢复了音频。用 interrupción 和 respaldo。",
+     "need": [
+      {
+       "re": "\\b[Ii]nterrupci[oó]n(?:es)?\\b",
+       "label": "用 interrupción 说明中断"
+      },
+      {
+       "re": "\\b[Rr]espaldos?\\b",
+       "label": "用 respaldo 说明如何恢复音频"
+      }
+     ],
+     "model": "Tras una breve interrupción, recuperamos el audio gracias a una copia de respaldo.",
+     "e": "tras una breve interrupción 交代先发生的事，gracias a una copia de respaldo 说明恢复音频用到的备份。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "博物馆语音导览授权",
+      "q": "«Firmó un documento para autorizar el uso de su voz en la audioguía. Dio su ___.» 选出符合上下文的词。",
+      "o": [
+       "respaldo",
+       "identidad",
+       "consentimiento"
+      ],
+      "a": 2,
+      "why": [
+       "respaldo 可以指备份或支持。语境强调的是本人授权。",
+       "identidad 指身份。",
+       "dar su consentimiento 表示对某事给予许可。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "书店活动准备",
+      "q": "给书店工作人员写一句预案。用 en caso de que 说明投影设备出故障时，你们怎么让参加者看到原定的阅读材料。",
+      "need": [
+       {
+        "re": "\\b[Ee]n\\s+caso\\s+de\\s+que\\b",
+        "label": "用 en caso de que 引出故障情况"
+       }
+      ],
+      "model": "En caso de que falle el proyector, repartiremos el texto impreso.",
+      "e": "falle el proyector 是可能发生的情况，repartiremos el texto impreso 说明替代办法。"
+     },
+     {
+      "t": "f",
+      "ev": "C",
+      "ctx": "社区排练室借用",
+      "q": "Los organizadores nos prestaron la sala con tal de que la ___ (dejar，nosotros，虚拟式过去时) limpia.",
+      "a": [
+       "dejáramos",
+       "dejásemos"
+      ],
+      "e": "借用发生在过去。条件的行为由 nosotros 完成，可用 dejáramos 或 dejásemos。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "地方电台节目预告",
+      "zh": "电台明天会播出这场辩论。请使用 emitir。",
+      "a": [
+       "La emisora emitirá el debate mañana.",
+       "Mañana la emisora emitirá el debate.",
+       "Mañana emitirá el debate la emisora.",
+       "La emisora emitirá mañana el debate.",
+       "La radio emitirá el debate mañana.",
+       "Mañana la radio emitirá el debate.",
+       "La emisora va a emitir el debate mañana.",
+       "Mañana la emisora va a emitir el debate.",
+       "La emisora emitirá este debate mañana.",
+       "Mañana se emitirá este debate por radio."
+      ],
+      "e": "emitir el debate 表示播出这场辩论。mañana 可以前置，用 emitirá 或 va a emitir 都可以表达计划。"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "铁路公司的接驳预案",
+      "q": "La empresa indicó que pondría autobuses en caso de que el último tren no ___ (salir，虚拟式过去时).",
+      "a": [
+       "saliera",
+       "saliese"
+      ],
+      "e": "公司当时交代，末班车不发车就调派接驳巴士。el último tren 为单数，用 saliera 或 saliese。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "共享工作间的工位安排",
+      "q": "同事想借用你的工位。用 con tal de que 或 con tal que 写一句回复，表示愿意把工位借给对方，并提出一个与你的安排有关的条件。",
+      "need": [
+       {
+        "re": "\\b[Cc]on\\s+tal\\s+(?:de\\s+)?que\\b",
+        "label": "用 con tal de que 或 con tal que 提出条件"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Cc]on\\s+tal\\s+de\\s+de\\s+que\\b",
+        "hint": "检查固定连词，删除重复的 de。"
+       }
+      ],
+      "model": "Te cederé mi mesa con tal de que me avises con un día de antelación.",
+      "e": "me avises con un día de antelación 表示“提前一天通知我”，是你同意让出工位的条件。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.4.2.4",
+   "title": "El recital seguirá en el patio a menos que llueva",
+   "goal": "读懂音乐学校公告中的默认安排和例外条件，并用四个例外连词及本课核心词写出清楚的通知。",
+   "pre": [
+    "es.3.3：虚拟式现在时及常用不规则变位",
+    "es.4.1：虚拟式过去时的 -ra 和 -se 形式",
+    "es.2.8.4、es.4.2.1：si 从句中的开放条件与较远的假设"
+   ],
+   "scope": "句型 B 用 a menos que／a no ser que 引出会改变默认安排的条件。句型 C 用 salvo que／excepto si 给规则列出例外，并比较两种结构的语气选择。词汇围绕活动公告、名额分配和退费。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 recital、cupo、devolución、trasladar、sorteo、acreditar"
+    },
+    {
+     "id": "B",
+     "can": "用 a menos que 或 a no ser que 写出会改变默认安排的条件，并选用合适的虚拟式时态"
+    },
+    {
+     "id": "C",
+     "can": "用 salvo que 或 excepto si 给规则列出例外，并按各自的结构选择语气"
+    }
+   ],
+   "core": [
+    "recital",
+    "cupo",
+    "devolución",
+    "trasladar",
+    "sorteo",
+    "acreditar"
+   ],
+   "gloss": [
+    "auditorio",
+    "localidad",
+    "boletín"
+   ],
+   "points": [
+    "a menos que 和 a no ser que 都可以译为「除非」，后面接虚拟式。当前安排可用 llueva。从过去的时间点转述当时尚未确定的情况，常用 lloviera 或 lloviese。",
+    "salvo que 引出条件性例外时接虚拟式。excepto si 沿用 si 条件从句的规则。开放条件可说 excepto si ya tiene entrada，较远的假设可说 excepto si vinieran más de cien personas。",
+    "先写出平常怎么安排，再找出哪种情况会让安排改变。Si no llueve, el recital seguirá en el patio. 可以改成 El recital seguirá en el patio a menos que llueva. 例外是「下雨」。",
+    "常用搭配有 celebrar un recital、reservar un cupo de veinte plazas、solicitar la devolución del importe、trasladar un acto al auditorio、adjudicar plazas por sorteo、acreditar que se está matriculado。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Si el patio ___ (estar) seco mañana, el acto se celebrará al aire libre.（用陈述式现在时）",
+     "a": [
+      "está"
+     ],
+     "e": "这里是明天有可能满足的开放条件，si 从句用 está。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«Pensaban que el acto empezaría a las ocho.» 这里的 empezaría 表示什么？",
+     "o": [
+      "他们当时预计活动八点开始",
+      "活动过去总在八点开始",
+      "他们已确认活动确实在八点开始"
+     ],
+     "a": 0,
+     "why": [
+      "从他们当时的时间点看，开始时间还在将来。",
+      "表示过去的惯例可以用 empezaba。",
+      "这句话只交代当时的预期。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "En aquel momento, preferíamos que la sesión ___ (empezar) a las seis.（用虚拟式过去时）",
+     "a": [
+      "empezara",
+      "empezase"
+     ],
+     "e": "从过去的时间点说当时的偏好，-ra 和 -se 两种形式都可以。"
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按周四发布的公告，户外场地在什么情况下会换掉？",
+     "o": [
+      "最新预报显示活动时段有雨",
+      "音乐学校把演出提前到周四",
+      "观众要求改到周日"
+     ],
+     "a": 0,
+     "why": [
+      "公告把预报显示演出时段有雨列为换场地的条件。",
+      "周四是公告发布时间，演出安排在周六。",
+      "公告讨论的是周六演出使用哪个场地。"
+     ],
+     "lines": [
+      [
+       "La escuela de música publicó el jueves en su boletín los detalles del recital del sábado.",
+       "音乐学校周四在简报上公布了周六音乐会的安排。"
+      ],
+      [
+       "El recital seguirá en el patio a menos que la última previsión anuncie lluvia para la hora del concierto. Si llueve, se celebrará en el auditorio a la misma hora.",
+       "音乐会仍将在庭院举行，除非最新预报显示演出时段有雨。如果下雨，音乐会将移到礼堂，时间照旧。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "在第一次会议上，哪件事可以让校方放弃原本考虑的换场计划？",
+     "o": [
+      "工作人员确认庭院可用",
+      "工作人员确认礼堂可用",
+      "工作人员要求更改演出日期"
+     ],
+     "a": 0,
+     "why": [
+      "确认庭院可用是 a no ser que 引出的例外。",
+      "会议提到的是确认庭院能否使用。",
+      "这段话谈的是选场地，未提出改期。"
+     ],
+     "lines": [
+      [
+       "En la primera reunión, la dirección pensaba trasladar el recital al auditorio a no ser que el personal confirmara que el patio estaba disponible.",
+       "第一次开会时，校方原本打算把音乐会移到礼堂，除非工作人员确认庭院可用。"
+      ],
+      [
+       "La confirmación llegó esa misma tarde, dos días antes de que se publicara el boletín.",
+       "工作人员当天下午就给出了确认，距离简报发布还有两天。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "三名本校学生中，谁符合这次抽签的条件？",
+     "o": [
+      "能证明已注册、手里还没有票的学生",
+      "能证明已注册、手里已经有票的学生",
+      "手里没有票、但无法证明已注册的学生"
+     ],
+     "a": 0,
+     "why": [
+      "这名学生能证明注册状态，也符合尚未持票的条件。",
+      "已有门票是公告明确列出的例外。",
+      "参加者还须证明自己已注册。"
+     ],
+     "lines": [
+      [
+       "La escuela reservará un cupo de veinte localidades para sus estudiantes. Las plazas se adjudicarán por sorteo.",
+       "学校为本校学生预留二十个座位，通过抽签分配。"
+      ],
+      [
+       "Podrá participar cualquier estudiante que acredite que está matriculado, salvo que ya tenga entrada.",
+       "凡能证明自己已注册的学生都可以参加，已持票者除外。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "假如演出改到礼堂，购票人已经凭票入场听了演出，能否按公告退费？",
+     "o": [
+      "不能，已经使用的票属于例外",
+      "可以，只要演出换了场地就能退",
+      "不能，因为礼堂开演时间不同"
+     ],
+     "a": 0,
+     "why": [
+      "excepto si 引出的正是已经用票的情形。",
+      "换场地后仍要看门票是否已经使用。",
+      "公告说换场后仍在原定时间开演。"
+     ],
+     "lines": [
+      [
+       "La escuela solo ofrecerá la devolución del importe si el recital cambia de sede.",
+       "只有音乐会更换场地，学校才会提供退费。"
+      ],
+      [
+       "En ese caso se admitirá la solicitud de devolución, excepto si la persona ya ha utilizado su entrada para asistir al recital.",
+       "如果换了场地，学校会受理退款申请，购票人已经凭票观看演出的情况除外。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «El recital seguirá en el patio a menos que la previsión anuncie lluvia» 中，哪一项是会改变默认安排的条件？",
+     "o": [
+      "天气预报显示有雨",
+      "天气预报显示无雨",
+      "换去礼堂后下雨"
+     ],
+     "a": 0,
+     "why": [
+      "a menos que 后面写的是改动安排的条件。",
+      "无雨时继续按户外演出安排执行。",
+      "公告把预报有雨作为决定是否换场的依据。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "比较 «salvo que ya tenga entrada» 和 «excepto si ya ha utilizado su entrada»。两处动词分别用了什么语气？",
+     "o": [
+      "tenga 是虚拟式，ha utilizado 是陈述式",
+      "两个都是虚拟式，因为都在说例外",
+      "两个都是陈述式，因为入场规则已经公布"
+     ],
+     "a": 0,
+     "why": [
+      "tenga 是虚拟式现在时，ha utilizado 是陈述式现在完成时。",
+      "两个短语都引出例外，具体语气由各自的结构决定。",
+      "规则已经公布这一事实与例外从句的语气选择是两回事。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "a menos que 和 a no ser que",
+     "ask": {
+      "t": "c",
+      "q": "El acto seguirá en el patio a no ser que ___ una tormenta.（haber）",
+      "o": [
+       "haya",
+       "hay",
+       "habrá"
+      ],
+      "a": 0,
+      "why": [
+       "haya 是虚拟式现在时。",
+       "hay 是陈述式现在时。",
+       "habrá 是陈述式将来时。"
+      ]
+     },
+     "body": [
+      "a menos que 和 a no ser que 都引出会改变主句结果的条件，后面接虚拟式。",
+      "从现在看还可能发生的例外，通常用虚拟式现在时。回到过去的计划，常用虚拟式过去时，-ra 和 -se 都可以。",
+      "先确定例外本身是肯定还是否定，再决定是否写 no。a menos que llueva 的例外是「下雨」，a menos que no haya público 的例外是「没有观众」。"
+     ],
+     "ex": [
+      [
+       "Mantendremos la fecha a menos que haya una tormenta.",
+       "我们会保留原定日期，除非遇到暴风雨。"
+      ],
+      [
+       "La dirección mantendría la fecha a no ser que el pianista pidiera un cambio.",
+       "校方当时会保留原定日期，除非钢琴演奏者提出改期。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "salvo que 和 excepto si",
+     "ask": {
+      "t": "f",
+      "q": "Se puede entrar, excepto ___ la sala ya está llena.（填条件连词）",
+      "a": [
+       "si"
+      ],
+      "e": "excepto si 把「场地已满」列为允许入场这条规则的例外。"
+     },
+     "body": [
+      "salvo que 在本课表示条件性例外，后面用虚拟式，如 salvo que la sala ya esté llena。",
+      "excepto si 沿用 si 的语气规则。把例外当成可能遇到的情况时，可以用陈述式现在时或现在完成时，即使主句说的是将来的事。",
+      "把例外当成较远的假设时，excepto si 也可以接虚拟式过去时，如 El salón sería suficiente excepto si vinieran más de cien personas。"
+     ],
+     "ex": [
+      [
+       "Podrán entrar, salvo que la sala ya esté llena.",
+       "他们可以进场，除非场地已经满了。"
+      ],
+      [
+       "Podrán entrar, excepto si la sala ya está llena.",
+       "他们可以进场，场地已经满了的情况除外。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "活动公告里的名额、凭证和退费",
+     "ask": {
+      "t": "c",
+      "q": "Las plazas se adjudicarán por ___. Un programa elegirá al azar entre las personas inscritas.",
+      "o": [
+       "sorteo",
+       "cupo",
+       "devolución"
+      ],
+      "a": 0,
+      "why": [
+       "随机选出参加者是抽签，搭配是 por sorteo。",
+       "cupo 表示为某一群体或活动划出的名额。",
+       "devolución 在本课表示退回已付的金额。"
+      ]
+     },
+     "body": [
+      "recital 是独奏、独唱或朗诵等演出。公告可写 celebrar un recital 或 trasladar el recital al auditorio。trasladar algo a un lugar 表示把活动或物品移到某处。",
+      "cupo 表示配额或名额，如 un cupo de veinte plazas。sorteo 是抽签，可用 por sorteo 说明名额怎么分配。",
+      "acreditar 是用凭证证明，可以接名词，也可以接 que 从句。devolución del importe 指退回款项。",
+      "只需读懂 auditorio（礼堂）、localidad（座位或票位）和 boletín（简报）。"
+     ],
+     "ex": [
+      [
+       "La escuela reservó un cupo de veinte plazas y las adjudicó por sorteo.",
+       "学校预留了二十个名额，并通过抽签分配。"
+      ],
+      [
+       "Para pedir la devolución del importe, basta con acreditar la compra.",
+       "申请退款只需出示购买凭证。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "La orquesta tocará en el patio a menos que ___.（llover）",
+     "o": [
+      "llueva",
+      "llueve",
+      "lloverá"
+     ],
+     "a": 0,
+     "why": [
+      "当前安排里的例外用虚拟式现在时 llueva。",
+      "llueve 是陈述式现在时。",
+      "即使下雨可能发生在未来，a menos que 后面也用虚拟式。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句与 «La inscripción seguirá abierta, excepto si se agotan las plazas» 意思相同？",
+     "o": [
+      "La inscripción seguirá abierta, salvo que se agoten las plazas.",
+      "La inscripción seguirá abierta, salvo que se agotarán las plazas.",
+      "La inscripción seguirá abierta, salvo que queden plazas."
+     ],
+     "a": 0,
+     "why": [
+      "两句都把名额用完列为停止报名的条件。",
+      "salvo que 引出条件性例外时，这里用 se agoten。",
+      "queden plazas 是「还有名额」，把例外反过来了。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "El plan era mantener el recital en el patio, a no ser que las temperaturas ___ (superar) los 35 grados.（用虚拟式过去时）",
+     "a": [
+      "superaran",
+      "superasen"
+     ],
+     "e": "计划立在过去，温度是当时待定的条件。主语 las temperaturas 是复数。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Se aceptan cambios, excepto si el comprador ya ___ (usar) la entrada.（用陈述式现在完成时）",
+     "a": [
+      "ha usado"
+     ],
+     "e": "excepto si 按 si 的规则引出开放条件，ha usado 表示门票已经用过。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si no llueve, el recital seguirá en el patio.",
+     "ins": "用 a menos que 改写，保持原意。",
+     "a": [
+      "El recital seguirá en el patio a menos que llueva.",
+      "A menos que llueva, el recital seguirá en el patio.",
+      "El recital seguirá en el patio, a menos que llueva.",
+      "Seguirá en el patio a menos que llueva."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+menos\\s+que\\b",
+       "label": "用 a menos que 引出例外"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+menos\\s+que\\s+llueve\\b",
+       "hint": "这里把下雨当成一个待定的例外，用 llueva。"
+      }
+     ],
+     "e": "原句说「不下雨就留在庭院」，改写时要把「下雨」写成例外。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El salón sería suficiente excepto si vendrían más de cien personas.",
+     "ins": "保留 excepto si，把来一百多人写成较远的假设。",
+     "a": [
+      "El salón sería suficiente excepto si vinieran más de cien personas.",
+      "El salón sería suficiente excepto si viniesen más de cien personas.",
+      "Excepto si vinieran más de cien personas, el salón sería suficiente.",
+      "Excepto si viniesen más de cien personas, el salón sería suficiente."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]xcepto\\s+si\\b",
+       "label": "保留 excepto si"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]xcepto\\s+si\\s+vendr[ií]an\\b",
+       "hint": "这句的条件式是主句的 sería。从句写 vinieran 或 viniesen。"
+      }
+     ],
+     "e": "这里用 sería 说假设下的结果，用 vinieran 或 viniesen 表示假设中的例外。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "拼出抽签公告中的一句话，先说明谁能参加，再写例外。",
+     "p": [
+      "Admitiremos a todos en el sorteo, ",
+      "salvo que ",
+      "ya tengan ",
+      "entrada."
+     ],
+     "a": "Admitiremos a todos en el sorteo, salvo que ya tengan entrada.",
+     "e": "主句说明所有人都能参加抽签，salvo que ya tengan entrada 把已经持票的人列为例外。tengan 是虚拟式现在时。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们将通过抽签分配十个名额。请用 cupo 和 sorteo。",
+     "a": [
+      "Asignaremos por sorteo un cupo de diez plazas.",
+      "Por sorteo, asignaremos un cupo de diez plazas.",
+      "Adjudicaremos un cupo de diez plazas mediante un sorteo.",
+      "Asignaremos diez cupos por sorteo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc]upos?\\b",
+       "label": "用 cupo 表示名额"
+      },
+      {
+       "re": "\\b[Ss]orteos?\\b",
+       "label": "用 sorteo 表示抽签"
+      }
+     ],
+     "e": "un cupo de diez plazas 表示共十个名额，por sorteo 说明分配方式。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "社区义卖",
+     "q": "写一句通知，说明义卖按原定时间开始，除非下雪。用 a menos que 或 a no ser que。",
+     "need": [
+      {
+       "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\b",
+       "label": "用本课的「除非」结构"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\s+nieva\\b",
+       "hint": "如果用 nevar，待定的降雪应写成 nieve。"
+      }
+     ],
+     "model": "La venta solidaria empezará a la hora prevista, a no ser que nieve."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "La directora explicó que no trasladarían el acto a no ser que las autoridades lo ___ (pedir).（用虚拟式过去时）",
+     "a": [
+      "pidieran",
+      "pidiesen"
+     ],
+     "e": "从 directora explicó 的时间点看，主管部门是否提出要求还未确定。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "工作人员说 «Hay que acreditar que estás matriculado». 哪个做法符合要求？",
+     "o": [
+      "出示能证明自己已注册的材料",
+      "告诉工作人员自己在哪里看到了公告",
+      "询问还有多少空位"
+     ],
+     "a": 0,
+     "why": [
+      "acreditar 表示用证据证明，这里要证明注册状态。",
+      "消息来源无法证明注册状态。",
+      "空位数量与注册证明是两件事。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "公司远程办公",
+     "q": "给同事写一句通知，说明平时可以居家办公，有现场培训时除外。用 salvo que 或 excepto si。",
+     "need": [
+      {
+       "re": "\\b(?:[Ss]alvo\\s+que|[Ee]xcepto\\s+si)\\b",
+       "label": "用 salvo que 或 excepto si 列出例外"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]xcepto\\s+si\\s+(?:no\\s+)?haya\\b",
+       "hint": "把培训当成可能遇到的情况时，可以写 excepto si hay，也可以写 salvo que haya。"
+      }
+     ],
+     "model": "Podemos trabajar desde casa, excepto si hay una formación presencial."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "出示学生证可以证明自己已注册。用 acreditar。",
+     "a": [
+      "Puedes acreditar la matrícula presentando el carné de estudiante.",
+      "Con el carné de estudiante puedes acreditar que estás matriculado.",
+      "El carné de estudiante sirve para acreditar la matrícula.",
+      "Con el carné de estudiante se puede acreditar la matrícula."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]credit",
+       "label": "用 acreditar 表示凭证证明"
+      }
+     ],
+     "e": "可以用 acreditar la matrícula，也可以用 acreditar que estás matriculado。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "No se devolverá el importe salvo que el recital cambie de sede.",
+     "ins": "用 excepto si 改写，保留动词 cambiar 和原意。",
+     "a": [
+      "No se devolverá el importe excepto si el recital cambia de sede.",
+      "No se devolverá el importe, excepto si el recital cambia de sede.",
+      "Excepto si el recital cambia de sede, no se devolverá el importe.",
+      "No se devolverá el importe excepto si cambia de sede."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]xcepto\\s+si\\b",
+       "label": "用 excepto si 写出退费例外"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ee]xcepto\\s+si\\s+(?:el\\s+recital\\s+)?cambie\\s+de\\s+sede\\b",
+       "hint": "这里是开放条件。换成 excepto si 后，用 cambia。"
+      }
+     ],
+     "e": "两句都说换场地才退费。salvo que 后用 cambie，excepto si 后用 cambia。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "看到 «Han trasladado el recital del patio al auditorio» 后，观众接下来应该去哪里？",
+     "o": [
+      "礼堂",
+      "庭院",
+      "售票处"
+     ],
+     "a": 0,
+     "why": [
+      "al auditorio 给出了改换后的地点。",
+      "del patio 表示原定地点。",
+      "这句没有通知观众去售票处。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "原定在户外演出，只有刮大风才改到室内。哪句可直接写在通知里？",
+     "o": [
+      "El acto seguirá al aire libre a menos que haga mucho viento.",
+      "El acto seguirá al aire libre a menos que no haga viento.",
+      "El acto seguirá al aire libre a no ser que hace mucho viento."
+     ],
+     "a": 0,
+     "why": [
+      "例外是刮大风，haga 用虚拟式。",
+      "加上 no 后，例外成了没有风。",
+      "例外的内容对了，这里须把 hace 改为 haga。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "插画市集公告",
+     "n": 3,
+     "prompt": "为周末插画市集写三条独立短讯。① 用 a menos que 或 a no ser que 说明市集在户外举行，除非下雨。② 用 salvo que 或 excepto si 说明进场无需预约，团体到访除外。③ 另写一条活动信息，使用 cupo、sorteo、recital 或 devolución 中的一个。",
+     "need": [
+      {
+       "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\b",
+       "label": "① 写出会改变户外安排的条件"
+      },
+      {
+       "re": "\\b(?:[Ss]alvo\\s+que|[Ee]xcepto\\s+si)\\b",
+       "label": "② 写出预约规则的例外"
+      },
+      {
+       "re": "\\b(?:[Cc]upos?|[Ss]orteos?|[Rr]ecital(?:es)?|[Dd]evoluci[oó]n(?:es)?)\\b",
+       "label": "③ 用一个指定的核心词写活动信息"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+no\\s+ser\\s+de\\s+que\\b",
+       "hint": "固定形式是 a no ser que，ser 和 que 之间无需加 de。"
+      },
+      {
+       "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\s+llueve\\b",
+       "hint": "这里用 llueva 表示尚未确定的降雨。"
+      }
+     ],
+     "model": "① La feria se celebrará al aire libre a menos que llueva.\n② Se podrá entrar sin reserva, excepto si se viene en grupo.\n③ El cupo del taller de ilustración es de doce personas."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈，修改刚写的三条短讯并重新提交。",
+     "check": [
+      "第①条把下雨写成会改变户外安排的条件，并用了虚拟式。",
+      "第②条让读者看懂团体需要预约。用了 salvo que 就检查虚拟式，用了 excepto si 就检查开放条件的陈述式。",
+      "第③条给出了独立的活动信息，核心词和意思相配。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "登山俱乐部会议纪要",
+     "q": "回顾上周一次会议。写一句说明俱乐部当时打算周六出发，除非有暴风雨预警。用 a menos que 或 a no ser que，从当时的时间点写预警。",
+     "need": [
+      {
+       "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\b",
+       "label": "用「除非」结构转述当时的计划"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\s+se\\s+anunciaba\\b",
+       "hint": "按过去的时间点写当时尚未确定的预警，可以用 se anunciara 或 se anunciase。"
+      }
+     ],
+     "model": "El club tenía previsto salir el sábado a menos que se anunciara una tormenta."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Para acceder al sorteo, basta con ___ la condición de estudiante mediante un certificado oficial.",
+     "o": [
+      "acreditar",
+      "trasladar",
+      "sortear"
+     ],
+     "a": 0,
+     "why": [
+      "acreditar la condición de estudiante 指用凭证证明学生身份。",
+      "trasladar 指移动地点、转移或传达，这里需要的是证明。",
+      "sortear 可指抽签分配，证书在这里用于证明资格。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "«La sala admite cambios de asiento, excepto si la sesión ya ha empezado.» 按规则，什么时候无法换座？",
+     "o": [
+      "活动已经开始时",
+      "活动还没开始时",
+      "有空座位时"
+     ],
+     "a": 0,
+     "why": [
+      "excepto si 后面的 ya ha empezado 给出了限制。",
+      "活动尚未开始时可以按默认规则办理。",
+      "空座位不是句中规定的例外。"
+     ],
+     "ev": "C"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "球队训练通知",
+     "q": "给队员写一句话，说明大家都可以参加训练，医生建议休息时除外。用 salvo que 或 excepto si。",
+     "need": [
+      {
+       "re": "\\b(?:[Ss]alvo\\s+que|[Ee]xcepto\\s+si)\\b",
+       "label": "明确列出训练规则的例外"
+      }
+     ],
+     "model": "Podéis entrenar, salvo que el médico os recomiende reposo."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "El plan era mantener abierta la inscripción a no ser que se agotaban las plazas.",
+     "ins": "改正例外从句的语气，保留原来的安排。也可以把例外从句放在句首。",
+     "a": [
+      "El plan era mantener abierta la inscripción a no ser que se agotaran las plazas.",
+      "El plan era mantener abierta la inscripción a no ser que se agotasen las plazas.",
+      "A no ser que se agotaran las plazas, el plan era mantener abierta la inscripción.",
+      "A no ser que se agotasen las plazas, el plan era mantener abierta la inscripción."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]\\s+no\\s+ser\\s+que\\b",
+       "label": "保留 a no ser que"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]\\s+no\\s+ser\\s+que\\s+se\\s+agotaban\\b",
+       "hint": "用 se agotaran 或 se agotasen 表示过去计划中尚未确定的例外。"
+      }
+     ],
+     "e": "se agotaban 是陈述式未完成过去时，这里要用虚拟式过去时。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "陶艺课停课通知",
+     "q": "写一句话通知已缴费的学员，他们可以申请全额退款。用 devolución。",
+     "need": [
+      {
+       "re": "\\b[Dd]evoluci[oó]n(?:es)?\\b",
+       "label": "用 devolución 表示退款"
+      }
+     ],
+     "model": "Puede solicitar la devolución íntegra del importe."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "El ___ del curso de natación es de doce personas.",
+      "o": [
+       "cupo",
+       "sorteo",
+       "recital"
+      ],
+      "a": 0,
+      "why": [
+       "cupo 表示课程能接收的人数。",
+       "sorteo 说明如何抽选学员，与人数上限含义不同。",
+       "recital 指一种演出。"
+      ],
+      "ev": "A",
+      "ctx": "游泳课程名额"
+     },
+     {
+      "t": "f",
+      "q": "La idea era hacer la visita el martes a menos que los guías ___ (estar) de huelga.（用虚拟式过去时）",
+      "a": [
+       "estuvieran",
+       "estuviesen"
+      ],
+      "e": "从当时的计划看，导游罢工是尚未确定的例外。",
+      "ev": "B",
+      "ctx": "博物馆导览预约"
+     },
+     {
+      "t": "free",
+      "q": "写一句会议室使用规则，说明可以自带饮料，所预订的会议室张贴禁饮标识时除外。用 salvo que 或 excepto si。",
+      "need": [
+       {
+        "re": "\\b(?:[Ss]alvo\\s+que|[Ee]xcepto\\s+si)\\b",
+        "label": "给自带饮料的规则列出例外"
+       }
+      ],
+      "model": "Se pueden llevar bebidas, excepto si la sala reservada tiene un cartel que lo prohíbe.",
+      "ev": "C",
+      "ctx": "会议室租用规则"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "zh": "音乐节通过抽签分配免费门票。用 sorteo。",
+      "a": [
+       "El festival asigna las entradas gratuitas por sorteo.",
+       "Las entradas gratuitas del festival se reparten por sorteo.",
+       "El festival reparte por sorteo las entradas gratuitas.",
+       "Por sorteo se asignan las entradas gratuitas del festival."
+      ],
+      "need": [
+       {
+        "re": "\\b[Ss]orteos?\\b",
+        "label": "用 sorteo 交代门票分配方式"
+       }
+      ],
+      "e": "asignar 或 repartir 都可以和 por sorteo 搭配。",
+      "ev": "A",
+      "ctx": "音乐节免费门票"
+     },
+     {
+      "t": "free",
+      "q": "写一句通知，说明步行通道将按时重开，除非检查时发现积水。用 a menos que 或 a no ser que。",
+      "need": [
+       {
+        "re": "\\b(?:[Aa]\\s+menos\\s+que|[Aa]\\s+no\\s+ser\\s+que)\\b",
+        "label": "用「除非」说明延期重开的条件"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Aa]\\s+no\\s+ser\\s+de\\s+que\\b",
+        "hint": "固定形式是 a no ser que。"
+       }
+      ],
+      "model": "El paso peatonal reabrirá a la hora prevista a no ser que se detecte agua acumulada.",
+      "ev": "B",
+      "ctx": "步行通道恢复开放"
+     },
+     {
+      "t": "f",
+      "q": "El bono sería suficiente, excepto si ___ (hacer, nosotros) más de cinco viajes en un día.（用虚拟式过去时表达较远的假设）",
+      "a": [
+       "hiciéramos",
+       "hiciésemos"
+      ],
+      "e": "本句把日行五次以上当作较远的假设。nosotros 的两个形式都要标重音。",
+      "ev": "C",
+      "ctx": "交通套票次数"
+     },
+     {
+      "t": "free",
+      "q": "写一句线上研讨会的报名规则，说明所有人都可以报名，名额已满时除外。用 salvo que。",
+      "need": [
+       {
+        "re": "\\b[Ss]alvo\\s+que\\b",
+        "label": "用 salvo que 写报名限制"
+       }
+      ],
+      "model": "Cualquiera puede inscribirse, salvo que se hayan agotado las plazas.",
+      "ev": "C",
+      "ctx": "线上研讨会报名"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.4.2.5",
+   "title": "Guardaron un lote por si acaso",
+   "goal": "读懂一则市场试行可归还餐盒的简报，并用 por si (acaso) 说明备用安排、用 sin que + 虚拟式说明流程中没有发生或无需发生的事。",
+   "pre": [
+    "es.3.3 的虚拟式现在时和 es.4.1 的虚拟式过去时，包括 -ra 与 -se 两套形式",
+    "es.2.8.4 的普通 si 条件句，以及 es.3.7.4 从过去的时间点转述安排"
+   ],
+   "scope": "以市场简报和工作短讯为语境，学习用 por si (acaso) 交代事先防备的情况，用 sin que 加虚拟式说明主句动作在缺少某种伴随动作或结果的情况下发生，并练习六个核心词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 depósito、recogida、incentivo、etiquetar、deterioro、reponer 及其常用搭配"
+    },
+    {
+     "id": "B",
+     "can": "用 por si (acaso) 说清楚预先采取了什么措施、所防备的情况是什么"
+    },
+    {
+     "id": "C",
+     "can": "用 sin que 加虚拟式说明未发生或无需发生的伴随情况，并按语境选择时态"
+    }
+   ],
+   "core": [
+    "depósito",
+    "recogida",
+    "incentivo",
+    "etiquetar",
+    "deterioro",
+    "reponer"
+   ],
+   "gloss": [
+    "adherir",
+    "lote",
+    "balance"
+   ],
+   "points": [
+    "por si (acaso) 引出采取预防措施时想到的一种可能。Dejaremos otra caja por si faltan envases. 把箱子留下是事先做的准备。",
+    "por si 后常用陈述式。说当前的安排，可以用 por si faltan envases。从过去回看，可以说 por si faltaban envases，也可以用虚拟式过去时 por si faltaran 或 por si faltasen envases。语境清楚时，por si acaso 可以单独说。",
+    "sin que 后用虚拟式。说当前或今后的流程，常用虚拟式现在时。叙述过去的流程，常用虚拟式过去时，如 pida → pidiera 或 pidiese。句中的虚拟式可以描述实际没有发生的动作。",
+    "同一个人做主句动作和未发生的动作时，常用 sin 加不定式，如 Salió sin avisar。把另一个人的动作说出来时，可以用 sin que，如 Salió sin que nadie lo notara。",
+    "常用搭配有 dejar un depósito、un punto de recogida、un incentivo para devolver los envases、etiquetar las cajas、signos de deterioro、reponer las existencias。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "用虚拟式现在时填空。Pon el aviso aquí para que todos lo ___ (ver).",
+     "a": [
+      "vean"
+     ],
+     "e": "这里说的是贴告示的目的，para que 后用虚拟式 vean。"
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "用简单条件式写出假设的结果。Si hubiera más espacio, el museo ___ (abrir) otra sala.",
+     "a": [
+      "abriría"
+     ],
+     "e": "条件用 hubiera，设想的结果用 abriría。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "原话是 «Hay dos cajas en el almacén»。把它放进以过去为时间参照的转述里，哪一句合适？",
+     "o": [
+      "La encargada dijo que habría dos cajas en el almacén.",
+      "La encargada dijo que había dos cajas en el almacén.",
+      "La encargada dijo que hubiera dos cajas en el almacén."
+     ],
+     "a": 1,
+     "why": [
+      "habría 可以表示从当时看将来会有两箱。",
+      "había 表示负责人说话时仓库里有两箱。",
+      "hubiera 是虚拟式，原话是在陈述箱子的数量。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "顾客在哪里可以拿回押金？",
+     "o": [
+      "只在最初买餐的摊位",
+      "在市场出口的统一窗口",
+      "在任意加入试行的摊位"
+     ],
+     "a": 2,
+     "why": [
+      "原文说的是 cualquier puesto adherido，购买地点没有限制后续归还地点。",
+      "这项试行通过参与的摊位办理押金退还。",
+      "交回餐盒时，任意参加试行的摊位都能退还押金。"
+     ],
+     "lines": [
+      [
+       "El mercado de San Telmo puso a prueba un sistema de envases retornables para la comida para llevar.",
+       "圣特尔莫市场试行了一套外带餐盒归还制度。"
+      ],
+      [
+       "Al comprar, cada cliente dejaba un depósito de dos euros, que recuperaba al entregar el envase en cualquier puesto adherido.",
+       "顾客购买时交两欧元押金，之后到任意加入试行的摊位交回餐盒，即可拿回押金。"
+      ],
+      [
+       "La idea era que la recogida formara parte de la compra habitual.",
+       "这项试行希望让餐盒回收成为日常购物的一部分。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于午餐时段的餐盒供应，简报交代了什么？",
+     "o": [
+      "有可能不够，所以事先留了一批",
+      "已经用完，所以临时买了一批",
+      "确定一直够用，所以把多余餐盒运走了"
+     ],
+     "a": 0,
+     "why": [
+      "简报交代的是预先留下的一批餐盒，以及这么做所防备的情况。",
+      "por si acaso faltaban 说的是担心会缺，文中没有报告已经用完。",
+      "留出一批备用餐盒是为了应对供应可能不足。"
+     ],
+     "lines": [
+      [
+       "Durante la primera semana, la encargada dejó un lote adicional en el almacén por si acaso faltaban envases a la hora del almuerzo.",
+       "第一周，负责人在库房多留了一批餐盒，以防午餐时段餐盒不够用。"
+      ],
+      [
+       "Los comerciantes etiquetaron las cajas por tamaños para poder reponer con rapidez los envases más solicitados.",
+       "商户给箱子贴了尺寸标签，以便迅速补上用量最大的几种餐盒。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "想拿回两欧元，顾客需要交回什么？",
+     "o": [
+      "写有姓名的登记表",
+      "带有标记的餐盒",
+      "最初付款的小票"
+     ],
+     "a": 1,
+     "why": [
+      "简报写明顾客无需表明身份。",
+      "bastaba con entregar el envase marcado 说明交回带标记的餐盒就够了。",
+      "简报只要求交回带标记的餐盒。"
+     ],
+     "lines": [
+      [
+       "El depósito servía de incentivo para devolver los envases.",
+       "押金起到了鼓励顾客归还餐盒的作用。"
+      ],
+      [
+       "El personal reintegraba el importe sin que el cliente tuviera que identificarse. Bastaba con entregar el envase marcado.",
+       "工作人员会退还押金，顾客无需表明身份。只要交回带有标记的餐盒就可以。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "简报最后提出接下来要观察什么？",
+     "o": [
+      "哪些尺寸的餐盒最贵",
+      "多少顾客愿意登记姓名",
+      "餐盒归还的比例能否保持稳定"
+     ],
+     "a": 2,
+     "why": [
+      "尺寸在简报中与补充餐盒有关，后续观察关注归还比例。",
+      "试行的退还流程无需登记身份。",
+      "观察接下来一个月的归还比例，可以看出这一比例能否保持稳定。"
+     ],
+     "lines": [
+      [
+       "Según el balance de la prueba, los envases con signos de deterioro se apartaron sin que se mezclaran con los que podían volver a usarse.",
+       "试行总结显示，有破损迹象的餐盒被单独放置，没有和可以继续使用的餐盒混在一起。"
+      ],
+      [
+       "El informe propone mantener los puntos de recogida y observar durante un mes si se mantiene la proporción de envases devueltos.",
+       "简报建议保留回收点，并用一个月来观察餐盒归还的比例能否保持稳定。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Dejó un lote adicional por si acaso faltaban envases» 中，哪件事在句子里已经确定发生？",
+     "o": [
+      "餐盒不够用",
+      "负责人留了一批备用餐盒",
+      "备用餐盒已经用完"
+     ],
+     "a": 1,
+     "why": [
+      "faltaban 出现在 por si acaso 从句里，表示预先考虑到的可能。",
+      "dejó 直接叙述已经采取的措施。",
+      "文中交代留有备用餐盒，没有交代是否动用了它们。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Se apartaron sin que se mezclaran con los demás» 中，se mezclaran 表达什么？",
+     "o": [
+      "分开放置时，没有出现混放",
+      "这批餐盒混放后才被挑出来",
+      "只要出现混放就会把餐盒挑出来"
+     ],
+     "a": 0,
+     "why": [
+      "se mezclaran 是虚拟式过去时，sin que 说明分开放置过程中没有发生什么。",
+      "句子肯定的是 se apartaron，混放是从句里未发生的情况。",
+      "句子在回顾实际做法，sin que 引出当时没有发生的事。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "por si (acaso) 交代事先防备的情况",
+     "ask": {
+      "t": "c",
+      "q": "«Dejaremos una caja extra por si faltan envases» 中，备用箱什么时候准备？",
+      "o": [
+       "确认餐盒短缺以后",
+       "在可能出现短缺之前"
+      ],
+      "a": 1,
+      "why": [
+       "por si 把短缺作为准备时想到的可能。",
+       "先留下备用箱，到了需要时就能用。"
+      ]
+     },
+     "body": [
+      "用 por si 加从句交代顾虑，意思接近「以防」「万一」。por si 和 por si acaso 都可以接从句。",
+      "常用陈述式，如眼下安排中的 faltan，或从过去回看的 faltaban。把过去的顾虑说成一种设想时，也可以用 faltaran 或 faltasen。",
+      "对方已经知道你担心什么时，可以单独用 por si acaso。si 不加重音，por si (acaso) 后直接接从句。"
+     ],
+     "ex": [
+      [
+       "He dejado otra caja junto al mostrador por si acaso faltan envases.",
+       "我在柜台旁多放了一箱，以防餐盒不够。"
+      ],
+      [
+       "Llevamos dos llaves por si alguna se perdiera durante el trayecto.",
+       "我们带了两把钥匙，以防路上丢了一把。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "sin que 加虚拟式说明没有发生的事",
+     "ask": {
+      "t": "f",
+      "q": "从过去的时间点叙述，用虚拟式过去时填空。Podían entregar el envase sin que nadie les ___ (pedir) el nombre.",
+      "a": [
+       "pidiera",
+       "pidiese"
+      ],
+      "e": "podían 把流程放在过去，sin que 后用 pidiera 或 pidiese。"
+     },
+     "body": [
+      "sin que 引出主句动作发生时没有出现、或者按安排无需出现的动作或结果。",
+      "从句用虚拟式。说当前或今后的安排，常用 pida、se mezcle 等现在时形式。回顾过去的做法，常用 pidiera、se mezclara 等过去时形式。",
+      "可以说 Salió sin avisar，两个动作都由离开的人承担。用 sin que nadie lo notara 时，从句另有主语 nadie。"
+     ],
+     "ex": [
+      [
+       "Colocaremos la mesa sin que se bloquee el paso.",
+       "我们会把桌子摆好，同时保证通道畅通。"
+      ],
+      [
+       "El personal devolvió el depósito sin que nadie tuviera que dar su nombre.",
+       "工作人员退回了押金，谁也不用报姓名。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "用搭配说明押金、回收和补货",
+     "ask": {
+      "t": "c",
+      "q": "Los clientes recuperan el dinero al entregar el envase. ¿Qué habían dejado al comprar?",
+      "o": [
+       "Un incentivo.",
+       "Un depósito.",
+       "Un deterioro."
+      ],
+      "a": 1,
+      "why": [
+       "incentivo 是促使人采取行动的激励，押金可以起到这种作用。",
+       "depósito 在这里指购买时先交、归还餐盒后能拿回的钱。",
+       "deterioro 指磨损、破损或状况变差。"
+      ]
+     },
+     "body": [
+      "dejar un depósito 指先交一笔押金，recuperar el depósito 指拿回押金。un incentivo para devolver los envases 指促使顾客归还餐盒的激励。",
+      "un punto de recogida 是回收点。etiquetar las cajas por tamaños 指按尺寸给箱子贴标签。",
+      "signos de deterioro 可以指裂缝或明显磨损。reponer los envases 指把用掉的餐盒补上。",
+      "认读三个词。puesto adherido 是加入计划的摊位，lote 是一批物品，balance 是对试行情况的总结。"
+     ],
+     "ex": [
+      [
+       "El depósito es un incentivo para entregar los envases en un punto de recogida.",
+       "押金能鼓励顾客把餐盒交到回收点。"
+      ],
+      [
+       "Antes de reponer los envases, etiquetamos las cajas y apartamos las piezas con signos de deterioro.",
+       "补充餐盒前，我们先给箱子贴标签，再把有破损迹象的餐盒挑出来。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "给值班人员的哪句留言明确表示「现在留一把钥匙，以防稍后需要」？",
+     "o": [
+      "Deja una llave en recepción por si hace falta más tarde.",
+      "Deja una llave en recepción sin que haga falta más tarde.",
+      "Deja una llave en recepción si sobra alguna."
+     ],
+     "a": 0,
+     "why": [
+      "por si 把稍后可能需要钥匙说成现在留钥匙的理由。",
+      "sin que 说明缺少某种伴随情况，这里需要交代留钥匙是为了防备什么。",
+      "si sobra alguna 把「还有多余的钥匙」作为执行这条指令的条件。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句适合用在昨天的交接简报里，说明交接完成时没人需要等候？",
+     "o": [
+      "Ayer completaron la entrega sin que nadie tuvo que esperar.",
+      "Ayer completaron la entrega sin que nadie tendría que esperar.",
+      "Ayer completaron la entrega sin que nadie tuviera que esperar."
+     ],
+     "a": 2,
+     "why": [
+      "tuvo 是简单过去时陈述式，sin que 引导的从句用虚拟式。",
+      "tendría 是条件式，这里在叙述交接时没有发生的事。",
+      "tuviera 是虚拟式过去时，和过去的交接相配。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "给今天的准备工作写便条，用陈述式现在时填空。Dejaremos dos cajas listas por si acaso ___ (faltar) envases.",
+     "a": [
+      "faltan"
+     ],
+     "e": "主语是复数 envases。faltan 把短缺作为眼下需要防备的一种可能。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "说明目前的做法，用虚拟式现在时填空。Podemos reponer los envases sin que la fila ___ (dejar) de avanzar.",
+     "a": [
+      "deje"
+     ],
+     "e": "sin que 后用虚拟式。主语 la fila 是单数，所以用 deje。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "La encargada reorganizó la recogida. Los vendedores no tuvieron que cerrar sus puestos.",
+     "ins": "用 sin que 合成一句，保留「商户无需关摊」的意思。",
+     "a": [
+      "La encargada reorganizó la recogida sin que los vendedores tuvieran que cerrar sus puestos.",
+      "La encargada reorganizó la recogida sin que los vendedores tuviesen que cerrar sus puestos.",
+      "La encargada reorganizó la recogida sin que tuvieran que cerrar sus puestos los vendedores.",
+      "La encargada reorganizó la recogida sin que tuviesen que cerrar sus puestos los vendedores.",
+      "Sin que los vendedores tuvieran que cerrar sus puestos, la encargada reorganizó la recogida.",
+      "Sin que los vendedores tuviesen que cerrar sus puestos, la encargada reorganizó la recogida."
+     ],
+     "e": "把 no tuvieron que 写成 sin que 后的 tuvieran que 或 tuviesen que。sin 已经表达「没有」。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Dejaremos una caja extra por si que faltan envases.",
+     "ins": "删掉多余的词，其余保持原样。",
+     "a": [
+      "Dejaremos una caja extra por si faltan envases."
+     ],
+     "e": "por si 后可以直接接 faltan envases，这里不加 que。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "回顾试行当天，用虚拟式过去时填空。Aquel día se repusieron los envases sin que el público ___ (notar) la pausa.",
+     "a": [
+      "notara",
+      "notase"
+     ],
+     "e": "主句回到试行当天，sin que 从句这里用 notara 或 notase。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 depósito 和 incentivo 翻译「这笔押金成了归还餐盒的一种激励」。",
+     "a": [
+      "El depósito se convirtió en un incentivo para devolver los envases.",
+      "El depósito llegó a ser un incentivo para devolver los envases.",
+      "El depósito pasó a ser un incentivo para devolver los envases.",
+      "El depósito se convirtió en un incentivo para la devolución de los envases.",
+      "El depósito pasó a ser un incentivo para la devolución de los envases."
+     ],
+     "e": "用 un incentivo para 加不定式或名词短语，说明鼓励的是什么行动。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "早市调查前的准备",
+     "q": "写一句话，用 por si (acaso) 说明你会多带一支笔，以防正在用的笔写不出来。",
+     "need": [
+      {
+       "re": "\\b[Pp]or\\s+si\\b",
+       "label": "用 por si (acaso) 交代带笔时防备的情况"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+si\\s+que\\b",
+       "hint": "por si 后直接接从句，删掉多余的 que。"
+      }
+     ],
+     "model": "Llevaré otro bolígrafo por si acaso el primero se queda sin tinta."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "用陈述式过去完成时写出卡车到达前已经完成的工作。Cuando llegó el camión, ya ___ (nosotros, etiquetar) todas las cajas.",
+     "a": [
+      "habíamos etiquetado"
+     ],
+     "e": "贴标签先完成，卡车随后到达，所以用 habíamos etiquetado。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "简报中的 «sin que el cliente tuviera que identificarse» 可以准确地改述成哪一句？",
+     "o": [
+      "No era necesario que el cliente se identificara.",
+      "Era necesario que el cliente se identificara antes de pagar.",
+      "El cliente tenía que identificarse en otro puesto."
+     ],
+     "a": 0,
+     "why": [
+      "两种表达都说明流程不要求顾客表明身份。",
+      "原句说顾客无需表明身份，没有把身份核实移到付款前。",
+      "原句取消的是表明身份这一步，没有改在别的摊位办理。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "图书馆试行延时开放",
+     "q": "为简报写一句，说明图书馆比平时关得晚，噪声没有打扰附近居民。用 sin que 加虚拟式。",
+     "need": [
+      {
+       "re": "\\b[Ss]in\\s+que\\b",
+       "label": "用 sin que 引出未发生的干扰"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]in\\s+que\\s+el\\s+ruido\\s+molest[oó](?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "hint": "回顾已经结束的试行时，sin que 后可用 molestara 或 molestase。"
+      }
+     ],
+     "model": "La biblioteca permaneció abierta hasta más tarde sin que el ruido molestara a los vecinos."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 etiquetar 和 recogida 翻译「为了便于回收，商户给箱子贴了标签」。",
+     "a": [
+      "Los comerciantes etiquetaron las cajas para facilitar la recogida.",
+      "Para facilitar la recogida, los comerciantes etiquetaron las cajas.",
+      "Para facilitar la recogida, etiquetaron las cajas.",
+      "Etiquetaron las cajas para facilitar la recogida.",
+      "Los comerciantes etiquetaron las cajas para que la recogida fuera más fácil.",
+      "Los comerciantes etiquetaron las cajas para que la recogida fuese más fácil."
+     ],
+     "e": "etiquetar las cajas 指给箱子贴标签。facilitar la recogida 指让回收更方便。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "La tienda devolvió el depósito sin que los clientes tuvieron que identificarse.",
+     "ins": "只改 sin que 从句里的动词变位。",
+     "a": [
+      "La tienda devolvió el depósito sin que los clientes tuvieran que identificarse.",
+      "La tienda devolvió el depósito sin que los clientes tuviesen que identificarse."
+     ],
+     "e": "回顾过去，sin que 后用虚拟式过去时 tuvieran 或 tuviesen。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "检查时发现几个餐盒有裂缝，还有几个变形了。哪句最适合记录这次检查的发现？",
+     "o": [
+      "Se ha fijado un nuevo punto de recogida.",
+      "Varios envases presentan signos de deterioro.",
+      "Ha aumentado el incentivo para devolver los envases."
+     ],
+     "a": 1,
+     "why": [
+      "这句记录新设了回收点。",
+      "裂缝和变形都可以写成 signos de deterioro。",
+      "这句记录归还餐盒的激励增加了。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "你要告诉摊主「多留一箱以防餐盒不够，顾客还餐盒时不用报姓名」。哪一组短讯表达准确？",
+     "o": [
+      "Guardaremos otra caja sin que falten envases. El cliente podrá devolverlos por si alguien le pide el nombre.",
+      "Guardaremos otra caja por si faltan envases. El cliente podrá devolverlos sin que nadie le pida el nombre.",
+      "Guardaremos otra caja por si faltan envases. El cliente podrá devolverlos sin que nadie le pide el nombre."
+     ],
+     "a": 1,
+     "why": [
+      "第一句要交代留箱时考虑到的可能，第二句要交代流程中省去的步骤。",
+      "por si 说明留箱防备什么，sin que nadie le pida 说明顾客无需报姓名。",
+      "第二句的 pide 是陈述式，sin que 后这里用 pida。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "市场工作群的三条短讯",
+     "n": 3,
+     "prompt": "给参加试行的摊主写三条可单独发送的西语短讯，每条一句。第一条用 por si (acaso) 写一项准备，交代这项准备防备什么。第二条用 sin que 加虚拟式，说明归还餐盒时哪一步可以省去。第三条用 depósito、recogida、incentivo 或 deterioro 中的一个词补充一条工作信息。",
+     "need": [
+      {
+       "re": "\\b[Pp]or\\s+si\\b",
+       "label": "第一条用 por si (acaso) 交代准备所防备的情况"
+      },
+      {
+       "re": "\\b[Ss]in\\s+que\\b",
+       "label": "第二条用 sin que 引出可省去的步骤"
+      },
+      {
+       "re": "\\b(?:[Dd]ep[oó]sitos?|[Rr]ecogidas?|[Ii]ncentivos?|[Dd]eterioros?)\\b",
+       "label": "第三条使用指定核心词中的一个"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+si\\s+que\\b",
+       "hint": "por si 后直接接从句。"
+      },
+      {
+       "re": "\\b[Ss]in\\s+que\\s+(?:hay|hubo|hab[ií]a)\\b",
+       "hint": "sin que 后用虚拟式，这里的 haber 可按时间改成 haya、hubiera 或 hubiese。"
+      },
+      {
+       "re": "\\b[Ss]in\\s+que\\s+nadie\\s+(?:(?:me|te|le|nos|os|les)\\s+)?pide\\b",
+       "hint": "sin que 后用虚拟式，把 pide 改成 pida。"
+      }
+     ],
+     "model": "Dejaremos otro lote por si acaso faltan envases al mediodía.\nEl público podrá devolver los envases sin que nadie le pida el nombre.\nEl depósito se recupera en cualquier puesto adherido."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈修改原来的三条短讯，再提交一次。",
+     "check": [
+      "第一条能看出准备会事先做好，也能看出要防备什么。",
+      "第二条写清楚哪一步可以省去，sin que 后的动词使用适合该时间的虚拟式。",
+      "第三条的核心词与所说的工作事项搭配得当。",
+      "每条短讯单独发出时，摊主也能明白要点。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "会议资料交接",
+     "q": "给同事写一句话，用 por si (acaso) 回顾昨天为什么多打印了一份资料。你当时担心有人打不开电子文件。",
+     "need": [
+      {
+       "re": "\\b[Pp]or\\s+si\\b",
+       "label": "用 por si (acaso) 说清多打印一份所防备的情况"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Pp]or\\s+si\\s+que\\b",
+       "hint": "por si 后直接接从句，删掉多余的 que。"
+      }
+     ],
+     "model": "Imprimí una copia más por si alguien no podía abrir el archivo digital."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "Acaban de llevarse el último envase limpio. Antes del siguiente turno hay que ___ las existencias.",
+     "o": [
+      "etiquetar",
+      "reponer",
+      "retirar"
+     ],
+     "a": 1,
+     "why": [
+      "etiquetar 指贴标签。货已用完，需要做的是补货。",
+      "reponer las existencias 指补充存货。",
+      "retirar 指撤下或拿走物品。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "只听到 «Guardé dos copias por si acaso»，能确定什么？",
+     "o": [
+      "说话人事先留了两份备用",
+      "说话人已经用掉了两份",
+      "说话人在确认需要后才留下两份"
+     ],
+     "a": 0,
+     "why": [
+      "guardé 说明已经留好，por si acaso 说明这样做是为了防备某种情况。",
+      "句子只交代留了两份，没交代后来是否用了它们。",
+      "por si acaso 说明留存时就考虑到了可能的需要。"
+     ]
+    },
+    {
+     "id": "e3",
+     "t": "free",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "ev": "C",
+     "ctx": "展厅试开放简报",
+     "q": "写一句，说明展厅开放期间没有出现拥挤。用 sin que 引出这项情况，并在从句里用无人称 haber 表达「出现」。",
+     "need": [
+      {
+       "re": "\\b[Ss]in\\s+que\\b[\\s\\S]*?\\b(?:[Hh]aya|[Hh]ubiera|[Hh]ubiese|[Hh]ubiere)\\b",
+       "label": "sin que 从句使用无人称 haber 的虚拟式"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Ss]in\\s+que\\s+(?:hay|hubo|hab[ií]a)\\b",
+       "hint": "sin que 后用虚拟式。回顾试开放时，可以用 hubiera 或 hubiese。"
+      }
+     ],
+     "model": "La sala abrió sin que hubiera aglomeraciones."
+    },
+    {
+     "id": "e4",
+     "t": "rw",
+     "sec": "exit",
+     "act": "改写",
+     "lv": "用",
+     "ev": "B",
+     "q": "La encargada guardó una segunda llave. Podía perder la primera.",
+     "ins": "用 por si (acaso) 合成一句，保留事先留着第二把钥匙的理由。",
+     "a": [
+      "La encargada guardó una segunda llave por si perdía la primera.",
+      "La encargada guardó una segunda llave por si acaso perdía la primera.",
+      "La encargada guardó una segunda llave por si perdiera la primera.",
+      "La encargada guardó una segunda llave por si acaso perdiera la primera.",
+      "La encargada guardó una segunda llave por si perdiese la primera.",
+      "La encargada guardó una segunda llave por si acaso perdiese la primera.",
+      "Guardó una segunda llave por si perdía la primera.",
+      "Guardó una segunda llave por si acaso perdía la primera.",
+      "Guardó una segunda llave por si perdiera la primera.",
+      "Guardó una segunda llave por si acaso perdiera la primera.",
+      "Guardó una segunda llave por si perdiese la primera.",
+      "Guardó una segunda llave por si acaso perdiese la primera.",
+      "Por si perdía la primera, la encargada guardó una segunda llave.",
+      "Por si acaso perdía la primera, la encargada guardó una segunda llave.",
+      "Por si perdiera la primera, la encargada guardó una segunda llave.",
+      "Por si acaso perdiera la primera, la encargada guardó una segunda llave.",
+      "Por si perdiese la primera, la encargada guardó una segunda llave.",
+      "Por si acaso perdiese la primera, la encargada guardó una segunda llave.",
+      "Por si perdía la primera, guardó una segunda llave.",
+      "Por si acaso perdía la primera, guardó una segunda llave.",
+      "Por si perdiera la primera, guardó una segunda llave.",
+      "Por si acaso perdiera la primera, guardó una segunda llave.",
+      "Por si perdiese la primera, guardó una segunda llave.",
+      "Por si acaso perdiese la primera, guardó una segunda llave."
+     ],
+     "e": "先留备用钥匙，以防之后丢掉第一把。从过去回看，可以用 perdía，也可以用 perdiera 或 perdiese。"
+    },
+    {
+     "id": "e5",
+     "t": "free",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "ev": "A",
+     "ctx": "器材租借点盘点",
+     "q": "写一句盘点记录，用 deterioro 说明为什么把一件或一批用品撤下。",
+     "need": [
+      {
+       "re": "\\b[Dd]eterioros?\\b",
+       "label": "用 deterioro 描述导致撤下用品的损坏或磨损"
+      }
+     ],
+     "model": "Retiramos varios cascos por el deterioro de las correas."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "社区档案库整理",
+      "q": "Para distinguir el material al abrir el armario, hay que ___ cada caja con el nombre de su contenido.",
+      "o": [
+       "reponer",
+       "etiquetar",
+       "retirar"
+      ],
+      "a": 1,
+      "why": [
+       "reponer 指补充用掉的物品。",
+       "etiquetar cada caja con el nombre de su contenido 指在每个箱子上贴标签，写明里面装的是什么。",
+       "retirar 指把箱子撤走。"
+      ]
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "出发前下载地图",
+      "q": "用陈述式现在时填空。Descarga el mapa por si acaso no ___ (haber) señal en el túnel.",
+      "a": [
+       "hay"
+      ],
+      "e": "下载地图是事先做的准备。por si acaso no hay señal 说明要防备的情况。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "旅行团提早离开旅馆",
+      "q": "用 sin que 加虚拟式写一句行程记录，说明旅行团清早出发，没有吵醒其他住客。",
+      "need": [
+       {
+        "re": "\\b[Ss]in\\s+que\\b",
+        "label": "用 sin que 引出未发生的情况"
+       }
+      ],
+      "model": "El grupo salió de madrugada sin que se despertaran los demás huéspedes."
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "社区旧电器回收",
+      "q": "El centro vecinal fijó un día de ___ para retirar los aparatos donados de los portales.",
+      "o": [
+       "deterioro",
+       "incentivo",
+       "recogida"
+      ],
+      "a": 2,
+      "why": [
+       "deterioro 描述物品状况变差。",
+       "incentivo 是为了鼓励某种行为而设置的激励。",
+       "un día de recogida 是安排集中收取物品的日子。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "山区校车的行前提醒",
+      "q": "写一句给驾驶员的提醒。用 por si (acaso) 请对方先记下备用路线，以防主路封闭。",
+      "need": [
+       {
+        "re": "\\b[Pp]or\\s+si\\b",
+        "label": "用 por si (acaso) 说明为何提前记下路线"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Pp]or\\s+si\\s+que\\b",
+        "hint": "por si 后直接接从句，删掉多余的 que。"
+       }
+      ],
+      "model": "Anote el itinerario alternativo por si cortan la carretera principal."
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "博物馆的新展厅简报",
+      "q": "El museo abrió la nueva sala. Los visitantes no tuvieron que pagar un suplemento.",
+      "ins": "用 sin que 合成一句，保留「参观者无需额外付费」的意思。",
+      "a": [
+       "El museo abrió la nueva sala sin que los visitantes tuvieran que pagar un suplemento.",
+       "El museo abrió la nueva sala sin que los visitantes tuviesen que pagar un suplemento.",
+       "El museo abrió la nueva sala sin que tuvieran que pagar un suplemento los visitantes.",
+       "El museo abrió la nueva sala sin que tuviesen que pagar un suplemento los visitantes.",
+       "Sin que los visitantes tuvieran que pagar un suplemento, el museo abrió la nueva sala.",
+       "Sin que los visitantes tuviesen que pagar un suplemento, el museo abrió la nueva sala."
+      ],
+      "e": "用 sin que 引出省去的付费步骤。回顾开放当天，可以用 tuvieran que 或 tuviesen que。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.4.2.6",
+   "title": "单元阅读 · ¿Y si hubiera nacido en otro país?",
+   "goal": "读懂一篇从出生地谈教育机会的评论，用本课核心词讨论教育经历，并用条件句区分假想的过去结果和延续到今天的影响。",
+   "pre": [
+    "es.4.2 第 1–5 课",
+    "虚拟式过去时、过去分词和简单条件式"
+   ],
+   "scope": "阅读一篇教育评论，综合复习本单元的条件、例外和预防表达。重点练习过去反事实条件句和过去条件指向现在结果的混合条件句。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在谈教育经历、机会差异和具体困难时用对 trayectoria、desigualdad、obstáculo。"
+    },
+    {
+     "id": "B",
+     "can": "用 si 加虚拟式过去完成时和条件式完成时，表达假想的过去条件及其过去结果。"
+    },
+    {
+     "id": "C",
+     "can": "用 si 加虚拟式过去完成时和简单条件式，表达假想的过去条件对现在的影响。"
+    }
+   ],
+   "core": [
+    "trayectoria",
+    "desigualdad",
+    "obstáculo"
+   ],
+   "gloss": [
+    "trayecto",
+    "bilingüe",
+    "azar"
+   ],
+   "points": [
+    "作者从学生画的一座桥想到自己的求学经历，再用校车方案说明，缩小教育机会差距可以从具体障碍入手。",
+    "trayectoria escolar 指一段求学经历，trayecto 指从一处到另一处的路程。常见搭配有 reducir la desigualdad 和 superar un obstáculo。",
+    "句型 B 设想过去条件和过去结果。Si hubiera crecido lejos de una escuela así, no habría estudiado en dos lenguas durante la primaria. 条件里的 hubiera 也可写成 hubiese。",
+    "句型 C 保留过去的假设，把结果放到现在。Si no hubiera aprendido la segunda lengua de niña, hoy me costaría más dar clase en ella. 条件分句也可放在结果后。",
+    "读方案时，先找常规安排，再辨认 en caso de que 引出的预案、siempre que 或 con tal de que 引出的前提、a menos que 引出的例外以及 por si 交代的防备理由。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«De disponer de más espacio, pondríamos otra mesa.» 中，哪一部分提出条件？",
+     "o": [
+      "De disponer de más espacio",
+      "pondríamos otra mesa",
+      "más espacio, pondríamos"
+     ],
+     "a": 0,
+     "why": [
+      "de 加不定式提出假设，意思相当于 si dispusiéramos de más espacio。",
+      "这部分在说假设成立后的结果。",
+      "这个片段跨过了条件和结果的分界。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "El curso seguirá en esta sala a no ser que ___ (haber) una avería.",
+     "a": [
+      "haya"
+     ],
+     "e": "a no ser que 引出尚未确定的例外，这里用虚拟式现在时 haya。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«Llevad una tarjeta por si el lector no reconoce el código del móvil.» 为什么建议带卡？",
+     "o": [
+      "带卡是为了让扫码器认出手机上的码。",
+      "扫码器可能认不出手机上的码，带卡可以备用。",
+      "只有先证实扫码失败，才需要带卡。"
+     ],
+     "a": 1,
+     "why": [
+      "带卡的作用是提供另一种选择。",
+      "por si 引出事先要防备的情况。",
+      "建议是在扫码前就把卡带上。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "学生画出的上学路线为什么让作者想到自己的求学经历？",
+     "o": [
+      "两人小时候走过同一座桥。",
+      "学生的母亲曾经教过作者。",
+      "一张图让作者看到，不同的出生地可能带来很不一样的上学条件。"
+     ],
+     "a": 2,
+     "why": [
+      "桥出现在学生的图上，作者的回忆由这张图引起。",
+      "学生提到的是母亲所在的村子。",
+      "作者从路程的差异想到，求学经历有多少取决于出生在哪里。"
+     ],
+     "lines": [
+      [
+       "En mi primer día como docente, pedí a mis alumnos que dibujaran el camino que hacían para llegar a clase.",
+       "第一天当老师时，我请学生画出自己上学的路线。"
+      ],
+      [
+       "Casi todos trazaron unas pocas calles, pero una alumna marcó dos pueblos y un puente.",
+       "几乎所有人只画了几条街，但有个女生标出了两个村子和一座桥。"
+      ],
+      [
+       "Me contó que en la aldea de su madre el trayecto hasta la escuela secundaria podía durar más de una hora.",
+       "她告诉我，在她母亲的村子，从家到中学有时要花一个多小时。"
+      ],
+      [
+       "Al mirar su dibujo, me pregunté cuánto había dependido del azar mi propia trayectoria escolar.",
+       "看着她的图，我想，自己的求学经历有多少取决于偶然。"
+      ],
+      [
+       "¿Y si hubiera nacido en otro país, en un lugar donde la escuela más cercana quedara al otro lado de un río?",
+       "要是我出生在另一个国家，那里最近的学校还在河对岸，又会怎样？"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按作者的设想，童年没有学第二种语言会给今天带来什么影响？",
+     "o": [
+      "如今用那门语言授课会更吃力。",
+      "如今她会每天花一个多小时到校。",
+      "如今她教的这所学校会取消双语课程。"
+     ],
+     "a": 0,
+     "why": [
+      "hoy me costaría más dar clase en ella 说明如今用那门语言教课会更费力。",
+      "往返路程是后面另一个假设。",
+      "作者在谈自己的授课能力。"
+     ],
+     "lines": [
+      [
+       "De niña, iba a pie a una escuela pública con un programa bilingüe.",
+       "小时候，我走路去一所开设双语课程的公立学校。"
+      ],
+      [
+       "Si hubiera crecido lejos de una escuela así, no habría estudiado en dos lenguas durante la primaria.",
+       "要是小时候住得离这种学校很远，我上小学时就不会用两种语言学习了。"
+      ],
+      [
+       "Y si no hubiera aprendido la segunda lengua de niña, hoy me costaría más dar clase en ella.",
+       "要是小时候没学第二种语言，我今天用它上课就会更吃力。"
+      ],
+      [
+       "Si ahora tuviera que recorrer esa distancia a diario, dedicaría menos tiempo a preparar mis clases.",
+       "要是我现在每天都得走那么远，就会少花一些时间备课。"
+      ],
+      [
+       "Un mapa no basta para explicar la desigualdad, pero permite ver un obstáculo que desde el aula suele pasar inadvertido.",
+       "一张地图解释不了教育机会为何不平等，却能让人看见一个坐在教室里常常察觉不到的障碍。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "按暂定方案，桥一旦封闭，校车会怎么走？",
+     "o": [
+      "先暂停服务，等首月试行结束。",
+      "改走山谷里的公路。",
+      "照常从桥边发车，只把时间提前。"
+     ],
+     "a": 1,
+     "why": [
+      "方案已经为封桥准备了另一条路。",
+      "en caso de que el puente se cierre 引出切换到山谷公路的条件。",
+      "提前到校是一些家庭提出的要求。"
+     ],
+     "lines": [
+      [
+       "Volví a mirar el mapa cuando el consejo escolar debatió la posibilidad de organizar una ruta de autobús.",
+       "校务委员会讨论能否开通一条校车线路时，我又看了看那张地图。"
+      ],
+      [
+       "De contar con una parada al otro lado del puente, el autobús acercaría la escuela a varias familias.",
+       "如果能在桥对岸设一个站点，有几户人家的孩子上学就会方便些。"
+      ],
+      [
+       "Algunas familias aceptarían la parada junto al puente siempre que hubiera un paso seguro, y otras se darían por satisfechas con tal de que el autobús llegara antes de la primera clase.",
+       "有些家庭只要有安全的通道，就愿意接受桥边设站。另一些家庭只要求校车在第一节课前到。"
+      ],
+      [
+       "En caso de que el puente se cierre, el autobús usará la carretera del valle, según el plan provisional.",
+       "按暂定方案，如果桥封闭，校车就走山谷里的公路。"
+      ],
+      [
+       "La parada se mantendrá junto al puente a menos que el primer mes de prueba revele un problema de seguridad.",
+       "站点会保留在桥边，除非试行的第一个月发现安全问题。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据最后一段，作者会怎样评价校车方案？",
+     "o": [
+      "只有所有学校开设相同的课程，校车才值得开。",
+      "开通校车就能解决当地所有教育机会差距。",
+      "校车能改善上学条件，学校教哪些语言仍需讨论。"
+     ],
+     "a": 2,
+     "why": [
+      "作者认为校车本身就可能缩小差距。",
+      "末段明确提出语言教学仍是一个待解决的问题。",
+      "末段既肯定了交通改善，也指出了课程方面还有问题。"
+     ],
+     "lines": [
+      [
+       "El consejo ha previsto unos minutos de margen por si hay retenciones en la carretera del valle.",
+       "委员会预留了几分钟，以防山谷公路堵车。"
+      ],
+      [
+       "Una familia debería poder elegir un centro sin que la duración del viaje decida por ella.",
+       "一个家庭应该能自己选择学校，别让路上花多少时间替它作决定。"
+      ],
+      [
+       "El autobús podría reducir la desigualdad dentro del distrito, aunque seguiría abierta la cuestión de qué lenguas se enseñan.",
+       "校车或许能缩小学区内的差距，但学校该教哪些语言，仍是一个有待讨论的问题。"
+      ],
+      [
+       "Pensar en el país donde pude haber nacido me lleva a mirar de otro modo el lugar donde enseño.",
+       "想到自己原本也可能出生在别的国家，我开始换个角度看我教书的地方。"
+      ],
+      [
+       "En el próximo mapa, me gustaría que el puente marcara un punto del camino y que vivir al otro lado dejara de condicionar toda una trayectoria escolar.",
+       "我希望在下一张地图上，桥只是路上的一个地点，而住在对岸也不会再左右一个人的整个求学经历。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «Si hubiera crecido lejos de una escuela así, no habría estudiado en dos lenguas durante la primaria» 中，哪部分是设想中的过去结果？",
+     "o": [
+      "小时候住得离这样的学校很远。",
+      "上小学时没有用两种语言学习。",
+      "现在用第二种语言授课更吃力。"
+     ],
+     "a": 1,
+     "why": [
+      "hubiera crecido 属于条件分句。",
+      "no habría estudiado 表达假想的结果，durante la primaria 把这个结果放在小学阶段。",
+      "这是文章下一句设想的现在结果。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«Y si no hubiera aprendido la segunda lengua de niña, hoy me costaría más dar clase en ella.» 条件和结果各落在哪个时期？",
+     "o": [
+      "条件和结果都落在童年。",
+      "条件落在现在，结果落在童年。",
+      "条件落在童年，结果落在现在。"
+     ],
+     "a": 2,
+     "why": [
+      "hoy 把授课受到的影响放到现在。",
+      "de niña 修饰的是学语言，指童年。",
+      "de niña 定位过去的条件，hoy 定位现在的结果。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 B · 过去条件和过去结果",
+     "ask": {
+      "t": "c",
+      "q": "昨天因雨取消了户外课。要设想昨天本来可以在室外上课，选哪句？",
+      "o": [
+       "Si no hubiera llovido ayer, habríamos dado la clase al aire libre.",
+       "Si no llueve mañana, daremos la clase al aire libre.",
+       "Si no hubiera llovido ayer, hoy estaría seco el patio."
+      ],
+      "a": 0,
+      "why": [
+       "条件和结果都指昨天。",
+       "这里谈的是明天仍然可能发生的情况。",
+       "这句设想的是昨天下雨对今天院子状态的影响。"
+      ]
+     },
+     "body": [
+      "先找已过去的事件，再用 si 加 hubiera 或 hubiese 等形式和过去分词设想另一种情况。",
+      "结果也在过去时，本课用 habría 等形式加过去分词。haber 按主语变位，分词保持原形。",
+      "条件在句首时，通常用逗号和结果分开。条件跟在结果后时，通常连写。"
+     ],
+     "ex": [
+      [
+       "Si hubiesen leído el plano, habrían entrado por la puerta principal.",
+       "要是他们看过平面图，就会从正门进来了。"
+      ],
+      [
+       "Habríamos visto el final si no hubiéramos salido antes.",
+       "要是我们没有提前离开，就看到结尾了。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "句型 C · 过去的改变会怎样影响今天",
+     "ask": {
+      "t": "f",
+      "q": "补出指向当前状态的形式。Si hubieras dormido más anoche, ahora ___ (tener, tú) más energía.",
+      "a": [
+       "tendrías"
+      ],
+      "e": "anoche 给出过去的条件，ahora 给出现在的结果，这里用简单条件式 tendrías。"
+     },
+     "body": [
+      "混合条件句可以把一个过去的假设和现在的结果连在一起。条件仍用 si 加虚拟式过去完成时。",
+      "用简单条件式表达当下可能有的能力、状态或做法。hoy、ahora、a estas alturas 可以明确结果的时间。",
+      "决定用哪种条件式时，先单独问自己结果发生在什么时候。"
+     ],
+     "ex": [
+      [
+       "Si hubiéramos tomado otro camino, ahora estaríamos al otro lado del río.",
+       "要是我们走了另一条路，现在就已经在河对岸了。"
+      ],
+      [
+       "Ahora podría leer el manual sin ayuda si hubiera estudiado italiano de joven.",
+       "要是我年轻时学过意大利语，现在就能自己读这本手册了。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "三个词写清教育机会",
+     "ask": {
+      "t": "c",
+      "q": "«La falta de una parada segura es un ___ para llegar al centro.» 选出能指出具体困难的词。",
+      "o": [
+       "trayectoria",
+       "obstáculo",
+       "desigualdad"
+      ],
+      "a": 1,
+      "why": [
+       "trayectoria 指一段经历或发展过程。",
+       "obstáculo 指妨碍做成某事的具体困难。",
+       "desigualdad 适合描述群体之间的机会差距。"
+      ]
+     },
+     "body": [
+      "trayectoria 指经历的发展过程，可说 trayectoria escolar 或 a lo largo de su trayectoria。说具体的路程用 trayecto。",
+      "desigualdad 可指机会或资源上的不平等，常见搭配是 reducir la desigualdad。",
+      "obstáculo 是阳性名词，可说 un obstáculo para acceder a la educación 或 superar un obstáculo。"
+     ],
+     "ex": [
+      [
+       "La falta de transporte fue un obstáculo durante su trayectoria escolar.",
+       "在她求学期间，交通不便是一个障碍。"
+      ],
+      [
+       "El programa busca reducir la desigualdad entre quienes pueden elegir centro y quienes solo tienen uno cerca.",
+       "这项计划旨在缩小两类人之间的机会差距，一类人可以选择学校，另一类人附近只有一所学校。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "写一则招募短讯。眼下人员不足，想说「要是现在有更多人，就能开第二个班」。选哪句？",
+     "o": [
+      "Si tenemos más gente, abriremos otro grupo.",
+      "Si hubiéramos tenido más gente el mes pasado, habríamos abierto otro grupo.",
+      "Si tuviéramos más gente, abriríamos otro grupo."
+     ],
+     "a": 2,
+     "why": [
+      "这句把人员增加当作仍有可能实现的条件。",
+      "这句回顾的是上个月没实现的条件和结果。",
+      "tuviéramos 设想眼下有更多人，abriríamos 给出相应结果。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "预案写的是「如果主入口打不开，就从侧门进」。哪句直接写出这一情况和对应措施？",
+     "o": [
+      "Entraremos por la puerta lateral a menos que falle la entrada principal.",
+      "En caso de que falle la entrada principal, entraremos por la puerta lateral.",
+      "Mantendremos libre la puerta lateral por si falla la entrada principal."
+     ],
+     "a": 1,
+     "why": [
+      "这里把主入口出问题写成走侧门的例外。",
+      "en caso de que 引出触发预案的情况。",
+      "这句说的是事先保持侧门畅通。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把「他们没看平面图」改成过去的假设。Si ___ (leer, ellos) el plano, habrían encontrado la salida.",
+     "a": [
+      "hubieran leído",
+      "hubiesen leído"
+     ],
+     "e": "用 hubieran 或 hubiesen 加过去分词 leído。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "补出「昨天本来会做什么」。Si hubiéramos recibido el aviso, ___ (hacer, nosotros) la visita ayer.",
+     "a": [
+      "habríamos hecho"
+     ],
+     "e": "结果在昨天，用条件式完成时 habríamos hecho。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si habríamos salido diez minutos antes, habríamos llegado a tiempo.",
+     "ins": "保留原意，改正 si 条件分句中的形式。",
+     "a": [
+      "Si hubiéramos salido diez minutos antes, habríamos llegado a tiempo.",
+      "Si hubiésemos salido diez minutos antes, habríamos llegado a tiempo.",
+      "Habríamos llegado a tiempo si hubiéramos salido diez minutos antes.",
+      "Habríamos llegado a tiempo si hubiésemos salido diez minutos antes.",
+      "Si nosotros hubiéramos salido diez minutos antes, habríamos llegado a tiempo.",
+      "Si nosotros hubiésemos salido diez minutos antes, habríamos llegado a tiempo."
+     ],
+     "e": "在这个过去反事实条件句里，si 分句用 hubiéramos 或 hubiésemos salido。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si hubieras reservado sitio ayer, habrías podido ver el ensayo de ayer.",
+     "ins": "保留昨天订位的假设，把结果改成「现在就能看排练」。",
+     "a": [
+      "Si hubieras reservado sitio ayer, ahora podrías ver el ensayo.",
+      "Si hubieses reservado sitio ayer, ahora podrías ver el ensayo.",
+      "Ahora podrías ver el ensayo si hubieras reservado sitio ayer.",
+      "Ahora podrías ver el ensayo si hubieses reservado sitio ayer.",
+      "Si ayer hubieras reservado sitio, podrías ver el ensayo ahora.",
+      "Si ayer hubieses reservado sitio, podrías ver el ensayo ahora.",
+      "Si tú hubieras reservado sitio ayer, ahora podrías ver el ensayo.",
+      "Si tú hubieses reservado sitio ayer, ahora podrías ver el ensayo."
+     ],
+     "e": "过去的条件继续用 hubieras 或 hubieses reservado。结果移到现在后，用 podrías ver。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "从 Si 开始，把设想中的过去条件和过去结果连成一句。",
+     "p": [
+      "Si ",
+      "hubiésemos anotado ",
+      "la dirección, ",
+      "habríamos encontrado ",
+      "el local."
+     ],
+     "a": "Si hubiésemos anotado la dirección, habríamos encontrado el local.",
+     "e": "Si hubiésemos anotado la dirección 提出过去的假设。逗号后的 habríamos encontrado el local 用条件式完成时表达假想的过去结果。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 obstáculo 表达「缺少电梯是一个障碍」。",
+     "a": [
+      "La falta de ascensor es un obstáculo.",
+      "La falta de un ascensor es un obstáculo.",
+      "No tener ascensor es un obstáculo.",
+      "Que no haya ascensor es un obstáculo.",
+      "Es un obstáculo no tener ascensor.",
+      "La ausencia de ascensor es un obstáculo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Oo]bst[áa]culos?\\b",
+       "label": "使用 obstáculo"
+      }
+     ],
+     "e": "用 un obstáculo 指一项具体困难。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "展览复盘",
+     "q": "用 si 写一句展览复盘，设想昨天若早点开门会有什么结果。条件里用 abrir，结果用条件式完成时。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 提出过去假设"
+      },
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+       "label": "条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Aa]bierto\\b",
+       "label": "用 abrir 的过去分词"
+      },
+      {
+       "re": "\\b[Hh]abr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "结果用条件式完成时"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\s+abrido\\b",
+       "hint": "abrir 的过去分词是 abierto。"
+      }
+     ],
+     "model": "Si hubiéramos abierto antes, más visitantes habrían visto el mural."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Si contáramos con un banco a la sombra, el recorrido sería más cómodo.",
+     "ins": "保持条件和结果的意思，用 de 加不定式改写。",
+     "a": [
+      "De contar con un banco a la sombra, el recorrido sería más cómodo.",
+      "El recorrido sería más cómodo de contar con un banco a la sombra.",
+      "De contar con un banco a la sombra, sería más cómodo el recorrido."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]e\\s+contar\\b",
+       "label": "用 de 加不定式"
+      }
+     ],
+     "e": "提案里可用 de contar con 把假设说得更简洁。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«El formulario se entrega en papel, salvo que el centro disponga de un sistema digital.» 哪个 excepto si 版本保留了同一个例外？",
+     "o": [
+      "El formulario se entrega en papel, excepto si el centro dispone de un sistema digital.",
+      "El formulario se entrega en papel, excepto si el centro no dispone de un sistema digital.",
+      "El formulario se entrega en línea, excepto si el centro dispone de un sistema digital."
+     ],
+     "a": 0,
+     "why": [
+      "有电子系统时可以例外，这里用 excepto si 加陈述式 dispone 表达开放条件。",
+      "这句把例外改成了没有电子系统。",
+      "这句把常规提交方式改成了线上提交。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "社区跑步队",
+     "q": "写一句训练复盘。用 si 设想上个月的做法发生改变，说明队员现在会具备什么。结果用 tener 的简单条件式。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 提出过去假设"
+      },
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+       "label": "条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Tt]endr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "现在的结果用 tener 的简单条件式"
+      }
+     ],
+     "model": "Si hubiéramos entrenado con regularidad el mes pasado, ahora tendríamos más resistencia."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 desigualdad 表达「这项措施缩小了城乡学校之间的差距」。",
+     "a": [
+      "Esta medida redujo la desigualdad entre las escuelas urbanas y rurales.",
+      "Esta medida ha reducido la desigualdad entre las escuelas urbanas y rurales.",
+      "La medida redujo la desigualdad entre las escuelas de la ciudad y las del campo.",
+      "Con esta medida se redujo la desigualdad entre los centros urbanos y los rurales.",
+      "Esta medida redujo las desigualdades entre los centros escolares urbanos y rurales."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]esigualdad(?:es)?\\b",
+       "label": "使用 desigualdad 或其复数"
+      }
+     ],
+     "e": "可用 reducir la desigualdad entre 表达缩小两类学校之间的差距。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El centro cede el aula si el grupo deja las mesas en su sitio.",
+     "ins": "把「归还桌子原位」明确写成借用教室的前提，用 siempre que 改写。",
+     "a": [
+      "El centro cede el aula siempre que el grupo deje las mesas en su sitio.",
+      "Siempre que el grupo deje las mesas en su sitio, el centro cede el aula.",
+      "El centro cede el aula siempre que deje las mesas en su sitio el grupo."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ss]iempre\\s+que\\b",
+       "label": "用 siempre que 引出前提"
+      },
+      {
+       "re": "\\b[Dd]eje\\b",
+       "label": "用虚拟式 deje"
+      }
+     ],
+     "e": "这里 siempre que 意为「只要」，deje 表示借用教室时须满足的前提。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«Una familia debería poder elegir un centro sin que la duración del viaje decida por ella.» 作者强调什么？",
+     "o": [
+      "只要旅途够长，家庭就会换学校。",
+      "家庭应当可以选学校，路程长短不应替它作决定。",
+      "家庭选学校是为了让路程变短。"
+     ],
+     "a": 1,
+     "why": [
+      "sin que 引出选择学校时希望排除的影响。",
+      "decida 的主语是 la duración del viaje，指路程长短左右选择。",
+      "句子谈的是选择权，后半部分交代希望避免的限制。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句最适合当作读后短评的结尾，同时点出交通措施的作用和仍待解决的问题？",
+     "o": [
+      "Cambiar el horario de las clases resolvería por sí solo la desigualdad.",
+      "Si hubiera crecido junto al puente, habría tenido exactamente la misma trayectoria.",
+      "La ruta podría facilitar la asistencia a clase, pero aún habría que discutir qué lenguas se enseñan."
+     ],
+     "a": 2,
+     "why": [
+      "说一种措施足以解决差距，忽略了文章提出的其他问题。",
+      "这句停留在个人经历，也没有评价校车方案。",
+      "前半句说明交通措施的作用，后半句指出语言教学仍待讨论。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "教育专栏读者留言",
+     "n": 3,
+     "prompt": "给这篇专栏写三句完整的西语留言。① 用 si 和条件式完成时，设想另一种童年教育条件和本会在过去发生的结果。② 再用 si 设想一个不同的过去，并用 poder 的简单条件式说明如今能做什么。③ 用 trayectoria、desigualdad、obstáculo 中至少一个词，评论现实中的教育机会。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 提出条件"
+      },
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+       "label": "过去条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Hh]abr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "过去结果用条件式完成时"
+      },
+      {
+       "re": "\\b[Pp]odr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "用 poder 的简单条件式写出现在的结果"
+      },
+      {
+       "re": "\\b(?:[Tt]rayectorias?|[Dd]esigualdad(?:es)?|[Oo]bst[áa]culos?)\\b",
+       "label": "至少用一个本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)|[Hh]abr[ií]a(?:s|mos|is|n)?)\\s+(?:abrido|escribido|ponido)\\b",
+       "hint": "作复合时态的分词时，用 abierto、escrito、puesto。"
+      }
+     ],
+     "model": "Si mi barrio hubiera tenido una escuela bilingüe, habría estudiado en dos lenguas durante la primaria. Si hubiera empezado antes, ahora podría leer textos más complejos en ambas lenguas. Para muchas familias, la distancia sigue siendo un obstáculo."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "结合反馈检查三句，在原输入框中修订并再次提交。",
+     "check": [
+      "第一句的两个分句都指向过去，结果用 habría 等形式加过去分词。",
+      "第二句的条件在过去，结果在现在，poder 用简单条件式。",
+      "第三句的核心词与想表达的意思相符，能指出一种经历、差距或具体障碍。",
+      "每句的条件和结果都能连成清楚的意思。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "图书馆读者服务复盘",
+     "q": "给图书馆读者服务小组写一句复盘。用 si、条件式完成时和 obstáculo，设想上周做了某项准备，本来可以怎样消除一个具体障碍。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 提出条件"
+      },
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+       "label": "条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Hh]abr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "结果用条件式完成时"
+      },
+      {
+       "re": "\\b[Oo]bst[áa]culos?\\b",
+       "label": "用 obstáculo 指具体困难"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)|[Hh]abr[ií]a(?:s|mos|is|n)?)\\s+(?:abrido|escribido|ponido)\\b",
+       "hint": "作复合时态的分词时，用 abierto、escrito、puesto。"
+      }
+     ],
+     "model": "Si hubiéramos puesto indicaciones en la entrada, habríamos eliminado un obstáculo para quienes venían por primera vez."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "简报说同一个学区里有的学生能上双语课，有的学生没有这个机会。哪个词最贴切地指这种机会差异？",
+     "o": [
+      "trayectoria",
+      "trayecto",
+      "desigualdad"
+     ],
+     "a": 2,
+     "why": [
+      "trayectoria 指个人或者机构的发展经历。",
+      "trayecto 指具体路程。",
+      "desigualdad 指机会或资源分配上的不平等。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "昨天忘记充电，平板在讲座中途关机。哪句恰当地设想了另一个昨天？",
+     "o": [
+      "Si cargamos la tableta, no se apagará durante la charla.",
+      "Si hubiéramos cargado la tableta, no se habría apagado durante la charla.",
+      "Si hubiéramos cargado la tableta, ahora podríamos usarla."
+     ],
+     "a": 1,
+     "why": [
+      "这句谈还可以充电的开放条件。",
+      "hubiéramos cargado 是过去的假设，no se habría apagado 是过去的假想结果。",
+      "这句把假想结果放到了现在。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "校刊人物简介",
+     "q": "用 trayectoria 写一句人物简介。写出这位人物的求学或职业经历中的一个阶段。",
+     "need": [
+      {
+       "re": "\\b[Tt]rayectorias?\\b",
+       "label": "用 trayectoria 描述一段经历"
+      }
+     ],
+     "model": "Su trayectoria profesional empezó en una escuela rural, donde enseñó durante cinco años."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "失物招领",
+     "q": "用 si 写一句，设想如果昨天及时赶到失物招领处，过去的结果会有什么不同。条件用 llegar，结果用条件式完成时。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 提出条件"
+      },
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+       "label": "条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Ll]legado\\b",
+       "label": "用 llegar 的过去分词"
+      },
+      {
+       "re": "\\b[Hh]abr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "结果用条件式完成时"
+      }
+     ],
+     "model": "Si hubiera llegado a tiempo ayer, habría encontrado mi bolso en el mostrador."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "服务台经验交流",
+     "q": "用 si 写一句，设想去年学过手语，如今在服务台就能做什么。结果用 poder 的简单条件式。",
+     "need": [
+      {
+       "re": "\\b[Ss]i\\b",
+       "label": "用 si 提出条件"
+      },
+      {
+       "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+       "label": "条件用虚拟式过去完成时"
+      },
+      {
+       "re": "\\b[Pp]odr[ií]a(?:s|mos|is|n)?\\b",
+       "label": "用 poder 的简单条件式写现在的能力"
+      }
+     ],
+     "model": "Si hubiera aprendido lengua de signos el año pasado, ahora podría atender directamente a quienes la usan."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ctx": "公共场所无障碍评估",
+      "ev": "A",
+      "q": "评估报告要点出「门前台阶妨碍轮椅使用者进入」这项具体困难。选哪句？",
+      "o": [
+       "El escalón es un obstáculo para quienes usan silla de ruedas.",
+       "El escalón resume la trayectoria de quienes usan silla de ruedas.",
+       "El escalón acorta el trayecto de quienes usan silla de ruedas."
+      ],
+      "a": 0,
+      "why": [
+       "un obstáculo para 指造成进入困难的具体阻碍。",
+       "trayectoria 指经历的发展过程。",
+       "acortar el trayecto 指缩短路程。"
+      ]
+     },
+     {
+      "t": "rw",
+      "ctx": "徒步活动复盘",
+      "ev": "B",
+      "q": "Si habríamos llevado el mapa, no nos habríamos perdido.",
+      "ins": "保持条件和结果都在过去，改正 si 从句。",
+      "a": [
+       "Si hubiéramos llevado el mapa, no nos habríamos perdido.",
+       "Si hubiésemos llevado el mapa, no nos habríamos perdido.",
+       "No nos habríamos perdido si hubiéramos llevado el mapa.",
+       "No nos habríamos perdido si hubiésemos llevado el mapa.",
+       "Si nosotros hubiéramos llevado el mapa, no nos habríamos perdido.",
+       "Si nosotros hubiésemos llevado el mapa, no nos habríamos perdido."
+      ],
+      "e": "用 hubiéramos 或 hubiésemos llevado 设想带了地图，结果保留 no nos habríamos perdido。"
+     },
+     {
+      "t": "free",
+      "ctx": "陶艺课学习反思",
+      "ev": "C",
+      "q": "用 si 写一句，设想此前多练习拉坯，如今就能做出什么样的陶器。结果用 poder 的简单条件式。",
+      "need": [
+       {
+        "re": "\\b[Ss]i\\b",
+        "label": "用 si 提出过去假设"
+       },
+       {
+        "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+        "label": "条件用虚拟式过去完成时"
+       },
+       {
+        "re": "\\b[Pp]odr[ií]a(?:s|mos|is|n)?\\b",
+        "label": "用 poder 的简单条件式写现在的能力"
+       }
+      ],
+      "model": "Si hubiera practicado más con el torno, hoy podría hacer piezas más finas."
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ctx": "电台人物简介",
+      "ev": "A",
+      "q": "用本课表示「职业经历」的核心词填空。Su ___ profesional abarca veinte años de trabajo en la radio.",
+      "a": [
+       "trayectoria"
+      ],
+      "e": "trayectoria profesional 指职业经历，这里概括了二十年的工作历程。"
+     },
+     {
+      "t": "tr",
+      "ctx": "社区电脑课程",
+      "ev": "A",
+      "zh": "用 desigualdad 表达「这门课有助于缩小获取信息的机会差距」。",
+      "a": [
+       "Este curso ayuda a reducir la desigualdad en el acceso a la información.",
+       "El curso contribuye a reducir la desigualdad en el acceso a la información.",
+       "Esta formación ayuda a reducir la desigualdad en el acceso a la información.",
+       "El curso ayuda a reducir las desigualdades en el acceso a la información.",
+       "Este curso contribuye a reducir las desigualdades en el acceso a la información."
+      ],
+      "need": [
+       {
+        "re": "\\b[Dd]esigualdad(?:es)?\\b",
+        "label": "使用 desigualdad 或其复数"
+       }
+      ],
+      "e": "la desigualdad en el acceso a la información 指获取信息的机会差距。"
+     },
+     {
+      "t": "free",
+      "ctx": "家庭聚餐复盘",
+      "ev": "B",
+      "q": "用 si 写一句，设想昨天若事先问过客人的饮食需求，昨天的饭菜安排会有什么不同。结果用条件式完成时。",
+      "need": [
+       {
+        "re": "\\b[Ss]i\\b",
+        "label": "用 si 提出过去假设"
+       },
+       {
+        "re": "\\b[Hh]ubi(?:era(?:s|is|n)?|[eé]ramos|ese(?:s|is|n)?|[eé]semos)\\b",
+        "label": "条件用虚拟式过去完成时"
+       },
+       {
+        "re": "\\b[Hh]abr[ií]a(?:s|mos|is|n)?\\b",
+        "label": "过去结果用条件式完成时"
+       }
+      ],
+      "model": "Si hubiéramos preguntado antes qué podían comer los invitados, habríamos preparado otro menú para la cena de ayer."
+     },
+     {
+      "t": "c",
+      "ctx": "乐队排练日志",
+      "ev": "C",
+      "q": "乐队上周没有定下曲目。哪句表达「要是上周就定好了曲目，现在就知道该排练什么」？",
+      "o": [
+       "Si elegimos las piezas esta semana, sabremos qué ensayar.",
+       "Si hubiéramos elegido las piezas la semana pasada, habríamos sabido qué ensayar aquel mismo día.",
+       "Si hubiéramos elegido las piezas la semana pasada, ahora sabríamos qué ensayar."
+      ],
+      "a": 2,
+      "why": [
+       "这句把条件放在本周，结果指以后。",
+       "aquel mismo día 把结果也放在过去。",
+       "la semana pasada 给出过去条件，ahora sabríamos 给出现在的假想结果。"
+      ]
+     }
+    ]
+   },
+   "read": {
+    "title": "¿Y si hubiera nacido en otro país?",
+    "lines": [
+     [
+      "En mi primer día como docente, pedí a mis alumnos que dibujaran el camino que hacían para llegar a clase.",
+      "第一天当老师时，我请学生画出自己上学的路线。"
+     ],
+     [
+      "Casi todos trazaron unas pocas calles, pero una alumna marcó dos pueblos y un puente.",
+      "几乎所有人只画了几条街，但有个女生标出了两个村子和一座桥。"
+     ],
+     [
+      "Me contó que en la aldea de su madre el trayecto hasta la escuela secundaria podía durar más de una hora.",
+      "她告诉我，在她母亲的村子，从家到中学有时要花一个多小时。"
+     ],
+     [
+      "Al mirar su dibujo, me pregunté cuánto había dependido del azar mi propia trayectoria escolar.",
+      "看着她的图，我想，自己的求学经历有多少取决于偶然。"
+     ],
+     [
+      "¿Y si hubiera nacido en otro país, en un lugar donde la escuela más cercana quedara al otro lado de un río?",
+      "要是我出生在另一个国家，那里最近的学校还在河对岸，又会怎样？"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "De niña, iba a pie a una escuela pública con un programa bilingüe.",
+      "小时候，我走路去一所开设双语课程的公立学校。"
+     ],
+     [
+      "Si hubiera crecido lejos de una escuela así, no habría estudiado en dos lenguas durante la primaria.",
+      "要是小时候住得离这种学校很远，我上小学时就不会用两种语言学习了。"
+     ],
+     [
+      "Y si no hubiera aprendido la segunda lengua de niña, hoy me costaría más dar clase en ella.",
+      "要是小时候没学第二种语言，我今天用它上课就会更吃力。"
+     ],
+     [
+      "Si ahora tuviera que recorrer esa distancia a diario, dedicaría menos tiempo a preparar mis clases.",
+      "要是我现在每天都得走那么远，就会少花一些时间备课。"
+     ],
+     [
+      "Un mapa no basta para explicar la desigualdad, pero permite ver un obstáculo que desde el aula suele pasar inadvertido.",
+      "一张地图解释不了教育机会为何不平等，却能让人看见一个坐在教室里常常察觉不到的障碍。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Volví a mirar el mapa cuando el consejo escolar debatió la posibilidad de organizar una ruta de autobús.",
+      "校务委员会讨论能否开通一条校车线路时，我又看了看那张地图。"
+     ],
+     [
+      "De contar con una parada al otro lado del puente, el autobús acercaría la escuela a varias familias.",
+      "如果能在桥对岸设一个站点，有几户人家的孩子上学就会方便些。"
+     ],
+     [
+      "Algunas familias aceptarían la parada junto al puente siempre que hubiera un paso seguro, y otras se darían por satisfechas con tal de que el autobús llegara antes de la primera clase.",
+      "有些家庭只要有安全的通道，就愿意接受桥边设站。另一些家庭只要求校车在第一节课前到。"
+     ],
+     [
+      "En caso de que el puente se cierre, el autobús usará la carretera del valle, según el plan provisional.",
+      "按暂定方案，如果桥封闭，校车就走山谷里的公路。"
+     ],
+     [
+      "La parada se mantendrá junto al puente a menos que el primer mes de prueba revele un problema de seguridad.",
+      "站点会保留在桥边，除非试行的第一个月发现安全问题。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "El consejo ha previsto unos minutos de margen por si hay retenciones en la carretera del valle.",
+      "委员会预留了几分钟，以防山谷公路堵车。"
+     ],
+     [
+      "Una familia debería poder elegir un centro sin que la duración del viaje decida por ella.",
+      "一个家庭应该能自己选择学校，别让路上花多少时间替它作决定。"
+     ],
+     [
+      "El autobús podría reducir la desigualdad dentro del distrito, aunque seguiría abierta la cuestión de qué lenguas se enseñan.",
+      "校车或许能缩小学区内的差距，但学校该教哪些语言，仍是一个有待讨论的问题。"
+     ],
+     [
+      "Pensar en el país donde pude haber nacido me lleva a mirar de otro modo el lugar donde enseño.",
+      "想到自己原本也可能出生在别的国家，我开始换个角度看我教书的地方。"
+     ],
+     [
+      "En el próximo mapa, me gustaría que el puente marcara un punto del camino y que vivir al otro lado dejara de condicionar toda una trayectoria escolar.",
+      "我希望在下一张地图上，桥只是路上的一个地点，而住在对岸也不会再左右一个人的整个求学经历。"
+     ]
+    ]
+   }
+  }
+ ]
+}

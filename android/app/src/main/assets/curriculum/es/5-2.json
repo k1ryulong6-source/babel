@@ -1,0 +1,5946 @@
+{
+ "id": "es.5.2",
+ "title": "文学阅读",
+ "goal": "在西语短篇中辨认对话发言者及第一人称叙述者的信息来源，复原倒叙中的事件次序并追踪第三人称视角切换，辨认自由间接引语和反讽，解释延展隐喻与物件含义的变化，并引用文本细节评估叙述的可靠性、提出开放式结局的两种解读。",
+ "lessons": [
+  {
+   "id": "es.5.2.1",
+   "title": "La última salida",
+   "goal": "读懂渡口短篇，结合对话破折号、叙述插语和称谓判断台词归属并引一句原文中的线索，再围绕停航决定判断第一人称叙述者的角色，区分其现场所见所闻与后来从别人那里得知的事。",
+   "pre": [
+    "es.1.2.1：识别 tú、usted 和常见称谓。",
+    "es.2.4.1、es.3.7.1：结合上下文辨认过去的动作、背景和先后关系。",
+    "es.3.7.4：读懂 «me contó que…» 一类转述，识别信息由谁提供。"
+   ],
+   "scope": "阅读以第一人称写成的短篇。B 练习用行首破折号划分话轮，结合叙述插语、称谓变化和回应确定发言者，并引用一处线索。C 练习先确定关键事件，再判断叙述者在该事件中是当事人还是见证者，分别交代亲历的信息与事后获知的信息。词汇产出集中在六个核心词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在短篇复述和阅读札记中用对 narrador、réplica、presenciar、divisar、aguardar、muelle。"
+    },
+    {
+     "id": "B",
+     "can": "判断省略说话动词的台词出自谁，并引用一处能支持归属的叙述插语、称谓或回应。"
+    },
+    {
+     "id": "C",
+     "can": "针对指定事件判断第一人称叙述者是当事人还是见证者，分别写清其亲历的信息和事后获知的信息。"
+    }
+   ],
+   "core": [
+    "narrador",
+    "réplica",
+    "presenciar",
+    "divisar",
+    "aguardar",
+    "muelle"
+   ],
+   "gloss": [
+    "embarcación",
+    "maniobra",
+    "madero"
+   ],
+   "points": [
+    "行首破折号标出新的发言段。台词中间的破折号可以引入叙述插语。先找出台词的边界，再结合人物动作、称谓和上下句判断是谁开口。",
+    "称谓指向被叫的人。两人交谈时，«don Elías» 和 «Alba» 交替出现，可以和问答关系相互印证。作答时可写 «Habla Alba, como indica el vocativo “don Elías”»。",
+    "判断第一人称叙述者的角色时，先写明针对哪件事。亲手完成关键行动是当事人的依据，现场看见或听见别人完成该行动是见证者的依据。叙述者也可能因事件受到影响。",
+    "用 «vio»、«oyó»、«presenció» 等词交代现场所见所闻，用 «supo por Alba»、«Alba le contó que…» 等表达交代后来获得的信息，并写明两种来源分别能说明什么。",
+    "核心搭配可记为 «el narrador en primera persona»、«una réplica breve»、«presenciar el cierre»、«divisar una luz»、«aguardar en el muelle»。认读词 embarcación 是船只，maniobra 指船只靠泊等操作，madero 指粗木料。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «Cuando llegué al embarcadero, el último barco ya había zarpado»。哪件事先发生？",
+     "o": [
+      "船离岸",
+      "我到达渡口",
+      "两件事同时发生"
+     ],
+     "a": 0,
+     "why": [
+      "«ya había zarpado» 把离岸放在到达之前。",
+      "«llegué» 给出判断先后的参照点。",
+      "«ya» 和过去完成时共同表明船先离岸。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «Pase, señora Ruiz»。这句话请谁进去？",
+     "o": [
+      "开口说话的人",
+      "鲁伊斯女士",
+      "鲁伊斯女士正在等待的人"
+     ],
+     "a": 1,
+     "why": [
+      "«Pase» 是说话人对听者发出的邀请。",
+      "逗号后的 «señora Ruiz» 是对听者的称呼。",
+      "称谓已经给出了受邀者。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «Lara me explicó que la ventanilla ya estaba cerrada»。句子把窗口已经关了这条消息归给谁？",
+     "o": [
+      "叙述中的“我”",
+      "一位身份不明的工作人员",
+      "拉拉"
+     ],
+     "a": 2,
+     "why": [
+      "«me» 表明“我”是听到解释的人。",
+      "这句话点出了提供解释的人。",
+      "«Lara» 是 «explicó» 的主语。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "谁能从小屋里查看坡道？",
+     "o": [
+      "等船的叙述者",
+      "船长埃利亚斯",
+      "一直在码头招呼乘客的阿尔芭"
+     ],
+     "a": 1,
+     "why": [
+      "叙述者此时在码头等候。",
+      "«desde la que Elías, el patrón, vigilaba la rampa» 交代了船长的位置和动作。",
+      "阿尔芭这一段在招呼乘客。"
+     ],
+     "lines": [
+      [
+       "Aguardaba en el muelle la última salida del transbordador. Tenía el billete doblado en cuatro y la impresión de que aquella embarcación no se movía desde hacía horas.",
+       "我在码头等最后一班渡船。船票在手里折了两折，我觉得那艘船好像几个小时都没动过。"
+      ],
+      [
+       "Elías, el patrón, vigilaba la rampa desde la caseta. Alba, su ayudante, iba de un extremo a otro del muelle, llamando por su nombre a los pasajeros que quedaban.",
+       "船长埃利亚斯在小屋里盯着坡道。助手阿尔芭在码头两端来回走动，喊着还在等船的乘客的名字。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "最后一班船停航时，码头上发生了什么？",
+     "o": [
+      "阿尔芭收走了叙述者的船票",
+      "叙述者走上了坡道",
+      "埃利亚斯放下了栏杆"
+     ],
+     "a": 2,
+     "why": [
+      "这一段写的是封住坡道入口。",
+      "埃利亚斯吩咐大家远离坡道。",
+      "插语 «Elías bajó la barrera» 直接写出了他的动作。"
+     ],
+     "lines": [
+      [
+       "—La última salida queda suspendida. —Elías bajó la barrera—. Que nadie se acerque a la rampa.",
+       "——最后一班停航。——埃利亚斯放下栏杆。——谁也别靠近坡道。"
+      ],
+      [
+       "De la embarcación solo alcancé a divisar la luz de popa. Seguí detrás de la barrera, con el billete en la mano, sin decir palabra.",
+       "船上我只望得见船尾那盏灯。我仍站在栏杆后面，手里捏着票，一句话也没说。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "对话对已经付过票款的乘客作了什么安排？",
+     "o": [
+      "第二天由阿尔芭退钱",
+      "当天改乘另一艘船",
+      "第二天凭原票直接登船"
+     ],
+     "a": 0,
+     "why": [
+      "«Mañana les devuelves el importe, Alba» 交代了退款时间和办理人。",
+      "这段对话只交代了票款的处理办法。",
+      "«devuelves el importe» 指退还票款。"
+     ],
+     "lines": [
+      [
+       "—¿Y los que ya han pagado, don Elías?",
+       "——那已经付过钱的人怎么办，埃利亚斯先生？"
+      ],
+      [
+       "—Mañana les devuelves el importe, Alba.",
+       "——明天你把钱退给他们，阿尔芭。"
+      ],
+      [
+       "La réplica puso fin a la conversación. Alba dobló la lista de pasajeros y la guardó en el bolsillo.",
+       "这句答话结束了对话。阿尔芭把乘客名单折起来，放进口袋。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "叙述者从哪里得知坡道出了什么问题？",
+     "o": [
+      "在码头透过栏杆看到的",
+      "第二天听阿尔芭讲的",
+      "从埃利亚斯宣布停航的话里听到的"
+     ],
+     "a": 1,
+     "why": [
+      "«Desde donde yo estaba, el agua ocultaba la parte baja de la rampa» 交代了现场的视线限制。",
+      "«Al día siguiente, Alba me contó que…» 交代了获得消息的时间和来源。",
+      "埃利亚斯宣布停航并让大家远离坡道，原因出现在阿尔芭后来的解释里。"
+     ],
+     "lines": [
+      [
+       "Al día siguiente, Alba me contó que, durante la maniobra de atraque, un madero había quedado encajado bajo la rampa.",
+       "第二天，阿尔芭告诉我，靠泊时有一根粗木料卡在了坡道下面。"
+      ],
+      [
+       "Desde donde yo estaba, el agua ocultaba la parte baja de la rampa. Había presenciado el cierre del paso con el billete todavía en la mano.",
+       "从我当时站的地方看过去，水遮住了坡道的下半截。通道封上时，我就在场，票还捏在手里。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "谁问了已付款的乘客怎么办？哪项理由最充分？",
+     "o": [
+      "阿尔芭，因为 «don Elías» 指向她的听者，下一段的 «Alba» 又转而称呼她",
+      "埃利亚斯，因为 «don Elías» 出现在问句末尾",
+      "叙述者，因为他的船票已经买好了"
+     ],
+     "a": 0,
+     "why": [
+      "两处称谓分别指向对方，退款的答话也接上了阿尔芭的问题。",
+      "句末的称谓标出被叫的人。",
+      "船票说明叙述者也是乘客，前文 «sin decir palabra» 交代了他没有开口。"
+     ],
+     "lines": [
+      [
+       "Seguí detrás de la barrera, con el billete en la mano, sin decir palabra.",
+       "我仍站在栏杆后面，手里捏着票，一句话也没说。"
+      ],
+      [
+       "—¿Y los que ya han pagado, don Elías?",
+       "——那已经付过钱的人怎么办，埃利亚斯先生？"
+      ],
+      [
+       "—Mañana les devuelves el importe, Alba.",
+       "——明天你把钱退给他们，阿尔芭。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "以“埃利亚斯宣布停航并放下栏杆”为关键事件，哪份阅读笔记准确？",
+     "o": [
+      "叙述者是当事人，他和埃利亚斯一起下令停航",
+      "叙述者是见证者，他亲眼看见木料卡住坡道，第二天才听说通道被封",
+      "叙述者是见证者，他在场目睹通道被封，第二天从阿尔芭处得知木料卡在坡道下"
+     ],
+     "a": 2,
+     "why": [
+      "叙述者拿着票留在栏杆后，宣布停航的是埃利亚斯。",
+      "这份笔记把现场见到的情况和事后听说的情况对调了。",
+      "这份笔记把叙述者的角色落实到停航事件，并为两条信息分别标出了来源。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用破折号、动作和称谓认出台词的说话者",
+     "ask": {
+      "t": "c",
+      "q": "读 «—Por aquí. —Alicia apartó el banco.» 哪处最直接地支持把 «Por aquí» 归给阿莉西亚？",
+      "o": [
+       "动作 «Alicia apartó el banco» 和她指引方向的话紧接在同一发言段里",
+       "«aquí» 是地点副词",
+       "句中有两道破折号，所以有两个人开口"
+      ],
+      "a": 0,
+      "why": [
+       "她挪开长凳的动作正好配合现场指引。",
+       "地点副词说明指引的内容。",
+       "第二道破折号引入了叙述者写的人物动作。"
+      ]
+     },
+     "body": [
+      "行首破折号引出台词。同段的另一道破折号可以把台词转入叙述；如果同一人的台词接着往下说，插语由成对的破折号标出。",
+      "插语里的动作可以帮助确认说话者。要看动作与台词如何衔接，也要留意插语是否在描写旁人的反应。",
+      "在两人对话里，把称谓先连到听话人，再用下一轮的回应核对。写阅读答案时，引用能支持判断的最短原文，如 «doña Inés»。"
+     ],
+     "ex": [
+      [
+       "—Ya puede pasar. —Celia retiró el cordón—. Procure no rozar la pared.",
+       "——您可以进去了。——塞莉娅移开隔离绳。——请尽量别碰到墙。"
+      ],
+      [
+       "—¿Me deja acompañarla, doña Inés?\n—Si puedes llevar el cesto, Bruno.",
+       "——伊内斯夫人，我可以陪您去吗？\n——布鲁诺，你能拿篮子就来吧。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "以关键事件为准判断叙述者，并标出消息来源",
+     "ask": {
+      "t": "c",
+      "q": "读 «Yo entregué el sobre. Al día siguiente me explicaron por qué lo habían devuelto»。就交出信封这件事而言，叙述者是什么角色？",
+      "o": [
+       "见证者，因为他后来听到了别人的解释",
+       "当事人，因为交出信封的是他",
+       "无法判断，因为退回信封的原因一开始不清楚"
+      ],
+      "a": 1,
+      "why": [
+       "后来听来的解释涉及退信的原因。",
+       "«Yo entregué» 直接写出叙述者完成了交付。",
+       "判断交付时的角色，已经有 «entregué» 作为依据。"
+      ]
+     },
+     "body": [
+      "先圈定关键事件，如“交出信封”“放下栏杆”“取走钢琴”。同一个叙述者在不同事件中的角色可能变化。",
+      "把叙述者现场参与、看见或听见的内容写下来，再另列后来由某人、书信或记录提供的信息。",
+      "判断时保留信息的边界。«Oí que cerraban el paso» 可以证明他听到封路的消息；封路的理由要看文中另给了什么线索。"
+     ],
+     "ex": [
+      [
+       "Vi cómo retiraban el piano. Al día siguiente, la conserje me contó que lo habían vendido.",
+       "我看见他们把钢琴搬走。第二天，门房告诉我钢琴已经卖了。"
+      ],
+      [
+       "Fui yo quien entregó el sobre. El motivo de la devolución lo supe una semana después, por la destinataria.",
+       "信封是我交出去的。一周后，收件人告诉我它为什么被退回。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "复述现场和对话时常用的六个词",
+     "ask": {
+      "t": "c",
+      "q": "选出能表示“远远看见”的动词。 «Desde la loma alcancé a ___ el muelle.»",
+      "o": [
+       "aguardar",
+       "presenciar",
+       "divisar"
+      ],
+      "a": 2,
+      "why": [
+       "«aguardar» 表示等候。",
+       "«presenciar» 常接现场目睹的事件，如 «presenciar un cierre»。",
+       "«divisar el muelle» 表示从远处望见码头。"
+      ]
+     },
+     "body": [
+      "«narrador» 指讲故事的声音，如 «un narrador en primera persona»。«réplica» 在对话里指对上一句的回应，如 «una réplica seca»。",
+      "«presenciar el cierre» 指在现场目睹通道被封。«divisar una luz» 指远远看见灯光。两者都可直接接所见的对象。",
+      "«aguardar» 表示等待，可说 «aguardar en el muelle» 或 «aguardar la salida»。«muelle» 在这篇短文里指码头。"
+     ],
+     "ex": [
+      [
+       "El narrador presenció el cierre del paso y recuerda la última réplica de Elías.",
+       "叙述者亲眼见到通道被封，还记得埃利亚斯最后那句答话。"
+      ],
+      [
+       "Aguardábamos en el muelle cuando divisamos una luz al otro lado del río.",
+       "我们正在码头等候，忽然望见河对岸的一盏灯。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句适合表达“叙述者在现场亲眼见证了通道关闭的过程”？",
+     "o": [
+      "El narrador aguardó junto al paso.",
+      "El narrador presenció el cierre del paso.",
+      "El narrador divisó el paso desde la orilla opuesta."
+     ],
+     "a": 1,
+     "why": [
+      "这句交代的是他等候的位置。",
+      "«presenció» 带出他亲眼目睹的事件 «el cierre del paso»。",
+      "这句写的是他远远看见通道。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "这段里谁提出要先进去？",
+     "o": [
+      "薇达尔女士",
+      "正在叙述的人",
+      "伊雷内"
+     ],
+     "a": 2,
+     "why": [
+      "«señora Vidal» 是被请求的人。",
+      "这里的叙述交代了一个紧接台词的动作。",
+      "«Irene se quitó la gorra» 配合她提出请求，称谓也指向另一方。"
+     ],
+     "lines": [
+      [
+       "—¿Me deja entrar primero, señora Vidal? —Irene se quitó la gorra.",
+       "——您让我先进去好吗，薇达尔女士？——伊雷内摘下帽子。"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "校订 «Desde la loma divisé de la torre»，只删掉多余的介词。 «Desde la loma divisé ___ torre.»",
+     "a": [
+      "la"
+     ],
+     "e": "«divisar» 在这里直接接宾语 «la torre»。句首的 «Desde la loma» 交代观察地点。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "校订读书笔记里的 «una réplica indignado»。 «Una réplica ___.»",
+     "a": [
+      "indignada"
+     ],
+     "e": "«réplica» 是阴性单数，修饰它的形容词也用阴性单数。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "当时只有玛尔塔和胡利安先生在说话。\n—¿Traigo otro, don Julián?\n—¿Para qué, Marta?\n读书笔记写成了 «La primera pregunta es de Julián»。改成一句准确的西语，并逐字引用第一句的完整称谓。",
+     "a": [
+      "Marta formula la pregunta, como muestra el vocativo «don Julián».",
+      "Por el vocativo «don Julián», sabemos que pregunta Marta."
+     ],
+     "need": [
+      {
+       "re": "\\b[Mm]arta\\b",
+       "label": "把第一句归给玛尔塔"
+      },
+      {
+       "re": "\\b[Dd]on\\s+[Jj]uli[áa]n\\b",
+       "label": "引用第一句的完整称谓"
+      }
+     ],
+     "e": "«don Julián» 指向被问的人。只有两人交谈，提问者就是玛尔塔。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "叙述者的复述误写成 «Vi que un madero se había encajado bajo la rampa»。改写这句话，说明实际的消息来源，保留 Alba 和 madero。",
+     "a": [
+      "Alba me contó que un madero se había atascado bajo la rampa.",
+      "Supe por Alba que se había encajado un madero bajo la rampa.",
+      "Lo del madero encajado bajo la rampa me lo contó Alba.",
+      "Que un madero se había quedado encajado bajo la rampa lo supe por Alba."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]lba\\b",
+       "label": "保留消息来源阿尔芭"
+      },
+      {
+       "re": "\\b[Mm]adero\\b",
+       "label": "保留关于木料的信息"
+      }
+     ],
+     "e": "叙述者得知木料卡在坡道下，是因为阿尔芭后来告诉了他。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "原笔记把封住通道和停航原因都写成了亲眼所见。重排片段，把两种来源各自交代清楚。",
+     "p": [
+      "Presencié ",
+      "el cierre, ",
+      "y su causa ",
+      "la supe ",
+      "por Alba."
+     ],
+     "a": "Presencié el cierre, y su causa la supe por Alba.",
+     "e": "«Presencié» 对应现场见到的关闭过程，«la supe por Alba» 交代停航原因的来源。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我在码头等候。用 aguardar 和 muelle 写一句西语。",
+     "a": [
+      "Aguardé en el muelle.",
+      "Yo aguardé en el muelle.",
+      "En el muelle aguardé.",
+      "Aguardaba en el muelle.",
+      "En el muelle aguardaba yo.",
+      "He aguardado en el muelle."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]guard",
+       "label": "用 aguardar 表达等候"
+      },
+      {
+       "re": "\\b[Mm]uelle\\b",
+       "label": "用 muelle 表示码头"
+      }
+     ],
+     "e": "«en el muelle» 说明等候的位置。叙述一次完成的等候可用 «aguardé»，描写当时的情形可用 «aguardaba»。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "面包房短篇",
+     "q": "面包房里只剩师傅多洛雷斯和学徒阿尔玛。\n—¿Lo dejo aquí, maestra? —Alma se sacudió la harina del delantal.\n用一句西语写出谁在说话。请写出人名，并逐字引用称谓或完整的叙述插语。",
+     "need": [
+      {
+       "re": "\\b[Aa]lma\\b",
+       "label": "写出说话人的名字"
+      },
+      {
+       "re": "\\b(?:[Mm]aestra|[Aa]lma\\s+se\\s+sacudi[óo]\\s+la\\s+harina\\s+del\\s+delantal)\\b",
+       "label": "引用称谓或完整插语"
+      }
+     ],
+     "model": "La intervención es de Alma, que llama «maestra» a Dolores.",
+     "e": "«maestra» 指向师傅多洛雷斯，同段的插语也把现场动作归给阿尔玛。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "给校样 «El narrador fue testigo la clausura» 补上漏掉的介词。 «El narrador fue testigo ___ la clausura.»",
+     "a": [
+      "de"
+     ],
+     "e": "用 «ser testigo de + 事件» 说明亲历了哪件事。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "这份日记的叙述者就“交出名单”而言是什么角色？",
+     "o": [
+      "当事人，因为交名单是自己做的事",
+      "见证者，因为评委会签字是听别人讲的",
+      "见证者，因为句中出现了 «en mi presencia»"
+     ],
+     "a": 0,
+     "why": [
+      "«Entregué» 把交名单的动作归给叙述者。",
+      "评委会签字是另一件事，了解这件事的方式可以单独判断。",
+      "«en mi presencia» 限定的是签字，并处在否定范围内。"
+     ],
+     "lines": [
+      [
+       "Entregué la lista en mano. El jurado no firmó en mi presencia y me comunicaron por escrito que la había aceptado.",
+       "我亲手递交了名单。评委会没有当着我的面签字，他们后来书面通知我，名单已经获准。"
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "录音档案室短篇",
+     "q": "读 «Yo retiré la cinta del carrete antes de que volviera a atascarse. Después, el técnico me explicó que la cinta contenía la única grabación de aquel ensayo»。用一句西语围绕取下磁带这件事做笔记，从 protagonista 和 testigo 中选词判断角色，交代亲手做的事和事后得知的事。保留 cinta、técnico 和 ensayo。",
+     "need": [
+      {
+       "re": "\\b[Pp]rotagonistas?\\b",
+       "label": "标明叙述者在取下磁带时的角色"
+      },
+      {
+       "re": "\\b[Cc]inta\\b",
+       "label": "交代取下的物件"
+      },
+      {
+       "re": "\\b[Tt][ée]cnico\\b",
+       "label": "指明后来由谁提供信息"
+      },
+      {
+       "re": "\\b[Ee]nsayo\\b",
+       "label": "说明后来得知的录音内容"
+      }
+     ],
+     "model": "Es protagonista de la retirada porque sacó la cinta y solo después supo por el técnico que contenía la única grabación del ensayo.",
+     "e": "取下磁带是叙述者直接做的事。磁带里只有这一份排练录音的情况由技术人员后来告知。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "黎明时，我远远望见码头，并亲眼见证了第一艘船靠泊。用 divisar、muelle 和 presenciar。",
+     "a": [
+      "Al amanecer divisé el muelle y presencié el atraque de la primera embarcación.",
+      "Divisé el muelle al alba y presencié cómo atracaba el primer barco.",
+      "Al alba presencié el atraque del primer barco y divisé el muelle.",
+      "Yo divisé el muelle y presencié el atraque de la primera embarcación al amanecer."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]ivis",
+       "label": "用 divisar 表达远望"
+      },
+      {
+       "re": "\\b[Pp]resenci",
+       "label": "用 presenciar 表达目睹事件"
+      },
+      {
+       "re": "\\b[Mm]uelle\\b",
+       "label": "保留码头这个地点"
+      }
+     ],
+     "e": "«divisar» 接远处望见的码头，«presenciar» 接亲眼看到的靠泊过程。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "摊位上只有纳迪娅、里奥斯女士和叙述者。叙述者全程没开口。\n—Aquí tiene el recibo, señora Ríos. —Yo seguí contando las monedas en la caja.\n—Gracias, Nadia.\n有人写下 «El narrador ofrece el recibo»。用一句西语改正归属，并逐字引用 «señora Ríos» 或 «Gracias, Nadia» 作为线索。",
+     "a": [
+      "Habla Nadia, que se dirige a la «señora Ríos».",
+      "«Gracias, Nadia» confirma que la primera intervención es de Nadia.",
+      "Nadia habla primero, como indica el vocativo «señora Ríos»."
+     ],
+     "need": [
+      {
+       "re": "\\b[Nn]adia\\b",
+       "label": "把台词归给纳迪娅"
+      },
+      {
+       "re": "\\b(?:[Ss]eñora\\s+[Rr][íi]os|[Gg]racias\\s*,\\s*[Nn]adia)\\b",
+       "label": "引用称谓或下一轮答话"
+      }
+     ],
+     "e": "插语交代叙述者在数硬币。首句称呼里奥斯女士，下一句的感谢指向递收据的纳迪娅。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪条读书笔记准确保留了三种信息各自的来源？",
+     "o": [
+      "叙述者听见撞击声，回房后看见杯子的碎片，杯子怎么摔碎是妹妹告诉他的",
+      "叙述者看见妹妹失手打碎杯子，后来才听见碎裂声",
+      "叙述者听妹妹描述了响声和碎片，自己看到杯子摔落"
+     ],
+     "a": 0,
+     "why": [
+      "«oí»、«vi» 和 «me contó» 分别标出听到、看到和听人讲述的内容。",
+      "碎裂过程发生时，叙述者在走廊。",
+      "叙述者亲耳听见响声并亲眼看见碎片，摔落经过来自妹妹的讲述。"
+     ],
+     "lines": [
+      [
+       "Desde el pasillo oí un golpe seco. Al volver vi los trozos del vaso sobre la alfombra. Mi hermana me contó después que se le había resbalado al levantar la bandeja.",
+       "我在走廊听见一声闷响。回到房间，我看见地毯上有杯子的碎片。后来妹妹告诉我，她端起托盘时，杯子从她手里滑了出去。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪条札记同时写对了第一句的归属和叙述者得知取消原因的途径？",
+     "o": [
+      "莱昂说先停演，叙述者看见保险丝烧断",
+      "伊娃说先停演，叙述者到第二天才从伊娃处得知保险丝烧断",
+      "叙述者说先停演，伊娃从莱昂那里得知保险丝烧断"
+     ],
+     "a": 1,
+     "why": [
+      "首句称呼莱昂，现场所见是指示灯熄灭。",
+      "伊娃的动作和首句称谓支持发言归属，最后一句交代原因及来源。",
+      "第一人称出现在关于指示灯的叙述和第二天的转述里。"
+     ],
+     "lines": [
+      [
+       "—Suspendemos la función, León. —Eva se quitó los auriculares.",
+       "——莱昂，演出先停吧。——伊娃摘下耳机。"
+      ],
+      [
+       "Vi apagarse el piloto rojo. A la mañana siguiente, Eva me contó que se había fundido un fusible.",
+       "我看见红色指示灯灭了。第二天早上，伊娃告诉我有一根保险丝烧断了。"
+      ]
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "剧场短篇的三条阅读札记",
+     "n": 3,
+     "prompt": "读片段。\nYo estaba en la última fila, desde donde vi que el telón no subía. No intervine en la suspensión del ensayo.\n—Habrá que suspender el ensayo. —Leo dejó la cuerda en el suelo.\n—Entendido, Leo.\nA la mañana siguiente, Vera, la única que estaba entre bastidores con Leo, me explicó que se había partido una polea.\n用西语各写一句短札记。① 写出 «Entendido» 这句台词出自谁，并逐字引用包含称谓的整句。② 从 testigo 和 protagonista 中选词说明叙述者在暂停排练这件事中的角色，写出她现场亲眼所见，保留 telón。③ 写出她后来何时、从谁那里得知什么，保留 polea。",
+     "need": [
+      {
+       "re": "\\b[Vv]era\\b",
+       "label": "写出薇拉的名字，交代发言归属和消息来源"
+      },
+      {
+       "re": "\\b[Ee]ntendido\\s*,\\s*[Ll]eo\\b",
+       "label": "逐字引用包含称谓的台词"
+      },
+      {
+       "re": "\\b[Tt]estigos?\\b",
+       "label": "交代叙述者在暂停排练时的角色"
+      },
+      {
+       "re": "\\b[Tt]el[óo]n\\b",
+       "label": "写明当场看到的情况"
+      },
+      {
+       "re": "\\b[Pp]olea\\b",
+       "label": "写明事后得知的情况"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[.!?]\\s+|\\n)\\s*[Ll]a\\s+narradora,\\s+(?:es|era|fue)\\s+(?:una\\s+)?testigo\\s+de\\s+la\\s+suspensi[oó]n\\s+del\\s+ensayo[.](?:\\s|$)",
+       "hint": "«La narradora» 与紧跟的系动词之间删掉逗号。"
+      }
+     ],
+     "model": "Vera responde, como indica «Entendido, Leo». La narradora es testigo de la suspensión del ensayo y ve que el telón no sube. Solo a la mañana siguiente se entera por Vera de que se ha partido una polea.",
+     "e": "薇拉用称谓叫住莱奥。叙述者在最后一排看见幕布升不起来，直到第二天才从薇拉处得知滑轮断了。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照原文逐条核对三句札记，修改后重新提交。",
+     "check": [
+      "第一条已写出薇拉，并把 «Leo» 解读为称呼的对象。",
+      "第二条围绕暂停排练判断叙述者的角色，明确她亲眼看到的是幕布没有升起来。",
+      "第三条写清第二天上午、薇拉和滑轮断裂三个信息。",
+      "检查引文的用词和逗号，检查自己写的句子有无逗号误隔主语和谓语。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "照片冲印店短篇",
+     "q": "读 «Apagué la máquina de revelado en cuanto empezó a traquetear. Al día siguiente, un compañero me explicó que se había metido un trozo de cristal entre los engranajes»。写一句西语札记，从 protagonista 和 testigo 中选词判断叙述者在关停机器这件事中的角色，交代当时的行动、后来发现的情况及消息来源。保留 máquina 和 cristal。",
+     "need": [
+      {
+       "re": "\\b[Pp]rotagonistas?\\b",
+       "label": "标明叙述者在关停机器时的角色"
+      },
+      {
+       "re": "\\b[Mm][áa]quina\\b",
+       "label": "说明叙述者当时做的事"
+      },
+      {
+       "re": "\\b[Cc]ristal(?:es)?\\b",
+       "label": "说明后来得知的故障原因"
+      }
+     ],
+     "model": "Fui protagonista de la parada porque apagué la máquina y al día siguiente un compañero me explicó que había un trozo de cristal entre los engranajes.",
+     "e": "«Apagué» 把关停机器归给叙述者。玻璃碎片卡进齿轮的消息来自同事。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "要表达“客人听了这番解释，回了一句简短的话”，哪个词最贴切？ «Tras oír la explicación, el cliente dio una ___ breve.»",
+     "o": [
+      "maniobra",
+      "réplica",
+      "muelle"
+     ],
+     "a": 1,
+     "why": [
+      "«maniobra» 可指移动船只等操作。",
+      "«dar una réplica» 表示作出回应。",
+      "«muelle» 表示码头，这里要填表示回应的阴性名词。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "谁说 «El suelo cede»？哪项判断能用原文线索支持？",
+     "o": [
+      "医生，因为 «doctor» 出现在同一段",
+      "叙述者，因为这句话跟在人物动作后面",
+      "诺拉，因为她指向裂缝，成对的破折号后接着写她对医生的提醒"
+     ],
+     "a": 2,
+     "why": [
+      "«doctor» 是诺拉称呼听者的词。",
+      "第二道破折号把叙述插语收住，后面接回人物的台词。",
+      "«Nora le señaló la grieta» 紧接着警告，台词与动作相互印证。"
+     ],
+     "lines": [
+      [
+       "—No se mueva, doctor. —Nora le señaló la grieta—. El suelo cede.",
+       "——医生，别动。——诺拉指给他看那道裂缝。——地板要塌了。"
+      ]
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "旧音乐厅短篇",
+     "q": "读 «Desde la acera vi cómo se llevaban el piano. Al día siguiente, Julia me contó que lo habían vendido»。用一句西语札记，从 testigo 和 protagonista 中选词判断叙述者在搬走钢琴这件事中的角色，交代当场所见与后来获知的事及来源。保留 piano 和 Julia。",
+     "need": [
+      {
+       "re": "\\b[Tt]estigos?\\b",
+       "label": "交代叙述者在搬琴时的角色"
+      },
+      {
+       "re": "\\b[Pp]iano\\b",
+       "label": "保留现场观察的对象"
+      },
+      {
+       "re": "\\b[Jj]ulia\\b",
+       "label": "写明后来由谁提供消息"
+      }
+     ],
+     "model": "Es testigo de la retirada porque vio cómo se llevaban el piano y al día siguiente supo por Julia que lo habían vendido.",
+     "e": "搬琴时叙述者在人行道上目睹这一过程。钢琴已经售出的消息是胡莉娅第二天告诉他的。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "交谈的只有埃娃和阿韦尔。\n—¿Dejo el paquete en el banco, Abel?\n—En el suelo, Eva.\n把笔记 «Abel formula la primera pregunta» 改成一句准确的西语，并逐字引 «en el banco, Abel» 或 «En el suelo, Eva» 作证。",
+     "a": [
+      "Pregunta Eva, como muestra el vocativo de «en el banco, Abel».",
+      "«En el suelo, Eva» confirma que la pregunta anterior es de Eva.",
+      "La pregunta es de Eva, que se dirige a Abel en «en el banco, Abel»."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]va\\b",
+       "label": "写明提问的是埃娃"
+      },
+      {
+       "re": "\\b(?:[Ee]n\\s+el\\s+banco\\s*,\\s*[Aa]bel|[Ee]n\\s+el\\s+suelo\\s*,\\s*[Ee]va)\\b",
+       "label": "引用一处包含称谓的原文"
+      }
+     ],
+     "e": "首句的 «Abel» 是提问者对听者的称呼，下一轮答话中的 «Eva» 指向先前提问的人。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "读书会对话复述",
+     "q": "用 réplica 写一句西语，表达“费利佩对玛拉的提议作了简短回应”，保留 Mara。",
+     "need": [
+      {
+       "re": "\\b[Rr][ée]plica\\b",
+       "label": "用 réplica 表示答话"
+      },
+      {
+       "re": "\\b[Mm]ara\\b",
+       "label": "保留玛拉是提议者这一信息"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|\\n)\\s*[Ff]elipe\\s+dio\\s+un\\s+r[eé]plica\\s+breve\\s+a\\s+la\\s+propuesta\\s+de\\s+[Mm]ara[.](?:\\s|$)",
+       "hint": "«réplica» 是阴性名词，这里用 «una réplica breve»。"
+      }
+     ],
+     "model": "Felipe dio una breve réplica a la propuesta de Mara.",
+     "e": "可以说 «una breve réplica a la propuesta»，也可以把 «breve» 放到 «réplica» 后面。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "印刷店短篇",
+      "q": "要写“学徒等着墨迹干”，哪个词合适？ «El aprendiz ___ junto a la prensa hasta que se secó la tinta.»",
+      "o": [
+       "divisó",
+       "aguardó",
+       "presenció"
+      ],
+      "a": 1,
+      "why": [
+       "«divisó» 表示远远望见某物。",
+       "«aguardó» 表示等候，«hasta que» 交代等到什么时候。",
+       "«presenció» 表示现场见证，通常接所见证的事件。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "天文台值班对话",
+      "q": "两位值班员伊内斯和劳尔在交谈。\n—Déjalo a oscuras un minuto.\n—De acuerdo. Y gracias, Inés.\n用一句西语判断首句出自谁，写出人名并逐字引 «gracias, Inés» 作证。",
+      "need": [
+       {
+        "re": "\\b[Ii]n[ée]s\\b",
+        "label": "判断首句是谁说的"
+       },
+       {
+        "re": "\\b[Gg]racias\\s*,\\s*[Ii]n[ée]s\\b",
+        "label": "引用答话中的感谢和称谓"
+       }
+      ],
+      "model": "Inés pide que lo dejen a oscuras, como indica la respuesta de Raúl «gracias, Inés».",
+      "e": "下一轮的 «Inés» 指向被感谢的人。只有两位值班员交谈，因此首句是伊内斯说的。"
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "植物园短篇",
+      "q": "围绕“工人拆掉温室玻璃”这件事，哪项札记准确？",
+      "o": [
+       "叙述者是见证者，亲眼看到工人拆第一块玻璃，后从园丁处得知玻璃已经开裂",
+       "叙述者是当事人，亲手拆了玻璃，园丁后来才到场",
+       "叙述者是见证者，亲眼看到玻璃开裂，后来才听说工人拆了玻璃"
+      ],
+      "a": 0,
+      "why": [
+       "«vi» 带出现场所见，«la jardinera me contó» 带出后来获得的信息。",
+       "拆玻璃的动作归给工人。",
+       "开裂的情况是园丁后来告知的。"
+      ],
+      "lines": [
+       [
+        "Desde el sendero vi a los operarios desmontar el primer cristal del invernadero. Más tarde, la jardinera me contó que el cristal se había agrietado la víspera.",
+        "我从小路上看见工人拆下温室的第一块玻璃。后来，园丁告诉我，这块玻璃前一天就裂了。"
+       ]
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "雪夜山中叙事",
+      "q": "填入 divisar 的第一人称单数简单过去时。 «Entre la nieve, por fin ___ el tejado del refugio.»",
+      "a": [
+       "divisé",
+       "divise"
+      ],
+      "need": [
+       {
+        "re": "^[Dd]ivis[ée]$",
+        "label": "填入指定的简单过去时形式"
+       }
+      ],
+      "e": "规范拼写是 «divisé»，指远远望见了山间避难所的屋顶。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "鞋匠作坊短篇",
+      "q": "是谁应下了“黄昏前会做好”？哪项理由准确？",
+      "o": [
+       "鞋匠，因为 «zapatero» 是他的职业",
+       "学徒，因为 «A eso del anochecer estará listo» 之前的插语写了学徒放下鞋楦",
+       "堂特奥，因为上一句称呼了堂特奥"
+      ],
+      "a": 1,
+      "why": [
+       "«zapatero» 出现在场景说明中，本段已交代鞋匠离开。",
+       "第二段的插语和应答相接，写出学徒边放下鞋楦边回应堂特奥。",
+       "«don Teo» 是第一段叫住的人，他接下来提出了时间要求。"
+      ],
+      "lines": [
+       [
+        "El zapatero había salido. Su aprendiz se quedó con don Teo, el único cliente que seguía en el local.",
+        "鞋匠出去了。学徒留下来陪堂特奥，他是店里唯一还在等的客人。"
+       ],
+       [
+        "—Siéntese, don Teo.",
+        "——请坐，特奥先生。"
+       ],
+       [
+        "—Solo si puede tenerlo hoy.",
+        "——只要今天能做好，我就坐。"
+       ],
+       [
+        "—A eso del anochecer estará listo. —El aprendiz dejó la horma sobre el banco.",
+        "——黄昏前后就会做好。——学徒把鞋楦放在工作台上。"
+       ]
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "海滩拾物短篇",
+      "q": "读 «Saqué el medallón de la arena con un palito. Al día siguiente, el anticuario me dijo que era de cobre»。用一句西语围绕“发现并取出饰章”写札记，从 protagonista 和 testigo 中选词判定角色，交代亲手做的事和后来获知的事及其来源。保留 medallón 和 cobre。",
+      "need": [
+       {
+        "re": "\\b[Pp]rotagonistas?\\b",
+        "label": "标明叙述者在发现饰章时的角色"
+       },
+       {
+        "re": "\\b[Mm]edall[óo]n\\b",
+        "label": "交代叙述者取出的东西"
+       },
+       {
+        "re": "\\b[Cc]obre\\b",
+        "label": "交代后来得知的材质"
+       }
+      ],
+      "model": "Es protagonista del hallazgo porque sacó el medallón de la arena y solo al día siguiente supo por el anticuario que era de cobre.",
+      "e": "取出饰章是叙述者自己的行动。饰章是铜制的，这一点是古董商第二天告诉他的。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.2.2",
+   "title": "El revés del lienzo",
+   "goal": "读懂《El revés del lienzo》，能引用线索划定倒叙的范围、按实际发生顺序重排事件，并根据人物能看见、听见或知道的信息定位第三人称叙述的视角切换。",
+   "pre": [
+    "es.2.4：能辨认简单过去时叙述的事件和未完成过去时交代的背景。",
+    "es.3.7.1：能用过去完成时判断一个动作发生在另一个过去时间点之前。",
+    "es.5.2.1：能根据文本区分亲眼所见、亲耳所闻和后来获知的信息。"
+   ],
+   "scope": "在第三人称短篇和阅读批注中，练习划出倒叙的起点、终点并重排事件，再用具体的感知或知识线索说明视角何时从一个人物转到另一个人物。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 evocar、secuencia、perspectiva、percibir、retomar、transcurrir。"
+    },
+    {
+     "id": "B",
+     "can": "引用进入倒叙和回到当前场景的线索，按实际发生顺序重排事件。"
+    },
+    {
+     "id": "C",
+     "can": "根据人物各自能看见、听见或知道的信息，指出第三人称叙述由谁的视角转到谁的视角，并定位切换位置。"
+    }
+   ],
+   "core": [
+    "evocar",
+    "secuencia",
+    "perspectiva",
+    "percibir",
+    "retomar",
+    "transcurrir"
+   ],
+   "gloss": [
+    "víspera",
+    "lienzo",
+    "grieta"
+   ],
+   "points": [
+    "先确定开篇场景的时间，再引用两端的线索。«le evocó la víspera» 把叙述带到前一天，«interrumpió el recuerdo» 把叙述带回开幕当天下午。",
+    "划出倒叙范围后，再按故事时间排列动作。本篇依次写成取下画布、发现名字、盖住名字、开幕时摸到线结、西蒙读到名字。过去完成时也可以在当前场景中补充一项更早的事实，例如照片背面的字是谁写的。",
+    "判断视角时，逐句追问谁能接触到这一信息。维拉能摸到线结，却看不到画布背面。到 «Al otro lado, Simón vio…»，读者才通过西蒙看见布条掀起并了解他认出名字的原因。",
+    "记住搭配 «evocar la víspera»、«la secuencia de los hechos»、«desde la perspectiva de alguien»、«percibir un roce»、«retomar el relato» 和 «transcurren varias horas»。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «Cuando Emilia llegó al taller, ya habían retirado los andamios.» 哪件事先发生？",
+     "o": [
+      "埃米莉亚到达工坊",
+      "有人撤走脚手架",
+      "两件事同时发生"
+     ],
+     "a": 1,
+     "why": [
+      "«llegó» 是这里用来定位另一事件的时间点。",
+      "«ya habían retirado» 说明她到达时，脚手架已经撤走。",
+      "«ya» 和过去完成时共同表明撤走在先。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "«Al abrir la caja, Emilia vio que el barniz ya ___ por completo.» 用 secarse 的过去完成时填空。",
+     "a": [
+      "se había secado",
+      "se habia secado"
+     ],
+     "e": "清漆变干发生在开箱查看之前，用 «se había secado»。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读 «Rosa oyó pasos detrás del biombo. Por el ritmo, supuso que era el conserje.» 罗莎当时直接获得了哪项信息？",
+     "o": [
+      "管理员经过了屏风",
+      "管理员在屏风后停下了",
+      "屏风后传来脚步声"
+     ],
+     "a": 2,
+     "why": [
+      "«supuso» 表明身份是她根据脚步节奏推测出来的。",
+      "文中没有说脚步声停了。",
+      "«oyó pasos» 直接交代了她听到什么。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "开幕那天下午，维拉凭什么认出了画布上的一处细节？",
+     "o": [
+      "拇指摸到了线结",
+      "她看见画布背面有铅笔字",
+      "西蒙提醒她看画布下沿"
+     ],
+     "a": 0,
+     "why": [
+      "«Bajo el pulgar percibió un nudo» 写的是她凭触觉认出线结。",
+      "这时她站在画布正面。",
+      "这段只交代了两人各自的位置。"
+     ],
+     "lines": [
+      [
+       "[1] La tarde de la inauguración, Vera tanteó el borde inferior del lienzo. Bajo el pulgar percibió un nudo que habría reconocido con los ojos vendados. Desde allí no podía ver a Simón, que estaba al otro lado de la tela.",
+       "[1] 开幕当天下午，维拉用手探了探画布下沿。拇指下有一个线结，蒙上眼她也能认出来。从她站的位置看不见画布另一边的西蒙。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "维拉前一天清晨为什么取下画布？",
+     "o": [
+      "她想找画布背面的署名",
+      "她要把画布挪开，免得被漏下来的水打湿",
+      "她准备把画布翻过来展出"
+     ],
+     "a": 1,
+     "why": [
+      "名字是她翻过画布后才发现的。",
+      "«para apartarlo del agua» 直接交代了她取下画布的目的。",
+      "翻看背面发生在取下之后，文中没有提到调整展示方向。"
+     ],
+     "lines": [
+      [
+       "[2] El roce del hilo le evocó la víspera. Al amanecer había descolgado el lienzo para apartarlo del agua que se colaba por una grieta del techo. Al darle la vuelta, encontró, escrito a lápiz, el nombre de su madre.",
+       "[2] 指尖擦过丝线，她想起前一天。那天黎明，她取下画布，避开从天花板裂缝里渗下来的水。翻过画布，她发现上面有母亲的名字，是用铅笔写的。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "维拉为什么要在名字上盖一条布？",
+     "o": [
+      "怕母亲看出她动过画布",
+      "想用布条标出天花板漏水的位置",
+      "怕有人用衣袖蹭掉铅笔字"
+     ],
+     "a": 2,
+     "why": [
+      "这一段交代的是她对字迹的担心。",
+      "漏水解释了她早晨取下画布的动作。",
+      "«borrara el grafito al rozarlo con la manga» 写出了她担心的情形。"
+     ],
+     "lines": [
+      [
+       "[3] Transcurrieron horas entre cubos y trapos. Aquella noche, antes de colgar de nuevo el lienzo, Vera fijó con dos puntadas una tira de tela sobre el nombre. Le inquietaba que alguien borrara el grafito al rozarlo con la manga. Al rematar la costura, dejó un nudo junto al borde inferior.",
+       "[3] 她在水桶和抹布之间忙了几个小时。那天夜里，重新挂起画布前，维拉在名字上盖了一条布，用两针固定住。她担心有人用衣袖蹭到，把铅笔字蹭掉。缝完，她在下沿旁打了个结。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "开幕现场，西蒙为何觉得这个名字熟悉？",
+     "o": [
+      "他父亲也把这个名字写在一张照片背面",
+      "他刚从维拉那里听说这个名字",
+      "他见过维拉把这个名字写在画布上"
+     ],
+     "a": 0,
+     "why": [
+      "«su padre lo había escrito también al dorso de una fotografía» 说明他是从哪里认得这个名字的。",
+      "他看到布条一角掀起，自己读到了名字。",
+      "维拉前一天发现了铅笔字，原文没有交代画布上的字出自谁手。"
+     ],
+     "lines": [
+      [
+       "[4] El aplauso de los primeros visitantes interrumpió el recuerdo. Vera retiró el pulgar del nudo. Desde donde estaba seguía sin poder ver el revés del lienzo.",
+       "[4] 第一批参观者的掌声打断了回忆。维拉把拇指从线结上移开。她站在那里，依然看不见画布背面。"
+      ],
+      [
+       "[5] Al otro lado, Simón vio levantarse una esquina de la tira y alcanzó a leer el nombre a lápiz. Lo reconoció de inmediato. Su padre lo había escrito también al dorso de una fotografía que Simón guardaba en casa.",
+       "[5] 在另一边，西蒙看见布条掀起一角，正好读到了铅笔写的名字。他立刻认出了它。父亲也在一张照片背面写过这个名字，那张照片西蒙还收在家里。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一对线索分别标出进入倒叙和回到开幕现场的位置？",
+     "o": [
+      "«Al amanecer» ／ «Aquella noche»",
+      "«le evocó la víspera» ／ «interrumpió el recuerdo»",
+      "«La tarde de la inauguración» ／ «Al otro lado»"
+     ],
+     "a": 1,
+     "why": [
+      "这两处标记的是倒叙内部从黎明到夜里的时间推进。",
+      "前一处把叙述带到前一天，后一处用现场的掌声中断回忆。",
+      "前一处建立开篇时间，后一处在开幕现场引向画布另一边。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "从 [4] 到 [5]，哪项证据最能确定视角已由维拉切换到西蒙？",
+     "o": [
+      "两段都以第三人称写人物",
+      "«Al otro lado» 表明地点在画布另一边",
+      "[4] 写维拉看不到背面，[5] 写西蒙读到背面的名字并认了出来"
+     ],
+     "a": 2,
+     "why": [
+      "第三人称在两段中都成立，无法据此确定信息跟随谁。",
+      "方位词提示读者注意另一边，具体感知和知识还要从后文确认。",
+      "文本先限定维拉的视线，再让读者通过西蒙的观察和记忆获得新信息。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "划出倒叙，再重排事件",
+     "ask": {
+      "t": "c",
+      "q": "只按实际发生顺序，哪组排列正确？",
+      "o": [
+       "盖住名字 → 取下画布 → 摸到线结",
+       "取下画布 → 盖住名字 → 摸到线结",
+       "摸到线结 → 取下画布 → 盖住名字"
+      ],
+      "a": 1,
+      "why": [
+       "清晨取下画布，到了夜里才盖住名字。",
+       "前两件事发生在前一天，摸线结发生在开幕那天下午。",
+       "这是相关动作在文中的出现顺序。"
+      ]
+     },
+     "body": [
+      "标出叙述当前的时间点。本篇开篇就在开幕当天下午。",
+      "圈出把读者带入过去和带回现场的线索。本篇 [2] 进入前一天，[4] 回到开幕现场。",
+      "把倒叙中的动作放进同一条时间线。«Al amanecer» 和 «Aquella noche» 排定前一天内部的先后，随后接上开幕现场的动作。",
+      "过去完成时可以交代先前的事实。划定倒叙范围时，还要看文本从哪里开始展开过去的场景，以及它在哪里接回当前场景。"
+     ],
+     "ex": [
+      [
+       "El olor a lana mojada le evocó el invierno en que el taller permaneció cerrado.",
+       "湿羊毛的气味让她想起工坊停业的那个冬天。"
+      ],
+      [
+       "El timbre interrumpió el recuerdo. La clienta seguía esperando al otro lado del mostrador.",
+       "门铃打断了回忆。顾客还在柜台另一边等着。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用人物可获得的信息定位视角",
+     "ask": {
+      "t": "c",
+      "q": "读 «Desde el vestíbulo, Irene solo oía un murmullo. En la cabina, Mateo reconoció la voz de su hermana.» 最早从哪里可以确认视角切换？",
+      "o": [
+       "在 «Irene solo oía un murmullo» 处",
+       "在 «En la cabina, Mateo reconoció…» 这一句",
+       "在 «su hermana» 之后"
+      ],
+      "a": 1,
+      "why": [
+       "这句仍在交代伊雷娜能听到多少。",
+       "这句一开始就把感知位置移到控制室，接着给出马特奥才能确认的身份信息。",
+       "到这里，«Mateo reconoció» 已经交代了感知者。"
+      ]
+     },
+     "body": [
+      "先标出具有明确来源的信息，例如只从某处才能看到的动作、亲耳听出的声音或人物自己的记忆。",
+      "圈出前一个人物能接触到的信息，再找第一处能确认新人物视角的叙述。本篇的切换在 [5] 开头。",
+      "同一时刻可以先后从两个人物的位置呈现。可写 «La perspectiva pasa de Vera a Simón en “Al otro lado”, cuando él lee el nombre que ella no puede ver desde su lado»。"
+     ],
+     "ex": [
+      [
+       "Desde el corredor, Irene apenas percibía el rumor de las voces.",
+       "伊雷娜在走廊里只能隐约听见说话声。"
+      ],
+      [
+       "En la cabina, Mateo reconoció la voz de su hermana, a la que llevaba meses sin oír.",
+       "在控制室里，马特奥听出了妹妹的声音，他已有好几个月没听见过她的声音。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用六个核心词写阅读批注",
+     "ask": {
+      "t": "f",
+      "q": "用 retomar 的陈述式现在时填空。«Con el aplauso, el relato ___ la escena de la inauguración.»",
+      "a": [
+       "retoma"
+      ],
+      "e": "«Retomar una escena» 指回到某个场景，把它接着讲下去。"
+     },
+     "body": [
+      "«Evocar la víspera» 指唤起对前一天的记忆。«Percibir un roce» 指察觉到轻微的摩擦，可通过触觉感知。",
+      "«La secuencia de los hechos» 指一连串事件及其排列。«Retomar el relato» 指重新接上先前的叙述。",
+      "«Desde la perspectiva de Simón» 指从西蒙的视角。«Transcurrir» 的主语可以是时间段，如 «Transcurrieron varias horas»。",
+      "认读 «la víspera»（前一天）、«el lienzo»（画布）、«la grieta»（裂缝）。"
+     ],
+     "ex": [
+      [
+       "Para reconstruir la secuencia de los hechos, conviene fechar primero las dos visitas.",
+       "要重建这些事件的顺序，可以先确定两次来访的日期。"
+      ],
+      [
+       "Transcurrieron dos horas antes de que el relato retomara la escena del vestíbulo.",
+       "过了两个小时，叙述才重新接上门厅的场景。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句用核心词准确表达了“接着讲开头中断的场景”？",
+     "o": [
+      "El relato transcurre en la sala de la inauguración.",
+      "El relato evoca la sala de la inauguración.",
+      "El relato retoma la escena de la inauguración."
+     ],
+     "a": 2,
+     "why": [
+      "«transcurre en» 交代故事发生的地点。",
+      "«evoca» 写文字唤起有关那间展厅的印象。",
+      "«retoma» 指接续先前已开始讲述的场景。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "只根据 [1] 到 [5]，哪一句准确交代了维拉和西蒙各自掌握的信息？",
+     "o": [
+      "维拉在开幕时才发现名字，西蒙前一天就读过画布。",
+      "维拉前一天已见过名字，西蒙开幕时读到它，并想起照片背面的字。",
+      "维拉和西蒙在开幕时同时看到布条掀起。"
+     ],
+     "a": 1,
+     "why": [
+      "维拉找到名字是在前一天。原文没有写西蒙那天读过画布。",
+      "[2] 交代维拉的发现，[5] 交代西蒙的观察和认出的缘由。",
+      "[4] 明确写维拉在当时的位置看不到背面。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把勘误稿中的 «sigue en la víspera» 换成 «retomar + 场景»，用陈述式现在时完成批注。«Con el aplauso, el relato ___ la escena de la inauguración.»",
+     "a": [
+      "retoma"
+     ],
+     "e": "掌声把叙述带回 [1] 建立的开幕场景，写 «el relato retoma la escena»。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "订正 «Las horas transcurrió entre cubos y trapos.» 保留简单过去时。«Las horas ___ entre cubos y trapos.»",
+     "a": [
+      "transcurrieron"
+     ],
+     "e": "时间段 «las horas» 是复数主语，动词用 «transcurrieron»。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "订正这条误读，保留 «desde la perspectiva de» 和 «leer el nombre»。«En [5], desde la perspectiva de Vera, vemos cómo ella logra leer el nombre.»",
+     "a": [
+      "En [5], desde la perspectiva de Simón, vemos cómo logra leer el nombre.",
+      "Desde la perspectiva de Simón, en [5] vemos cómo logra leer el nombre.",
+      "En [5], vemos desde la perspectiva de Simón cómo logra leer el nombre.",
+      "En [5], desde la perspectiva de Simón, vemos cómo él logra leer el nombre."
+     ],
+     "e": "在 [5] 读到名字的是西蒙，读者跟随他的观察。«logra» 的主语可从上下文恢复。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "这句批注把倒叙的两端写反了。调换线索的位置，保留句架 «El retroceso se abre… y termina…»。«El retroceso se abre con el aplauso y termina cuando el roce del hilo evoca la víspera.»",
+     "a": [
+      "El retroceso se abre cuando el roce del hilo evoca la víspera y termina con el aplauso.",
+      "El retroceso se abre cuando el roce del hilo le evoca la víspera a Vera y termina con el aplauso.",
+      "El retroceso se abre cuando el roce del hilo evoca la víspera y termina cuando suena el aplauso."
+     ],
+     "e": "触到线时维拉回想前一天，掌声打断回忆并接回开幕现场。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "原句把先后写反了。«Vera palpó el nudo antes de cubrir el nombre.» 重组给定片段，使句子符合故事时间。",
+     "p": [
+      "Vera ",
+      "cubrió el nombre ",
+      "antes de ",
+      "palpar el nudo."
+     ],
+     "a": "Vera cubrió el nombre antes de palpar el nudo.",
+     "e": "维拉前一天夜里盖住名字，开幕当天下午才摸到线结。把先发生的 «cubrió el nombre» 放在主句中，用 «antes de + 不定式» 引出后发生的动作 «palpar el nudo»。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "她闻到蜡的气味时，想起了在工坊度过的那些冬天。用 percibir 和 evocar。",
+     "a": [
+      "Al percibir el olor a cera, evocó los inviernos en el taller.",
+      "Evocó los inviernos en el taller al percibir el olor a cera.",
+      "Al percibir el olor a cera, ella evocó los inviernos en el taller.",
+      "Ella evocó los inviernos en el taller al percibir el olor a cera."
+     ],
+     "need": [
+      {
+       "re": "[Pp]ercib",
+       "label": "用 percibir 写所感知的气味"
+      },
+      {
+       "re": "[Ee]vo(?:c|qu)",
+       "label": "用 evocar 写被唤起的往事"
+      }
+     ],
+     "e": "«Percibir el olor a cera» 和 «evocar los inviernos en el taller» 分别交代当下的感知和由此想起的往事。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "旧排练厅里的回忆",
+     "q": "读片段后，用一句西语串起学上蜡、卖刷子、进排练厅三件事，明确它们实际发生的先后。使用 enseñar、vender、entrar 的适当形式。",
+     "lines": [
+      [
+       "Noa entró en la sala de ensayo al mediodía. El olor a cera la llevó a los veranos en que su tía le había enseñado a encerar el suelo. Muchos años después de aquellas lecciones, pero antes de aquel mediodía, Noa había vendido el cepillo. El timbre del vestíbulo la sacó del recuerdo.",
+       "诺娅中午走进排练厅。蜡的气味把她带回姑妈教她给地板上蜡的那些夏天。学会上蜡多年后，在那天中午之前，诺娅就已经卖掉了刷子。门厅的铃声让她回过神来。"
+      ]
+     ],
+     "need": [
+      {
+       "re": "[Ee]nse[ñn]",
+       "label": "交代教上蜡的事"
+      },
+      {
+       "re": "[Vv]end",
+       "label": "交代卖刷子的事"
+      },
+      {
+       "re": "[Ee]ntr",
+       "label": "交代进入排练厅的事"
+      }
+     ],
+     "model": "Primero su tía le enseñó a encerar el suelo, más tarde Noa vendió el cepillo y, por último, entró en la sala.",
+     "e": "童年学上蜡最早，卖刷子在后，两件事都发生在中午走进排练厅之前。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "原稿用了 «desde la perspectiva a Simón»。订正介词。«Desde la perspectiva ___ Simón, el nombre tiene algo de familiar.»",
+     "a": [
+      "de"
+     ],
+     "e": "用 «desde la perspectiva de + 人物» 交代感知或判断来自谁。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "从 [4] 的 «Vera retiró el pulgar» 到 [5] 的 «Al otro lado, Simón vio…»，画布两侧的描写在时间上怎样衔接？",
+     "o": [
+      "两处都在开幕现场，读者随后跟随西蒙的感知。",
+      "[5] 回到前一天清晨，跟随西蒙看维拉取下画布。",
+      "[5] 跳到开幕次日，补写西蒙第一次见到照片。"
+     ],
+     "a": 0,
+     "why": [
+      "[4] 的掌声已接回开幕现场，[5] 从现场另一边继续讲。",
+      "清晨取下画布发生在 [2]，那里呈现的是维拉的回忆。",
+      "照片是西蒙在当时认出名字的根据，读到名字的动作仍在开幕现场。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "排练前的屏风两侧",
+     "q": "用一句西语指出视角从谁转到谁、从哪一处开始，并用认出声音这一细节作证。写出 Ada、Leo 两个名字，并使用 reconocer 和 voz。",
+     "lines": [
+      [
+       "Ada oyó un murmullo desde el pasillo. La tela del biombo le impedía ver quién hablaba. Detrás del biombo, Leo reconoció la voz de su hermana por la manera en que alargaba las vocales.",
+       "阿达在走廊上听见低语。屏风的布面遮住了说话的人，她看不见是谁。屏风后面，莱奥从拖长元音的方式认出了妹妹的声音。"
+      ]
+     ],
+     "need": [
+      {
+       "re": "[Aa]da",
+       "label": "写出切换前的人物 Ada"
+      },
+      {
+       "re": "[Ll]eo",
+       "label": "写出切换后的人物 Leo"
+      },
+      {
+       "re": "[Rr]econoc",
+       "label": "用 reconocer 交代辨认"
+      },
+      {
+       "re": "[Vv]oz",
+       "label": "把声音作为证据"
+      }
+     ],
+     "model": "El relato pasa de Ada a Leo en «Detrás del biombo», cuando Leo reconoció la voz de su hermana.",
+     "e": "首两句只让读者听到阿达能听到的低语，第三句给出莱奥认出说话人的依据。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "过了两个冬天，才有人接着讲那场风暴的故事。用 transcurrir 和 retomar。",
+     "a": [
+      "Transcurrieron dos inviernos antes de que se retomara el relato de la tormenta.",
+      "Antes de que se retomara el relato de la tormenta, transcurrieron dos inviernos.",
+      "Transcurrieron dos inviernos antes de que retomaran el relato de la tormenta.",
+      "Antes de que retomaran el relato de la tormenta, transcurrieron dos inviernos."
+     ],
+     "need": [
+      {
+       "re": "[Tt]ranscurr",
+       "label": "用 transcurrir 交代所经过的时间"
+      },
+      {
+       "re": "[Rr]etom",
+       "label": "用 retomar 写故事重新接续"
+      }
+     ],
+     "e": "«Dos inviernos» 是 «transcurrieron» 的主语。接着讲述的动作可写成 «se retomara el relato»。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "读片段，把误读 «Irene vio las marcas negras de la hogaza» 改成一句有原文依据的话，用 Mateo 和 distinguir。",
+     "lines": [
+      [
+       "Desde el rellano, a Irene le llegó el olor del pan. Dentro del obrador, Mateo distinguió las marcas negras de la hogaza que acababa de sacar del horno.",
+       "伊雷娜在楼梯平台闻到了面包香。在烘焙间里，马特奥看清了刚出炉的那块大面包上的焦痕。"
+      ]
+     ],
+     "a": [
+      "Mateo distinguió las marcas negras de la hogaza.",
+      "Las marcas negras de la hogaza las distinguió Mateo.",
+      "Dentro del obrador, Mateo distinguió las marcas negras de la hogaza.",
+      "Mateo distinguió las marcas negras de la hogaza dentro del obrador."
+     ],
+     "e": "第一句跟随伊雷娜的嗅觉。从 «Dentro del obrador» 起，读者才随马特奥看清焦痕。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "从 [1] 的触觉写到 [2] 的前一天清晨，时间和视角分别有什么变化？",
+     "o": [
+      "时间仍在开幕现场，视角转到西蒙。",
+      "时间回到前一天，视角转到维拉的母亲。",
+      "时间回到前一天，视角仍跟随维拉。"
+     ],
+     "a": 2,
+     "why": [
+      "«la víspera» 明确把时间移到前一天。",
+      "母亲只是名字的主人，[2] 写的是维拉翻过画布后发现了什么。",
+      "«le evocó» 承接维拉的触觉，后续事件从她的记忆展开。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "准备写阅读批注。根据片段，第一次回到楼梯间的当前场景和第一次切换人物视角，分别在哪一句？",
+     "o": [
+      "都在 ②",
+      "回到当前场景在 ③，切换到托马斯的视角在 ④",
+      "回到当前场景在 ④，切换视角在 ③"
+     ],
+     "a": 1,
+     "why": [
+      "② 开始呈现埃娃对童年事件的回忆。",
+      "③ 的感应灯和重新碰到扶手的动作接回当前场景。④ 从托马斯的位置写只有他看得见的情况。",
+      "③ 仍跟随埃娃，④ 也在同一个当前场景中。"
+     ],
+     "lines": [
+      [
+       "① Eva palpó la barandilla en el descansillo. ② De niña, había contado aquellos barrotes para no pensar en la oscuridad. ③ El sensor encendió la luz y Eva se descubrió otra vez con la mano en el hierro. ④ Desde el piso de arriba, Tomás vio que Eva tenía los ojos cerrados.",
+       "① 埃娃在楼梯平台上摸着扶手。② 小时候，她曾数着那些栏杆，好让自己忘掉黑暗。③ 感应灯亮了，埃娃发现自己的手又贴在铁扶手上。④ 托马斯从楼上看到埃娃闭着眼睛。"
+      ]
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "文学读书会的三条批注",
+     "n": 3,
+     "prompt": "为《El revés del lienzo》写三条独立的西语批注，每条一句。① 引用 «la víspera» 和 «interrumpió el recuerdo»，分别说清倒叙从哪里进入、从哪里返回。② 用 descolgar、cubrir、palpar 写出取下画布、盖住名字和摸到线结的实际先后。③ 用 perspectiva 和 Vera、Simón 的名字写明视角转换，标出首次切换的位置，并写出切换后读者获得的一项信息。",
+     "need": [
+      {
+       "re": "[Ll]a\\s+[Vv][íi]spera",
+       "label": "① 引用进入倒叙的线索"
+      },
+      {
+       "re": "[Ii]nterrumpi[óo]\\s+[Ee]l\\s+[Rr]ecuerdo",
+       "label": "① 引用接回现场的线索"
+      },
+      {
+       "re": "[Dd]es(?:cuelg|colg)",
+       "label": "② 交代取下画布"
+      },
+      {
+       "re": "[Cc]ub(?:r|iert)",
+       "label": "② 交代盖住名字"
+      },
+      {
+       "re": "[Pp]alp",
+       "label": "② 交代摸到线结"
+      },
+      {
+       "re": "[Pp]erspectiva",
+       "label": "③ 用 perspectiva 写批注"
+      },
+      {
+       "re": "[Vv]era",
+       "label": "③ 写出切换前的人物"
+      },
+      {
+       "re": "[Ss]im[óo]n",
+       "label": "③ 写出切换后的人物"
+      }
+     ],
+     "errs": [
+      {
+       "re": "(?:^|[\\n.!?③])\\s*[Ll]a\\s+perspectiva\\s+de\\s+(?:[Vv]era|[Ss]im[óo]n)\\s*,\\s*(?:permite|muestra|cambia)\\b",
+       "hint": "删去完整主语 «La perspectiva de…» 与紧随其后的谓语之间的逗号。"
+      }
+     ],
+     "model": "① «La víspera» abre el retroceso e «interrumpió el recuerdo» devuelve el relato a la inauguración.\n② Vera descolgó el lienzo, cubrió el nombre y palpó el nudo al día siguiente.\n③ La perspectiva pasa de Vera a Simón en «Al otro lado», cuando él lee el nombre y lo reconoce por una fotografía."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈和原文修改三条批注，再提交。",
+     "check": [
+      "① 分别指出进入前一天和回到开幕现场的线索。",
+      "② 校对实际先后。取下画布、盖住名字、摸到线结。",
+      "③ 找到 [5] 首句，并用读到名字或认出名字的细节说明为什么从这里起跟随西蒙。",
+      "通读三条独立句，检查主语和谓语之间的标点。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "为短片写第三人称旁白",
+     "q": "写两句连贯的西语旁白，场景发生在同一时刻。第一句从控制室里的 Lidia 出发，写她听见铃声，却看不到走廊。第二句把视角切到走廊里的 Mauro，写他看见一个孩子跑过楼梯口。写出两个人名，使用 timbre 和 niño，词形可按文意调整。",
+     "need": [
+      {
+       "re": "[Ll]idia",
+       "label": "写出第一句的感知者"
+      },
+      {
+       "re": "[Mm]auro",
+       "label": "写出第二句的感知者"
+      },
+      {
+       "re": "[Tt]imbre",
+       "label": "写出控制室里能听见的铃声"
+      },
+      {
+       "re": "[Nn]i[ñn][oa]",
+       "label": "写出走廊里能看见的孩子"
+      }
+     ],
+     "model": "En la cabina, Lidia oyó el timbre, pero desde su asiento no veía el pasillo. Allí, Mauro vio a un niño cruzar corriendo el descansillo.",
+     "e": "核对每句话的信息来源。莉迪娅听见铃声，毛罗看见孩子经过，两句之间切换的是感知者。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "选出能表达“潮湿的木头气味唤起了她对那年童年冬天的记忆”的一句。",
+     "o": [
+      "El olor a madera húmeda le evocó aquel invierno de su infancia.",
+      "El olor a madera húmeda le percibió aquel invierno de su infancia.",
+      "El olor a madera húmeda le transcurrió aquel invierno de su infancia."
+     ],
+     "a": 0,
+     "why": [
+      "«Evocó» 以气味为触发因素，交代她想起了哪段往事。",
+      "可以是她 «percibió el olor»，因为感知者是她。",
+      "«Transcurrir» 表示时间流逝，可以写 «transcurrió aquel invierno» 来交代那个冬天过去了。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪一项同时找对了倒叙的出入口和三个动作的实际顺序？",
+     "o": [
+      "② 进入，③ 返回。浇水 → 关门 → 记录。",
+      "② 进入，④ 返回。浇水 → 记录 → 关门。",
+      "① 进入，④ 返回。关门 → 浇水 → 记录。"
+     ],
+     "a": 1,
+     "why": [
+      "③ 仍在回顾当天破晓，记录发生在傍晚关门之前。",
+      "② 把故事带回凌晨，④ 接回傍晚的温室。凌晨浇水，破晓记录，傍晚关门。",
+      "① 建立傍晚的场景，关门虽然写在前面，却是三个动作中最晚的。"
+     ],
+     "lines": [
+      [
+       "① Al caer la tarde, Celia empujó la verja del invernadero para cerrarla. ② La aspereza del hierro la llevó a la madrugada, cuando había regado los semilleros. ③ Al alba, había anotado qué bandejas necesitaban más agua. ④ El chasquido de la verja cortó el recuerdo.",
+       "① 傍晚，塞莉娅推上温室的铁栅门。② 粗糙的铁让她想起凌晨给育苗盘浇水的时候。③ 破晓时，她记下了哪些育苗盘还需要多浇些水。④ 铁栅门咔嗒一声，打断了回忆。"
+      ]
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "站台与值班室之间的视角切换",
+     "q": "用一句西语说明第一次视角切换发生在哪一句，由谁转到谁。写出两个人名，并引用 «reconoció a su hermana» 说明读者获得了什么新信息。",
+     "lines": [
+      [
+       "① Inés oyó tres golpes, aunque desde la cabina no veía el andén. ② En el andén, Joel reconoció a su hermana antes de que esta levantara la vista. ③ Desde la cabina, a Inés los golpes le parecieron una llamada de auxilio.",
+       "① 伊内斯听见三声敲击，可从值班室看不见站台。② 在站台上，霍埃尔在妹妹抬头之前就认出了她。③ 在值班室里，伊内斯觉得那几声敲击像是在求救。"
+      ]
+     ],
+     "need": [
+      {
+       "re": "[Ii]n[ée]s",
+       "label": "写出起初跟随的感知者"
+      },
+      {
+       "re": "[Jj]oel",
+       "label": "写出第一次切换后跟随的感知者"
+      },
+      {
+       "re": "[Rr]econoci[óo]\\s+[Aa]\\s+[Ss]u\\s+[Hh]ermana",
+       "label": "引用能够确认切换的证据"
+      }
+     ],
+     "model": "El primer cambio va de Inés a Joel en la frase ②, cuando «reconoció a su hermana» revela lo que Joel ve desde el andén.",
+     "e": "② 让读者通过霍埃尔认出站台上的人。③ 又回到伊内斯对敲击声的理解。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "温室故事的时间线",
+     "q": "把片段的三个动作写进同一个西语句子，清楚交代实际发生顺序。用 regar、anotar、cerrar，并保留三个时间线索。",
+     "lines": [
+      [
+       "Celia cerró la verja al caer la tarde. El chasquido la llevó a la madrugada, cuando había regado los semilleros. Al alba había anotado qué bandejas necesitaban más agua.",
+       "塞莉娅傍晚关上铁栅门。咔嗒声勾起了凌晨浇育苗盘的回忆。破晓时，她记下了哪些育苗盘还需要多浇些水。"
+      ]
+     ],
+     "need": [
+      {
+       "re": "[Rr](?:eg|ieg)",
+       "label": "写出浇水"
+      },
+      {
+       "re": "[Aa]not",
+       "label": "写出记录"
+      },
+      {
+       "re": "[Cc](?:err|ierr)",
+       "label": "写出关门"
+      }
+     ],
+     "model": "Celia regó los semilleros de madrugada, anotó al alba qué bandejas necesitaban más agua y cerró la verja al caer la tarde.",
+     "e": "按凌晨、破晓、傍晚核对三个动作。也可以先写傍晚关门，再用过去完成时和时间词清楚标出前两件事的顺序。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "读书会评语",
+     "q": "用一句西语写一条阅读批注，说明重回烘焙间场景后，事件顺序变得清楚。使用 retomar 和 secuencia。",
+     "need": [
+      {
+       "re": "[Rr]etom",
+       "label": "用 retomar 写重回场景"
+      },
+      {
+       "re": "[Ss]ecuencia",
+       "label": "用 secuencia 写事件顺序"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ll]a\\s+secuencia\\s+de\\s+los\\s+hechos\\s*,\\s*(?:[Ee]s|[Qq]ueda)\\s+clara\\b",
+       "hint": "删去完整主语 «La secuencia de los hechos» 与 «es clara» 或 «queda clara» 之间的逗号。"
+      }
+     ],
+     "model": "Al retomar la escena del obrador, se aclara la secuencia de los hechos.",
+     "e": "«Retomar la escena» 交代叙述接回哪一幕，«la secuencia de los hechos» 交代读者由此理清什么。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "旧影院的整修",
+      "q": "用 transcurrir 的简单过去时填空。«Entre la última proyección y la reapertura ___ diecisiete años.»",
+      "a": [
+       "transcurrieron"
+      ],
+      "e": "主语 «diecisiete años» 在动词后，动词用复数 «transcurrieron»。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "雨夜的公共汽车",
+      "q": "哪一项同时找对倒叙边界和事件顺序？",
+      "o": [
+       "从 «A las seis» 进入，在 «Una frenada» 处回到现场。缝扣子 → 扣子掉落 → 坐车。",
+       "从 «le devolvió la mañana» 进入，在 «Una frenada lo trajo de vuelta» 处返回。扣子掉落 → 缝扣子 → 坐车。",
+       "从 «le devolvió la mañana» 进入，在 «A las seis» 处返回。坐车 → 扣子掉落 → 缝扣子。"
+      ],
+      "a": 1,
+      "why": [
+       "«A las seis» 标出的是倒叙内部补交代的更早时刻，扣子先掉落才被缝回去。",
+       "回忆因纽扣触发、被急刹车打断。«ya se había caído» 说明纽扣掉落早于缝补。",
+       "«A las seis» 仍在交代早晨。坐车是当晚的事。"
+      ],
+      "lines": [
+       [
+        "De noche, en el autobús, Saúl tanteó un botón de su abrigo. Aquel botón le devolvió la mañana. A las ocho, su hermana se lo había cosido. A las seis, al sacar el abrigo del armario, ya se le había caído. Una frenada lo trajo de vuelta al autobús.",
+        "晚上，萨乌尔在公共汽车上摸了摸外套的一颗纽扣。那颗纽扣把他带回早晨。八点，姐姐把它缝了回去。六点，他从衣柜里取出外套时，那颗纽扣就已经掉了。一次急刹车让他回过神来，又意识到自己坐在车上。"
+       ]
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "音乐厅封闭的侧幕",
+      "q": "用一句西语写出视角由谁转到谁、从哪里开始切换。写出 Mila 和 Darío 两个人名，并引用 «componía a escondidas» 说明切换后出现的新信息。",
+      "lines": [
+       [
+        "Desde la platea, Mila apenas distinguió una figura detrás de la cortina. Desde la galería, Darío reconoció la melodía en cuanto sonaron las primeras notas. Era la que componía a escondidas desde hacía meses.",
+        "米拉从正厅座席只能勉强看见帘后有个人影。楼座里的达里奥一听到开头几个音就认出了那段旋律。那是他几个月来一直在偷偷创作的曲子。"
+       ]
+      ],
+      "need": [
+       {
+        "re": "[Mm]ila",
+        "label": "写出切换前的人物"
+       },
+       {
+        "re": "[Dd]ar[íi]o",
+        "label": "写出切换后的人物"
+       },
+       {
+        "re": "[Cc]ompon[íi]a\\s+[Aa]\\s+[Ee]scondidas",
+        "label": "引用达里奥才掌握的信息"
+       }
+      ],
+      "model": "El foco pasa de Mila a Darío en «Desde la galería», donde se revela que él «componía a escondidas».",
+      "e": "第二句开始跟随达里奥听到并认出旋律，第三句又交代了他为何认得。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "老杂货铺的冬日回忆",
+      "zh": "敲击声唤起了在外祖父店里度过的那些冬天。用 evocar。",
+      "a": [
+       "El repiqueteo evocó los inviernos en la tienda de su abuelo materno.",
+       "Los inviernos que había pasado en la tienda de su abuelo materno fueron evocados por el repiqueteo.",
+       "Aquel golpeteo le evocó los inviernos que había pasado en la tienda de su abuelo materno.",
+       "El golpeteo evocaba los inviernos pasados en la tienda de su abuelo materno."
+      ],
+      "need": [
+       {
+        "re": "[Ee]vo(?:c|qu)",
+        "label": "用 evocar 表示声音唤起往事"
+       }
+      ],
+      "e": "可以用声音作主语，用 «los inviernos» 交代被唤起的那段时光。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "雨后修鞋铺的取件情节",
+      "q": "哪一项准确概括了倒叙的起止线索及实际事件顺序？",
+      "o": [
+       "从湿皮革的气味进入，从取鞋的时间约定返回。付钱 → 断鞋底 → 取鞋。",
+       "从踏上台阶进入，从店主递来鞋盒返回。取鞋 → 断鞋底 → 付钱。",
+       "从湿皮革的气味进入，从店主递来鞋盒返回。断鞋底 → 付钱 → 取鞋。"
+      ],
+      "a": 2,
+      "why": [
+       "取鞋的约定仍属于前一天。鞋底断在付钱之前。",
+       "踏上台阶发生在气味触发的回忆里。取鞋是最晚的动作。",
+       "气味把时间带回昨天，鞋盒让人物回到今天的店内。鞋底先断，随后付钱，约好次日取鞋。"
+      ],
+      "lines": [
+       [
+        "Al entrar en la zapatería, Nuria volvió a oler el cuero mojado. El olor la llevó a la víspera, cuando la suela se le había partido al subir un escalón. A mediodía pagó el arreglo y quedó en pasar al día siguiente. El zapatero le tendió la caja por encima del mostrador y Nuria volvió a fijarse en sus manos.",
+        "努丽娅走进修鞋铺，又闻到湿皮革的气味。气味把她带回昨天，那天上台阶时她的鞋底断了。中午她付了修理费，约好第二天来取。修鞋师傅隔着柜台把鞋盒递给她，努丽娅的目光又落回他手上。"
+       ]
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "戏院两侧的隔音门",
+      "q": "哪条批注能准确定位第一次视角切换，并给出依据？",
+      "o": [
+       "切换发生在第二句。此前只写萨拉能听到的声音，从 «En el patio de butacas» 起，才写到阿尔贝托看到的动作和他认出的手势。",
+       "切换发生在第三句。直到萨拉猜测观众在找座位时，叙述才离开萨拉的视角。",
+       "切换发生在第一句。«el metal de la puerta» 表明叙述已经采用阿尔贝托的视角。"
+      ],
+      "a": 0,
+      "why": [
+       "第二句的位置提示和辨认手势的细节都指向阿尔贝托。",
+       "第三句又呈现萨拉根据声音作出的猜测，她仍在门外。",
+       "第一句给出的听觉信息属于萨拉，金属门只是声音传播的环境。"
+      ],
+      "lines": [
+       [
+        "Sara, fuera de la sala, solo oía un rumor amortiguado por el metal de la puerta. En el patio de butacas, Alberto vio que la mujer de la primera fila juntaba dos dedos y reconoció la señal que usaban en los ensayos. Al oír arrastrarse una silla, Sara supuso que alguien buscaba su asiento.",
+        "萨拉在厅外，只听见被金属门压低的隐约声响。观众席里，阿尔贝托看见第一排的女人把两根手指并在一起，认出那是他们排练时用的手势。萨拉听见椅子拖动的声音，猜是有人在找座位。"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.2.3",
+   "title": "Las trece campanadas",
+   "goal": "读懂一次钟楼试鸣的文学片段，能引用人物口吻判断自由间接引语中的评价出自谁，用情节证据把反讽改写成实际判断，并用对本课六个核心词。",
+   "pre": [
+    "es.3.7.4–5：带引述动词的间接陈述和间接问句",
+    "es.5.2.1–2：区分人物台词与叙述文字，并根据人物能接触到的信息解读第三人称叙述"
+   ],
+   "scope": "聚焦两项阅读操作。先结合第三人称叙述和人物口吻判定评价归属，再对照字面评价与场景事实，用平实的西语写出人物实际表达的判断。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 atribuir、ironía、elogio、impecable、disimular、acierto 及其常用搭配"
+    },
+    {
+     "id": "B",
+     "can": "在没有引号或引述动词的段落中，结合第三人称叙述与人物口吻，引用一处线索说明评价出自谁"
+    },
+    {
+     "id": "C",
+     "can": "指出字面评价与情境的冲突，用平实的西语改写人物实际表达的判断，保留批评的对象和范围"
+    }
+   ],
+   "core": [
+    "atribuir",
+    "ironía",
+    "elogio",
+    "impecable",
+    "disimular",
+    "acierto"
+   ],
+   "gloss": [
+    "bóveda",
+    "mecanismo",
+    "resonancia"
+   ],
+   "points": [
+    "在自由间接引语中，第三人称和过去时可以延续叙述的形式，感叹、疑问和评价词则可以带出人物口吻。把这些线索放回前后句，确认当时是谁在经历这件事、谁有理由作出这种评价。",
+    "伊内斯亲手记下第十三响。紧接着的 «¡Qué exactitud la de aquel mecanismo!» 和 «¿Cómo iba a dar ella por buena una prueba con una campanada de más?» 连在一起，把评价归给伊内斯有两处依据，一处是她记下的多余一响，另一处是问句中的 «ella»。",
+    "解释反讽时，先圈出字面褒词，再找和它冲突的具体事实。«Un acierto» 字面上肯定多敲的一响，但正午应敲十二响，所以伊内斯实际批评的是钟报时有误。布鲁诺的 «impecable» 指末音平稳，情境支持他对音质的称赞。",
+    "记住搭配 «atribuir un juicio a alguien»、«decir algo con ironía»、«un elogio sincero»、«una ejecución impecable»、«disimular el disgusto»、«fue un acierto + 不定式»。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "把 «¿Ha terminado la prueba?» 放入 «La técnica preguntó ___»，哪项保留了原来的提问？",
+     "o": [
+      "que había terminado la prueba",
+      "si había terminado la prueba",
+      "cuándo había terminado la prueba"
+     ],
+     "a": 1,
+     "why": [
+      "«que» 在这里没有引出原来的是否问句。",
+      "«si» 保留了询问测试是否结束的意思。",
+      "«cuándo» 会把问题改成询问结束时间。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "De «Volveré mañana» a estilo indirecto: Aquel lunes, Vera anunció que volvería al día ___.（填一个表示相对时间的词）",
+     "a": [
+      "siguiente"
+     ],
+     "e": "«Al día siguiente» 以发言当天为参照，指这里的星期二。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句可以通过查验柜台直接核实？",
+     "o": [
+      "El encargado había actuado con gran tacto.",
+      "La espera era intolerable.",
+      "En el mostrador quedaban cuatro sobres sin abrir."
+     ],
+     "a": 2,
+     "why": [
+      "«Con gran tacto» 是对行为方式的评价。",
+      "«Intolerable» 表达对等待的感受。",
+      "信封的数量和是否拆封均可核实。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯和布鲁诺各自要核验什么？",
+     "o": [
+      "伊内斯数钟响，布鲁诺检查钟声的共鸣。",
+      "伊内斯检查录音，布鲁诺核对钟响次数。",
+      "两人都要检查钟面指针。"
+     ],
+     "a": 0,
+     "why": [
+      "伊内斯准备逐响作记号，布鲁诺用麦克风检查声音。",
+      "两人的分工对调了。",
+      "文中交代的分工是计数和听音。"
+     ],
+     "lines": [
+      [
+       "Para la primera prueba del reloj de la torre, Inés se apostó bajo la bóveda del mercado. A esa hora, el reloj debía dar doce campanadas, y ella marcaría una raya por cada golpe.",
+       "钟楼的钟第一次试鸣，伊内斯守在市场的拱顶下。这个时刻钟该敲十二响，她会听到一响就在纸上画一道。"
+      ],
+      [
+       "Bruno había dejado un micrófono en el hueco de la escalera. Le interesaba la resonancia de la campana, sobre todo la de la última nota.",
+       "布鲁诺把一支麦克风放在楼梯间。他关心的是钟声的共鸣，尤其是最后一响的余音。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "试鸣出现了什么偏差？",
+     "o": [
+      "最后一响中途断掉了。",
+      "钟漏敲了最后一响。",
+      "钟比规定多敲了一响。"
+     ],
+     "a": 2,
+     "why": [
+      "片段只说铅笔芯断了。",
+      "伊内斯数到了第十三响。",
+      "正午应敲十二响，实际敲了十三响。"
+     ],
+     "lines": [
+      [
+       "Al decimotercer golpe, Inés apretó tanto el lápiz que se le partió la mina.",
+       "第十三响传来时，伊内斯把铅笔按得太重，笔芯折断了。"
+      ],
+      [
+       "¡Qué exactitud la de aquel mecanismo! ¿Cómo iba a dar ella por buena una prueba con una campanada de más?",
+       "这套机械可真准啊！平白多敲了一响，她怎么能让这次试鸣过关？"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "布鲁诺听完录音后，具体肯定了什么？",
+     "o": [
+      "钟在正午整点响起。",
+      "最后一响的余音很稳。",
+      "临时多加的一响效果很好。"
+     ],
+     "a": 1,
+     "why": [
+      "他的解释只谈录音中的末音。",
+      "«No hay ni un temblor» 指末音毫无颤动。",
+      "肯定多加一响的是伊内斯表面上的说法。"
+     ],
+     "lines": [
+      [
+       "Bruno volvió a escuchar el final de la grabación. —Impecable —dijo, al quitarse los auriculares—. No hay ni un temblor en la última nota.",
+       "布鲁诺又听了一遍录音的结尾。摘下耳机时，他说，完美，最后一响的余音一点也不颤。"
+      ],
+      [
+       "Inés no pudo disimular una sonrisa. —Sí, todo un acierto eso de añadirle una campanada al mediodía.",
+       "伊内斯掩不住笑意。是啊，正午多敲一响，这主意可真妙。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "伊内斯最后怎样处理验收表？",
+     "o": [
+      "留下计数记录，把合格栏空着。",
+      "擦去多余的一道，勾选合格。",
+      "填入布鲁诺的音质结论，签字验收。"
+     ],
+     "a": 0,
+     "why": [
+      "她保留十三道记号，并让合格栏保持空白。",
+      "十三道都留在纸上。",
+      "布鲁诺放下耳机后看的是她的计数。"
+     ],
+     "lines": [
+      [
+       "En la hoja de pruebas, Inés repasó las trece rayas y dejó en blanco la casilla de conformidad. Bruno se inclinó sobre el mostrador y las contó también.",
+       "伊内斯在试验记录上重新数过那十三道记号，把合格栏空着。布鲁诺俯身凑到柜台边，也数了一遍。"
+      ],
+      [
+       "De la torre aún bajaba un rumor de metal. Abajo, a ninguno de los dos le corría prisa firmar.",
+       "塔楼上传下的金属余声还未散尽。楼下，两人都不急着签字了。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪组线索最能说明 «¡Qué exactitud la de aquel mecanismo!» 带出的是伊内斯的评价？",
+     "o": [
+      "有感叹号，所以一定是伊内斯在开口。",
+      "前一句用过去时，所以感叹来自叙述者。",
+      "伊内斯刚记下第十三响，接着的问句以 «ella» 指向要验收的她。"
+     ],
+     "a": 2,
+     "why": [
+      "感叹号只提示语气，归属还需要前后文。",
+      "第三人称过去时可以延续到带有人物口吻的句子里。",
+      "计数动作、验收责任和问句中的人称共同指向伊内斯。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "对比布鲁诺的 «Impecable» 和伊内斯的 «todo un acierto»，哪项解读有情节依据？",
+     "o": [
+      "两处都在称赞报时准确。",
+      "布鲁诺真诚肯定音质，伊内斯借褒词批评报时多了一响。",
+      "两处都是反讽，因为整次试鸣未获通过。"
+     ],
+     "a": 1,
+     "why": [
+      "钟多敲了一响，布鲁诺肯定的也是音质。",
+      "末音平稳支持布鲁诺的称赞，多出一响与伊内斯的字面褒奖冲突。",
+      "整次试鸣的结果和末音的音质是两个不同的评价对象。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "从第三人称叙述中认出人物口吻",
+     "ask": {
+      "t": "c",
+      "q": "读 «Clara dobló la citación. ¿Y ahora tenía que disculparse ella?»。哪处最能体现克拉拉此刻对道歉要求的反应？",
+      "o": [
+       "«dobló la citación»",
+       "«¿Y ahora tenía que disculparse ella?»",
+       "人名 «Clara»"
+      ],
+      "a": 1,
+      "why": [
+       "这是可以观察到的动作。",
+       "«Y ahora» 和重读的 «ella» 带出她的惊讶或不满。",
+       "人名帮助定位人物，但本身没有表达她的态度。"
+      ]
+     },
+     "body": [
+      "先找紧邻段落里的动作、所见所闻或责任归属，确定当时是谁在经历这件事。",
+      "再圈出感叹、疑问、«ahora»、«encima» 等带有人物口吻的表达。第三人称和过去时可以和这些表达同时出现。",
+      "答题时写出人物姓名，并引用一处原文，说明这处措辞怎样和该人物的处境相连。单靠问号或感叹号无法确定评价归属。"
+     ],
+     "ex": [
+      [
+       "Leo se palpó los bolsillos. ¡Otra vez sin la credencial! ¿Cómo iba a entrar ahora?",
+       "莱奥摸了摸口袋。又没带证件！眼下他怎么进去？"
+      ],
+      [
+       "Clara dobló la citación. ¿Y ahora tenía que disculparse ella?",
+       "克拉拉叠好传票。怎么，现在还得她来道歉？"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "把反讽还原成具体判断",
+     "ask": {
+      "t": "c",
+      "q": "读 «Al ver su carta privada pegada en el tablón, Omar soltó: “¡Cuánta delicadeza!”»。他实际表达了什么？",
+      "o": [
+       "公开他的私信是体贴的做法。",
+       "公告栏的位置不够醒目。",
+       "公开他的私信欠考虑。"
+      ],
+      "a": 2,
+      "why": [
+       "公开私信与字面的 «delicadeza» 冲突。",
+       "情境的关键在于私信被公开。",
+       "这一表述保留了被批评的动作和实际评价。"
+      ]
+     },
+     "body": [
+      "先写出褒词的字面含义，再找具体冲突，例如 «delicadeza» 意为体贴，私信却被贴到了公共告示栏上。",
+      "改写时直接评价有关行为，并尽量保留支持该判断的事实。语境支持批评到哪一步，就写到哪一步。",
+      "一句反讽可以批评一次失误，也可以指出被淡化的后果。留意说话者针对的是哪件事、哪一部分。"
+     ],
+     "ex": [
+      [
+       "«¡Cuánta delicadeza!», soltó Omar al encontrar su carta privada en el tablón. → Le pareció indiscreto que expusieran su correspondencia.",
+       "奥马尔发现自己的私信被贴在告示栏上，脱口而出，可真体贴啊。→ 他认为把自己的信件公开很不妥。"
+      ],
+      [
+       "«Un retraso insignificante», murmuró Celia al ver partir el último autobús. → El retraso fue lo bastante grave como para que perdieran el último autobús.",
+       "看着末班车开走，塞莉娅低声说，这点耽搁算什么。→ 这次耽搁严重到让他们错过了末班车。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "用词语写清评价和归属",
+     "ask": {
+      "t": "c",
+      "q": "哪项最自然？ «Fue un ___ guardar una copia antes de entregar el original.»",
+      "o": [
+       "acierto",
+       "elogio",
+       "impecable"
+      ],
+      "a": 0,
+      "why": [
+       "«Fue un acierto + 不定式» 评价某个决定或行动很明智。",
+       "«Elogio» 指称赞的话或行为。",
+       "«Impecable» 在这里要作形容词，如 «una copia impecable»。"
+      ]
+     },
+     "body": [
+      "<b>atribuir</b> 把某种言论、判断或功劳归给某人，常用 «atribuir algo a alguien»。<b>ironía</b> 指反讽，可说 «con ironía»。",
+      "<b>elogio</b> 指称赞，可说 «un elogio sincero»。<b>impecable</b> 指无可挑剔，单复数写作 «impecable» 和 «impecables»。",
+      "<b>disimular</b> 指掩饰，可接 «el disgusto» 或 «una sonrisa»。<b>acierto</b> 可指明智的决定，常用 «Fue un acierto guardar…»。"
+     ],
+     "ex": [
+      [
+       "Cabe atribuir a Inés el elogio aparente de la exactitud del reloj.",
+       "对时钟准确性的这句表面赞美可以归给伊内斯。"
+      ],
+      [
+       "Bruno consideró impecable la última nota e Inés apenas pudo disimular su disgusto al contar los golpes.",
+       "布鲁诺认为最后一响的余音无可挑剔，伊内斯数钟响时却几乎掩饰不住不满。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪项最能说明 «La jueza atribuyó el comentario a la secretaria» 的意思？",
+     "o": [
+      "法官把评论转达给秘书。",
+      "法官认为那句话是秘书说的。",
+      "法官请秘书起草另一条评论。"
+     ],
+     "a": 1,
+     "why": [
+      "转达可用 «transmitir»。",
+      "«Atribuir el comentario a alguien» 是把这句话归给某人。",
+      "句中没有提出要求。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一处让读者在第三人称叙述中听见保拉自己的不满？",
+     "o": [
+      "«Ajustó el cierre de su maleta»。",
+      "«Mario siguió leyendo»。",
+      "«¿También iba a pagar ella por un error ajeno?»。"
+     ],
+     "a": 2,
+     "why": [
+      "这是保拉整理行李的动作。",
+      "这是马里奥的动作，只交代他在做什么。",
+      "问句保留 «iba» 和 «ella» 的第三人称形式，又通过 «también» 和 «ajeno» 写出保拉的不满。"
+     ],
+     "lines": [
+      [
+       "Paula ajustó el cierre de su maleta y apartó el recibo que acababan de cargarle. ¿También iba a pagar ella por un error ajeno? Mario siguió leyendo, ajeno a la cifra.",
+       "保拉扣好行李箱，把刚向她扣款的收据推到一边。别人的错也要她来付钱？马里奥继续看书，浑然不知那个金额。"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "把伊内斯的 «¡Qué exactitud la de aquel mecanismo!» 改写成一句平实的西语，写出她对报时的判断并说明多了几响。",
+     "a": [
+      "El reloj dio una campanada de más y, por tanto, no dio correctamente las doce.",
+      "El reloj no dio bien las doce: sonó una vez de más.",
+      "La prueba de las doce falló porque el reloj dio una campanada de más.",
+      "Al dar trece campanadas en vez de doce, el reloj dio mal la hora."
+     ],
+     "e": "评价的对象是报时。多出的那一响说明这次报时有误。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "读 «Marta abrió el segundo sobre devuelto. Luis seguía clasificando el correo. ¡Otra vez le tocaba a ella buscar al destinatario!»。把误读 «El narrador se queja de tener que buscar al destinatario» 改成一句准确的西语读后短评，写出人物姓名并引用 «otra vez» 或 «a ella»。",
+     "a": [
+      "La queja es de Marta, como muestra «a ella», que remite a quien abrió el sobre devuelto.",
+      "Es Marta quien se queja: «otra vez» expresa su fastidio por tener que buscar al destinatario de nuevo.",
+      "La exclamación recoge el fastidio de Marta, a quien le toca «otra vez» buscar al destinatario.",
+      "El «a ella» de la exclamación remite a Marta, que acaba de abrir el sobre devuelto."
+     ],
+     "e": "开信的是玛尔塔，找收件人的责任也落在她身上。两处短语可以分别从人称和反复承担任务的角度说明归属。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "柜员让阿德拉把相同的信息填进三张表，她说 «¡Qué ahorro de tiempo!»。用一句平实的西语写出她认为重复填表对时间有什么影响。",
+     "a": [
+      "Rellenar tres formularios con los mismos datos le hizo perder el tiempo.",
+      "Tuvo que perder tiempo repitiendo los mismos datos en tres formularios.",
+      "Le hicieron perder el tiempo al obligarla a repetir los mismos datos en tres formularios.",
+      "Repetir los mismos datos en tres formularios fue una pérdida de tiempo."
+     ],
+     "e": "«Ahorro de tiempo» 与重复填写的事实冲突。阿德拉批评这道手续浪费时间。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "其余页面都清晰可读。看到两页模糊得认不出字，萨乌尔说 «Impecable la copia, salvo por esas dos páginas ilegibles»。用一句平实的西语保留他批评的范围。",
+     "a": [
+      "La copia tenía un defecto: dos páginas eran ilegibles.",
+      "Dos páginas de la copia eran ilegibles, aunque el resto se leía bien.",
+      "La copia no era impecable porque había dos páginas que no se podían leer.",
+      "La copia se leía bien salvo en dos páginas, que resultaban ilegibles."
+     ],
+     "e": "这句反讽针对两页无法辨读的问题。其余页面清楚，也是改写时可以保留的事实。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "p": [
+      "Lidia ",
+      "disimuló su inquietud ",
+      "con un elogio rutinario."
+     ],
+     "a": "Lidia disimuló su inquietud con un elogio rutinario.",
+     "e": "«Disimuló su inquietud» 表示莉迪娅掩饰了自己的不安，«con un elogio rutinario» 交代她用一句惯常的称赞来掩饰。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "听到这番称赞时，她没能掩饰住自己的如释重负。用 disimular 和名词 elogio。",
+     "a": [
+      "No pudo disimular su alivio al oír el elogio.",
+      "Al oír el elogio, no pudo disimular el alivio.",
+      "No logró disimular su alivio al escuchar el elogio.",
+      "No pudo disimular lo aliviada que estaba cuando oyó el elogio."
+     ],
+     "need": [
+      {
+       "re": "\\b[Dd]isim[uú]l",
+       "label": "使用 disimular"
+      },
+      {
+       "re": "\\b[Ee]logios?\\b",
+       "label": "使用名词 elogio"
+      }
+     ],
+     "e": "«Disimular el alivio» 表示掩饰松了一口气的反应，时间成分可以前置。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "退件窗口",
+     "q": "读 «Eva recibió un sobre vacío. Su compañero Álex seguía buscando el resguardo. ¿Y ahora cómo iba a justificar ella el envío?»。用一句西语写明疑问出自谁，写出姓名，并引用 «y ahora» 或 «justificar ella el envío» 说明依据。",
+     "need": [
+      {
+       "re": "\\b[Ee]va\\b",
+       "label": "写出评价者的姓名"
+      },
+      {
+       "re": "\\b(?:[Yy]\\s+[Aa]hora|[Jj]ustificar\\s+[Ee]lla\\s+[Ee]l\\s+[Ee]nv[ií]o)\\b",
+       "label": "引用一处人物口吻的线索"
+      }
+     ],
+     "model": "La pregunta es de Eva: «justificar ella el envío» remite a la persona que acaba de recibir el sobre vacío.",
+     "e": "空信封让伊娃面临如何证明寄件的问题。«Y ahora» 也可以用来说明疑问紧接她发现信封为空的时刻。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "读 «Alicia apretó la carta contra el pecho. ¿Por qué iba a pedir ella perdón por una carta que solo Mateo había firmado? Mateo seguía repasando las cifras.»。将误读 «La pregunta refleja el enfado de Mateo» 改成一句准确的西语，并引用 «pedir ella perdón» 说明归属。",
+     "a": [
+      "La pregunta refleja el enfado de Alicia, como muestra «pedir ella perdón».",
+      "Alicia se indigna ante la idea de «pedir ella perdón» por una carta firmada por Mateo.",
+      "El «pedir ella perdón» sitúa la pregunta en Alicia, que tiene la carta en la mano.",
+      "La pregunta es de Alicia: «pedir ella perdón» expresa su malestar ante esa posibilidad."
+     ],
+     "e": "握着信、设想自己要道歉的是阿莉西亚。马特奥是她在疑问中提到的签名者。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两次校准后都有人说 «Qué precisión»。第一次，读数比标准值高出三度。第二次，两组读数吻合。哪项解读最符合这两处情境？",
+     "o": [
+      "两处都能当成反讽，依据是措辞完全相同。",
+      "两处都是实话，依据是 «precisión» 是褒义词。",
+      "第一次的赞语和读数偏差冲突，第二次的赞语有读数吻合支持。"
+     ],
+     "a": 2,
+     "why": [
+      "是否反讽取决于每次发话时的事实。",
+      "褒义词在具体语境中可以承载批评。",
+      "相同的字面评价在两次校准中有不同的事实依据。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "编辑部例会",
+     "q": "编辑部把一条私人消息投到了公开屏幕上。莱娅看见后说 «Pura discreción»。用一句平实的西语说明她的实际判断及其依据，句中使用名词 discreción。",
+     "need": [
+      {
+       "re": "\\b[Dd]iscreci[oó]n",
+       "label": "使用名词 discreción"
+      }
+     ],
+     "model": "La falta de discreción del equipo quedó patente al proyectar en público un mensaje privado.",
+     "e": "莱娅批评的是公开显示私人消息这一行为。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "保留一份节目单是个明智的决定。用名词 acierto。",
+     "a": [
+      "Fue un acierto guardar una copia del programa.",
+      "Guardar una copia del programa fue un acierto.",
+      "Ha sido un acierto conservar una copia del programa.",
+      "Conservar una copia del programa ha sido un acierto."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]ciertos?\\b",
+       "label": "用 acierto 评价这个决定"
+      }
+     ],
+     "e": "保存副本这个动作可以放在 «fue un acierto» 前面或后面。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "系统故障使当天所有下午时段的预约作废，上午的预约照常。萨拉翻着下午的名单说 «Un contratiempo menor»。用一句平实的西语写出她实际判断的严重程度和影响范围。",
+     "a": [
+      "La avería fue grave porque dejó sin efecto todas las reservas de la tarde.",
+      "La pérdida de todas las reservas de la tarde fue un problema serio.",
+      "Fue un problema importante: se anularon todas las reservas de la tarde.",
+      "La avería tuvo una consecuencia grave, pues quedaron anuladas todas las reservas de la tarde."
+     ],
+     "e": "«Menor» 淡化了整个下午的预约作废这一后果。改写保留「所有下午的预约」这一范围。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪项同时解释了达莉娅的评价归属和 «Estupendo» 的实际意思？",
+     "o": [
+      "「太好了」是叙述者对全书的肯定。",
+      "「太好了」带出达莉娅的懊恼，因为缺页使她没法照原样装订。",
+      "「太好了」出自诺埃，他认为封面印得清楚就足以弥补缺页。"
+     ],
+     "a": 1,
+     "why": [
+      "缺页和紧随其后的问句都把评价带回达莉娅的处境。",
+      "她手中是缺页的样本，问句中的 «ella» 把后续装订任务连到她身上。",
+      "诺埃肯定的对象只有封面的印刷效果。"
+     ],
+     "lines": [
+      [
+       "Dalia alisó el único ejemplar y se detuvo en el último pliego. Estupendo, faltaba la última página. ¿Cómo iba a encuadernarlo ella así?",
+       "达莉娅抚平唯一的一份样本，翻到最后一帖时停住了。太好了，最后一页没了。这样她怎么装订？"
+      ],
+      [
+       "En el otro extremo de la mesa, Noé levantó la cubierta recién impresa. —La cubierta ha quedado impecable.",
+       "桌子另一头，诺埃举起刚印好的封面，说封面印得无可挑剔。"
+      ]
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "读 «Mara abrió la notificación: le habían reducido el plazo a la mitad. ¡Qué generosidad! ¿Cómo iba a conseguir ella las dos firmas antes del viernes?»。哪句最适合写进读书短评？",
+     "o": [
+      "La voz de Mara se reconoce en «ella» y en la pregunta sobre las firmas; «generosidad» critica la reducción del plazo.",
+      "La exclamación elogia que Mara tenga menos días para conseguir las firmas.",
+      "La ironía permite afirmar que quien redujo el plazo pretendía perjudicar a Mara."
+     ],
+     "a": 0,
+     "why": [
+      "人物责任、问句口吻和期限减半的事实共同支持这项解读。",
+      "期限减半加重了玛拉的困难，情境与字面称赞冲突。",
+      "语段支持对缩短期限的批评，对缩短者的动机需要其他证据。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "书展布置记录",
+     "n": 3,
+     "prompt": "读 «Violeta abrió el almacén mientras Darío contaba las cajas que acababan de llegar. Las dos primeras tenían el cartón reblandecido. ¿Y encima tenía ella que firmar la entrega? Al ver que el agua seguía cayendo del canalón sobre las cajas, Darío comentó: “Todo un acierto dejarlas ahí”.» 写三条西语短评，每条一句。① 写出问句出自谁，写出姓名，并引用 «encima» 或 «tenía ella que firmar» 说明人物口吻。② 把达里奥的话改成平实的判断，使用名词 cajas，交代他批评的行为和具体原因。③ 用名词 ironía 说明他的字面称赞在此处起什么作用。",
+     "need": [
+      {
+       "re": "\\b[Vv]ioleta\\b",
+       "label": "写出问句归属"
+      },
+      {
+       "re": "\\b(?:[Ee]ncima|[Tt]en[ií]a\\s+[Ee]lla\\s+[Qq]ue\\s+[Ff]irmar)\\b",
+       "label": "引用一处人物口吻的线索"
+      },
+      {
+       "re": "\\b[Cc]ajas?\\b",
+       "label": "写出被批评的做法涉及的物件"
+      },
+      {
+       "re": "\\b[Ii]ron[ií]as?\\b",
+       "label": "用 ironía 解释字面称赞的作用"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]l|[Uu]n)\\s+[Ii]ron[ií]a\\b",
+       "hint": "«Ironía» 是阴性名词，用 «la ironía» 或 «una ironía»。"
+      }
+     ],
+     "model": "① La pregunta expresa el fastidio de Violeta: el «encima» delata su malestar por tener que firmar la entrega. ② Dejar las cajas bajo el canalón fue una mala decisión porque allí seguían mojándose. ③ La ironía de Darío convierte un aparente elogio en una crítica al lugar elegido para la descarga."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照下面三项逐句核对，在原输入框里修订并重新提交。",
+     "check": [
+      "第一句有比奥莱塔的姓名，也解释了所引用的措辞怎样体现她对签收的反应。",
+      "第二句把字面褒词改成了明确的实际判断，并说明箱子放在那里会继续淋水。",
+      "第三句说明了表面称赞所承载的批评，并检查 «ironía» 的阴性搭配。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "长途巴士换乘",
+     "q": "接驳车司机在乘客来得及换乘之前就开走了。诺拉看着车尾说 «¡Qué consideración con los viajeros!»。用一句平实的西语写出诺拉的实际判断，把司机的具体行为写进去，并使用名词 viajeros（可变性数）。",
+     "need": [
+      {
+       "re": "\\b[Vv]iajer[oa]s?\\b",
+       "label": "用 viajeros 写清受影响的人"
+      }
+     ],
+     "model": "El conductor no tuvo consideración con los viajeros al marcharse antes de que pudieran hacer el transbordo.",
+     "e": "诺拉批评司机提前开走、没有顾及换乘旅客。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "选出适合书面短评的搭配。«Se puede atribuir ___ Nora el mérito de haber detectado el fallo.»",
+     "o": [
+      "de",
+      "por",
+      "a"
+     ],
+     "a": 2,
+     "why": [
+      "«De» 可出现在 «el mérito de haber detectado» 中。",
+      "«Por» 可用于引出原因。",
+      "«Atribuir el mérito a alguien» 表示把功劳归给某人。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪项最能说明 «era él quien tendría que llamar…» 体现的是埃克托尔的埋怨？",
+     "o": [
+      "埃克托尔看到的名单少一行，«él» 指向将不得不逐一打电话的人。",
+      "叙述用的是第三人称，所以这句评价只能来自叙述者。",
+      "诺埃莉娅出现在下一句，所以前面的埋怨出自她。"
+     ],
+     "a": 0,
+     "why": [
+      "眼前所见和即将承担的任务共同指向埃克托尔。",
+      "第三人称形式可以承载人物当下的抱怨。",
+      "诺埃莉娅的动作没有提供她承担这项任务的证据。"
+     ],
+     "lines": [
+      [
+       "Héctor pasó el dedo por la lista: faltaba la última línea. Claro, ahora era él quien tendría que llamar a cada inscrito. Noelia seguía doblando los programas.",
+       "埃克托尔用手指沿着名单划过去，最后一行少了。可不是嘛，现在得由他挨个给报名者打电话。诺埃莉娅还在折节目单。"
+      ]
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "档案柜",
+     "q": "卡片被归到了错误的姓氏下面，洛拉因此找不到罗夫莱斯的卡片。她说 «¡Qué orden!»。用一句平实的西语写出她的实际判断和后果，使用名词 fichas（可用单数）。",
+     "need": [
+      {
+       "re": "\\b[Ff]ichas?\\b",
+       "label": "点明被批评的归档对象"
+      }
+     ],
+     "model": "Las fichas estaban mal archivadas, y ese desorden impidió a Lola encontrar la de Robles.",
+     "e": "字面上称赞有条理，实际批评归档错误妨碍了查找。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "剧院订票",
+     "q": "读 «Los martes Irene se quedaba sola al frente del taller. Tomás le tendió una entrada. ¿De qué le servía a ella una entrada para el martes?»。用一句西语指出疑问出自谁，写出姓名，引用 «de qué le servía» 或 «a ella»，并把线索与人物的处境联系起来。",
+     "need": [
+      {
+       "re": "\\b[Ii]rene\\b",
+       "label": "明确疑问归属"
+      },
+      {
+       "re": "\\b(?:[Dd]e\\s+[Qq]u[eé]\\s+[Ll]e\\s+[Ss]erv[ií]a|[Aa]\\s+[Ee]lla)\\b",
+       "label": "引用一处疑问中的线索"
+      }
+     ],
+     "model": "La pregunta es de Irene: «a ella» remite a quien debía quedarse en el taller los martes.",
+     "e": "«A ella» 所指的人和星期二必须留在工坊的人是同一个。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "钟楼试鸣的读书短评",
+     "q": "用一句西语短评，同时使用名词 elogio 和 ironía，说明伊内斯为什么在钟多敲一响时称赞它准。",
+     "need": [
+      {
+       "re": "\\b[Ee]logios?\\b",
+       "label": "用 elogio 写出表面的称赞"
+      },
+      {
+       "re": "\\b[Ii]ron[ií]as?\\b",
+       "label": "用 ironía 写出称赞在此处的作用"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(?:[Ee]l|[Uu]n)\\s+[Ii]ron[ií]a\\b",
+       "hint": "«Ironía» 是阴性名词。"
+      },
+      {
+       "re": "\\b[Uu]na\\s+[Ee]logio\\b",
+       "hint": "«Elogio» 是阳性名词，用 «un elogio»。"
+      }
+     ],
+     "model": "La ironía de Inés convierte el aparente elogio de la exactitud del reloj en una objeción a la campanada de más.",
+     "e": "短评应把称赞、反讽和多出的钟响联系起来。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "展会后勤纪要",
+      "q": "En el acta se atribuyó el mérito de salvar el material ___ equipo de montaje.（补出介词和定冠词的缩合形式）",
+      "a": [
+       "al"
+      ],
+      "e": "«Atribuir el mérito a alguien»，这里 «a» 与 «el» 合为 «al»。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "值班交接",
+      "q": "读 «En la garita, Nora miró el registro: las dos últimas veces la habían dejado esperando. Frente a ella, Saúl rebuscaba en el bolsillo con toda calma. ¿Otra vez le tocaba a ella esperar?»。用一句西语写明疑问出自谁，写出姓名，并引用 «otra vez» 或 «a ella» 解释归属。",
+      "need": [
+       {
+        "re": "\\b[Nn]ora\\b",
+        "label": "写出疑问出自谁"
+       },
+       {
+        "re": "\\b(?:[Aa]\\s+[Ee]lla|[Oo]tra\\s+[Vv]ez)\\b",
+        "label": "引用问句中的人物口吻线索"
+       }
+      ],
+      "model": "El disgusto es de Nora: «otra vez» expresa el fastidio de quien ya había tenido que esperar en ocasiones anteriores.",
+      "e": "登记记录交代了诺拉的前两次经历，随后问句中的反复等待也落在她身上。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "装卸区",
+      "q": "现场有足够的遮蔽处，卸货工却把一整批纸箱留在雨里。管理员说 «Magnífico sitio para dejar el género»。用一句平实的西语写出管理员的实际判断和依据。",
+      "a": [
+       "Dejar la mercancía bajo la lluvia fue una mala decisión, sobre todo porque había sitio a cubierto.",
+       "El lugar era inadecuado porque las cajas quedaban expuestas a la lluvia.",
+       "Con sitio de sobra a cubierto, fue desacertado dejar todas las cajas bajo la lluvia.",
+       "La mercancía debía haberse dejado a cubierto para que las cajas no quedaran expuestas a la lluvia."
+      ],
+      "e": "「绝佳的位置」与纸箱暴露在雨中相冲突，批评的是卸货时选错了摆放位置。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "勘测资料移交",
+      "zh": "保留一份完好无损的地图副本是个明智的决定。用 acierto 和 impecable。",
+      "a": [
+       "Fue un acierto guardar una copia impecable del mapa.",
+       "Guardar una copia impecable del mapa fue un acierto.",
+       "Conservar una copia impecable del mapa ha sido un acierto.",
+       "Ha sido un acierto conservar una copia impecable del mapa."
+      ],
+      "need": [
+       {
+        "re": "\\b[Aa]ciertos?\\b",
+        "label": "用 acierto 评价这个决定"
+       },
+       {
+        "re": "\\b[Ii]mpecables?\\b",
+        "label": "用 impecable 描述副本"
+       }
+      ],
+      "e": "«Impecable» 修饰地图副本，«acierto» 评价保留副本这个决定。"
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "社区花圃抽签",
+      "q": "读完片段，哪项同时说明 «¡Menuda suerte!» 出自谁以及可以引用哪处线索？",
+      "o": [
+       "出自阿贝尔，线索是他当众签了名。",
+       "出自叙述者，线索是上一句用第三人称。",
+       "出自索莱达，«aquello que le tocaba» 指她抽到的那块地，也接续了她刚发现的积水问题。"
+      ],
+      "a": 2,
+      "why": [
+       "签名说明阿贝尔的动作，感叹句附近的得失属于索莱达。",
+       "第三人称形式需要和人物当时的处境一起判断。",
+       "抽签结果和积水问题都切身关系到索莱达，足以支持归属。"
+      ],
+      "lines": [
+       [
+        "Soledad reconoció en el plano la parcela que se anegaba cada invierno. ¡Menuda suerte! ¿Cómo iba a sembrar algo en aquello que le tocaba? Abel, al otro lado de la mesa, se limitó a firmar.",
+        "索莱达在图上认出了那块每年冬天都会积水的地。运气可真好！抽到这么一块地，她能种什么呢？桌子对面的阿贝尔只是签了字。"
+       ]
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "招募结果通知",
+      "q": "收到一封等了许久的答复时，报名者已经错过了规定的确认时间。他说 «¡Qué rapidez!»。用一句平实的西语写出他对答复速度及其后果的判断，使用名词 respuesta。",
+      "need": [
+       {
+        "re": "\\b[Rr]espuestas?\\b",
+        "label": "点明被评价的答复"
+       }
+      ],
+      "model": "La respuesta llegó demasiado tarde para ser útil en el proceso de selección.",
+      "e": "将答复到达的时间和已经错过确认时限这一后果联系起来，就能写出「真快」在这里表达的批评。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.2.4",
+   "title": "El molde de cobre",
+   "goal": "读懂《El molde de cobre》，引用两个跨句词语解释两姐妹对工坊转让的不同态度，并对照铜模两次出现时的用法，说明两人的关系如何变化。",
+   "pre": [
+    "能区分叙述中直接写出的动作和根据动作作出的推断。",
+    "能摘引西语原文中的短语，并用 mientras que 或 pero 对照两种情况。"
+   ],
+   "scope": "B 练习从相邻句子摘引两个相关词语，解释同一隐喻如何表现人物对同一事件的不同态度。C 练习确认同一物件在两处场景中的身份，并用人物对它的不同处置解释其关系含义的变化。词汇产出集中在六个核心词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在文学短评中用对 metáfora、aludir、simbolizar、contraste、desconfianza 和 reconciliación。"
+    },
+    {
+     "id": "B",
+     "can": "点明跨句隐喻所写的事件，引用两个相关词语，并把各词和相应人物的态度联系起来。"
+    },
+    {
+     "id": "C",
+     "can": "对照同一物件两次出现时的动作或话语，说明它在人物关系中的含义如何变化。"
+    }
+   ],
+   "core": [
+    "metáfora",
+    "aludir",
+    "simbolizar",
+    "contraste",
+    "desconfianza",
+    "reconciliación"
+   ],
+   "gloss": [
+    "obrador",
+    "relieve",
+    "acoger"
+   ],
+   "points": [
+    "解释跨句隐喻时，先指出意象写的是哪件事。本文用修剪树木写工坊转让，后面的枝条、剪口和萌发延续了这个意象。",
+    "把每条引文和对应人物的态度连起来。«rama» 连着母亲的名字，表现埃娃对家族传承受损的惋惜。«brotaran» 指向剪过以后还能长出新枝，表现玛拉对工坊延续的期待。",
+    "分析反复出现的物件时，先核对它的特征，再比较人物怎么处置它。弯曲的把手让人认出是同一个铜模。锁起铜模体现玛拉的戒备，约好一起用它烤面包表明两人愿意重新合作。",
+    "记住 «una metáfora que se prolonga»、«aludir a algo»、«simbolizar algo»、«el contraste entre dos actitudes»、«la desconfianza hacia alguien» 和 «un paso hacia la reconciliación»。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«El patio estaba vacío. La junta había terminado una hora antes.» 哪一处明确指向更早发生的事？",
+     "o": [
+      "«estaba vacío»",
+      "«había terminado una hora antes»",
+      "«el patio»"
+     ],
+     "a": 1,
+     "why": [
+      "这里交代院子当时的状态。",
+      "过去完成时和 «una hora antes» 共同确定了先后。",
+      "这个名词短语交代地点。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "补全引出另一方面的表达。«Por un lado, querían quedarse. Por ___ lado, necesitaban cambiar de oficio.»",
+     "a": [
+      "otro"
+     ],
+     "e": "«Por un lado» 引出想留下的愿望，«por otro lado» 引出换行的需要。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«Elena volvió a guardar la carta sin abrirla.» 哪一条是句中直接交代的事实？",
+     "o": [
+      "埃莱娜害怕收到坏消息。",
+      "埃莱娜已经从别处得知信的内容。",
+      "埃莱娜再次把信收了起来，信仍未拆开。"
+     ],
+     "a": 2,
+     "why": [
+      "害怕坏消息是对动机的一种猜测。",
+      "从别处得知内容需要另外的线索。",
+      "«volvió a guardar» 和 «sin abrirla» 直接交代动作和信的状态。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "埃娃伸手时，玛拉怎样处置铜模？",
+     "o": [
+      "她把铜模交给了埃娃。",
+      "她一直握着把手，直到埃娃缩回手。",
+      "她当场把弯曲的把手掰直。"
+     ],
+     "a": 1,
+     "why": [
+      "交由埃娃使用是后面场景里的提议。",
+      "«mantuvo la mano en el asa» 写出了她一直握住把手。",
+      "弯曲的把手仍是辨认铜模的特征。"
+     ],
+     "lines": [
+      [
+       "El día en que las dos hermanas firmaron el traspaso del obrador familiar a la cooperativa, Mara sacó del armario el molde de cobre para hacer el inventario. Desde que habían empezado a discutir el traspaso, lo guardaba bajo llave.",
+       "两姐妹签字把家里的烘焙工坊转让给合作社那天，玛拉从柜子里取出铜模，准备清点物品。自从两人开始争论转让的事，她就一直把它锁在柜子里。"
+      ],
+      [
+       "Lo dejó sobre la mesa, pero mantuvo la mano en el asa torcida hasta que Eva retiró la suya.",
+       "她把模具放在桌上，手却始终握着弯曲的把手，直到埃娃缩回了手。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "哪条现实安排让玛拉有理由期待工坊继续运转？",
+     "o": [
+      "埃娃承诺接下所有订单。",
+      "买主让她们继续单独经营。",
+      "合作社愿意接纳两姐妹，并让烤炉继续使用。"
+     ],
+     "a": 2,
+     "why": [
+      "文中提到订单不足，合作社提出了延续生产的办法。",
+      "转让之后由合作社接手工坊。",
+      "末句直接交代了合作社愿意接纳姐妹俩并继续使用烤炉。"
+     ],
+     "lines": [
+      [
+       "El traspaso era una poda. Para Eva, caía la última rama que aún llevaba el nombre de su madre. El árbol quedaba un poco más ajeno.",
+       "这次转让像修剪一棵树。对埃娃来说，落下的是最后一根还承载着母亲名字的枝条。这棵树又离她远了一点。"
+      ],
+      [
+       "Para Mara, que había visto apagarse los hornos por falta de encargos, aquel corte dejaba sitio para que brotaran otras ramas. La cooperativa se había ofrecido a acoger a las dos y mantener el horno en marcha.",
+       "玛拉亲眼见过烤炉因订单不足而熄火。在她看来，这一剪给新枝腾出了生长的地方。合作社表示愿意接纳她们两人，让烤炉继续运转。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "玛拉把模具推向埃娃之后，提出了什么请求？",
+     "o": [
+      "请埃娃教她怎样完整地把面包脱模。",
+      "请埃娃把铜模带回家锁好。",
+      "请埃娃给合作社重新清点物品。"
+     ],
+     "a": 0,
+     "why": [
+      "«le pidió que … le enseñara a desmoldar el pan» 交代了请求。",
+      "这个场景里，玛拉把模具放上工作台并推向埃娃。",
+      "清点物品发生在签字当天。"
+     ],
+     "lines": [
+      [
+       "Al día siguiente, cuando fueron a recoger los delantales, Mara puso el mismo molde, con el asa torcida y las ondas en relieve, en la mesa de trabajo.",
+       "第二天，她们去取围裙。玛拉把同一个模具放在工作台上，弯曲的把手和凸起的波纹都还在。"
+      ],
+      [
+       "Lo empujó hacia Eva y le pidió que el domingo le enseñara a desmoldar el pan sin romper la corteza. Ella prepararía la masa.",
+       "她把模具推向埃娃，请她星期天教自己怎样把面包脱模，又不弄破外皮。面团由她自己准备。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两姐妹离开时，模具留在哪里？",
+     "o": [
+      "在玛拉上锁的柜子里。",
+      "在工作台上，两个人都够得着。",
+      "在埃娃带走的围裙里。"
+     ],
+     "a": 1,
+     "why": [
+      "上锁保管出现在签字前后的情节里。",
+      "«al alcance de la mano de cualquiera de las dos» 写明两人都可以取用。",
+      "她们把模具留在了工坊。"
+     ],
+     "lines": [
+      [
+       "Eva acercó el molde hasta dejarlo justamente entre las dos. Dijo que llevaría la receta de su madre, pero que la primera hornada la harían juntas.",
+       "埃娃拉近模具，让它正好放在两人中间。她说自己会带来母亲的食谱，但头一炉面包得由她们一起做。"
+      ],
+      [
+       "Al salir dejaron el molde en la mesa de trabajo, al alcance de la mano de cualquiera de las dos.",
+       "离开时，她们把模具留在工作台上，谁一伸手都能拿到。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«poda» 在这里开启的意象怎样延续到后文？",
+     "o": [
+      "«obrador» 和 «horno» 都在交代工坊的设备。",
+      "«rama» 写被剪去的部分，«brotaran» 写修剪之后可能发生的生长。",
+      "«nombre» 和 «encargos» 一起写枝条的形状。"
+     ],
+     "a": 1,
+     "why": [
+      "这两个词交代修剪意象所指向的现实处境。",
+      "枝条的掉落和新枝的萌发都属于修剪树木的意象。",
+      "名字指向家族传承，订单指向工坊的经营。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一项最能印证第二天放上工作台的就是签字当天那个模具？",
+     "o": [
+      "两天都提到了弯曲的把手，第二处还写了 «el mismo molde»。",
+      "两处都写玛拉在工坊里。",
+      "模具在两个场景中都上了锁。"
+     ],
+     "a": 0,
+     "why": [
+      "叙述直接说明是同一物件，还重复了可辨认的特征。",
+      "地点相同只能确定场景所在。",
+      "第二次出现时，模具留在两人都能取用的工作台上。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用两处引文解释贯穿数句的隐喻",
+     "ask": {
+      "t": "c",
+      "q": "如果引用 «brotaran» 来说明玛拉的态度，还需要把新枝和哪件事联系起来？",
+      "o": [
+       "两姐妹可能把院子里的树救活。",
+       "工坊转让之后还可能继续生产。",
+       "埃娃打算把母亲的名字刻在模具上。"
+      ],
+      "a": 1,
+      "why": [
+       "树的生长提供了意象。它在这段里写的是工坊的处境。",
+       "合作社答应让烤炉继续使用，给玛拉的期待提供了依据。",
+       "母亲的名字出现在埃娃所想的枝条上，指向她看重的家族传承。"
+      ]
+     },
+     "body": [
+      "先点明本体。«El traspaso era una poda» 把转让工坊写成修剪树木。",
+      "从后面的不同句子各挑一个有解释力的词。把 «rama» 连到母亲的名字，把 «brotaran» 连到合作社接手后继续生产的可能。",
+      "写出谁在同一事件中看到了什么。可以用 «Para Eva, “rama” alude a…» 和 «Para Mara, “brotaran” expresa…» 组织答案。"
+     ],
+     "ex": [
+      [
+       "La «rama» que cae alude a la continuidad familiar que Eva siente perder con el traspaso.",
+       "落下的“枝条”暗指埃娃感到随转让而失去的家族延续。"
+      ],
+      [
+       "Con «brotaran», la poda adquiere para Mara un sentido de continuidad, pues la cooperativa mantendrá el horno en marcha.",
+       "通过“萌发”一词，修剪在玛拉看来有了延续的意味，因为合作社会让烤炉继续运转。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "从两次处置读出物件含义的变化",
+     "ask": {
+      "t": "c",
+      "q": "哪组动作最能解释铜模在姐妹关系中的含义变化？",
+      "o": [
+       "清点物品、来取围裙。",
+       "把铜模放在桌上、再次把它放在桌上。",
+       "上锁并握住把手、把铜模推给埃娃并约好一起烤面包。"
+      ],
+      "a": 2,
+      "why": [
+       "这组动作交代了两人来工坊的缘由。",
+       "单看放置的位置，很难判断两人愿不愿对方使用。",
+       "先控制谁能接触，后来主动邀请对方一起用，含义随处置方式改变。"
+      ]
+     },
+     "body": [
+      "先用 «el mismo molde» 和弯曲的把手确认物件始终是同一个。",
+      "两处各找一个与关系有关的动作。玛拉先把铜模锁起来，后来把它推向埃娃。",
+      "用 «Al principio…» 和 «Al reaparecer…» 说明铜模从戒备的标志变成合作的媒介。用 «un paso hacia la reconciliación» 表达和解刚有进展。"
+     ],
+     "ex": [
+      [
+       "Al principio, el molde guardado bajo llave simboliza la desconfianza de Mara hacia Eva.",
+       "起初，被锁起来的模具象征玛拉对埃娃的戒备。"
+      ],
+      [
+       "Al reaparecer en la mesa de trabajo, el molde pasa a representar la posibilidad de que las hermanas vuelvan a colaborar.",
+       "铜模再次出现在工作台上时，转而代表姐妹俩重新合作的可能。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "给短评选词",
+     "ask": {
+      "t": "f",
+      "q": "用 desconfianza 完成句子。«Al negar el permiso, el capataz dejó ver la ___ hacia su aprendiz.»",
+      "a": [
+       "desconfianza"
+      ],
+      "e": "用 «la desconfianza hacia alguien» 说对某人的不信任。"
+     },
+     "body": [
+      "«metáfora» 指隐喻，«contraste» 指对照。常用 «una metáfora que se prolonga» 和 «el contraste entre dos actitudes»。",
+      "«aludir a» 表示暗指某事，«simbolizar» 可以直接接所象征的内容。",
+      "用 «desconfianza hacia alguien» 写戒备，用 «un paso hacia la reconciliación» 写双方开始修复关系。"
+     ],
+     "ex": [
+      [
+       "La metáfora de la poda alude al traspaso del obrador.",
+       "修剪这一隐喻暗指工坊转让。"
+      ],
+      [
+       "El contraste entre los dos gestos permite leer el último como un paso hacia la reconciliación.",
+       "两个动作的对照让人可以把后一举动读作迈向和解的一步。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句可以直接用在书面短评里，表达弯曲的把手指向物件的来历？",
+     "o": [
+      "El detalle del asa alude la historia del molde.",
+      "El detalle del asa alude a la historia del molde.",
+      "El detalle del asa alude de la historia del molde."
+     ],
+     "a": 1,
+     "why": [
+      "本课书面短评用 «aludir a» 引出所指。",
+      "«a la historia del molde» 交代细节所指向的内容。",
+      "这里用 a 引出所指，de 可用在名词短语 «la historia del molde» 里。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "关于 «rama» 和 «brotaran» 的对照，哪条读法有文本依据？",
+     "o": [
+      "埃娃在意从母亲延续下来的家业，玛拉着眼于工坊还能开下去。",
+      "埃娃和玛拉都把转让看成家业原样保留。",
+      "埃娃期待扩大订单，玛拉认定所有烤炉都将永久熄火。"
+     ],
+     "a": 0,
+     "why": [
+      "«rama» 带着母亲的名字，«brotaran» 承接继续开炉的可能。",
+      "枝条掉落和新枝萌发写出了两人各自看重的方面。",
+      "埃娃想到的是母亲的名字。玛拉想到的是剪过以后仍可能生长。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "用 aludir 的陈述式现在时补写动词，并补上介词和冠词。«La expresión “aquel corte” ___ traspaso del obrador.»",
+     "a": [
+      "alude al"
+     ],
+     "e": "«La expresión» 对应 «alude»，«a + el» 缩合为 «al»。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "把「她们开始缓和关系」改成含有表示「和解」的核心名词的表达。«Eva y Mara dieron un primer paso hacia la ___.»",
+     "a": [
+      "reconciliación",
+      "reconciliacion"
+     ],
+     "e": "«Un primer paso hacia la reconciliación» 表示和解刚刚开始。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "短评写成 «“Rama” y “brotaran” muestran que las dos celebran el traspaso.» 改写成一句西语，保留原文的 «rama» 和 «brotaran»，分别说清楚埃娃怕失去什么、玛拉期待什么。",
+     "a": [
+      "«Rama» remite a la pérdida del legado familiar para Eva, mientras que «brotaran» expresa la esperanza de Mara de que el obrador siga en activo.",
+      "Mara confía en la continuidad del obrador, como sugiere «brotaran», pero Eva ve caer con la «rama» lo que le queda del legado familiar.",
+      "Con «rama» se expresa la pérdida que Eva asocia al traspaso, y con «brotaran», la posibilidad de continuar que encuentra Mara."
+     ],
+     "need": [
+      {
+       "re": "\\b[Rr]ama\\b",
+       "label": "引用 rama"
+      },
+      {
+       "re": "\\b[Bb]rotaran\\b",
+       "label": "引用 brotaran"
+      }
+     ],
+     "e": "把带有母亲名字的 «rama» 归给埃娃，把剪后还能萌发的 «brotaran» 归给玛拉。两端都在解释转让。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "原句 «El molde pasa de la mano de Mara a la mesa de trabajo.» 只写了位置变化。用 simbolizar 改写成一句西语，说明第一次上锁和后来共享铜模各体现了怎样的姐妹关系。",
+     "a": [
+      "El molde simboliza primero la desconfianza de Mara hacia Eva y al final la posibilidad de volver a colaborar.",
+      "Al reaparecer, el molde simboliza una colaboración que vuelve a ser posible, después de haber simbolizado la desconfianza de Mara hacia su hermana.",
+      "Lo que al principio simbolizaba la desconfianza entre las hermanas acaba simbolizando la posibilidad de trabajar juntas."
+     ],
+     "need": [
+      {
+       "re": "[Ss]imboli[zc]",
+       "label": "用 simbolizar 表达物件的关系含义"
+      }
+     ],
+     "e": "从上锁可看出戒备，从共享可看出恢复合作的可能。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "按「第一次出现 → 最后一次出现」重组短评，说明同一模具的含义变化。",
+     "p": [
+      "En la primera escena, ",
+      "el molde simboliza la desconfianza de Mara, ",
+      "mientras que en la última ",
+      "representa la posibilidad de colaborar."
+     ],
+     "a": "En la primera escena, el molde simboliza la desconfianza de Mara, mientras que en la última representa la posibilidad de colaborar.",
+     "e": "先用 «En la primera escena» 引出上锁体现的戒备，再用 «mientras que en la última» 对照共同使用铜模所体现的合作可能。后半句 «representa» 的主语仍是 «el molde»。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "最后的约定暗示两人有和解的可能。用 aludir 和 reconciliación 翻译成一句西语。",
+     "a": [
+      "El pacto final alude a una posible reconciliación entre las dos.",
+      "Al final, lo acordado alude a la posibilidad de una reconciliación entre ambas.",
+      "A una posible reconciliación entre las hermanas alude el acuerdo final."
+     ],
+     "need": [
+      {
+       "re": "[Aa]lud",
+       "label": "用 aludir"
+      },
+      {
+       "re": "[Rr]econciliaci[oó]n",
+       "label": "用 reconciliación"
+      }
+     ],
+     "e": "«Una posible reconciliación» 和 «la posibilidad de una reconciliación» 都保留了原句的判断强度。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "读书小组的文本批注",
+     "q": "《El molde de cobre》用修剪树木写工坊转让。写一句西语短评，分别引用原文的 «rama» 和 «brotaran»，说明两个词怎样表现埃娃和玛拉对这次转让的不同态度。",
+     "need": [
+      {
+       "re": "\\b[Rr]ama\\b",
+       "label": "引用 rama，联系埃娃的失落"
+      },
+      {
+       "re": "\\b[Bb]rotaran\\b",
+       "label": "引用 brotaran，联系玛拉对延续生产的期待"
+      }
+     ],
+     "model": "En la poda que representa el traspaso, «rama» expresa la pérdida del legado familiar para Eva, mientras que «brotaran» recoge la esperanza de Mara de que el obrador siga funcionando."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订 «La imagen alude a el traspaso del obrador.» 保留原意和 aludir，只改介词与冠词的缩合。",
+     "a": [
+      "La imagen alude al traspaso del obrador.",
+      "Alude al traspaso del obrador.",
+      "Al traspaso del obrador alude la imagen."
+     ],
+     "need": [
+      {
+       "re": "[Aa]lud",
+       "label": "保留 aludir"
+      },
+      {
+       "re": "\\b[Aa]l\\b",
+       "label": "将 a el 写成 al"
+      }
+     ],
+     "e": "这里的 «el» 是普通定冠词，和 «a» 缩合成 «al»。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "比较 «el asa torcida» 和 «caía la última rama»，哪项准确说明两处措辞的作用？",
+     "o": [
+      "两处都提供了铜模发生损坏的情节。",
+      "两处都属于解释工坊转让的修剪意象。",
+      "弯曲的把手帮助辨认同一个模具，掉落的枝条表现埃娃感到失去家族传承。"
+     ],
+     "a": 2,
+     "why": [
+      "把手的形状是模具细节，掉落的枝条对应埃娃对转让的感受。",
+      "修剪意象在枝条、剪口和萌发等用词中延续。",
+      "前者是物件的实体特征，后者延续隐喻并表现人物态度。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "为乐团故事写读书札记",
+     "q": "读短文。«La fusión de las dos orquestas era una página nueva. A Julia, el margen le parecía cada vez más estrecho: apenas habría sitio para sus arreglos. Rafael veía en el blanco de la página el espacio que llevaban años pidiendo para escribir algo juntos.» 写一句西语，引用 «margen» 和 «blanco»，说明两人怎么想这次合并。",
+     "need": [
+      {
+       "re": "\\b[Mm]argen\\b",
+       "label": "引用 margen 说明胡莉娅的担心"
+      },
+      {
+       "re": "\\b[Bb]lanco\\b",
+       "label": "引用 blanco 说明拉斐尔的期待"
+      }
+     ],
+     "model": "«Margen» expresa el temor de Julia a quedarse sin espacio para sus arreglos tras la fusión, mientras que «blanco» muestra que Rafael ve en ella una oportunidad para crear en común."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这处对照凸显了两姐妹面对工坊转让时的态度差异。用 contraste 写一句西语。",
+     "a": [
+      "Este contraste pone de relieve las distintas actitudes de las hermanas ante el traspaso del obrador.",
+      "El contraste subraya que las hermanas afrontan de manera distinta el traspaso del obrador.",
+      "Las distintas actitudes de las hermanas ante el traspaso del obrador se aprecian en este contraste."
+     ],
+     "need": [
+      {
+       "re": "\\b[Cc]ontraste\\b",
+       "label": "用 contraste 说明对照"
+      }
+     ],
+     "e": "«Ante el traspaso» 指她们共同面对的事件，«las distintas actitudes» 指她们看待这件事的差别。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "原批注 «El molde certifica que las hermanas ya están reconciliadas.» 下结论太早。引用结尾原词 «juntas»，把批注改成一句有依据的西语，说明共做头一炉面包体现的关系进展。",
+     "a": [
+      "Al proponerse trabajar «juntas», las hermanas dan un primer paso hacia la reconciliación.",
+      "Que se propongan hacer la primera hornada «juntas» indica una voluntad de acercamiento.",
+      "El compromiso de trabajar «juntas» apunta a un acercamiento entre las dos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Jj]untas\\b",
+       "label": "引用 juntas 支持关系开始缓和的判断"
+      }
+     ],
+     "e": "用 «un primer paso»、«una voluntad de acercamiento» 或类似措辞，把判断落在共同工作的约定上。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪条批注同时用到了铜模在两个场景中的动作，并且说清了它的含义变化？",
+     "o": [
+      "铜模的弯把手和凸纹反映出工坊的模具制造水平。",
+      "两次都写铜模，作者借此交代了工坊转让的手续。",
+      "玛拉先把铜模锁起来，后来把同一个铜模推向埃娃。它先体现戒备，后来成了邀请埃娃一起工作的媒介。"
+     ],
+     "a": 2,
+     "why": [
+      "这些细节可以用来辨认同一件物品。",
+      "清点物品只出现在第一处，第二处写的是姐妹准备一起烤面包。",
+      "两处动作直接体现两人从防备到愿意合作的变化。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "写「修剪」隐喻的短评时，哪份提纲把事件、两条引文和人物态度都对应好了？",
+     "o": [
+      "同一次转让。埃娃借 «rama» 惜别家族传承，玛拉借 «brotaran» 看到继续生产的机会。",
+      "同一个模具。«rama» 说明把手弯曲，«brotaran» 写面包烘烤时膨胀。",
+      "同一次转让。玛拉借 «rama» 惜别家族传承，埃娃借 «brotaran» 看到继续生产的机会。"
+     ],
+     "a": 0,
+     "why": [
+      "两词延续修剪意象，并和人物各自面对转让时看重的事情相符。",
+      "铜模是两个场景中的实体物件，枝条和萌发写两人对转让的看法。",
+      "原文把掉落的枝条归给埃娃，把萌发的可能归给玛拉。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "为《El molde de cobre》的线上读书会写三条独立批注",
+     "n": 3,
+     "prompt": "每条写一句西语。① 引用 «rama» 和 «brotaran»，解释姐妹俩怎样看同一次转让。② 引用 «llave» 和 «juntas»，对照两处处理铜模的场景，解释它在姐妹关系中的含义怎样变化。③ 用 aludir 说明结尾提起母亲的食谱暗示了什么。三条各占一行。",
+     "need": [
+      {
+       "re": "\\b[Rr]ama\\b",
+       "label": "① 引用 rama"
+      },
+      {
+       "re": "\\b[Bb]rotaran\\b",
+       "label": "① 引用 brotaran"
+      },
+      {
+       "re": "\\b[Ll]lave\\b",
+       "label": "② 引用初次出现时的 llave"
+      },
+      {
+       "re": "\\b[Jj]untas\\b",
+       "label": "② 引用结尾的 juntas"
+      },
+      {
+       "re": "[Aa]lud",
+       "label": "③ 用 aludir 解释食谱的含义"
+      }
+     ],
+     "model": "Para Eva, «rama» nombra lo que se pierde con el traspaso, mientras que «brotaran» recoge la esperanza de Mara de que el obrador tenga continuidad.\nEl molde guardado bajo «llave» materializa la desconfianza de Mara, pero la decisión de hacer la primera hornada «juntas» lo convierte en un vínculo de trabajo.\nLa receta de su madre alude a un saber familiar que ambas pueden seguir transmitiendo."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "根据反馈回到三条批注，给每一处引文补足解释后再提交。",
+     "check": [
+      "① «rama» 和 «brotaran» 分别对应埃娃和玛拉，两个判断都指向工坊转让。",
+      "② «llave» 和 «juntas» 各落在一处具体动作上，说明从戒备到愿意合作的变化。",
+      "③ aludir 后用 a 引出食谱所暗指的内容。",
+      "结尾的判断以两人约好共同烤面包为依据，措辞保留事情仍有发展的余地。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "阅读一则车间值班故事",
+     "q": "读两个片段。① «En la primera guardia, Lina prestó a Nuria su cuaderno de averías, pero anotó la hora y le pidió que se lo devolviera al acabar.» ② «Semanas después, le puso el mismo cuaderno delante, abierto por la última página. “Firma tú también”, le dijo.» 写一句西语，引用 «hora» 和 «Firma»，解释同一本记录册在两人关系中的含义怎样变化。",
+     "need": [
+      {
+       "re": "\\b[Hh]ora\\b",
+       "label": "引用 hora，解释首次借用时的限制"
+      },
+      {
+       "re": "\\b[Ff]irma\\b",
+       "label": "引用 Firma，解释后来让对方共同负责的含义"
+      }
+     ],
+     "model": "Al anotar la «hora», Lina trata el cuaderno como un préstamo sujeto a control, mientras que con «Firma» lo convierte en un registro del que Nuria también puede hacerse responsable."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "哪句同时用对了 desconfianza 和 simbolizar？",
+     "o": [
+      "El gesto simboliza la desconfianza de Mara hacia su hermana.",
+      "El gesto simboliza en la desconfianza de Mara hacia su hermana.",
+      "El gesto simboliza a que Mara desconfía de su hermana."
+     ],
+     "a": 0,
+     "why": [
+      "«Simboliza» 直接接象征的内容，«hacia su hermana» 指明戒备的对象。",
+      "象征的内容可直接用 «la desconfianza» 作宾语。",
+      "换成名词短语 «la desconfianza de Mara hacia su hermana»，可直接接在 «simboliza» 后面。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "哪项用 «rama» 和 «brotaran» 解释了同一隐喻怎样表现两种态度？",
+     "o": [
+      "«Rama» 和 «brotaran» 都描写一棵树的样子，让工坊的环境更具体。",
+      "«Rama» 表明两人都接受了转让，«brotaran» 表明两人都想照旧经营。",
+      "«Rama» 让埃娃眼中的转让有了失去母亲传承的意味，«brotaran» 写出玛拉从转让中看到的延续机会。"
+     ],
+     "a": 2,
+     "why": [
+      "树的词语共同构成工坊转让的意象。",
+      "原文把枝条掉落和新枝萌发分别连到不同人物的感受。",
+      "两词来自相邻句子，分别解释人物对同一事件的态度。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "短篇小说课的单句批注",
+     "q": "对照「玛拉把模具锁起来」和「两人约好共同烤头一炉面包」。在一句西语里引用 «llave» 和 «juntas»，说明同一个铜模在姐妹关系中的含义怎样变化。",
+     "need": [
+      {
+       "re": "\\b[Ll]lave\\b",
+       "label": "引用 llave 并解释起初的戒备"
+      },
+      {
+       "re": "\\b[Jj]untas\\b",
+       "label": "引用 juntas 并解释后来合作的可能"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ll]a molde de cobre\\s+(?:simboliza|representa|expresa)\\b",
+       "hint": "molde 是阳性名词，作主语时写 «el molde de cobre»。"
+      }
+     ],
+     "model": "Bajo «llave», el molde delata la desconfianza de Mara hacia Eva, pero, cuando se disponen a usarlo «juntas», pasa a representar la posibilidad de colaborar."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "短篇小说中旧球场即将拆除",
+     "q": "读短文。«Al anunciarse la demolición del estadio, el recinto se volvió un álbum. Para Ada, arrancaban la única página que conservaba su infancia. Para Joel, por fin quedaba una hoja en blanco donde anotar los partidos que el barrio aún podía jugar en otro sitio.» 写一句西语，引用 «página» 和 «blanco»，解释两人对拆除的不同态度。",
+     "need": [
+      {
+       "re": "\\b[Pp][aá]gina\\b",
+       "label": "引用 página 说明阿达感到失去了什么"
+      },
+      {
+       "re": "\\b[Bb]lanco\\b",
+       "label": "引用 blanco 说明霍埃尔看到了什么可能"
+      }
+     ],
+     "model": "La «página» que arrancan traduce la pérdida de una parte de la infancia de Ada, mientras que «blanco» muestra que Joel ve en la demolición la posibilidad de seguir jugando en otro lugar."
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "描写室友相处的小说短评",
+     "q": "小说里，每次室友一靠近，人物就把手机屏幕转过去。用 simbolizar 和 desconfianza 写一句西语，解释这个反复出现的动作。",
+     "need": [
+      {
+       "re": "[Ss]imboli[zc]",
+       "label": "用 simbolizar"
+      },
+      {
+       "re": "\\b[Dd]esconfianza\\b",
+       "label": "用 desconfianza 说明戒备"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ll]a pantalla vuelta simboliza de la desconfianza\\s*\\.?\\s*$",
+       "hint": "用 «simbolizar algo»，象征的内容直接接在动词后。"
+      }
+     ],
+     "model": "En esa escena, la pantalla vuelta simboliza la desconfianza de quien teme que le lean los mensajes."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "为一首涉及住户被清退的诗写批注",
+      "q": "补全介词。«El poema no nombra el desalojo, pero alude ___ él.»",
+      "a": [
+       "a"
+      ],
+      "e": "«Aludir a» 引出所暗指的事件。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "短篇小说中合唱团更换指挥",
+      "q": "读短文。«El relevo en la dirección del coro era una subida. A Elvira cada escalón la alejaba de los ensayos que había dirigido durante treinta años. A Nuria, la cima le prometía una vista que el coro nunca había tenido.» 用一句西语引用 «escalón» 和 «vista»，说明两人如何看这次交接。",
+      "need": [
+       {
+        "re": "\\b[Ee]scal[oó]n\\b",
+        "label": "引用 escalón 说明埃尔维拉的感受"
+       },
+       {
+        "re": "\\b[Vv]ista\\b",
+        "label": "引用 vista 说明努丽娅的期待"
+       }
+      ],
+      "model": "«Escalón» expresa lo que Elvira siente que va dejando atrás con el relevo, mientras que «vista» recoge la ilusión de Nuria por las posibilidades que se le abren al coro."
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "故事中拆伙的两位旧搭档",
+      "q": "读两个片段。① «Al romperse la sociedad, Leonor apartó el pañuelo bordado por su socia y lo dejó en el montón de lo que pensaba devolver.» ② «Meses más tarde dobló el mismo pañuelo alrededor de un tarro de miel que llevó a casa de su antigua socia. En la nota había escrito “gracias”.» 用一句西语引用 «devolver» 和 «gracias»，解释同一条手帕两次出现时的关系含义。",
+      "need": [
+       {
+        "re": "\\b[Dd]evolver\\b",
+        "label": "引用 devolver，解释起初的疏离"
+       },
+       {
+        "re": "\\b[Gg]racias\\b",
+        "label": "引用 gracias，解释后来的感谢或示好"
+       }
+      ],
+      "model": "El pañuelo que Leonor pensaba «devolver» marcaba su voluntad de cortar la relación, mientras que, al envolver el regalo y acompañarlo de un «gracias», se convierte en un gesto de reconocimiento hacia su antigua socia."
+     }
+    ],
+    "w1": [
+     {
+      "t": "f",
+      "ev": "A",
+      "ctx": "比较同一篇故事的两种结尾",
+      "q": "补写表示「对照」的核心名词。«El ___ entre los dos finales se aprecia en el último gesto de cada personaje.»",
+      "a": [
+       "contraste"
+      ],
+      "e": "«El contraste entre los dos finales» 指两个结尾并读时显出的差异。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "虚构的社区故事中图书馆迁址",
+      "q": "读短文。«El traslado de la biblioteca era una traducción. Para Luz, en la nueva sede se perdería el acento de quienes la habían levantado. Raúl confiaba en que, al acercarse a los barrios sin transporte, la biblioteca encontraría lectores que hasta entonces no habían podido descifrar una sola de sus palabras.» 用一句西语引用 «acento» 和 «descifrar»，说明人物对同一次迁址的不同看法。",
+      "need": [
+       {
+        "re": "\\b[Aa]cento\\b",
+        "label": "引用 acento 说明卢斯怕失去的东西"
+       },
+       {
+        "re": "\\b[Dd]escifrar\\b",
+        "label": "引用 descifrar 说明劳尔对新读者的期待"
+       }
+      ],
+      "model": "«Acento» recoge el temor de Luz a que el traslado borre la huella de quienes fundaron la biblioteca, mientras que «descifrar» muestra que Raúl espera que llegue a vecinos que antes no podían acceder a ella."
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "徒步俱乐部故事中的哨子",
+      "q": "读两个片段。① «En la primera salida del club, Ada hizo sonar el silbato cada vez que Sol tomó la delantera, para obligarla a volver a la fila.» ② «En la última salida, Ada le tendió a Sol ese mismo silbato. “Tú decides cuándo paramos”, le dijo.» 写一句西语，引用 «fila» 和 «decides»，解释同一个哨子在两人关系中的含义如何变化。",
+      "need": [
+       {
+        "re": "\\b[Ff]ila\\b",
+        "label": "引用 fila 说明最初由谁约束对方"
+       },
+       {
+        "re": "\\b[Dd]ecides\\b",
+        "label": "引用 decides 说明后来谁获得了带队的权力"
+       }
+      ],
+      "model": "El silbato que hacía volver a Sol a la «fila» servía para mantenerla bajo la autoridad de Ada, mientras que, al entregárselo con «decides», Ada le cede la facultad de dirigir al grupo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.2.5",
+   "title": "Los segundos en blanco",
+   "goal": "读一篇以街区电台停播为背景的短篇，对照旁证质疑一项具体陈述，并引用不同细节为开放式结局提出两种解读。",
+   "pre": [
+    "es.5.2.1：区分叙述者亲历和从其他来源获知的信息。",
+    "es.3.7.4：用间接引语转述陈述。",
+    "es.3.4.3：用可能性表达区分推测与断定。"
+   ],
+   "scope": "B 对照同一对象和时段的叙述与旁证，指出受到质疑的具体陈述并引文佐证。C 为声音来源提出两种与结尾相容的解读，各引一处细节说明依据。词汇产出集中在六个核心词。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 contrastar、desmentir、credibilidad、fundamentar、ambiguo、aventurar。"
+    },
+    {
+     "id": "B",
+     "can": "指出叙述者哪项陈述的可靠性受到质疑，并引用同一对象和时段的文中旁证。"
+    },
+    {
+     "id": "C",
+     "can": "为开放式结局提出两种与文本相容的解读，各引一处细节并说明它如何支持该解读。"
+    }
+   ],
+   "core": [
+    "contrastar",
+    "desmentir",
+    "credibilidad",
+    "fundamentar",
+    "ambiguo",
+    "aventurar"
+   ],
+   "gloss": [
+    "entornar",
+    "tibio",
+    "pauta"
+   ],
+   "points": [
+    "找出叙述者说了什么，再核对旁证涉及的对象、时段和事件。发射机在 23:47 处于播出状态，足以动摇它从十一点到十二点始终关机的说法。",
+    "写 B 时可以用 «La afirmación de que… pierde credibilidad a la luz de…» 点明受质疑的说法，再引出原文。记录能说明当时的设备状态，开机者的身份仍待确定。",
+    "写 C 时可以用 «Una lectura posible es que…» 和 «Otra lectura es que…» 展开。给来电和回放各配一处引文，说明电话线仍接通如何支持前者，预定在午夜播放的录音如何支持后者。",
+    "记住 «contrastar una afirmación con el registro»、«desmentir una afirmación»、«perder credibilidad»、«fundamentar una lectura en un detalle»、«un desenlace ambiguo» 和 «aventurar una explicación»。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "«Vi encenderse el piloto. Más tarde, la técnica me contó que había sustituido un cable.» 哪项信息来自叙述者亲眼所见？",
+     "o": [
+      "指示灯亮了",
+      "技术员换过电缆",
+      "指示灯亮是因为换了电缆"
+     ],
+     "a": 0,
+     "why": [
+      "«Vi» 标明亲眼所见。",
+      "换电缆是技术员后来告诉叙述者的。",
+      "两句只交代事件和信息来源，因果关系仍待查证。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "用间接引语补一个连接词。«La técnica dijo ___ el piloto seguía encendido.»",
+     "a": [
+      "que"
+     ],
+     "e": "用 «dijo que» 引出技术员的陈述。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句把声响的来源写成一种可能？",
+     "o": [
+      "Es posible que el ruido viniera del pasillo.",
+      "El ruido venía del pasillo.",
+      "El ruido solo podía venir del pasillo."
+     ],
+     "a": 0,
+     "why": [
+      "«Es posible que» 留出了其他来源。",
+      "陈述式在这里直接交代声音的来源。",
+      "«solo podía» 将推断限定为唯一来源。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "叙述者在停播报告里是怎样描述发射机的？",
+     "o": [
+      "十一点到十二点始终关着",
+      "一直开到午夜",
+      "十一点四十七分才关掉"
+     ],
+     "a": 0,
+     "why": [
+      "«había permanecido apagado» 指整个时段都处于关机状态。",
+      "报告称发射机在这段时间关着。",
+      "这段报告给出的是一个时段，具体的分秒出现在后文。"
+     ],
+     "lines": [
+      [
+       "En el informe sobre el cierre de la emisora del barrio dejé escrito que el transmisor había permanecido apagado entre las once y las doce. Nadie me había pedido que redactara aquel informe.",
+       "在街区电台停播的报告里，我写道，发射机从十一点到十二点一直关着。谁也没让我写那份报告。"
+      ],
+      [
+       "Aquella noche dejé entornada la puerta del estudio. El café que acababa de servirle a Lidia seguía tibio. Hacía un mes que no venía.",
+       "那天夜里，我把录音室的门虚掩着。刚给莉迪娅倒的咖啡还温着。她已经一个月没来了。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "技术记录能直接告诉读者什么？",
+     "o": [
+      "十一点四十七分，这台发射机正在播出",
+      "莉迪娅在十一点四十七分开了发射机",
+      "发射机整整工作了一小时"
+     ],
+     "a": 0,
+     "why": [
+      "设备序列号和带时间的状态条目指向同一台设备。",
+      "技术记录的条目只交代了设备状态。",
+      "这个条目对应一个时间点。"
+     ],
+     "lines": [
+      [
+       "La copia automática del registro técnico llevaba el número de serie del transmisor. Justo debajo se leía «23:47, emisión activa».",
+       "自动生成的技术记录副本上有发射机的序列号。正下方写着“23:47，正在播出”。"
+      ],
+      [
+       "El registro no indicaba quién lo había encendido. Doblé la copia por la mitad. La hora quedó de un lado del pliegue y la emisión, del otro.",
+       "记录没写是谁开的。我把副本对折。时间留在折痕的一边，播出状态留在另一边。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "耳机可以接到哪两路声音？",
+     "o": [
+      "电话来电和录音回放",
+      "门外脚步和电话来电",
+      "街区听众家中的收音机和录音回放"
+     ],
+     "a": 0,
+     "why": [
+      "«ambas entradas» 回指接通的电话线路和播放器。",
+      "门虚掩着，但结尾前写出的耳机输入是电话和播放器。",
+      "耳机接的是录音室里的两路输入。"
+     ],
+     "lines": [
+      [
+       "En la pauta de cierre figuraba una grabación de prueba con la voz de Lidia, programada para las doce. La línea telefónica seguía conectada y Lidia conocía el número directo del estudio.",
+       "停播流程表上列着一段莉迪娅的试录音，预定十二点播放。电话线路仍接通着，莉迪娅知道录音室的直拨号码。"
+      ],
+      [
+       "Por los auriculares se oían ambas entradas, la del teléfono y la del reproductor, incluso con el transmisor apagado.",
+       "耳机里能听到电话和播放器两路输入，即便发射机关着也是如此。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "最后一段明确交代了哪件事？",
+     "o": [
+      "叙述者听到莉迪娅问自己在不在",
+      "莉迪娅在午夜拨通了电话",
+      "叙述者按下按钮回了话"
+     ],
+     "a": 0,
+     "why": [
+      "«oí» 交代了叙述者实际听见的声音。",
+      "她打来电话是对声音来源的一种推测。",
+      "叙述停在手指搭上按钮的动作。"
+     ],
+     "lines": [
+      [
+       "A las doce, después de dos golpecitos, oí su «¿Estás ahí?». La pantalla de la mesa de mezclas se había quedado en negro.",
+       "十二点，两声轻响过后，我听见她问“你在吗？”调音台的屏幕已经黑了。"
+      ],
+      [
+       "Dejé el dedo sobre el botón del micrófono. En los auriculares quedó un hueco del tamaño de mi respuesta.",
+       "我把手指搭在话筒按钮上。耳机里留出一小段空白，刚好够我回答。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪项分析准确对照了停播报告和技术记录？",
+     "o": [
+      "«23:47, emisión activa» 使发射机整小时都关着的说法受到质疑。",
+      "«23:47, emisión activa» 说明此人报告里的所有信息都失实。",
+      "«23:47, emisión activa» 使叙述者没人委托写报告的说法受到质疑。"
+     ],
+     "a": 0,
+     "why": [
+      "十一点四十七分处于报告所说的关机时段内，两处对同一设备的状态记载相冲突。",
+      "一条设备状态记录只能核查与它相关的陈述。",
+      "这条记录涉及设备状态，报告的写作缘由需要其他旁证。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪组推断给午夜的声音提供了两种都有文本依据的来源？",
+     "o": [
+      "可能是来电，因为电话线仍接通。也可能是回放，因为试录音预定午夜播放。",
+      "可能是来电，因为电话线仍接通。也可能是隔壁的人模仿莉迪娅，因为门虚掩着。",
+      "肯定是回放，因为试录音预定午夜播放。也肯定是来电，因为电话线仍接通。"
+     ],
+     "a": 0,
+     "why": [
+      "两条线索分别交代了两种来源各自成立的条件。",
+      "门虚掩只说明门的状态，模仿者缺乏文中依据。",
+      "接通线路和设置播放时间都提供了可能性，实际输入仍未确定。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用旁证限定对可靠性的质疑",
+     "ask": {
+      "t": "c",
+      "q": "发射机整小时关着的说法，可用哪个短引文直接质疑？",
+      "o": [
+       "«23:47, emisión activa»",
+       "«la puerta del estudio»",
+       "«un hueco del tamaño de mi respuesta»"
+      ],
+      "a": 0,
+      "why": [
+       "时间点和设备状态都与被核查的陈述相关。",
+       "门的状态与发射机状态无直接关系。",
+       "这处细节写的是耳机里的停顿。"
+      ]
+     },
+     "body": [
+      "先写清楚受质疑的是哪项陈述。可用 «La afirmación de que… pierde credibilidad» 引出具体说法。",
+      "再用 «a la luz de…» 或 «El registro consigna…» 引出旁证，引用能让读者核对的原词。",
+      "用引文说明两处发生冲突的地方。本篇是一整小时的关机说法遇到同一小时内正在播出的记录。开机者是谁仍是另一个待查问题。"
+     ],
+     "ex": [
+      [
+       "La afirmación de que el transmisor estuvo apagado toda la hora pierde credibilidad a la luz de la anotación «23:47, emisión activa».",
+       "“23:47，正在播出”这条记录使发射机整小时都关着的说法受到质疑。"
+      ],
+      [
+       "El apunte «recibido el martes» pone en duda que el paquete llegara el jueves, como sostiene quien cuenta la historia.",
+       "“周二收到”这条记载使故事讲述者所说的包裹周四到达受到质疑。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用不同细节支撑两种解读",
+     "ask": {
+      "t": "c",
+      "q": "哪句用文本细节支撑了回放解读，并保留了可能性？",
+      "o": [
+       "Pudo sonar la grabación, pues estaba «programada para las doce».",
+       "Sonó sin duda la grabación, pues estaba «programada para las doce».",
+       "Pudo sonar la grabación, pues «la línea telefónica seguía conectada»."
+      ],
+      "a": 0,
+      "why": [
+       "«pudo» 把回放写成可能，播放安排为它提供依据。",
+       "预定时间只能说明安排，是否实际播放仍有待确定。",
+       "电话线路接通支持来电的可能性。"
+      ]
+     },
+     "body": [
+      "先找结尾留下的具体问题。本文悬而未决的是声音来自哪里。",
+      "为每一种来源各引一处有针对性的细节，说明这处细节怎样让该解读在故事中成立。",
+      "可用 «Una lectura posible es que…»、«Otra lectura es que…» 或 «Cabe aventurar que…»。用 «pudo» 加不定式也可以保留推测语气。"
+     ],
+     "ex": [
+      [
+       "La voz pudo llegar por teléfono, ya que «la línea telefónica seguía conectada» y Lidia conocía el número.",
+       "声音可能来自电话，因为“电话线路仍接通着”，莉迪娅也知道号码。"
+      ],
+      [
+       "Otra lectura es que sonara la grabación, pues estaba «programada para las doce», justo cuando se oyó la voz.",
+       "另一种解读是录音响了，因为它“预定十二点播放”，而声音恰好在那时出现。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "核对说法和论证解读的用词",
+     "ask": {
+      "t": "f",
+      "q": "补一个介词。«Conviene contrastar la versión del encargado ___ el registro técnico.»",
+      "a": [
+       "con"
+      ],
+      "e": "«contrastar una versión con el registro» 表示用记录核对某人的说法。"
+     },
+     "body": [
+      "用 «contrastar X con Y» 对照两处信息。旁证与陈述抵触时，可以说 «desmentir una afirmación» 或 «la afirmación pierde credibilidad»。前者的否定力度更强。",
+      "用 «fundamentar una lectura en un detalle» 把解读建立在细节上。«Aventurar una explicación» 表示试着提出一种解释。",
+      "«Ambiguo» 随所修饰的名词变性数，如 «un desenlace ambiguo»、«una escena ambigua»。",
+      "认读词 «entornar» 在文中指把门虚掩，«tibio» 指微温，«pauta» 指安排各环节的流程表。"
+     ],
+     "ex": [
+      [
+       "Antes de aventurar una explicación, conviene contrastar el relato con las anotaciones de la técnica.",
+       "试着提出一种解释之前，可以先把叙述和技术员的记录相对照。"
+      ],
+      [
+       "En un desenlace ambiguo, cada lectura gana fuerza si se fundamenta en un detalle concreto.",
+       "结局有歧义时，每种解读的说服力都来自具体细节。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句用 contrastar 表示拿记录核对证词？",
+     "o": [
+      "Conviene contrastar el relato del vigilante con el registro de actividad.",
+      "Conviene contrastar el relato del vigilante al registro de actividad.",
+      "Conviene contrastar el relato del vigilante del registro de actividad."
+     ],
+     "a": 0,
+     "why": [
+      "在 «contrastar X con Y» 中，«con» 引出核对所用的材料。",
+      "这里应由 «con» 引出记录。",
+      "«del» 容易让读者把后面的成分读成名词的修饰语，核对的两方用 «con» 连接。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句表示用引文为自己的解读提供依据？",
+     "o": [
+      "Fundamento mi lectura en una frase del último párrafo.",
+      "Desmiento mi lectura con una frase del último párrafo.",
+      "Aventuro una lectura antes de examinar el último párrafo."
+     ],
+     "a": 0,
+     "why": [
+      "«fundamentar en» 突出说明解读的依据。",
+      "«desmentir» 表示否定某种说法。",
+      "这句是说先试着提出一种解读，依据还要从后文核对。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "补一个本课名词，表示说法的可信度。«Ante el registro, la versión inicial perdió ___.»",
+     "a": [
+      "credibilidad"
+     ],
+     "e": "«perder credibilidad» 表示可信度下降。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El registro desmiente de que el transmisor estuviera apagado a las 23:47.",
+     "ins": "保留 desmentir 和原意，修正动词与从句的连接。",
+     "a": [
+      "El registro desmiente que el transmisor estuviera apagado a las 23:47.",
+      "El registro desmiente que a las 23:47 el transmisor estuviera apagado.",
+      "El registro desmiente que el transmisor estuviese apagado a las 23:47.",
+      "El registro desmiente que a las 23:47 el transmisor estuviese apagado."
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ee]l\\s+registro\\s+desmiente\\s+de\\s+que\\b",
+       "hint": "在这句里，用 que 直接引出 desmentir 的宾语从句。"
+      }
+     ],
+     "e": "删去 «de»，让 «que» 直接引出被否定的说法。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Todo el relato pierde credibilidad a la vista de «23:47, emisión activa».",
+     "ins": "把质疑收窄到发射机整小时关着的说法，保留引文。",
+     "a": [
+      "La afirmación de que el transmisor estuvo apagado toda la hora pierde credibilidad a la vista de «23:47, emisión activa».",
+      "A la vista de «23:47, emisión activa», pierde credibilidad la afirmación de que el transmisor estuvo apagado toda la hora.",
+      "La anotación «23:47, emisión activa» pone en duda que el transmisor permaneciera apagado entre las once y las doce.",
+      "La anotación «23:47, emisión activa» pone en duda la afirmación de que el transmisor había permanecido apagado entre las once y las doce."
+     ],
+     "e": "把评价落在具体陈述上。23:47 位于十一点和十二点之间。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Sonó, sin duda, la grabación de prueba, que estaba «programada para las doce».",
+     "ins": "保留引文，把回放改写成有依据的一种可能。",
+     "a": [
+      "Pudo sonar la grabación de prueba, pues estaba «programada para las doce».",
+      "La grabación de prueba pudo sonar, pues estaba «programada para las doce».",
+      "Es posible que sonara la grabación de prueba, ya que estaba «programada para las doce».",
+      "Cabe la posibilidad de que sonara la grabación de prueba, que estaba «programada para las doce»."
+     ],
+     "e": "«Pudo sonar» 或 «Es posible que sonara» 都能把断定改成可能。播放时刻仍是依据。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "把片段排成一句话，表明记录使该说法的可信度下降。",
+     "p": [
+      "La afirmación ",
+      "pierde credibilidad ",
+      "a la luz ",
+      "del registro."
+     ],
+     "a": "La afirmación pierde credibilidad a la luz del registro.",
+     "e": "«La afirmación» 作主语，«pierde credibilidad» 表示这项说法的可信度下降，«a la luz del registro» 引出作出这一判断的依据。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "我们可以试着提出一种解释。用 aventurar。",
+     "a": [
+      "Podemos aventurar una explicación.",
+      "Nosotros podemos aventurar una explicación.",
+      "Podemos nosotros aventurar una explicación.",
+      "Podríamos aventurar una explicación.",
+      "Nosotros podríamos aventurar una explicación.",
+      "Cabe aventurar una explicación.",
+      "Es posible aventurar una explicación."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ventur",
+       "label": "使用 aventurar"
+      }
+     ],
+     "e": "«aventurar una explicación» 表示试着给出一种解释。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "小说中的温室值守",
+     "q": "叙述者说 «El invernadero permaneció cerrado todo el domingo»。同一温室的电子记录写着 «domingo, apertura a las 18:12»。写一句指出受质疑的陈述，引用 «apertura a las 18:12» 并说明它为何与该陈述冲突。",
+     "need": [
+      {
+       "re": "[Aa]pertura\\s+a\\s+las\\s+18\\s*:\\s*12",
+       "label": "引用周日的开门记录"
+      }
+     ],
+     "model": "La afirmación de que el invernadero estuvo cerrado todo el domingo pierde credibilidad, pues la anotación de ese día, «apertura a las 18:12», documenta una apertura dentro del periodo en cuestión.",
+     "e": "把“周日整天关闭”与周日十八点十二分开门对照。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "把括号内的词变成合适的形式。«La escena sigue siendo ___ (ambiguo) aun después de releer el último párrafo.»",
+     "a": [
+      "ambigua"
+     ],
+     "e": "«escena» 是阴性单数，作表语的形容词与它一致。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在 «La versión pierde credibilidad a la luz del registro» 中，«a la luz del registro» 有什么作用？",
+     "o": [
+      "交代促成判断的依据",
+      "指记录册旁灯光的方向",
+      "补充叙述发生的时间"
+     ],
+     "a": 0,
+     "why": [
+      "在这句评论中，«a la luz de» 引出作为判断依据的材料。",
+      "这里 «luz» 出现在引出依据的固定表达里。",
+      "该短语说明依据来自记录，时间需要另外交代。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "短篇中的隔墙声响",
+     "q": "读 «Mateo oyó lo que parecían pasos detrás del tabique. Su hermana solía esperar allí. El edificio crujía cada vez que cambiaba el viento. Mateo apagó la lámpara sin acercarse al tabique»。分别把姐姐在等和风引起的响动写成可能，引用 «solía esperar allí» 和 «crujía cada vez que cambiaba el viento» 说明依据。",
+     "need": [
+      {
+       "re": "[Ss]ol[ií]a\\s+esperar\\s+all[ií]",
+       "label": "引用姐姐的习惯"
+      },
+      {
+       "re": "[Cc]ruj[ií]a\\s+cada\\s+vez\\s+que\\s+cambiaba\\s+el\\s+viento",
+       "label": "引用风与建筑声响的联系"
+      }
+     ],
+     "model": "Puede que fuera su hermana, que «solía esperar allí». También es posible que Mateo tomara los crujidos por pasos, pues el edificio «crujía cada vez que cambiaba el viento».",
+     "e": "一处写家人惯常出现的地点，另一处给出可能被听成脚步的环境声。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "最后一幕有歧义。用 ambiguo。",
+     "a": [
+      "La última escena es ambigua.",
+      "Es ambigua la última escena.",
+      "Ambigua es la última escena.",
+      "La escena final es ambigua.",
+      "Es ambigua la escena final.",
+      "La escena del final es ambigua."
+     ],
+     "need": [
+      {
+       "re": "\\b[Aa]mbigua\\b",
+       "label": "使用阴性单数 ambigua"
+      }
+     ],
+     "e": "«escena final» 和 «última escena» 都可以。«ambigua» 与 «escena» 一致。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "El ruido solo puede proceder de su hermana, que «solía esperar allí».",
+     "ins": "保留原引文，把声音来自姐姐写成有依据的一种可能。",
+     "a": [
+      "El ruido podría proceder de su hermana, que «solía esperar allí».",
+      "Pudo ser su hermana, pues «solía esperar allí».",
+      "Una lectura posible es que el ruido procediera de su hermana, que «solía esperar allí».",
+      "Como su hermana «solía esperar allí», es posible que fuera ella."
+     ],
+     "e": "去掉唯一性限制，用 «podría» 或 «es posible» 表示推测。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "旁证写明 «se sirvieron dos cafés»。哪一项可由这句话直接反驳？",
+     "o": [
+      "当天从未供应咖啡",
+      "顾客对咖啡不满意",
+      "那两杯咖啡出自同一把壶"
+     ],
+     "a": 0,
+     "why": [
+      "实际供应了两杯，和从未供应的说法相冲突。",
+      "供应的数量无法判定顾客的评价。",
+      "记录给出杯数，所用器具需要其他线索。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "写三条书评短评时，哪组安排能完成本课的两项阅读任务？",
+     "o": [
+      "第一条核对一项陈述与旁证，第二、三条分别为来电和回放提供不同的原文依据。",
+      "第一条评价叙述者的人品，第二、三条各摘抄一句结尾。",
+      "第一条引用技术记录直接认定开机人，第二、三条都断定声音只能来自录音。"
+     ],
+     "a": 0,
+     "why": [
+      "这样既能指出受到质疑的陈述，也能把两种解读分别和细节连起来。",
+      "材料要求判断具体陈述的可信度，摘抄后也要说明如何支撑解读。",
+      "设备记录无从识别开机者，声音来源仍开放。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "读书会短评",
+     "n": 3,
+     "prompt": "就《Los segundos en blanco》写三条独立的西语短评。① 指出发射机的哪项说法受到质疑，引用 «23:47, emisión activa» 说明原因。② 提出一种来电解读，引用 «la línea telefónica seguía conectada» 说明依据。③ 提出另一种回放解读，引用 «programada para las doce» 说明依据。至少一条用对一个核心词。",
+     "need": [
+      {
+       "re": "23\\s*:\\s*47\\s*(?:[,;:–—-]\\s*)?[Ee]misi[oó]n\\s+[Aa]ctiva",
+       "label": "① 引用发射机状态记录"
+      },
+      {
+       "re": "[Ll][ií]nea\\s+telef[oó]nica\\s+segu[ií]a\\s+conectada",
+       "label": "② 引用仍然接通的线路"
+      },
+      {
+       "re": "[Pp]rogramada\\s+para\\s+las\\s+doce",
+       "label": "③ 引用预定播放时间"
+      },
+      {
+       "re": "\\b(?:[Cc]ontrast|[Dd]esm(?:ent|ient|int)|[Cc]redibilid|[Ff]undament|[Aa]mbigu|[Aa]ventur)",
+       "label": "至少使用一个核心词"
+      }
+     ],
+     "model": "① La afirmación de que el transmisor permaneció apagado entre las once y las doce pierde credibilidad al contrastarla con la anotación «23:47, emisión activa», que sitúa la emisión dentro del intervalo.\n② Lidia pudo llamar al estudio, pues «la línea telefónica seguía conectada» y ella conocía el número directo.\n③ Cabe aventurar que se oyera la grabación de Lidia, que estaba «programada para las doce», justo cuando se oyó su voz."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "读一遍反馈和原文，检查三条短评并修改。",
+     "check": [
+      "第一条把受质疑的说法写到具体设备和时段，并交代 23:47 为什么构成旁证。",
+      "来电和回放各用一处不同的准确引文，且说明了对应关系。",
+      "两种解读都保留推测语气，核心词的词义和搭配准确。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "小说中的印刷工坊",
+     "q": "叙述者说某本诗集只有一次印刷。印刷工坊的工单给这本诗集列了 «segunda tirada de cien ejemplares»。写一句指出哪项陈述受到质疑，并引用该记载说明依据。",
+     "need": [
+      {
+       "re": "[Ss]egunda\\s+tirada\\s+de\\s+cien\\s+ejemplares",
+       "label": "引用第二次印刷的记录"
+      }
+     ],
+     "model": "El parte de la imprenta, que menciona una «segunda tirada de cien ejemplares», pone en duda la afirmación de que el poemario se imprimió una sola vez.",
+     "e": "«segunda tirada» 直接针对“只印过一次”的说法。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "A",
+     "q": "要表达工单上的第二次印刷记录推翻了“只印过一次”的说法，用哪个动词？ «El parte permite ___ la afirmación de que solo hubo una tirada.»",
+     "o": [
+      "desmentir",
+      "fundamentar",
+      "aventurar"
+     ],
+     "a": 0,
+     "why": [
+      "记录与原说法直接抵触，«desmentir» 可表达推翻。",
+      "«fundamentar» 是为说法提供依据。",
+      "«aventurar» 是尝试提出说法。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "ev": "B",
+     "q": "叙述者说彩排时没有任何观众，还说自己一直待在后台。入场簿写着 «seis visitantes admitidos durante el ensayo»。哪项结论最符合旁证的范围？",
+     "o": [
+      "«seis visitantes admitidos durante el ensayo» 使彩排时没有观众的说法受到质疑。",
+      "«seis visitantes admitidos durante el ensayo» 证明叙述者曾离开后台。",
+      "«seis visitantes admitidos durante el ensayo» 证明叙述者亲自接待了六位访客。"
+     ],
+     "a": 0,
+     "why": [
+      "彩排进行时有人获准入场，动摇了关于现场完全没有观众的说法。",
+      "入场簿写的是访客，叙述者的位置需要其他线索。",
+      "记录交代了入场人数，接待者身份无法据此确定。"
+     ]
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "山屋短篇的结尾",
+     "q": "读 «Ada le había escrito a Joel “Subiré esta noche”. En el cuarto de Ada, la luz se encendía sola al anochecer. Desde el camino, Joel vio luz en el cuarto y se detuvo»。用西语分别提出阿达已经到达、阿达尚未到达这两种解读，各引用一处相关细节并说明理由。",
+     "need": [
+      {
+       "re": "[Ss]ubir[eé]|[Ee]sta\\s+noche",
+       "label": "引述阿达表示会来的话"
+      },
+      {
+       "re": "[Ee]ncend[ií]a\\s+sola|[Aa]l\\s+anochecer",
+       "label": "引用灯会自行亮起的细节"
+      }
+     ],
+     "model": "Ada podría haber llegado ya, pues había anunciado su llegada con un «Subiré esta noche». También es posible que aún no hubiera llegado y que Joel solo viera la luz automática, que «se encendía sola al anochecer».",
+     "e": "来信表明她有上山的打算，自动亮灯则能解释她还没到时乔尔为什么也会看到光。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "回忆录里的钢琴",
+     "q": "回忆录的叙述者说整个冬天无人碰过他的钢琴。同一架钢琴的调音本里，一条一月的记录写着 «probé cada tecla»。用一句西语指出哪项陈述受到质疑，引用这条记载并说明它的作用。",
+     "need": [
+      {
+       "re": "[Pp]rob[eé]\\s+cada\\s+tecla",
+       "label": "引用调音师试过每个琴键的记载"
+      }
+     ],
+     "model": "La afirmación de que nadie tocó el piano durante el invierno queda en entredicho ante la anotación de enero «probé cada tecla», que documenta que alguien sí pulsó las teclas en ese periodo.",
+     "e": "指出一月处在所说的冬季范围内，并把试琴键和无人碰琴的说法对照起来。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "文学评论",
+     "q": "用 ambiguo 和 fundamentar 写一句西语短评，说明即使结局有歧义，也可以根据文本细节为解读提供依据。",
+     "need": [
+      {
+       "re": "\\b[Aa]mbigu[oa]s?\\b",
+       "label": "使用与名词性数一致的 ambiguo"
+      },
+      {
+       "re": "[Ff]undament",
+       "label": "使用 fundamentar"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ee]l\\s+desenlace\\s+es\\s+ambigua\\s*(?:[.!?]|$)",
+       "hint": "desenlace 是阳性名词，这里应写 ambiguo。"
+      }
+     ],
+     "model": "Aunque el desenlace sea ambiguo, podemos fundamentar cada lectura en un detalle del texto.",
+     "e": "可以把歧义写进让步从句，再用 «fundamentar una lectura en…» 给出依据。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "ev": "A",
+      "ctx": "小说中的旅客陈述",
+      "q": "要说一份车票削弱了旅客说法的可信度，哪个词可填入 «El relato del viajero pierde ___ al cotejarlo con el billete»？",
+      "o": [
+       "credibilidad",
+       "nitidez",
+       "ambigüedad"
+      ],
+      "a": 0,
+      "why": [
+       "«perder credibilidad» 直接表示可信度下降。",
+       "«nitidez» 指清晰度。",
+       "«ambigüedad» 指歧义。"
+      ]
+     },
+     {
+      "t": "c",
+      "ev": "B",
+      "ctx": "旧报亭故事",
+      "q": "叙述者说旧报亭周一整天未营业，还说自己没有买报。送货员的回执写着 «quiosco abierto al público el lunes a las nueve»。哪项分析引用了文中旁证，并准确指出它影响哪项陈述？",
+      "o": [
+       "«Abierto al público el lunes a las nueve» 动摇了周一整天未营业的说法。",
+       "«Abierto al público el lunes a las nueve» 动摇了叙述者没有买报的说法。",
+       "«El lunes a las nueve» 足以确定是谁打开了报亭。"
+      ],
+      "a": 0,
+      "why": [
+       "回执的营业状态和时间点都直接对应周一整天未营业的说法。",
+       "营业状态只表明公众可进入，无法据此判断某个人有无购物。",
+       "片段只给出了时间。"
+      ]
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "无署名信封的结尾",
+      "q": "读 «Celia recibió un sobre sin remitente. La letra se parecía a la de su madre. Su hermano llevaba semanas practicando la letra de su madre»。分别提出母亲或哥哥写信的可能，用 «se parecía a la de su madre» 和 «practicando la letra de su madre» 说明依据。",
+      "need": [
+       {
+        "re": "[Ss]e\\s+parec[ií]a\\s+a\\s+la\\s+de\\s+su\\s+madre",
+        "label": "引用字迹与母亲相似的细节"
+       },
+       {
+        "re": "[Pp]racticando\\s+la\\s+letra\\s+de\\s+su\\s+madre",
+        "label": "引用哥哥练习母亲字迹的细节"
+       }
+      ],
+      "model": "La madre pudo escribir la carta, pues la letra «se parecía a la de su madre». También pudo escribirla el hermano, que llevaba semanas «practicando la letra de su madre».",
+      "e": "相似的字迹支持母亲亲笔所写，模仿练习说明哥哥也可能写出相似的字。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ev": "A",
+      "ctx": "小说版本的读书会讨论",
+      "zh": "这两份记录之间的出入削弱了那项说法的可信度。用 credibilidad。",
+      "a": [
+       "La discrepancia entre los dos registros debilita la credibilidad de esa afirmación.",
+       "La discrepancia entre ambos registros resta credibilidad a esa afirmación.",
+       "La diferencia entre ambos registros hace que esa afirmación pierda credibilidad.",
+       "Esa afirmación pierde credibilidad por la discrepancia entre los dos registros."
+      ],
+      "need": [
+       {
+        "re": "\\b[Cc]redibilidad\\b",
+        "label": "使用 credibilidad"
+       }
+      ],
+      "e": "可以说 «restar credibilidad a una afirmación» 或 «una afirmación pierde credibilidad»。"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "护林人日记",
+      "q": "叙述者说小屋所在的山坡整个三月都没下雪。另一位护林员三月十八日从同一小屋记下 «tres dedos de nieve recién caída en el porche»。写一句西语，引用该记录说明哪项说法受到质疑。",
+      "need": [
+       {
+        "re": "[Tt]res\\s+dedos\\s+de\\s+nieve\\s+reci[eé]n\\s+ca[ií]da\\s+en\\s+el\\s+porche",
+        "label": "引用三月新落的积雪记录"
+       }
+      ],
+      "model": "La afirmación de que no nevó en la ladera en todo marzo pierde credibilidad ante el apunte del día dieciocho, «tres dedos de nieve recién caída en el porche», que documenta una nevada en ese mismo lugar y mes.",
+      "e": "把同一地点三月的新雪记录与“整个三月没下过雪”联系起来。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "百叶窗外的响声",
+      "q": "读 «Alicia oyó un estrépito en la calle sin llegar a abrir la persiana. El panadero empujaba su carro a esa hora. El viento arrastraba los cubos vacíos por la calle»。提出两种声响来源，各引一处细节说明依据。引文中保留 «su carro» 和 «los cubos»。",
+      "need": [
+       {
+        "re": "[Ss]u\\s+carro",
+        "label": "引用面包师当时推车的细节"
+       },
+       {
+        "re": "[Ll]os\\s+cubos",
+        "label": "引用风吹动空桶的细节"
+       }
+      ],
+      "model": "El estrépito pudo venir del carro del panadero, pues este «empujaba su carro a esa hora». También pudieron causarlo los cubos, pues el viento «arrastraba los cubos vacíos por la calle».",
+      "e": "同一时间出现两种可发声的动静，各有一条文中依据。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.5.2.6",
+   "title": "单元阅读：La llave del cuarto de arriba",
+   "goal": "读懂埃斯特拉重返母亲家的短篇，能引用时间线索还原事件顺序，并用两处细节说明同一把钥匙在母女关系中的含义如何改变。",
+   "pre": [
+    "本单元第 1–5 课",
+    "能辨认第一人称叙述、倒叙和对话中的人物口吻"
+   ],
+   "scope": "阅读一篇原创短篇，复习倒叙的起止与事件排序，以及反复出现的物件在人物关系中的含义变化。练习使用 entornar、rehusar、rozar，结合语境认读 bóveda、víspera、madero。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "在具体情境中准确使用 entornar、rehusar、rozar。"
+    },
+    {
+     "id": "B",
+     "can": "引用倒叙的起止线索，并按故事中实际发生的顺序排列关键动作。"
+    },
+    {
+     "id": "C",
+     "can": "分别引用同一物件两次出现时的细节，说明它在人物关系中的含义如何改变。"
+    }
+   ],
+   "core": [
+    "entornar",
+    "rehusar",
+    "rozar"
+   ],
+   "gloss": [
+    "bóveda",
+    "víspera",
+    "madero"
+   ],
+   "points": [
+    "埃斯特拉摸到钥匙上的刻痕，叙述由「volví a aquella víspera」转入她从前离家的前一天。母亲的问话通过「me devolvió al zaguán」把叙述带回这次回家的场景。",
+    "按事情发生的时间排，母亲先用钥匙敲门，接着进屋，埃斯特拉才把信藏起来。多年后，母亲把钥匙递给她。",
+    "从前，母亲拿着钥匙敲门，随即「entró sin esperar respuesta」。这次，钥匙留在门的「por dentro」，母亲「esperó en el rellano」。两处细节显示，何时让母亲进屋由埃斯特拉决定了。",
+    "entornar la puerta 表示虚掩门，留一道缝。rehusar un ofrecimiento 表示谢绝提议，也可以说 rehusar volver a hablar。rozar la madera 表示轻擦过木头。"
+   ],
+   "v": 2,
+   "read": {
+    "title": "La llave del cuarto de arriba",
+    "lines": [
+     [
+      "Al volver a casa de mi madre, encontré la llave del cuarto de arriba en el plato de las aceitunas, junto a dos huesos.",
+      "回到母亲家时，我发现楼上房间的钥匙放在盛橄榄的小碟里，旁边有两枚果核。"
+     ],
+     [
+      "Debajo de la bóveda del zaguán seguía haciendo frío, aun en junio.",
+      "门厅的拱顶下依旧冷，即便已是六月。"
+     ],
+     [
+      "Mi madre se secó las manos en el delantal y se ofreció a subir conmigo.",
+      "母亲用围裙擦了擦手，说要陪我上楼。"
+     ],
+     [
+      "Rehusé el ofrecimiento. Solo quería dejar la maleta arriba antes de comer.",
+      "我谢绝了。我只想在吃饭前把行李箱放到楼上。"
+     ],
+     [
+      "Al rozar con el pulgar la raya que cruzaba la cabeza de la llave, volví a aquella víspera.",
+      "拇指擦过钥匙柄上那道横着的刻痕，我一下子回到了那天前夕。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "La víspera de mi marcha, yo escribía en el cuarto una carta para mi hermana, que tenía entonces once años.",
+      "我离家的前一天，正在房间里给妹妹写信。她那时十一岁。"
+     ],
+     [
+      "Mi madre dio dos golpecitos con la llave en el madero de la puerta.",
+      "母亲用钥匙在门板上轻敲了两下。"
+     ],
+     [
+      "Entró sin esperar respuesta, con un montón de sábanas que apenas le dejaba ver por dónde iba.",
+      "她没等回应就进来了，抱着一大摞床单，几乎看不见脚下的路。"
+     ],
+     [
+      "Deslicé la carta bajo el colchón mientras ella dejaba las sábanas a los pies de la cama.",
+      "她把床单放到床尾时，我把信悄悄塞到了床垫下面。"
+     ],
+     [
+      "—Con avisar basta, Estela —dijo y se guardó la llave en el bolsillo del delantal.",
+      "“打声招呼就够了，埃斯特拉。”她说着，把钥匙收进围裙口袋。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "—¿Te acuerdas de cómo gira? —La voz de mi madre me devolvió al zaguán.",
+      "“还记得钥匙要往哪边转吗？”母亲的声音把我拉回了门厅。"
+     ],
+     [
+      "Había recogido la llave del plato. Me la tendió por el extremo dentado.",
+      "她已经从碟子里拿起了钥匙。她捏着带齿的一头，把钥匙递给我。"
+     ],
+     [
+      "—Por dentro también cierra.",
+      "“从里面也能锁。”"
+     ],
+     [
+      "En el cuarto de arriba no habían cambiado las cortinas. Sobre la cama había una sola sábana doblada.",
+      "楼上房间的窗帘没有换。床上只放着一条叠好的床单。"
+     ],
+     [
+      "Entorné la puerta y dejé la llave puesta por dentro.",
+      "我虚掩上门，把钥匙留在里侧的锁孔里。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Un rato después oí a mi madre en la escalera. Traía dos tazas, a juzgar por el tintineo de las cucharillas.",
+      "过了一会儿，我听见母亲走上楼梯。听那勺子叮当响，她想必端着两只杯子。"
+     ],
+     [
+      "Esta vez llamó con los nudillos y esperó en el rellano.",
+      "这一次，她用指节敲了门，在楼梯平台上等着。"
+     ],
+     [
+      "Me dio tiempo a abrir la maleta, a sacar una camisa y a volver a guardarla.",
+      "我有时间打开行李箱，拿出一件衬衫，又把它放了回去。"
+     ],
+     [
+      "—Pasa, mamá.",
+      "“进来吧，妈妈。”"
+     ],
+     [
+      "Solo entonces se abrió la puerta. La llave osciló un instante en la cerradura.",
+      "这时门才打开。钥匙在锁孔里晃了一下。"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "维加和胡利安两人在商量物品放在哪里。根据称谓，第二句是谁说的？\n—La dejaré aquí, Vega.\n—Como quieras, Julián.",
+     "o": [
+      "维加",
+      "胡利安",
+      "两句都无法辨认说话者"
+     ],
+     "a": 0,
+     "why": [
+      "第二句里的 Julián 是被叫的人，因此开口的是维加。",
+      "第一句里被叫的是维加，所以胡利安说的是第一句。",
+      "两句的称谓和两人的对话关系足以判断。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "读「Nora alisó el papel. ¡Qué consideración! Le habían dejado precisamente el único asiento desde el que no se veía el escenario.」哪项最贴合诺拉的口吻？",
+     "o": [
+      "她觉得安排周到，因为这个座位离舞台远。",
+      "她用字面上的称赞表达对座位安排的不满。",
+      "她惊讶于这个座位的视野比预期好。"
+     ],
+     "a": 1,
+     "why": [
+      "后文强调这个座位恰好看不见舞台，支持抱怨。",
+      "「¡Qué consideración!」的褒义和唯一看不见舞台的座位形成反差。",
+      "「no se veía el escenario」明确说明她看不到舞台。"
+     ]
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "叙述者说「Me fui hace un mes. Desde entonces nadie ha tocado el piano.」邻居说「El martes pasado vi a Julia tocarlo.」邻居的话直接动摇了哪项说法？",
+     "o": [
+      "叙述者一个月前离开了。",
+      "叙述者离开后没人弹过琴。",
+      "茱莉娅上周二才学会弹琴。"
+     ],
+     "a": 1,
+     "why": [
+      "弹琴发生在离开以后，与离开的日期相容。",
+      "邻居指出上周二曾亲眼见到茱莉娅弹琴，时间落在叙述者所说的范围内。",
+      "邻居说的是她弹琴的时间，未交代何时学会。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "埃斯特拉在门厅里谢绝了什么？什么动作紧接着把她带回过去？",
+     "o": [
+      "她谢绝母亲陪她上楼，手指碰到钥匙的刻痕后想起从前。",
+      "她拒绝留下吃饭，捡起橄榄核后想起从前。",
+      "她推迟搬行李，走到楼上看见窗帘后才想起从前。"
+     ],
+     "a": 0,
+     "why": [
+      "母亲提议同去楼上。埃斯特拉谢绝后，用拇指擦过钥匙上的刻痕。",
+      "文中说她想先放好行李再吃饭。",
+      "引出回忆的动作发生在门厅。"
+     ],
+     "lines": [
+      [
+       "Al volver a casa de mi madre, encontré la llave del cuarto de arriba en el plato de las aceitunas, junto a dos huesos.",
+       "回到母亲家时，我发现楼上房间的钥匙放在盛橄榄的小碟里，旁边有两枚果核。"
+      ],
+      [
+       "Debajo de la bóveda del zaguán seguía haciendo frío, aun en junio.",
+       "门厅的拱顶下依旧冷，即便已是六月。"
+      ],
+      [
+       "Mi madre se secó las manos en el delantal y se ofreció a subir conmigo.",
+       "母亲用围裙擦了擦手，说要陪我上楼。"
+      ],
+      [
+       "Rehusé el ofrecimiento. Solo quería dejar la maleta arriba antes de comer.",
+       "我谢绝了。我只想在吃饭前把行李箱放到楼上。"
+      ],
+      [
+       "Al rozar con el pulgar la raya que cruzaba la cabeza de la llave, volví a aquella víspera.",
+       "拇指擦过钥匙柄上那道横着的刻痕，我一下子回到了那天前夕。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "回忆里，母亲进屋时，埃斯特拉做了什么？",
+     "o": [
+      "把信交给母亲，请她带给妹妹。",
+      "趁母亲放下床单，把信塞到床垫下面。",
+      "等母亲离开后，才开始给妹妹写信。"
+     ],
+     "a": 1,
+     "why": [
+      "文中写了收信人是妹妹，但埃斯特拉当时把信藏了起来。",
+      "「Deslicé la carta bajo el colchón」和后面的 mientras 从句交代了藏信的动作及同时发生的事。",
+      "母亲进来以前，埃斯特拉已经在写信。"
+     ],
+     "lines": [
+      [
+       "La víspera de mi marcha, yo escribía en el cuarto una carta para mi hermana, que tenía entonces once años.",
+       "我离家的前一天，正在房间里给妹妹写信。她那时十一岁。"
+      ],
+      [
+       "Mi madre dio dos golpecitos con la llave en el madero de la puerta.",
+       "母亲用钥匙在门板上轻敲了两下。"
+      ],
+      [
+       "Entró sin esperar respuesta, con un montón de sábanas que apenas le dejaba ver por dónde iba.",
+       "她没等回应就进来了，抱着一大摞床单，几乎看不见脚下的路。"
+      ],
+      [
+       "Deslicé la carta bajo el colchón mientras ella dejaba las sábanas a los pies de la cama.",
+       "她把床单放到床尾时，我把信悄悄塞到了床垫下面。"
+      ],
+      [
+       "—Con avisar basta, Estela —dijo y se guardó la llave en el bolsillo del delantal.",
+       "“打声招呼就够了，埃斯特拉。”她说着，把钥匙收进围裙口袋。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "母亲递出钥匙之后，埃斯特拉怎样处置房门和钥匙？",
+     "o": [
+      "把门完全敞开，把钥匙交还给母亲。",
+      "把门虚掩，将钥匙留在门里侧的锁孔里。",
+      "锁门后把钥匙藏在床单下面。"
+     ],
+     "a": 1,
+     "why": [
+      "「Entorné」表示把门掩上一些。",
+      "「dejé la llave puesta por dentro」交代钥匙仍插在里侧。",
+      "床单放在床上，钥匙留在锁孔里。"
+     ],
+     "lines": [
+      [
+       "—¿Te acuerdas de cómo gira? —La voz de mi madre me devolvió al zaguán.",
+       "“还记得钥匙要往哪边转吗？”母亲的声音把我拉回了门厅。"
+      ],
+      [
+       "Había recogido la llave del plato. Me la tendió por el extremo dentado.",
+       "她已经从碟子里拿起了钥匙。她捏着带齿的一头，把钥匙递给我。"
+      ],
+      [
+       "—Por dentro también cierra.",
+       "“从里面也能锁。”"
+      ],
+      [
+       "En el cuarto de arriba no habían cambiado las cortinas. Sobre la cama había una sola sábana doblada.",
+       "楼上房间的窗帘没有换。床上只放着一条叠好的床单。"
+      ],
+      [
+       "Entorné la puerta y dejé la llave puesta por dentro.",
+       "我虚掩上门，把钥匙留在里侧的锁孔里。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "母亲这次敲门后，什么事情发生了，门才打开？",
+     "o": [
+      "埃斯特拉整理完所有行李，母亲等不及就推开了门。",
+      "钥匙在锁孔里晃动，母亲听见后才开门。",
+      "母亲在楼梯平台上等着，埃斯特拉说「Pasa, mamá」之后门才打开。"
+     ],
+     "a": 2,
+     "why": [
+      "埃斯特拉只拿出一件衣服又放回去。",
+      "钥匙晃动发生在门打开以后。",
+      "「Solo entonces」把开门和紧接在前面的邀请连在一起。"
+     ],
+     "lines": [
+      [
+       "Un rato después oí a mi madre en la escalera. Traía dos tazas, a juzgar por el tintineo de las cucharillas.",
+       "过了一会儿，我听见母亲走上楼梯。听那勺子叮当响，她想必端着两只杯子。"
+      ],
+      [
+       "Esta vez llamó con los nudillos y esperó en el rellano.",
+       "这一次，她用指节敲了门，在楼梯平台上等着。"
+      ],
+      [
+       "Me dio tiempo a abrir la maleta, a sacar una camisa y a volver a guardarla.",
+       "我有时间打开行李箱，拿出一件衬衫，又把它放了回去。"
+      ],
+      [
+       "—Pasa, mamá.",
+       "“进来吧，妈妈。”"
+      ],
+      [
+       "Solo entonces se abrió la puerta. La llave osciló un instante en la cerradura.",
+       "这时门才打开。钥匙在锁孔里晃了一下。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一对引文标出了从门厅转入倒叙、再回到门厅的两处转折？",
+     "o": [
+      "「volví a aquella víspera」和「me devolvió al zaguán」",
+      "「al volver a casa de mi madre」和「a los pies de la cama」",
+      "「guardó la llave」和「solo entonces se abrió la puerta」"
+     ],
+     "a": 0,
+     "why": [
+      "前者把叙述推回离家前一天，后者随母亲的问话回到这次回家的场景。",
+      "前者交代这次回家，后者指出床单放在哪里。",
+      "两条引文来自两个时段，但都在各自的场景内部。"
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪组细节最能说明，母亲进门前是否等待回应发生了变化？",
+     "o": [
+      "「un montón de sábanas」和「una sola sábana doblada」",
+      "「entró sin esperar respuesta」和「esperó en el rellano」",
+      "「junto a dos huesos」和「el tintineo de las cucharillas」"
+     ],
+     "a": 1,
+     "why": [
+      "床单的数量能对照两个场景，但不能直接说明母亲有没有等。",
+      "第一次母亲敲过就进，第二次她停在门外等回应。",
+      "碟子里的果核和勺子的响声分别交代环境细节。"
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用两端线索定位倒叙",
+     "ask": {
+      "t": "c",
+      "q": "「Al oír la voz de mi madre, volví al zaguán.」若前一句在讲多年前的事，这句话把读者带到哪里？",
+      "o": [
+       "这次回家时的门厅",
+       "多年前埃斯特拉写信的房间",
+       "比写信更早的一天"
+      ],
+      "a": 0,
+      "why": [
+       "母亲的声音把注意力拉回门厅里正在发生的对话。",
+       "写信发生在被回忆的楼上房间。",
+       "这里没有引入更早的往事。"
+      ]
+     },
+     "body": [
+      "读到感官细节后场景一变，找出指向往事的时间词，如「aquella víspera」。",
+      "再找一个把叙述带回开篇场景的动作或声音。本文母亲的问话打断了回忆。",
+      "用实际时间重排动作时，把离家前一天的敲门、进门、藏信排在多年后的递钥匙之前。"
+     ],
+     "ex": [
+      [
+       "El olor a jabón me devolvió al día en que dejé el internado.",
+       "肥皂味让我回到了离开寄宿学校的那一天。"
+      ],
+      [
+       "Una voz en el pasillo me trajo de vuelta a la sala donde esperaba.",
+       "走廊里传来的声音把我拉回了正在等候的那间屋子。"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "从钥匙的用法读出关系的变化",
+     "ask": {
+      "t": "c",
+      "q": "哪项动作表明母亲把是否进屋的决定留给了埃斯特拉？",
+      "o": [
+       "她把床单抱上楼。",
+       "她提起锁可以从里面转动。",
+       "她递出钥匙，在下一次敲门后等女儿开口。"
+      ],
+      "a": 2,
+      "why": [
+       "母亲以前抱着床单时也会径直进屋。",
+       "这句话提示埃斯特拉可以从房内锁门，后面的等待进一步表明母亲尊重她的决定。",
+       "交钥匙让埃斯特拉掌握门锁，等待让她决定何时让母亲进来。"
+      ]
+     },
+     "body": [
+      "每一处先写清谁拿着钥匙、谁决定进门的时机。",
+      "从前母亲用钥匙敲门，敲门相当于告知。如今钥匙留在里面，母亲等到受邀才进门。",
+      "短评引用前后各一处，把动作与人物关系连起来。本文可以写埃斯特拉获得了决定何时让母亲进屋的空间。"
+     ],
+     "ex": [
+      [
+       "La llave seguía en el delantal de la madre, que entraba en cuanto daba dos golpes.",
+       "钥匙一直放在母亲的围裙口袋里，她敲两下就进屋。"
+      ],
+      [
+       "Con la llave por dentro, es Estela quien decide cuándo dejarla pasar.",
+       "钥匙留在里侧，由埃斯特拉决定何时让母亲进来。"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "虚掩、谢绝和轻擦",
+     "ask": {
+      "t": "c",
+      "q": "房门留一道缝，好让走廊的光透进来。哪个动词最准确？",
+      "o": [
+       "entornar",
+       "rehusar",
+       "rozar"
+      ],
+      "a": 0,
+      "why": [
+       "entornar la puerta 表示门只掩上一些。",
+       "rehusar 用于谢绝提议、邀请等。",
+       "rozar 表示轻擦、轻碰。"
+      ]
+     },
+     "body": [
+      "entornar la puerta 指虚掩门。写门留下的状态，可以说 dejar la puerta entornada，分词和 puerta 的性数一致。",
+      "rehusar 可以直接接名词或不定式，如 rehusar la invitación、rehusar contestar。",
+      "rozar 可以直接接被擦过的物体，如 rozar la pared。要说明用什么碰到它，可以加 con el codo 一类的短语。"
+     ],
+     "ex": [
+      [
+       "Rehusó acompañarme y entornó la puerta para que entrara algo de luz.",
+       "她谢绝了陪我同去，把门虚掩，好透进一点光。"
+      ],
+      [
+       "Al pasar entre las sillas, rocé con la manga el borde de la mesa.",
+       "我从椅子之间走过，衣袖擦到了桌沿。"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句话表示她谢绝了帮助？",
+     "o": [
+      "Rehusó la ayuda.",
+      "Entornó la puerta.",
+      "Rozó la mano de su madre."
+     ],
+     "a": 0,
+     "why": [
+      "rehusar la ayuda 表示拒绝接受帮助。",
+      "entornar la puerta 是把门虚掩。",
+      "rozar la mano 是轻碰到手。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪项把两条倒叙线索和故事顺序都说对了？",
+     "o": [
+      "「víspera」引出往事，「zaguán」带回这次回家。母亲先敲门，再进屋，埃斯特拉随后藏信。",
+      "「zaguán」引出往事，「víspera」带回这次回家。母亲先敲门，再进屋，埃斯特拉随后藏信。",
+      "「víspera」引出往事，「zaguán」带回这次回家。埃斯特拉先藏信，母亲随后才敲门进屋。"
+     ],
+     "a": 0,
+     "why": [
+      "时间线索和三个动作的先后都与课文吻合。",
+      "两条线索的作用颠倒了。",
+      "埃斯特拉是在母亲进屋放床单时藏信的。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "f",
+     "q": "把「cerrar del todo」换成表示虚掩的动词原形。Estela quería dejar una rendija, así que se limitó a ___ la puerta.",
+     "a": [
+      "entornar"
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]ntornar\\b",
+       "label": "用 entornar 的原形"
+      }
+     ],
+     "e": "entornar la puerta 表示把门掩上一些，符合 dejar una rendija 交代的意图。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订「La puerta quedó entornado.」，保留 quedar 和原意。",
+     "a": [
+      "La puerta quedó entornada.",
+      "Quedó entornada la puerta."
+     ],
+     "need": [
+      {
+       "re": "\\b[Ee]ntornada\\b",
+       "label": "分词与 la puerta 一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ll]a\\s+puerta\\s+qued[óo]\\s+entornado[.!]?\\s*$",
+       "hint": "la puerta 是阴性单数，这里用 entornada。"
+      }
+     ],
+     "e": "主语 la puerta 是阴性单数，所以分词用 entornada。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "o",
+     "q": "把片段排成一句，让母亲进屋先于埃斯特拉藏信。",
+     "p": [
+      "Cuando su madre entró con las sábanas, ",
+      "Estela ",
+      "escondió la carta bajo el colchón."
+     ],
+     "a": "Cuando su madre entró con las sábanas, Estela escondió la carta bajo el colchón.",
+     "e": "句首的 cuando 从句交代母亲抱着床单进屋，逗号后的主句接着写埃斯特拉把信藏到床垫下面。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "free",
+     "ctx": "课堂批注",
+     "q": "把「母亲两次都能自行进门」改成一句有证据的西语批注。分别引用「sin esperar respuesta」和「por dentro」，说明谁掌握进门的时机。",
+     "need": [
+      {
+       "re": "\\b[Ss]in\\s+esperar\\s+respuesta\\b",
+       "label": "引用母亲原先怎样进门"
+      },
+      {
+       "re": "\\b[Pp]or\\s+dentro\\b",
+       "label": "引用钥匙后来放在哪里"
+      }
+     ],
+     "model": "Antes, su madre entraba «sin esperar respuesta» con la llave en la mano y, ahora que la llave queda «por dentro», Estela puede decidir cuándo dejarla pasar."
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "校订「Rehusó a la oferta de ayuda.」，保留非代词式 rehusar 和原意。",
+     "a": [
+      "Rehusó la oferta de ayuda.",
+      "Ella rehusó la oferta de ayuda."
+     ],
+     "need": [
+      {
+       "re": "\\b[Rr]eh[uú]s",
+       "label": "保留 rehusar"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Rr]ehus[óo]\\s+a\\s+la\\s+oferta\\s+de\\s+ayuda[.!]?\\s*$",
+       "hint": "这里 la oferta de ayuda 是 rehusar 的直接宾语，动词后直接接它。"
+      }
+     ],
+     "e": "用 rehusar la oferta de ayuda，把 la oferta de ayuda 直接接在动词后。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 rozar 翻译「她的衣袖擦过那把钥匙。」",
+     "a": [
+      "Su manga rozó la llave.",
+      "La manga de su camisa rozó la llave.",
+      "Fue su manga la que rozó la llave."
+     ],
+     "need": [
+      {
+       "re": "\\b[Rr]o(?:z|c[eé])",
+       "label": "使用 rozar"
+      }
+     ],
+     "e": "衣袖可以当主语，被轻擦过的物体 la llave 作直接宾语。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "夜晚的家庭场景",
+     "q": "孩子已经睡着，走廊还亮着灯。用 entornar 写一句叙述，说明谁虚掩了门，以及这样做的理由。",
+     "need": [
+      {
+       "re": "\\b[Ee]ntorn",
+       "label": "用 entornar 写虚掩的动作或状态"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^\\s*[Ll]a\\s+puerta\\s+qued[óo]\\s+entornado[.!]?\\s*$",
+       "hint": "写门虚掩着的状态时，la puerta 要与 entornada 一致。"
+      }
+     ],
+     "model": "Entorné la puerta para que la luz del pasillo no despertara al niño."
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "读「El sabor de la menta me llevó al lunes. Preparé primero la infusión y después rompí la taza. El timbre me trajo de vuelta al jueves.」把误读「El jueves rompí la taza después de oír el timbre.」改成一句，交代实际日期和杯子打破前做过的事。",
+     "a": [
+      "Rompí la taza el lunes, después de preparar la infusión.",
+      "El lunes preparé la infusión y luego rompí la taza.",
+      "Después de preparar la infusión, rompí la taza el lunes."
+     ],
+     "e": "薄荷味触发对周一的回忆。周一先泡饮品再打破杯子，门铃响是周四的事。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "埃斯特拉说「Traía dos tazas, a juzgar por el tintineo de las cucharillas.」这句怎样交代她得知信息的方式？",
+     "o": [
+      "她看见了杯子，又听见勺子响。",
+      "她听见了勺子响，并由此推断母亲端着杯子。",
+      "母亲后来告诉她，勺子响是因为端着杯子。"
+     ],
+     "a": 1,
+     "why": [
+      "这一句交代的感官线索是勺子响。",
+      "「a juzgar por」把听见的声响和由此得出的推断连起来。",
+      "句中没有母亲事后讲述的内容。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "读书会讨论另一篇小说",
+     "q": "读「La bufanda quedó entre las dos cajas para que cada hermano supiera hasta dónde llegaban sus cosas.」后来，「Al encontrar al perro tiritando, los hermanos lo arroparon juntos con la bufanda.」写一句短评，分别引用含「cajas」和「juntos」的片段，说明围巾体现出兄妹怎样的关系变化。",
+     "need": [
+      {
+       "re": "\\b[Cc]ajas\\b",
+       "label": "引用最初划分物品边界的细节"
+      },
+      {
+       "re": "\\b[Jj]untos\\b",
+       "label": "引用后来一起照料小狗的细节"
+      }
+     ],
+     "model": "La bufanda marcaba la separación entre los hermanos al quedar «entre las dos cajas» y pasa a expresar su capacidad de colaborar cuando la usan «juntos» para abrigar al perro."
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "用 rehusar 翻译「她拒绝再谈这件事。」",
+     "a": [
+      "Rehusó volver a hablar del asunto.",
+      "Ella rehusó hablar otra vez del asunto.",
+      "Rehusó volver a hablar de ello.",
+      "Ella rehusó volver a hablar de ese asunto."
+     ],
+     "need": [
+      {
+       "re": "\\b[Rr]eh[uú]s",
+       "label": "使用 rehusar"
+      }
+     ],
+     "e": "用 rehusar 直接引出不定式短语。volver a hablar 和 hablar otra vez 都能表达再谈一次。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "修订读书笔记「La llave indica que madre e hija siguen usando la misma cerradura.」结合钥匙留在门内侧和母亲在外等待，写一句交代进门的决定权如何改变。",
+     "a": [
+      "La llave dejó de servirle a la madre para entrar sin esperar y quedó del lado de Estela, que pudo decidir cuándo abrir.",
+      "Al dejar la llave por dentro, Estela pasó a decidir cuándo dejar entrar a su madre, que antes entraba sin esperar respuesta."
+     ],
+     "e": "保留钥匙的位置这一可见细节，并写清它对于埃斯特拉决定何时让母亲进门的意义。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "「Solo entonces se abrió la puerta」中的 entonces 指哪个时刻？",
+     "o": [
+      "母亲刚用指节敲完门的时候",
+      "埃斯特拉把衬衫放回箱子的时候",
+      "埃斯特拉说完「Pasa, mamá」以后"
+     ],
+     "a": 2,
+     "why": [
+      "母亲敲完门还在楼梯平台上等。",
+      "放回衬衫发生在她发出邀请之前。",
+      "entonces 承接紧邻的邀请，solo 强调门到这时才打开。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "读书会上，哪句短评用两个时段的细节支持了它对钥匙的解读？",
+     "o": [
+      "La llave era una reliquia familiar, como se deduce de la raya que tenía en la cabeza.",
+      "La madre entró «sin esperar respuesta» cuando tenía la llave y, tras cederla, «esperó en el rellano» hasta que Estela la invitó a pasar.",
+      "La madre siguió dando por hecho que podía entrar, pues llamó a la puerta y subió con dos tazas."
+     ],
+     "a": 1,
+     "why": [
+      "刻痕没有交代钥匙的传承来历，也没有对照后一次出现。",
+      "两处引文显示钥匙由谁掌握，以及两次敲门后母亲怎样做。",
+      "母亲上楼端杯子与这次进屋前等待并不矛盾。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "文学读书会的三条独立便笺",
+     "n": 3,
+     "prompt": "给读书会写三条西语便笺，每条一句。① 从 entornar、rehusar、rozar 中选一个，描述课文中的一个动作。② 引用含「víspera」和「zaguán」的两处转场语，按实际顺序写出敲门、进屋、藏信。③ 分别引用「sin esperar respuesta」和「por dentro」，说明钥匙两次出现时谁决定何时进屋。",
+     "need": [
+      {
+       "re": "\\b(?:[Ee]ntorn|[Rr]eh[uú]s|[Rr]o(?:z|c[eé]))",
+       "label": "① 使用一个核心词"
+      },
+      {
+       "re": "\\b[Vv][íi]spera\\b",
+       "label": "② 引用转入往事的词"
+      },
+      {
+       "re": "\\b[Zz]agu[áa]n\\b",
+       "label": "② 引用回到门厅的词"
+      },
+      {
+       "re": "\\b[Ss]in\\s+esperar\\s+respuesta\\b",
+       "label": "③ 引用第一次进屋的方式"
+      },
+      {
+       "re": "\\b[Pp]or\\s+dentro\\b",
+       "label": "③ 引用钥匙后来所在的位置"
+      }
+     ],
+     "model": "① Estela entornó la puerta del cuarto y dejó la llave puesta por dentro.\n② El tramo entre «volví a aquella víspera» y «me devolvió al zaguán» cuenta cómo la madre llamó con la llave y entró, tras lo cual Estela escondió la carta.\n③ Su madre llamaba con la llave y entraba «sin esperar respuesta», mientras que ahora la llave queda «por dentro» y es Estela quien decide cuándo dejarla pasar."
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "check": [
+      "第一条的核心词准确描述了某个具体动作。若用了 entornada，核对它修饰的名词。",
+      "第二条的引文能够标明回忆从哪里开始、在哪里结束，三个动作按实际发生顺序排列。",
+      "第三条给两个时段各配一处引文，并说明母亲和埃斯特拉中谁决定进门的时机。"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "短篇编辑札记",
+     "q": "读「El olor a cal me llevó al martes. Lijé el banco antes de pintarlo. Una palmada me devolvió al domingo. Mi prima se sentó a mi lado.」写一句编辑札记，引用含「martes」和「domingo」的两处转场语，再按实际顺序概括三个动作。",
+     "need": [
+      {
+       "re": "\\b[Mm]artes\\b",
+       "label": "引用转入周二往事的线索"
+      },
+      {
+       "re": "\\b[Dd]omingo\\b",
+       "label": "引用回到周日场景的线索"
+      }
+     ],
+     "model": "«Me llevó al martes» sitúa primero el lijado y luego la pintura del banco, y «me devolvió al domingo» sitúa después el momento en que mi prima se sentó a mi lado."
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "「Al rozar con el pulgar la raya que cruzaba la cabeza de la llave」里，rozar 表示什么？",
+     "o": [
+      "拇指轻轻擦过了刻痕。",
+      "拇指用力把刻痕磨平了。",
+      "她用拇指转动了钥匙。"
+     ],
+     "a": 0,
+     "why": [
+      "rozar 描述的是轻触或擦过。",
+      "文中没有磨平刻痕这一动作。",
+      "被轻擦过的是刻痕，当时钥匙还在门厅。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "回忆结束回到门厅后，哪一件事发生在该场景里？",
+     "o": [
+      "埃斯特拉把信压在床垫下。",
+      "母亲把钥匙从碟子里拿起来，递给埃斯特拉。",
+      "母亲用钥匙敲门后径直进入楼上房间。"
+     ],
+     "a": 1,
+     "why": [
+      "藏信属于早年离家前一天的回忆。",
+      "「me devolvió al zaguán」后紧接着交代母亲拿起并递出钥匙。",
+      "用钥匙敲门后径直进屋也发生在回忆里。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "复述原文的倒叙",
+     "q": "用一句西语给同学标出课文里倒叙的起点和终点，分别引用含「víspera」和「zaguán」的原文，并说明敲门、进屋、藏信依什么顺序发生。",
+     "need": [
+      {
+       "re": "\\b[Vv][íi]spera\\b",
+       "label": "引用倒叙的起点"
+      },
+      {
+       "re": "\\b[Zz]agu[áa]n\\b",
+       "label": "引用倒叙的终点"
+      }
+     ],
+     "model": "Entre «volví a aquella víspera» y «me devolvió al zaguán» se cuenta cómo la madre llamó con la llave y entró antes de que Estela ocultara la carta."
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "ev": "A",
+     "zh": "用 rozar 翻译「她的手指擦过木头。」",
+     "a": [
+      "Sus dedos rozaron la madera.",
+      "Con los dedos rozó la madera.",
+      "Rozó la madera con los dedos."
+     ],
+     "need": [
+      {
+       "re": "\\b[Rr]o(?:z|c[eé])",
+       "label": "使用 rozar"
+      }
+     ],
+     "e": "可以用 sus dedos 作主语，也可以用 con los dedos 说明她用什么擦过木头。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "短篇结尾批注",
+     "q": "用一句西语批注解释钥匙在母女关系中的含义怎样变了。写明钥匙先后由谁掌握，并分别引用第一次的「sin esperar respuesta」和末段的「esperó」。",
+     "need": [
+      {
+       "re": "\\b[Ss]in\\s+esperar\\s+respuesta\\b",
+       "label": "引用早年母亲进屋的方式"
+      },
+      {
+       "re": "\\b[Ee]sper[óo](?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])",
+       "label": "引用末段母亲等待的动作"
+      }
+     ],
+     "model": "La llave acompañaba las entradas de la madre «sin esperar respuesta», pero, una vez en manos de Estela, señala que esta puede decidir cuándo abrir, como confirma el hecho de que su madre «esperó» en el rellano."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "f",
+      "ctx": "向同事回顾昨晚的邀约",
+      "ev": "A",
+      "q": "用 rehusar 的简单过去时填空。Ayer Inés ___ la invitación, pero agradeció el gesto.",
+      "a": [
+       "rehusó"
+      ],
+      "e": "Inés 是第三人称单数。邀请已在昨天被谢绝，用 rehusó。"
+     },
+     {
+      "t": "free",
+      "ctx": "木工班的回忆片段",
+      "ev": "B",
+      "q": "读「El olor a resina me llevó al agosto anterior. Entonces Marta contó las tablas y apartó las que estaban húmedas. La voz del encargado me devolvió a enero. Marta me enseñó el banco terminado.」写一句西语，引用含「agosto」和「enero」的两处转场语，按实际顺序写出玛尔塔做的三件事。",
+      "need": [
+       {
+        "re": "\\b[Aa]gosto\\b",
+        "label": "引用进入八月回忆的线索"
+       },
+       {
+        "re": "\\b[Ee]nero\\b",
+        "label": "引用回到一月的线索"
+       }
+      ],
+      "model": "Entre «al agosto anterior» y «me devolvió a enero», Marta contó las tablas y separó las húmedas antes de mostrarme el banco terminado en enero."
+     },
+     {
+      "t": "free",
+      "ctx": "编辑和作者的合作故事",
+      "ev": "C",
+      "q": "作者先写「Con el lápiz rojo, la editora tachaba mis frases sin consultarme.」，末尾写「El informe final lo escribimos los dos, turnándonos el lápiz rojo.」用一句西语说明红铅笔原先和后来各体现了怎样的工作关系。分别引用「tachaba」和「escribimos」。",
+      "need": [
+       {
+        "re": "\\b[Tt]achaba\\b",
+        "label": "引用最初单方面改稿的细节"
+       },
+       {
+        "re": "\\b[Ee]scribimos\\b",
+        "label": "引用后来共同写作的细节"
+       }
+      ],
+      "model": "Cuando ella «tachaba» mis frases, el lápiz marcaba su autoridad sobre el borrador, mientras que al final, cuando «escribimos los dos» con él, pasa a representar una colaboración."
+     }
+    ],
+    "w1": [
+     {
+      "t": "tr",
+      "ctx": "悬疑小说的楼道场景",
+      "ev": "A",
+      "zh": "用 entornar 翻译「为了听清门外的动静，他把门虚掩起来。」",
+      "a": [
+       "Entornó la puerta para oír mejor lo que ocurría fuera.",
+       "Dejó la puerta entornada para oír mejor lo que pasaba fuera.",
+       "Para oír mejor lo que sucedía al otro lado, entornó la puerta."
+      ],
+      "need": [
+       {
+        "re": "\\b[Ee]ntorn",
+        "label": "用 entornar 或 entornada 表达虚掩"
+       }
+      ],
+      "e": "既可用 entornó la puerta 交代动作，也可用 dejó la puerta entornada 交代门留下的状态。"
+     },
+     {
+      "t": "c",
+      "ctx": "修补旧手提包的短篇",
+      "ev": "B",
+      "q": "读「El chasquido me llevó al lunes. Cosí la correa antes de montar la hebilla. La voz de Ada me devolvió al jueves. Llevé la bolsa arreglada a su casa aquella tarde.」哪项准确交代了转场线索以及动作顺序？",
+      "o": [
+       "「me llevó al lunes」转入倒叙，「me devolvió al jueves」将叙述拉回周四。先缝背带，再装扣子，最后把包带去阿达家。",
+       "「me llevó al lunes」转入倒叙，「me devolvió al jueves」将叙述拉回周四。先装扣子，再缝背带，最后把包带去阿达家。",
+       "「me devolvió al jueves」是进入倒叙的线索。先把包带去阿达家，再缝背带和装扣子。"
+      ],
+      "a": 0,
+      "why": [
+       "两处转场语和「antes de」共同支持这个顺序。",
+       "「Cosí la correa antes de montar la hebilla」明确交代缝背带在前。",
+       "阿达的声音结束了对周一的回忆，送到她家的是已经修好的包。"
+      ]
+     },
+     {
+      "t": "free",
+      "ctx": "雨中同行的小说片段",
+      "ev": "C",
+      "q": "大人和孩子雨中同行。伞第一次出现时写「Lo sostuvo sobre su propio hombro y el niño seguía mojándose.」过街时写「Lo inclinó hacia el niño.」用一句西语分别引用含「hombro」和「niño」的片段，说明大人的注意力如何改变。",
+      "need": [
+       {
+        "re": "\\b[Hh]ombro\\b",
+        "label": "引用起初伞护着谁的细节"
+       },
+       {
+        "re": "\\b[Nn]iño\\b",
+        "label": "引用后来伞倾向谁的细节"
+       }
+      ],
+      "model": "El paraguas que al principio cubría solo el «hombro» del adulto pasa a expresar su cuidado por el «niño» cuando aquel lo inclina hacia él."
+     }
+    ]
+   }
+  }
+ ]
+}
