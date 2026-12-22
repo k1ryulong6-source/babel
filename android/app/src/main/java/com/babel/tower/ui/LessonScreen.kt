@@ -1,5 +1,7 @@
 package com.babel.tower.ui
 
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.animation.core.tween
@@ -85,6 +87,8 @@ class StepUi {
     var showZh by mutableStateOf(false)
     val order = mutableStateListOf<Int>()
     val checks = mutableStateListOf<Boolean>()
+    /** Where the answer was given on the screen (px): its brick flies up from here. */
+    var at: androidx.compose.ui.geometry.Rect? = null
 }
 
 private val INPUT = setOf("f", "rw", "tr", "dict", "free", "write", "o")
@@ -143,7 +147,7 @@ fun LessonScreen(
     val top = WindowInsets.safeDrawing.getTop(LocalDensity.current)
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val wu = constraints.maxWidth / 195f
-        LaunchedEffect(top, wu) { world.anchor = 66.0 + top / wu; world.focus() }
+        LaunchedEffect(top, wu) { world.anchor = 66.0 + top / wu; world.ceiling = 50.0 + top / wu; world.focus() }
         TowerScene(world)
         if (l == null) {
             Text("正在搬砖…", style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
@@ -185,6 +189,12 @@ private fun LessonBody(
     val floorIdx = units.indexOfFirst { it.id == unit.id }.coerceAtLeast(0)
     val slot = (lesson.id.substringAfterLast('.').toIntOrNull()?.minus(1) ?: 0).coerceIn(0, 5)
     val reacted = remember(lesson.id) { HashSet<Int>() }
+    // the brick of an answered page lies on the rail once it has landed there
+    val landed = remember(lesson.id) { androidx.compose.runtime.mutableStateListOf<Int>() }
+    val rail = remember { Rail() }
+    val fx = LocalFx.current
+    val laying = (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
+    var turn by remember { mutableIntStateOf(0) }
     var mood by remember { mutableIntStateOf(0) }
     var moodKey by remember { mutableIntStateOf(0) }
     var streak by remember { mutableIntStateOf(0) }
@@ -194,6 +204,10 @@ private fun LessonBody(
             world.react(st.correct == true)
             streak = if (st.correct == true) streak + 1 else 0
             if (streak == 3) sfx?.play(Sound.Combo3) else if (streak == 5) sfx?.play(Sound.Combo5)
+            val at = page; val from = st.at
+            if (st.correct == true && from != null && rail.width > 0) fx.fly(from.center, rail.place(at), laying, wait = 230, w1 = rail.brickWidth()) {
+                landed.add(at); sfx?.play(Sound.Lay, 0.6f); fx.dust(rail.place(at), rail.brickWidth() * fx.u, 6)
+            } else { kotlinx.coroutines.delay(260); landed.add(at) }
         }
     }
     val progress = (page + if (q == null || st.submitted) 1 else 0).toFloat() / steps.size
@@ -239,7 +253,7 @@ private fun LessonBody(
             else Spacer(Modifier.width(up(26)))
         }
         Spacer(Modifier.height(up(3)))
-        StepRail(steps.size, page, lang, { i -> val s = states[i]; when { s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 } })
+        StepRail(steps.size, page, lang, { i -> val s = states[i]; when { i >= page && i !in landed -> 0; s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 } }, rail = rail)
         // the storey being built shows here; the foreman on it says what this page is about, and reacts
         LaunchedEffect(page, st.submitted, reading) {
             val answered = q != null && st.submitted
@@ -252,17 +266,25 @@ private fun LessonBody(
             }
             if (reading) world.hush() else world.foremanSays(line.first, line.second)
         }
-        Spacer(Modifier.height(up(sky)))
+        Box(Modifier.fillMaxWidth().height(up(sky)), contentAlignment = Alignment.TopEnd) {
+            if (streak >= 3 && q != null && st.submitted) key(streak) {
+                Row(Modifier.padding(end = up(6), top = up(5)).arrive(0, wait = 420, from = -14f).frame("gold").padding(start = up(6), end = up(7), top = up(4), bottom = up(6)), verticalAlignment = Alignment.CenterVertically) {
+                    Flame(); Spacer(Modifier.width(up(3)))
+                    Text("连对 $streak", style = pixelStyle(14f, C.Ink))
+                }
+            }
+        }
         // a question's sheet is only as tall as it needs to be and sits by the thumb; the site shows above it
         key(page, notes) { BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.BottomCenter) {
             val least = (maxHeight - up(98)).coerceAtLeast(0.dp)
             Column(Modifier.fillMaxWidth().then(if (lec != null) Modifier.fillMaxHeight() else Modifier.heightIn(min = least)).padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(7))) {
                 Column(Modifier.fillMaxWidth().onGloballyPositioned { panelY = it.positionInRoot().y }.verticalScroll(if (lec != null) lecScroll else rememberScrollState()).padding(horizontal = up(5))) {
                     Spacer(Modifier.height(up(2)))
-                    SectionWindow(steps[lecPage], lecPage, steps.size) {
+                    // the sheet stays; what is written on it slides in from the side the page was turned to
+                    Box(Modifier.turnIn(turn)) { SectionWindow(steps[lecPage], lecPage, steps.size) {
                         if (lec != null) LectureContent(model, lang, lec, lui, review) { world.react(it) }
                         else StepContent(step, st, states, steps, lang, model)
-                    }
+                    } }
                     Spacer(Modifier.height(up(if (lec != null) 6 else 2)))
                 }
             }
@@ -285,10 +307,14 @@ private fun LessonBody(
                     result = qs.count { states[it].correct == true } to qs.size
                 }
                 last -> onFinish(lesson)
-                else -> { page++; sfx?.play(Sound.Step) }
+                else -> { turn = 1; page++; sfx?.play(Sound.Step) }
             }
         }
-        if (q != null && st.submitted && lec == null && !review) {
+        // the tile takes its verdict first, then the plank with the explanation comes up
+        var verdict by remember(page) { mutableStateOf(st.submitted) }
+        LaunchedEffect(page, st.submitted) { if (st.submitted && !verdict) kotlinx.coroutines.delay(300); verdict = st.submitted }
+        val pending = q != null && st.submitted && !verdict && lec == null && !review
+        if (q != null && st.submitted && verdict && lec == null && !review) {
             // answered: the verdict rises from the bottom on a green / red plank, with the way on
             FeedbackSheet(q, st, lang, page, nextLabel, last, advance,
                 onRetry = if (q.s("t") in INPUT && st.correct != true) ({ st.submitted = false; st.hint = null; st.correct = null }) else null)
@@ -300,7 +326,7 @@ private fun LessonBody(
                 when {
                     review -> notes = notes!!.let { if (it > 0) it - 1 else null }
                     lec != null && lectureBack(lui) -> {}
-                    page > 0 -> page--
+                    page > 0 -> { turn = -1; page-- }
                 }
             }, Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = review || page > 0 || (lec != null && (lui.shown > 1 || lui.phase == 1))) {
                 PxIcon("back")
@@ -308,11 +334,11 @@ private fun LessonBody(
             val label = when {
                 review -> if (notes!! + 1 < lecturePages.size) "下一份讲义" else "看完了"
                 lecLabel != null -> lecLabel
-                waiting && isChoice -> "选一个答案"
-                waiting -> "检查"
+                (waiting || pending) && isChoice -> "选一个答案"
+                waiting || pending -> "检查"
                 else -> nextLabel
             }
-            val idle = !review && lecLabel == null && !canCheck
+            val idle = pending || !review && lecLabel == null && !canCheck
             BrickButton(
                 {
                     when {
@@ -324,7 +350,7 @@ private fun LessonBody(
                     }
                 },
                 Modifier.weight(1f).heightIn(min = up(32)), enabled = !idle,
-                frame = if (!review && lecLabel == null && last && !waiting) "green" else "orange",
+                frame = if (!review && lecLabel == null && last && !waiting && !pending) "green" else "orange",
             ) { Text(label, style = pixelStyle(16f, if (idle) Color(0xFF8A6458) else Color.White, shadow = !idle)) }
         }
     }
@@ -535,19 +561,19 @@ internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) 
             val ans = q.int("a") ?: 0
             // short answers sit two by two like the words page; long ones are full-width slabs, one under another
             val short = opts.size == 4 && opts.all { stripHtml(it).length <= 9 }
-            val pick = { i: Int -> if (!st.submitted) { st.choice = i; st.correct = i == ans; st.submitted = true; sfx?.play(if (i == ans) Sound.Correct else Sound.Wrong) } }
+            val pick = { i: Int, box: androidx.compose.ui.geometry.Rect -> if (!st.submitted) { st.at = box; st.choice = i; st.correct = i == ans; st.submitted = true; sfx?.play(if (i == ans) Sound.Correct else Sound.Wrong) } }
             val stateOf = { i: Int -> when { !st.submitted -> 0; i == ans -> 1; i == st.choice -> 2; else -> 3 } }
             if (short) opts.indices.chunked(2).forEach { row ->
                 Row(Modifier.fillMaxWidth().padding(bottom = up(3)), horizontalArrangement = Arrangement.spacedBy(up(3))) {
-                    row.forEach { i -> OptionTile(opts[i], null, stateOf(i), Modifier.weight(1f), center = true) { pick(i) } }
+                    row.forEach { i -> OptionTile(opts[i], null, stateOf(i), Modifier.weight(1f).arrive(i, wait = 90), center = true, late = i != st.choice) { pick(i, it) } }
                 }
             } else opts.forEachIndexed { i, o ->
-                OptionTile(o, "ABCDEF".getOrElse(i) { ' ' }.toString(), stateOf(i), Modifier.fillMaxWidth().padding(bottom = up(3)), center = false) { pick(i) }
+                OptionTile(o, "ABCDEF".getOrElse(i) { ' ' }.toString(), stateOf(i), Modifier.fillMaxWidth().padding(bottom = up(3)).arrive(i, wait = 90), center = false, late = i != st.choice) { pick(i, it) }
             }
         }
         "o" -> {
             val pieces = q["p"].strList()
-            Column(Modifier.fillMaxWidth().heightIn(min = up(20)).pixelNote(Color.White, C.Out).padding(up(4))) {
+            Column(Modifier.fillMaxWidth().onGloballyPositioned { st.at = it.boundsInRoot() }.heightIn(min = up(20)).pixelNote(Color.White, C.Out).padding(up(4))) {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalArrangement = Arrangement.spacedBy(up(2))) {
                     st.order.toList().forEach { idx ->
                         Chip(pieces.getOrElse(idx) { "" }, Pal.Orange) { if (!st.submitted) st.order.remove(idx) }
@@ -561,31 +587,42 @@ internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) 
                 }
             }
         }
-        else -> InputBox(
-            st.text, { st.text = it }, enabled = !st.submitted,
-            minLines = if (t == "free" || t == "write") 4 else 2,
-            placeholder = if (t == "f") "填空" else "在这里输入",
-        )
+        else -> Box(Modifier.onGloballyPositioned { st.at = it.boundsInRoot() }) {
+            InputBox(
+                st.text, { st.text = it }, enabled = !st.submitted,
+                minLines = if (t == "free" || t == "write") 4 else 2,
+                placeholder = if (t == "f") "填空" else "在这里输入",
+            )
+        }
     }
 }
 
-/** An answer as a glazed tile (the words page's tile): green when it is right, red and cracked when picked wrong, faded otherwise. */
+/**
+ * An answer as a glazed tile (the words page's tile). It sinks under the finger; right: it hops, turns green and a
+ * gleam runs over it; picked wrong: it shakes and cracks. [late]: the right one, shown after a wrong pick.
+ */
 @Composable
-internal fun OptionTile(text: String, letter: String?, state: Int, modifier: Modifier, center: Boolean, onClick: () -> Unit) {
+internal fun OptionTile(text: String, letter: String?, state: Int, modifier: Modifier, center: Boolean, late: Boolean = false, onClick: (androidx.compose.ui.geometry.Rect) -> Unit) {
     val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
-    val name = when (state) { 1 -> "tile_ok"; 2 -> "tile_bad"; else -> "tile" }
-    val dy = if (pressed && state == 0) up(1) else 0.dp
-    val ink = when (state) { 1 -> Color(0xFF1E5A2A); 2 -> Color(0xFF8A2A2E); else -> C.Ink }
+    val fx = LocalFx.current
+    val box = remember { arrayOf(androidx.compose.ui.geometry.Rect.Zero) }
+    val a = rememberAnswerFx(state, late)
+    LaunchedEffect(a.shown) {
+        if (a.p < 1f) { if (a.shown == 1) fx.sparks(box[0].center, box[0].size, SPARK_OK, if (late) 8 else 18) else if (a.shown == 2) fx.shards(box[0].center, box[0].size, SHARD_BAD) }
+    }
+    val name = when (a.shown) { 1 -> "tile_ok"; 2 -> "tile_bad"; else -> "tile" }
+    val dy = if (pressed && state == 0) up(2) else 0.dp
+    val ink = when (a.shown) { 1 -> Color(0xFF1E5A2A); 2 -> Color(0xFF8A2A2E); else -> C.Ink }
     Row(
-        modifier.heightIn(min = up(if (center) 34 else 30)).offset(y = dy).graphicsLayer { alpha = if (state == 3) .55f else 1f }
-            .frame(name).clickable(src, null, enabled = state == 0, onClick = onClick)
+        modifier.onGloballyPositioned { box[0] = it.boundsInRoot() }.heightIn(min = up(if (center) 34 else 30)).offset(y = dy).answerFx(a, text.length)
+            .frame(name).clickable(src, null, enabled = state == 0) { onClick(box[0]) }
             .padding(start = up(6), end = up(6), top = up(4), bottom = up(8)),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = if (center) Arrangement.Center else Arrangement.Start,
     ) {
         if (letter != null) {
-            Box(Modifier.size(up(12)).pixelNote(if (state == 1) Color(0xFF3E9A4E) else if (state == 2) Color(0xFFB8483A) else Color(0xFFD98A3A), C.Out), contentAlignment = Alignment.Center) {
-                Text(if (state == 1) "✓" else if (state == 2) "✗" else letter, style = pixelStyle(11f, Color.White, shadow = true))
+            Box(Modifier.size(up(12)).pixelNote(if (a.shown == 1) Color(0xFF3E9A4E) else if (a.shown == 2) Color(0xFFB8483A) else Color(0xFFD98A3A), C.Out), contentAlignment = Alignment.Center) {
+                Text(if (a.shown == 1) "✓" else if (a.shown == 2) "✗" else letter, style = pixelStyle(11f, Color.White, shadow = true))
             }
             Spacer(Modifier.width(up(5)))
         }
@@ -656,9 +693,14 @@ private fun FeedbackSheet(q: JsonObject, st: StepUi, lang: String, page: Int, la
     val ok = st.correct == true
     val t = q.s("t")
     val rise = remember(page) { androidx.compose.animation.core.Animatable(1f) }
-    LaunchedEffect(page) { rise.animateTo(0f, androidx.compose.animation.core.spring(dampingRatio = .72f, stiffness = 420f)) }
+    LaunchedEffect(page) { rise.animateTo(0f, androidx.compose.animation.core.spring(dampingRatio = .74f, stiffness = 480f)) }
+    // it grows out of the button's place, pushing the page up as it comes, so nothing jumps
+    val least = with(LocalDensity.current) { up(39).roundToPx() }
     Column(
-        Modifier.fillMaxWidth().graphicsLayer { translationY = rise.value * size.height }
+        Modifier.fillMaxWidth().layout { m, c ->
+            val p = m.measure(c); val h = (least + (p.height - least) * (1 - rise.value)).toInt()
+            layout(p.width, h.coerceIn(minOf(least, p.height), p.height)) { p.place(0, 0) }
+        }
             .frame(if (ok) "good" else "bad").padding(start = up(8), end = up(8), top = up(6), bottom = up(5)),
     ) {
         val head = when {
@@ -668,7 +710,16 @@ private fun FeedbackSheet(q: JsonObject, st: StepUi, lang: String, page: Int, la
             else -> "还不对"
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(if (ok) "✓ $head" else "✗ $head", style = pixelStyle(17f, if (ok) Color(0xFF2E7A3E) else Color(0xFFA2382E)))
+            // the verdict is stamped on: a seal that comes down hard
+            val stamp = remember(page) { androidx.compose.animation.core.Animatable(0f) }
+            LaunchedEffect(page) { kotlinx.coroutines.delay(170); stamp.animateTo(1f, tween(150, easing = { it * it })) }
+            Box(
+                Modifier.graphicsLayer { val z = 2.4f - 1.4f * stamp.value; scaleX = z; scaleY = z; alpha = if (stamp.value <= 0f) 0f else 1f }
+                    .size(up(17)).pixelNote(if (ok) Color(0xFF3E9A4E) else Color(0xFFC2504A), C.Out),
+                contentAlignment = Alignment.Center,
+            ) { Text(if (ok) "✓" else "✗", style = pixelStyle(15f, Color.White, shadow = true)) }
+            Spacer(Modifier.width(up(4)))
+            Text(head, style = pixelStyle(17f, if (ok) Color(0xFF2E7A3E) else Color(0xFFA2382E)))
             Spacer(Modifier.weight(1f))
             Text(mentorLine(lang, ok, page).first, style = pixelStyle(11f, if (ok) Color(0xFF4F8A4A) else Color(0xFFB8665A)), maxLines = 1)
         }

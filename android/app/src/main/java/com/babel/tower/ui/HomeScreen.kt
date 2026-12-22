@@ -71,7 +71,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
             if (next != null) {
                 BrickButton(
                     { if (!world.busy) onLesson(next.first, next.second) },
-                    Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(36)),
+                    Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(36)).gleaming(),
                     frame = "orange",
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {

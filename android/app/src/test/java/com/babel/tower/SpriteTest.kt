@@ -21,8 +21,8 @@ import java.io.FileOutputStream
 class SpriteTest {
     @Test fun sprites() {
         val roles = listOf("carp", "kasa", "kimono", "sweeper", "tea", "alb", "mozo", "flam", "guit", "abuela", "flat", "hod", "guard", "gent", "lady", "kid")
-        val poses = listOf(Pose(), Pose(leg = 1, bob = 1), Pose(front = true), Pose(happy = true, mouth = true), Pose(tool = "brick", a = 3f to -7f), Pose(load = 3, leg = 2))
-        val s = 4
+        val poses = listOf(Pose(), Pose(front = true), Pose(happy = true, mouth = true), Pose(blink = true), Pose(tool = "brick", a = 3f to -7f)) + (1..8).map { Pose(leg = it) } + Pose(leg = 9, front = true, happy = true, a = 6f to -13f, b = -5f to -13f)
+        val s = 1
         val cw = 76 * s; val ch = 76 * s
         val animals = listOf("cat", "hen", "corgi")
         val afr = listOf("w0", "w1", "sit0", "sit1")

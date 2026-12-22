@@ -29,6 +29,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
 import kotlinx.coroutines.delay
 import com.babel.tower.data.Lesson
 import com.babel.tower.data.ReviewCard
@@ -73,6 +75,7 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
         if (!wasDone) model.progress.completeLesson(lesson.id, cards) else model.progress.repairLesson(lesson.id)
     }
     // the foreman on the scaffold has the last word
+    val fx = LocalFx.current
     LaunchedEffect(finished) { if (finished) mentorLine(unit.lang, true, slot).let { world.foremanSays(it.first, it.second) } }
     LaunchedEffect(Unit) {
         if (!animate) return@LaunchedEffect
@@ -87,26 +90,29 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
         TowerScene(world)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(6))) {
             Spacer(Modifier.weight(1f))
-            AnimatedVisibility(finished, enter = slideInVertically(tween(260)) { it }) {
+            AnimatedVisibility(finished, enter = slideInVertically(androidx.compose.animation.core.spring(dampingRatio = .8f, stiffness = 380f)) { it }) {
                 Column {
                     val bc = model.sceneBrick(unit.lang)
+                    // the panel lands: the sign over it throws sparks
+                    var sign by remember { mutableStateOf(androidx.compose.ui.geometry.Rect.Zero) }
+                    LaunchedEffect(Unit) { if (animate) { delay(300); repeat(2) { fx.sparks(sign.center, sign.size, listOf(Color(0xFFFFE27A), Color.White, Color(0xFFFFB45A)), 22); delay(420) } } }
                     Box(Modifier.fillMaxWidth().padding(horizontal = up(6)), contentAlignment = Alignment.TopCenter) {
                         Column(Modifier.padding(top = up(13)).fillMaxWidth().frame("cream").padding(start = up(9), end = up(9), top = up(19), bottom = up(11)), horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(lesson.title, style = bodyStyle(17f), textAlign = TextAlign.Center)
+                            Text(lesson.title, style = bodyStyle(17f), textAlign = TextAlign.Center, modifier = Modifier.arrive(0, wait = 160))
                             Spacer(Modifier.height(up(5)))
                             // the storey's course of bricks, this lesson's among them
                             Row(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalAlignment = Alignment.CenterVertically) {
                                 for (i in 0 until unit.n) {
                                     val isDone = model.lessonId(unit, i) in before || i == slot
-                                    Brick(if (i == slot) BrickState.Next else if (isDone) BrickState.Done else BrickState.Todo, 17, 9, colors = bc)
+                                    Brick(if (i == slot) BrickState.Next else if (isDone) BrickState.Done else BrickState.Todo, 17, 9, colors = bc, modifier = Modifier.arrive(i, wait = 240 + if (i == slot) 380 else 0, from = -16f))
                                 }
                             }
                             stats?.let {
                                 Spacer(Modifier.height(up(7)))
                                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(up(4))) {
-                                    Stat("${it.minutes}", "分钟", Color(0xFF4F7BD8), Modifier.weight(1f))
-                                    Stat("${it.right}/${it.total}", "答对", Color(0xFF3E9A4E), Modifier.weight(1f))
-                                    Stat("${words.size}", if (wasDone) "词记牢" else "新词", Color(0xFFD9702E), Modifier.weight(1f))
+                                    Stat("${countUp(it.minutes, 620)}", "分钟", Color(0xFF4F7BD8), Modifier.weight(1f).popIn(0, wait = 560))
+                                    Stat("${countUp(it.right, 760)}/${it.total}", "答对", Color(0xFF3E9A4E), Modifier.weight(1f).popIn(2, wait = 560))
+                                    Stat("${countUp(words.size, 900)}", if (wasDone) "词记牢" else "新词", Color(0xFFD9702E), Modifier.weight(1f).popIn(4, wait = 560))
                                 }
                             }
                             if (words.isNotEmpty()) {
@@ -114,20 +120,20 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
                                 Heading(if (wasDone) "又记牢了" else "明天回来修补")
                                 Spacer(Modifier.height(up(2)))
                                 FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(up(3)), verticalArrangement = Arrangement.spacedBy(up(3))) {
-                                    words.forEach { w ->
-                                        Box(Modifier.pixelNote(bc[1], C.Out).padding(horizontal = up(4), vertical = up(2))) { Text(w, style = bodyStyle(14f, Color.White)) }
+                                    words.forEachIndexed { i, w ->
+                                        Box(Modifier.popIn(i, wait = 1000).pixelNote(bc[1], C.Out).padding(horizontal = up(4), vertical = up(2))) { Text(w, style = bodyStyle(14f, Color.White)) }
                                     }
                                 }
                             }
                         }
-                        WoodTitle(
+                        Box(Modifier.onGloballyPositioned { sign = it.boundsInRoot() }) { WoodTitle(
                             when {
                                 wasCracked -> "裂缝补好了"
                                 wasDone -> "又练了一遍"
                                 laid >= unit.n -> "第 $floor 层封顶！"
                                 else -> "砌好了！"
                             }, sub = if (laid >= unit.n && !wasDone) null else "第 $floor 层 · $laid/${unit.n}", size = 18f,
-                        )
+                        ) }
                     }
                     Spacer(Modifier.height(up(6)))
                     BrickButton(onBack, Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(34)), frame = "orange") {

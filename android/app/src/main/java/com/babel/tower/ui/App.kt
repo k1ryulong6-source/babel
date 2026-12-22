@@ -121,12 +121,11 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
         leaving = old
         scope.launch {
             drawer.snapTo(0f)
-            val total = if (fast) 620 else 900
+            val total = if (fast) 600 else 860
             suspend fun to(v: Float) = drawer.animateTo(v, tween(((v - drawer.value) * total).toInt(), easing = LinearEasing))
             model.sfx.play(Sound.DoorClose, 0.8f)
             to(Gate.SHUT); model.sfx.play(Sound.Clunk)
-            to(Gate.LOCK); model.sfx.play(Sound.Hiss, 0.7f)
-            to(Gate.LOCK + 0.1f); model.sfx.play(Sound.Unlock, 0.8f)
+            to(Gate.LOCK); model.sfx.play(Sound.Unlock, 0.8f)
             to(Gate.SWAP); if (deferred) change()
             to(Gate.OPEN); model.sfx.play(Sound.DoorOpen, 0.8f)
             if (deferred) model.sfx.play(Sound.lang(model.progress.lang), 0.9f)
@@ -202,7 +201,8 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
 fun PixelRoot(content: @Composable () -> Unit) {
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val u = max(1, constraints.maxWidth / 195).toFloat()
-        CompositionLocalProvider(LocalU provides u) { content() }
+        val fx = remember { Fx() }
+        CompositionLocalProvider(LocalU provides u, LocalFx provides fx) { content(); FxLayer(fx) }
     }
 }
 

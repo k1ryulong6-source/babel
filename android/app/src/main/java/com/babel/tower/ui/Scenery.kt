@@ -29,6 +29,8 @@ import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.res.imageResource
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
@@ -36,6 +38,7 @@ import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
+import kotlin.math.sin
 
 /** A drawable by name (art exported to res/drawable-nodpi). */
 @android.annotation.SuppressLint("DiscouragedApi")
@@ -78,7 +81,7 @@ fun DuskBackdrop(lang: String, modifier: Modifier = Modifier) {
         for ((i, x, y, v) in listOf(Cl(0, 20f, 34f, .0016f), Cl(1, 120f, 70f, .0024f), Cl(2, 60f, 16f, .003f))) {
             val b = clouds[i]
             val X = ((x + t * v + 64) % 262) - 64
-            img(b, floor(X * 2) / 2, y + y0 * .2f + 30, b.width / 2f, 28f)
+            img(b, floor(X * 2) / 2, y + y0 * .2f + 30, b.width / 2f, b.height / 2f)
         }
     }
 }
@@ -153,24 +156,37 @@ fun WoodTitle(text: String, modifier: Modifier = Modifier, sub: String? = null, 
 
 private val RAIL_WOOD = listOf(0xFF7A4632, 0xFFE0A666, 0xFFFFE6B8, 0xFFA8703E, 0xFFCC9054).map { Color(duskGrade(it.toInt())) }
 
+/** Where the bricks of a [StepRail] lie on the screen, so an answer's brick can fly to its place. */
+class Rail {
+    internal var at = Offset.Zero
+    internal var width = 0f
+    internal var n = 0
+    /** Middle of brick [i]'s place, root px. */
+    fun place(i: Int): Offset { val u = width / 195f; val (x, bw) = cells(n); return Offset(at.x + (x + i * (bw + 1) + bw / 2) * u, at.y + 3.5f * u) }
+    fun brickWidth() = cells(n).second
+    internal fun cells(n: Int): Pair<Float, Float> { val bw = ((183f - 4 - (n - 1)) / n.coerceAtLeast(1)).coerceAtMost(14f); return (97.5f - (bw * n + (n - 1)) / 2) to bw }
+}
+
 /**
  * The lesson's steps as bricks on a wooden plank: laid (done), cracked (answered wrong), the current one
- * blinking gold, the rest empty slots.
+ * blinking gold, the rest empty slots. A brick that has just been laid drops into its place and settles.
  */
 @Composable
-fun StepRail(n: Int, cur: Int, lang: String, state: (Int) -> Int, modifier: Modifier = Modifier) {
+fun StepRail(n: Int, cur: Int, lang: String, state: (Int) -> Int, modifier: Modifier = Modifier, rail: Rail = remember { Rail() }) {
     val t = rememberMillis()
     val br = (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
-    Canvas(modifier.fillMaxWidth().height(up(11))) {
+    val was = remember(n) { IntArray(n) { state(it) } }
+    val born = remember(n) { LongArray(n) { -10_000L } }
+    for (i in 0 until n) { val st = state(i); if (st != was[i]) { if (was[i] == 0 || st == 1) born[i] = t; was[i] = st } }
+    rail.n = n
+    Canvas(modifier.fillMaxWidth().height(up(11)).onGloballyPositioned { rail.at = it.positionInRoot(); rail.width = it.size.width.toFloat() }) {
         val u = size.width / 195f
         fun r(x: Float, y: Float, w: Float, h: Float, c: Color) = drawRect(c, Offset((x * 2).roundToInt() * u / 2, (y * 2).roundToInt() * u / 2), Size((w * 2).roundToInt() * u / 2, (h * 2).roundToInt() * u / 2))
         val x0 = 6f; val w = 183f
         r(x0, 6f, w, 5f, RAIL_WOOD[0]); r(x0 + .5f, 6.5f, w - 1, 4f, RAIL_WOOD[1]); r(x0 + .5f, 6.5f, w - 1, .5f, RAIL_WOOD[2]); r(x0 + .5f, 9.5f, w - 1, .5f, RAIL_WOOD[3])
         if (n <= 0) return@Canvas
-        val gap = 1f
-        val bw = ((w - 4 - gap * (n - 1)) / n).coerceAtMost(14f)
-        val total = bw * n + gap * (n - 1)
-        var x = 97.5f - total / 2
+        val (left, bw) = rail.cells(n)
+        var x = left
         for (i in 0 until n) {
             val st = state(i)
             when {
@@ -181,11 +197,15 @@ fun StepRail(n: Int, cur: Int, lang: String, state: (Int) -> Int, modifier: Modi
                 }
                 st == 0 -> r(x, 1f, bw, 5f, Color(0x55000000))
                 else -> {
-                    r(x, 1f, bw, 5f, C.Out); r(x + .5f, 1.5f, bw - 1, 4f, br[1]); r(x + .5f, 1.5f, bw - 1, .5f, br[0]); r(x + .5f, 5f, bw - 1, .5f, br[2])
-                    if (st == 2) { val cx = x + bw / 2; r(cx, 1.5f, .5f, 1.5f, C.Out); r(cx - .5f, 3f, .5f, 1f, C.Out); r(cx, 4f, .5f, 1.5f, C.Out) }
+                    val age = t - born[i]
+                    val dy = when { age < 90 -> -5f * (1 - age / 90f); age < 200 -> -1.5f * sin((age - 90) / 110f * 3.14f); else -> 0f }
+                    val lit = age in 90..260
+                    r(x, 1f, bw, 5f, Color(0x55000000))
+                    r(x, 1f + dy, bw, 5f, C.Out); r(x + .5f, 1.5f + dy, bw - 1, 4f, if (lit) br[0] else br[1]); r(x + .5f, 1.5f + dy, bw - 1, .5f, if (lit) Color.White else br[0]); r(x + .5f, 5f + dy, bw - 1, .5f, br[2])
+                    if (st == 2) { val cx = x + bw / 2; r(cx, 1.5f + dy, .5f, 1.5f, C.Out); r(cx - .5f, 3f + dy, .5f, 1f, C.Out); r(cx, 4f + dy, .5f, 1.5f, C.Out) }
                 }
             }
-            x += bw + gap
+            x += bw + 1
         }
     }
 }

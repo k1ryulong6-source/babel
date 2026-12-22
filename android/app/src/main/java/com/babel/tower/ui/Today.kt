@@ -13,6 +13,9 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import kotlin.math.roundToInt
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -35,20 +38,27 @@ fun todayOf(model: AppModel): Today {
 
 /** A row of [n] small bricks on a dark slot, [f] of them laid: the app's progress bar. */
 @Composable
-fun BrickBar(f: Float, modifier: Modifier = Modifier, n: Int = 10, colors: List<Color> = C.Brick) {
+fun BrickBar(f: Float, modifier: Modifier = Modifier, n: Int = 10, colors: List<Color> = C.Brick, wait: Int = 250) {
+    // laid one after another when the bar comes up, each dropping into its place
+    val a = remember { androidx.compose.animation.core.Animatable(0f) }
+    LaunchedEffect(f) { kotlinx.coroutines.delay(wait.toLong()); a.animateTo(f, androidx.compose.animation.core.tween(300 + (500 * f.coerceIn(0f, 1f)).toInt(), easing = androidx.compose.animation.core.LinearEasing)) }
     Canvas(modifier.height(up(6))) {
         val u = size.height / 6
         drawRect(C.Out, Offset(0f, 0f), size)
         drawRect(Color(0xFF5A4060), Offset(u / 2, u / 2), Size(size.width - u, size.height - u))
         val w = (size.width - 2 * u - (n - 1) * u / 2) / n
-        val on = (f.coerceIn(0f, 1f) * n)
+        val on = a.value.coerceIn(0f, 1f) * n
+        val moving = a.value < f - .001f
         for (i in 0 until n) {
             val x = u + i * (w + u / 2)
             val k = (on - i).coerceIn(0f, 1f)
             if (k <= 0f) break
-            drawRect(colors[1], Offset(x, u), Size(w * k, size.height - 2 * u))
-            drawRect(colors[0], Offset(x, u), Size(w * k, u / 2))
-            drawRect(colors[2], Offset(x, size.height - 1.5f * u), Size(w * k, u / 2))
+            val drop = moving && k < 1f
+            val y = u - if (drop) ((1 - k) * 8).roundToInt() * u / 2 else 0f
+            val ww = if (drop) w else w * k
+            drawRect(colors[1], Offset(x, y), Size(ww, size.height - 2 * u))
+            drawRect(if (moving && on - i < 2f) Color.White else colors[0], Offset(x, y), Size(ww, u / 2))
+            drawRect(colors[2], Offset(x, y + size.height - 2.5f * u), Size(ww, u / 2))
         }
     }
 }
@@ -85,7 +95,7 @@ fun TodayPlaque(t: Today, bricks: List<Color>, onClick: () -> Unit) {
 
 /** A line of the day's work order: a stamp, what it is, how far it is, and its bar. */
 @Composable
-fun JobLine(stamp: String, color: Color, label: String, j: Job, bar: List<Color>, onClick: (() -> Unit)? = null) {
+fun JobLine(stamp: String, color: Color, label: String, j: Job, bar: List<Color>, order: Int = 0, onClick: (() -> Unit)? = null) {
     val body: @Composable () -> Unit = {
         Row(Modifier.fillMaxWidth().padding(vertical = up(3)), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(up(17)).pixelNote(if (j.over) Color(0xFF4FA85A) else color, C.Out), contentAlignment = Alignment.Center) {
@@ -98,7 +108,7 @@ fun JobLine(stamp: String, color: Color, label: String, j: Job, bar: List<Color>
                     Text("${j.done}/${j.total}", style = pixelStyle(12f, C.Sub))
                 }
                 Spacer(Modifier.height(up(2)))
-                BrickBar(if (j.total == 0) 1f else j.done / j.total.toFloat(), Modifier.fillMaxWidth(), n = 12, colors = bar)
+                BrickBar(if (j.total == 0) 1f else j.done / j.total.toFloat(), Modifier.fillMaxWidth(), n = 12, colors = bar, wait = 380 + order * 130)
             }
         }
     }
@@ -116,13 +126,13 @@ fun TodaySheet(t: Today, bricks: List<Color>, onClose: () -> Unit, onLesson: () 
             Text("连续 ${t.streak} 天", style = pixelStyle(12f, C.Sub))
         }
         Spacer(Modifier.height(up(5)))
-        JobLine("砌", Color(0xFFDB7148), "学一课", t.lesson, bricks) { close(onLesson) }
-        if (t.repairs.total > 0) JobLine("补", Color(0xFFD9504A), "修补到期的词", t.repairs, bricks) { close(onWords) }
-        if (t.quizzes.total > 0) JobLine("验", Color(0xFF4F7BD8), "复查学过的课", t.quizzes, bricks) { close(onWords) }
-        JobLine("烧", Color(0xFFE8922E), "背新词", t.news, bricks) { close(onWords) }
+        JobLine("砌", Color(0xFFDB7148), "学一课", t.lesson, bricks, 0) { close(onLesson) }
+        if (t.repairs.total > 0) JobLine("补", Color(0xFFD9504A), "修补到期的词", t.repairs, bricks, 1) { close(onWords) }
+        if (t.quizzes.total > 0) JobLine("验", Color(0xFF4F7BD8), "复查学过的课", t.quizzes, bricks, 2) { close(onWords) }
+        JobLine("烧", Color(0xFFE8922E), "背新词", t.news, bricks, 3) { close(onWords) }
         Spacer(Modifier.height(up(5)))
         Row(verticalAlignment = Alignment.CenterVertically) {
-            BrickBar(t.minutes / t.goal.coerceAtLeast(1).toFloat(), Modifier.weight(1f), n = 14, colors = bricks)
+            BrickBar(t.minutes / t.goal.coerceAtLeast(1).toFloat(), Modifier.weight(1f), n = 14, colors = bricks, wait = 900)
             Spacer(Modifier.width(up(5)))
             Text("${t.minutes}/${t.goal} 分钟", style = pixelStyle(12f, C.Sub))
         }

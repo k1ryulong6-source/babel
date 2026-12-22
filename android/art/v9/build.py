@@ -16,6 +16,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from dusk import grade  # noqa: E402
 import sky  # noqa: E402
 import extra  # noqa: E402
+import light  # noqa: E402
+import gate  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'src')
@@ -30,6 +32,10 @@ def rgba(p):
 def save(a, name):
     im = a if isinstance(a, Image.Image) else Image.fromarray(a)
     im.save(os.path.join(OUT, name + '.png'), optimize=True)
+
+
+def u8(a):
+    return np.clip(np.round(a), 0, 255).astype(np.uint8)
 
 
 def seam_cut(row, w):
@@ -67,18 +73,23 @@ def floors(lang):
 def main():
     os.makedirs(OUT, exist_ok=True)
     for l in LANGS:
-        save(sky.make(os.path.join(SRC, f'sky_{l}.png'), l), f'w_sky_{l}')
-        save(floors(l), f'w_floors_{l}')
-        save(grade(rgba(os.path.join(SRC, f'ground_{l}.png'))), f'w_ground_{l}')
-        save(grade(rgba(os.path.join(SRC, f'props_{l}.png'))), f'w_props_{l}')
+        land, open_sky = sky.make(os.path.join(SRC, f'sky_{l}.png'), l)
+        save(u8(light.sky(land, open_sky, l, rgba(os.path.join(SRC, f'sky_{l}.png'))))[..., :3], f'w_sky_{l}')
+        fl, gl = light.floors(floors(l), l)
+        save(u8(fl), f'w_floors_{l}')
+        save(u8(gl), f'w_glow_{l}')
+        props = grade(rgba(os.path.join(SRC, f'props_{l}.png')))
+        save(u8(light.ground(grade(rgba(os.path.join(SRC, f'ground_{l}.png'))).astype(float), props[..., 3] > 0, l)), f'w_ground_{l}')
+        save(u8(light.props(props, grade(rgba(os.path.join(SRC, f'ground_{l}.png'))).astype(float), l)), f'w_props_{l}')
         base, tier = extra.base_and_tier(l)
-        save(grade(base), f'w_base_{l}')
-        save(grade(tier), f'w_tier_{l}')
-        top, bot = extra.gate(l)
-        save(top, f'w_gate_t_{l}')
-        save(bot, f'w_gate_b_{l}')
-    for i in range(3):
-        save(grade(rgba(os.path.join(SRC, f'cloud_{i}.png'))), f'w_cloud_{i}')
+        save(u8(light.base(grade(base))), f'w_base_{l}')
+        save(u8(light.base(grade(tier), 60, 329)), f'w_tier_{l}')
+        top, bot = gate.gate(l)
+        save(u8(top), f'w_gate_t_{l}')
+        save(u8(bot), f'w_gate_b_{l}')
+    for i, a in enumerate(light.clouds()):
+        save(u8(a), f'w_cloud_{i}')
+    save(u8(light.glow_ball(32, '#FFA84E', 1.5, .8)), 'w_ball')
     for n in ['cream', 'white', 'paper', 'orange', 'green', 'gold', 'good', 'bad', 'dark', 'wood', 'pop', 'ja', 'es', 'en']:
         save(rgba(os.path.join(SRC, 'ui', f'{n}.png')), f'ui_{n}')
 

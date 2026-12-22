@@ -145,7 +145,7 @@ fun TowerScene(world: TowerWorld, modifier: Modifier = Modifier) {
                             val p = m.measure(c.copy(minWidth = 0, minHeight = 0))
                             val cx = o.x * s
                             val x = (cx - p.width / 2f).coerceIn(4 * s, wpx - p.width - 4 * s)
-                            val y = (o.y * s - p.height).coerceAtLeast(32 * s)
+                            val y = (o.y * s - p.height).coerceAtLeast((world.ceiling * s).toFloat())
                             layout(p.width, p.height) { p.placeWithLayer(x.roundToInt(), y.roundToInt()) { scaleX = pop.toFloat(); scaleY = pop.toFloat(); transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0.5f, 1f) } }
                         }.widthIn(max = up(135)).frame("cream").padding(start = up(6), end = up(6), top = up(4), bottom = up(5)),
                     ) {

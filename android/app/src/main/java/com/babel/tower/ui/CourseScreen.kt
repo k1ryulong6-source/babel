@@ -133,8 +133,7 @@ private fun TowerBase(lang: String) {
     Canvas(Modifier.fillMaxWidth().height(up(52))) {
         // the land fills the screen's width whatever the pixel grid, and runs on below, behind the bottom bar
         val land = Pen(this, size.width / 195f, 0f)
-        land.img(ground, 0, 0, 390, 140, 0f, -18f, 195f, 70f)
-        for (k in 0 until 6) land.img(ground, 0, 128, 390, 12, 0f, 52f + 6 * k, 195f, 6f)
+        land.img(ground, 0, 0, 390, 220, 0f, -18f, 195f, 110f)
         land.img(props, 0, 0, 390, 140, 0f, -18f, 195f, 70f)
         land.img(base, 0, 0, 390, 48, 0f, 0f, 195f, 24f)
     }

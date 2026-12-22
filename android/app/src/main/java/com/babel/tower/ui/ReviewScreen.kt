@@ -41,6 +41,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -84,6 +86,8 @@ private class WordSession(val book: String, val repairs: List<WItem>, val news: 
     val graded = HashSet<String>()
     val missedWords = mutableStateListOf<String>()
     val doneWords = mutableStateListOf<String>()
+    /** Words whose brick has reached the rail. */
+    val laid = mutableStateListOf<String>()
     var right by mutableIntStateOf(0)
     var missed by mutableIntStateOf(0)
     val known = HashSet<String>()
@@ -158,7 +162,7 @@ fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit, day: Today = todayOf(mode
                     onStart = { starting = 1 }, onExtra = { starting = 2 })
                 Hotbar(Tab.Review, onTab, badge = due.size)
             } else {
-                Session(model, lang, s, pool, onEnd = { session = null })
+                Session(model, lang, s, pool, world, onEnd = { session = null })
             }
         }
         if (bookMenu) HydraulicSheet({ bookMenu = false }) { close ->
@@ -236,7 +240,7 @@ private fun ColumnScope.Overview(
 }
 
 @Composable
-private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, pool: List<Pair<String, String>>, onEnd: () -> Unit) {
+private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, pool: List<Pair<String, String>>, world: TowerWorld, onEnd: () -> Unit) {
     val p = model.progress
     val sfx = LocalSfx.current
     fun makeQuiz(it: WItem): Quiz {
@@ -265,6 +269,24 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
         }
     }
     LaunchedEffect(s) { if (s.phase == P_REPAIR && s.quiz == null) nextQuiz() }
+    val fx = LocalFx.current
+    val rail = remember { Rail() }
+    val bricks = (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
+    var tablet by remember { mutableStateOf(androidx.compose.ui.geometry.Rect.Zero) }
+    /** The word's brick goes up to the rail: a patched one straight from the bench, a new one through the fire. */
+    fun lay(w: WItem, from: androidx.compose.ui.geometry.Offset) {
+        val i = s.items.indexOf(w); val u = rail.width / 195f
+        val land = { s.laid.add(w.word); sfx?.play(Sound.Lay, 0.6f); fx.dust(rail.place(i), rail.brickWidth() * u, 6) }
+        if (u <= 0f) { s.laid.add(w.word); return }
+        if (w.card != null) fx.fly(tablet.center, rail.place(i), bricks, wait = 560, w0 = 26f, w1 = rail.brickWidth(), lift = 10f) { land() }
+        else {
+            val mouth = androidx.compose.ui.geometry.Offset(96 * u, 112 * u)
+            fx.fly(from, mouth, listOf(Color(0xFFF2D2A0), Color(0xFFD9A46E), Color(0xFFA8703E)), ms = 380, wait = 240, w0 = 26f, w1 = 14f, h1 = 7f, lift = 14f) {
+                world.flare(); sfx?.play(Sound.Dust, 0.5f)
+                fx.fly(mouth, rail.place(i), bricks, ms = 340, wait = 200, w0 = 14f, w1 = rail.brickWidth(), lift = 6f) { land() }
+            }
+        }
+    }
     val total = s.items.size
     val cur = when (s.phase) {
         P_STUDY -> s.repairs.size + s.pos
@@ -281,13 +303,14 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
         Spacer(Modifier.width(up(26)))
     }
     Spacer(Modifier.height(up(4)))
-    StepRail(total, cur, lang, { i -> val w = s.items[i].word; when { w in s.doneWords -> 1; w in s.missedWords -> 2; else -> 0 } })
+    StepRail(total, cur, lang, { i -> val w = s.items[i].word; when { w in s.laid -> 1; w in s.missedWords -> 2; else -> 0 } }, rail = rail)
     // the fire shows here; the work lies on the bench below it
-    Spacer(Modifier.height(up(116)))
+    Spacer(Modifier.height(up(98)))
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(7))) {
+        Spacer(Modifier.height(up(18)))   // room for the tablet to fall through
         when (s.phase) {
             P_OVER -> {
-                Column(Modifier.fillMaxWidth().frame("clay").padding(start = up(10), end = up(10), top = up(8), bottom = up(12))) {
+                Column(Modifier.fillMaxWidth().dropIn(16f).frame("clay").padding(start = up(10), end = up(10), top = up(8), bottom = up(12))) {
                     Text("收工！", style = pixelStyle(18f, C.Good))
                     Spacer(Modifier.height(up(2)))
                     val newN = s.news.size - s.known.size
@@ -302,19 +325,21 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
                     @OptIn(ExperimentalLayoutApi::class)
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(up(3)), verticalArrangement = Arrangement.spacedBy(up(3))) {
                         val bc = model.sceneBrick(lang)
-                        s.items.forEach { w -> Box(Modifier.pixelNote(bc[1], C.Out).padding(horizontal = up(4), vertical = up(2))) { Text(w.word, style = bodyStyle(14f, Color.White)) } }
+                        s.items.forEachIndexed { i, w -> Box(Modifier.popIn(i, wait = 260).pixelNote(bc[1], C.Out).padding(horizontal = up(4), vertical = up(2))) { Text(w.word, style = bodyStyle(14f, Color.White)) } }
                     }
                 }
             }
-            P_STUDY -> WordTablet(model, lang, s.news[s.pos], repair = false, cracked = false, reveal = true)
-            else -> s.quiz?.let { q ->
+            P_STUDY -> androidx.compose.runtime.key(s.pos) { Box(Modifier.dropIn(16f) { sfx?.play(Sound.Lay, 0.4f) }) { WordTablet(model, lang, s.news[s.pos], repair = false, cracked = false, reveal = true) } }
+            else -> s.quiz?.let { q -> androidx.compose.runtime.key(q) {
                 val answered = s.choice >= 0
                 val repair = q.item.card != null
-                WordTablet(model, lang, q.item, repair = repair, cracked = repair && !(answered && s.choice == q.right), reveal = answered, showWord = !q.byWord)
+                Box(Modifier.dropIn(16f) { sfx?.play(Sound.Lay, 0.4f) }.onGloballyPositioned { tablet = it.boundsInRoot() }) {
+                    WordTablet(model, lang, q.item, repair = repair, cracked = repair, reveal = answered, showWord = !q.byWord, healed = answered && s.choice == q.right)
+                }
                 Spacer(Modifier.height(up(5)))
                 Text(if (q.byWord) "哪个词是这个意思？" else "它是什么意思？", style = pixelStyle(12f, Color.White, shadow = true), modifier = Modifier.padding(start = up(2)))
                 Spacer(Modifier.height(up(3)))
-                fun pick(i: Int) {
+                fun pick(i: Int, box: androidx.compose.ui.geometry.Rect) {
                     if (answered) return
                     s.choice = i
                     val ok = i == q.right
@@ -324,19 +349,19 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
                         p.grade(c, if (ok) 2 else 0)
                         if (ok) { s.right++; sfx?.play(Sound.Repair) } else s.missed++
                     }
-                    if (ok) { if (q.item.word !in s.doneWords) s.doneWords.add(q.item.word) } else { if (q.item.word !in s.missedWords) s.missedWords.add(q.item.word); s.queue.add(q.item) }
+                    if (ok) { if (q.item.word !in s.doneWords) { s.doneWords.add(q.item.word); lay(q.item, box.center) } } else { if (q.item.word !in s.missedWords) s.missedWords.add(q.item.word); s.queue.add(q.item) }
                 }
                 q.opts.chunked(2).forEachIndexed { row, pair ->
                     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(bottom = up(3)), horizontalArrangement = Arrangement.spacedBy(up(3))) {
                         pair.forEachIndexed { j, o ->
                             val i = row * 2 + j
                             val state = when { !answered -> 0; i == q.right -> 1; i == s.choice -> 2; else -> 3 }
-                            AnswerTile(o, state, Modifier.weight(1f).fillMaxHeight()) { pick(i) }
+                            AnswerTile(o, state, Modifier.weight(1f).fillMaxHeight().arrive(i, wait = 170), late = i != s.choice) { pick(i, it) }
                         }
                         if (pair.size == 1) Spacer(Modifier.weight(1f))
                     }
                 }
-            }
+            } }
         }
         Spacer(Modifier.height(up(3)))
     }
@@ -346,7 +371,7 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
             P_STUDY -> {
                 PixelButton({
                     // already known: no quiz, first look again in a week
-                    val w = s.news[s.pos]; s.known.add(w.word); s.doneWords.add(w.word)
+                    val w = s.news[s.pos]; s.known.add(w.word); s.doneWords.add(w.word); s.laid.add(w.word)
                     val today = p.today()
                     p.addCards(listOf(ReviewCard(w.word, lang, "book:${s.book}", w.reading, w.meaning, w.ex, w.exZh, 2, today + 7, today)))
                     studyNext()
@@ -374,7 +399,7 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
  * 补 one being repaired, cracked across until it is answered right); once revealed, the meaning and an example.
  */
 @Composable
-private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean, cracked: Boolean, reveal: Boolean, showWord: Boolean = true) {
+private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean, cracked: Boolean, reveal: Boolean, showWord: Boolean = true, healed: Boolean = false) {
     Box(Modifier.fillMaxWidth()) {
         Column(Modifier.fillMaxWidth().frame("clay").heightIn(min = up(if (reveal) 0 else 112)).padding(start = up(10), end = up(9), top = up(8), bottom = up(12))) {
             Box(Modifier.fillMaxWidth()) { Column(Modifier.fillMaxWidth()) {
@@ -392,7 +417,16 @@ private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean,
             }
             }
             // the crack runs through the stamped word only, never across the meaning written under it
-            if (cracked) Crack(Modifier.matchParentSize().padding(top = up(2)), bottomPad = 0)
+            // answered right, gold runs down it and fills it
+            if (cracked) {
+                val gold = remember { androidx.compose.animation.core.Animatable(if (healed) 1f else 0f) }
+                LaunchedEffect(healed) { if (healed) { kotlinx.coroutines.delay(120); gold.animateTo(1f, androidx.compose.animation.core.tween(480)) } }
+                val u = LocalU.current
+                androidx.compose.foundation.Canvas(Modifier.matchParentSize().padding(top = up(1))) {
+                    crack(u, 3, .74f, 1f, bottom = 0f, wide = true)
+                    if (gold.value > 0f) crack(u, 3, .74f, gold.value, dark = Color(0xFFF2B53A), lip = Color(0xFFFFF0A8), bottom = 0f, wide = true)
+                }
+            }
             }
             if (reveal) {
                 Box(Modifier.fillMaxWidth().padding(vertical = up(3)).height(up(1)).background(Color(0xFFD9A86E)))
@@ -413,36 +447,7 @@ private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean,
     }
 }
 
-/** A dark zigzag crack running down through a tablet / tile, with a pale lip on its right. */
-@Composable
-private fun Crack(modifier: Modifier, seed: Int = 3, at: Float = .72f, bottomPad: Int = 6) {
-    val uu = LocalU.current
-    androidx.compose.foundation.Canvas(modifier) {
-        val u = uu
-        val H = (size.height / u).toInt() - bottomPad
-        var x = (size.width / u * at).toInt()
-        val r = java.util.Random(seed.toLong())
-        for (y in 2 until H) {
-            drawRect(Color(0xFF3A2030), androidx.compose.ui.geometry.Offset(x * u, y * u), androidx.compose.ui.geometry.Size(u, u))
-            drawRect(Color(0xFFFFF2D2), androidx.compose.ui.geometry.Offset((x + 1) * u, y * u), androidx.compose.ui.geometry.Size(u, u))
-            if (y % 2 == 0) x += r.nextInt(3) - 1
-        }
-    }
-}
-
 /** An answer as a glazed tile on the bench: 0 = open, 1 = right (green glaze), 2 = picked wrong (cracks), 3 = other. */
 @Composable
-private fun AnswerTile(text: String, state: Int, modifier: Modifier, onClick: () -> Unit) {
-    val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
-    val pressed by src.collectIsPressedAsState()
-    val name = when (state) { 1 -> "tile_ok"; 2 -> "tile_bad"; else -> "tile" }
-    val down = pressed && state == 0
-    val dy = if (down) up(1) else 0.dp
-    Box(modifier.heightIn(min = up(38)).offset(y = dy).graphicsLayer { alpha = if (state == 3) .6f else 1f }
-        .clickable(src, null, enabled = state == 0, onClick = onClick)) {
-        Box(Modifier.fillMaxSize().frame(name).padding(start = up(6), end = up(6), top = up(5), bottom = up(9)), contentAlignment = Alignment.Center) {
-            Text(text, style = bodyStyle(16f, if (state == 2) Color(0xFF8A2A2E) else if (state == 1) Color(0xFF1E5A2A) else C.Ink), textAlign = TextAlign.Center)
-        }
-        if (state == 2) Crack(Modifier.matchParentSize(), seed = text.length, at = .8f)
-    }
-}
+private fun AnswerTile(text: String, state: Int, modifier: Modifier, late: Boolean, onClick: (androidx.compose.ui.geometry.Rect) -> Unit) =
+    OptionTile(text, null, state, modifier.heightIn(min = up(38)), center = true, late = late, onClick = onClick)

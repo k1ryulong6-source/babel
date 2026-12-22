@@ -15,6 +15,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(__file__))
 from extra import Pix, hx, OL, WD, BRASS, BR, STONE, courses  # noqa: E402
 from dusk import grade  # noqa: E402
+import light  # noqa: E402
 
 B4 = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16.0
 FIRE = ['#FFF8D8', '#FFE88A', '#FFC24E', '#F78A36', '#D8542E', '#7A2E3A']
@@ -318,17 +319,22 @@ def archive(lang):
     return grade(a)
 
 
+def u8(a):
+    return np.clip(np.round(a), 0, 255).astype(np.uint8)
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'app', 'src', 'main', 'res', 'drawable-nodpi')
     for lang in ('ja', 'es', 'en'):
         room, _ = kiln_room(lang)
-        Image.fromarray(room).save(os.path.join(out, f'k_room_{lang}.png'), optimize=True)
+        Image.fromarray(u8(light.fire(room))).save(os.path.join(out, f'k_room_{lang}.png'), optimize=True)
         room, _ = study_room(lang)
-        Image.fromarray(room).save(os.path.join(out, f's_room_{lang}.png'), optimize=True)
+        Image.fromarray(u8(light.morning(room))).save(os.path.join(out, f's_room_{lang}.png'), optimize=True)
         Image.fromarray(kiln(lang)).save(os.path.join(out, f'p_kiln_{lang}.png'), optimize=True)
         Image.fromarray(archive(lang)).save(os.path.join(out, f'p_archive_{lang}.png'), optimize=True)
-    Image.fromarray(bench()).save(os.path.join(out, 'k_bench.png'), optimize=True)
-    Image.fromarray(desk()).save(os.path.join(out, 's_desk.png'), optimize=True)
+    # the table tops run on under the panels: four boards / leathers, lit as one piece
+    Image.fromarray(u8(light.fire(np.concatenate([bench()] * 5), 420))).save(os.path.join(out, 'k_bench.png'), optimize=True)
+    Image.fromarray(u8(light.morning(np.concatenate([desk()] * 5), 480))).save(os.path.join(out, 's_desk.png'), optimize=True)
     for n, a in frames().items():
         Image.fromarray(a).save(os.path.join(out, f'ui_{n}.png'), optimize=True)
 
