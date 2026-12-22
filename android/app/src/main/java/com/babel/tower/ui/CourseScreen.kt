@@ -1,5 +1,9 @@
 package com.babel.tower.ui
 
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -44,10 +48,14 @@ import com.babel.tower.data.Langs
 import com.babel.tower.data.Lesson
 import com.babel.tower.data.StageInfo
 import com.babel.tower.data.UnitInfo
+import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 private const val FH = 38
 private const val CTOP = 18
+
+/** A storey whose lessons are not written yet: shown under a tarpaulin, closed. */
+val UnitInfo.closed get() = file == null
 
 /** Where each lesson stands: 0 todo, 1 laid, 2 cracked, 3 next, 4 put off. */
 private fun lessonState(model: AppModel, u: UnitInfo, i: Int, cracked: Set<String>, next: Pair<UnitInfo, Int>?): Int {
@@ -67,7 +75,7 @@ private fun lessonState(model: AppModel, u: UnitInfo, i: Int, cracked: Set<Strin
  * with the door at the bottom. Tap a storey for its six lessons.
  */
 @Composable
-fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit) {
+fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit, planOpen: Boolean = false) {
     val p = model.progress
     val lang = p.lang
     val info = model.index?.langs?.get(lang)
@@ -76,6 +84,8 @@ fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int
     val next = model.next(lang)
     val cracked = p.crackedLessons(lang)
     var open by remember { mutableStateOf<UnitInfo?>(null) }
+    var plan by remember { mutableStateOf(planOpen) }
+    val scope = rememberCoroutineScope()
     val state = rememberLazyListState()
     // items, bottom first: base, then per stage its storeys and its sign
     val curStage = stages.indexOfFirst { s -> s.units.any { it == next?.first } }.coerceAtLeast(0)
@@ -84,11 +94,14 @@ fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int
     Box(Modifier.fillMaxSize()) {
         DuskBackdrop(lang)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            WoodTitle("${Langs.long(lang)}之塔", Modifier.align(Alignment.CenterHorizontally).padding(top = up(5), bottom = up(3)),
-                sub = "已砌 ${model.laidCount(lang)} / ${model.totalCount(lang)} 块")
+            // the sign doubles as the lift: tap it for the plan of the whole tower, semester by semester
+            Clickable({ plan = true }, Modifier.align(Alignment.CenterHorizontally).padding(top = up(5), bottom = up(3))) {
+                WoodTitle("${Langs.long(lang)}之塔 ▾", sub = "已砌 ${model.laidCount(lang)} / ${model.totalCount(lang)} 块")
+            }
+            Box(Modifier.weight(1f).fillMaxWidth()) {
             LazyColumn(
-                Modifier.weight(1f).fillMaxWidth(), state = state, reverseLayout = true,
-                contentPadding = PaddingValues(top = up(24), bottom = up(4)), horizontalAlignment = Alignment.CenterHorizontally,
+                Modifier.fillMaxSize(), state = state, reverseLayout = true,
+                contentPadding = PaddingValues(top = up(24), bottom = up(24)), horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 item { TowerBase(lang) }
                 stages.forEachIndexed { si, sg ->
@@ -96,9 +109,10 @@ fun CourseScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int
                     item { StageSign(model, sg, si) }
                 }
             }
-            Spacer(Modifier.height(up(3)))
-            Hotbar(Tab.Course, onTab, badge = p.dueCards(lang).size)
+                Box(Modifier.align(Alignment.BottomCenter)) { Hotbar(Tab.Course, onTab, badge = p.dueCards(lang).size) }
+            }
         }
+        if (plan) PlanSheet(model, stages, curStage, onClose = { plan = false }) { si -> scope.launch { state.scrollToItem(1 + si * 2) } }
         open?.let { u -> FloorSheet(model, u, units.indexOf(u) + 1, cracked, next, onClose = { open = null }, onLesson = onLesson) }
     }
 }
@@ -115,11 +129,14 @@ private class Pen(val ds: DrawScope, val u: Float, val ox: Float) {
 private fun TowerBase(lang: String) {
     val ground = drawable("w_ground_$lang"); val base = drawable("w_base_$lang"); val props = drawable("w_props_$lang")
     val uu = LocalU.current
-    Canvas(Modifier.fillMaxWidth().height(up(70))) {
-        val pen = Pen(this, uu, (size.width - 195 * uu) / 2)
-        pen.img(ground, 0, 0, 390, 140, 0f, 0f, 195f, 70f)
-        pen.img(props, 0, 0, 390, 140, 0f, 0f, 195f, 70f)
-        pen.img(base, 0, 0, 390, 48, 0f, 18f, 195f, 24f)
+    // the first 18 units (grass behind, tree tops) reach up behind the first storey, so the tower stands on its base
+    Canvas(Modifier.fillMaxWidth().height(up(52))) {
+        // the land fills the screen's width whatever the pixel grid, and runs on below, behind the bottom bar
+        val land = Pen(this, size.width / 195f, 0f)
+        land.img(ground, 0, 0, 390, 140, 0f, -18f, 195f, 70f)
+        for (k in 0 until 6) land.img(ground, 0, 128, 390, 12, 0f, 52f + 6 * k, 195f, 6f)
+        land.img(props, 0, 0, 390, 140, 0f, -18f, 195f, 70f)
+        land.img(base, 0, 0, 390, 48, 0f, 0f, 195f, 24f)
     }
 }
 
@@ -170,16 +187,65 @@ private fun StageBlock(model: AppModel, lang: String, sg: StageInfo, all: List<U
             for (f in n downTo 1) {
                 val u = us[f - 1]
                 val no = all.indexOf(u) + 1
+                val here = u == next?.first
                 Box(
-                    Modifier.fillMaxWidth().height(up(FH)).clickable(remember { MutableInteractionSource() }, indication = null) { onOpen(u) },
+                    Modifier.fillMaxWidth().height(up(FH)).clickable(enabled = !u.closed, interactionSource = remember { MutableInteractionSource() }, indication = null) { onOpen(u) },
                     contentAlignment = Alignment.Center,
                 ) {
-                    Column(Modifier.widthIn(max = up(120)).pixelNote(C.Paper.copy(alpha = .92f), C.Out).padding(start = up(4), end = up(4), top = up(2), bottom = up(3)), horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text("$no  ${u.title}", style = pixelStyle(11f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    if (u.closed) Tarp("$no  ${u.title}")
+                    else Column(
+                        Modifier.widthIn(min = up(74), max = up(130)).then(if (here) Modifier.frame("orange") else Modifier.pixelNote(C.Paper, C.Out))
+                            .padding(start = up(5), end = up(5), top = up(if (here) 4 else 3), bottom = up(if (here) 6 else 4)), horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        Text("$no  ${u.title}", style = pixelStyle(12f, if (here) Color.White else C.Ink, shadow = here), maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Spacer(Modifier.height(up(2)))
                         Row(horizontalArrangement = Arrangement.spacedBy(up(1))) {
                             for (i in 0 until u.n) MiniBrick(lessonState(model, u, i, cracked, next), br)
                         }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** A storey not open yet: striped tarpaulin with its name, 未上线. */
+@Composable
+private fun Tarp(name: String) {
+    val u = LocalU.current
+    Column(Modifier.widthIn(min = up(74), max = up(130)).drawBehind {
+        drawRect(C.Out)
+        drawRect(Color(0xFF6E86A8), Offset(u, u), Size(size.width - 2 * u, size.height - 2 * u))
+        var x = u
+        var k = 0
+        while (x < size.width - u) { if (k % 2 == 0) drawRect(Color(0xFF7F98BA), Offset(x, u), Size(minOf(8 * u, size.width - u - x), size.height - 2 * u)); x += 8 * u; k++ }
+        drawRect(Color(0xFFA9BED8), Offset(u, u), Size(size.width - 2 * u, u))
+        for (cx in listOf(3 * u, size.width - 5 * u)) { drawRect(C.Out, Offset(cx, 3 * u), Size(2 * u, 2 * u)); drawRect(Color(0xFFFFE27A), Offset(cx, 3 * u), Size(u, u)) }
+    }.padding(start = up(8), end = up(8), top = up(3), bottom = up(4)), horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(name, style = pixelStyle(12f, Color(0xFFE8F0FA), shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text("未上线", style = pixelStyle(10f, Color(0xFFCDDBEE)))
+    }
+}
+
+/** The plan of the tower: every semester with how far it is; tap one to ride there. */
+@Composable
+private fun PlanSheet(model: AppModel, stages: List<StageInfo>, cur: Int, onClose: () -> Unit, onGo: (Int) -> Unit) {
+    val bc = model.sceneBrick(model.progress.lang)
+    HydraulicSheet(onClose) { close ->
+        Text("去哪一学期", style = pixelStyle(16f))
+        Spacer(Modifier.height(up(4)))
+        Column(Modifier.heightIn(max = up(235)).verticalScroll(rememberScrollState())) {
+            for (si in stages.indices.reversed()) {
+                val sg = stages[si]
+                val laid = sg.units.sumOf { u -> (0 until u.n).count { model.lessonId(u, it) in model.progress.done } }
+                val total = sg.units.sumOf { it.n }
+                PixelButton({ close { onGo(si) } }, Modifier.fillMaxWidth().heightIn(min = up(26)).padding(bottom = up(2)), pal = if (si == cur) Pal.Orange else Pal.Cream) {
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Text(sg.title, style = pixelStyle(13f, if (si == cur) Color.White else C.Ink, shadow = si == cur), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                        Spacer(Modifier.width(up(4)))
+                        BrickBar(if (total == 0) 0f else laid / total.toFloat(), Modifier.width(up(40)), n = 6, colors = bc)
+                        Spacer(Modifier.width(up(3)))
+                        Text("$laid/$total", style = pixelStyle(11f, if (si == cur) Color.White else C.Sub), modifier = Modifier.widthIn(min = up(22)))
                     }
                 }
             }

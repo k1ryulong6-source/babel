@@ -1,5 +1,7 @@
 package com.babel.tower.ui
 
+import androidx.compose.foundation.layout.Row
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.slideInVertically
@@ -46,10 +48,13 @@ suspend fun cardsFor(model: AppModel, unit: UnitInfo, lesson: Lesson): List<Revi
     }
 }
 
+/** How the lesson went: minutes spent, questions right of all asked. */
+data class DoneStats(val minutes: Int, val right: Int, val total: Int)
+
 /** The lesson's brick is hoisted by the crane and laid into the floor under construction; it stays there. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Unit, animate: Boolean = true) {
+fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Unit, animate: Boolean = true, stats: DoneStats? = null) {
     // a lesson learned again (e.g. a cracked brick from the course page) is a repair, not a new brick
     val wasDone = remember { lesson.id in model.progress.done }
     val wasCracked = remember { lesson.id in model.progress.crackedLessons(unit.lang) }
@@ -61,12 +66,14 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
     var finished by remember { mutableStateOf(!animate) }
     val world = rememberWorld()
     val stage = remember { stageFor(model, unit.lang, if (animate || wasDone) before else before + lesson.id, focus = unit) }
-    remember(world) { world.set(stage); world.onLaid = { finished = true }; 0 }
+    remember(world) { world.site = true; world.anchor = 172.0; world.set(stage); world.onLaid = { finished = true }; 0 }
     LaunchedEffect(lesson.id) {
         val cards = cardsFor(model, unit, lesson)
         words = cards.map { it.word }
         if (!wasDone) model.progress.completeLesson(lesson.id, cards) else model.progress.repairLesson(lesson.id)
     }
+    // the foreman on the scaffold has the last word
+    LaunchedEffect(finished) { if (finished) mentorLine(unit.lang, true, slot).let { world.foremanSays(it.first, it.second) } }
     LaunchedEffect(Unit) {
         if (!animate) return@LaunchedEffect
         delay(600)
@@ -82,41 +89,60 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
             Spacer(Modifier.weight(1f))
             AnimatedVisibility(finished, enter = slideInVertically(tween(260)) { it }) {
                 Column {
-                    Column(Modifier.fillMaxWidth().padding(horizontal = up(6)).pixelPanel().padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
-                        val l = unit.lang
-                        MentorSays(l, "happy", if (wasDone) (if (l == "ja") "直ったね。" else if (l == "es") "¡Arreglado!" else "Good as new!") to "修好了。"
-                            else (if (l == "ja") "お疲れさま！" else if (l == "es") "¡Buen trabajo!" else "Good job!") to "辛苦啦！")
-                        Spacer(Modifier.height(up(5)))
-                        Text(
-                            when {
-                                wasCracked -> "裂缝补好了  第 $floor 层"
-                                wasDone -> "又练了一遍  第 $floor 层"
-                                laid >= unit.n -> "第 $floor 层封顶！"
-                                else -> "砌好了  第 $floor 层 $laid/${unit.n}"
-                            }, style = pixelStyle(17f),
-                        )
-                        Spacer(Modifier.height(up(2)))
-                        Text("「${lesson.title}」", style = bodyStyle(13f, C.Sub))
-                        if (words.isNotEmpty()) {
+                    val bc = model.sceneBrick(unit.lang)
+                    Box(Modifier.fillMaxWidth().padding(horizontal = up(6)), contentAlignment = Alignment.TopCenter) {
+                        Column(Modifier.padding(top = up(13)).fillMaxWidth().frame("cream").padding(start = up(9), end = up(9), top = up(19), bottom = up(11)), horizontalAlignment = Alignment.CenterHorizontally) {
+                            Text(lesson.title, style = bodyStyle(17f), textAlign = TextAlign.Center)
                             Spacer(Modifier.height(up(5)))
-                            Text(if (wasDone) "这 ${words.size} 个词又记牢了" else "明天来修补这 ${words.size} 个词", style = pixelStyle(12f, C.Sub))
-                            Spacer(Modifier.height(up(3)))
-                            FlowRow(horizontalArrangement = Arrangement.spacedBy(up(3)), verticalArrangement = Arrangement.spacedBy(up(3))) {
-                                val bc = model.sceneBrick(unit.lang)
-                                words.forEach { w ->
-                                    Box(Modifier.pixelNote(bc[1], C.Out).padding(horizontal = up(4), vertical = up(2))) {
-                                        Text(w, style = bodyStyle(14f, Color.White))
+                            // the storey's course of bricks, this lesson's among them
+                            Row(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalAlignment = Alignment.CenterVertically) {
+                                for (i in 0 until unit.n) {
+                                    val isDone = model.lessonId(unit, i) in before || i == slot
+                                    Brick(if (i == slot) BrickState.Next else if (isDone) BrickState.Done else BrickState.Todo, 17, 9, colors = bc)
+                                }
+                            }
+                            stats?.let {
+                                Spacer(Modifier.height(up(7)))
+                                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(up(4))) {
+                                    Stat("${it.minutes}", "分钟", Color(0xFF4F7BD8), Modifier.weight(1f))
+                                    Stat("${it.right}/${it.total}", "答对", Color(0xFF3E9A4E), Modifier.weight(1f))
+                                    Stat("${words.size}", if (wasDone) "词记牢" else "新词", Color(0xFFD9702E), Modifier.weight(1f))
+                                }
+                            }
+                            if (words.isNotEmpty()) {
+                                Spacer(Modifier.height(up(7)))
+                                Heading(if (wasDone) "又记牢了" else "明天回来修补")
+                                Spacer(Modifier.height(up(2)))
+                                FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(up(3)), verticalArrangement = Arrangement.spacedBy(up(3))) {
+                                    words.forEach { w ->
+                                        Box(Modifier.pixelNote(bc[1], C.Out).padding(horizontal = up(4), vertical = up(2))) { Text(w, style = bodyStyle(14f, Color.White)) }
                                     }
                                 }
                             }
                         }
+                        WoodTitle(
+                            when {
+                                wasCracked -> "裂缝补好了"
+                                wasDone -> "又练了一遍"
+                                laid >= unit.n -> "第 $floor 层封顶！"
+                                else -> "砌好了！"
+                            }, sub = if (laid >= unit.n && !wasDone) null else "第 $floor 层 · $laid/${unit.n}", size = 18f,
+                        )
                     }
                     Spacer(Modifier.height(up(6)))
-                    BrickButton(onBack, Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(30)).fillMaxWidth().heightIn(min = up(32)), colors = model.sceneBrick(unit.lang)) {
+                    BrickButton(onBack, Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(34)), frame = "orange") {
                         Text("回到塔下", style = pixelStyle(15f, Color.White, shadow = true))
                     }
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun Stat(value: String, label: String, color: Color, modifier: Modifier) {
+    Column(modifier.pixelNote(Color.White, C.Out).padding(vertical = up(4)), horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(value, style = pixelStyle(19f, color))
+        Text(label, style = pixelStyle(11f, C.Sub))
     }
 }

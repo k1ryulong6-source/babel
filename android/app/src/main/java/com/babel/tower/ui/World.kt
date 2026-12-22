@@ -817,6 +817,10 @@ class TowerWorld(private val res: Resources, private val pkg: String, private va
     }
 
     /** The foreman (the mason on the storey) says something; it stays until replaced. */
+    /** Eases the camera to the current storey (after [anchor] changed while the page is open). */
+    fun refocus() { if (place == "tower") camT = camFor(cur) }
+    /** Takes the foreman's bubble down. */
+    fun hush() { overlays.removeAll { it.kind == Overlay.HOLD || it.kind == Overlay.SAY } }
     fun foremanSays(a: String, b: String) {
         overlays.removeAll { it.kind == Overlay.HOLD || it.kind == Overlay.SAY }
         val m = actors.firstOrNull { it.k == "mason" } ?: return

@@ -1,5 +1,8 @@
 package com.babel.tower.ui
 
+import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
@@ -86,9 +89,13 @@ fun lectureOf(step: JsonObject): Lecture? = when (step.s("t")) {
 class LectureUi {
     var shown by mutableIntStateOf(1)
     var phase by mutableIntStateOf(0)          // 0 = being taught, 1 = the checks after it
-    val sub = HashMap<String, StepUi>()
+    val sub = androidx.compose.runtime.mutableStateMapOf<String, StepUi>()
+    val tops = HashMap<Int, Float>()           // where each part starts on screen (-1: the checks)
     fun ui(k: String) = sub.getOrPut(k) { StepUi() }
 }
+
+/** The main button while a lecture waits for an answer: it takes the learner to the question. */
+const val TO_QUESTION = "去答题 ↓"
 
 /** What the main button says while a lecture is on the page; null once it is done (the page's own label then). */
 fun lectureLabel(lec: Lecture, ui: LectureUi, review: Boolean): String? {
@@ -96,10 +103,10 @@ fun lectureLabel(lec: Lecture, ui: LectureUi, review: Boolean): String? {
     val blocked = !review && ui.phase == 0 && lec.beats.getOrNull(shown - 1)?.pause != null && !ui.ui("p${shown - 1}").submitted
     return when {
         review -> null
-        blocked -> "先回答上面的问题"
+        blocked -> TO_QUESTION
         ui.phase == 0 && shown < lec.beats.size -> "接着讲 · ${shown + 1}/${lec.beats.size}"
         ui.phase == 0 && lec.checks.isNotEmpty() -> "讲完了 · 考考我"
-        ui.phase == 1 && !lec.checks.indices.all { ui.ui("c$it").submitted } -> "先答完上面的题"
+        ui.phase == 1 && !lec.checks.indices.all { ui.ui("c$it").submitted } -> TO_QUESTION
         else -> null
     }
 }
@@ -132,24 +139,22 @@ fun LectureContent(model: AppModel, lang: String, lec: Lecture, ui: LectureUi, r
     val sfx = LocalSfx.current
     val shown = if (review) lec.beats.size else ui.shown.coerceIn(1, maxOf(1, lec.beats.size))
     Column(Modifier.fillMaxWidth()) {
-        if (lec.contrast) Text("对比辨析", style = pixelStyle(11f, Color(0xFF8A5A2E)))
-        Heading(lec.title)
+        Text((if (lec.contrast) "对比 · " else "") + lec.title, style = bodyStyle(19f, bold = true))
         if (lec.board.isNotBlank() && lec.board != lec.title) {
-            Spacer(Modifier.height(up(3)))
-            Box(Modifier.fillMaxWidth().pixelNote(Color(0xFFFFF2D2), C.Out).padding(horizontal = up(5), vertical = up(4)), contentAlignment = Alignment.Center) {
-                Text(rich(lec.board), style = bodyStyle(16f), textAlign = TextAlign.Center)
-            }
+            Spacer(Modifier.height(up(4)))
+            Blueprint(lec.board)
         }
-        Spacer(Modifier.height(up(5)))
+        Spacer(Modifier.height(up(6)))
         lec.beats.take(shown).forEachIndexed { i, b ->
-            if (i > 0) Box(Modifier.fillMaxWidth().padding(vertical = up(5)).height(up(1)).background(Color(0xFFEAD7B4)))
+            if (i > 0) Spacer(Modifier.height(up(9)))
+            Box(Modifier.onGloballyPositioned { ui.tops[i] = it.positionInRoot().y }) { BeatMark(i + 1, lec.beats.size) }
             val pause = if (review) null else b.pause?.let { ui.ui("p$i") }
             BeatView(model, lang, b, pause, review)
             if (pause != null) LaunchedEffect(pause.submitted) { if (pause.submitted) onAnswer(pause.correct == true) }
         }
         if (!review && ui.phase == 1) {
             Spacer(Modifier.height(up(6)))
-            Box(Modifier.pixelNote(Color(0xFF4FA85A), C.Out).padding(horizontal = up(4), vertical = up(1))) {
+            Box(Modifier.onGloballyPositioned { ui.tops[-1] = it.positionInRoot().y }.pixelNote(Color(0xFF4FA85A), C.Out).padding(horizontal = up(4), vertical = up(1))) {
                 Text(if (lec.checks.size > 1) "讲完了，考考你（${lec.checks.size} 题）" else "讲完了，考考你", style = pixelStyle(12f, Color.White, shadow = true))
             }
             lec.checks.forEachIndexed { i, q ->
@@ -168,11 +173,50 @@ fun LectureContent(model: AppModel, lang: String, lec: Lecture, ui: LectureUi, r
     }
 }
 
+/** The pattern of a grammar point drawn like a site blueprint: white on squared blue paper. */
+@Composable
+private fun Blueprint(text: String) {
+    val u = LocalU.current
+    Column(Modifier.fillMaxWidth().drawBehind {
+        drawRect(Color(0xFF2B2748))
+        drawRect(Color(0xFF3F6FB4), Offset(u, u), Size(size.width - 2 * u, size.height - 2 * u))
+        val step = 6 * u
+        var x = u + step
+        while (x < size.width - u) { drawRect(Color(0x22FFFFFF), Offset(x, u), Size(u / 2, size.height - 2 * u)); x += step }
+        var y = u + step
+        while (y < size.height - u) { drawRect(Color(0x22FFFFFF), Offset(u, y), Size(size.width - 2 * u, u / 2)); y += step }
+        drawRect(Color(0x55FFFFFF), Offset(3 * u, 3 * u), Size(size.width - 6 * u, u / 2))
+        drawRect(Color(0x55FFFFFF), Offset(3 * u, size.height - 3.5f * u), Size(size.width - 6 * u, u / 2))
+        drawRect(Color(0x55FFFFFF), Offset(3 * u, 3 * u), Size(u / 2, size.height - 6 * u))
+        drawRect(Color(0x55FFFFFF), Offset(size.width - 3.5f * u, 3 * u), Size(u / 2, size.height - 6 * u))
+    }.padding(horizontal = up(8), vertical = up(6))) {
+        Text("句型图纸", style = pixelStyle(10f, Color(0xFFBFD6F5)))
+        Spacer(Modifier.height(up(2)))
+        text.split('｜', '|', '\n').map { it.trim() }.filter { it.isNotEmpty() }.forEach {
+            Text(rich(it, Color(0xFFFFE27A)), style = bodyStyle(16f, Color.White).copy(lineHeight = bodyStyle(16f).fontSize * 1.45f), modifier = Modifier.padding(vertical = up(1)))
+        }
+    }
+}
+
+/** A small brick with the beat's number, so a long explanation reads in counted steps. */
+@Composable
+private fun BeatMark(n: Int, of: Int) {
+    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = up(3))) {
+        Box(Modifier.size(up(14), up(9)).pixelNote(Color(0xFFDB7148), C.Out), contentAlignment = Alignment.Center) {
+            Text("$n", style = pixelStyle(10f, Color.White, shadow = true))
+        }
+        Spacer(Modifier.width(up(3)))
+        Box(Modifier.weight(1f).height(up(1)).background(Color(0xFFEAD7B4)))
+        Spacer(Modifier.width(up(3)))
+        Text("$n/$of", style = pixelStyle(9f, C.Dash))
+    }
+}
+
 /** One beat: what the teacher says, then its examples, table, wrong→right pairs, tip, and a question if it stops to ask. */
 @Composable
 private fun BeatView(model: AppModel, lang: String, b: Beat, pause: StepUi?, review: Boolean) {
     val sfx = LocalSfx.current
-    if (b.say.isNotBlank()) Text(rich(b.say), style = bodyStyle(15f).copy(lineHeight = bodyStyle(15f).fontSize * 1.55f))
+    if (b.say.isNotBlank()) Text(rich(b.say), style = bodyStyle(16f).copy(lineHeight = bodyStyle(16f).fontSize * 1.6f))
     if (b.ex.isNotEmpty()) {
         Spacer(Modifier.height(up(4)))
         Column(Modifier.fillMaxWidth().pixelNote(Color.White, C.Out).padding(horizontal = up(4), vertical = up(3))) {

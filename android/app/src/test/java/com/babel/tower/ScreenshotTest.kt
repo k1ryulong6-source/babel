@@ -1,6 +1,7 @@
 package com.babel.tower
 
 import android.content.Context
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
@@ -200,6 +201,78 @@ class ScreenshotTest {
       ],
       "check":[{"t":"c","q":"自我介绍时，哪句最自然？","o":["私はリンです。","私はリンさんです。","リンは私です。"],"a":0,"why":["对，话题是“我”，说自己不加さん。","说自己不加さん。","这样说意思变成“林就是我”，像在回答“谁是林？”"]}]}"""
 
+    /** A real v3 lesson (curriculum_v3, copied to the test resources), the way the new course reads. */
+    private fun v3(file: String, i: Int = 0): Lesson {
+        val raw = javaClass.getResourceAsStream("/v3/$file.json")!!.bufferedReader().readText()
+        val unit = kotlinx.serialization.json.Json.parseToJsonElement(raw) as kotlinx.serialization.json.JsonObject
+        val l = (unit["lessons"] as kotlinx.serialization.json.JsonArray)[i] as kotlinx.serialization.json.JsonObject
+        fun str(k: String) = (l[k] as kotlinx.serialization.json.JsonPrimitive).content
+        return Lesson(str("id"), str("title"), l)
+    }
+
+    private fun v3Page(file: String, page: Int, name: String, lang: String = "ja", then: () -> Unit = {}) {
+        val m = model(); m.progress.setLanguage(lang)
+        val u = m.units(lang).first()
+        set(m) { LessonScreen(m, u, 0, {}, {}, preset = v3(file), startPage = page) }
+        settle(2500); then(); shot(name)
+    }
+
+    @Test fun v3Input() = v3Page("ja-7-1", 2, "40_v3_input")
+    @Test fun v3Lecture() = v3Page("ja-7-1", 4, "41_v3_lecture_2") {
+        shot("41_v3_lecture_0")
+        repeat(3) {
+            val ask = rule.onAllNodesWithText("去答题", substring = true).fetchSemanticsNodes().isNotEmpty()
+            if (!ask) { rule.onNodeWithText("接着讲", substring = true).performClick(); settle(1500) }
+        }
+        shot("41_v3_lecture_1")
+        // the button brings the question into view, and answering it lets the lecture go on
+        rule.onNodeWithText("去答题", substring = true).performClick(); settle(1500)
+        rule.onNodeWithText("泣かれ").assertIsDisplayed().performClick(); settle(1500)
+        rule.onNodeWithText("接着讲", substring = true).assertIsDisplayed()
+    }
+    @Test fun v3Right() = v3Page("ja-7-1", 8, "42_v3_right") { shot("42_v3_choice"); rule.onAllNodesWithText("午前中に雨が降ったため", substring = true)[0].performScrollTo().performClick(); settle(1500) }
+    @Test fun v3Wrong() = v3Page("ja-7-1", 8, "43_v3_wrong") { rule.onAllNodesWithText("午前中に雨に降られて", substring = true)[0].performScrollTo().performClick(); settle(1500) }
+    @Test fun v3Fill() = v3Page("ja-7-1", 7, "44_v3_fill")
+    @Test fun v3Write() = v3Page("ja-7-1", 12, "45_v3_write")
+    @Test fun v3Es() = v3Page("es-6-1", 4, "46_v3_es_lecture", "es")
+    @Test fun v3En() = v3Page("en-0-2", 4, "47_v3_en", "en")
+    @Test fun v3Menu() = v3Page("ja-7-1", 4, "48_v3_menu") { rule.onNodeWithContentDescription("菜单").performClick(); settle(2500) }
+
+    // ---------- the 2026-12-22 redesign (r_*): a learner some way up the tower ----------
+    private val day = com.babel.tower.ui.Today(18, 40, 12, com.babel.tower.ui.Job(0, 1), com.babel.tower.ui.Job(6, 18), com.babel.tower.ui.Job(2, 5), com.babel.tower.ui.Job(4, 10))
+    private fun climbed(lang: String = "ja"): AppModel {
+        val m = model(lang)
+        lay(m, lang, mapOf(0 to all6, 1 to all6, 2 to all6, 3 to listOf(0, 1, 2)))
+        seed(m)
+        lay(m, lang, mapOf(3 to listOf(2)))
+        return m
+    }
+
+    @Test fun rHome() { val m = climbed(); set(m) { HomeScreen(m, {}, { _, _ -> }, today = day) }; settle(1500); shot("r_home") }
+    @Test fun rHomeEs() { val m = climbed("es"); set(m) { HomeScreen(m, {}, { _, _ -> }, today = day) }; settle(1500); shot("r_home_es") }
+    @Test fun rToday() { val m = climbed(); set(m) { HomeScreen(m, {}, { _, _ -> }, today = day, todayOpen = true) }; settle(2500); shot("r_today") }
+    @Test fun rCourse() {
+        val m = climbed()
+        // the last storeys of the first semester are not written yet
+        val ix = m.index!!; val ja = ix.langs.getValue("ja")
+        val st = ja.stages.mapIndexed { i, sg -> if (i == 0) sg.copy(units = sg.units.mapIndexed { k, u -> if (k >= 6) u.copy(file = null) else u }) else sg }
+        m.index = ix.copy(langs = ix.langs + ("ja" to ja.copy(stages = st)))
+        set(m) { CourseScreen(m, {}, { _, _ -> }) }; settle(1500); shot("r_course")
+        rule.onNodeWithText("日语之塔", substring = true).performClick(); settle(2500); shot("r_course_plan")
+    }
+    @Test fun rWords() {
+        val m = climbed(); set(m) { WordsScreen(m, {}, day) }
+        until(20_000) { rule.onAllNodesWithText("N5 入门", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        settle(1500); shot("r_words")
+        rule.onNodeWithText("开工").performClick(); settle(1500); shot("r_words_quiz")
+        rule.onAllNodes(androidx.compose.ui.test.hasClickAction())[2].performClick(); settle(800); shot("r_words_answered")
+    }
+    @Test fun rDone() {
+        val m = climbed(); val (u, l) = unitAndLesson(m, 3, 3)
+        set(m) { DoneScreen(m, u, l, {}, stats = com.babel.tower.ui.DoneStats(34, 15, 17)) }
+        frames("r_done", 70, 100); settle(1500); shot("r_done")
+    }
+
     /** A lesson whose first page is the sample lecture, followed by an ordinary question. */
     private fun lectureLesson(): Lesson {
         val raw = """{"steps":[$SAMPLE,{"t":"c","sec":"practice","q":"「我是学生」","o":["私は学生です。","私が学生です。"],"a":0}]}"""
@@ -226,7 +299,8 @@ class ScreenshotTest {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
         set(m) { LessonScreen(m, u, 0, {}, {}, preset = lectureLesson(), startPage = 1) }
         settle(1500)
-        rule.onNodeWithContentDescription("讲义").performClick(); settle(1500)
+        rule.onNodeWithContentDescription("菜单").performClick(); settle(2000)
+        rule.onNodeWithText("翻讲义").performClick(); settle(2000)
         shot("34_lecture_notes")
     }
 
@@ -250,7 +324,8 @@ class ScreenshotTest {
         rule.onNodeWithText("在这里输入").performTextInput("資金が足りないので、会社は海外から撤退した。")
         rule.onNodeWithText("检查").performClick()
         shot("09_lesson_feedback")
-        rule.onNodeWithContentDescription("跳过").performClick()
+        rule.onNodeWithContentDescription("菜单").performClick(); settle(2000)
+        rule.onNodeWithText("跳过这一课").performClick()
         shot("10_skip")
     }
 
@@ -401,10 +476,10 @@ class ScreenshotTest {
         val t = openReader(m, "en", "Office notice", "We are looking forward to meeting you. According to the manager, the team carried out the survey last week, and the results were better than we expected. Please take a seat and fill in the form.")
         tapAt(t, t.indexOf("carried") + 2)
         shot("14c_reader_en_word")
-        rule.onNodeWithText("×").performClick(); settle(800)
+        rule.onNodeWithContentDescription("关闭").performClick(); settle(800)
         longDrag(t, t.indexOf("looking") + 2, t.indexOf("looking") + 2)
         shot("14d_reader_en_phrase")
-        rule.onNodeWithText("×").performClick(); settle(800)
+        rule.onNodeWithContentDescription("关闭").performClick(); settle(800)
         longDrag(t, t.indexOf("the results"), t.indexOf("expected") + 3)
         shot("14e_reader_en_clause")
     }
@@ -460,9 +535,10 @@ class ScreenshotTest {
     @Test fun sheetSkip() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
         set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }
-        until(10_000) { rule.onAllNodesWithContentDescription("跳过").fetchSemanticsNodes().isNotEmpty() }
+        until(10_000) { rule.onAllNodesWithContentDescription("菜单").fetchSemanticsNodes().isNotEmpty() }
         settle()
-        rule.onNodeWithContentDescription("跳过").performClick()
+        rule.onNodeWithContentDescription("菜单").performClick(); settle(2000)
+        rule.onNodeWithText("跳过这一课").performClick()
         frames("sheet_skip", 28, 40)
     }
 

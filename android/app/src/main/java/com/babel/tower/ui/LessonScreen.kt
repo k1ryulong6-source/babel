@@ -1,5 +1,13 @@
 package com.babel.tower.ui
 
+import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.runtime.withFrameNanos
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -46,6 +54,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
@@ -63,6 +72,7 @@ import com.babel.tower.data.s
 import com.babel.tower.data.str
 import com.babel.tower.data.strList
 import com.babel.tower.data.stripHtml
+import kotlinx.coroutines.launch
 import kotlinx.serialization.json.JsonObject
 
 /** Answer state of one page; kept for the whole lesson so paging back shows what was answered. */
@@ -157,6 +167,7 @@ private fun LessonBody(
     val states = remember(lesson.id) { List(steps.size) { StepUi() } }
     var page by remember(lesson.id) { mutableIntStateOf(startPage.coerceIn(0, maxOf(0, steps.size - 1))) }
     var skipAsk by remember { mutableStateOf(false) }
+    var menu by remember { mutableStateOf(false) }
     val lang = unit.lang
     // the teacher's lectures (v3 `lecture`, or old `teach` steps read as short lectures) and the 讲义 reader over them
     val lectures = remember(lesson.id, exitOnly) { steps.map { if (exitOnly) null else lectureOf(it) } }
@@ -194,9 +205,24 @@ private fun LessonBody(
     val lec = lectures[lecPage]
     val lui = lectureUis[lecPage]
     val lecScroll = rememberScrollState()
-    LaunchedEffect(lecPage, review, lui.shown, lui.phase, lui.sub.values.count { it.submitted }) {
-        if (lec != null && !review && (lui.shown > 1 || lui.phase == 1)) lecScroll.animateScrollTo(lecScroll.maxValue)
+    val toQuestion = androidx.compose.runtime.rememberCoroutineScope()
+    // where the panel and each part of the lecture sit, so the next part opens at its first line, not its last
+    var panelY by remember { mutableStateOf(0f) }
+    LaunchedEffect(lecPage, review, lui.shown, lui.phase) {
+        if (lec != null && !review && (lui.shown > 1 || lui.phase == 1)) {
+            repeat(3) { withFrameNanos { } }
+            val y = lui.tops[if (lui.phase == 1) -1 else lui.shown - 1] ?: return@LaunchedEffect
+            lecScroll.animateScrollTo((lecScroll.value + y - panelY).toInt().coerceAtLeast(0))
+        }
     }
+    LaunchedEffect(lui.sub.values.count { it.submitted }) {
+        if (lec != null && !review && lui.sub.values.any { it.submitted }) { repeat(3) { withFrameNanos { } }; lecScroll.animateScrollTo(lecScroll.maxValue) }
+    }
+    // while a long explanation is being read the site draws back to a strip and the page takes the room
+    val reading = lec != null && (review || lui.shown > 1 || lui.phase == 1)
+    val sky by animateFloatAsState(if (reading) 38f else 70f, tween(420), label = "sky")
+    val anchor0 = remember { world.anchor }
+    LaunchedEffect(reading) { world.anchor = anchor0 - if (reading) 32 else 0; world.refocus() }
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
         // close, the lesson's sign and the skip brick over the sky; the storey shows through below them
         Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
@@ -209,17 +235,13 @@ private fun LessonBody(
                 }
             }
             Spacer(Modifier.width(up(4)))
-            if (lecturePages.isNotEmpty()) {
-                PixelButton({ notes = lecturePages.indexOfLast { it <= page }.coerceAtLeast(0) }, Modifier.size(up(26), up(27)).semantics { contentDescription = "讲义" }, pal = Pal.Cream) { PxIcon("scroll") }
-                Spacer(Modifier.width(up(3)))
-            }
-            if (!exitOnly) PixelButton({ skipAsk = true }, Modifier.size(up(26), up(27)).semantics { contentDescription = "跳过" }, pal = Pal.Cream) { PxIcon("skip") }
+            if (!exitOnly || lecturePages.isNotEmpty()) PixelButton({ menu = true }, Modifier.size(up(26), up(27)).semantics { contentDescription = "菜单" }, pal = Pal.Cream) { PxIcon("menu") }
             else Spacer(Modifier.width(up(26)))
         }
         Spacer(Modifier.height(up(3)))
         StepRail(steps.size, page, lang, { i -> val s = states[i]; when { s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 } })
         // the storey being built shows here; the foreman on it says what this page is about, and reacts
-        LaunchedEffect(page, st.submitted) {
+        LaunchedEffect(page, st.submitted, reading) {
             val answered = q != null && st.submitted
             val ok = st.correct == true
             val line = when {
@@ -228,27 +250,49 @@ private fun LessonBody(
                 step.s("t") == "teach" || step.s("t") == "lecture" -> (step.s("title") ?: sectionOf(step).label) to ""
                 else -> promptFor(q) to ""
             }
-            world.foremanSays(line.first, line.second)
+            if (reading) world.hush() else world.foremanSays(line.first, line.second)
         }
-        Spacer(Modifier.height(up(70)))
-        key(page, notes) {
-            Column(Modifier.weight(1f).padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(5))) {
-                Column(Modifier.fillMaxSize().verticalScroll(if (lec != null) lecScroll else rememberScrollState()).padding(horizontal = up(5))) {
+        Spacer(Modifier.height(up(sky)))
+        // a question's sheet is only as tall as it needs to be and sits by the thumb; the site shows above it
+        key(page, notes) { BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.BottomCenter) {
+            val least = (maxHeight - up(98)).coerceAtLeast(0.dp)
+            Column(Modifier.fillMaxWidth().then(if (lec != null) Modifier.fillMaxHeight() else Modifier.heightIn(min = least)).padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(7))) {
+                Column(Modifier.fillMaxWidth().onGloballyPositioned { panelY = it.positionInRoot().y }.verticalScroll(if (lec != null) lecScroll else rememberScrollState()).padding(horizontal = up(5))) {
                     Spacer(Modifier.height(up(2)))
                     SectionWindow(steps[lecPage], lecPage, steps.size) {
                         if (lec != null) LectureContent(model, lang, lec, lui, review) { world.react(it) }
                         else StepContent(step, st, states, steps, lang, model)
                     }
-                    if (q != null && st.submitted) {
-                        Spacer(Modifier.height(up(4)))
-                        Feedback(q, st, lang, page, onRetry = if (q.s("t") in INPUT && st.correct != true) ({ st.submitted = false; st.hint = null }) else null)
-                    }
-                    Spacer(Modifier.height(up(6)))
+                    Spacer(Modifier.height(up(if (lec != null) 6 else 2)))
                 }
             }
+        } }
+        val last = page == steps.size - 1
+        val waiting = needsAnswer(q, st)
+        val isChoice = q?.s("t") in CHOICE
+        val canCheck = when {
+            !waiting -> true
+            isChoice -> false
+            q?.s("t") == "o" -> st.order.size == q["p"].strList().size
+            else -> st.text.isNotBlank()
         }
-        // bottom: a steel toolbar with back + main action
-        Row(
+        val lecLabel = if (lec != null && !review) lectureLabel(lec, lui, false) else null
+        val nextLabel = when { last && exitOnly -> "交卷"; last -> "砌上这块砖"; else -> "继续" }
+        val advance: () -> Unit = {
+            when {
+                last && exitOnly -> {
+                    val qs = steps.indices.filter { questionOf(steps[it]) != null }
+                    result = qs.count { states[it].correct == true } to qs.size
+                }
+                last -> onFinish(lesson)
+                else -> { page++; sfx?.play(Sound.Step) }
+            }
+        }
+        if (q != null && st.submitted && lec == null && !review) {
+            // answered: the verdict rises from the bottom on a green / red plank, with the way on
+            FeedbackSheet(q, st, lang, page, nextLabel, last, advance,
+                onRetry = if (q.s("t") in INPUT && st.correct != true) ({ st.submitted = false; st.hint = null; st.correct = null }) else null)
+        } else Row(
             Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(5), end = up(5), top = up(4), bottom = up(3)),
             horizontalArrangement = Arrangement.spacedBy(up(4)),
         ) {
@@ -261,44 +305,35 @@ private fun LessonBody(
             }, Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = review || page > 0 || (lec != null && (lui.shown > 1 || lui.phase == 1))) {
                 PxIcon("back")
             }
-            val last = page == steps.size - 1
-            val waiting = needsAnswer(q, st)
-            val isChoice = q?.s("t") in CHOICE
-            val canCheck = when {
-                !waiting -> true
-                isChoice -> false
-                q?.s("t") == "o" -> st.order.size == q["p"].strList().size
-                else -> st.text.isNotBlank()
-            }
-            val lecLabel = if (lec != null && !review) lectureLabel(lec, lui, false) else null
             val label = when {
                 review -> if (notes!! + 1 < lecturePages.size) "下一份讲义" else "看完了"
                 lecLabel != null -> lecLabel
                 waiting && isChoice -> "选一个答案"
                 waiting -> "检查"
-                last && exitOnly -> "交卷"
-                last -> "砌上这块砖"
-                else -> "继续"
+                else -> nextLabel
             }
+            val idle = !review && lecLabel == null && !canCheck
             BrickButton(
                 {
                     when {
                         review -> notes = notes!!.let { if (it + 1 < lecturePages.size) it + 1 else null }
+                        lecLabel == TO_QUESTION -> toQuestion.launch { lecScroll.animateScrollTo(lecScroll.maxValue) }
                         lecLabel != null -> if (lectureNext(lec!!, lui)) sfx?.play(Sound.Page)
                         waiting && q != null -> { evaluate(q, st); sfx?.play(if (st.correct == true) Sound.Correct else Sound.Wrong) }
-                        last && exitOnly -> {
-                            val qs = steps.indices.filter { questionOf(steps[it]) != null }
-                            result = qs.count { states[it].correct == true } to qs.size
-                        }
-                        last -> onFinish(lesson)
-                        else -> { page++; sfx?.play(Sound.Step) }
+                        else -> advance()
                     }
                 },
-                Modifier.weight(1f).heightIn(min = up(32)), enabled = if (review) true else if (lecLabel != null) !lecLabel.startsWith("先") else canCheck,
+                Modifier.weight(1f).heightIn(min = up(32)), enabled = !idle,
                 frame = if (!review && lecLabel == null && last && !waiting) "green" else "orange",
-            ) { Text(label, style = pixelStyle(16f, Color.White, shadow = true)) }
+            ) { Text(label, style = pixelStyle(16f, if (idle) Color(0xFF8A6458) else Color.White, shadow = !idle)) }
         }
     }
+    if (menu) LessonMenu(
+        hasNotes = lecturePages.isNotEmpty(), canSkip = !exitOnly,
+        onDismiss = { menu = false },
+        onNotes = { menu = false; notes = lecturePages.indexOfLast { it <= page }.coerceAtLeast(0) },
+        onSkip = { menu = false; skipAsk = true },
+    )
     if (skipAsk) SkipDialog(
         model.sceneBrick(lang),
         onDismiss = { skipAsk = false },
@@ -486,7 +521,10 @@ internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) 
                 needs.forEach { Text("· ${it.second}", style = bodyStyle(13f, C.Sub)) }
             }
         }
-        else -> q.s("q")?.let { Text(rich(it), style = bodyStyle(17f, bold = t != "rw")) }
+        else -> q.s("q")?.let {
+            val gap = if (t == "f" && st.text.isNotBlank()) st.text else "＿＿＿"
+            Text(rich(it.replace(Regex("_{2,}"), "<b>$gap</b>")), style = bodyStyle(17f, bold = t != "rw").copy(lineHeight = bodyStyle(17f).fontSize * 1.5f))
+        }
     }
     q.s("ins")?.let { Text(it, style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2))) }
     Spacer(Modifier.height(up(5)))
@@ -495,28 +533,16 @@ internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) 
         "c" -> {
             val opts = q["o"].strList()
             val ans = q.int("a") ?: 0
-            opts.forEachIndexed { i, o ->
-                val pal = when {
-                    !st.submitted -> Pal.Cream
-                    i == ans -> Pal.Green
-                    i == st.choice -> Pal.Red
-                    else -> Pal.Cream
+            // short answers sit two by two like the words page; long ones are full-width slabs, one under another
+            val short = opts.size == 4 && opts.all { stripHtml(it).length <= 9 }
+            val pick = { i: Int -> if (!st.submitted) { st.choice = i; st.correct = i == ans; st.submitted = true; sfx?.play(if (i == ans) Sound.Correct else Sound.Wrong) } }
+            val stateOf = { i: Int -> when { !st.submitted -> 0; i == ans -> 1; i == st.choice -> 2; else -> 3 } }
+            if (short) opts.indices.chunked(2).forEach { row ->
+                Row(Modifier.fillMaxWidth().padding(bottom = up(3)), horizontalArrangement = Arrangement.spacedBy(up(3))) {
+                    row.forEach { i -> OptionTile(opts[i], null, stateOf(i), Modifier.weight(1f), center = true) { pick(i) } }
                 }
-                PixelButton(
-                    { if (!st.submitted) { st.choice = i; st.correct = i == ans; st.submitted = true; sfx?.play(if (i == ans) Sound.Correct else Sound.Wrong) } },
-                    Modifier.fillMaxWidth().heightIn(min = up(24)).padding(bottom = up(3)), pal = pal,
-                    raised = !(st.submitted && (i == ans || i == st.choice)),
-                ) {
-                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Box(Modifier.size(up(12)).pixelNote(if (pal == Pal.Cream) Pal.lang(lang).base else Color.White.copy(alpha = 0.25f), C.Out), contentAlignment = Alignment.Center) {
-                            Text("ABCDEF".getOrElse(i) { ' ' }.toString(), style = pixelStyle(11f, Color.White, shadow = true))
-                        }
-                        Spacer(Modifier.width(up(4)))
-                        Text(rich(o), style = bodyStyle(15f, if (pal == Pal.Cream) C.Ink else Color.White), modifier = Modifier.weight(1f))
-                        if (st.submitted && i == ans) Text("✓", style = pixelStyle(13f, Color.White))
-                        else if (st.submitted && i == st.choice) Text("✗", style = pixelStyle(13f, Color.White))
-                    }
-                }
+            } else opts.forEachIndexed { i, o ->
+                OptionTile(o, "ABCDEF".getOrElse(i) { ' ' }.toString(), stateOf(i), Modifier.fillMaxWidth().padding(bottom = up(3)), center = false) { pick(i) }
             }
         }
         "o" -> {
@@ -543,6 +569,30 @@ internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) 
     }
 }
 
+/** An answer as a glazed tile (the words page's tile): green when it is right, red and cracked when picked wrong, faded otherwise. */
+@Composable
+internal fun OptionTile(text: String, letter: String?, state: Int, modifier: Modifier, center: Boolean, onClick: () -> Unit) {
+    val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val name = when (state) { 1 -> "tile_ok"; 2 -> "tile_bad"; else -> "tile" }
+    val dy = if (pressed && state == 0) up(1) else 0.dp
+    val ink = when (state) { 1 -> Color(0xFF1E5A2A); 2 -> Color(0xFF8A2A2E); else -> C.Ink }
+    Row(
+        modifier.heightIn(min = up(if (center) 34 else 30)).offset(y = dy).graphicsLayer { alpha = if (state == 3) .55f else 1f }
+            .frame(name).clickable(src, null, enabled = state == 0, onClick = onClick)
+            .padding(start = up(6), end = up(6), top = up(4), bottom = up(8)),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = if (center) Arrangement.Center else Arrangement.Start,
+    ) {
+        if (letter != null) {
+            Box(Modifier.size(up(12)).pixelNote(if (state == 1) Color(0xFF3E9A4E) else if (state == 2) Color(0xFFB8483A) else Color(0xFFD98A3A), C.Out), contentAlignment = Alignment.Center) {
+                Text(if (state == 1) "✓" else if (state == 2) "✗" else letter, style = pixelStyle(11f, Color.White, shadow = true))
+            }
+            Spacer(Modifier.width(up(5)))
+        }
+        Text(rich(text), style = bodyStyle(if (center) 17f else 15f, ink), textAlign = if (center) TextAlign.Center else TextAlign.Start, modifier = if (center) Modifier else Modifier.weight(1f))
+    }
+}
+
 @Composable
 private fun Chip(text: String, pal: BtnPal, onClick: () -> Unit) {
     PixelButton(onClick, Modifier.heightIn(min = up(22)), pal = pal) {
@@ -551,19 +601,19 @@ private fun Chip(text: String, pal: BtnPal, onClick: () -> Unit) {
 }
 
 @Composable
-internal fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetry: (() -> Unit)?) {
+internal fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetry: (() -> Unit)?, bare: Boolean = false) {
     val t = q.s("t")
     val ok = st.correct == true
     Column(Modifier.fillMaxWidth()) {
         val line = if (t == "free" || t == "write") (if (ok) mentorLine(lang, true, page).first to "要点都写到了！" else mentorLine(lang, false, page).first to "对照下面的要点再看看。")
         else mentorLine(lang, ok, page)
-        Column(Modifier.fillMaxWidth().pixelNote(if (ok) Color(0xFFE2F4D8) else Color(0xFFFBE0D8), if (ok) Color(0xFF8CC47E) else Color(0xFFE59A8A)).padding(horizontal = up(5), vertical = up(4))) {
+        Column(if (bare) Modifier.fillMaxWidth() else Modifier.fillMaxWidth().pixelNote(if (ok) Color(0xFFE2F4D8) else Color(0xFFFBE0D8), if (ok) Color(0xFF8CC47E) else Color(0xFFE59A8A)).padding(horizontal = up(5), vertical = up(4))) {
             val label = if (t == "free" || t == "write") line.second else if (ok) "答对了" else if (t == "c") "选错了" else "还不对"
-            Text(if (ok) "✓ $label" else "✗ $label", style = pixelStyle(13f, if (ok) C.Good else C.Bad))
+            if (!bare) Text(if (ok) "✓ $label" else "✗ $label", style = pixelStyle(13f, if (ok) C.Good else C.Bad))
             if (t == "c") {
                 val why = q["why"].strList()
                 val ans = q.int("a") ?: 0
-                why.getOrNull(st.choice)?.let { Spacer(Modifier.height(up(2))); Text(rich(it), style = bodyStyle(14f)) }
+                why.getOrNull(st.choice)?.let { if (!bare) Spacer(Modifier.height(up(2))); Text(rich(it), style = bodyStyle(15f)) }
                 if (!ok) why.getOrNull(ans)?.let { Spacer(Modifier.height(up(2))); Text(rich("正确：$it"), style = bodyStyle(14f, C.Good)) }
             }
             st.hint?.let { Spacer(Modifier.height(up(2))); Text(it, style = bodyStyle(14f, C.Bad)) }
@@ -598,6 +648,64 @@ internal fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetr
 @Composable
 private fun Overlay(onDismiss: () -> Unit, content: @Composable ColumnScope.(close: (() -> Unit) -> Unit) -> Unit) {
     HydraulicSheet(onDismiss) { close -> content(close) }
+}
+
+/** The verdict on an answered page: a green or red plank from the bottom with why, and the button onward. */
+@Composable
+private fun FeedbackSheet(q: JsonObject, st: StepUi, lang: String, page: Int, label: String, last: Boolean, onNext: () -> Unit, onRetry: (() -> Unit)?) {
+    val ok = st.correct == true
+    val t = q.s("t")
+    val rise = remember(page) { androidx.compose.animation.core.Animatable(1f) }
+    LaunchedEffect(page) { rise.animateTo(0f, androidx.compose.animation.core.spring(dampingRatio = .72f, stiffness = 420f)) }
+    Column(
+        Modifier.fillMaxWidth().graphicsLayer { translationY = rise.value * size.height }
+            .frame(if (ok) "good" else "bad").padding(start = up(8), end = up(8), top = up(6), bottom = up(5)),
+    ) {
+        val head = when {
+            t == "free" || t == "write" -> if (ok) "要点都写到了" else "对照要点再看看"
+            ok -> "答对了"
+            t == "c" -> "选错了"
+            else -> "还不对"
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(if (ok) "✓ $head" else "✗ $head", style = pixelStyle(17f, if (ok) Color(0xFF2E7A3E) else Color(0xFFA2382E)))
+            Spacer(Modifier.weight(1f))
+            Text(mentorLine(lang, ok, page).first, style = pixelStyle(11f, if (ok) Color(0xFF4F8A4A) else Color(0xFFB8665A)), maxLines = 1)
+        }
+        Spacer(Modifier.height(up(3)))
+        Column(Modifier.fillMaxWidth().heightIn(max = up(110)).verticalScroll(rememberScrollState())) {
+            Feedback(q, st, lang, page, null, bare = true)
+        }
+        Spacer(Modifier.height(up(5)))
+        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(up(4))) {
+            if (onRetry != null) PixelButton(onRetry, Modifier.fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream) {
+                Text("改一改", style = pixelStyle(13f), modifier = Modifier.padding(horizontal = up(3)))
+            }
+            BrickButton(onNext, Modifier.weight(1f).heightIn(min = up(32)), frame = if (last || ok) "green" else "orange") {
+                Text(label, style = pixelStyle(16f, Color.White, shadow = true))
+            }
+        }
+    }
+}
+
+/** The ⋯ menu of a lesson: read the lecture notes back, or skip the lesson. */
+@Composable
+private fun LessonMenu(hasNotes: Boolean, canSkip: Boolean, onDismiss: () -> Unit, onNotes: () -> Unit, onSkip: () -> Unit) {
+    Overlay(onDismiss) { close ->
+        if (hasNotes) {
+            PixelButton({ close(onNotes) }, Modifier.fillMaxWidth().heightIn(min = up(30)), pal = Pal.Cream) {
+                Row(verticalAlignment = Alignment.CenterVertically) { PxIcon("scroll"); Spacer(Modifier.width(up(3))); Text("翻讲义", style = pixelStyle(14f)) }
+            }
+            Spacer(Modifier.height(up(4)))
+        }
+        if (canSkip) {
+            PixelButton({ close(onSkip) }, Modifier.fillMaxWidth().heightIn(min = up(30)), pal = Pal.Cream) {
+                Row(verticalAlignment = Alignment.CenterVertically) { PxIcon("skip"); Spacer(Modifier.width(up(3))); Text("跳过这一课", style = pixelStyle(14f)) }
+            }
+            Spacer(Modifier.height(up(4)))
+        }
+        PixelButton({ close {} }, Modifier.fillMaxWidth().heightIn(min = up(26)), pal = Pal.Cream) { Text("继续学", style = pixelStyle(13f)) }
+    }
 }
 
 @Composable

@@ -1,5 +1,7 @@
 package com.babel.tower.ui
 
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
@@ -129,6 +131,8 @@ private fun ReaderView(
         else { pick = Pick.Span(r); sfx?.play(Sound.Page) }
     }
 
+    val prefs = androidx.compose.ui.platform.LocalContext.current.getSharedPreferences("ui", 0)
+    var size by remember { mutableStateOf(prefs.getFloat("reader_size", 17f).let { v -> SIZES.minBy { kotlin.math.abs(it - v) } }) }
     // reading at the window of the reading room
     val world = rememberWorld()
     remember(world) { world.place = "studyroom"; world.site = true; world.set(stageFor(model, model.progress.lang, model.progress.done)); 0 }
@@ -136,19 +140,23 @@ private fun ReaderView(
     Box(Modifier.fillMaxSize()) {
         TowerScene(world)
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
-            Row(Modifier.fillMaxWidth().padding(start = up(4), end = up(6), top = up(4), bottom = up(3)), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
                 PixelButton(onBack, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("back") }
                 Spacer(Modifier.width(up(4)))
-                Box(Modifier.weight(1f)) {
-                    Column(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(4), bottom = up(6))) {
+                Box(Modifier.weight(1f), contentAlignment = Alignment.TopCenter) {
+                    Column(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(4), bottom = up(6)), horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(a.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                        if (sub != null) Text(sub, style = pixelStyle(10f, Color(0xFFFFE3B0)), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(if (map == null) "开词库…" else sub ?: "点词查意思 · 长按选句子", style = pixelStyle(10f, Color(0xFFFFE3B0)), maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
-                if (map == null) Text("开词库…", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true))
+                Spacer(Modifier.width(up(4)))
+                PixelButton({ size = SIZES[(SIZES.indexOf(size) + 1) % SIZES.size]; prefs.edit().putFloat("reader_size", size).apply() },
+                    Modifier.size(up(26), up(27)).semantics { contentDescription = "字号" }, pal = Pal.Cream) { Text("字", style = pixelStyle(size)) }
             }
-            Column(Modifier.weight(1f).verticalScroll(scroll).padding(horizontal = up(6))) {
-                Column(Modifier.fillMaxWidth().pixelPanel().padding(start = up(9), end = up(9), top = up(8), bottom = up(10))) {
+            Spacer(Modifier.height(up(20)))
+            // one open page: the text scrolls inside it, how far you are runs along its foot
+            Column(Modifier.weight(1f).fillMaxWidth().padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(7))) {
+                Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll).padding(horizontal = up(6), vertical = up(3))) {
                     val m = map
                     val sel = dragSel ?: pick?.range
                     val text = buildAnnotatedString {
@@ -157,7 +165,7 @@ private fun ReaderView(
                         sel?.let { r -> addStyle(SpanStyle(background = C.Gold, color = accent, textDecoration = TextDecoration.Underline), r.first, r.last + 1) }
                     }
                     Text(
-                        text, style = bodyStyle(16f).copy(lineHeight = bodyStyle(16f).fontSize * 1.7f),
+                        text, style = bodyStyle(size).copy(lineHeight = bodyStyle(size).fontSize * 1.75f),
                         onTextLayout = { layout = it },
                         modifier = Modifier.pointerInput(m) {
                             if (m == null) return@pointerInput
@@ -195,11 +203,17 @@ private fun ReaderView(
                             }
                         },
                     )
+                    Spacer(Modifier.height(up(10)))
+                    if (footer != null) footer()
+                    Spacer(Modifier.height(up(if (pick != null) 130 else 6)))
                 }
-                Spacer(Modifier.height(up(6)))
-                Text("点词查意思 · 长按拖动选短语或句子", style = pixelStyle(11f, Color(0xFFFFE3B0), shadow = true), modifier = Modifier.align(Alignment.CenterHorizontally))
-                if (footer != null) { Spacer(Modifier.height(up(6))); footer() }
-                Spacer(Modifier.height(up(120)))
+                Spacer(Modifier.height(up(4)))
+                Row(Modifier.padding(horizontal = up(6)), verticalAlignment = Alignment.CenterVertically) {
+                    val f = if (scroll.maxValue == 0) 1f else scroll.value / scroll.maxValue.toFloat()
+                    BrickBar(f, Modifier.weight(1f), n = 16, colors = model.sceneBrick(lang))
+                    Spacer(Modifier.width(up(4)))
+                    Text("${(f * 100).toInt()}%", style = pixelStyle(11f, C.Sub), modifier = Modifier.width(up(18)))
+                }
             }
         }
         when (val p = pick) {
@@ -226,6 +240,9 @@ private fun sentenceOf(text: String, r: IntRange): IntRange {
     while (e > s && text[e - 1].isWhitespace()) e--
     return s until e
 }
+
+/** Text sizes of the reader, cycled with the 字 button. */
+private val SIZES = listOf(15f, 17f, 20f, 23f)
 
 private fun norm(s: String) = s.lowercase().filter { it.isLetterOrDigit() }
 
@@ -255,13 +272,13 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
     val short = if (lang == "ja") text.length <= 24 else text.split(' ').size <= 8
     val has = model.progress.hasCard(lang, exact?.base ?: text)
 
-    HydraulicSheet(onClose, scrim = false) { close ->
+    DockSheet(onClose) { close ->
         Row(verticalAlignment = Alignment.Top) {
             Text(text, style = bodyStyle(16f), maxLines = 4, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
             Spacer(Modifier.width(up(3)))
             SpeakButton { model.speaker.say(text, lang) }
             Spacer(Modifier.width(up(3)))
-            PixelButton({ close {} }, Modifier.size(up(20), up(18)), pal = Pal.Cream) { Text("×", style = pixelStyle(12f)) }
+            CloseKey { close {} }
         }
         Spacer(Modifier.height(up(3)))
         Column(Modifier.fillMaxWidth().heightIn(max = up(190)).verticalScroll(rememberScrollState())) {
@@ -313,7 +330,7 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
                         a.text.substring(sentence.first, sentence.last + 1), "", 0, model.progress.today() + 1)))
                     sfx?.play(Sound.WordSave)
                 },
-                Modifier.weight(1f).heightIn(min = up(28)), colors = model.sceneBrick(lang), enabled = !has && zh != null,
+                Modifier.weight(1f).heightIn(min = up(28)), frame = "orange", enabled = !has && zh != null,
             ) { Text(if (has) "已在修补清单" else "加入修补清单", style = pixelStyle(13f, if (has || zh == null) C.Sub else Color.White, shadow = !has && zh != null)) }
         }
     }
@@ -324,14 +341,14 @@ private fun WordCard(model: AppModel, lang: String, surface: String, e: DictEntr
     val sfx = LocalSfx.current
     val word = e?.word ?: surface
     val has = model.progress.hasCard(lang, word)
-    HydraulicSheet(onClose, scrim = false) { close ->
+    DockSheet(onClose) { close ->
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(word, style = pixelStyle(18f))
             Spacer(Modifier.width(up(4)))
             Text(e?.reading.orEmpty(), style = bodyStyle(13f, C.Sub), modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
             SpeakButton { model.speaker.say(word, lang) }
             Spacer(Modifier.width(up(3)))
-            PixelButton({ close {} }, Modifier.size(up(20), up(18)), pal = Pal.Cream) { Text("×", style = pixelStyle(12f)) }
+            CloseKey { close {} }
         }
         Spacer(Modifier.height(up(3)))
         when {
@@ -357,7 +374,7 @@ private fun WordCard(model: AppModel, lang: String, surface: String, e: DictEntr
                         model.progress.addCards(listOf(ReviewCard(e.word, lang, "阅读", e.reading, e.meaning, e.examples.firstOrNull()?.first.orEmpty(), e.examples.firstOrNull()?.second.orEmpty(), 0, model.progress.today() + 1)))
                         sfx?.play(Sound.WordSave)
                     },
-                    Modifier.fillMaxWidth().height(up(28)), colors = model.sceneBrick(lang), enabled = !has,
+                    Modifier.fillMaxWidth().height(up(28)), frame = "orange", enabled = !has,
                 ) { Text(if (has) "已在修补清单里" else "加入修补清单", style = pixelStyle(13f, if (has) C.Sub else Color.White, shadow = !has)) }
             }
         }

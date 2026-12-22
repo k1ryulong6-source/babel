@@ -1,5 +1,7 @@
 package com.babel.tower.ui
 
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -108,26 +110,52 @@ fun SpeakButton(onClick: () -> Unit) {
     ) { PxIcon("speak", Modifier.offset(y = up(-0.5f))) }
 }
 
+/** The small ✗ of a card, the same size as the speaker next to it. */
+@Composable
+fun CloseKey(onClick: () -> Unit) {
+    val ink = C.Sub
+    Box(
+        Modifier.size(up(19), up(18)).frame("cream").semantics { contentDescription = "关闭" }.clickable(remember { MutableInteractionSource() }, indication = null, onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        Canvas(Modifier.size(up(7)).offset(y = up(-0.5f))) {
+            val u = size.width / 7
+            for (i in 0 until 7) { drawRect(ink, Offset(i * u, i * u), Size(u, u)); drawRect(ink, Offset((6 - i) * u, i * u), Size(u, u)); if (i < 6) { drawRect(ink, Offset((i + 1) * u, i * u), Size(u, u)); drawRect(ink, Offset((5 - i) * u, i * u), Size(u, u)) } }
+        }
+    }
+}
+
 enum class Tab(val label: String, val icon: List<String>, val ic: String) {
     Home("塔", Icons.TOWER, "tower"), Course("课程", Icons.WALL, "book"), Review("单词", Icons.TROWEL, "cards"), Read("阅读", Icons.BOOK, "scroll")
 }
 
+/** The bottom bar: one long plank; the page you are on stands up from it as an orange key. */
 @Composable
 fun Hotbar(current: Tab, onTab: (Tab) -> Unit, badge: Int = 0) {
-    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(horizontal = up(3)), horizontalArrangement = Arrangement.spacedBy(up(2))) {
-        Tab.entries.forEach { t ->
-            val sel = t == current
-            PixelButton({ onTab(t) }, Modifier.weight(1f).fillMaxHeight().heightIn(min = up(32)), pal = if (sel) Pal.Orange else Pal.Cream) {
-                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Box {
-                        PxIcon(t.ic)
-                        if (t == Tab.Review && badge > 0) {
-                            Box(Modifier.align(Alignment.TopEnd).offset(x = up(7), y = up(-3)).pixelNote(Color(0xFFF07A2E), C.Out).padding(horizontal = up(2))) {
-                                Text("$badge", style = pixelStyle(10f, Color.White, shadow = true))
+    Row(Modifier.fillMaxWidth().padding(horizontal = up(3)).height(up(39))) {
+        Box(Modifier.fillMaxWidth().height(up(39))) {
+            Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(up(34)).frame("cream"))
+            Row(Modifier.fillMaxWidth().height(up(39)).padding(horizontal = up(2)), verticalAlignment = Alignment.Bottom) {
+                Tab.entries.forEach { t ->
+                    val sel = t == current
+                    val src = remember { MutableInteractionSource() }
+                    Box(
+                        Modifier.weight(1f).height(up(if (sel) 38 else 34)).then(if (sel) Modifier.frame("orange") else Modifier)
+                            .clickable(src, null) { onTab(t) },
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = up(if (sel) 4 else 3))) {
+                            Box {
+                                PxIcon(t.ic)
+                                if (t == Tab.Review && badge > 0) {
+                                    Box(Modifier.align(Alignment.TopEnd).offset(x = up(10), y = up(-3)).pixelNote(Color(0xFFD9504A), C.Out).padding(horizontal = up(3), vertical = up(1))) {
+                                        Text("$badge", style = pixelStyle(12f, Color.White))
+                                    }
+                                }
                             }
+                            Text(t.label, style = pixelStyle(12f, if (sel) Color.White else C.Sub, shadow = sel), maxLines = 1)
                         }
                     }
-                    Text(t.label, style = pixelStyle(12f, if (sel) Color.White else C.Ink, shadow = sel), maxLines = 1)
                 }
             }
         }

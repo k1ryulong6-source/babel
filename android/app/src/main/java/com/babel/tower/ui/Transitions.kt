@@ -297,3 +297,20 @@ fun GateSwap(p: Float, lang: String, label: String, old: @Composable () -> Unit,
         }
     }
 }
+
+/** A quick card from the bottom edge (looking a word up while reading): no lift, no scrim, the page stays readable. */
+@Composable
+fun DockSheet(onClose: () -> Unit, content: @Composable ColumnScope.(close: (after: () -> Unit) -> Unit) -> Unit) {
+    val y = remember { Animatable(1f) }
+    val scope = rememberCoroutineScope()
+    LaunchedEffect(Unit) { y.animateTo(0f, spring(dampingRatio = 0.8f, stiffness = 700f)) }
+    val close: (() -> Unit) -> Unit = { after -> scope.launch { y.animateTo(1f, tween(120)); onClose(); after() } }
+    BackHandler { close {} }
+    Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing), contentAlignment = androidx.compose.ui.Alignment.BottomCenter) {
+        Column(
+            Modifier.fillMaxWidth().padding(horizontal = up(2)).graphicsLayer { translationY = y.value * size.height }
+                .clickable(remember { MutableInteractionSource() }, indication = null) {}
+                .frame("pop").padding(start = up(9), end = up(9), top = up(16), bottom = up(9)),
+        ) { content(close) }
+    }
+}

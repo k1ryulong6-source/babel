@@ -39,7 +39,7 @@ import com.babel.tower.data.UnitInfo
  * Switching language runs the tower trip in the scene (the tower sinks, the land slides, the new one rises).
  */
 @Composable
-fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit, menuOpen: Boolean = false, onLanguage: ((String) -> Unit)? = null) {
+fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) -> Unit, menuOpen: Boolean = false, today: Today = todayOf(model), todayOpen: Boolean = false, onLanguage: ((String) -> Unit)? = null) {
     val p = model.progress
     val lang = p.lang
     val next = model.next(lang)
@@ -48,6 +48,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
     val due = p.dueCards(lang).size
     val unit = next?.first
     var menu by remember { mutableStateOf(menuOpen) }
+    var sheet by remember { mutableStateOf(todayOpen) }
     val world = rememberWorld()
     val stage = remember(lang, p.done, p.cards, p.last, model.index) { stageFor(model, lang, p.done) }
     remember(world) { world.set(stage); world.onSwap = { p.setLanguage(it) }; 0 }
@@ -64,12 +65,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
             Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
                 PixelButton({ menu = true }, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("menu") }
                 Spacer(Modifier.weight(1f))
-                Box {
-                    PixelButton({ onTab(Tab.Review) }, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("crack") }
-                    if (due > 0) Box(Modifier.align(Alignment.TopEnd).offset(x = up(4), y = up(-4)).pixelNote(Color(0xFFF07A2E), C.Out).padding(horizontal = up(3), vertical = up(1))) {
-                        Text("$due", style = pixelStyle(11f, Color.White, shadow = true))
-                    }
-                }
+                TodayPlaque(today, model.sceneBrick(lang)) { sheet = true }
             }
             Spacer(Modifier.weight(1f))
             if (next != null) {
@@ -87,6 +83,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
             Spacer(Modifier.height(up(6)))
             Hotbar(Tab.Home, onTab, badge = due)
         }
+        if (sheet) TodaySheet(today, model.sceneBrick(lang), onClose = { sheet = false }, onLesson = { next?.let { onLesson(it.first, it.second) } }, onWords = { onTab(Tab.Review) })
         if (menu) MenuPanel(model, onClose = { menu = false }, onLanguage = { travel(it) })
     }
 }
