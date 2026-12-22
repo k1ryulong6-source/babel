@@ -47,10 +47,9 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import com.babel.tower.data.Article
 import com.babel.tower.data.DictEntry
-import com.babel.tower.data.Phrase
-import com.babel.tower.data.ReviewCard
+import com.babel.core.Phrase
 import com.babel.tower.data.Sound
-import com.babel.tower.data.TextMap
+import com.babel.core.TextMap
 import com.babel.tower.data.Translate
 import kotlinx.coroutines.launch
 
@@ -230,7 +229,7 @@ private fun sentenceOf(text: String, r: IntRange): IntRange {
 private fun norm(s: String) = s.lowercase().filter { it.isLetterOrDigit() }
 
 @Composable
-private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWord: (com.babel.tower.data.Tok) -> Unit, onExpand: (IntRange) -> Unit, onClose: () -> Unit) {
+private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWord: (com.babel.core.Tok) -> Unit, onExpand: (IntRange) -> Unit, onClose: () -> Unit) {
     val lang = a.lang
     val sfx = LocalSfx.current
     val text = a.text.substring(r.first, r.last + 1).replace(Regex("\\s+"), " ").trim()
@@ -254,6 +253,7 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
     val zh = exact?.zh ?: course ?: mt
     val short = if (lang == "ja") text.length <= 24 else text.split(' ').size <= 8
     val has = model.progress.hasCard(lang, exact?.base ?: text)
+    val entry by androidx.compose.runtime.produceState<DictEntry?>(null, exact) { value = exact?.let { model.dict.phraseEntry(lang, it) } }
 
     HydraulicSheet(onClose, scrim = false) { close ->
         Row(verticalAlignment = Alignment.Top) {
@@ -308,9 +308,8 @@ private fun SpanCard(model: AppModel, a: Article, m: TextMap, r: IntRange, onWor
             }
             if (short) BrickButton(
                 {
-                    val e = exact?.let { model.dict.phraseEntry(lang, it) }
-                    model.progress.addCards(listOf(ReviewCard(e?.word ?: text, lang, "阅读", e?.reading.orEmpty(), e?.meaning ?: zh.orEmpty(),
-                        a.text.substring(sentence.first, sentence.last + 1), "", 0, model.progress.today() + 1)))
+                    val e = entry
+                    model.progress.addCards(listOf(model.progress.newCard(lang, e?.word ?: text, "阅读", e?.reading.orEmpty(), e?.meaning ?: zh.orEmpty(), a.text.substring(sentence.first, sentence.last + 1))))
                     sfx?.play(Sound.WordSave)
                 },
                 Modifier.weight(1f).heightIn(min = up(28)), colors = model.sceneBrick(lang), enabled = !has && zh != null,
@@ -354,7 +353,7 @@ private fun WordCard(model: AppModel, lang: String, surface: String, e: DictEntr
                 Spacer(Modifier.height(up(5)))
                 BrickButton(
                     {
-                        model.progress.addCards(listOf(ReviewCard(e.word, lang, "阅读", e.reading, e.meaning, e.examples.firstOrNull()?.first.orEmpty(), e.examples.firstOrNull()?.second.orEmpty(), 0, model.progress.today() + 1)))
+                        model.progress.addCards(listOf(model.progress.newCard(lang, e.word, "阅读", e.reading, e.meaning, e.examples.firstOrNull()?.first.orEmpty(), e.examples.firstOrNull()?.second.orEmpty())))
                         sfx?.play(Sound.WordSave)
                     },
                     Modifier.fillMaxWidth().height(up(28)), colors = model.sceneBrick(lang), enabled = !has,

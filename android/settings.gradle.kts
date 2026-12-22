@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "BabelTower"
-include(":app")
+include(":core", ":app")

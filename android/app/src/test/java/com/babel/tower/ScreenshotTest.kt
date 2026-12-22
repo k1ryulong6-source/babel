@@ -13,7 +13,9 @@ import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.click
 import androidx.test.core.app.ApplicationProvider
-import com.babel.tower.data.Lesson
+import com.babel.core.CourseJson
+import com.babel.core.LessonDoc
+import com.babel.core.Step
 import com.babel.tower.data.UnitInfo
 import com.babel.tower.ui.AppModel
 import com.babel.tower.ui.BabelApp
@@ -59,8 +61,8 @@ class ScreenshotTest {
         val today = m.progress.today()
         val u = m.units("ja").first()
         runBlocking {
-            m.repo.loadUnit(u)!!.lessons.take(n).forEach { l ->
-                m.progress.completeLesson(l.id, com.babel.tower.ui.cardsFor(m, u, l).map { it.copy(due = today) })
+            m.repo.loadUnit(u).lessons.take(n).forEach { l ->
+                m.progress.completeLesson(l.id, m.cardsFor(m.repo.lesson(l.id)!!).map { it.copy(memory = it.memory.copy(due = today)) })
             }
         }
     }
@@ -102,9 +104,9 @@ class ScreenshotTest {
         }
     }
 
-    private fun unitAndLesson(m: AppModel, unitIdx: Int, lessonIdx: Int): Pair<UnitInfo, Lesson> = runBlocking {
+    private fun unitAndLesson(m: AppModel, unitIdx: Int, lessonIdx: Int): Pair<UnitInfo, LessonDoc> = runBlocking {
         val u = m.units("ja")[unitIdx]
-        u to m.repo.loadUnit(u)!!.lessons[lessonIdx]
+        u to m.repo.lesson(m.lessonId(u, lessonIdx))!!
     }
 
     @Test fun home() {
@@ -173,7 +175,7 @@ class ScreenshotTest {
 
     @Test fun lessonReading() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }
+        set(m) { LessonScreen(m, u, 2, {}, { _, _ -> }, startPage = 3) }
         until(10_000) { rule.onAllNodesWithText("看译文").fetchSemanticsNodes().isNotEmpty() }
         shot("06_lesson_reading")
         rule.onNodeWithText("看译文").performClick()
@@ -184,8 +186,8 @@ class ScreenshotTest {
 
     @Test fun lessonTeach() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 9) }
-        until(10_000) { rule.onAllNodesWithText("10 / ", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        set(m) { LessonScreen(m, u, 2, {}, { _, _ -> }, startPage = 4) }
+        until(10_000) { rule.onAllNodesWithText("5 / ", substring = true).fetchSemanticsNodes().isNotEmpty() }
         settle(1500)
         shot("08_lesson_teach")
     }
@@ -201,14 +203,14 @@ class ScreenshotTest {
       "check":[{"t":"c","q":"自我介绍时，哪句最自然？","o":["私はリンです。","私はリンさんです。","リンは私です。"],"a":0,"why":["对，话题是“我”，说自己不加さん。","说自己不加さん。","这样说意思变成“林就是我”，像在回答“谁是林？”"]}]}"""
 
     /** A lesson whose first page is the sample lecture, followed by an ordinary question. */
-    private fun lectureLesson(): Lesson {
-        val raw = """{"steps":[$SAMPLE,{"t":"c","sec":"practice","q":"「我是学生」","o":["私は学生です。","私が学生です。"],"a":0}]}"""
-        return Lesson("ja-1.1", "はじめまして", kotlinx.serialization.json.Json.parseToJsonElement(raw) as kotlinx.serialization.json.JsonObject)
+    private fun lectureLesson(): LessonDoc {
+        val raw = """{"id":"ja.1.1.1","title":"はじめまして","steps":[$SAMPLE,{"t":"c","sec":"practice","q":"「我是学生」","o":["私は学生です。","私が学生です。"],"a":0}]}"""
+        return CourseJson.lesson(raw)
     }
 
     @Test fun lecture() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
-        set(m) { LessonScreen(m, u, 0, {}, {}, preset = lectureLesson()) }
+        set(m) { LessonScreen(m, u, 0, {}, { _, _ -> }, preset = lectureLesson()) }
         settle(2000)
         shot("30_lecture_1")
         rule.onNodeWithText("接着讲", substring = true).performClick(); settle(1500)
@@ -224,7 +226,7 @@ class ScreenshotTest {
 
     @Test fun lectureNotes() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
-        set(m) { LessonScreen(m, u, 0, {}, {}, preset = lectureLesson(), startPage = 1) }
+        set(m) { LessonScreen(m, u, 0, {}, { _, _ -> }, preset = lectureLesson(), startPage = 1) }
         settle(1500)
         rule.onNodeWithContentDescription("讲义").performClick(); settle(1500)
         shot("34_lecture_notes")
@@ -233,21 +235,43 @@ class ScreenshotTest {
     /** A listening (dict) question with a Latin American voice, and a Japanese one: both render and play on open. */
     @Test fun dictListening() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 0)
-        val raw = """{"steps":[{"t":"dict","sec":"practice","say":"¿Dónde está la estación?","a":"¿Dónde está la estación?","voice":"es-MX","zh":"车站在哪里？"},
+        val raw = """{"id":"ja.1.1.1","title":"听写","steps":[{"t":"dict","sec":"practice","say":"¿Dónde está la estación?","a":"¿Dónde está la estación?","voice":"es-MX","zh":"车站在哪里？"},
             {"t":"dict","sec":"practice","a":"わたしは学生です。","zh":"我是学生。"}]}"""
-        val l = Lesson("ja-1.1", "听写", kotlinx.serialization.json.Json.parseToJsonElement(raw) as kotlinx.serialization.json.JsonObject)
-        set(m) { LessonScreen(m, u, 0, {}, {}, preset = l) }
+        val l = CourseJson.lesson(raw)
+        set(m) { LessonScreen(m, u, 0, {}, { _, _ -> }, preset = l) }
         settle(1500)
         rule.onNodeWithText("听写：听句子，把它写下来").assertExists()
         rule.onNodeWithText("提示：车站在哪里？").assertExists()
         shot("35_dict_es_mx")
     }
 
+    /** Leaving a lesson and coming back goes on at the same beat of the lecture. */
+    @Test fun lessonResumes() {
+        val m = model(); val (u, l) = unitAndLesson(m, 0, 2)
+        m.begin(l).apply { jump(4); next() }
+        set(m) { LessonScreen(m, u, 2, {}, { _, _ -> }) }
+        until(10_000) { rule.onAllNodesWithText("5 / ", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        org.junit.Assert.assertEquals(2, m.session!!.shown(l.steps[4] as Step.Lecture))
+        shot("08b_lesson_resumed")
+    }
+
+    /** Next-day questions of a finished lesson. */
+    @Test fun recall() {
+        val m = model(); val (_, l) = unitAndLesson(m, 0, 0)
+        m.progress.completeLesson(l.id, emptyList(), m.begin(l).result())
+        m.progress.flush()
+        com.babel.tower.data.UserDb(ctx).writableDatabase.execSQL("UPDATE recall SET due = due - 7")
+        val m2 = model()
+        set(m2) { com.babel.tower.ui.RecallScreen(m2) {} }
+        until(10_000) { rule.onAllNodesWithText("旧课回顾", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        shot("36_recall")
+    }
+
     @Test fun lessonTranslate() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 19) }
+        set(m) { LessonScreen(m, u, 2, {}, { _, _ -> }, startPage = 10) }
         until(10_000) { rule.onAllNodesWithText("在这里输入").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithText("在这里输入").performTextInput("資金が足りないので、会社は海外から撤退した。")
+        rule.onNodeWithText("在这里输入").performTextInput("なにですか")
         rule.onNodeWithText("检查").performClick()
         shot("09_lesson_feedback")
         rule.onNodeWithContentDescription("跳过").performClick()
@@ -263,7 +287,7 @@ class ScreenshotTest {
         rule.onNodeWithText("开工").performClick()
         settle(1500)
         shot("12_repair_quiz")
-        rule.onAllNodesWithText("选出", substring = true).fetchSemanticsNodes()
+        rule.onNodeWithText("它是什么意思？").assertExists()
         rule.onAllNodes(androidx.compose.ui.test.hasClickAction())[2].performClick()
         settle(600)
         shot("12a_repair_answered")
@@ -459,7 +483,7 @@ class ScreenshotTest {
 
     @Test fun sheetSkip() {
         val m = model(); val (u, _) = unitAndLesson(m, 0, 2)
-        set(m) { LessonScreen(m, u, 2, {}, {}, startPage = 3) }
+        set(m) { LessonScreen(m, u, 2, {}, { _, _ -> }, startPage = 3) }
         until(10_000) { rule.onAllNodesWithContentDescription("跳过").fetchSemanticsNodes().isNotEmpty() }
         settle()
         rule.onNodeWithContentDescription("跳过").performClick()

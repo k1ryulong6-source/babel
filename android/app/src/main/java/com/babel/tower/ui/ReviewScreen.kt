@@ -38,15 +38,19 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.babel.tower.data.ReviewCard
+import com.babel.core.Ask
+import com.babel.tower.data.WordItem
+import com.babel.tower.data.WordSession
+import com.babel.tower.data.WordSession.Phase
 import com.babel.tower.data.Sound
-import kotlin.random.Random
+import kotlinx.coroutines.launch
 
 /** Word books per language, easiest first (words.json "books"). */
 val BOOK_ORDER = mapOf("ja" to listOf("n5", "n4", "n3", "n2", "n1", "n0"), "es" to listOf("a1", "a2", "b1", "b2", "c1"), "en" to listOf("b1", "b2", "b3"))
@@ -57,39 +61,8 @@ fun bookName(lang: String, b: String): String = when (lang) {
     else -> mapOf("b1" to "第 1 册 常用", "b2" to "第 2 册 核心", "b3" to "第 3 册 托业商务")[b]
 } ?: b
 
-/** One word in a session: from a word book (new) or a review card (repair). */
-class WItem(val word: String, val reading: String, val meaning: String, val ex: String, val exZh: String, val card: ReviewCard?)
-
-private class Quiz(val item: WItem, val byWord: Boolean, val opts: List<String>, val right: Int)
-
-private const val P_REPAIR = 0
-private const val P_STUDY = 1
-private const val P_QUIZ = 2
-private const val P_OVER = 3
-
 /** Repairs at most this many cracked words in one go. */
-private const val REPAIR_CAP = 20
-
-/**
- * Today's work at the kiln, one run: first the cracked bricks (words due again) are patched, then the new words
- * are shaped (studied one by one) and fired (a quiz round until each is right).
- */
-private class WordSession(val book: String, val repairs: List<WItem>, val news: List<WItem>) {
-    val items = repairs + news
-    var phase by mutableIntStateOf(if (repairs.isNotEmpty()) P_REPAIR else if (news.isNotEmpty()) P_STUDY else P_OVER)
-    var pos by mutableIntStateOf(0)
-    val queue = mutableStateListOf<WItem>().apply { addAll(repairs) }
-    var quiz by mutableStateOf<Quiz?>(null)
-    var choice by mutableIntStateOf(-1)
-    val graded = HashSet<String>()
-    val missedWords = mutableStateListOf<String>()
-    val doneWords = mutableStateListOf<String>()
-    var right by mutableIntStateOf(0)
-    var missed by mutableIntStateOf(0)
-    val known = HashSet<String>()
-}
-
-private fun short(m: String) = m.split('；', ';').first().trim().let { if (it.length > 26) it.take(25) + "…" else it }
+private const val REPAIR_CAP = WordSession.CAP
 
 /** Where the kiln's fire mouth is in r_kiln_* (art px): centre x, y and half width. */
 private val MOUTH = Triple(195f, 405f, 30f)
@@ -99,7 +72,7 @@ private val MOUTH = Triple(195f, 405f, 30f)
  * cracked in the barrow; "开工" runs both as one job — patch the cracks, then shape and fire the new bricks.
  */
 @Composable
-fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit) {
+fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit, onRecall: () -> Unit = {}) {
     val p = model.progress
     val lang = p.lang
     var books by remember(lang) { mutableStateOf<Map<String, List<String>>>(emptyMap()) }
@@ -115,28 +88,10 @@ fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit) {
     val newLeft = if (today >= target) 0 else target - today
     var session by remember(lang) { mutableStateOf<WordSession?>(null) }
     var bookMenu by remember { mutableStateOf(false) }
-    var pool by remember(lang) { mutableStateOf<List<Pair<String, String>>>(emptyList()) }
-    // wrong answers come from the same level: the current book's words and the learner's own cards
-    LaunchedEffect(lang, book, books) {
-        val fromBook = books[book].orEmpty().shuffled(Random(7)).take(300).mapNotNull { w -> model.dict.lookup(lang, w)?.takeIf { it.meaning.isNotBlank() }?.let { w to short(it.meaning) } }
-        val fromCards = p.cards.filter { it.lang == lang && it.meaning.isNotBlank() }.map { it.word to short(it.meaning) }
-        pool = (fromBook + fromCards).distinctBy { it.second }
-    }
-    var starting by remember { mutableIntStateOf(0) }
-    LaunchedEffect(starting) {
-        if (starting == 0) return@LaunchedEffect
-        val extra = starting == 2
-        starting = 0
-        val repairs = if (extra) emptyList() else due.shuffled().take(REPAIR_CAP).map { c ->
-            WItem(c.word, c.reading, short(c.meaning.ifBlank { model.dict.lookup(lang, c.word)?.meaning.orEmpty() }), c.example, c.exampleZh, c)
-        }
-        val words = books[book].orEmpty().filter { it !in known }.take(if (extra) 5 else minOf(10, newLeft))
-        val news = words.mapNotNull { w ->
-            val e = model.dict.lookup(lang, w) ?: return@mapNotNull null
-            WItem(w, e.reading, short(e.meaning), e.examples.firstOrNull()?.first.orEmpty(), e.examples.firstOrNull()?.second.orEmpty(), null)
-        }
-        if (repairs.isNotEmpty() || news.isNotEmpty()) session = WordSession(book, repairs, news)
-    }
+    val scope = rememberCoroutineScope()
+    fun start(extra: Boolean) { scope.launch {
+        session = WordSession.plan(p, model.dict, lang, book, if (extra) 5 else minOf(10, newLeft), repair = !extra, allowed = setOf(Ask.Meaning, Ask.Word, Ask.Listen))
+    } }
 
     val s = session
     // inside the kiln shed at night; the workbench below the room is where the words are worked.
@@ -155,10 +110,10 @@ fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit) {
         Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(bottom = up(3))) {
             if (s == null) {
                 Overview(model, lang, book, books[book].orEmpty(), known, today, target, due.size, onBook = { bookMenu = true },
-                    onStart = { starting = 1 }, onExtra = { starting = 2 })
+                    onStart = { start(false) }, onExtra = { start(true) }, recalls = p.dueRecalls(lang).size, onRecall = onRecall)
                 Hotbar(Tab.Review, onTab, badge = due.size)
             } else {
-                Session(model, lang, s, pool, onEnd = { session = null })
+                Session(model, lang, s, onEnd = { session = null })
             }
         }
         if (bookMenu) HydraulicSheet({ bookMenu = false }) { close ->
@@ -200,7 +155,7 @@ private fun SceneSign(text: String, modifier: Modifier) {
 @Composable
 private fun ColumnScope.Overview(
     model: AppModel, lang: String, book: String, words: List<String>, known: Set<String>, today: Int, target: Int, due: Int,
-    onBook: () -> Unit, onStart: () -> Unit, onExtra: () -> Unit,
+    onBook: () -> Unit, onStart: () -> Unit, onExtra: () -> Unit, recalls: Int, onRecall: () -> Unit,
 ) {
     val newLeft = if (today >= target) 0 else minOf(10, target - today)
     val repairs = minOf(due, REPAIR_CAP)
@@ -226,6 +181,10 @@ private fun ColumnScope.Overview(
             for (i in 0 until newLeft) Brick(BrickState.Done, 9, 6, seed = i, colors = CLAY_BRICK)
         }
         if (due > REPAIR_CAP) Text("还有 ${due - REPAIR_CAP} 块裂砖，下一轮再补", style = pixelStyle(11f, C.Sub))
+    }
+    if (recalls > 0) {
+        Spacer(Modifier.height(up(4)))
+        PixelButton(onRecall, Modifier.align(Alignment.CenterHorizontally).padding(horizontal = up(17)).fillMaxWidth().heightIn(min = up(26)), pal = Pal.Cream) { Text("旧课回顾 · $recalls 份", style = pixelStyle(13f)) }
     }
     Spacer(Modifier.height(up(6)))
     val idle = repairs == 0 && newLeft == 0
@@ -253,46 +212,16 @@ private fun JobRow(stamp: String, label: String, color: Color, bricks: @Composab
 }
 
 @Composable
-private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, pool: List<Pair<String, String>>, onEnd: () -> Unit) {
-    val p = model.progress
+private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, onEnd: () -> Unit) {
     val sfx = LocalSfx.current
-    fun makeQuiz(it: WItem): Quiz {
-        val byWord = it.card != null && it.card.level >= 2
-        val others = pool.filter { o -> o.first != it.word && o.second != it.meaning }.shuffled().take(3)
-        val opts = ((if (byWord) others.map { o -> o.first } else others.map { o -> o.second }) + (if (byWord) it.word else it.meaning)).shuffled()
-        return Quiz(it, byWord, opts, opts.indexOf(if (byWord) it.word else it.meaning))
-    }
-    fun finish() {
-        val today = p.today()
-        p.addCards(s.news.filter { it.word !in s.known }.map { ReviewCard(it.word, lang, "book:${s.book}", it.reading, it.meaning, it.ex, it.exZh, 0, today + 1, today) })
-        if (s.news.isNotEmpty()) sfx?.play(Sound.Laid) else if (p.dueCards(lang).isEmpty()) sfx?.play(Sound.RepairAll)
-        s.phase = P_OVER; s.quiz = null
-    }
-    fun nextQuiz() {
-        s.choice = -1
-        if (s.queue.isNotEmpty()) { s.quiz = makeQuiz(s.queue.removeAt(0)); return }
-        s.quiz = null
-        if (s.phase == P_REPAIR && s.news.isNotEmpty()) { s.phase = P_STUDY; s.pos = 0 } else finish()
-    }
-    fun studyNext() {
-        if (s.pos < s.news.size - 1) s.pos++ else {
-            s.queue.addAll(s.news.filter { it.word !in s.known }.shuffled())
-            s.phase = P_QUIZ
-            nextQuiz()
-        }
-    }
-    LaunchedEffect(s) { if (s.phase == P_REPAIR && s.quiz == null) nextQuiz() }
+    LaunchedEffect(s.phase) { if (s.phase == Phase.Over) sfx?.play(if (s.news.isNotEmpty()) Sound.Laid else Sound.RepairAll) }
     val total = s.items.size
-    val cur = when (s.phase) {
-        P_STUDY -> s.repairs.size + s.pos
-        P_REPAIR, P_QUIZ -> s.quiz?.let { q -> s.items.indexOf(q.item) } ?: -1
-        else -> -1
-    }
+    val cur = s.item?.let { w -> s.items.indexOfFirst { it.word == w.word } } ?: -1
     // header: close, what is being done, progress over the whole job
     Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
         PixelButton(onEnd, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("x") }
         Spacer(Modifier.weight(1f))
-        val label = when (s.phase) { P_REPAIR -> "补裂砖"; P_STUDY -> "认新砖"; P_QUIZ -> "烧新砖"; else -> "收工" }
+        val label = when (s.phase) { Phase.Repair -> "补裂砖"; Phase.Learn -> "认新砖"; Phase.Test -> "烧新砖"; Phase.Over -> "收工" }
         WoodTitle(label, sub = "${s.doneWords.size} / $total")
         Spacer(Modifier.weight(1f))
         Spacer(Modifier.width(up(26)))
@@ -303,15 +232,16 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
     Spacer(Modifier.height(up(122)))
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = up(7))) {
         when (s.phase) {
-            P_OVER -> {
+            Phase.Over -> {
                 Column(Modifier.fillMaxWidth().frame("clay").padding(start = up(10), end = up(10), top = up(8), bottom = up(12))) {
                     Text("收工！", style = pixelStyle(18f, C.Good))
                     Spacer(Modifier.height(up(2)))
-                    val newN = s.news.size - s.known.size
+                    val newN = s.news.size
+                    val missed = s.repairs.size - s.repaired
                     Text(
                         listOfNotNull(
-                            if (s.repairs.isNotEmpty()) "补好 ${s.right} 块裂砖" + if (s.missed > 0) "，${s.missed} 个词明天再来" else "" else null,
-                            if (newN > 0) "烧好 $newN 块新砖，明天来回顾" else null,
+                            if (s.repairs.isNotEmpty()) "补好 ${s.repaired} 块裂砖" + if (missed > 0) "，$missed 个词明天再来" else "" else null,
+                            if (newN > 0) "烧好 $newN 块新砖，这几天会来回顾" else null,
                         ).joinToString("；") + "。",
                         style = bodyStyle(14f),
                     )
@@ -323,27 +253,23 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
                     }
                 }
             }
-            P_STUDY -> WordTablet(model, lang, s.news[s.pos], repair = false, cracked = false, reveal = true)
+            Phase.Learn -> s.item?.let { WordTablet(model, lang, it, repair = false, cracked = false, reveal = true) }
             else -> s.quiz?.let { q ->
-                val answered = s.choice >= 0
-                val repair = q.item.card != null
-                WordTablet(model, lang, q.item, repair = repair, cracked = repair && !(answered && s.choice == q.right), reveal = answered, showWord = !q.byWord)
+                val w = s.item ?: return@let
+                val answered = s.verdict != null
+                val repair = w.card != null
+                WordTablet(model, lang, w, repair = repair, cracked = repair && s.verdict?.ok != true, reveal = answered, ask = q.ask)
+                LaunchedEffect(q) { if (q.ask == Ask.Listen) model.speaker.say(w.word, lang) }
                 Spacer(Modifier.height(up(6)))
-                Text(if (q.byWord) "哪个词是这个意思？" else "它是什么意思？", style = pixelStyle(12f, Color.White, shadow = true), modifier = Modifier.padding(start = up(2)))
+                Text(when (q.ask) { Ask.Word -> "哪个词是这个意思？"; Ask.Listen -> "听到的词是什么意思？"; else -> "它是什么意思？" }, style = pixelStyle(12f, Color.White, shadow = true), modifier = Modifier.padding(start = up(2)))
                 Spacer(Modifier.height(up(3)))
                 fun pick(i: Int) {
                     if (answered) return
-                    s.choice = i
-                    val ok = i == q.right
+                    val ok = s.choose(i)
                     sfx?.play(if (ok) Sound.Correct else Sound.Wrong)
-                    val c = q.item.card
-                    if (c != null && s.graded.add(c.word)) {
-                        p.grade(c, if (ok) 2 else 0)
-                        if (ok) { s.right++; sfx?.play(Sound.Repair) } else s.missed++
-                    }
-                    if (ok) { if (q.item.word !in s.doneWords) s.doneWords.add(q.item.word) } else { if (q.item.word !in s.missedWords) s.missedWords.add(q.item.word); s.queue.add(q.item) }
+                    if (ok && repair) sfx?.play(Sound.Repair)
                 }
-                q.opts.chunked(2).forEachIndexed { row, pair ->
+                q.options.chunked(2).forEachIndexed { row, pair ->
                     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(bottom = up(3)), horizontalArrangement = Arrangement.spacedBy(up(3))) {
                         pair.forEachIndexed { j, o ->
                             val i = row * 2 + j
@@ -359,25 +285,19 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
     }
     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(5), end = up(5), top = up(4), bottom = up(2)), horizontalArrangement = Arrangement.spacedBy(up(4))) {
         when (s.phase) {
-            P_OVER -> BrickButton(onEnd, Modifier.weight(1f).heightIn(min = up(32)), frame = "orange") { Text("收工", style = pixelStyle(17f, Color.White, shadow = true)) }
-            P_STUDY -> {
-                PixelButton({
-                    // already known: no quiz, first look again in a week
-                    val w = s.news[s.pos]; s.known.add(w.word); s.doneWords.add(w.word)
-                    val today = p.today()
-                    p.addCards(listOf(ReviewCard(w.word, lang, "book:${s.book}", w.reading, w.meaning, w.ex, w.exZh, 2, today + 7, today)))
-                    studyNext()
-                }, Modifier.weight(0.38f).fillMaxHeight().heightIn(min = up(32)), pal = Pal.Cream) { Text("早就认识", style = pixelStyle(12f)) }
-                BrickButton({ sfx?.play(Sound.Step); studyNext() }, Modifier.weight(0.62f).heightIn(min = up(32)), frame = "orange") {
-                    Text(if (s.pos < s.news.size - 1) "记住了" else "送进窑里烧", style = pixelStyle(15f, Color.White, shadow = true))
+            Phase.Over -> BrickButton(onEnd, Modifier.weight(1f).heightIn(min = up(32)), frame = "orange") { Text("收工", style = pixelStyle(17f, Color.White, shadow = true)) }
+            Phase.Learn -> {
+                PixelButton({ s.known() }, Modifier.weight(0.38f).fillMaxHeight().heightIn(min = up(32)), pal = Pal.Cream) { Text("早就认识", style = pixelStyle(12f)) }
+                BrickButton({ sfx?.play(Sound.Step); s.next() }, Modifier.weight(0.62f).heightIn(min = up(32)), frame = "orange") {
+                    Text(if (s.left > 0) "记住了" else "送进窑里烧", style = pixelStyle(15f, Color.White, shadow = true))
                 }
             }
             else -> {
-                val answered = s.choice >= 0
-                val ok = answered && s.quiz?.let { s.choice == it.right } == true
-                BrickButton({ nextQuiz() }, Modifier.weight(1f).heightIn(min = up(32)), enabled = answered, frame = "orange") {
+                val answered = s.verdict != null
+                val ok = s.verdict?.ok == true
+                BrickButton({ s.next() }, Modifier.weight(1f).heightIn(min = up(32)), enabled = answered, frame = "orange") {
                     Text(
-                        when { !answered -> "选一个"; ok && s.phase == P_REPAIR -> "补好了 · 继续"; ok -> "烧好了 · 继续"; else -> "等会儿再考 · 继续" },
+                        when { !answered -> "选一个"; ok && s.phase == Phase.Repair -> "补好了 · 继续"; ok -> "烧好了 · 继续"; else -> "等会儿再考 · 继续" },
                         style = pixelStyle(15f, Color.White, shadow = true),
                     )
                 }
@@ -391,7 +311,7 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, p
  * 补 one being repaired, cracked across until it is answered right); once revealed, the meaning and an example.
  */
 @Composable
-private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean, cracked: Boolean, reveal: Boolean, showWord: Boolean = true) {
+private fun WordTablet(model: AppModel, lang: String, w: WordItem, repair: Boolean, cracked: Boolean, reveal: Boolean, ask: Ask = Ask.Meaning) {
     Box(Modifier.fillMaxWidth()) {
         Column(Modifier.fillMaxWidth().frame("clay").padding(start = up(10), end = up(9), top = up(8), bottom = up(12))) {
             Box(Modifier.fillMaxWidth()) { Column(Modifier.fillMaxWidth()) {
@@ -400,11 +320,11 @@ private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean,
                     Text(if (repair) "补" else "新", style = pixelStyle(11f, Color.White, shadow = true))
                 }
                 Spacer(Modifier.weight(1f))
-                SpeakButton { model.speaker.say(w.word, lang) }
+                if (reveal || ask != Ask.Word) SpeakButton { model.speaker.say(w.word, lang) }
             }
             Column(Modifier.fillMaxWidth().padding(bottom = up(4)), horizontalAlignment = Alignment.CenterHorizontally) {
-                if (showWord || reveal) Text(w.word, style = pixelStyle(if (w.word.length > 10) 20f else 30f), textAlign = TextAlign.Center)
-                else Text(w.meaning, style = pixelStyle(17f), textAlign = TextAlign.Center)
+                if (reveal || ask == Ask.Meaning) Text(w.word, style = pixelStyle(if (w.word.length > 10) 20f else 30f), textAlign = TextAlign.Center)
+                else Text(if (ask == Ask.Listen) "听一听" else w.meaning, style = pixelStyle(17f), textAlign = TextAlign.Center)
                 if (reveal && w.reading.isNotBlank() && w.reading != w.word) Text(w.reading, style = pixelStyle(13f, C.Sub))
             }
             }
@@ -414,14 +334,14 @@ private fun WordTablet(model: AppModel, lang: String, w: WItem, repair: Boolean,
             if (reveal) {
                 Box(Modifier.fillMaxWidth().padding(vertical = up(3)).height(up(1)).background(Color(0xFFD9A86E)))
                 Text(w.meaning.ifBlank { "（词库里没有这个词的释义）" }, style = bodyStyle(16f, bold = true))
-                if (w.ex.isNotBlank()) {
+                if (w.example.isNotBlank()) {
                     Spacer(Modifier.height(up(4)))
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
-                        SpeakButton { model.speaker.say(w.ex, lang) }
+                        SpeakButton { model.speaker.say(w.example, lang) }
                         Spacer(Modifier.width(up(4)))
                         Column(Modifier.weight(1f)) {
-                            Text(w.ex, style = bodyStyle(14f))
-                            if (w.exZh.isNotBlank()) Text(w.exZh, style = bodyStyle(12f, C.Sub))
+                            Text(w.example, style = bodyStyle(14f))
+                            if (w.exampleZh.isNotBlank()) Text(w.exampleZh, style = bodyStyle(12f, C.Sub))
                         }
                     }
                 }

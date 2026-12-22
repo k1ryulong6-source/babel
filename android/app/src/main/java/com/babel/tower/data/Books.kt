@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.babel.core.s
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
@@ -62,7 +63,7 @@ class Books(context: Context) {
         save()
     }
 
-    private fun load(): List<Book> = runCatching {
+    private fun load(): List<Book> = readOrSetAside(file) {
         (Json.parseToJsonElement(file.readText()) as JsonArray).mapNotNull { e ->
             val o = e as? JsonObject ?: return@mapNotNull null
             val ch = (o["chapters"] as? JsonArray)?.mapNotNull { c -> (c as? JsonObject)?.let { Chapter(it.s("t").orEmpty(), it["n"]?.jsonPrimitive?.intOrNull ?: 0) } }.orEmpty()
@@ -72,10 +73,10 @@ class Books(context: Context) {
                 (o["read"] as? JsonArray)?.mapNotNull { it.jsonPrimitive.intOrNull }?.toSet().orEmpty(), o["opened"]?.jsonPrimitive?.longOrNull ?: 0L,
             )
         }
-    }.getOrElse { emptyList() }
+    }
 
     private fun save() {
-        file.writeText(JsonArray(all.map { b ->
+        file.replace(JsonArray(all.map { b ->
             JsonObject(mapOf(
                 "id" to JsonPrimitive(b.id), "lang" to JsonPrimitive(b.lang), "title" to JsonPrimitive(b.title), "kind" to JsonPrimitive(b.kind),
                 "src" to JsonPrimitive(b.src), "created" to JsonPrimitive(b.created), "at" to JsonPrimitive(b.at), "scroll" to JsonPrimitive(b.scroll),

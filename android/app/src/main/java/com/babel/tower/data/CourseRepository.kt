@@ -1,96 +1,49 @@
 package com.babel.tower.data
 
-import android.content.Context
+import com.babel.core.CourseJson
+import com.babel.core.LessonDoc
+import com.babel.core.Question
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.JsonElement
-import kotlinx.serialization.json.JsonObject
 
-/**
- * Reads the course data in assets/curriculum. index.json is parsed once; unit files are
- * parsed on demand (Dispatchers.IO) and kept in a small LRU cache.
- */
-class CourseRepository(context: Context) {
-    private val assets = context.applicationContext.assets
-    private val json = Json { isLenient = true; ignoreUnknownKeys = true }
+/** The course in content.db: the index of all units, the list of a unit's lessons, and one lesson at a time. */
+class CourseRepository(private val content: ContentDb) {
+    private val mutex = Mutex()
+    private var cached: CourseIndex? = null
 
-    private val indexMutex = Mutex()
-    @Volatile
-    private var cachedIndex: CourseIndex? = null
+    suspend fun index(): CourseIndex = mutex.withLock { cached ?: withContext(Dispatchers.IO) { readIndex() }.also { cached = it } }
 
-    private val unitMutex = Mutex()
-    private val unitCache = object : LinkedHashMap<String, UnitData>(8, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, UnitData>?): Boolean = size > 6
+    private fun readIndex(): CourseIndex {
+        val stages = content.all("SELECT id, lang, title FROM stage ORDER BY lang, ord") { Triple(it.getString(0), it.getString(1), it.getString(2)) }
+        val titles = stages.associate { it.first to it.third }
+        val units = content.all("SELECT stage, id, title, goal, n, lang, ready FROM unit ORDER BY ord") {
+            it.getString(0) to UnitInfo(it.getString(1), it.getString(2), it.getString(3), it.getInt(4), titles[it.getString(0)].orEmpty(), it.getString(5), it.getInt(6) == 1)
+        }.groupBy({ it.first }, { it.second })
+        return CourseIndex(Langs.order.associateWith { l ->
+            LangInfo(l, Langs.long(l), stages.filter { it.second == l }.map { (id, _, title) -> StageInfo(id, title, units[id].orEmpty()) })
+        })
     }
 
-    suspend fun index(): CourseIndex = indexMutex.withLock {
-        cachedIndex ?: withContext(Dispatchers.IO) {
-            runCatching { parseIndex(readJson("curriculum/index.json")) }.getOrElse { CourseIndex(emptyMap()) }
-        }.also { cachedIndex = it }
+    /** The unit's lessons; none while it isn't [UnitInfo.ready]. */
+    suspend fun loadUnit(u: UnitInfo): UnitData = withContext(Dispatchers.IO) {
+        UnitData(u, u.title, content.all("SELECT id, title, goal, steps, questions FROM lesson WHERE unit=? ORDER BY ord", u.id) {
+            Lesson(it.getString(0), it.getString(1), it.getString(2), it.getInt(3), it.getInt(4))
+        })
     }
 
-    suspend fun loadUnit(u: UnitInfo): UnitData? {
-        val file = u.file ?: return null
-        unitMutex.withLock { unitCache[u.id] }?.let { return it }
-        val data = withContext(Dispatchers.IO) {
-            runCatching { parseUnit(u, readJson(file)) }.getOrNull()
-        } ?: return null
-        unitMutex.withLock { unitCache[u.id] = data }
-        return data
+    suspend fun lesson(id: String): LessonDoc? = withContext(Dispatchers.IO) {
+        content.one("SELECT body FROM lesson WHERE id=?", id) { it.getBlob(0) }?.let { CourseJson.lesson(ContentDb.unzip(it).decodeToString()) }
     }
 
-    suspend fun findUnitForLesson(lessonId: String): UnitInfo? {
-        val idx = index()
-        val unitId = lessonId.substringBeforeLast('.', "")
-        val all = idx.langs.values.flatMap { it.units }
-        return all.firstOrNull { it.id == unitId } ?: all.firstOrNull { lessonId.startsWith(it.id + ".") }
+    /** The questions a lesson wants asked again on the next day ("d1") or after a week ("w1"). */
+    suspend fun review(id: String, round: String): List<Question> = withContext(Dispatchers.IO) {
+        content.one("SELECT review FROM lesson WHERE id=?", id) { it.getBlob(0) }?.let { CourseJson.review(ContentDb.unzip(it).decodeToString())[round] }.orEmpty()
     }
 
-    private fun readJson(path: String): JsonElement {
-        val text = assets.open(path).use { it.readBytes().toString(Charsets.UTF_8) }.removePrefix("\uFEFF")
-        return json.parseToJsonElement(text)
-    }
-
-    private fun parseIndex(root: JsonElement): CourseIndex {
-        val langsObj = (root as? JsonObject)?.obj("langs") ?: return CourseIndex(emptyMap())
-        val langs = LinkedHashMap<String, LangInfo>()
-        for ((code, le) in langsObj) {
-            val lo = le as? JsonObject ?: continue
-            val stages = lo.arr("stages")?.mapIndexedNotNull stage@{ si, se ->
-                val so = se as? JsonObject ?: return@stage null
-                val stageTitle = so.s("title") ?: "第 ${si + 1} 阶段"
-                val units = so.arr("units")?.mapIndexedNotNull unit@{ ui, ue ->
-                    val uo = ue as? JsonObject ?: return@unit null
-                    UnitInfo(
-                        id = uo.s("id") ?: "$code.${si + 1}.${ui + 1}",
-                        title = uo.s("title") ?: "单元 ${ui + 1}",
-                        goal = uo.s("goal").orEmpty(),
-                        n = uo.int("n") ?: 0,
-                        file = uo.s("file"),
-                        stageTitle = stageTitle,
-                        lang = code,
-                    )
-                } ?: emptyList()
-                StageInfo(so.s("id") ?: "$code.${si + 1}", stageTitle, units)
-            } ?: emptyList()
-            langs[code] = LangInfo(code, lo.s("name") ?: code, stages)
-        }
-        return CourseIndex(langs)
-    }
-
-    private fun parseUnit(info: UnitInfo, root: JsonElement): UnitData {
-        val o = root as? JsonObject ?: return UnitData(info, info.title, emptyList())
-        val lessons = o.arr("lessons")?.mapIndexedNotNull { i, e ->
-            val lo = e as? JsonObject ?: return@mapIndexedNotNull null
-            Lesson(
-                id = lo.s("id") ?: "${info.id}.${i + 1}",
-                title = lo.s("title") ?: "第 ${i + 1} 课",
-                raw = lo,
-            )
-        } ?: emptyList()
-        return UnitData(info, o.s("title") ?: info.title, lessons)
+    /** Units of the course before v3 → the units that cover them now. */
+    suspend fun moved(): Map<String, List<String>> = withContext(Dispatchers.IO) {
+        content.all("SELECT old, new FROM migrate ORDER BY old, ord") { it.getString(0) to it.getString(1) }.groupBy({ it.first }, { it.second })
     }
 }

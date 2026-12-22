@@ -58,20 +58,15 @@ import com.babel.tower.data.DictEntry
 import com.babel.tower.data.Langs
 import com.babel.tower.data.ReviewCard
 import com.babel.tower.data.Sound
-import com.babel.tower.data.arr
-import com.babel.tower.data.obj
-import com.babel.tower.data.rows
-import com.babel.tower.data.s
-import com.babel.tower.data.stripHtml
+import com.babel.core.Step
+import com.babel.core.stripHtml
 import kotlinx.coroutines.launch
-import kotlinx.serialization.json.JsonObject
 
 /** Sample text so the shelf is never empty: the reading passages of the next lesson. */
 suspend fun sampleArticle(model: AppModel, lang: String): Triple<String, String, List<Pair<String, String>>>? {
     val (u, i) = model.next(lang) ?: return null
-    val l = model.repo.loadUnit(u)?.lessons?.getOrNull(i) ?: return null
-    val lines = l.raw.arr("steps")?.mapNotNull { it as? JsonObject }?.filter { it.s("sec") == "input" }
-        ?.flatMap { it["lines"].rows() }?.mapNotNull { r -> r.firstOrNull()?.let { stripHtml(it) to stripHtml(r.getOrElse(1) { "" }) } }.orEmpty()
+    val l = model.repo.lesson(model.lessonId(u, i)) ?: return null
+    val lines = (l.reading?.second ?: l.steps.filterIsInstance<Step.Ask>().filter { it.section == "input" }.flatMap { it.question.lines }).filter { it.text.isNotBlank() }.map { stripHtml(it.text) to stripHtml(it.zh) }
     if (lines.isEmpty()) return null
     return Triple("示例：${l.title}", lines.joinToString(if (lang == "ja") "" else " ") { it.first }, lines.filter { it.second.isNotBlank() })
 }

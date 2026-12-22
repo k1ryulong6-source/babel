@@ -45,7 +45,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
 import com.babel.tower.R
-import com.babel.tower.data.decodeEntities
+import com.babel.core.decodeEntities
 
 enum class BrickState { Done, Cracked, Next, Todo, Wrong }
 

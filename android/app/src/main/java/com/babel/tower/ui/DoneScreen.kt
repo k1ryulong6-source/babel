@@ -28,28 +28,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import kotlinx.coroutines.delay
-import com.babel.tower.data.Lesson
-import com.babel.tower.data.ReviewCard
+import com.babel.core.LessonDoc
+import com.babel.core.LessonResult
 import com.babel.tower.data.UnitInfo
-import com.babel.tower.data.strList
-
-/** Builds the review cards for a finished lesson from its core words (meaning snapshot from the word list). */
-suspend fun cardsFor(model: AppModel, unit: UnitInfo, lesson: Lesson): List<ReviewCard> {
-    val today = model.progress.today()
-    return lesson.raw["core"].strList().map { w ->
-        val e = model.dict.lookup(unit.lang, w)
-        ReviewCard(
-            word = w, lang = unit.lang, lessonId = lesson.id, reading = e?.reading.orEmpty(), meaning = e?.meaning.orEmpty(),
-            example = e?.examples?.firstOrNull()?.first.orEmpty(), exampleZh = e?.examples?.firstOrNull()?.second.orEmpty(),
-            level = 0, due = today + 1,
-        )
-    }
-}
 
 /** The lesson's brick is hoisted by the crane and laid into the floor under construction; it stays there. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Unit, animate: Boolean = true) {
+fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: LessonDoc, onBack: () -> Unit, animate: Boolean = true, result: LessonResult? = null) {
     // a lesson learned again (e.g. a cracked brick from the course page) is a repair, not a new brick
     val wasDone = remember { lesson.id in model.progress.done }
     val wasCracked = remember { lesson.id in model.progress.crackedLessons(unit.lang) }
@@ -63,9 +49,8 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
     val stage = remember { stageFor(model, unit.lang, if (animate || wasDone) before else before + lesson.id, focus = unit) }
     remember(world) { world.set(stage); world.onLaid = { finished = true }; 0 }
     LaunchedEffect(lesson.id) {
-        val cards = cardsFor(model, unit, lesson)
-        words = cards.map { it.word }
-        if (!wasDone) model.progress.completeLesson(lesson.id, cards) else model.progress.repairLesson(lesson.id)
+        words = lesson.words.map { it.word }
+        if (!wasDone) model.progress.completeLesson(lesson.id, model.cardsFor(lesson), result) else model.progress.repairLesson(lesson.id)
     }
     LaunchedEffect(Unit) {
         if (!animate) return@LaunchedEffect
@@ -96,7 +81,7 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
                             }, style = pixelStyle(17f),
                         )
                         Spacer(Modifier.height(up(2)))
-                        Text("「${lesson.title}」", style = bodyStyle(13f, C.Sub))
+                        Text("「${lesson.title}」" + (result?.takeIf { it.total > 0 }?.let { "  一次答对 ${it.right}/${it.total}" + if (it.seconds >= 60) "，用时 ${it.seconds / 60} 分钟" else "" } ?: ""), style = bodyStyle(13f, C.Sub))
                         if (words.isNotEmpty()) {
                             Spacer(Modifier.height(up(5)))
                             Text(if (wasDone) "这 ${words.size} 个词又记牢了" else "明天来修补这 ${words.size} 个词", style = pixelStyle(12f, C.Sub))

@@ -2,6 +2,7 @@ package com.babel.tower.data
 
 import android.content.Context
 import android.speech.tts.TextToSpeech
+import com.babel.core.stripHtml
 import java.util.Locale
 
 /** Reads target-language text aloud with the system TTS engine (offline voices if installed). */
