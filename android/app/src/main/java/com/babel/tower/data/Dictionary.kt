@@ -1,286 +1,141 @@
 package com.babel.tower.data
 
-import android.content.Context
+import android.database.Cursor
+import com.babel.core.JapaneseText
+import com.babel.core.Latin
+import com.babel.core.Phrase
+import com.babel.core.PhraseDef
+import com.babel.core.PhraseFinder
+import com.babel.core.TextMap
+import com.babel.core.WordIndex
+import com.babel.core.rows
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.JsonArray
-import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.JsonPrimitive
 
-data class DictEntry(
-    val word: String,
-    val reading: String,
-    val senses: List<Pair<String, String>>,
-    val examples: List<Pair<String, String>>,
-    val note: String,
-    val tag: String = "",
-    val col: String = "",
-) {
-    val meaning: String get() = senses.joinToString("；") { it.second }
-}
-
-private val LATIN = Regex("\\p{L}+(?:['’-]\\p{L}+)*")
 private val JA_FUNC = mapOf(
     "は" to "提示主题（读 wa）", "が" to "提示主语；表示转折“但是”", "を" to "提示宾语", "に" to "表示时间、地点、对象、目的", "で" to "表示动作地点、手段、原因",
     "と" to "和；引用内容；如果", "も" to "也；连……都", "の" to "的；名词化", "へ" to "表示方向（读 e）", "や" to "……和……等（列举）", "から" to "从；因为",
     "まで" to "到……为止", "より" to "比；从", "か" to "表示疑问；或者", "ね" to "句末，求同感", "よ" to "句末，提醒、告知", "ば" to "如果……（假定）",
-    "ので" to "因为（客观原因）", "のに" to "却；明明……", "けど" to "但是", "けれど" to "但是", "が、" to "但是", "て" to "连接动作（て形）", "し" to "而且（并列理由）",
+    "ので" to "因为（客观原因）", "のに" to "却；明明……", "けど" to "但是", "けれど" to "但是", "て" to "连接动作（て形）", "し" to "而且（并列理由）",
     "だけ" to "只；仅", "しか" to "只（后接否定）", "ほど" to "程度；越……越", "くらい" to "大约；程度", "ぐらい" to "大约；程度", "など" to "等等", "って" to "（口语）引用；说是",
 )
-private val PARTICLES = setOf("up", "down", "out", "off", "over", "away", "back", "through", "around", "along", "into", "apart", "aside", "forward")
-private val FUNC_START = setOf("in", "on", "at", "by", "for", "with", "as", "of", "to", "from", "under", "out", "ahead", "instead", "according", "due", "so", "such", "even", "no", "all")
 
-/** Word lists: ja/words.json, es/words.json, data/words.json (English). Loaded once per language. */
-class Dictionary(context: Context) {
-    private val assets = context.applicationContext.assets
+/**
+ * Word lists and dictionaries in content.db. Two layers per language: the word list the word books teach from (`lex`,
+ * with examples) and the full dictionary behind it (`dict`). Everything is looked up on disk; only what cutting a text
+ * into words needs is held in memory, from [prepare] on.
+ */
+class Dictionary(private val content: ContentDb) {
     private val mutex = Mutex()
-    private val cache = HashMap<String, List<DictEntry>>()
-    private val byWord = HashMap<String, Map<String, DictEntry>>()
-    private val full = FullDict(assets)
-    private val phraseLists = HashMap<String, List<PhraseDef>>()
-    private val bookLists = HashMap<String, Map<String, List<String>>>()
+    private val books = HashMap<String, Map<String, List<String>>>()
+    private val phrases = HashMap<String, PhraseFinder>()
+    private var japanese: JapaneseText? = null
 
-    /** The word books of a language (words.json "books"): book id → words in learning order. */
-    suspend fun books(lang: String): Map<String, List<String>> { entries(lang); return bookLists[lang].orEmpty() }
-
-    private class PhraseDef(val parts: List<String>, val base: String, val zh: String, val verb: Boolean, val col: Boolean)
-
-    private fun path(lang: String) = when (lang) {
-        "ja" -> "ja/words.json"
-        "es" -> "es/words.json"
-        else -> "data/words.json"
+    /** The word books of a language: book id → words in learning order. */
+    suspend fun books(lang: String): Map<String, List<String>> = mutex.withLock {
+        books[lang] ?: withContext(Dispatchers.IO) {
+            content.all("SELECT book, word FROM book WHERE lang=? ORDER BY book, ord", lang) { it.getString(0) to it.getString(1) }.groupBy({ it.first }, { it.second })
+        }.also { books[lang] = it }
     }
 
-    suspend fun entries(lang: String): List<DictEntry> = mutex.withLock {
-        cache[lang] ?: withContext(Dispatchers.IO) { load(lang) }.also {
-            cache[lang] = it
-            byWord[lang] = it.associateBy { e -> e.word }
+    /** The word list's own entry for [word]. */
+    suspend fun lookup(lang: String, word: String): DictEntry? = withContext(Dispatchers.IO) { lex(lang, word) }
+
+    /** Many words at once, in the order asked; unknown ones are left out. */
+    suspend fun lookup(lang: String, words: Collection<String>): List<DictEntry> = withContext(Dispatchers.IO) {
+        val found = words.chunked(400).flatMap { part ->
+            content.all("$LEX WHERE lang=? AND word IN (${part.joinToString(",") { "?" }})", lang, *part.toTypedArray(), row = ::lexRow)
+        }.associateBy { it.word }
+        words.mapNotNull { found[it] }
+    }
+
+    /** Gets ready to cut texts of [lang] into words. */
+    suspend fun prepare(lang: String) = mutex.withLock {
+        if (lang in phrases) return@withLock
+        withContext(Dispatchers.IO) {
+            if (lang == "ja") japanese = JapaneseText(WordIndex(content.blob("ja.index")))
+            phrases[lang] = PhraseFinder(content.all("SELECT head, pattern, base, zh, bends, col FROM phrase WHERE lang=?", lang) {
+                PhraseDef(it.getString(0), it.getString(1), it.getString(2), it.getString(3), it.getInt(4) == 1, it.getInt(5) == 1)
+            })
         }
     }
 
-    suspend fun lookup(lang: String, word: String): DictEntry? {
-        entries(lang)
-        return byWord[lang]?.get(word)
+    /** Splits [text] into dictionary words and finds the set phrases in it. */
+    suspend fun textMap(lang: String, text: String): TextMap {
+        prepare(lang)
+        val finder = phrases.getValue(lang)
+        if (lang == "ja") return withContext(Dispatchers.Default) { TextMap(text, japanese!!.words(text), finder.japanese(text)) }
+        return withContext(Dispatchers.IO) {
+            val toks = Latin.words(text)
+            val bases = HashMap<String, Collection<String>>()
+            TextMap(text, toks, finder.latin(text, toks) { w -> bases.getOrPut(w) { if (lang == "es") Latin.spanish(w, ::verbs).keys else Latin.english(w) } })
+        }
     }
 
-    /**
-     * The dictionary word under [offset] in [text] (word list must be loaded with [entries] first).
-     * Japanese: longest word in the list covering the position; Spanish/English: the letters around it,
-     * with simple inflection endings stripped.
-     */
-    fun wordAt(lang: String, text: String, offset: Int): Pair<IntRange, DictEntry?>? {
-        val map = byWord[lang] ?: return null
-        if (offset !in text.indices) return null
-        if (lang == "ja") {
-            var best: Pair<IntRange, DictEntry>? = null
-            for (start in maxOf(0, offset - 7)..offset) {
-                for (end in minOf(text.length, start + 8) downTo offset + 1) {
-                    val w = text.substring(start, end)
-                    val e = map[w] ?: continue
-                    if (best == null || w.length > best.first.count()) best = (start until end) to e
-                    break
+    /** The entry for a word in a text: the word list first, then the full dictionary, with inflections undone. */
+    suspend fun find(lang: String, surface: String, base: String = surface, why: String = ""): DictEntry? {
+        if (lang == "ja") prepare(lang)
+        return withContext(Dispatchers.IO) {
+            when (lang) {
+                "ja" -> {
+                    lex(lang, surface)?.takeIf { base == surface }?.let { return@withContext it }
+                    JA_FUNC[surface]?.let { return@withContext DictEntry(surface, "", listOf("助词" to it), emptyList(), "") }
+                    if (surface.length == 1 && JapaneseText.isHiragana(surface[0])) return@withContext null
+                    val (b, how) = if (base != surface) base to why else japanese!!.base(surface) ?: (surface to "")
+                    val e = lex(lang, b) ?: lex(lang, surface) ?: full(lang, b) ?: full(lang, surface)
+                    e?.because(if (e.word != surface && how.isNotEmpty()) "$surface：$how" else "")
                 }
-            }
-            return best ?: if (text[offset].isLetter()) (offset..offset) to null else null
-        }
-        if (!text[offset].isLetter()) return null
-        var a = offset; var b = offset
-        while (a > 0 && (text[a - 1].isLetter() || text[a - 1] == '\'')) a--
-        while (b < text.length - 1 && (text[b + 1].isLetter() || text[b + 1] == '\'')) b++
-        val w = text.substring(a, b + 1).lowercase().trim('\'')
-        val tries = listOf(w, w.removeSuffix("s"), w.removeSuffix("es"), w.removeSuffix("ed"), w.removeSuffix("d"),
-            w.removeSuffix("ing"), w.removeSuffix("ing") + "e", w.removeSuffix("ly"), w.removeSuffix("ies") + "y", w.removeSuffix("ied") + "y")
-        return (a..b) to tries.firstNotNullOfOrNull { map[it] }
-    }
-
-    /** Course word list plus the full dictionary indexes a language needs for reading. */
-    suspend fun prepare(lang: String) {
-        val list = entries(lang)
-        withContext(Dispatchers.IO) { if (lang == "ja") full.jaYomi(list.map { it.word }) }
-    }
-
-    /** Splits [text] into dictionary words and finds the set phrases in it. Call [prepare] first. */
-    suspend fun textMap(lang: String, text: String): TextMap = withContext(Dispatchers.Default) {
-        if (lang == "ja") TextMap(text, jaToks(text), jaPhrases(text)) else {
-            val toks = LATIN.findAll(text).map { Tok(it.range.first, it.range.last + 1, it.value.lowercase()) }.toList()
-            TextMap(text, toks, latinPhrases(lang, text, toks))
-        }
-    }
-
-    /** The entry for a word in a text: course word list first, then the full dictionary, with inflections undone. */
-    suspend fun find(lang: String, surface: String, base: String = surface, why: String = ""): DictEntry? = withContext(Dispatchers.IO) {
-        val lex = byWord[lang].orEmpty()
-        when (lang) {
-            "ja" -> {
-                JA_FUNC[surface]?.let { g -> if (lex[surface] == null) return@withContext DictEntry(surface, "", listOf("助词" to g), emptyList(), "") }
-                if (surface.length == 1 && surface[0] in '\u3041'..'\u3096' && lex[surface] == null) return@withContext null
-                val e = lex[base] ?: lex[surface] ?: full.jaEntries(base, "") ?: full.jaEntries(surface, "")
-                    ?: full.jaScan(surface, 0, surface.length)?.takeIf { it.end == surface.length }?.let { t -> lex[t.base] ?: full.jaEntries(t.base, "") }
-                e?.withWhy(if (e.word != surface && why.isNotEmpty()) "$surface：$why" else "")
-            }
-            "es" -> {
-                for ((c, how) in full.esCands(surface)) {
-                    val e = lex[c] ?: full.esEntry(c) ?: continue
-                    return@withContext e.withWhy(if (c != surface.lowercase() && how.isNotEmpty()) "$surface：$how" else "")
+                "es" -> Latin.spanish(surface, ::verbs).firstNotNullOfOrNull { (c, how) ->
+                    (lex(lang, c) ?: full(lang, c))?.because(if (c != surface.lowercase() && how.isNotEmpty()) "$surface：$how" else "")
                 }
-                null
-            }
-            else -> {
-                for (c in full.enCands(surface)) {
-                    lex[c]?.let { return@withContext it }
-                    when (val raw = full.enRaw(c)) {
-                        is JsonPrimitive -> { val t = raw.content; return@withContext lex[t] ?: full.enEntry(t) }
-                        is JsonArray -> {
-                            val b = raw.getOrNull(2).str().orEmpty()
-                            return@withContext (if (b.isNotEmpty() && b != c) lex[b] else null) ?: full.enEntry(c)
-                        }
-                        else -> {}
-                    }
-                }
-                null
+                else -> Latin.english(surface).firstNotNullOfOrNull { c -> lex(lang, c) ?: full(lang, c) }
             }
         }
     }
 
-    /** A phrase as an entry: the course word list's own entry when it has one. */
-    fun phraseEntry(lang: String, p: Phrase): DictEntry =
-        byWord[lang]?.get(p.base) ?: DictEntry(p.base, "", listOf((if (p.col) "搭配" else "短语") to p.zh), emptyList(), "")
+    /** A phrase as an entry: the word list's own when it has one. */
+    suspend fun phraseEntry(lang: String, p: Phrase): DictEntry =
+        lookup(lang, p.base) ?: DictEntry(p.base, "", listOf((if (p.col) "搭配" else "短语") to p.zh), emptyList(), "")
 
-    private fun DictEntry.withWhy(w: String) = if (w.isEmpty()) this else copy(note = listOf(w, note).filter { it.isNotBlank() }.joinToString(" · "))
-
-    private fun jaToks(text: String): List<Tok> {
-        val out = ArrayList<Tok>()
-        val bi = java.text.BreakIterator.getWordInstance(java.util.Locale.JAPANESE).apply { setText(text) }
-        var i = 0
-        while (i < text.length) {
-            val ch = text[i]
-            if (!ch.isLetterOrDigit()) { i++; continue }
-            var m = full.jaScan(text, i)
-            if (m != null && m.end - m.start < 2 && !isKanji(text[i])) m = null
-            if (m != null) { out += m; i = m.end; continue }
-            val end = bi.following(i).let { if (it == java.text.BreakIterator.DONE || it <= i) i + 1 else it }
-            out += Tok(i, end, text.substring(i, end))
-            i = end
-        }
-        return out
-    }
-
-    private fun isKanji(c: Char) = c in '\u4e00'..'\u9fff' || c == '々' || c in '\u3400'..'\u4dbf'
-
-    private fun jaPhrases(text: String): List<Phrase> {
-        val out = ArrayList<Phrase>()
-        fun pat(w0: String): Regex? {
-            val w = w0.removePrefix("〜").replace(Regex("^[をがにでとはもの]"), "").trim()
-            if (w.length < 3) return null
-            val endV = w.last() in "うくぐすつぬぶむるい" && w.any(::isKanji)
-            return Regex(Regex.escape(if (endV) w.dropLast(1) else w) + if (endV) "[ぁ-ゖ]{0,4}" else "")
-        }
-        fun firstZh(e: DictEntry) = e.senses.firstOrNull()?.second.orEmpty()
-        val all = cache["ja"].orEmpty()
-        for (e in all) {
-            if (!(e.tag.contains("慣用句") || e.tag.contains("諺")) || e.word.none(::isKanji)) continue
-            val re = pat(e.word) ?: continue
-            re.findAll(text).forEach { out += Phrase(it.range.first, it.range.last + 1, e.word, firstZh(e), false) }
-        }
-        for (e in all) {
-            if (Regex("慣用句|諺|四字熟語|オノマトペ").containsMatchIn(e.tag) || e.col.isBlank()) continue
-            val w = e.word
-            val stem = if (w.last() in '\u3041'..'\u3096' && w.any(::isKanji)) w.dropLast(1) else w
-            if (stem.length < 2 || !text.contains(stem)) continue
-            for (c in e.col.split('、', ',').map { it.trim() }.filter { it.length >= 3 && it.contains(stem) }) {
-                val re = pat(c) ?: continue
-                re.findAll(text).forEach { out += Phrase(it.range.first, it.range.last + 1, c.removePrefix("〜").replace(Regex("^[をがにでとはもの]"), ""), "$w：${firstZh(e)}", true) }
-            }
-        }
-        return out.distinctBy { it.start to it.end }
-    }
-
-    private fun phraseDefs(lang: String): List<PhraseDef> = phraseLists.getOrPut(lang) {
-        val lex = byWord[lang].orEmpty()
-        val keys = LinkedHashSet<String>()
-        lex.keys.filter { it.contains(' ') && it.length <= 40 && !it.contains('(') }.forEach { keys += it }
-        if (lang == "en") keys += full.enPhrases()
-        keys.mapNotNull { k ->
-            val parts = k.lowercase().split(' ').map { it.trim('¿', '?', '¡', '!', '.', ',') }.filter { it.isNotEmpty() }
-            if (parts.size < 2) return@mapNotNull null
-            val e = lex[k] ?: if (lang == "en") full.enEntry(k) else null
-            val zh = e?.senses?.firstOrNull()?.second?.replace(Regex("^([a-z]+\\.\\s*)+"), "").orEmpty()
-            val head = parts[0]
-            val verb = if (lang == "es") head.matches(Regex(".*(ar|er|ir|ír|arse|erse|irse)$"))
-            else head == "be" || head in full.irrRev.values || lex[head]?.senses?.any { it.first.startsWith("v") || it.first.contains("动") } == true ||
-                full.enEntry(head)?.senses?.any { it.first == "v." } == true
-            val p = if (head == "be") parts.drop(1) else parts
-            val col = lang == "en" && !(p.firstOrNull() in FUNC_START || (verb && p.getOrNull(1) in PARTICLES))
-            PhraseDef(parts, e?.word ?: k, zh, verb, col)
-        }
-    }
-
-    private fun latinPhrases(lang: String, text: String, toks: List<Tok>): List<Phrase> {
-        val defs = phraseDefs(lang)
-        val byHead = defs.groupBy { it.parts[0] }
-        val out = ArrayList<Phrase>()
-        for (i in toks.indices) {
-            val t = toks[i].base
-            val cands = if (lang == "es") full.esCands(t).map { it.first } else full.enCands(t)
-            for (c in cands) for (d in byHead[c].orEmpty()) {
-                if (c != t && !d.verb) continue
-                var ok = true
-                for (k in 1 until d.parts.size) {
-                    val nx = toks.getOrNull(i + k)
-                    if (nx == null || nx.base != d.parts[k] || text.substring(toks[i + k - 1].end, nx.start).isNotBlank()) { ok = false; break }
-                }
-                if (ok) out += Phrase(toks[i].start, toks[i + d.parts.size - 1].end, d.base, d.zh, d.col)
-            }
-        }
-        return out.distinctBy { it.start to it.end }
-    }
-
-    suspend fun search(lang: String, query: String, limit: Int = 100): List<DictEntry> {
+    /** Words matching what was typed: the word itself, words starting with it, then words containing it or meaning it. */
+    suspend fun search(lang: String, query: String, limit: Int = 100): List<DictEntry> = withContext(Dispatchers.IO) {
         val q = query.trim().lowercase()
-        val all = entries(lang)
-        if (q.isEmpty()) return all.take(30)
-        return withContext(Dispatchers.Default) {
-            val exact = ArrayList<DictEntry>()
-            val prefix = ArrayList<DictEntry>()
-            val contains = ArrayList<DictEntry>()
-            for (e in all) {
-                val w = e.word.lowercase()
-                val r = e.reading.lowercase()
-                when {
-                    w == q || r == q -> exact += e
-                    w.startsWith(q) || r.startsWith(q) -> prefix += e
-                    contains.size < limit && (w.contains(q) || e.meaning.contains(q)) -> contains += e
-                }
-            }
-            (exact + prefix.sortedBy { it.word.length } + contains).take(limit)
-        }
+        if (q.isEmpty()) return@withContext content.all("$LEX WHERE lang=? ORDER BY ord LIMIT 30", lang, row = ::lexRow)
+        val like = q.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+        val out = LinkedHashMap<String, DictEntry>()
+        content.all(
+            "$LEX WHERE lang=?1 AND (word LIKE ?2 ESCAPE '\\' OR reading LIKE ?2 ESCAPE '\\' OR senses LIKE ?2 ESCAPE '\\') " +
+                "ORDER BY CASE WHEN lower(word)=?3 OR reading=?3 THEN 0 WHEN word LIKE ?4 ESCAPE '\\' OR reading LIKE ?4 ESCAPE '\\' THEN 1 ELSE 2 END, length(word), ord LIMIT $limit",
+            lang, "%$like%", q, "$like%", row = ::lexRow,
+        ).forEach { out[it.word] = it }
+        // the full dictionary by its beginning, which its key finds directly
+        if (out.size < limit) content.all("SELECT word, reading, senses, base FROM dict WHERE lang=? AND word>=? AND word<? AND senses<>'[]' ORDER BY length(word), word LIMIT ${limit - out.size}",
+            lang, q, q + "\uffff", row = ::dictRow).forEach { out.putIfAbsent(it.word, it) }
+        out.values.sortedBy { if (it.word.lowercase() == q) 0 else 1 }
     }
 
-    private fun load(lang: String): List<DictEntry> = runCatching {
-        val text = assets.open(path(lang)).use { it.readBytes().toString(Charsets.UTF_8) }
-        val root = Json.parseToJsonElement(text) as JsonObject
-        (root.obj("books"))?.let { b -> bookLists[lang] = b.mapValues { (_, v) -> v.strList() } }
-        val e = root.obj("e") ?: return emptyList()
-        e.mapNotNull { (word, v) ->
-            val a = v as? JsonArray ?: return@mapNotNull null
-            val reading = Langs.displayReading(lang, a.getOrNull(0).str().orEmpty())
-            val senses = (a.getOrNull(1) as? JsonArray)?.mapNotNull { s ->
-                val row = s.strList()
-                when (row.size) {
-                    0 -> null
-                    1 -> "" to row[0]
-                    else -> row[0] to row[1]
-                }
-            } ?: emptyList()
-            val ex = (a.getOrNull(2) as? JsonArray)?.mapNotNull { x ->
-                val row = positional(x)
-                if (row.isEmpty() || row[0].isBlank()) null else row[0] to row.getOrElse(1) { "" }
-            } ?: emptyList()
-            val note = a.drop(3).mapNotNull { it.str()?.takeIf { s -> s.isNotBlank() && s.length > 2 } }.joinToString(" · ")
-            DictEntry(word, reading, senses, ex, note, a.getOrNull(3).str().orEmpty(), a.getOrNull(4).str().orEmpty())
-        }
-    }.getOrElse { emptyList() }
+    // --------------------------------------------------------------------------------------------------------- rows
+
+    private fun lex(lang: String, w: String) = content.one("$LEX WHERE lang=? AND word=?", lang, w, row = ::lexRow)
+
+    /** An entry of the full dictionary; one that only points to its base form gives the base form. */
+    private fun full(lang: String, w: String): DictEntry? {
+        val (e, base) = content.one("SELECT word, reading, senses, base FROM dict WHERE lang=? AND word=?", lang, w) { dictRow(it) to it.getString(3) } ?: return null
+        val b = if (base.isEmpty()) null else lex(lang, base) ?: if (e.senses.isEmpty()) content.one("SELECT word, reading, senses, base FROM dict WHERE lang=? AND word=?", lang, base, row = ::dictRow) else null
+        return b ?: e.takeIf { it.senses.isNotEmpty() }
+    }
+
+    private fun verbs(form: String) = content.all("SELECT base, why FROM form WHERE lang='es' AND form=?", form) { it.getString(0) to it.getString(1) }
+
+    private fun DictEntry.because(w: String) = if (w.isEmpty()) this else copy(note = listOf(w, note).filter { it.isNotBlank() }.joinToString(" · "))
+
+    private companion object {
+        const val LEX = "SELECT word, reading, senses, ex, note, tag, col FROM lex"
+        fun pairs(json: String) = Json.parseToJsonElement(json).rows().map { it[0] to it.getOrElse(1) { "" } }
+        fun lexRow(c: Cursor) = DictEntry(c.getString(0), c.getString(1), pairs(c.getString(2)), pairs(c.getString(3)), c.getString(4), c.getString(5), c.getString(6))
+        fun dictRow(c: Cursor) = DictEntry(c.getString(0), c.getString(1), pairs(c.getString(2)), emptyList(), "")
+    }
 }

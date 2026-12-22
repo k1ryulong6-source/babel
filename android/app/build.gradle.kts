@@ -12,8 +12,8 @@ android {
         applicationId = "com.babel.tower"
         minSdk = 26
         targetSdk = 35
-        versionCode = 6
-        versionName = "0.6"
+        versionCode = 7
+        versionName = "0.7"
         // phones only: the on-device translator ships a native library per ABI
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }
@@ -37,6 +37,9 @@ android {
         compose = true
     }
 
+    // tables of ciphers no PDF uses, brought in by the PDF reader
+    packaging { resources.excludes += setOf("org/bouncycastle/pqc/crypto/picnic/**", "org/bouncycastle/pqc/crypto/sike/**") }
+
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
@@ -45,7 +48,23 @@ android {
     }
 }
 
+// The course and the dictionaries, compiled from the sources at the repository root into one database (see tools/build_content.py).
+val content = layout.buildDirectory.dir("generated/content")
+val buildContent by tasks.registering(Exec::class) {
+    val repo = rootProject.layout.projectDirectory.dir("..")
+    description = "Compiles curriculum_v3/ and the word lists into content.db"
+    inputs.files(repo.file("tools/build_content.py"), repo.file("data/words.json"), repo.file("data/en_phrases.txt"), repo.file("es/words.json"), repo.file("es/conj.json"), repo.file("ja/words.json"), repo.file("ja/yomi.txt"))
+    inputs.files(fileTree(repo.dir("tools/content")) { include("*.py") }, fileTree(repo.dir("curriculum_v3")) { include("**/*.json") },
+        fileTree(repo.dir("ja/d")), fileTree(repo.dir("ja/z")), fileTree(repo.dir("es/dict")), fileTree(repo.dir("dict")))
+    outputs.dir(content)
+    workingDir(repo)
+    commandLine("python3", "tools/build_content.py", "--out", content.get().file("content.db").asFile.absolutePath)
+}
+android.sourceSets["main"].assets.srcDir(content)
+tasks.named("preBuild") { dependsOn(buildContent) }
+
 dependencies {
+    implementation(project(":core"))
     val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
     implementation(composeBom)
 

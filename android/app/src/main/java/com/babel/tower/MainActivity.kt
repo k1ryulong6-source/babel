@@ -3,22 +3,26 @@ package com.babel.tower
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.os.SystemClock
 import android.provider.OpenableColumns
 import com.babel.tower.ui.Incoming
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
 import com.babel.tower.ui.AppModel
 import com.babel.tower.ui.BabelApp
 
 class MainActivity : ComponentActivity() {
-    private lateinit var model: AppModel
+    private val model: AppModel by viewModels { viewModelFactory { initializer { AppModel(applicationContext) } } }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        model = AppModel(this)
-        take(intent)
+        // a recreated activity gets its old intent again: what it shared was imported the first time
+        if (savedInstanceState == null) take(intent)
         setContent { BabelApp(model) }
     }
 
@@ -44,11 +48,8 @@ class MainActivity : ComponentActivity() {
         contentResolver.query(u, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c -> if (c.moveToFirst()) c.getString(0) else null }
     }.getOrNull() ?: u.lastPathSegment?.substringAfterLast('/') ?: "book"
 
-    override fun onStart() { super.onStart(); if (::model.isInitialized) model.music.resume() }
-    override fun onStop() { super.onStop(); model.music.pause() }
+    override fun onUserInteraction() { super.onUserInteraction(); model.touched = SystemClock.elapsedRealtime() }
 
-    override fun onDestroy() {
-        super.onDestroy()
-        if (isFinishing) { model.speaker.shutdown(); model.sfx.release() }
-    }
+    override fun onStart() { super.onStart(); model.inFront = true; model.touched = SystemClock.elapsedRealtime(); model.music.resume() }
+    override fun onStop() { super.onStop(); model.inFront = false; model.music.pause() }
 }

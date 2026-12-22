@@ -55,7 +55,7 @@ private const val FH = 38
 private const val CTOP = 18
 
 /** A storey whose lessons are not written yet: shown under a tarpaulin, closed. */
-val UnitInfo.closed get() = file == null
+val UnitInfo.closed get() = !ready
 
 /** Where each lesson stands: 0 todo, 1 laid, 2 cracked, 3 next, 4 put off. */
 private fun lessonState(model: AppModel, u: UnitInfo, i: Int, cracked: Set<String>, next: Pair<UnitInfo, Int>?): Int {
@@ -274,16 +274,17 @@ private fun MiniBrick(st: Int, br: List<Color>) {
 @Composable
 private fun FloorSheet(model: AppModel, u: UnitInfo, no: Int, cracked: Set<String>, next: Pair<UnitInfo, Int>?, onClose: () -> Unit, onLesson: (UnitInfo, Int) -> Unit) {
     var lessons by remember(u) { mutableStateOf<List<Lesson>>(emptyList()) }
-    LaunchedEffect(u) { lessons = model.repo.loadUnit(u)?.lessons.orEmpty() }
+    LaunchedEffect(u) { lessons = model.repo.loadUnit(u).lessons }
     val br = (TowerWorld.BR[u.lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
     HydraulicSheet(onClose) { close ->
         Text("第 $no 层 · ${u.title}", style = pixelStyle(15f))
         if (u.goal.isNotBlank()) { Spacer(Modifier.height(up(2))); Text(u.goal, style = bodyStyle(12f, C.Sub), maxLines = 3, overflow = TextOverflow.Ellipsis) }
         Spacer(Modifier.height(up(5)))
-        for (i in 0 until u.n) {
+        if (!u.ready) Text("这一层的课还在写，写好后会随更新上线。", style = bodyStyle(13f, C.Sub))
+        else for (i in 0 until u.n) {
             val st = lessonState(model, u, i, cracked, next)
             val title = lessons.getOrNull(i)?.title ?: "第 ${i + 1} 课"
-            PixelButton({ close { onLesson(u, i) } }, Modifier.fillMaxWidth().heightIn(min = up(26)).padding(bottom = up(2)), pal = if (st == 3) Pal.Orange else Pal.Cream) {
+            PixelButton({ close { onLesson(u, i) } }, Modifier.fillMaxWidth().heightIn(min = up(26)).padding(bottom = up(2)), pal = if (st == 3) Pal.Orange else Pal.Cream, enabled = u.ready) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     MiniBrick(st, br)
                     Spacer(Modifier.width(up(4)))

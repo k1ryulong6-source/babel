@@ -1,6 +1,20 @@
 # babel
 BABEL Language learing app
 
+## 文档
+
+- [`docs/HANDOFF.md`](docs/HANDOFF.md)：课程编写的工作流程、进度和质量标准（写新单元前先读）。
+- [`curriculum/README.md`](curriculum/README.md)：课纲和单元文件的数据格式。
+- [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md)：安卓 app 用的课程数据库 content.db 怎么编译、长什么样。
+- [`docs/LEXICON.md`](docs/LEXICON.md)：词库扩充（补例句、加新词）的任务说明，可交给 DeepSeek 等做；配套脚本 `tools/deepseek_lexicon.py`、`tools/lexicon_merge.py`。
+- [`docs/QUESTION_BANK.md`](docs/QUESTION_BANK.md)：单元题库（每单元追加练习题）的出题说明，可交给 WorkBuddy / DeepSeek 做；配套脚本 `tools/bank_brief.py`、`tools/bank_merge.py`。
+- [`docs/INTERMISSION_IMPORT.md`](docs/INTERMISSION_IMPORT.md)：幕间休息新闻导入的联动协议。
+
+## 安卓 app
+
+`android/` 里有两个模块：`core` 是纯 Kotlin 的学习算法（课程格式、判题、FSRS 记忆调度、课时流程、日语和西英语词形还原），不依赖安卓，可以在电脑上直接测；`app` 是界面和数据存储。
+打包：`cd android && gradle :app:assembleDebug`，需要 Python 3 和 Android SDK 35。学习记录存在手机的 `babel.db`，课程和词库在只读的 `content.db`。
+
 ## 监工学习计划
 
 - 首页左上角「今日任务」：三门语言统一排课的当天清单（复习 + 欠债 + 主课课时 / 单元测验 / 回炉）。
@@ -10,6 +24,7 @@ BABEL Language learing app
 ## 工具
 
 - `python3 tools/check_curriculum.py`：检查课纲（课时 id、词条与语法课引用、题目格式）。
+- `python3 tools/build_content.py --check`：检查 `curriculum_v3/` 能不能编译进安卓 app（格式见 `docs/CONTENT_FORMAT.md`）。
 - `python3 tools/update_manifest.py`：改了数据文件或 index.html 后运行，重算 `files.json` / `sw.js` 的文件哈希和 BUILD 号，App 版才会更新缓存。
 
 ## 日语词典：导入日中词典
@@ -34,3 +49,7 @@ BABEL Language learing app
 英/日/西语沿用原有词典和复习系统。法/葡/中文仅原文阅读，暂无本地词典/复习；可用已配置的巴别塔AI主动查词。存档仍保存在原有IndexedDB/可选云端，导出存档包含导入文章。
 
 跨项目接口与开发约定见[联动协议](docs/INTERMISSION_IMPORT.md)。验证：`node --test tests/intermission.test.js`，改脚本后继续运行`python tools/update_manifest.py`更新PWA缓存。
+
+## 西语查词词典
+
+`es/dict/` 是西语查词词典（3 万词目标，中文释义），说明见 [docs/DICTIONARY.md](docs/DICTIONARY.md)。词表和英文参考释义来自 [Wiktionary](https://en.wiktionary.org/)（经 [kaikki.org](https://kaikki.org/) 抽取），词频来自 [wordfreq](https://github.com/rspeer/wordfreq)，两者许可证都是 **CC BY-SA 4.0**；中文释义由 AI 起草、人工抽查。本目录按 CC BY-SA 4.0 提供。

@@ -30,10 +30,17 @@ data class Job(val done: Int, val total: Int) {
 /** What the home plaque and the words page show about today. [quizzes] = the course's own review questions that are due. */
 data class Today(val minutes: Int, val goal: Int, val streak: Int, val lesson: Job, val repairs: Job, val quizzes: Job, val news: Job)
 
-/** Today as far as the current [com.babel.tower.data.Progress] can tell (minutes, streak and course quizzes come with the new core). */
+/** Minutes a day the course is planned for. */
+private const val DAY_GOAL = 40
+
+/** Today in the language being learned; the minutes and the days in a row count every language. */
 fun todayOf(model: AppModel): Today {
     val p = model.progress
-    return Today(0, 40, 0, Job(0, 1), Job(0, p.dueCards(p.lang).size), Job(0, 0), Job(p.learnedToday(p.lang), p.newPerDay))
+    val d = p.day(p.lang)
+    return Today(
+        p.minutesToday, DAY_GOAL, p.streak, Job(d.lessons, maxOf(1, d.lessons)), Job(d.reviews, d.reviews + p.dueCards(p.lang).size),
+        Job(d.recalls, d.recalls + p.dueRecalls(p.lang).size), Job(p.learnedToday(p.lang), p.newPerDay),
+    )
 }
 
 /** A row of [n] small bricks on a dark slot, [f] of them laid: the app's progress bar. */
@@ -105,7 +112,7 @@ fun JobLine(stamp: String, color: Color, label: String, j: Job, bar: List<Color>
             Column(Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.Bottom) {
                     Text(label, style = pixelStyle(13f), modifier = Modifier.weight(1f))
-                    Text("${j.done}/${j.total}", style = pixelStyle(12f, C.Sub))
+                    Text("${j.done}/${j.total}" + if (onClick != null) " ›" else "", style = pixelStyle(12f, C.Sub))
                 }
                 Spacer(Modifier.height(up(2)))
                 BrickBar(if (j.total == 0) 1f else j.done / j.total.toFloat(), Modifier.fillMaxWidth(), n = 12, colors = bar, wait = 380 + order * 130)

@@ -32,31 +32,14 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.boundsInRoot
 import androidx.compose.ui.layout.onGloballyPositioned
 import kotlinx.coroutines.delay
-import com.babel.tower.data.Lesson
-import com.babel.tower.data.ReviewCard
+import com.babel.core.LessonDoc
+import com.babel.core.LessonResult
 import com.babel.tower.data.UnitInfo
-import com.babel.tower.data.strList
-
-/** Builds the review cards for a finished lesson from its core words (meaning snapshot from the word list). */
-suspend fun cardsFor(model: AppModel, unit: UnitInfo, lesson: Lesson): List<ReviewCard> {
-    val today = model.progress.today()
-    return lesson.raw["core"].strList().map { w ->
-        val e = model.dict.lookup(unit.lang, w)
-        ReviewCard(
-            word = w, lang = unit.lang, lessonId = lesson.id, reading = e?.reading.orEmpty(), meaning = e?.meaning.orEmpty(),
-            example = e?.examples?.firstOrNull()?.first.orEmpty(), exampleZh = e?.examples?.firstOrNull()?.second.orEmpty(),
-            level = 0, due = today + 1,
-        )
-    }
-}
-
-/** How the lesson went: minutes spent, questions right of all asked. */
-data class DoneStats(val minutes: Int, val right: Int, val total: Int)
 
 /** The lesson's brick is hoisted by the crane and laid into the floor under construction; it stays there. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Unit, animate: Boolean = true, stats: DoneStats? = null) {
+fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: LessonDoc, onBack: () -> Unit, animate: Boolean = true, result: LessonResult? = null) {
     // a lesson learned again (e.g. a cracked brick from the course page) is a repair, not a new brick
     val wasDone = remember { lesson.id in model.progress.done }
     val wasCracked = remember { lesson.id in model.progress.crackedLessons(unit.lang) }
@@ -70,9 +53,8 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
     val stage = remember { stageFor(model, unit.lang, if (animate || wasDone) before else before + lesson.id, focus = unit) }
     remember(world) { world.site = true; world.anchor = 172.0; world.set(stage); world.onLaid = { finished = true }; 0 }
     LaunchedEffect(lesson.id) {
-        val cards = cardsFor(model, unit, lesson)
-        words = cards.map { it.word }
-        if (!wasDone) model.progress.completeLesson(lesson.id, cards) else model.progress.repairLesson(lesson.id)
+        words = lesson.words.map { it.word }
+        if (!wasDone) model.progress.completeLesson(lesson.id, model.cardsFor(lesson), result) else model.progress.repairLesson(lesson.id)
     }
     // the foreman on the scaffold has the last word
     val fx = LocalFx.current
@@ -107,11 +89,11 @@ fun DoneScreen(model: AppModel, unit: UnitInfo, lesson: Lesson, onBack: () -> Un
                                     Brick(if (i == slot) BrickState.Next else if (isDone) BrickState.Done else BrickState.Todo, 17, 9, colors = bc, modifier = Modifier.arrive(i, wait = 240 + if (i == slot) 380 else 0, from = -16f))
                                 }
                             }
-                            stats?.let {
+                            result?.takeIf { it.total > 0 }?.let {
                                 Spacer(Modifier.height(up(7)))
                                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(up(4))) {
-                                    Stat("${countUp(it.minutes, 620)}", "分钟", Color(0xFF4F7BD8), Modifier.weight(1f).popIn(0, wait = 560))
-                                    Stat("${countUp(it.right, 760)}/${it.total}", "答对", Color(0xFF3E9A4E), Modifier.weight(1f).popIn(2, wait = 560))
+                                    Stat("${countUp((it.seconds + 30) / 60, 620)}", "分钟", Color(0xFF4F7BD8), Modifier.weight(1f).popIn(0, wait = 560))
+                                    Stat("${countUp(it.right, 760)}/${it.total}", "一次答对", Color(0xFF3E9A4E), Modifier.weight(1f).popIn(2, wait = 560))
                                     Stat("${countUp(words.size, 900)}", if (wasDone) "词记牢" else "新词", Color(0xFFD9702E), Modifier.weight(1f).popIn(4, wait = 560))
                                 }
                             }

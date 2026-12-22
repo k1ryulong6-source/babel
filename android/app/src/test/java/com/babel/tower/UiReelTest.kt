@@ -14,11 +14,9 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.test.core.app.ApplicationProvider
-import com.babel.tower.data.Lesson
 import com.babel.tower.ui.AppModel
 import com.babel.tower.ui.BabelApp
 import com.babel.tower.ui.DoneScreen
-import com.babel.tower.ui.DoneStats
 import com.babel.tower.ui.HomeScreen
 import com.babel.tower.ui.Job
 import com.babel.tower.ui.LessonScreen
@@ -27,10 +25,6 @@ import com.babel.tower.ui.PixelRoot
 import com.babel.tower.ui.Today
 import com.babel.tower.ui.WordsScreen
 import kotlinx.coroutines.runBlocking
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.JsonArray
-import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.JsonPrimitive
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -58,14 +52,10 @@ class UiReelTest {
     private fun climbed(lang: String = "ja"): AppModel = model(lang).also { m ->
         lay(m, lang, mapOf(0 to all, 1 to all, 2 to all, 3 to listOf(0, 1, 2)))
         val today = m.progress.today(); val u = m.units("ja").first()
-        runBlocking { m.repo.loadUnit(u)!!.lessons.take(3).forEach { l -> m.progress.completeLesson(l.id, com.babel.tower.ui.cardsFor(m, u, l).map { it.copy(due = today) }) } }
+        runBlocking { m.repo.loadUnit(u).lessons.take(3).forEach { l -> m.progress.completeLesson(l.id, m.cardsFor(m.repo.lesson(l.id)!!).map { it.copy(memory = it.memory.copy(due = today)) }) } }
         lay(m, lang, mapOf(3 to listOf(2)))
     }
-    private fun v3(file: String): Lesson {
-        val l = ((Json.parseToJsonElement(javaClass.getResourceAsStream("/v3/$file.json")!!.bufferedReader().readText()) as JsonObject)["lessons"] as JsonArray)[0] as JsonObject
-        fun str(k: String) = (l[k] as JsonPrimitive).content
-        return Lesson(str("id"), str("title"), l)
-    }
+    private fun v3(m: AppModel) = runBlocking { m.repo.lesson("ja.7.1.1")!! }
     private fun set(m: AppModel, content: @Composable () -> Unit) {
         rule.mainClock.autoAdvance = false
         rule.setContent { CompositionLocalProvider(LocalSfx provides m.sfx) { PixelRoot { content() } } }
@@ -98,19 +88,18 @@ class UiReelTest {
 
     private fun lesson(name: String, pick: String, wrong: String? = null) {
         val m = model(); val u = m.units("ja").first()
-        set(m) { LessonScreen(m, u, 0, {}, {}, preset = v3("ja-7-1"), startPage = 8) }
+        set(m) { LessonScreen(m, u, 0, {}, { _, _ -> }, preset = v3(m), startPage = 8) }
         settle(2500)
         val node = rule.onAllNodesWithText(pick, substring = true)[0]; node.performScrollTo(); settle(300)
         record(name, 3.4, mapOf(8 to { node.performClick(); Unit }, 82 to { rule.onNodeWithText("继续").performClick(); Unit }))
     }
     /** Three right in a row: the streak sign. */
     @Test fun combo() {
-        val m = model(); val u = m.units("ja").first(); val l0 = v3("ja-7-1")
-        val l = (l0.raw["steps"] as JsonArray).let { s -> Lesson(l0.id, l0.title, JsonObject(l0.raw + ("steps" to JsonArray(listOf(s[8], s[9], s[14], s[7]))))) }
-        set(m) { LessonScreen(m, u, 0, {}, {}, preset = l, startPage = 0) }
+        val m = model(); val u = m.units("ja").first()
+        val l = v3(m).let { l -> l.copy(steps = listOf(8, 9, 14, 7).map { l.steps[it] }) }
+        set(m) { LessonScreen(m, u, 0, {}, { _, _ -> }, preset = l, startPage = 0) }
         settle(2500)
-        val steps = l.raw["steps"] as JsonArray
-        fun pick(i: Int) { val o = steps[i] as JsonObject; val t = ((o["o"] as JsonArray)[(o["a"] as JsonPrimitive).content.toInt()] as JsonPrimitive).content.replace(Regex("<[^>]+>"), ""); rule.onNodeWithText(t).performClick() }
+        fun pick(i: Int) { val q = (l.steps[i] as com.babel.core.Step.Ask).question; rule.onNodeWithText(q.options[q.right].replace(Regex("<[^>]+>"), "")).performClick() }
         for (i in 0..1) { pick(i); settle(1800); rule.onNodeWithText("继续").performClick(); settle(900) }
         record("combo", 2.4, mapOf(8 to { pick(2) }))
     }
@@ -118,7 +107,7 @@ class UiReelTest {
     @Test fun wrong() = lesson("wrong", "午前中に雨に降られて")
 
     @Test fun words() {
-        val m = climbed(); set(m) { WordsScreen(m, {}, day) }
+        val m = climbed(); set(m) { WordsScreen(m, {}, day = day) }
         val end = System.currentTimeMillis() + 20_000
         while (rule.onAllNodesWithText("N5 入门", substring = true).fetchSemanticsNodes().isEmpty()) { check(System.currentTimeMillis() < end); settle(100) }
         settle(1500); rule.onNodeWithText("开工").performClick()
@@ -135,8 +124,8 @@ class UiReelTest {
         ))
     }
     @Test fun done() {
-        val m = climbed(); val u = m.units("ja")[3]; val l = runBlocking { m.repo.loadUnit(u)!!.lessons[3] }
-        set(m) { DoneScreen(m, u, l, {}, stats = DoneStats(34, 15, 17)) }; settle(400); record("done", 7.0)
+        val m = climbed(); val u = m.units("ja")[3]; val l = runBlocking { m.repo.lesson(m.lessonId(u, 3))!! }
+        set(m) { DoneScreen(m, u, l, {}, result = com.babel.core.LessonResult(15, 17, 34 * 60, emptyMap(), emptyList())) }; settle(400); record("done", 7.0)
     }
     @Test fun today() { val m = climbed(); set(m) { HomeScreen(m, {}, { _, _ -> }, today = day) }; settle(1500); record("today", 2.6, mapOf(8 to { rule.onNodeWithText("今日", substring = true).performClick(); Unit })) }
 }

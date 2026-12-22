@@ -10,7 +10,6 @@ import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.click
 import androidx.test.core.app.ApplicationProvider
-import com.babel.tower.data.Lesson
 import com.babel.tower.data.UnitInfo
 import com.babel.tower.ui.AppModel
 import com.babel.tower.ui.BabelApp
@@ -54,14 +53,14 @@ class PhoneShotTest {
     @Test fun phone() {
         val m = model()
         val u = m.units("ja").first()
-        runBlocking { m.repo.loadUnit(u)!!.lessons.take(2).forEach { l -> m.progress.completeLesson(l.id, com.babel.tower.ui.cardsFor(m, u, l).map { it.copy(due = m.progress.today()) }) } }
+        runBlocking { m.repo.loadUnit(u).lessons.take(2).forEach { l -> m.progress.completeLesson(l.id, m.cardsFor(m.repo.lesson(l.id)!!).map { it.copy(memory = it.memory.copy(due = m.progress.today())) }) } }
         val screenS = androidx.compose.runtime.mutableStateOf(0)
         set(m) {
             when (screenS.value) {
                 0 -> HomeScreen(m, {}, { _, _ -> })
                 1 -> CourseScreen(m, {}, { _, _ -> })
                 2 -> WordsScreen(m, {})
-                else -> LessonScreen(m, u, 2, {}, {}, startPage = 3)
+                else -> LessonScreen(m, u, 2, {}, { _, _ -> }, startPage = 3)
             }
         }
         for (i in 0..3) { screenS.value = i; settle(3000); rule.onRoot().captureRoboImage("$out/p$i.png") }

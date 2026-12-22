@@ -1,0 +1,4201 @@
+{
+ "id": "es.2.6",
+ "title": "宾格与与格代词",
+ "goal": "es.2 A2（一）· 讲过去：直接宾语代词进阶／指人的宾语前加 a（Veo a María）；间接宾语代词和重复的 le（Le di el libro a Ana）；双代词 me lo, te la, se lo（le／les → se）；代词位置：动词前，或接在不定式、副动词后（lo quiero ver／quiero verlo）；leísmo 和 lo／le 的地区差别（认读为主）",
+ "lessons": [
+  {
+   "id": "es.2.6.1",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.6",
+   "title": "直接宾语代词进阶／指人的宾语前加 a（Veo a María）",
+   "summary": "深化直接宾语代词（me, te, lo, la, nos, os, los, las）的进阶用法与宾语前置复指，并系统掌握西班牙语「指人直接宾语前加 a（a personal）」的核心规则与常见例外。",
+   "goals": [
+    "准确运用直接宾语代词替代人、事物及整句话内容，并在宾语前置强调时正确复指代词",
+    "熟练掌握指人直接宾语前加 a（及缩合 al）的规则，清晰分辨特定人、泛指人以及 tener / hay 后的例外",
+    "在日常对话与短文写作中避免重复名词，自然流畅地完成直接宾语的指代与替换"
+   ],
+   "prereq": [
+    "es.2.5.6"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：朋友问你「¿Has comprado ya las entradas para el concierto?（你买好音乐会门票了吗？）」，下面哪一句回答最简洁地道？",
+     "o": [
+      "Sí, las compré ayer por la tarde.",
+      "Sí, los compré ayer por la tarde.",
+      "Sí, la compré ayer por la tarde.",
+      "Sí, compré las ayer por la tarde."
+     ],
+     "a": 0,
+     "why": [
+      "正确！las entradas 是阴性复数直接宾语，对应的直接宾语代词是 las，且放在变位动词 compré 前面。",
+      "错。entradas 是阴性复数名词，不能用阳性复数代词 los 替代。",
+      "错。entradas 是复数名词，不能用单数代词 la 替代。",
+      "错。直接宾语代词不能放在变位动词 compré 的后面，必须前置写作 las compré。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "用恰当的直接宾语代词（lo / la / los / las）补全对话：\n— ¿Dónde dejaste el diccionario de español?\n— _______ dejé encima de la mesa del salón.",
+     "a": [
+      "Lo",
+      "lo"
+     ],
+     "e": "el diccionario 是阳性单数直接宾语，用 Lo 替代并放在变位动词 dejé 之前（句首首字母大写）。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指",
+     "beats": [
+      {
+       "say": "欢迎来到第二阶段第六单元《宾格与与格代词》！在之前的学习里，你已经能用三种过去时讲出很精彩的故事，但有没有发现一个让人头疼的小毛病——聊起一本书、一张票或一位朋友时，咱们总忍不住把同一个名词反复念叨三四遍？比如「Ayer compré un libro. Leí el libro en el tren y hoy traje el libro a clase.」母语者听起来会觉得啰嗦得像复读机！今天开始，咱们就系统解锁西班牙语的代词体系，先从「直接宾语代词（宾格代词）」的进阶玩法讲起，让你的句子立刻轻快简练起来。"
+      },
+      {
+       "say": "先快速确认全套八位直接宾语代词的阵型：第一、二人称是 me（我）、te（你）、nos（我们）、os（你们），第三人称严格按被替代名词的阴阳性与单复数分成四位——阳性单数 lo（他/它）、阴性单数 la（她/它）、阳性复数 los（他们/它们）、阴性复数 las（她们/它们）。记住两个铁律：第一，变位动词前面必须紧贴代词（Lo vi ayer 我昨天看见它/他了）；第二，否定词 no 和时间副词 ya / nunca / todavía no 永远站在代词前面，绝不能插进代词和动词中间！比如 No la conozco（我不认识她）、Todavía no los he leído（我还没读它们呢），可别说成 *La no conozco！"
+      },
+      {
+       "say": "接下来看两个在 A2 阶段特别高频、也最能拉开地道程度的进阶用法！第一个叫「中性代词 lo 替代整件事或抽象概念」。当别人问你「¿Sabes que mañana no hay clase?（你知道明天没课吗？）」，你回答「我知道（这件事）」，这里替代的不是某个具体名词，而是前面一整句话，西班牙语固定用中性 lo：Sí, lo sé（是的，我知道）、No lo creo（我不相信这件事）、Ya lo he entendido（我已经明白这个意思了）。这种短促干脆的 lo sé / lo siento / lo entiendo，在日常对话里几乎每隔两分钟就会蹦出来一次。"
+      },
+      {
+       "say": "第二个进阶用法叫「直接宾语前置时的强制复指」。西班牙语语序很灵活，聊天时为了强调某件东西或某个人，咱们常常把直接宾语直接拎到句子最开头——比如「那部电影，我上周已经看过了」「钥匙，我放在厨房桌上了」。这时候有一条中文和英文里都没有的西班牙语硬规则：只要你把直接宾语提前到动词前面，动词前就必须立刻补上一个对应的直接宾语代词（lo / la / los / las）再指一遍！看三句母语者天天挂在嘴边的地道句子：Esa película ya la vi la semana pasada（那部电影我上周已经看过了）；Las llaves las dejé en la cocina（钥匙我放在厨房了）；A Marta la conocí en Sevilla（玛尔塔我是塞维利亚认识的）。如果漏掉那个 la 或 las，句子在西班牙语里就会听起来缺了一口气！",
+       "ex": [
+        [
+         "¿Tienes el pasaporte? — Sí, lo llevo en la mochila.",
+         "你带护照了吗？——带了，我装在背包里呢。",
+         "阳性单数 el pasaporte → lo，前置在 llevo 之前"
+        ],
+        [
+         "¿Has visto mi chaqueta verde? — No, no la he visto.",
+         "你看见我的绿夹克了吗？——没，我没看见它。",
+         "阴性单数 mi chaqueta → la；no 放在代词 la 前面"
+        ],
+        [
+         "Compré unos tomates frescos y los guardé en la nevera.",
+         "我买了一些新鲜西红柿，把它们放进冰箱了。",
+         "阳性复数 unos tomates → los"
+        ],
+        [
+         "Estas cartas las escribió mi abuelo en 1985.",
+         "这些信是我爷爷在 1985 年写的。",
+         "直接宾语 estas cartas 前置强调，动词前必须复指 las"
+        ],
+        [
+         "El informe ya lo hemos enviado esta mañana.",
+         "这份报告我们今天早上已经发过去了。",
+         "el informe 前置强调，ya 放代词 lo 前面"
+        ],
+        [
+         "¿Sabes dónde vive Pablo? — No, no lo sé.",
+         "你知道巴勃罗住哪儿吗？——不，我不知道。",
+         "中性 lo 替代整件事「巴勃罗住在哪儿」"
+        ],
+        [
+         "Me explicó las reglas despacio y por fin lo entendí.",
+         "他慢慢给我讲了规则，我终于明白了。",
+         "中性 lo 指代对方解释的整个意思"
+        ],
+        [
+         "¿Te ayudaron tus vecinos con la mudanza? — Sí, me ayudaron muchísimo.",
+         "你邻居帮你搬家了吗？——是的，帮了我大忙。",
+         "第一人称直接宾语代词 me（帮助我）"
+        ],
+        [
+         "Te llamé anoche tres veces, pero no contestaste.",
+         "我昨晚给你打了三次电话，但你没接。",
+         "llamar a alguien 在西班牙语中常用直接宾语代词 te"
+        ],
+        [
+         "Nos invitaron a cenar en su casa nueva.",
+         "他们邀请我们去他们的新家吃晚饭。",
+         "invitar a alguien 用直接宾语代词 nos（邀请我们）"
+        ],
+        [
+         "La comida está lista; ¿la sirvo ya?",
+         "饭做好了，我现在端上来吗？",
+         "阴性单数 la comida → la，疑问句中同样前置"
+        ],
+        [
+         "A tus primos los vimos ayer en la plaza.",
+         "你表兄弟姐妹我们昨天在广场上看见他们了。",
+         "指人直接宾语前置：带 a 且动词前必须复指 los"
+        ],
+        [
+         "Ese museo todavía no lo he visitado.",
+         "那座博物馆我到现在还没去过呢。",
+         "ese museo 前置，todavía no 站在复指代词 lo 前面"
+        ],
+        [
+         "Lo siento mucho, no puedo ir hoy.",
+         "真抱歉，我今天去不了。",
+         "高频固定表达 lo siento（对此感到抱歉），用中性 lo"
+        ]
+       ],
+       "bad": [
+        [
+         "*La no conozco muy bien, solo hablamos una vez.",
+         "No la conozco muy bien, solo hablamos una vez.",
+         "否定词 no 必须放在直接宾语代词 la 的前面，不能插在代词和动词中间，应写作 No la conozco。"
+        ],
+        [
+         "*Ese libro ya he leído dos veces este año.",
+         "Ese libro ya lo he leído dos veces este año.",
+         "当直接宾语 ese libro 被提到句首强调时，西班牙语语法要求在动词前必须补上复指代词 lo。"
+        ],
+        [
+         "*Compré unas flores bonitas y les puse en la mesa.",
+         "Compré unas flores bonitas y las puse en la mesa.",
+         "unas flores（花）是阴性复数直接宾语，替代物品的直接宾语必须用宾格代词 las，不能误用与格代词 *les。"
+        ]
+       ]
+      },
+      {
+       "say": "理顺了直接宾语代词的性数配对、中性 lo 和前置复指三条规则后，咱们立刻来一道现场快测，检验你能不能一眼挑出地道无错的句子。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "现场快测：想把「las llaves（钥匙，阴性复数）」提到句首强调，表达「钥匙我还没找到呢」，哪一句完全正确？",
+        "o": [
+         "Las llaves todavía no las he encontrado.",
+         "Las llaves todavía no he encontrado.",
+         "Las llaves las todavía no he encontrado.",
+         "Las llaves todavía no los he encontrado."
+        ],
+        "a": 0,
+        "why": [
+         "正确！阴性复数宾语前置强调时必须在动词前复指 las，且否定短语 todavía no 必须站在代词 las 之前。",
+         "错。直接宾语 las llaves 提前到句首后，漏掉了必须复指的代词 las。",
+         "错。代词 las 必须紧贴变位助动词 he 的前面，不能跑到 todavía no 的前面去。",
+         "错。llaves 是阴性复数名词，不能用阳性复数代词 los 复指，应改为 las。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果一句话里既有直接宾语（las fotos），又是现在完成时（he visto），那代词到底该放在助动词 he 前面，还是夹在 he 和 visto 中间呀？』」这个问题问得太实用了！请记死一条规矩：现在完成时的「haber 变位 + 过去分词（he visto / has comprado）」是一对谁也拆不散的连体双胞胎，任何宾格或与格代词都只能乖乖站在整组动词的最前面！所以永远说 Las he visto（我看过它们了）、No lo he hecho（我没做这件事），绝不能拆开写成 *He las visto 或 *He vístolas！",
+       "note": "直接宾语代词进阶排雷手册：从 A1 迈向 A2 时，学习者在直接宾语代词上最容易栽跟头的地方共有三处。第一处是「现在完成时拆散助动词」——请把 he / has / ha + 分词当成一个不可分割的整体，代词永远放在 haber 前面（Lo he comprado, No la hemos visto）。第二处是「中文零代词迁移」——中文习惯说「这本书我看过」「我知道」，经常省略「它」，而西班牙语在回答或前置宾语时几乎不能省掉 lo / la / los / las，比如回答 ¿Compraste el pan? 必须说 Sí, lo compré，不能只说 *Sí, compré。第三处是「人称与性数一眼错」——替代具体名词前先在心里默念它的定冠词（el → lo, la → la, los → los, las → las），尤其是以 -a 结尾的阳性词（el problema → lo, el mapa → lo）和以 -o 结尾的阴性词（la foto → la, la mano → la），这样就能彻底避开性数陷阱。平时看西语对话或练习造句时，只要发现同一个名词在相邻两句里反复出现，就主动试着把第二次出现的名词换成 lo / la / los / las，坚持练上几天，你的西班牙语就会脱掉生硬的翻译腔，变得既简短又自然。"
+      },
+      {
+       "say": "直接宾语三句口诀：性数紧跟定冠词，整件事用中性 lo；宾语前置必复指，no 与完成前站好。搞定了直接宾语代词，接下来咱们就去攻克西班牙语里一个非常独特、也最容易被漏掉的小介词——指人宾语前的 a！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四组简短问答中，哪一组的直接宾语代词与否定词位置全部正确？",
+       "o": [
+        "— ¿Has resuelto ya el problema? — No, todavía no lo he resuelto.",
+        "— ¿Has resuelto ya el problema? — No, todavía no la he resuelto.",
+        "— ¿Has resuelto ya el problema? — No, todavía no he lo resuelto.",
+        "— ¿Has resuelto ya el problema? — No, lo todavía no he resuelto."
+       ],
+       "a": 0,
+       "why": [
+        "正确！el problema 是阳性单数名词，对应代词 lo；现在完成时中代词紧贴助动词 he 前面，todavía no 站在代词前面。",
+        "错。problema 虽然以 -a 结尾，但它是阳性名词（el problema），必须用阳性代词 lo 而非 la。",
+        "错。不能把代词插在助动词 he 和过去分词 resuelto 中间，应写作 lo he resuelto。",
+        "错。代词 lo 必须紧贴在动词 he 前面，不能放到 todavía no 的前面。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把直接宾语提到句首改写，补全漏掉的复指代词：\n原句：Hice estas fotos en Granada.\n前置改写：Estas fotos _______ hice en Granada.",
+       "a": [
+        "las"
+       ],
+       "e": "estas fotos 是阴性复数直接宾语（la foto → las fotos），提前到句首强调时动词前必须补上复指代词 las。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "指人直接宾语前加 a（a personal）：何时必加，何时不加",
+     "beats": [
+      {
+       "say": "如果你以前学过英语，看见西班牙语句子「Veo a María（我看见玛丽亚）」或者「Conozco a tu hermano（我认识你哥哥）」时，八成会纳闷：动词 ver（看见）和 conocer（认识）后面明明是直接宾语，为什么中间偏要硬插一个小介词 a 呢？中文不说「我看见向玛丽亚」，英语也不说 *I see to Maria 呀！别急，这就是西班牙语里鼎鼎大名的「指人前置 a（a personal）」——它不是翻译成「向、去」，而是专门给「活生生的人」戴上的一枚礼貌识别徽章，防止在语序灵活的西班牙语里分不清谁是主语、谁是宾语！"
+      },
+      {
+       "say": "先牢牢掌握「必须加 a」的两大核心场景：第一，当直接宾语是「具体、特定的人」（包括人名、称呼、亲属、具体认识的某个人，或者代表人的代词 alguien 某人、nadie 没人、todos 所有人）时，必须加 a！比如：Veo a Carlos en la calle（我在街上看见卡洛斯）；Ayudo a mi abuela los domingos（我周日帮奶奶忙）；Llamé a mis padres anoche（我昨晚给爸妈打了电话）；No conozco a nadie en esta fiesta（这场派对上我谁也不认识）。如果后面跟着阳性单数定冠词 el，别忘了自动缩合成 al：Conozco al profesor nuevo（我认识新老师）、Saludé al vecino（我和邻居打了招呼）。第二，当你把心爱的宠物当成家里有感情的一员看待时，也常常加上 a：Quiero mucho a mi perro（我很爱我的狗）、Llevo a mi gato al veterinario（我带猫去看兽医）。"
+      },
+      {
+       "say": "光知道什么时候加还不够，更重要的是分清「不加 a」的三大高频边界，免得矫枉过正！第一，直接宾语是「物体、地点、机构或抽象事物」时，绝不加 a：Veo la montaña（我看山）、Conozco Madrid（我了解马德里）、Busco un apartamento（我找一套公寓）。第二，动词 tener（拥有、有亲属朋友）和 hay（存在有）后面，即使跟着具体的人，通常也不加 a！比如：Tengo dos hermanos（我有两个兄弟）、Tengo una amiga en Valencia（我在瓦伦西亚有一位朋友）、Hay mucha gente en el metro（地铁里有很多人）——可别画蛇添足写成 *Tengo a dos hermanos！第三，面对「泛指、不特定的某个人」（只要符合条件、是谁都行）时，通常也不加 a！请体会这一组特别妙的对比：Busco un médico que hable inglés（我在找一位会说英语的医生——泛指，还没锁定具体哪位，不加 a）vs. Busco al médico que me atendió ayer（我在找昨天给我看病的那位医生——锁定特定人物，必须加 al！）。"
+      },
+      {
+       "say": "最后补两条实战里十个学习者有九个会踩的收尾提醒：第一，用疑问词「谁（quién）」对指人直接宾语提问时，这个 a 同样必须跟着跑到句首！所以「你昨天看见谁了？」要说 ¿A quién viste ayer?，「你在等谁？」要说 ¿A quién esperas?，绝不能漏掉句首的 A。第二，一旦你用直接宾语代词（lo / la / los / las）把那个人替代掉了，这个 a 就功成身退、立刻消失——Veo a María 替换后直接说 La veo（我看见她），请一定别残留成 *La veo a 或 *Veo a la！",
+       "ex": [
+        [
+         "Veo a María todos los días en la biblioteca.",
+         "我每天都在图书馆看见玛丽亚。",
+         "人名作直接宾语，动词 ver 后必须加 a personal"
+        ],
+        [
+         "¿Conoces a mi hermana pequeña?",
+         "你认识我妹妹吗？",
+         "特定亲属作直接宾语，conocer 后必须加 a"
+        ],
+        [
+         "Ayer saludé al director de la escuela.",
+         "昨天我跟学校校长打了招呼。",
+         "a + el 自动缩合成 al（a + el director → al director）"
+        ],
+        [
+         "Llamamos a nuestros amigos para invitarlos a cenar.",
+         "我们给朋友们打电话，邀请他们吃晚饭。",
+         "特定人 nuestros amigos 前加 a；后面代词替代后不留 a"
+        ],
+        [
+         "No vi a nadie en el parque porque llovía.",
+         "因为下雨，我在公园里一个人都没看见。",
+         "指人的不定代词 alguien / nadie 前同样要加 a"
+        ],
+        [
+         "¿Esperas a alguien en la estación?",
+         "你在车站等人吗？",
+         "esperar a alguien（等某人），alguien 前必加 a"
+        ],
+        [
+         "Quiero mucho a mi perro Lucas.",
+         "我非常爱我的小狗卢卡斯。",
+         "把宠物当作有名字的家庭成员看待，习惯加 a"
+        ],
+        [
+         "Veo una película española esta noche.",
+         "我今晚看一部西班牙电影。",
+         "对比：物体 una película 作直接宾语，不加 a"
+        ],
+        [
+         "Conozco muy bien el centro de Sevilla.",
+         "我对塞维利亚市中心非常熟悉。",
+         "对比：地点 el centro 作直接宾语，不加 a"
+        ],
+        [
+         "Tengo tres primos que viven en México.",
+         "我有三个表兄妹住在墨西哥。",
+         "例外：动词 tener 表示拥有亲属朋友时，通常不加 a"
+        ],
+        [
+         "Necesito un profesor de guitarra con experiencia.",
+         "我需要一位有经验的吉他老师。",
+         "泛指不特定的某人（只要有经验就行），通常不加 a"
+        ],
+        [
+         "Busco a un profesor que se llama Javier.",
+         "我在找一位名叫哈维尔的老师。",
+         "对比：锁定特定人物哈维尔，必须加 a"
+        ],
+        [
+         "¿A quién viste ayer en el cine?",
+         "你昨天在电影院看见谁了？",
+         "对指人直接宾语提问时，疑问词前必须带 A（¿A quién...?）"
+        ],
+        [
+         "Conozco a Laura desde hace años. La conozco muy bien.",
+         "我认识劳拉好多年了。我非常了解她。",
+         "用代词 la 替代 a Laura 后，介词 a 随之消失"
+        ]
+       ],
+       "bad": [
+        [
+         "*Ayer vi mi profesora de matemáticas en el supermercado.",
+         "Ayer vi a mi profesora de matemáticas en el supermercado.",
+         "mi profesora 是具体特定的人，在动词 ver 后面作直接宾语时必须加上指人前置 a，不能照搬英语或中文省略。"
+        ],
+        [
+         "*Tengo a dos hermanas mayores y a un hermano menor.",
+         "Tengo dos hermanas mayores y un hermano menor.",
+         "动词 tener 表示拥有亲属、朋友或同事时是经典例外，后面即使指人也不加 a，直接说 Tengo dos hermanas。"
+        ],
+        [
+         "*¿Quién estás esperando en la puerta de la estación?",
+         "¿A quién estás esperando en la puerta de la estación?",
+         "对指人直接宾语提问时，指人前置 a 不能丢掉，必须放在疑问词 quién 前面，写作 ¿A quién estás esperando?。"
+        ]
+       ]
+      },
+      {
+       "say": "弄清了「特定人必加 a、物体与 tener 不加 a、提问人带 ¿A quién」之后，咱们马上来一道实战辨析题，测测你的火眼金睛。",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "精准辨析：下面四句话中，哪一句的指人前置 a（以及省略规则）全部用对了？",
+        "o": [
+         "Conozco Madrid muy bien, pero todavía no conozco a los padres de Ana; tengo una hermana que sí los conoce.",
+         "Conozco a Madrid muy bien, pero todavía no conozco los padres de Ana; tengo a una hermana que sí los conoce.",
+         "Conozco Madrid muy bien, pero todavía no conozco a los padres de Ana; tengo a una hermana que sí los conoce.",
+         "Conozco Madrid muy bien, pero todavía no conozco los padres de Ana; tengo una hermana que sí los conoce."
+        ],
+        "a": 0,
+        "why": [
+         "正确！Madrid 是城市不加 a；los padres de Ana 是特定人必须加 a；tengo una hermana 用 tener 表亲属不加 a；后文用 los 替代后不留 a，四处全对。",
+         "错。城市 Madrid 前不能加 a，特定人 los padres de Ana 前漏掉了 a，tengo 后又多加了 a。",
+         "错。前两处正确，但第三处 tengo una hermana 表示拥有一位姐妹，动词 tener 后不该多加 a。",
+         "错。第二处 los padres de Ana 是特定的人，conocer 后面漏掉了必须加上的指人前置 a。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果我要说「我看见卡洛斯了，我昨天在公园看见他了」，那「看见他」用 lo 还是 le 呀？我听西班牙电视剧里有人说 Le vi，也有人说 Lo vi，我该学哪一个？』」太敏锐了！先给你吃一颗定心丸：在标准的泛西语规范里，直接宾语「他」对应 lo（Lo vi ayer），「她」对应 la（La vi ayer）——这套规则全西班牙和拉丁美洲都完全通用、绝不会出错！至于你在西班牙中部剧里听到的 Le vi，那是当地一种叫 leísmo 的地区习惯，咱们本单元第 5 课会专门拆解它，今天你先牢牢记住「直接宾语用 lo / la / los / las」就对了！",
+       "note": "指人前置 a（a personal）高频动词自查清单：在 A2 日常交谈与写作中，最常触发「指人加 a」的直接宾语动词包括 ver（看见）、conocer（认识）、buscar（寻找）、esperar（等待）、visitar（拜访）、ayudar（帮助）、invitar（邀请）、llamar（呼叫/打电话给）、saludar（打招呼）、escuchar（倾听）、entender（理解）、querer（爱）和 cuidar（照顾）。每次用这些动词造句，写完动词后停顿半秒问自己一个问题：「后面的宾语是不是具体特定的人（或 alguien / nadie）？」如果是，立刻放上 a（遇到 el 缩成 al）；如果是物品地点，或者动词本身是 tener / hay，就不加 a；如果直接换成了代词 lo / la / los / las，a 也跟着隐身。养成这个半秒检查习惯，你就再也不会漏写 ¿A quién...? 和 Veo a María 了。最后再补一句很实用的语感提示：初学时如果实在拿不准某句话该不该加 a，先问问自己「如果把人名换成「一张桌子」，句子意思还通不通」，顺便看看动词是不是 tener 或 hay——只要动词是看、找、等、帮、认识、拜访、邀请这一类，而宾语是你心里有明确人影的活生生的人，就放心大胆加上 a，绝大多数时候都能准确命中。"
+      },
+      {
+       "say": "指人加 a 三句口诀：特定人物必加 a，遇到定冠缩成 al；物体地点 tener 省，泛指不特常不加；提问谁加 ¿A quién，换了代词 a 隐身。下面咱们把全课两大核心合并进一张速查对照表！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "对比下面两句话，哪一项语义解释最准确？\nA) Busco un abogado que hable chino.\nB) Busco al abogado que me recomendó mi tío.",
+       "o": [
+        "A 是泛指寻找任意一位会说中文的律师（不加 a）；B 是寻找舅舅推荐的那位特定律师（加 a + el = al）。",
+        "A 表示已经找到律师了，B 表示还没开始找。",
+        "A 有语法错误因为律师是人，B 才是唯一正确的句子。",
+        "A 和 B 的意思完全相同，加不加 a 只是说话人的个人口癖。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！这是西班牙语「泛指不特定人（不加 a）vs. 锁定特定人（必加 a / al）」最经典的语义对立。",
+        "错。两句动词都是现在时 Busco（正在找），区别在于目标对象是泛指还是特定某人，并非找没找到。",
+        "错。A 句泛指尚未确定的任意一位会中文的律师，不加 a 是完全规范地道的西班牙语。",
+        "错。加与不加 a 清楚区分了「随便找一个符合条件的」还是「找特定的那一位」，并非无意义的口癖。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "根据指人前置 a 规则，在空格处填入 a、al 或留空写「/」（不填）：\n1) Ayer visité _______ mis abuelos.\n2) Tengo _______ dos gatos en casa.\n3) Saludé _______ vecino nuevo esta mañana.",
+       "a": [
+        "a / / / al",
+        "a, /, al",
+        "a / 无 / al"
+       ],
+       "e": "第 1 空 mis abuelos 为特定人，填 a；第 2 空动词 tener 表拥有宠物不加 a（留空）；第 3 空 a + el vecino 缩合成 al。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "直接宾语全景对照表：名词加不加 a 与代词替换总览",
+     "beats": [
+      {
+       "say": "学完直接宾语代词进阶和指人前置 a，很多同学最怕在实战里把两件事搅在一起——比如忘了什么时候加 a，或者换了代词还舍不得把 a 删掉。下面这张全景对照表把最常见的五类直接宾语并排放在一起，从原句到代词替换、再到前置强调，一眼就能看透全部规律。"
+      },
+      {
+       "say": "请从上到下逐行核对原句、是否加 a，以及换成直接宾语代词之后的最终形态。",
+       "table": {
+        "h": [
+         "宾语类型",
+         "是否加 a",
+         "原句示范 → 代词替换／前置复指"
+        ],
+        "r": [
+         [
+          "具体特定的人（含 alguien / nadie）",
+          "必加 a（a + el = al）",
+          "Veo a María / al profesor. → La veo. / Lo veo.（换代词后去掉 a）"
+         ],
+         [
+          "物品、地点、抽象名词",
+          "不加 a",
+          "Compro las entradas. → Las compro. / Las entradas las compré ayer."
+         ],
+         [
+          "整句话／抽象事实",
+          "不加 a",
+          "Sé que vienes mañana. → Lo sé.（固定用中性 lo）"
+         ],
+         [
+          "动词 tener / hay 后的人",
+          "通常不加 a",
+          "Tengo dos hermanas. / Hay mucha gente.（不写 *Tengo a...）"
+         ],
+         [
+          "泛指不特定的人 vs. 提问谁",
+          "泛指常不加；提问必加 ¿A quién",
+          "Busco un médico.（泛指） / ¿A quién buscas?（提问必带 A）"
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收：把句子「Ayer encontré a mis compañeros en el metro」里的直接宾语替换为代词，并且改为否定句（「我昨天在地铁里没碰见他们」），下面哪一句完全正确？",
+        "o": [
+         "Ayer no los encontré en el metro.",
+         "Ayer no los encontré a en el metro.",
+         "Ayer los no encontré en el metro.",
+         "Ayer no les encontré a ellos en el metro."
+        ],
+        "a": 0,
+        "why": [
+         "正确！mis compañeros 是阳性复数直接宾语，替换为 los 后介词 a 自动消失，否定词 no 放在代词 los 前面。",
+         "错。用代词 los 替代 a mis compañeros 之后，句中不能再残留多余的介词 a。",
+         "错。否定词 no 必须放在直接宾语代词 los 的前面，不能插在代词和动词中间。",
+         "错。这里考查标准直接宾语代词替换，且无必要重复 a ellos，标准直接宾语复数应为 no los encontré。"
+        ]
+       }
+      },
+      {
+       "say": "把这张五合一对照明细表印在脑海里，咱们马上进入今天的梯度实战：从语境选词、填空改写，到用简洁地道的直接宾语代词讲一段生活小事！",
+       "note": "下一课预告与复习建议：今天你攻克了西班牙语代词体系的第一大关——直接宾语代词（me, te, lo, la, nos, os, los, las）的进阶规则，以及独具特色的指人前置 a（a personal）。课后复习时，建议你随手挑出房间里三件物品和身边的两位朋友，各用「先说全名 → 再用代词复述 → 最后把宾语提至句首强调」的方式造三句连贯的话（例如：Compré esta taza en Toledo. La uso cada mañana. Esta taza la compré en Toledo.）。练熟直接宾语之后，下一课（2-6 第 2 课）我们就会迎来它的孪生兄弟——间接宾语代词（me, te, le, nos, os, les）以及西班牙语里特别有趣的「重复 le」（Le di el libro a Ana）！在此之前，不妨再把上面五类对照表从头到尾默读一遍：第一记特定人必加 a、缩合 al；第二记物品地点和 tener / hay 不加 a；第三记泛指不特定人常不加、疑问提问必带 ¿A quién；第四记换用直接宾语代词后介词 a 立刻消失；第五记直接宾语前置句首时必须补上复指代词 lo / la / los / las。把这五条基本功打扎实，整个第六单元的代词学习就会一路顺畅！平时听西语广播或读短文时，也可以留心观察母语者怎么把直接宾语换成轻巧的代词，很快就能内化成自己的语感。"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词：— ¿Has llamado ya _______ tus padres para contarles la noticia?\n— Todavía no _______ he llamado, pero voy a hacerlo esta noche.",
+     "o": [
+      "a / los",
+      "a / les",
+      "/ / los",
+      "al / las"
+     ],
+     "a": 0,
+     "why": [
+      "正确！tus padres 是特定人物，llamar 后必须加指人前置 a；第二空替代阳性复数直接宾语 tus padres，用 los 并置于助动词 he 之前。",
+      "错。llamar 在标准直接宾语结构里对应阳性复数代词 los（指代 tus padres），不是与格 les。",
+      "错。第一空 tus padres 是具体特定的人，不能漏掉指人前置 a。",
+      "错。tus padres 前不能用缩合 al，且 padres 为阳性复数不能用阴性 las。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "用恰当的直接宾语代词（lo / la / los / las）填空：\n1) ¿Dónde pusiste mis gafas? — _______ dejé encima del escritorio.\n2) ¿Sabes a qué hora sale el tren? — No, no _______ sé.",
+     "a": [
+      "Las / lo",
+      "Las, lo",
+      "las / lo"
+     ],
+     "e": "第 1 空 mis gafas（眼镜）是阴性复数，填 Las；第 2 空替代整件事「火车几点发车」，用中性 lo。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "简洁化改写：下面这段话反复重复了名词，且漏掉了一处指人前置 a。请补上漏掉的 a，并把后两句中重复出现的名词替换成直接宾语代词（lo / la / los / las）。\n原句：Ayer visité mi tía Clara. Vi mi tía Clara muy contenta y compré unos dulces para ella. Comimos unos dulces juntos después de cenar.",
+     "a": [
+      "Ayer visité a mi tía Clara. La vi muy contenta y compré unos dulces para ella. Los comimos juntos después de cenar.",
+      "Ayer visité a mi tía Clara. La vi muy contenta y compré unos dulces para ella; los comimos juntos después de cenar."
+     ],
+     "e": "第一句特定人 mi tía Clara 前补上 a；第二句用阴性单数 La 替代 mi tía Clara（去掉 a）；第三句用阳性复数 Los 替代 unos dulces。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "情景对话微练：你和西班牙朋友约好周末举办一次小型聚餐，朋友发来三个问题：\n1) ¿Ya has invitado a Javier y a Sofía?\n2) ¿Has comprado las bebidas?\n3) ¿Sabes a qué hora llega el pastel?\n请你用 3 句简洁地道的西班牙语逐一回答，每句都必须用上直接宾语代词（los / las / lo），不能重复原名词。",
+     "hint": "提示：Sí, ya los he invitado... / Las bebidas todavía no las he comprado (或 No, todavía no las he comprado)... / Sí, lo sé / No, no lo sé...",
+     "rubric": [
+      "三句分别正确使用 los（替代 Javier y Sofía）、las（替代 las bebidas）和中性 lo（替代整件事）",
+      "否定词 no / todavía no 与现在完成时助动词位置完全正确（如 todavía no las he comprado）",
+      "回答自然完整，没有重复原句中的名词，标点与重音规范"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "口语微叙述：想象你昨天去参加了朋友的生日派对，用 4 句西班牙语简短讲述：你在派对上看见或认识了哪位具体的人（用上指人前置 a 或 al），带去了什么礼物，对方喜不喜欢（用直接宾语代词替代礼物），以及你有没有把某件东西提到句首复指强调。",
+     "hint": "参考思路：Ayer fui a la fiesta y conocí al hermano de Ana. Llevé una tarta casera y la comimos todos juntos. A los otros invitados los saludé en la terraza...",
+     "rubric": [
+      "正确使用至少 1 处指人直接宾语前的 a（或 al）",
+      "至少 2 处正确使用直接宾语代词（lo / la / los / las）避免重复名词，其中包含 1 处宾语前置复指更佳",
+      "过去时态（简单过去时与未完成过去时）准确，语义连贯自然"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "综合写作：写一段 60–85 词的西班牙语小日记，记录「一次愉快的周末采购与拜访亲友」。要求必须包含：\n1）至少 2 处指人直接宾语前加 a（或 al，例如 visité a..., llamé a..., saludé al...）；\n2）至少 1 处不加 a 的对比（例如物品或 tener + 亲属朋友）；\n3）至少 3 处直接宾语代词（涵盖不同性数或中性 lo），其中至少 1 处采用「宾语前置 + 代词复指」结构。",
+     "hint": "可参考骨架：El sábado fui al mercado porque tengo unos amigos que viven cerca. Compré fruta fresca y la llevé a su casa. El vino lo eligió mi pareja. Por la tarde visité a mis abuelos y los encontré muy bien...",
+     "rubric": [
+      "词数在 60–85 词之间，故事连贯具体，有清晰的周末采购与拜访场景",
+      "正确落实至少 2 处指人前置 a（或 al）与至少 1 处不加 a 的自然用法（物体或 tener）",
+      "正确使用至少 3 处直接宾语代词（含至少 1 处宾语前置复指），无性数错配或 no 错位"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "对照下面三项清单逐句体检并修改你的 o1 小日记：\n1）圈出所有及物动词后的直接宾语：特定人物（或 alguien / nadie）前面有没有漏掉 a（或缩合 al）？物体、地点和 tener 后面有没有多加 a？\n2）检查每一个直接宾语代词（lo / la / los / las）：是否与被替代名词的性数严格一致？否定词 no / todavía no 是否放在代词前面？现在完成时有没有被代词拆开？\n3）检查你的「宾语前置复指」句（如 El regalo lo compré...）：动词前是否确实补上了对应代词？"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "收官语法辨析：以下四句话中，哪一句完全没有任何语法错误？",
+     "o": [
+      "Ayer vi al hermano de Lucía, pero hoy todavía no lo he visto en la oficina.",
+      "Ayer vi el hermano de Lucía, pero hoy todavía no he lo visto en la oficina.",
+      "Ayer vi al hermano de Lucía, pero hoy lo todavía no he visto en la oficina.",
+      "Ayer vi a el hermano de Lucía, pero hoy todavía no la he visto en la oficina."
+     ],
+     "a": 0,
+     "why": [
+      "正确！特定人 el hermano 前用缩合 al，后半句用阳性单数 lo 替代且放在现在完成时 he visto 前面，todavía no 在最前。",
+      "错。特定人 el hermano 前漏掉了指人前置 a（应缩合为 al），且不能把代词插在 he 和 visto 中间。",
+      "错。代词 lo 必须紧贴助动词 he 前面，不能放到 todavía no 的前面。",
+      "错。a + el 必须缩合成 al，且 hermano 是阳性单数不能用阴性代词 la。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "B",
+     "q": "综合填空：_______ (A / /) quién invitaste a la cena? — Invité _______ (a / /) mis compañeros de piso, pero a Sergio todavía no _______ (lo / la) he llamado.",
+     "a": [
+      "A / a / lo",
+      "A, a, lo"
+     ],
+     "e": "第一空对指人直接宾语提问必须带 A（¿A quién...?）；第二空特定人 mis compañeros 前加 a；第三空宾语 a Sergio 前置复指阳性单数 lo。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "下面哪一句正确运用了「宾语前置复指」和「中性 lo」？",
+     "o": [
+      "Esa canción la escucho todos los días, y aunque es difícil, ya lo he entendido todo.",
+      "Esa canción escucho todos los días, y aunque es difícil, ya la he entendido todo.",
+      "Esa canción lo escucho todos los días, y aunque es difícil, ya he lo entendido todo.",
+      "A esa canción la escucho todos los días, y aunque es difícil, ya los he entendido todo."
+     ],
+     "a": 0,
+     "why": [
+      "正确！阴性单数 esa canción 前置强调时复指 la；后半句指代抽象整体 todo，用中性 lo 放在 he entendido 之前。",
+      "错。前半句宾语 esa canción 前置后漏掉了复指代词 la，后半句指代抽象整体 todo 应为中性 lo 而非 la。",
+      "错。canción 是阴性名词应用 la，且不能拆开现在完成时写成 *he lo entendido。",
+      "错。esa canción 是事物不是人，前面不该多加指人前置 a，且 todo 对应中性单数 lo 而非 los。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "朋友问「¿Has terminado ya la novela que te presté?（我借你的那本小说读完了吗？）」，下面哪一句否定回答完全正确？",
+      "o": [
+       "Todavía no la he terminado.",
+       "Todavía no he la terminado.",
+       "La todavía no he terminado.",
+       "Todavía no lo he terminado."
+      ],
+      "a": 0,
+      "why": [
+       "正确！la novela 是阴性单数用 la，且现在完成时中代词紧贴助动词 he 前面，todavía no 站在最前面；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 2、6 段。",
+       "错。现在完成时的助动词 he 和过去分词 terminado 不能被代词拆开；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 6 段。",
+       "错。代词 la 必须紧贴在变位动词 he 之前，不能跑到 todavía no 前面；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 2 段。",
+       "错。la novela 是阴性名词，必须用阴性代词 la 而非阳性 lo；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 2 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "补全句子（如不需要介词请填「/」）：Busco _______ (a / al / /) profesor que dio la clase ayer, porque tengo _______ (a / al / /) una pregunta importante.",
+      "a": [
+       "al / /",
+       "al, /",
+       "al / 无"
+      ],
+      "e": "第一空锁定昨天上课的那位特定老师，用 a + el = al；第二空动词 tener 后接事物 una pregunta 不加 a；回看「指人直接宾语前加 a（a personal）：何时必加，何时不加」第 2、3 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "想把「el café（咖啡）」放到句首强调，说「咖啡我总是不加糖喝」，哪一句最地道正确？",
+      "o": [
+       "El café siempre lo tomo sin azúcar.",
+       "El café siempre tomo sin azúcar.",
+       "El café lo siempre tomo sin azúcar.",
+       "Al café siempre lo tomo sin azúcar."
+      ],
+      "a": 0,
+      "why": [
+       "正确！阳性单数直接宾语 el café 前置强调时，动词前必须补上复指代词 lo，且副词 siempre 站在代词之前；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 4 段。",
+       "错。直接宾语 el café 前置到句首后，漏掉了必须复指的代词 lo；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 4 段。",
+       "错。代词 lo 必须紧贴变位动词 tomo 前面，不能被 siempre 隔开；回看「直接宾语代词进阶：性数精准配对、中性 lo 与宾语前置复指」第 2 段。",
+       "错。el café 是饮品不是特定人物，前面不能加指人前置 a 缩合成 *Al café；回看「指人直接宾语前加 a（a personal）：何时必加，何时不加」第 3 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "下面哪一句正确处理了「指人不定代词 nadie」与「动词 tener 后的人」？",
+      "o": [
+       "No conozco a nadie en esta ciudad, pero tengo una prima que vive cerca.",
+       "No conozco nadie en esta ciudad, pero tengo a una prima que vive cerca.",
+       "No conozco a nadie en esta ciudad, pero tengo a una prima que vive cerca.",
+       "No conozco nadie en esta ciudad, pero tengo una prima que vive cerca."
+      ],
+      "a": 0,
+      "why": [
+       "正确！指人不定代词 nadie 前必须加 a（a nadie），而动词 tener 表示拥有亲属 una prima 时不加 a；回看「指人直接宾语前加 a（a personal）：何时必加，何时不加」第 2、3 段。",
+       "错。两处正好写反了：nadie 前漏了 a，而 tener 后多加了 a；回看「指人直接宾语前加 a（a personal）：何时必加，何时不加」第 2、3 段。",
+       "错。前半句正确，但动词 tener 表示有某位亲属时通常不加 a，应写作 tengo una prima；回看「指人直接宾语前加 a（a personal）：何时必加，何时不加」第 3 段。",
+       "错。前半句指人不定代词 nadie 作直接宾语时漏掉了必须加上的 a；回看「指人直接宾语前加 a（a personal）：何时必加，何时不加」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "用带指人前置 a 的疑问句对划线部分提问：Ayer vi a mi antiguo jefe en el tren. → ¿_______ _______ viste ayer en el tren?",
+      "a": [
+       "A quién",
+       "a quién"
+      ],
+      "e": "对指人直接宾语提问时，指人前置 a 必须放在疑问词 quién 之前，写作 ¿A quién viste...?；回看「直接宾语全景对照表：名词加不加 a 与代词替换总览」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "把下面这句话的直接宾语替换为代词，并改写成否定句：Invitamos a Elena y a Marta a la excursión.",
+      "a": [
+       "No las invitamos a la excursión."
+      ],
+      "e": "Elena y Marta 是阴性复数直接宾语，替换为 las 后原来的指人前置 a 消失，否定词 no 置于代词 las 前面；回看「直接宾语全景对照表：名词加不加 a 与代词替换总览」第 2 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.6.2",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.6",
+   "title": "间接宾语代词和重复的 le（Le di el libro a Ana）",
+   "summary": "系统掌握间接宾语代词（me, te, le, nos, os, les）的用法与单复数规则，理解并熟练运用西班牙语特色的「重复 le / les」结构（Le di el libro a Ana）及其强制复指场景。",
+   "goals": [
+    "准确识别句子中的间接宾语（动作的接收者或受益者），正确选用不分阴阳性的 me, te, le, nos, os, les",
+    "熟练掌握「重复 le / les」的地道用法与强制条件（如前置宾语、强读代词 a mí / a ella 以及 gustar 类动词），并严格保持 les 与复数接收者一致",
+    "在日常赠送、转告、借还与求助场景中清晰区分直接宾语（lo/la/los/las）与间接宾语（le/les）"
+   ],
+   "prereq": [
+    "es.2.6.1"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：下面哪一句正确使用了上节课学过的「直接宾语代词」或「指人前置 a」？",
+     "o": [
+      "Ayer saludé a Paula en la estación y hoy la he visto otra vez.",
+      "Ayer saludé Paula en la estación y hoy le he visto otra vez.",
+      "Ayer saludé a Paula en la estación y hoy he la visto otra vez.",
+      "Ayer saludé a Paula en la estación y hoy lo he visto otra vez."
+     ],
+     "a": 0,
+     "why": [
+      "正确！特定人 Paula 作直接宾语前面必须加 a，后半句用阴性单数直接宾语代词 la 替代并放在现在完成时 he visto 之前。",
+      "错。Paula 前漏掉了指人前置 a，且标准直接宾语替代阴性单数应使用 la。",
+      "错。现在完成时的助动词 he 和过去分词 visto 不能被代词 la 拆开。",
+      "错。Paula 是女性，直接宾语代词应为阴性单数 la，而不是阳性 lo。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "快速唤起旧知：在 A1 学过的 gustar 类句子里，用恰当的与格代词补全这句话：A mis padres _______ encanta viajar en tren por el norte.",
+     "a": [
+      "les"
+     ],
+     "e": "A mis padres 是复数第三人称，对应的与格（间接宾语）代词是 les，且在 gustar / encantar 结构中必须出现。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "间接宾语代词全阵型：找准「接收者」，记住 le / les 不分阴阳性",
+     "beats": [
+      {
+       "say": "上节课咱们刚把「直接宾语代词（lo / la / los / las）」和指人前置 a 练得明明白白，今天咱们立刻迎来它的好搭档——「间接宾语代词（与格代词）」！先别被语法术语吓到，其实区分直接宾语和间接宾语只需要问一个特别朴素的问题：在「我给了安娜一本书」这句话里，「书」是被你亲手递出去的对象（直接宾语），而「安娜」是最后接住这本书的人（间接宾语）。凡是在句子里扮演「给谁、对谁说、替谁买、向谁问、借给谁、写给谁」这个接收者或受益者角色的，全都是间接宾语！"
+      },
+      {
+       "say": "来看看间接宾语代词的六位成员：me（给我/对我）、te（给你/对你）、le（给他/给她/给您）、nos（给我们）、os（给你们）、les（给他们/给她们/给您们）。这里藏着一个让所有西语学习者拍手称快的好消息：第三人称间接宾语代词 le 和 les 完全不分阴阳性！不管接收者是男生卡洛斯还是女生安娜，只要是一个人，统统用 le（Le di las llaves 我把钥匙给他/她了；Le escribí un correo 我给他/她写了封邮件）；不管接收者是一群男生、一群女生还是男女混合，只要是复数，统统用 les（Les conté el viaje 我给他们/她们讲了那次旅行）。"
+      },
+      {
+       "say": "也正因为 le 和 les 不分男女，初学者最容易犯的一个经典错误就是「看到女生就手痒写 la / las」！请你一定把这条分界线刻在脑海里：如果动词后面已经有一个东西作为直接宾语（比如一本书、一个秘密、一个礼物、一条消息），那接收这个东西的女生就是间接宾语，必须用 le，绝不能用 la！比如「我给了玛丽亚一个礼物」是 Le di un regalo（不是 *La di un regalo！）；「我告诉她们真相了」是 Les dije la verdad（不是 *Las dije la verdad！）。只有在「我看见她（La vi）」「我认识她（La conozco）」这种没有第二个东西、她本人就是直接承受者的句子里，才用 la / las。"
+      },
+      {
+       "say": "哪些高频动词平时最爱带着间接宾语出场呢？咱们把最常用的一批打包收进工具箱：dar（给）、decir（告诉）、contar（讲述）、escribir（写信给）、enviar / mandar（发送给）、regalar（送礼物给）、comprar（替某人买）、prestar（借给）、preguntar（询问某人）、explicar（向某人解释）、traer（带给某人）、pedir（向某人请求）以及 recomendar（向某人推荐）。位置规则和直接宾语完全一致：紧贴变位动词前面（Le presté mi paraguas），否定词 no 和时间副词 ya / todavía no 站在代词前面（Todavía no les he enviado las fotos 我还没给他们发照片呢），同样不能拆开现在完成时！",
+       "ex": [
+        [
+         "Ayer le escribí una carta muy larga a mi abuela.",
+         "昨天我给奶奶写了一封很长的信。",
+         "奶奶是阴性单数接收者，用不分阴阳性的 le"
+        ],
+        [
+         "¿Me prestas tu diccionario un momento?",
+         "能把你的词典借我用一会儿吗？",
+         "第一人称单数间接宾语 me（借给我）"
+        ],
+        [
+         "Te compré unas galletas de chocolate en la panadería.",
+         "我在面包店给你买了些巧克力饼干。",
+         "第二人称单数间接宾语 te（给你买）"
+        ],
+        [
+         "El profesor nos explicó la diferencia con muchos ejemplos.",
+         "老师用很多例子给我们解释了这个区别。",
+         "第一人称复数间接宾语 nos（向我们解释）"
+        ],
+        [
+         "¿Os enviaron ya los billetes por correo electrónico?",
+         "他们已经把票通过电子邮件发给你们了吗？",
+         "第二人称复数间接宾语 os（发给你们）"
+        ],
+        [
+         "Les traje recuerdos de Granada a todos mis compañeros.",
+         "我给所有同学都带了格拉纳达的纪念品。",
+         "复数接收者用 les，不因男女变化"
+        ],
+        [
+         "Le pregunté la hora a una chica en la parada.",
+         "我在车站问了一位姑娘现在几点。",
+         "preguntar algo a alguien：问的对象是间接宾语 le"
+        ],
+        [
+         "Todavía no le he dicho la noticia a mi hermana.",
+         "我还没把这个消息告诉我妹妹呢。",
+         "todavía no 站在代词 le 前面，不拆开现在完成时"
+        ],
+        [
+         "Mi vecina me recomendó un restaurante buenísimo.",
+         "我邻居给我推荐了一家很棒的餐厅。",
+         "recomendar algo a alguien：接收推荐的人用 me"
+        ],
+        [
+         "Le pedí un favor grande a mi jefe esta mañana.",
+         "今天早上我请老板帮了个大忙。",
+         "pedir algo a alguien：向某人请求，用间接宾语 le"
+        ],
+        [
+         "No les digas nada todavía; es una sorpresa.",
+         "先别告诉他们任何事，这是个惊喜。",
+         "否定词 no 紧贴在间接宾语代词 les 之前"
+        ],
+        [
+         "El camarero nos trajo la cuenta en dos minutos.",
+         "服务员两分钟就把账单给我们拿来了。",
+         "traer algo a alguien：拿给某人用 nos"
+        ],
+        [
+         "¿Qué le regalaste a tu padre por su cumpleaños?",
+         "你爸爸过生日你送了他什么礼物？",
+         "疑问句中 le 同样紧贴在变位动词 regalaste 之前"
+        ],
+        [
+         "A las niñas les conté un cuento antes de dormir.",
+         "睡前我给小女孩们讲了个故事。",
+         "哪怕接收者全是女性（las niñas），间接宾语复数仍用 les"
+        ]
+       ],
+       "bad": [
+        [
+         "*Ayer la regalé un ramo de flores a mi madre.",
+         "Ayer le regalé un ramo de flores a mi madre.",
+         "花束（un ramo de flores）是直接宾语，妈妈是收礼物的间接宾语，间接宾语不分阴阳性，必须用 le 而非 *la。"
+        ],
+        [
+         "*Las dije a mis amigas que la reunión empezaba a las seis.",
+         "Les dije a mis amigas que la reunión empezaba a las seis.",
+         "mis amigas 是听话的间接宾语，不管全是女生还是男女混合，复数间接宾语代词一律用 les，不能误用 *las。"
+        ],
+        [
+         "*Todavía no he le devuelto el paraguas a Javier.",
+         "Todavía no le he devuelto el paraguas a Javier.",
+         "现在完成时的助动词 he 和过去分词 devuelto 不能被代词拆开，间接宾语代词 le 必须放在助动词 he 前面。"
+        ]
+       ]
+      },
+      {
+       "say": "记住「直接宾语是东西，间接宾语是接收人，而且 le / les 不分阴阳性」这条铁律之后，咱们马上来做一道现场快测检验手速！",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "现场快测：想表达「我昨天把那本小说借给了我姐姐（mi hermana）」，下面哪一句完全正确？",
+        "o": [
+         "Ayer le presté esa novela a mi hermana.",
+         "Ayer la presté esa novela a mi hermana.",
+         "Ayer presté la esa novela a mi hermana.",
+         "Ayer les presté esa novela a mi hermana."
+        ],
+        "a": 0,
+        "why": [
+         "正确！esa novela 是借出去的直接宾语，mi hermana 是接收书的间接宾语，单数间接宾语不分阴阳性，用 le。",
+         "错。虽然姐姐是女性，但她在这里是间接宾语（接收者），必须用 le，不能用直接宾语代词 *la。",
+         "错。代词不能放在变位动词 presté 后面，且此处需要间接宾语代词 le 而非 la。",
+         "错。mi hermana 是单数一个人，应用单数间接宾语代词 le，而不是复数 les。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才例句里「Le pregunté la hora a una chica」，为什么中文说「问她时间」听起来像直接问她，西语却把「她」算成间接宾语呢？』」问得太好了！在西班牙语的逻辑里，preguntar（问）、pedir（请求）、decir（告诉）和 explicar（解释）真正「直接作用的对象」是那个问题、请求、话语或内容本身（la hora / un favor / la verdad），而站在对面听你问、听你说的那个人，是「向着他/她发出问题或话语的接收者（a alguien）」。所以以后只要见到这几个动词，心里立刻亮灯：对谁说、问谁、向谁要，那个人都是间接宾语，统统用 me / te / le / nos / os / les！",
+       "note": "间接宾语识别「三秒定位法」：拿不准一个动词后面的人该用 lo/la（直接宾语）还是 le/les（间接宾语）时，用最简单的「双宾测试」——看看这句话里是不是还存在（或隐含着）第二件具体的东西或一句话。比如「我给他买了咖啡（咖啡是东西 → 他是接收者 → le）」「我告诉她我明天不去（我明天不去是内容 → 她是听众 → le）」「我向老板请假（假期是请求内容 → 老板是对象 → le）」。只要存在「把某物/某事给到某人」的传递方向，那个人就是间接宾语，用 le / les 绝不会错。反之，如果动作直接落在这个人身上、不存在第二个传递物（看见她 La veo、认识她 La conozco、等她 La espero、邀请她 La invito），就回到上节课的直接宾语代词 lo / la / los / las。平时读西班牙语短文或对话时，不妨专门圈出句中的 me / te / le / nos / os / les，反推一下它在句子里到底指代哪位接收者、传递的东西又是什么，练上几天，你的语感就会清晰得多。遇到像 dar、decir、preguntar、explicar、enviar 这类高频传递动词，只要养成先问自己「谁是接收者」再定代词的习惯，做题和开口都会顺畅很多。"
+      },
+      {
+       "say": "间接宾语三句口诀：动作指向接收人，me te le nos os les；男女统统不区分，只看单复 le 与 les；问说借给买送寄，先找东西再定人。掌握了单枪匹马的 le / les，下一讲咱们就来拆解西班牙语最让人着迷的特色现象——「重复的 le」！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四句话中，哪一句的间接宾语代词（以及位置）完全正确？",
+       "o": [
+        "Esta mañana les envié las fotos del viaje a mis tías.",
+        "Esta mañana las envié las fotos del viaje a mis tías.",
+        "Esta mañana le envié las fotos del viaje a mis tías.",
+        "Esta mañana envié les las fotos del viaje a mis tías."
+       ],
+       "a": 0,
+       "why": [
+        "正确！las fotos del viaje 是直接宾语，mis tías 是复数间接宾语，不分阴阳性统一用 les 并置于变位动词 envié 之前。",
+        "错。虽然 mis tías 是阴性复数，但在句中作间接宾语（接收照片的人），必须用 les 而非直接宾语代词 *las。",
+        "错。mis tías 是复数，前面的间接宾语代词必须与之一致用复数 les，不能用单数 *le。",
+        "错。间接宾语代词不能放在变位动词 envié 后面，必须前置写作 les envié。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用恰当的间接宾语代词（me / te / le / nos / os / les）填空：\n1) Ayer _______ compré un diccionario a mi hermano pequeño.\n2) ¿Ya _______ has contado la sorpresa a tus amigas?",
+       "a": [
+        "le / les",
+        "le, les"
+       ],
+       "e": "第 1 空接收者 mi hermano pequeño 是单数，填 le；第 2 空接收者 tus amigas 是复数（不管男女），填 les。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）",
+     "beats": [
+      {
+       "say": "仔细看刚才的例句，你肯定早就发现一个特别有意思的现象了：明明句子后面已经清清楚楚写着「a Ana（给安娜）」或者「a mis padres（给我父母）」，为什么母语者还是非要在动词前面多塞一个 le 或 les，说出「Le di el libro a Ana（我给她把书给了安娜）」呢？第一次见到这种写法，中文母语者总觉得「咦，这不是画蛇添足、说重了吗？」其实恰恰相反！在西班牙语里，这种「前有 le / les 领航、后有 a + 人名点名」的构造叫「间接宾语复指（duplicación del CI）」，它非但不是废话，还是西班牙语地道度的头号试金石！"
+      },
+      {
+       "say": "为什么母语者这么爱重复 le / les 呢？有两个非常实在的原因：第一，西班牙语习惯在动词还没出口之前，就先用轻巧的 le / les 提醒听众「注意，这个动作是面向某位接收者的」，后面再补上 a Ana 揭晓具体是谁；第二，因为 le 同时代表「他、她、您」，les 同时代表「他们、她们、您们」，在上下文容易混淆时，句尾的 a él / a ella / a usted / a Ana 刚好起到「精准消歧」的作用！比如光听一句 Le di las llaves，听众不知道你是给了卡洛斯还是给了安娜；一补上 Le di las llaves a Ana，既流畅地道又毫无误会。"
+      },
+      {
+       "say": "接下来请你把「重复 le / les」的三条实战边界彻底分清：第一条，「动词后接 a + 具体人名/名词」时，加上 le / les 是绝大多数日常口语和书面语里最自然的标配（Le di el libro a Ana / Les compré helados a los niños）；如果不加，虽然在极少数正式书面句里偶尔能见到，但日常聊天听起来会生硬得多。第二条，遇到以下三种情况时，前面的代词（me / te / le / nos / os / les）是「必须强制、少一个就判错」的：1）间接宾语提到句首（A Ana le di el libro，绝不能说 *A Ana di el libro）；2）使用强读人称代词 a mí / a ti / a él / a ella / a usted / a nosotros / a ellos（Le escribí a ella / A mí me dijo la verdad，绝不能说 *Escribí a ella）；3）搭配 gustar / encantar / interesar / parecer / doler / faltar 等情感与感受动词（A Pedro le duele la espalda / Les parece buena idea a todos）。"
+      },
+      {
+       "say": "第三条边界则是 A2 到 B1 考试里最爱设伏的「单复数一致陷阱」！因为母语者在快节奏口语里偶尔会偷懒把复数读成单数，很多学习者跟着学坏，写出 *Le di el regalo a mis padres 或 *Le pregunté a los vecinos。请你一定记住：在规范西班牙语和所有级别考试里，只要后面跟着复数接收者（a mis padres, a los estudiantes, a Elena y a Marcos, a ellos），前面的复指代词必须老老实实用复数 les！写作交卷前专门回头扫一眼每个 le / les 和后面的 a + 名词单复数对没对上，就能白捡不少分数。",
+       "ex": [
+        [
+         "Le di el libro a Ana esta mañana.",
+         "今天早上我把书给安娜了。",
+         "最经典的重复 le 标配句型：前 le 领航，后 a Ana 点名"
+        ],
+        [
+         "Les enviamos una postal a nuestros abuelos desde Valencia.",
+         "我们从瓦伦西亚给爷爷奶奶寄了一张明信片。",
+         "接收者 nuestros abuelos 为复数，前置代词必须用 les"
+        ],
+        [
+         "A mi hermano le regalé unos auriculares nuevos.",
+         "我给弟弟送了一副新耳机。",
+         "间接宾语前置句首（A mi hermano），必须强制复指 le"
+        ],
+        [
+         "A tus amigos les gustó mucho la paella que preparaste.",
+         "你朋友们都很喜欢你做的海鲜饭。",
+         "gustar 类动词无论前后顺序，复指代词 les 必须强制出现"
+        ],
+        [
+         "Le conté toda la historia a ella, no a su hermano.",
+         "我把整件事告诉了她，没告诉她哥哥。",
+         "出现强读代词 a ella 对比强调时，前置 le 强制必加"
+        ],
+        [
+         "A mí me parece una idea estupenda.",
+         "在我看来这是个非常棒的主意。",
+         "a mí + me 强制复指，绝不能省去 me"
+        ],
+        [
+         "¿A ti te dio tiempo de terminar el ejercicio?",
+         "你当时来得及做完练习吗？",
+         "a ti + te 强制复指，dar tiempo de（来得及）"
+        ],
+        [
+         "Le expliqué la dirección al taxista despacio.",
+         "我慢慢地给计程车司机解释了地址。",
+         "注意缩合 a + el taxista = al taxista，前配单数 le"
+        ],
+        [
+         "Les pedimos ayuda a los vecinos del cuarto piso.",
+         "我们向四楼的邻居们求助了。",
+         "复数 a los vecinos → 前面必须配复数 les"
+        ],
+        [
+         "Le escribí a usted ayer por la tarde.",
+         "我昨天下午给您写过信了。",
+         "a usted 用于礼貌消歧，前置 le 强制出现"
+        ],
+        [
+         "No le digas ese secreto a nadie.",
+         "别把这个秘密告诉任何人。",
+         "即使后面是 a nadie，口语与书面语也习惯配 le"
+        ],
+        [
+         "A Lucía y a Marcos les encanta cocinar juntos.",
+         "露西亚和马科斯很喜欢一起做饭。",
+         "两位接收者合起来是复数，必须用复数 les"
+        ],
+        [
+         "¿A quién le prestaste tu bicicleta ayer?",
+         "你昨天把自行车借给谁了？",
+         "疑问词 ¿A quién...? 后也常自然复指 le"
+        ],
+        [
+         "Le compré flores a mi madre y les llevé fruta a mis abuelos.",
+         "我给妈妈买了花，又给爷爷奶奶带了水果。",
+         "同句单复数对照：a mi madre 配 le，a mis abuelos 配 les"
+        ]
+       ],
+       "bad": [
+        [
+         "*A Ana di el libro ayer por la tarde.",
+         "A Ana le di el libro ayer por la tarde.",
+         "间接宾语 A Ana 被提前到句首时，动词前必须强制复指间接宾语代词 le，不能省略。"
+        ],
+        [
+         "*Envié el mensaje a ti hace diez minutos.",
+         "Te envié el mensaje a ti hace diez minutos.",
+         "句子里出现强读代词 a mí / a ti / a él / a ella 时，动词前必须强制加上对应的弱读代词 te，不能只写 a ti。"
+        ],
+        [
+         "*Le traje unos dulces típicos a mis compañeros de clase.",
+         "Les traje unos dulces típicos a mis compañeros de clase.",
+         "接收者 mis compañeros de clase 是复数，前面复指的间接宾语代词必须保持数的一致，改为复数 les。"
+        ]
+       ]
+      },
+      {
+       "say": "弄清了「重复 le / les」的习惯用法、三大强制场景和单复数呼应之后，咱们马上来做一道实战挑错题！",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "实战排雷：以下四句话都想表达「把礼物送给某人」或「向某人求助」，哪一句完全符合规范、零语法错误？",
+        "o": [
+         "A mis padres les compré dos entradas para el teatro, y a ti te traje este libro.",
+         "A mis padres le compré dos entradas para el teatro, y a ti traje este libro.",
+         "A mis padres los compré dos entradas para el teatro, y a ti te traje este libro.",
+         "Compré dos entradas a ellos para el teatro, y a ti te traje este libro."
+        ],
+        "a": 0,
+        "why": [
+         "正确！复数 A mis padres 前置配复数 les，强读代词 a ti 前置配强制复指 te，两半全部规范地道。",
+         "错。前半句 mis padres 是复数却误用了单数 *le，后半句强读代词 a ti 后漏掉了强制复指的 te。",
+         "错。mis padres 是收门票的间接宾语，不能用直接宾语代词 *los，应改为 les。",
+         "错。前半句出现强读代词 a ellos 时，动词前必须强制加上复指代词 les（Les compré...）。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，既然「Le di el libro a Ana」里面既有 le 又有 a Ana，那如果前一句刚刚提过 Ana，后一句是不是就可以直接省掉 a Ana，只说 Le di el libro 呀？』」完全正确！你一下就抓住了核心！当聊天双方都已经明确知道「他/她」是谁时（比如前一句刚问 ¿Viste a Ana ayer?），下一句直接说 Sí, le di el libro（是的，我把书给她了）就行，干净利落绝不啰嗦！只有当你第一次提到具体名字、需要把对象放句首强调、或者上下文有两个人容易搞混时，才需要把 a Ana / a él / a ella 补在句子里，和前面的 le 联手出场！",
+       "note": "「重复 le / les」写作与口语自查四条金规：第一，凡是「送、给、写、说、借、买、问、解释」后面跟着具体的「a + 人名」，放心大胆在动词前顺手放上 le / les，立刻地道一半；第二，一旦把「a + 人」挪到句首，或者写了「a mí / a ti / a él / a ella / a nosotros / a ellos」，前面的弱读代词（me / te / le / nos / os / les）就是必选项，漏写必错；第三，永远核对单复数——只要后面接收者超过一个人（比如 a mis amigos、a Ana y a Luis），前面务必写 les 而不是 le；第四，不要和直接宾语混为一谈：直接宾语放在动词后面时是不重复的（直接说 Veo a Ana，不要说 *La veo a Ana），只有在直接宾语前置句首时才复指（A Ana la veo todos los días）。把这一条顺手记下来，下节课学双代词时你会如鱼得水！最后再补一个特别实用的口语习惯：和母语者聊天时，哪怕你已经把具体人名放在了动词后面（比如 Le di el libro a Ana、Les traje recuerdos a mis padres），也尽量把前面的 le / les 一起说出来。因为对西班牙语母语者来说，少了前置的 le / les 反而会觉得句子有点生硬别扭；一旦养成「先放 le / les 预告方向，再补 a + 人名点明对象」的习惯，你的西班牙语听起来就会立刻自然地道许多。另外在写作检查时，也可以顺手把每一个出现的 a + 人名都画一条线连到动词前面的代词上，核对单复数是否一一对应、有没有漏掉强制复指，这样就能把重复代词的失误率降到最低。"
+      },
+      {
+       "say": "重复 le 三句口诀：前用 le les 先领航，后加 a 谁明对象；前置强读与 gustar，复指代词必出场；复数对象配 les，单复一致记心上。下面咱们把直接宾语和间接宾语并排装进对照总表，彻底把它们切得清清楚楚！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "下面哪一句的「代词复指」规则用得完全准确（注意区分直接宾语与间接宾语后置时的差异）？",
+       "o": [
+        "Le regalé una bufanda a Sofía y visité a su hermana el mismo día.",
+        "La regalé una bufanda a Sofía y la visité a su hermana el mismo día.",
+        "A Sofía di una bufanda y a su hermana visité el mismo día.",
+        "Les regalé una bufanda a Sofía y a su hermana las visité el mismo día."
+       ],
+       "a": 0,
+       "why": [
+        "正确！前半句间接宾语习惯重复 le（Le regalé ... a Sofía），后半句直接宾语后置不重复（visité a su hermana），完全地道。",
+        "错。前半句 Sofía 是间接宾语不能用 *La，后半句直接宾语在动词后通常不重复 *la。",
+        "错。A Sofía 和 a su hermana 都被提到了句首，前置时两半都必须强制补上复指代词 le 和 la。",
+        "错。前半句接收者只有 Sofía 一个人，不能用复数 *Les；后半句只有 su hermana 一个人，不能用复数 *las。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "根据强制复指与单复数一致原则补全句子：\n1) A mis abuelos siempre _______ llevo fruta fresca los domingos.\n2) ¿A ti qué _______ pareció la película de anoche?",
+       "a": [
+        "les / te",
+        "les, te"
+       ],
+       "e": "第 1 空前置复数间接宾语 A mis abuelos 必须强制复指复数 les；第 2 空强读代词 a ti 搭配 parecer 必须强制复指 te。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "直接宾语 vs. 间接宾语与「重复 le」一图通览",
+     "beats": [
+      {
+       "say": "学完这两课，你手里已经同时握住了直接宾语代词（lo / la / los / las）和间接宾语代词（le / les）两把钥匙。为了防止你在实战里把「看见她（La vi）」和「给她书（Le di el libro）」混成一团，下面这张对照总表把两类代词的阵型、分工和复指规则放在一起，帮你一眼拉出清晰界线。"
+      },
+      {
+       "say": "重点盯住表格里第三人称的形态变化以及「后置是否重复」这两栏，它们是 A2 阶段最常考的核心区别。",
+       "table": {
+        "h": [
+         "对比维度",
+         "直接宾语（宾格 CD）",
+         "间接宾语（与格 CI）"
+        ],
+        "r": [
+         [
+          "语义角色",
+          "动作直接作用的物或人（看见谁、买什么）",
+          "动作的接收者或受益者（给谁、对谁说、替谁买）"
+         ],
+         [
+          "第三人称代词",
+          "区分阴阳性与单复数：lo, la, los, las",
+          "不分阴阳性，只分单复数：le, les"
+         ],
+         [
+          "名词放动词后",
+          "不重复代词：Veo a Ana. / Compro el pan.",
+          "习惯重复 le / les：Le di el libro a Ana."
+         ],
+         [
+          "前置句首／强读代词",
+          "前置时强制复指：A Ana la veo. / El pan lo compré.",
+          "前置、强读（a mí/a ella）及 gustar 类必须强制：A Ana le di el libro."
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收：把同一位女生 Marta 放进下面两句话里，哪一组填空完全准确？\n1) Ayer vi a Marta en el café y _______ saludé con una sonrisa.\n2) Después _______ presté mi paraguas a Marta porque llovía.",
+        "o": [
+         "la / le",
+         "le / la",
+         "la / la",
+         "le / le"
+        ],
+        "a": 0,
+        "why": [
+         "正确！第 1 句 saludar a alguien（向某人打招呼）中 Marta 是直接宾语，用阴性单数 la；第 2 句 prestar algo a alguien 中雨伞是直接宾语，Marta 是接收者，用间接宾语 le。",
+         "错。正好填反了：第 1 句应为直接宾语 la，第 2 句接收雨伞应为间接宾语 le。",
+         "错。第 2 句已有直接宾语 mi paraguas，Marta 是间接宾语，不能用 *la，必须用 le。",
+         "错。第 1 句标准直接宾语替代阴性单数 Marta 应当使用 la，不能把两句混成一样。"
+        ]
+       }
+      },
+      {
+       "say": "把这张「宾格 vs. 与格」对照表记牢，咱们马上进入今天的实战练习，把 le、les 和重复复指练到脱口而出！",
+       "note": "下一课预告与复习建议：今天你打通了间接宾语代词（me, te, le, nos, os, les）和西班牙语很有辨识度的「重复 le / les」结构。课后建议你用「送礼物／发消息／借东西」三个日常动作，分别针对一个女生（a mi madre / a Ana）和一群朋友（a mis amigos）各造一句带重复 le / les 的完整句子，再大声读两遍，让「Le di... a Ana」「Les escribí... a mis amigos」的语感自然长进嘴里。而下一课（2-6 第 3 课）就是整个代词单元最刺激的合体关卡——当一句话里同时把「书」换成 lo、把「给安娜」换成 le 时，为什么西语会神奇地变身成「Se lo di（我把它给她了）」？咱们下节课马上揭晓双代词的秘密！在此之前，不妨再对照上面这张总表把四行核心区别默念一遍：第一看语义角色，直接承受动作的是宾格（CD），接收物品或消息的受益者是与格（CI）；第二看第三人称形态，宾格严格区分阴阳性与单复数（lo / la / los / las），与格只分单复数、不分男女（le / les）；第三看动词后置习惯，直接宾语后置通常不重复，间接宾语后置习惯重复 le / les；第四看前置与强读代词，无论宾格还是与格，一旦提前到句首或搭配强读代词、gustar 类动词，前置弱读代词都必须老老实实补全。把这四条牢记于心，后面的双代词学习就能一路轻松通关！"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词：Esta semana _______ he recomendado esta serie a mis compañeras de piso, y a todas _______ ha encantado.",
+     "o": [
+      "les / les",
+      "las / les",
+      "le / les",
+      "las / las"
+     ],
+     "a": 0,
+     "why": [
+      "正确！第一空 esta serie 是直接宾语，mis compañeras 是复数间接宾语，填 les；第二空 encantar 类动词搭配复数 a todas，同样强制填 les。",
+      "错。第一空 mis compañeras 是接收推荐的间接宾语，不分阴阳性必须用 les，不能用 *las。",
+      "错。第一空接收者 mis compañeras 是复数，不能用单数 *le，必须保持一致用 les。",
+      "错。两处都是间接宾语，且 encantar 结构绝不能使用宾格代词 *las。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "在横线上填入恰当的代词（lo / la / le / les），注意区分直接宾语与间接宾语：\n1) Ayer _______ envié un mensaje de cumpleaños a Elena.\n2) Conocí a Elena en 2023 y _______ veo casi todas las semanas.",
+     "a": [
+      "le / la",
+      "le, la"
+     ],
+     "e": "第 1 句 un mensaje 是直接宾语，Elena 是收消息的间接宾语，填 le；第 2 句 ver a alguien 中 Elena 是阴性单数直接宾语，填 la。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "地道改写与纠错：下面这段话有 3 处关于间接宾语代词和重复 le / les 的错误，请全部修正并写出完整正确的两句话。\n原句：A mi hermana la compré una chaqueta azul. También le escribí unas postales a mis primos, y a ellos gustó mucho el detalle.",
+     "a": [
+      "A mi hermana le compré una chaqueta azul. También les escribí unas postales a mis primos, y a ellos les gustó mucho el detalle."
+     ],
+     "e": "三处修正：1）mi hermana 是间接宾语，*la → le；2）mis primos 是复数，*le → les；3）gustar 结构搭配前置 a ellos 必须强制复指 les（a ellos les gustó）。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "情景对话微练：你的西班牙室友问你昨晚帮大家准备惊喜派对的进展：\n1) ¿Qué le compraste a Laura por su cumpleaños?\n2) ¿Ya les has enviado la dirección del restaurante a los demás invitados?\n请你用 2–3 句自然完整的西班牙语回答，必须正确使用间接宾语代词（le / les）和至少一处「重复 le / les」结构。",
+     "hint": "提示：A Laura le compré... / Sí, ya les he enviado la dirección a todos (或 Todavía no les he enviado la dirección a..., pero...)。",
+     "rubric": [
+      "第一句正确使用单数 le 回答给 Laura 买了什么（可前置 A Laura le compré...）",
+      "第二句正确使用复数 les 回答是否已把地址发给其他客人，否定词与现在完成时位置正确",
+      "至少自然体现 1 处「重复 le / les」结构，无单复数错配或误用 la / las"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "口语微叙述：用 4 句西班牙语讲一讲「最近你给家人或朋友做过的两三件贴心小事」（比如送礼物、推荐电影、借书、写明信片或请客吃饭），要求至少分别用到 1 次单数 le、1 次复数 les 和 1 次第一人称 me（对方回赠或感谢你）。",
+     "hint": "参考思路：Esta semana le presté mi novela favorita a mi compañera Clara. También les preparé una cena especial a mis amigos y a todos les gustó mucho. Al final, ellos me trajeron un postre riquísimo.",
+     "rubric": [
+      "完整涵盖至少 1 处单数 le、1 处复数 les 与 1 处 me，均作为间接宾语准确使用",
+      "至少包含 1 处「重复 le / les」结构（如前置 A... le/les 或后置 le/les ... a...），且单复数完全一致",
+      "过去时态自然准确，内容具体真实、有生活感"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "综合写作：写一段 60–85 词的西班牙语短文《旅途带回的小礼物》（Recuerdos del viaje），讲述你从一次旅行回来后，分别给不同的家人和朋友送了什么纪念品、讲了什么趣事，以及大家的反应。要求：\n1）至少 2 处单数重复 le（分别给不同的人，包含至少一位女性，切勿误用 la）；\n2）至少 2 处复数重复 les（注意与复数接收者保持一致）；\n3）至少 1 处带强读代词或 gustar / encantar 类的强制复指（如 A ellos les encantó... / A mí me dieron las gracias...）。",
+     "hint": "可参考开头：El domingo volví de mi viaje a Granada y traje muchos recuerdos. A mi madre le compré un abanico pintado a mano. A mis compañeros de oficina les llevé dulces típicos...",
+     "rubric": [
+      "词数在 60–85 词之间，叙事连贯生动，人物与礼物细节具体",
+      "至少准确使用 2 处单数 le 与 2 处复数 les，女性间接宾语不误用 la/las，复数接收者不误用单数 le",
+      "正确落实至少 1 处前置或 gustar 类强制复指，过去时态与重音符号准确无误"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "对照下面三步清单自查并修订你的 o1 短文：\n1）逐句圈出所有「给女性送礼物/发消息/讲故事」的句子：确认你写的是 le（单数）或 les（复数），没有手滑写成 *la 或 *las；\n2）检查每一个复数接收者（如 a mis padres, a mis amigos, a mis tías）：确认动词前对应的是复数 les，而不是单数 *le；\n3）检查所有前置间接宾语（A mi padre...）、强读代词（a ellos / a mí）和 gustar / encantar 句子，确保强制复指代词全部在位且位置紧贴变位动词前。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "收官语法判断：以下四句话中，哪一句完全没有语法错误？",
+     "o": [
+      "A mis hermanas les regalé dos libros de cocina y a mi padre le compré una corbata.",
+      "A mis hermanas las regalé dos libros de cocina y a mi padre le compré una corbata.",
+      "A mis hermanas le regalé dos libros de cocina y a mi padre compré una corbata.",
+      "Regalé dos libros de cocina a ellas y a mi padre lo compré una corbata."
+     ],
+     "a": 0,
+     "why": [
+      "正确！复数间接宾语 A mis hermanas 强制复指 les（不分阴阳性），单数间接宾语 a mi padre 强制复指 le，两半全对。",
+      "错。mis hermanas 是收礼物的间接宾语，必须用 les，不能用直接宾语代词 *las。",
+      "错。前半句复数误用单数 *le，后半句前置 a mi padre 漏掉了强制复指的 le。",
+      "错。前半句出现强读代词 a ellas 漏掉了强制复指 les，后半句间接宾语 mi padre 误用了直接宾语代词 *lo。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "B",
+     "q": "综合辨析填空（填入 lo / la / le / les）：Ayer llamé a Sofía para invitarla, _______ expliqué cómo llegar al restaurante y luego _______ envié el mapa a todos los invitados.",
+     "a": [
+      "le / les",
+      "le, les"
+     ],
+     "e": "第一空「向索菲亚解释怎么去餐厅」中索菲亚是间接宾语，填 le；第二空「把地图发给所有客人」中所有客人是复数间接宾语，填 les。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "为什么下面这句对话里，B 的回答在句尾加上了「a ella」？\n— ¿A quién le diste las llaves, a Carlos o a Elena?\n— Le di las llaves a ella.",
+     "o": [
+      "因为 le 不分阴阳性，补上 a ella 可以清晰消歧、强调钥匙给了 Elena（她）而不是 Carlos，且此时前置 le 必须保留。",
+      "因为西班牙语语法规定给女生东西时，必须在句尾加 a ella 才算礼貌。",
+      "因为 B 忘了怎么用阴性代词 la，只好用 a ella 来补救。",
+      "其实可以把句首的 Le 删掉，直接说 *Di las llaves a ella 更地道。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！le 同时可指「给他/给她/给您」，在需要区分 Carlos 和 Elena 时补上 a ella 精准消歧，并且强读代词 a ella 出现时前置 le 强制保留。",
+      "错。补加 a ella 是为了消歧和对比强调，并不是因为礼貌规则。",
+      "错。给女生东西作间接宾语本来就该用 le，不能用 *la。",
+      "错。出现强读代词 a ella 时，动词前的弱读代词 le 是强制必加的，绝不能删掉写成 *Di las llaves a ella。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "想表达「我昨晚给妈妈打了个电话并告诉她我已经安全到家了」，下面哪一句正确区分了直接宾语与间接宾语？",
+      "o": [
+       "Anoche llamé a mi madre y le dije que ya había llegado bien a casa.",
+       "Anoche llamé a mi madre y la dije que ya había llegado bien a casa.",
+       "Anoche le llamé mi madre y le dije que ya había llegado bien a casa.",
+       "Anoche llamé a mi madre y dije a ella que ya había llegado bien a casa."
+      ],
+      "a": 0,
+      "why": [
+       "正确！前半句指人直接宾语前加 a（llamé a mi madre），后半句「告诉她某事」中妈妈是间接宾语，用不分阴阳性的 le dije；回看「间接宾语代词全阵型：找准「接收者」，记住 le / les 不分阴阳性」第 3 段。",
+       "错。decir algo a alguien 中听话的对象是间接宾语，必须用 le dije，不能误用 *la dije；回看「间接宾语代词全阵型：找准「接收者」，记住 le / les 不分阴阳性」第 3 段。",
+       "错。mi madre 是特定人物，llamar 后面漏掉了必须加上的指人前置 a；回看「直接宾语 vs. 间接宾语与「重复 le」一图通览」第 2 段。",
+       "错。出现强读代词 a ella 时，动词前必须强制复指弱读代词 le（le dije a ella），不能省略；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 3 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "用恰当的间接宾语代词补全句子：A los alumnos nuevos _______ hemos entregado un mapa del campus.",
+      "a": [
+       "les"
+      ],
+      "e": "前置复数间接宾语 A los alumnos nuevos 必须强制复指复数代词 les，放在现在完成时助动词 hemos 之前；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 3、4 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "以下哪一句犯了「单复数复指不一致」的常见错误？",
+      "o": [
+       "Le pregunté la dirección a dos policías que estaban en la esquina.",
+       "Les pregunté la dirección a dos policías que estaban en la esquina.",
+       "Le pregunté la dirección al policía que estaba en la esquina.",
+       "A mis vecinos les di las gracias por regar las plantas."
+      ],
+      "a": 0,
+      "why": [
+       "正确（这句有错）！后面接收者 dos policías 是复数，前面复指代词必须用复数 les，不能用单数 *Le；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 4 段。",
+       "错（这句本身正确）。复数 dos policías 配复数 Les，完全规范；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 4 段。",
+       "错（这句本身正确）。单数 al policía 配单数 Le，单复数一致；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 4 段。",
+       "错（这句本身正确）。前置复数 A mis vecinos 配复数 les，完全准确；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 4 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "下面哪一项总结准确说明了直接宾语（CD）和间接宾语（CI）在「第三人称形态与后置复指」上的区别？",
+      "o": [
+       "直接宾语分阴阳性（lo/la/los/las）且后置不重复；间接宾语不分阴阳性（le/les）且后置习惯重复。",
+       "直接宾语不分阴阳性，间接宾语才分阴阳性。",
+       "只要是人，放在动词前面一律用 lo / la，放在动词后面一律用 le / les。",
+       "间接宾语只有在否定句里才需要重复 le / les，肯定句不能重复。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！这是宾格与与格最核心的两大区别，牢记它们就能避免绝大多数代词混淆；回看「直接宾语 vs. 间接宾语与「重复 le」一图通览」第 2 段。",
+       "错。恰好说反了：直接宾语分阴阳性（lo/la/los/las），间接宾语才是不分阴阳性的（le/les）；回看「直接宾语 vs. 间接宾语与「重复 le」一图通览」第 2 段。",
+       "错。选宾格还是与格取决于语义角色（直接承受者 vs. 接收者），与名词放在动词前还是后无关；回看「直接宾语 vs. 间接宾语与「重复 le」一图通览」第 2 段。",
+       "错。肯定句和否定句中重复 le / les 都是西班牙语最自然的标配用法；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 3 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "补全下面两空（填入 la 或 le）：Vi a tu profesora en el museo, _______ saludé con mucho cariño y _______ recomendé una exposición nueva.",
+      "a": [
+       "la / le",
+       "la, le"
+      ],
+      "e": "第一空 saludar a alguien 为直接宾语，阴性单数填 la；第二空 recomendar algo a alguien 中老师是接收推荐的间接宾语，填 le；回看「直接宾语 vs. 间接宾语与「重复 le」一图通览」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "把下面这句生硬且缺复指的句子改写成地道规范的西班牙语（将间接宾语提前到句首强调）：Di el número de teléfono a tus amigas ayer.",
+      "a": [
+       "A tus amigas les di el número de teléfono ayer.",
+       "Ayer a tus amigas les di el número de teléfono."
+      ],
+      "e": "把复数间接宾语 A tus amigas 提到句首时，动词前必须强制补上复数间接宾语代词 les；回看「西班牙语招牌习惯：「重复的 le / les」（Le di el libro a Ana）」第 3、4 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.6.3",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.6",
+   "title": "双代词 me lo, te la, se lo（le／les → se）",
+   "summary": "掌握间接宾语与直接宾语代词同时出场时的「人前物后」语序规则，以及第三人称 le / les 在 lo / la / los / las 之前必变为 se 的语音变身规律与消歧方法。",
+   "goals": [
+    "熟练按照「先间接宾语（人），后直接宾语（物）」的固定语序组合 me lo, te la, nos los, os las 等双代词",
+    "准确应用「le / les 遇到 lo / la / los / las 必变 se」的规则，并在需要时用 a él / a ella / a ellos / a Ana 清晰消歧",
+    "在日常问答、借还、赠送与转达对话中流畅使用双代词，避免重复已提到的名词"
+   ],
+   "prereq": [
+    "es.2.6.1",
+    "es.2.6.2"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：下面哪一句正确运用了上节课学过的「间接宾语代词与重复 le / les」？",
+     "o": [
+      "A mis compañeros les presté los apuntes de historia ayer.",
+      "A mis compañeros le presté los apuntes de historia ayer.",
+      "A mis compañeros los presté los apuntes de historia ayer.",
+      "Presté los apuntes de historia a ellos ayer."
+     ],
+     "a": 0,
+     "why": [
+      "正确！前置复数间接宾语 A mis compañeros 必须强制复指复数代词 les，与人数保持一致。",
+      "错。mis compañeros 是复数接收者，前面的复指代词必须用复数 les，不能用单数 *le。",
+      "错。los apuntes 才是直接宾语，mis compañeros 是间接宾语，不能用直接宾语代词 *los。",
+      "错。句子里出现强读代词 a ellos 时，动词前必须强制补上弱读代词 les（Les presté...）。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "分别写出下面两个划线部分各自对应的代词：\nLe di el libro（直接宾语 → _______）a Ana（间接宾语 → _______）.",
+     "a": [
+      "lo / le",
+      "lo, le"
+     ],
+     "e": "阳性单数直接宾语 el libro 对应 lo；单数间接宾语 a Ana（不分阴阳性）对应 le。下面我们马上看它俩同台出场时怎么合体！"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "双代词排兵布阵：「人前物后」（me lo / te la / nos los）",
+     "beats": [
+      {
+       "say": "前两课咱们分别练熟了单兵作战的直接宾语代词（lo / la / los / las）和间接宾语代词（me / te / le / nos / os / les）。今天咱们终于来到整个第六单元最核心、也最能让你的西班牙语听起来像母语者的合体关卡——「双代词」！想象一下这个日常场景：朋友问你「¿Me prestas tus llaves?（能把你钥匙借我吗？）」，如果按完整句子答「Sí, te presto mis llaves」，虽然没错，但母语者几乎都会把「你（间接宾语）」和「钥匙（直接宾语）」同时换成代词，利落说出一句：「Sí, te las presto（好呀，我把它们借给你）！」短短三个词，信息完整又轻快。"
+      },
+      {
+       "say": "两个代词肩并肩站在变位动词前面时，谁排第一、谁排第二呢？记住四个字，一辈子不会排错：「人前物后」！也就是说，永远先把代表接收人的「间接宾语代词（CI：me / te / nos / os）」放第一位，再把代表物品或事情的「直接宾语代词（CD：lo / la / los / las）」放第二位！看看这几组顺口溜一样的组合：me lo（把它给我）、te la（把它给你）、nos los（把它们给我们）、os las（把它们给你们）。来听四句实用对话：¿Me dejas tu paraguas? — Sí, te lo dejo（能借我伞吗？——给你）；¿Me das la dirección? — Ahora mismo te la mando（给我地址行吗？——我这就发给你）；¿Nos traes los cafés? — Enseguida os los traigo（能给我们端咖啡来吗？——马上给你们拿来）；¿Te devolvió Ana las fotos? — Sí, me las devolvió ayer（安娜把照片还你了吗？——嗯，昨天还给我了）。"
+      },
+      {
+       "say": "排好「人前物后」的队形之后，还要守住两条「不可拆分」的站位铁律：第一，两个代词是一个绑定在一起的小分队，任何词（包括否定词 no、副词 ya / nunca / todavía no）都只能站在整组双代词的最前面，绝不能插进两个代词中间或代词与动词中间！比如「我还没把它给你买呢」必须说 Todavía no te lo he comprado（顺序永远是：否定/副词 → 人 CI → 物 CD → 动词），切记不能写成 *Te no lo he comprado 或 *No te he lo comprado！第二，在现在完成时里，双代词同样全部站在助动词 haber（he / has / ha / hemos）的最前面：Me lo ha dicho Marta（玛尔塔把这件事告诉我了）、Ya nos la han enviado（他们已经把那封信发给我们了）。"
+      },
+      {
+       "say": "最后顺手提醒一个初学者做对话题时最常转不过弯的「人称翻转」：当对方问你「¿Me prestas el libro?（你能把书借给我吗？）」时，对方口中的 me（给我）到了你回答时要翻转成 te（给你），所以回答是「Sí, te lo presto（是的，我把它借给你）」；同理，对方问「¿Nos explicas esta regla?（能给我们讲讲这条规则吗？）」，你回答时 nos（给我们）翻转成 os（给你们，西班牙）或 les（拉美您们），回答「Sí, ahora os la explico」。养成先看「谁给谁」再看「给什么（性数）」的两步心算，双代词对话就会越说越顺溜！",
+       "ex": [
+        [
+         "¿Me prestas el diccionario? — Sí, te lo presto ahora.",
+         "能把词典借我吗？——好，我现在借给你。",
+         "人前物后：te（给你）+ lo（阳性单数词典）"
+        ],
+        [
+         "¿Tienes mi chaqueta? — Sí, mañana te la devuelvo.",
+         "我夹克在你那儿吗？——在，我明天还给你。",
+         "人前物后：te（给你）+ la（阴性单数夹克）"
+        ],
+        [
+         "¿Me has comprado las entradas? — Sí, ya te las he comprado.",
+         "你帮我买票了吗？——买了，已经给你买好了。",
+         "ya 放最前，te las 紧贴现在完成时助动词 he 前面"
+        ],
+        [
+         "¿Me cuentas el secreto? — No, todavía no te lo puedo contar.",
+         "能告诉我那个秘密吗？——不行，现在还不能告诉你。",
+         "todavía no 站在整组双代词 te lo 最前面"
+        ],
+        [
+         "Mi madre me hizo una bufanda y me la regaló en Navidad.",
+         "妈妈给我织了条围巾，圣诞节送给了我。",
+         "人前物后：me（给我）+ la（阴性单数围巾）"
+        ],
+        [
+         "¿Quién te dio estos apuntes? — Me los dio Carlos.",
+         "谁给你的这些笔记？——卡洛斯给我的。",
+         "阳性复数 apuntes → los，组合为 me los"
+        ],
+        [
+         "Pedimos la cuenta y el camarero nos la trajo enseguida.",
+         "我们要了账单，服务员立刻给我们拿来了。",
+         "人前物后：nos（给我们）+ la（阴性单数账单）"
+        ],
+        [
+         "Nuestros vecinos nos recomendaron esta serie y nos la describieron muy bien.",
+         "邻居给我们推荐了这部剧，还给我们讲得很详细。",
+         "nos + la（指代阴性单数 esta serie）"
+        ],
+        [
+         "¿Cuándo nos envías las fotos? — Esta noche os las envío sin falta.",
+         "你什么时候把照片发给我们？——今晚一定发给你们。",
+         "对话人称翻转：nos → os，阴性复数 fotos → las"
+        ],
+        [
+         "¿Ya sabes la noticia? — Sí, me lo dijo Pablo esta mañana.",
+         "你已经知道那消息了吗？——知道了，巴勃罗今早告诉我这件事的。",
+         "中性 lo 指代整件事，人前物后组合为 me lo"
+        ],
+        [
+         "Te lo agradezco muchísimo.",
+         "我对此非常感谢你。",
+         "高频实用句：te（向你）+ 中性 lo（这件事）"
+        ],
+        [
+         "No te lo vas a creer: gané el concurso.",
+         "你不会相信这件事的：我赢了比赛。",
+         "日常口语高频开场：no + te + 中性 lo"
+        ],
+        [
+         "Si necesitas mis llaves, te las dejo en recepción.",
+         "如果你需要我的钥匙，我把它们留在前台给你。",
+         "阴性复数 llaves → las，组合为 te las"
+        ],
+        [
+         "Nunca nos lo habían explicado tan claro.",
+         "从来没人对我们把这件事解释得这么清楚过。",
+         "nunca 站在整组双代词 nos lo 最前面"
+        ]
+       ],
+       "bad": [
+        [
+         "*¿Me prestas el libro? — Sí, lo te presto mañana.",
+         "¿Me prestas el libro? — Sí, te lo presto mañana.",
+         "双代词必须严格遵守「人前物后（先间接宾语 CI，后直接宾语 CD）」的语序，必须写 te lo，不能颠倒成 *lo te。"
+        ],
+        [
+         "*Todavía no me he lo comprado porque era muy caro.",
+         "Todavía no me lo he comprado porque era muy caro.",
+         "双代词是一个不可拆开的整体，在现在完成时里必须全部站在助动词 he 前面，绝不能插在 he 和过去分词之间。"
+        ],
+        [
+         "*¿Me pasas la sal? — Sí, te lo paso ahora mismo.",
+         "¿Me pasas la sal? — Sí, te la paso ahora mismo.",
+         "la sal（盐）是阴性单数名词，对应的直接宾语代词应为 la，组合起来是 te la，而不是阳性 *te lo。"
+        ]
+       ]
+      },
+      {
+       "say": "记牢「人前物后、双词绑定、否定与完成前站好」这三条规矩，咱们马上来一道对话快测，检验你能不能选出最顺口的双代词回答！",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "现场快测：朋友问你「¿Me has traído las revistas que te pedí?（你把我托你带的杂志给我带来了吗？）」，下面哪一句否定回答完全正确？",
+        "o": [
+         "Lo siento, todavía no te las he traído.",
+         "Lo siento, todavía no las te he traído.",
+         "Lo siento, todavía no te he las traído.",
+         "Lo siento, todavía no me las he traído."
+        ],
+        "a": 0,
+        "why": [
+         "正确！回答时 me 翻转为 te（给你），阴性复数 las revistas 替换为 las，按「人前物后」排成 te las 并站在现在完成时 he traído 之前。",
+         "错。语序颠倒成了「物前人后（*las te）」，必须把间接宾语 te 放在前面。",
+         "错。不能拆开现在完成时助动词 he 和过去分词 traído，双代词应整体放在 he 之前。",
+         "错。对话没有翻转人称，答句成了「没给我自己带来（*me las）」，应翻转成 te las。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果句子里有自复代词（比如 ponerse 穿上、quitarse 脱下、lavarse 洗），后面又跟着直接宾语（la chaqueta 夹克、las manos 手），那语序还是「人前物后」吗？』」问得太有眼光了！答案是肯定的：自复代词 me / te / se / nos / os 永远抢占第一排座位，直接宾语 lo / la / los / las 乖乖站第二排！比如：¿Te pusiste el abrigo? — Sí, me lo puse（你穿大衣了吗？——嗯，我穿上了）；¿Ya se lavó las manos el niño? — Sí, ya se las lavó（孩子洗手了吗？——嗯，已经洗好了）。你看，规则整整齐齐，一点也不乱！",
+       "note": "双代词「两步心算法」实操建议：刚开始开口用双代词时，大脑同时处理人称和性数容易卡顿，建议按固定两步在心里默算一秒——第一步先定「给谁（人）」，从 me / te / nos / os 里抓出第一个词；第二步再定「给什么（物）」，先想它的冠词（el → lo, la → la, los → los, las → las，整件事 → lo），抓出第二个词，然后一口气把两个词拼成一个整体念出来（te-lo, me-la, nos-los），紧接着吐出动词。平时把最常用的六句高频双代词短语背到脱口而出：Te lo prometo（我向你保证）、Te lo agradezco（我谢谢你）、Me lo pensaré（我会考虑一下的）、No te lo pierdas（别错过它）、¿Me lo repites?（能再给我重复一遍吗？）、Ya te lo dije（我早就告诉过你了）。背熟这六句，你的双代词语感就彻底激活了。平时自己在心里造句时，还可以刻意做一组「一问一答」的人称翻转练习：比如听到对方问「你能把手机借给我吗」，不要在脑子里逐字翻译中文，而是直接把「给我」翻成「给你」，再把「手机」压成阳性单数代词，一口气连着动词吐出来。同时留心否定词和现在完成时的位置关系，否定词总是稳居句首或动词群最前方，而助动词和过去分词像连体婴一样紧挨着，两个代词必须整体站在助动词前面，不能从中间插进去。每天大声朗读五组这样的对话，不出一个星期，人前物后的语序就会变成你的口腔本能。"
+      },
+      {
+       "say": "人前物后三句口诀：双词并排站动前，先人后物莫颠倒；否定副词排最头，完成助动不拆开；自复代词也占先，性数紧跟物来变。搞定了 me / te / nos / os 的组合，下一讲咱们就来揭晓西班牙语最经典的语音魔术——当 le / les 遇上 lo / la / los / las 时，为什么必须变成 se！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "下面哪一句对话里的双代词语序、人称翻转与名词性数全部正确？",
+       "o": [
+        "— ¿Nos dejas tus gafas de sol un momento? — Claro, os las dejo.",
+        "— ¿Nos dejas tus gafas de sol un momento? — Claro, las os dejo.",
+        "— ¿Nos dejas tus gafas de sol un momento? — Claro, os los dejo.",
+        "— ¿Nos dejas tus gafas de sol un momento? — Claro, nos las dejo."
+       ],
+       "a": 0,
+       "why": [
+        "正确！答句中 nos 翻转为 os（给你们），阴性复数 gafas de sol 替换为 las，按「人前物后」组成 os las。",
+        "错。双代词语序颠倒成了「物前人后（*las os）」，必须把人称代词 os 放前面。",
+        "错。las gafas 是阴性复数名词，对应的直接宾语代词应为 las，而非阳性 *los。",
+        "错。答句忘了翻转人称，*nos las 变成了「借给我们自己」，应改为 os las。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "用双代词补全下面这句否定回答：\n— ¿Ya me has enviado el informe por correo?\n— Perdona, todavía no _______ _______ he enviado.",
+       "a": [
+        "te / lo",
+        "te, lo",
+        "te lo"
+       ],
+       "e": "me 翻转为 te（给你），阳性单数 el informe 替换为 lo，按「人前物后」排成 te lo，放在 todavía no 之后、助动词 he 之前。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！",
+     "beats": [
+      {
+       "say": "现在咱们来解开上节课留下的悬念：假如你想把「Le di el libro a Ana（我把书给安娜了）」里的「安娜（le）」和「书（lo）」同时换成双代词，照刚才「人前物后」的规矩，拼出来岂不是 *Le lo di？你试着快速大声念三遍「le lo, les la, les los」——是不是觉得两个 L 撞在一起，舌头跟打了结一样难受？西班牙语母语者几百年前就受不了这种拗口连读了，于是定下了一条全世界西班牙语统一遵守的语音美容法则：只要第三人称间接宾语 le 或 les，紧跟着站在了第三人称直接宾语 lo / la / los / las 前面，前面的 le 和 les 就必须立刻摇身一变成 se！"
+      },
+      {
+       "say": "请把下面这四组「变身对照」死死刻在脑海里：*le lo → se lo（把它给他/她/您）、*le la → se la、*le los → se los、*le las → se las；同样，复数的 *les lo → se lo（把它给他们/她们/您们）、*les la → se la、*les los → se los、*les las → se las！注意看清楚一个特别关键的细节：不管原来的间接宾语是单数 le（给一个人）还是复数 les（给一群人），变身之后统统都是没有 -s 的 se，西班牙语里并不存在 *ses lo 这种词！所以「我把书给安娜了」是 Se lo di，「我把书给父母了」同样也是 Se lo di！"
+      },
+      {
+       "say": "聪明如你，读到这里肯定立刻想到了一个问题：「老师，既然给他、给她、给您、给他们、给她们全都变成了同一个 se，那我光说一句 Se lo di，对方听得懂我到底把书给了谁吗？」完全点中要害！如果前一句刚问过「¿Le diste el libro a Ana?」，双方都心知肚明说的是安娜，直接答「Sí, se lo di」干净利落，绝不歧义；可如果上下文同时出现了好几个人，或者你想专门强调「是给她的，不是给他的」，西班牙语就给了你一招优雅的「句尾补刀消歧术」——在动词后面直接补上 a él / a ella / a usted / a ellos / a ellas / a Ana / a mis padres！比如：Se lo di a ella（我把它给她了）、Se las envié a mis padres（我把它们寄给我父母了）、¿Se lo explicaste a Carlos o a Sofía? — Se lo expliqué a Sofía（你把这事给卡洛斯还是索菲亚讲了？——我给索菲亚讲的）。"
+      },
+      {
+       "say": "最后再帮你拆掉一颗连很多高阶学习者都会不小心踩响的隐形地雷：当接收者是复数（a mis padres / a ellos），而送出去的东西是单数（el regalo / la carta）时，到底该说 Se lo di a ellos 还是 *Se los di a ellos？记住规范答案：第二个代词 lo / la / los / las 永远只看「东西（直接宾语）」的单复数和阴阳性，和「有几个人接收」毫无关系！一本书（el libro）给十个人，书还是单数一本，所以标准规范必须说 Se lo di a ellos（不是 *Se los di！）。虽然在拉丁美洲部分地区的日常口语里，你偶尔会听到有人为了补出复数感说 se los，但作为学习者和考试作答，牢牢守住「lo/la/los/las 只看东西」的标准规范最稳妥。",
+       "ex": [
+        [
+         "¿Le diste el libro a Ana? — Sí, se lo di ayer.",
+         "你把书给安娜了吗？——给了，我昨天给她了。",
+         "le（给安娜）+ lo（书）→ se lo，禁止说 *le lo"
+        ],
+        [
+         "¿Le enviaste la carta a tu jefe? — Sí, ya se la envié.",
+         "你把信发给老板了吗？——发了，已经发给他了。",
+         "le（给老板）+ la（阴性单数信）→ se la"
+        ],
+        [
+         "¿Les compraste los juguetes a los niños? — Sí, se los compré el sábado.",
+         "你给孩子们买那些玩具了吗？——买了，周六买给他们了。",
+         "les（给孩子们）+ los（阳性复数玩具）→ se los"
+        ],
+        [
+         "¿Les devolviste las llaves a tus vecinos? — Todavía no se las he devuelto.",
+         "你把钥匙还给邻居们了吗？——我还没还给他们呢。",
+         "les + las → se las，todavía no 站在 se las 前面"
+        ],
+        [
+         "Les regalé una planta a mis abuelos; se la llevé el domingo.",
+         "我给爷爷奶奶送了一盆植物；周日给他们送过去的。",
+         "虽然接收者是复数爷爷奶奶，但植物是一盆单数，必须用 se la"
+        ],
+        [
+         "Les conté el secreto a mis amigos, pero se lo conté en voz baja.",
+         "我把秘密告诉了朋友们，不过是小声告诉他们的。",
+         "el secreto 为阳性单数，用标准规范 se lo（不写 *se los）"
+        ],
+        [
+         "No se lo digas a nadie, por favor.",
+         "拜托，别把这件事告诉任何人。",
+         "高频实用句：no + se + 中性 lo + 动词 + a nadie"
+        ],
+        [
+         "Se lo expliqué a ella, pero todavía no se lo he dicho a su hermano.",
+         "我把这事给她解释了，但还没告诉她哥哥呢。",
+         "句尾加 a ella / a su hermano 清晰消歧并对比"
+        ],
+        [
+         "¿Ya le has mostrado las fotos a tu madre? — Sí, se las enseñé anoche.",
+         "你已经把照片给妈妈看了吗？——嗯，昨晚给她看了。",
+         "le + las（阴性复数照片）→ se las"
+        ],
+        [
+         "El profesor les dejó los ejercicios a los alumnos y se los corrigió hoy.",
+         "老师给学生们布置了练习，今天给他们批改完了。",
+         "les + los（阳性复数练习）→ se los"
+        ],
+        [
+         "A usted se lo recomiendo sin dudarlo.",
+         "我毫不犹豫地把这部作品推荐给您。",
+         "礼貌尊称 usted 同样用 se lo，前置 a usted 明确对象"
+        ],
+        [
+         "Compré estas flores para Elena y se las di en la estación.",
+         "我给埃莱娜买了这些花，在车站送给了她。",
+         "para Elena 转化为间接宾语 se，阴性复数花用 las"
+        ],
+        [
+         "Si no entienden el mapa, yo se lo explico a ellos ahora mismo.",
+         "如果他们看不懂地图，我现在就给他们讲一遍。",
+         "补上 a ellos 消歧，单数地图 el mapa 对应 se lo"
+        ],
+        [
+         "¿A quién le prestaste la guitarra? — Se la presté a Marcos.",
+         "你把吉他借给谁了？——我把它借给马科斯了。",
+         "先用双代词 se la 利落回应，句尾补 a Marcos 点名"
+        ]
+       ],
+       "bad": [
+        [
+         "*¿Le diste el mensaje a Pedro? — Sí, le lo di esta mañana.",
+         "¿Le diste el mensaje a Pedro? — Sí, se lo di esta mañana.",
+         "西班牙语禁止 *le lo 连用，第三人称间接宾语 le 在 lo / la / los / las 前面必须变成 se，写作 se lo di。"
+        ],
+        [
+         "*Les envié las invitaciones ayer; ses las envié por correo.",
+         "Les envié las invitaciones ayer; se las envié por correo.",
+         "无论是单数 le 还是复数 les，遇到直接宾语代词后统统变为 se，西班牙语里没有复数形式 *ses。"
+        ],
+        [
+         "*Les traje una tarta a mis padres y se las di después de cenar.",
+         "Les traje una tarta a mis padres y se la di después de cenar.",
+         "第二个代词的性数只取决于物品 una tarta（阴性单数 → la），不随复数接收者 mis padres 变成复数 *las。"
+        ]
+       ]
+      },
+      {
+       "say": "掌握了「le/les 遇 L 必变 se、绝无 *ses、性数只看物」这三条核心规律后，咱们马上来做一道变身实战题！",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "语音变身快测：把句子「Ayer les entregué el paquete a mis vecinos（昨天我把包裹交给了邻居们）」里的两个宾语同时换成双代词，哪一项完全规范正确？",
+        "o": [
+         "Ayer se lo entregué.",
+         "Ayer les lo entregué.",
+         "Ayer ses lo entregué.",
+         "Ayer se los entregué."
+        ],
+        "a": 0,
+        "why": [
+         "正确！复数间接宾语 les 遇到 lo 必须变成 se，而包裹 el paquete 是阳性单数用 lo，合起来就是规范的 se lo entregué。",
+         "错。西班牙语禁止两个 L 开头的第三人称代词连用（*les lo），les 必须变成 se。",
+         "错。西班牙语里没有 *ses 这个词，单数 le 和复数 les 变身后一律写作 se。",
+         "错。第二个代词只跟直接宾语 el paquete（阳性单数）保持一致，不能受复数邻居影响写成 *se los。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，既然 le 遇到 lo 会变成 se lo，那如果句子里只有 le、后面没有 lo/la（比如「我昨天给安娜打电话了」或者「我把书给安娜了，书字还没省略」），le 要不要变成 se 呀？』」这个问题太重要了！请一定分清触发条件：只有当 le / les 后面紧跟着另一个 L 开头的直接宾语代词（lo, la, los, las）时，才触发变身成 se！只要直接宾语还是完整名词（Le di el libro a Ana）或者句中根本没有 lo / la（Le escribí ayer），le 和 les 就安安心心保持原样，绝不能随便改成 se！",
+       "note": "「le / les → se」避坑体检三问：每次在写作或做题里碰到第三人称双代词，请顺着下面三个问题花两秒钟核对一遍——第一问：「句中到底有几个代词？」如果只有一个间接宾语代词、东西还是名词（Le di el libro），老老实实用 le / les，不要变 se；只有两个代词同时出现、发生 L 撞 L 时，才把 le / les 变成 se。第二问：「变身后的第一个词有没有多写 s？」记住西班牙语里永远只有 se lo / se la / se los / se las，绝没有 *ses。第三问：「第二个词 lo / la / los / las 对上的是东西，还是人？」手指点一下原句里的直接宾语名词（如 el regalo 阳性单数 → lo；las flores 阴性复数 → las），绝不被接收者有几个人带偏。只要这三问全过关，你就拿下了西班牙语 A2 语法里最经典的一座高地！另外在实际阅读和听力里，一旦听到句首出现 se lo、se la、se los、se las，大脑也要立刻启动「反向解码」：先别把它当成自复动词，而是马上往前文找两样线索——第一样线索是刚才提到的某个人或某些人（也就是被替换掉的 le 或 les），第二样线索则是与第二个代词性数完全匹配的物品或事件。如果说话人怕你一时没反应过来到底指代谁，多半还会在句子末尾补上一句「给安娜」「给他们」来帮你消歧。把正向造句和反向解码两头都打通，第三人称双代词就再也难不倒你了。"
+      },
+      {
+       "say": "变身法则三句口诀：le les 遇 L 必变 se，单复统统没有 s；物看性数人不看，消歧句尾补 a 谁；单兵出场不变身，只有双词才变 se。下面咱们把全套双代词组合收进一张全景对照卡！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四组双代词替换中，哪一组完全符合西班牙语标准规范？",
+       "o": [
+        "Les expliqué la ruta a los turistas. → Se la expliqué (a ellos).",
+        "Les expliqué la ruta a los turistas. → Se las expliqué (a ellos).",
+        "Le compré un reloj a mi padre. → Le lo compré.",
+        "Le di las llaves a Marta. → Se la di a Marta."
+       ],
+       "a": 0,
+       "why": [
+        "正确！les 遇 la 变为 se，直接宾语 la ruta 是阴性单数用 la，括号补 a ellos 消歧，完全规范。",
+        "错。la ruta（路线）是阴性单数名词，必须用单数 la，不能因接收者 los turistas 是复数而误用 *las。",
+        "错。不能出现 *Le lo 连用，必须把 le 变成 se，写作 Se lo compré。",
+        "错。las llaves（钥匙）是阴性复数名词，应使用复数 las（Se las di），而非单数 *la。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把括号里的完整宾语同时替换为双代词（注意 le / les 变身规则）：\n— ¿Ya les has contado (la historia a tus padres)?\n— No, todavía no _______ _______ he contado.",
+       "a": [
+        "se / la",
+        "se, la",
+        "se la"
+       ],
+       "e": "复数间接宾语 les 遇到阴性单数直接宾语 la（la historia）时变为 se，合起来写作 se la，放在 todavía no 与助动词 he 之间。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "双代词全景速查表：人前物后与 le / les → se 一览",
+     "beats": [
+      {
+       "say": "把本课全部双代词的排班与变身规律压进一张清爽的速查表里，以后只要在口语或写作中需要同时替代「人」和「物」，按着表里的「人前物后」横纵一对照，就能立刻拼出准确无误的组合。"
+      },
+      {
+       "say": "请特别盯住表格的最后两行——第三人称单复数变身 se 以及句尾消歧方式，它们正是双代词实战里出场率最高、也最容易失分的地方。",
+       "table": {
+        "h": [
+         "间接宾语（人 CI）",
+         "接直接宾语（物 CD）",
+         "经典例句与注意要点"
+        ],
+        "r": [
+         [
+          "me（给我）",
+          "me lo / me la / me los / me las",
+          "Me lo dijo ayer.（告诉我这件事了）"
+         ],
+         [
+          "te（给你）",
+          "te lo / te la / te los / te las",
+          "Todavía no te las he devuelto.（还没把它们还你）"
+         ],
+         [
+          "nos / os（给我们/你们）",
+          "nos lo(s)/la(s) · os lo(s)/la(s)",
+          "El camarero nos la trajo enseguida.（服务员立刻把账单拿来了）"
+         ],
+         [
+          "le（给他/她/您）→ se",
+          "se lo / se la / se los / se las",
+          "Se lo di a Ana.（禁止 *le lo；可用 a Ana / a ella 消歧）"
+         ],
+         [
+          "les（给他们/她们/您们）→ se",
+          "se lo / se la / se los / se las",
+          "Se la envié a mis padres.（绝无 *ses；la 只看单数物品）"
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收：下面哪一组双代词问答全部正确，既完成了人称翻转又准确运用了变身规则？",
+        "o": [
+         "1) ¿Me prestas la bici? — Sí, te la presto.  2) ¿Les diste el mapa a los chicos? — Sí, se lo di.",
+         "1) ¿Me prestas la bici? — Sí, la te presto.  2) ¿Les diste el mapa a los chicos? — Sí, se lo di.",
+         "1) ¿Me prestas la bici? — Sí, te la presto.  2) ¿Les diste el mapa a los chicos? — Sí, les lo di.",
+         "1) ¿Me prestas la bici? — Sí, te lo presto.  2) ¿Les diste el mapa a los chicos? — Sí, se los di."
+        ],
+        "a": 0,
+        "why": [
+         "正确！第 1 组 me 翻转成 te + 阴性单数 la bici → te la；第 2 组 les 遇阳性单数 el mapa（lo）变 se → se lo，两组全对。",
+         "错。第 1 组语序颠倒成了「物前人后（*la te）」，应为 te la。",
+         "错。第 2 组没有把 les 变成 se，西班牙语禁止 *les lo 连用。",
+         "错。第 1 组 la bici 是阴性不能用 *lo；第 2 组 el mapa 是阳性单数不能用复数 *los。"
+        ]
+       }
+      },
+      {
+       "say": "把这张「双代词全景速查表」装进口袋，咱们马上进入今天的实战操练，从单句替换、连环对话，到亲手写出一段充满地道双代词的精彩小故事！",
+       "note": "下一课预告与复习建议：今天你一口气拿下了西班牙语双代词最核心的两大法则——「人前物后（me lo / te la / nos los）」和「L 撞 L 必变 se（se lo / se la / se los / se las）」。课后复习时，建议你拿身边三件不同性数的物品（比如 el móvil 阳性单数、la cartera 阴性单数、las llaves 阴性复数），对着自己模拟两组一问一答：一组用「你给我 / 我给你（¿Me das...? — Sí, te lo/la/las doy）」，另一组用「你给朋友或父母了吗（¿Se lo/la/las diste a...? — Sí, ya se lo/la/las di）」。练顺之后，下一课（2-6 第 4 课）我们将解决最后一个位置悬念：遇到动词原形（quiero ver）和副动词（estoy leyendo）时，代词和双代词还能粘在动词尾巴后面（quiero verlo / dámelo / estoy leyéndolo），并且重音符号该怎么补！趁着现在对双代词的组合方式印象正鲜明，建议你在进入下面的实战练习之前，再把速查表里的五行从上到下默念两遍：第一二三人称怎么排队、单复数怎么变身、句尾消歧怎么补、物品性数怎么对齐。很多学习者在这一课最容易犯的不是不懂规则，而是开口一快就顺嘴把人称和物品颠倒了顺序，或者看见接收者是复数就忍不住把后面的物品代词也加上复数词尾。只要把速查表当成你的随身护身符，做每一题前花两秒钟核对「人前物后、只看物品性数、遇到 L 撞 L 变身」，就能一步到位把双代词练扎实。"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词：— ¿Ya le has devuelto los libros de la biblioteca a Marcos?\n— No, todavía no _______ he devuelto, pero mañana _______ llevo sin falta.",
+     "o": [
+      "se los / se los",
+      "le los / le los",
+      "se lo / se los",
+      "los se / se los"
+     ],
+     "a": 0,
+     "why": [
+      "正确！间接宾语 a Marcos（le）遇到阳性复数 los libros（los）必须变为 se los，两处均放在变位动词 he 和 llevo 之前。",
+      "错。西班牙语禁止 *le los 连用，第三人称间接宾语 le 在 los 之前必须变为 se。",
+      "错。los libros 是阳性复数名词，第一空不能用单数 *se lo，应统一用 se los。",
+      "错。第一空把语序颠倒成了「物前人后（*los se）」，必须先人后物写作 se los。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "用双代词补全下面两组简短问答：\n1) — ¿Quién te regaló esta mochila tan bonita?\n   — _______ _______ regaló mi hermana.\n2) — ¿Les has contado la buena noticia a tus abuelos?\n   — Sí, ya _______ _______ he contado esta mañana.",
+     "a": [
+      "Me la / se la",
+      "Me la, se la",
+      "me la / se la"
+     ],
+     "e": "第 1 组答句 te 翻转成 Me，阴性单数 esta mochila 替换为 la，填 Me la；第 2 组复数 les 遇阴性单数 la noticia 变为 se la。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "双代词简洁改写：把下面两句话里括号中的「间接宾语 + 直接宾语」全部替换成双代词（第二句请保留「a ella」用来消歧对比）。\n原句：1) Ayer compré (unos dulces para ti) y hoy traje (los dulces para ti).\n2) No entregué (el informe a Pedro); entregué (el informe a ella).",
+     "a": [
+      "1) Ayer te compré unos dulces y hoy te los traje. 2) No se lo entregué a Pedro; se lo entregué a ella.",
+      "Ayer te compré unos dulces y hoy te los traje. No se lo entregué a Pedro; se lo entregué a ella."
+     ],
+     "e": "第 1 句后半用 te los 替代 para ti + los dulces；第 2 句用 se lo 替代 le + el informe，并用 a Pedro 与 a ella 清晰对比消歧。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "情景对话微练：你负责帮公司团队采购并分发新年的礼物和日历，经理连续问了你三个问题：\n1) ¿Ya me has preparado la lista de precios?\n2) ¿Cuándo nos entregas los calendarios nuevos?\n3) ¿Les has enviado las tarjetas de felicitación a los clientes?\n请你用 3 句简洁地道的西班牙语逐一回答，每句都必须使用双代词（不能重复原名词）。",
+     "hint": "提示：1) Sí, ya te la he preparado / Todavía no te la he preparado... 2) Os los entrego mañana... 3) Sí, ya se las he enviado (a todos)...",
+     "rubric": [
+      "第 1 句准确翻转人称并使用阴性单数双代词 te la（指代 la lista）",
+      "第 2 句准确使用阳性复数双代词 os los（或拉美 se los，指代 los calendarios）",
+      "第 3 句准确完成 les → se 变身并使用阴性复数 se las（指代 las tarjetas），否定与现在完成时位置无误"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "口语微叙述：用 4 句西班牙语讲一段「借东西／送礼物的小插曲」（例如：你跟朋友借了一本书、一把伞或一件外套，或者你给家人买了礼物并托人转交），要求先提一次具体物品名称，随后至少连续使用 3 处不同的双代词（必须包含至少 1 处 me/te/nos 组合和 1 处 se lo/la/los/las 变身组合）。",
+     "hint": "参考思路：La semana pasada necesitaba una maleta grande y mi prima me la prestó. El lunes volví del viaje y ayer se la devolví limpia. También compré unos chocolates para ella y se los dejé en su mesa...",
+     "rubric": [
+      "先清晰交代具体物品和人物，再自然衔接双代词替换，避免无头无尾的指代",
+      "至少准确用出 3 处双代词，其中同时涵盖 me/te/nos 组合与 se lo/la/los/las 变身组合",
+      "双代词性数与「人前物后」语序完全正确，故事连贯自然"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "综合写作：写一段 60–85 词的西班牙语生活短文《一场惊喜派对的秘密准备》（Preparando una sorpresa），讲讲你和朋友们如何瞒着寿星（比如 Ana 或 Carlos）悄悄准备蛋糕、礼物、卡片和照片。要求：\n1）至少 2 处第一、二人称双代词（如 me lo, te la, nos los）；\n2）至少 2 处第三人称变身双代词（se lo / se la / se los / se las），且至少 1 处带句尾消歧（如 a ella / a mis amigos / a nadie）；\n3）自然配合使用过去时态，故事有头有尾。",
+     "hint": "可参考开头：Esta semana hemos preparado una fiesta sorpresa para Ana. Yo compré la tarta, pero no se la enseñé a nadie. Mi amigo Luis eligió las flores y ayer nos las trajo a casa...",
+     "rubric": [
+      "词数在 60–85 词之间，惊喜派对的准备过程具体有趣、过渡自然",
+      "至少准确使用 2 处 me/te/nos/os 双代词和 2 处 se lo/la/los/las 变身双代词（含至少 1 处消歧短语）",
+      "无 *le lo / *ses lo / 语序颠倒或性数错配，过去时态与重音符号准确"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "对照下面三项清单逐句体检并修改你的 o1 短文：\n1）圈出文中所有双代词：确认每一组都是「人前物后（先 CI 后 CD）」，并且否定词 no / todavía no / nunca 都在双代词最前面，没有拆开现在完成时；\n2）专门检查第三人称双代词：有没有漏变写成 *le lo / *les las，或者误写成 *ses lo？\n3）核对每一个 lo / la / los / las：手指回指它对应的物品名词，确认阴阳性与单复数完全吻合（绝不被接收人数带偏）。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "收官综合辨析：以下四句话中，哪一句完全没有任何语法错误？",
+     "o": [
+      "Mis padres me pidieron las fotos de Sevilla y ayer por la noche se las envié.",
+      "Mis padres me pidieron las fotos de Sevilla y ayer por la noche les las envié.",
+      "Mis padres me pidieron las fotos de Sevilla y ayer por la noche ses las envié.",
+      "Mis padres me pidieron las fotos de Sevilla y ayer por la noche las se envié."
+     ],
+     "a": 0,
+     "why": [
+      "正确！复数间接宾语 a mis padres（les）遇阴性复数 las fotos（las）变为 se las，按「人前物后」放在变位动词 envié 之前。",
+      "错。西班牙语禁止 *les las 连用，必须把 les 变为 se。",
+      "错。西班牙语里没有 *ses 形式，复数 les 变身后同样写作 se。",
+      "错。语序颠倒成了「物前人后（*las se）」，必须先人后物写作 se las。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "B",
+     "q": "精准双空填空：\n1) ¿Me devuelves mi bolígrafo? — Perdona, ahora mismo _______ _______ devuelvo.\n2) Compré una novela para mis abuelos y mañana _______ _______ llevo a su casa.",
+     "a": [
+      "te lo / se la",
+      "te lo, se la"
+     ],
+     "e": "第 1 句 me 翻转为 te，阳性单数 mi bolígrafo 用 lo，填 te lo；第 2 句复数爷爷奶奶（les）遇阴性单数 una novela（la）变为 se la。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "下面哪一句正确运用了「单兵 le 不变身」与「双代词 le 变 se」的区别？",
+     "o": [
+      "Ayer le compré un reloj a Pablo, pero todavía no se lo he dado.",
+      "Ayer se compré un reloj a Pablo, pero todavía no se lo he dado.",
+      "Ayer le compré un reloj a Pablo, pero todavía no le lo he dado.",
+      "Ayer le compré un reloj a Pablo, pero todavía no se he lo dado."
+     ],
+     "a": 0,
+     "why": [
+      "正确！前半句直接宾语 un reloj 是完整名词，只有一个代词，保持 le；后半句两个宾语都换成代词，le 遇 lo 触发变身成 se lo，且放在 he dado 之前。",
+      "错。前半句并没有直接宾语代词 lo 紧跟其后，不能随便把 le 变成 *se。",
+      "错。后半句两个第三人称代词连用，禁止写成 *le lo，必须变身为 se lo。",
+      "错。后半句不能把双代词拆开夹在助动词 he 前后，应写作 se lo he dado。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "朋友问「¿Le explicaste el ejercicio a Elena?（你给埃莱娜讲那道练习题了吗？）」，下面哪一句肯定回答最准确？",
+      "o": [
+       "Sí, se lo expliqué ayer después de clase.",
+       "Sí, le lo expliqué ayer después de clase.",
+       "Sí, se la expliqué ayer después de clase.",
+       "Sí, lo se expliqué ayer después de clase."
+      ],
+      "a": 0,
+      "why": [
+       "正确！le 遇阳性单数 el ejercicio（lo）变为 se lo，语序为「人前物后」；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 2 段。",
+       "错。西班牙语禁止 *le lo 连用，必须把 le 变为 se；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 1、2 段。",
+       "错。el ejercicio 是阳性单数名词，不能因接收者 Elena 是女性而误用 *la，应写 se lo；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 4 段。",
+       "错。语序颠倒成了「物前人后（*lo se）」，应写作 se lo；回看「双代词排兵布阵：「人前物后」（me lo / te la / nos los）」第 2 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "用双代词补全否定句：¿Ya te han enviado las notas del examen? — No, todavía no _______ _______ han enviado.",
+      "a": [
+       "me / las",
+       "me, las",
+       "me las"
+      ],
+      "e": "答句 te 翻转为 me，阴性复数 las notas 替换为 las，放在 todavía no 与助动词 han 之间；回看「双代词排兵布阵：「人前物后」（me lo / te la / nos los）」第 3、4 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "把「Les traje un pastel a mis compañeros」里的两个宾语同时换成双代词，按照标准规范应该说？",
+      "o": [
+       "Se lo traje (a ellos).",
+       "Se los traje (a ellos).",
+       "Ses lo traje (a ellos).",
+       "Les lo traje (a ellos)."
+      ],
+      "a": 0,
+      "why": [
+       "正确！复数 les 遇 lo 变为 se，直接宾语 un pastel 是阳性单数用 lo，标准规范写作 Se lo traje；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 4 段。",
+       "错。直接宾语 un pastel 是单数一个蛋糕，标准规范里第二个代词只看物品单复数，不随接收者变成 *los；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 4 段。",
+       "错。西班牙语里没有 *ses，单复数 le / les 变身后统一为 se；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 2 段。",
+       "错。禁止 *Les lo 连用，必须把 les 变为 se；回看「经典语音变身术：le / les 遇到 lo / la / los / las 必变 se！」第 1 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "下面哪一句正确处理了「自复动词 + 直接宾语代词」的语序？",
+      "o": [
+       "Tenía frío, así que busqué mi chaqueta y me la puse enseguida.",
+       "Tenía frío, así que busqué mi chaqueta y la me puse enseguida.",
+       "Tenía frío, así que busqué mi chaqueta y me lo puse enseguida.",
+       "Tenía frío, así que busqué mi chaqueta y se la puse enseguida."
+      ],
+      "a": 0,
+      "why": [
+       "正确！自复代词 me 站在第一位，阴性单数直接宾语 la（指代 mi chaqueta）站在第二位，组成 me la puse；回看「双代词排兵布阵：「人前物后」（me lo / te la / nos los）」第 6 段。",
+       "错。语序颠倒成了 *la me，自复代词必须排在直接宾语代词前面；回看「双代词排兵布阵：「人前物后」（me lo / te la / nos los）」第 6 段。",
+       "错。mi chaqueta 是阴性单数名词，对应的代词应为 la 而非阳性 *lo；回看「双代词排兵布阵：「人前物后」（me lo / te la / nos los）」第 2 段。",
+       "错。主语是第一人称单数 yo（busqué / puse），自复代词应为 me 而非第三人称 *se；回看「双代词排兵布阵：「人前物后」（me lo / te la / nos los）」第 6 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "补全对话中的双代词与消歧短语：— ¿Le diste las entradas a Carlos o a Lucía?\n— _______ _______ di a Lucía.",
+      "a": [
+       "Se las",
+       "se las"
+      ],
+      "e": "le 遇阴性复数 las entradas（las）变为 Se las，句尾保留 a Lucía 清晰消歧；回看「双代词全景速查表：人前物后与 le / les → se 一览」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "把下面句子中重复出现的直接与间接宾语全部改写成双代词，保持原意不变：Mi abuela me escribió una receta antigua y me dio la receta ayer.",
+      "a": [
+       "Mi abuela me escribió una receta antigua y me la dio ayer."
+      ],
+      "e": "用阴性单数代词 la 替代 la receta，与间接宾语 me 按「人前物后」组合为 me la dio；回看「双代词全景速查表：人前物后与 le / les → se 一览」第 2 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.6.4",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.6",
+   "title": "代词位置：动词前，或接在不定式、副动词后（lo quiero ver／quiero verlo）",
+   "summary": "掌握宾格与与格单双代词在动词短语（变位动词 + 不定式／副动词）中的「前贴后粘」双轨站位规则，以及代词粘连动词末尾时的重音符号补写规律。",
+   "goals": [
+    "在「变位动词 + 不定式／副动词」结构中自如切换前置（lo quiero ver）与后粘（quiero verlo）两种等价写法，并避免拆分双代词",
+    "掌握代词粘在不定式与副动词末尾时的重音符号规则（verlo 无重音，dártelo / leyéndolo / explicándoselo 必标重音）",
+    "在介词加不定式（para verlo / sin decírselo）和现在完成时（lo he visto）中准确遵守唯一合法站位"
+   ],
+   "prereq": [
+    "es.2.6.3"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：下面哪一句正确运用了上节课的双代词与现在完成时站位规则？",
+     "o": [
+      "Todavía no se las he devuelto a Marta.",
+      "Todavía no le las he devuelto a Marta.",
+      "Todavía no he se las devuelto a Marta.",
+      "Todavía no se he las devuelto a Marta."
+     ],
+     "a": 0,
+     "why": [
+      "正确！le 遇 las 变为 se las，且在现在完成时里双代词作为整体紧贴助动词 he 的前面，todavía no 站在最前。",
+      "错。西班牙语禁止 *le las 连用，必须把 le 变为 se，写作 se las。",
+      "错。现在完成时的助动词 he 和过去分词 devuelto 不可拆分，不能把双代词放进中间。",
+      "错。既拆开了双代词 se las，又拆开了现在完成时助动词 he，两处都违背站位铁律。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "快速复习：用双代词把下面这句话补全（替换 el regalo 和 a mi padre）：Compré el regalo ayer y mañana _______ _______ doy a mi padre.",
+     "a": [
+      "se / lo",
+      "se, lo",
+      "se lo"
+     ],
+     "e": "单数间接宾语 le（给爸爸）遇到阳性单数直接宾语 lo（el regalo）变为 se lo，放在变位动词 doy 之前。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "双轨站位自由：动词前贴 vs. 不定式与副动词后粘",
+     "beats": [
+      {
+       "say": "学完前三课，你已经能利落地说出 Lo veo、Le escribo 和 Se lo di 了。不过在真实对话里，咱们可不会总用光秃秃的单个动词——我们天天都在说「我想看它（querer + ver）」「我打算把它给你（ir a + dar）」「我正在读它（estar + leyendo）」「我已经找了你半小时（llevar + buscando）」。今天这节课，咱们就来揭开西班牙语代词最灵动有趣的一面：当「变位动词」牵手「动词原形（不定式）」或「副动词（-ando / -iendo）」组成动词短语时，代词居然拥有两个完全合法、意思一模一样的停靠站！"
+      },
+      {
+       "say": "第一条双轨高速公路叫「变位动词 + 动词原形（不定式）」，常见搭档包括 querer（想要）、poder（能够）、deber（应该）、necesitar（需要）、tener que（必须）、ir a（打算）、acabar de（刚刚）和 empezar a（开始）。只要碰到这套组合，单代词或双代词既可以「分开站在第一个变位动词前面」，也可以「紧紧粘在动词原形的尾巴后面连写成一个词」！看四组完全等价的地道表达：Lo quiero ver ＝ Quiero verlo（我想看它）；Te la voy a devolver mañana ＝ Voy a devolvértela mañana（我明天打算把它还给你）；Se lo tengo que explicar ＝ Tengo que explicárselo（我必须把这事给他解释清楚）；No lo puedo creer ＝ No puedo creerlo（我简直不敢相信这件事）。"
+      },
+      {
+       "say": "第二条双轨高速公路叫「变位动词 + 副动词（-ando / -iendo）」，最常见的搭档就是正在进行时（estar + 副动词）、继续做某事（seguir + 副动词）以及上单元刚学过的持续至今结构（llevar + 时间 + 副动词）。规则一模一样，两头任选：La estoy leyendo ahora ＝ Estoy leyéndola ahora（我现在正在读它）；Me lo están preparando ＝ Están preparándomelo（他们正在给我准备它）；Te llevo esperando media hora ＝ Llevo media hora esperándote（我已经等你半小时了）。两种写法在口语和书面语里都同样自然地道，你完全可以按顺口程度自由切换！"
+      },
+      {
+       "say": "不过，「双轨自由」绝不等于「随便乱放」，有三条硬性红线必须死死守住！第一条红线：遇到双代词时，两个代词是绑在同一条绳上的蚂蚱，要么「手拉手一起站最前面」（Te lo voy a decir），要么「手拉手一起粘在最后面」（Voy a decírtelo），绝不能劈成一前一后写成 *Te voy a decirlo！第二条红线：代词绝不能插进两个动词的夹缝中间，比如绝不能写 *Voy te a llamar 或 *Estoy lo haciendo！第三条红线：当动词原形前面站着的是介词（para, sin, antes de, después de, por）而不是上面那些助动词短语时，前面根本没有停靠站，代词只能乖乖粘在不定式尾巴后面——比如 para verlo（为了看它）、sin decírselo（没告诉他这件事）、antes de comprarlo（买它之前）、Llevo tres días sin usarla（我已经三天没用它了）。",
+       "ex": [
+        [
+         "Lo quiero ver esta noche. ＝ Quiero verlo esta noche.",
+         "我今晚想看它。",
+         "querer + 不定式：前置分开写与后粘连写完全等价"
+        ],
+        [
+         "¿Me puedes ayudar? ＝ ¿Puedes ayudarme?",
+         "你能帮帮我吗？",
+         "poder + 不定式：单代词两头任选"
+        ],
+        [
+         "Te lo voy a contar todo mañana. ＝ Voy a contártelo todo mañana.",
+         "我明天打算把一切都告诉你。",
+         "ir a + 不定式配双代词：整体前置或整体后粘"
+        ],
+        [
+         "Se las tengo que entregar hoy. ＝ Tengo que entregárselas hoy.",
+         "我今天必须把它们交给他／她。",
+         "tener que + 不定式：se las 绝不能拆成一前一后"
+        ],
+        [
+         "No la puedo encontrar por ninguna parte. ＝ No puedo encontrarla por ninguna parte.",
+         "我到处都找不到它。",
+         "否定句中 no 永远站句首，代词仍可前置或后粘"
+        ],
+        [
+         "Acabo de terminarlo. ＝ Lo acabo de terminar.",
+         "我刚刚把它做完。",
+         "acabar de + 不定式：两头任选，不能插在 de 后面"
+        ],
+        [
+         "Estoy leyéndolo ahora mismo. ＝ Lo estoy leyendo ahora mismo.",
+         "我现在正在读它。",
+         "estar + 副动词：后粘时必须补重音符号 leyéndolo"
+        ],
+        [
+         "Nos la están preparando en la cocina. ＝ Están preparándonosla en la cocina.",
+         "他们正在厨房给我们准备这道菜。",
+         "estar + 副动词配双代词：整体前置或整体后粘"
+        ],
+        [
+         "Te llevo buscando veinte minutos. ＝ Llevo veinte minutos buscándote.",
+         "我已经找了你二十分钟了。",
+         "llevar + 时间 + 副动词：前置在 llevo 前或粘在 buscando 后"
+        ],
+        [
+         "Sigo estudiándolo todos los días. ＝ Lo sigo estudiando todos los días.",
+         "我每天仍在继续学习它。",
+         "seguir + 副动词同样享受双轨自由"
+        ],
+        [
+         "He comprado este libro para leerlo en el tren.",
+         "我买这本书是为了在火车上读它。",
+         "介词 para + 不定式：只能粘在原形末尾 leerlo"
+        ],
+        [
+         "Salió de casa sin decírmelo.",
+         "他没告诉我这件事就出门了。",
+         "介词 sin + 不定式：双代词只能整体粘在末尾 decírmelo"
+        ],
+        [
+         "Antes de enviárselo, revisa bien la dirección.",
+         "把它发给他之前，仔细核对一下地址。",
+         "介词短语 antes de + 不定式：只能后粘 enviárselo"
+        ],
+        [
+         "Llevo dos semanas sin verlo.",
+         "我已经两周没见他了。",
+         "注意区分：llevar sin + 不定式里有介词 sin，只能后粘 verlo"
+        ]
+       ],
+       "bad": [
+        [
+         "*Te voy a comprarlo mañana en el centro.",
+         "Te lo voy a comprar mañana en el centro. / Voy a comprártelo mañana en el centro.",
+         "双代词是一个不可拆分的整体，绝不能把 te 留在前面、把 lo 粘在后面，必须整体前置或整体后粘。"
+        ],
+        [
+         "*Estoy la escribiendo una carta a mi abuela.",
+         "Le estoy escribiendo una carta a mi abuela. / Estoy escribiéndole una carta a mi abuela.",
+         "首先代词不能插在 estoy 和 escribiendo 的中间，其次奶奶是间接宾语应用 le 而非 *la。"
+        ],
+        [
+         "*Vine aquí para lo ver contigo.",
+         "Vine aquí para verlo contigo.",
+         "介词 para 后面跟的是独立不定式，前面没有助动词可供前置，代词必须粘在不定式末尾写作 para verlo。"
+        ]
+       ]
+      },
+      {
+       "say": "弄清了「两头任选、绝不劈开、绝不插缝、介词后只后粘」四条铁律，咱们马上来一道实战快测检验眼力！",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "站位快测：想表达「我明天打算把照片发给他们（las fotos + a ellos）」，以下哪一组两个句子都完全正确且意思等价？",
+        "o": [
+         "Mañana se las voy a enviar. ＝ Mañana voy a enviárselas.",
+         "Mañana se voy a enviarlas. ＝ Mañana voy a enviárselas.",
+         "Mañana voy a se las enviar. ＝ Mañana se las voy a enviar.",
+         "Mañana les las voy a enviar. ＝ Mañana voy a enviárleslas."
+        ],
+        "a": 0,
+        "why": [
+         "正确！ir a + 不定式结构允许双代词整体前置（se las voy a enviar）或整体后粘并补重音（voy a enviárselas），两句完全等价。",
+         "错。第一句把双代词 se las 劈成了一前一后（*se voy a enviarlas），严重违反整体绑定规则。",
+         "错。第一句把双代词插进了 voy a 和 enviar 的夹缝中间（*voy a se las enviar），属于典型禁用位置。",
+         "错。两句都忘了把 *les 遇 las 变成 se，西班牙语禁止 *les las 连用。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，既然「Lo quiero ver」和「Quiero verlo」都对，那西班牙和拉美母语者平时说话更偏爱哪一种呀？』」这个问题太接地气了！其实两种都高频得不得了，不过有个很有意思的小趋势：在日常快节奏口语里，面对单代词和双代词短语（特别是 ir a / estar + 副动词 / querer），很多母语者偏爱前置（Te lo voy a decir / Lo estoy haciendo），因为先把人称和对象抛出来更符合西班牙语的语流习惯；而在书面语、或者句中前面已经有不少副词时，后粘（Quiero verlo / Estaba leyéndolo）又显得特别干净利落！只要你两种都听得懂、写得准，随便用哪一种都很地道！",
+       "note": "「双轨自由 vs. 唯一站位」快速排查指南：遇到带代词的复合动词结构时，先花一秒看清第二个动词长什么样——1）如果第二个词是过去分词（he visto, has comprado, hemos hecho），那是现在完成时，没有双轨自由，代词只能放最前面（Lo he visto, Se lo hemos dicho）；2）如果前面是介词（para, sin, antes de, después de, al）+ 不定式，也没有双轨自由，代词只能粘在尾巴后面（para hacerlo, sin decírmelo）；3）只有遇到「变位动词 + 不定式（quiero / puedo / voy a / tengo que + 原形）」或「变位动词 + 副动词（estoy / sigo / llevo + -ando/-iendo）」时，才解锁双轨自由，但切记双代词必须同进同退，不能一前一后拆家。记住这三条，站位题再也不会丢分。平时读西班牙语文章、听播客或看剧时，你也可以做一个很有趣的小观察：专门留意人物说「我要给你看」「我正在写它」「我得把它还给朋友」这些高频句子，听听说话人到底选择了整体前置还是整体后粘。你会发现，同一个母语者在同一段聊天里常常两种换着用——有时为了强调对象先把代词抛在句首，有时为了语气利落直接粘在动词尾巴上，意思完完全全相同。至于什么时候只能乖乖站在唯一位置，其实也特别符合直觉：现在完成时是个紧密捆绑的整体，代词自然只能站在最外头；介词后面本来就只能接不定式原形，前面根本没有变位动词可贴，代词自然只能老老实实粘在不定式尾巴上。想通了这个底层逻辑，你就再也不用死记硬背啦。"
+      },
+      {
+       "say": "双轨站位三句口诀：原形副动两头通，前贴后粘全等价；双词绑定莫劈开，夹缝中间不能插；完成只前介词后，规则清爽不混淆。既然学了后粘连写，下一讲咱们就专门攻克后粘时最关键的拼写细节——重音符号到底什么时候必须补！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "以下四句话中，哪一句的代词位置完全符合西班牙语规范？",
+       "o": [
+        "Llevo dos meses sin verlo, pero esta semana quiero visitarlo.",
+        "Lo llevo dos meses sin ver, pero esta semana quiero visitarlo.",
+        "Llevo dos meses sin verlo, pero esta semana lo quiero visitar a él lo.",
+        "Llevo dos meses sin lo ver, pero esta semana quiero lo visitar."
+       ],
+       "a": 0,
+       "why": [
+        "正确！前半句 llevar sin + 不定式含有介词 sin，代词只能后粘（sin verlo）；后半句 querer + 不定式可选后粘（quiero visitarlo）。",
+        "错。前半句存在介词 sin，不能跨过介词把 lo 前置到 llevo 前面写成 *Lo llevo dos meses sin ver。",
+        "错。后半句重复堆砌了两个 lo（*lo quiero visitar ... lo），结构错误。",
+        "错。两处都把代词错误地插在了介词 sin 或动词 quiero 与原形的夹缝中间。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把下面这句话的代词改成「整体前置」的等价写法：\n原句：Voy a comprártelo esta tarde.\n等价前置写法：_______ _______ voy a comprar esta tarde.",
+       "a": [
+        "Te / lo",
+        "Te, lo",
+        "Te lo"
+       ],
+       "e": "把粘在 comprar 末尾的双代词 telo 整体拆出并前置到变位动词 voy 前面（分开写），写作 Te lo voy a comprar，且原形 comprar 不再需要重音符号。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？",
+     "beats": [
+      {
+       "say": "细心的同学肯定已经注意到了：刚才我们在学后粘连写时，quiero verlo 和 voy a llamarla 身上干干净净，一个重音符号也没有；可一轮到 voy a dártelo、estoy leyéndolo 和 tengo que explicárselo，动词身上就齐刷刷冒出了重音符号 á、é、í！是不是觉得西语拼写又在故意为难人？别急，其实这背后只有一条极其讲道理的底层原则——「粘上小尾巴以后，原来动词的重音读在哪里，现在就必须继续读在哪里！」只要顺着这条逻辑走，三分钟就能彻底吃透，一辈子不用死记硬背。"
+      },
+      {
+       "say": "咱们先看「动词原形（不定式）」粘尾巴时的两种情况！所有西班牙语不定式（hablar, comer, vivir, dar, decir）以 -r 结尾，原来的重音统统落在最后一个音节上（ha-BLAR, co-MER, de-CIR）。现在看看粘上 1 个代词（lo, la, me, te, le 等）会发生什么：hablar + lo 变成 ha-BLA-rlo（音节划分 ha-blar-lo），原来的重音音节 blar 顺理成章变成了「倒数第二个音节」！因为代词结尾全是元音或 s（lo, la, los, las, me, te, nos），按照西班牙语「元音或 n/s 结尾默认重读倒数第二音节」的天生规律，读音自然吻合，所以「不定式 + 1 个代词」一律不需要加重音符号！（特例只有极少数原本带分音重音的动词如 oír → oírlo、reír → reírse）。"
+      },
+      {
+       "say": "可如果「不定式 + 2 个代词」呢？比如 dar + te + lo 变成 DAR-te-lo，comprar + se + la 变成 com-PRÁR-se-la，decir + me + lo 变成 de-CÍR-me-lo！数一数，原来的重音音节被两个代词往左推了一格，一下子落到了「倒数第三个音节」上！西班牙语有一条铁打不动的正字法规则：凡是重音落在倒数第三音节（或更往前）的词，所有词一律必须标出重音符号！所以只要不定式后面粘了 2 个代词，就在不定式词尾 -ar / -er / -ir 的那个元音上准确点上重音符号：á / é / í（dártelo, comprársela, decírmelo, devolvértelas, explicárnoslo）！"
+      },
+      {
+       "say": "接着看「副动词（-ando / -iendo）」粘尾巴，那就更痛快了——根本不用数 1 个还是 2 个！因为副动词原词（ha-BLAN-do, le-YEN-do, es-cri-BIEN-do）的重音本来就在「倒数第二个音节」上（即 -an- 或 -ien- 里的 a 或 e）。所以哪怕你在尾巴后面只粘 1 个代词（hablando + lo → ha-BLÁN-do-lo），原来的重音立刻被推到了倒数第三音节；如果粘 2 个代词（explicando + se + lo → ex-pli-CÁN-do-se-lo），就被推到了倒数第四音节！结果一刀切特别好记：副动词只要粘上代词，不管粘 1 个还是 2 个，一律必须标出重音符号，位置永远固定在 -ándo- 的 á 上，或者 -iéndo- 的 é 上（esperándote, leyéndola, preparándomelo, escribiéndoselas）！",
+       "ex": [
+        [
+         "Quiero comprarlo hoy mismo.",
+         "我今天就想买下它。",
+         "不定式 + 1 个代词：倒数第二音节自然重读，不加重音符号"
+        ],
+        [
+         "Necesito llamarte después de la reunión.",
+         "开完会后我需要给你打个电话。",
+         "不定式 + 1 个代词（llamarte）：无重音符号"
+        ],
+        [
+         "Voy a decírtelo con toda sinceridad.",
+         "我打算把这件事坦诚地告诉你。",
+         "不定式 + 2 个代词：重音退至倒数第三音节，标 í（decírtelo）"
+        ],
+        [
+         "Tengo que devolvérselo antes del viernes.",
+         "我必须在周五前把它还给他／她。",
+         "不定式 + 2 个代词：-er 标 é（devolvérselo）"
+        ],
+        [
+         "Acabo de explicárselas a los estudiantes.",
+         "我刚刚把这些规则给学生们解释了一遍。",
+         "不定式 + 2 个代词：-ar 标 á（explicárselas）"
+        ],
+        [
+         "¿Puedes enviármela por correo electrónico?",
+         "你能把它通过邮件发给我吗？",
+         "不定式 + 2 个代词：-ar 标 á（enviármela）"
+        ],
+        [
+         "Prefiero dártelos en persona mañana.",
+         "我更愿意明天当面把它们给你。",
+         "单音节不定式 dar + 2 个代词同样成三音节，标 á（dártelos）"
+        ],
+        [
+         "Estoy leyéndolo y me parece fascinante.",
+         "我正在读它，觉得特别引人入胜。",
+         "副动词 + 1 个代词：-iendo 必标 é（leyéndolo）"
+        ],
+        [
+         "Llevo media hora esperándote en la esquina.",
+         "我在街角已经等你半小时了。",
+         "副动词 + 1 个代词：-ando 必标 á（esperándote）"
+        ],
+        [
+         "Estamos buscándolas por toda la casa.",
+         "我们正在满屋子找它们呢。",
+         "副动词 + 1 个代词：-ando 必标 á（buscándolas）"
+        ],
+        [
+         "Mi madre está preparándonoslo ahora mismo.",
+         "我妈妈现在正在给我们准备它。",
+         "副动词 + 2 个代词：重音仍在 -ándo- 上（preparándonoslo）"
+        ],
+        [
+         "El profesor estaba explicándoselo despacio.",
+         "老师当时正在慢慢给他解释这件事。",
+         "副动词 + 2 个代词：-ando 标 á（explicándoselo）"
+        ],
+        [
+         "Sigo escribiéndomelas en un cuaderno nuevo.",
+         "我还在把它们记在一个新本子上。",
+         "副动词 + 2 个代词：-iendo 标 é（escribiéndomelas）"
+        ],
+        [
+         "Salí sin despedirme, pero luego llamé para decírselo.",
+         "我没道别就出门了，但后来打电话告诉了他这件事。",
+         "对比：sin despedirme（1 个代词无重音）vs. para decírselo（2 个代词标 í）"
+        ]
+       ],
+       "bad": [
+        [
+         "*Voy a enviartelo hoy por la tarde.",
+         "Voy a enviártelo hoy por la tarde.",
+         "不定式 enviar 粘上 2 个代词 te lo 后，原重音退至倒数第三音节，必须标出重音符号 á，写作 enviártelo。"
+        ],
+        [
+         "*Estoy leyendolo en el metro todos los días.",
+         "Estoy leyéndolo en el metro todos los días.",
+         "副动词 leyendo 只要粘上代词（即使只有 1 个 lo），原重音就会落在倒数第三音节，必须补标重音符号 é，写作 leyéndolo。"
+        ],
+        [
+         "*Quiero comprárlo esta semana porque está rebajado.",
+         "Quiero comprarlo esta semana porque está rebajado.",
+         "不定式 comprar 只粘 1 个代词 lo 时，重音在倒数第二音节且以元音结尾，符合自然重音规则，不应多加多余的重音符号。"
+        ]
+       ]
+      },
+      {
+       "say": "摸透了这套「不定式 1 省 2 必标、副动词粘尾一律标」的重音规律，咱们马上来一道拼写检验题！",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "重音符号精校：下面四组后粘连写词中，哪一组三个词的重音符号全部标注正确？",
+        "o": [
+         "verlo / dártelo / leyéndola",
+         "vérlo / dártelo / leyéndola",
+         "verlo / dartelo / leyéndola",
+         "verlo / dártelo / leyendola"
+        ],
+        "a": 0,
+        "why": [
+         "正确！verlo（不定式 + 1 代词，无重音）、dártelo（不定式 + 2 代词，标 á）、leyéndola（副动词 + 代词，标 é）全部精准无误。",
+         "错。verlo 是不定式只粘 1 个代词，自然重读倒数第二音节，不应多标 *vérlo。",
+         "错。dártelo 是不定式粘 2 个代词，重音在倒数第三音节，漏掉了必须标出的重音符号 á。",
+         "错。leyéndola 是副动词粘代词，重音在倒数第三音节，漏掉了必须标出的重音符号 é。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，我平时在西班牙街上还听过「Dámelo（把它给我！）」和「Dímelo（告诉我！）」这种词，这怎么也带重音符号呀？』」哇，你连肯定命令式都顺带打通啦！在西班牙语里，肯定命令式（比如 da 给、di 说、compra 买、escribe 写）跟不定式和副动词一样，代词也是必须粘在尾巴后面的，重音规则完完全全一模一样——粘上 2 个代词推到倒数第三音节就标重音（dámelo, dímelo, cómpramelo, escríbeselo），以后咱们正式学命令式时，你连重音规则都不用重新背，直接平移就能用！",
+       "note": "粘尾重音「两步自查法」：每次你在作文里把代词粘在了动词尾巴后面，停下来问自己两个极简问题——第一问：「尾巴前面是不定式（-ar/-er/-ir），还是副动词（-ando/-iendo）？」如果是副动词，别犹豫，立刻在 -ándo- 或 -iéndo- 上打重音符号（esperándote, preparándoselo）；如果是不定式，继续第二问：「我后面粘了几个代词？」只粘 1 个（verlo, llamarme, comprarlas），干干净净不标重音（记住极少数 oírlo / reírse 例外即可）；粘了 2 个（dártelo, enviárselas, decírmelo），立刻在 -ár / -ér / -ír 上打重音符号！顺便记住一个小技巧：如果考试时间紧张实在怕标错重音，把代词整体前置分开写（Te lo voy a dar / Lo estoy leyendo）就完全不用操心粘尾重音啦！当然，在阅读理解和听力场景里，后粘连写的长词依然会高频出现，而且经常一连串粘上两个代词，看起来像一个特别长的陌生单词。这时候完全不必被它的长度吓住，只要从右往左倒着剥洋葱——先把最末尾的直接宾语代词和倒数第二个间接宾语代词依次剥下来，剩下的前半截就是你早就熟得不能再熟的不定式或副动词，而那个高高挂在元音上面的重音符号，正好提醒你原来的重读音节落在这里，帮你一眼把词干和代词切分得清清楚楚。坚持用这种「倒着剥洋葱」的方法多读几段西班牙语对话，你不仅写不错重音符号，连阅读长词的速度也会跟着大幅提升。"
+      },
+      {
+       "say": "粘尾重音三句口诀：原形单尾不用标，双尾必标 á é í；副动单双全要标，稳落 ándo 与 iéndo；若怕拼错重音号，整体前置最省心。下面咱们把全课的站位与重音规则汇成一张终极速查表！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "把句子「Te estoy explicando la regla（我正在给你解释这条规则）」里的 la regla 换成代词，并采用「后粘连写」形式，下面哪一项拼写完全正确？",
+       "o": [
+        "Estoy explicándotela.",
+        "Estoy explicandotela.",
+        "Te estoy explicándola.",
+        "Estoy explicándolaté."
+       ],
+       "a": 0,
+       "why": [
+        "正确！双代词 te la 必须整体后粘在副动词 explicando 末尾，按「人前物后」拼成 explicándotela，并在 -ándo- 上补标重音符号 á。",
+        "错。副动词粘上代词后重音落在倒数第四音节，漏掉了必须标注的重音符号 á。",
+        "错。把双代词劈成了一前一后（Te 留在前面，la 粘在后面），违反整体绑定原则。",
+        "错。既把双代词语序颠倒成了 *late，又把重音符号标错了位置。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把下面两句的代词改写成「后粘连写」形式（务必标对重音符号）：\n1) Se lo tengo que decir hoy. → Tengo que _______ hoy.\n2) Lo estoy buscando ahora. → Estoy _______ ahora.",
+       "a": [
+        "decírselo / buscándolo",
+        "decírselo, buscándolo"
+       ],
+       "e": "第 1 空不定式 decir 粘 2 个代词 se lo 必须标 í（decírselo）；第 2 空副动词 buscando 粘 1 个代词 lo 必须标 á（buscándolo）。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "代词站位与粘尾重音全景速查表",
+     "beats": [
+      {
+       "say": "至此，关于西班牙语宾格与与格代词的「选词、变身、站位、重音」四大核心拼图已经全部拼齐！为了让你在口语表达、阅读理解和写作自查时能够一眼锁定合法位置，不再纠结代词到底该放前还是放后、重音符号该标还是不该标，下面这张全景速查表把最常见的五类动词结构并排归类，清清楚楚划出了双轨自由区、唯一站位区和严禁跨越的红线区。"
+      },
+      {
+       "say": "请逐行核对表格里的五种结构，重点对照「是否允许双轨」以及「后粘重音规律」两栏，把每一行的经典示范默读一遍加深肌肉记忆。",
+       "table": {
+        "h": [
+         "动词结构类型",
+         "合法站位",
+         "正确示范（含重音符号）"
+        ],
+        "r": [
+         [
+          "单一变位动词（含现在完成时）",
+          "仅限前置（不可拆分助动词）",
+          "Lo vi ayer. / Todavía no se lo he dicho."
+         ],
+         [
+          "变位动词 + 不定式（1 个代词）",
+          "前置或后粘（后粘无重音）",
+          "Lo quiero ver. ＝ Quiero verlo."
+         ],
+         [
+          "变位动词 + 不定式（2 个代词）",
+          "整体前置或整体后粘（必标 á/é/í）",
+          "Te lo voy a dar. ＝ Voy a dártelo."
+         ],
+         [
+          "变位动词 + 副动词（1 或 2 代词）",
+          "整体前置或整体后粘（一律标 á/é）",
+          "La estoy leyendo. ＝ Estoy leyéndola. / Estoy explicándoselo."
+         ],
+         [
+          "介词（para / sin / antes de）+ 不定式",
+          "仅限后粘（1 省 2 标）",
+          "para verlo / sin decírmelo / Llevo días sin usarlo."
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "全景总验收：以下四句话综合考查了本课全部站位与重音规则，哪一句完全零错误？",
+        "o": [
+         "Compré este regalo para dárselo a mi hermana, y ahora mismo estoy envolviéndolo.",
+         "Compré este regalo para se lo dar a mi hermana, y ahora mismo estoy envolviéndolo.",
+         "Compré este regalo para darselo a mi hermana, y ahora mismo lo estoy envolviendo.",
+         "Compré este regalo para dárselo a mi hermana, y ahora mismo estoy envolviendolo."
+        ],
+        "a": 0,
+        "why": [
+         "正确！介词 para 后只能后粘且 2 个代词必标重音（dárselo）；副动词 envolviendo 后粘 1 个代词必标重音（envolviéndolo），两半全对。",
+         "错。介词 para 后面不能把代词前置写成 *para se lo dar，必须后粘写作 para dárselo。",
+         "错。前半句 dárselo 是不定式粘 2 个代词，漏掉了必须标出的重音符号 á。",
+         "错。后半句 envolviéndolo 是副动词粘代词，漏掉了必须标出的重音符号 é。"
+        ]
+       }
+      },
+      {
+       "say": "把这张「五类站位与重音速查表」牢牢装进脑海里，以后无论碰到多长的复合动词短语，你都能一眼看清代词该停在哪里、重音该标在哪个元音上。下面咱们马上进入梯度实战练习，把前置与后粘的自由切换练到得心应手！",
+       "note": "下一课预告与复习建议：今天你彻底打通了代词站位与粘尾重音这一关！课后复习时，建议你拿三句生活里天天要用的句子做「双轨互换操」——比如：1）Voy a comprarlo ↔ Lo voy a comprar；2）Tengo que enviárselo ↔ Se lo tengo que enviar；3）Estoy preparándotelo ↔ Te lo estoy preparando。每次把后粘版大声读出来时，刻意加重带有重音符号的那个音节，读上五遍，你就能亲耳听懂为什么西班牙语非要补上那个重音符号了。另外，请牢记两条防错底线：第一，现在完成时和介词加不定式没有双轨自由；第二，双代词永远同进同退，绝不拆家。下一课（2-6 第 5 课）我们将揭开一个让你在看西语剧、听播客时恍然大悟的文化语法彩蛋——西班牙与拉丁美洲的 leísmo 和 lo / le 地区差别（认读为主）！在此之前，先趁热打铁通过下面的练习，把今天学的双轨站位与粘尾重音规则彻底练成条件反射，让每一次前置和后粘都做到心里有底、落笔无误。"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "语境选词：— ¿Ya le has devuelto el cargador a Diego?\n— Todavía no, pero esta tarde _______ y mañana _______ sin falta.",
+     "o": [
+      "voy a llamarlo / se lo voy a llevar",
+      "voy a llamárlo / se voy a llevarlo",
+      "lo voy a llamar / voy a llevarse lo",
+      "voy a lo llamar / se lo llevo a voy"
+     ],
+     "a": 0,
+     "why": [
+      "正确！第一空不定式只粘 1 个代词 lo，无需重音（voy a llamarlo）；第二空双代词整体前置（se lo voy a llevar），两空全部规范。",
+      "错。第一空 llamarlo 不该多标重音，第二空把双代词 se lo 劈成了一前一后（*se voy a llevarlo）。",
+      "错。第二空后粘时双代词必须连写成一个词并标重音（llevárselo），不能分开写成 *llevarse lo。",
+      "错。第一空把 lo 插进了 voy a 和 llamar 的夹缝中间，第二空语序完全错乱。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "按要求把代词粘连到动词末尾（注意正确标注或省略重音符号）：\n1) Necesito ver + las (las fotos) → Necesito _______.\n2) Quiero explicar + se + lo → Quiero _______.\n3) Estaba leyendo + la (la carta) → Estaba _______.",
+     "a": [
+      "verlas / explicárselo / leyéndola",
+      "verlas, explicárselo, leyéndola"
+     ],
+     "e": "第 1 空不定式 + 1 代词无重音（verlas）；第 2 空不定式 + 2 代词标 á（explicárselo）；第 3 空副动词 + 代词必标 é（leyéndola）。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "等价双轨互换与纠错：把下面两句中的错误全部改对，并按括号要求改写成规范句子。\n原句：1) Te estoy preparandolo ahora mismo.（改为「整体后粘」写法）\n2) Llevo tres días sin lo usar.（改为唯一合法写法）",
+     "a": [
+      "1) Estoy preparándotelo ahora mismo. 2) Llevo tres días sin usarlo.",
+      "Estoy preparándotelo ahora mismo. Llevo tres días sin usarlo."
+     ],
+     "e": "第 1 句不能把双代词劈开，整体后粘于副动词末尾并补重音符号 á（preparándotelo）；第 2 句介词 sin 后只能后粘且单代词无重音（sin usarlo）。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "情景对话微练：朋友发消息问你两件事：\n1) ¿Qué estás haciendo con el regalo de Sofía?（你在怎么处理索菲亚的礼物呀？）\n2) ¿Cuándo vas a entregarle los documentos al director?（你打算什么时候把文件交给校长呀？）\n请你用 2 句地道西班牙语回答，要求至少 1 句使用「后粘连写（带正确重音符号）」，另 1 句使用「整体前置」，并合理使用单双代词避免重复名词。",
+     "hint": "提示：1) Estoy envolviéndolo ahora / Lo estoy envolviendo ahora... 2) Voy a entregárselos mañana / Se los voy a entregar mañana...",
+     "rubric": [
+      "两句分别准确使用单代词（lo 指代 el regalo）和双代词（se los 指代 al director + los documentos）",
+      "一句采用规范的后粘连写且重音符号完全正确（如 envolviéndolo / entregárselos），另一句采用规范的整体前置",
+      "没有拆分双代词或把代词插进动词夹缝，语义自然完整"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "口语微叙述：想象你正在帮朋友筹备一次周末搬家或旅行，用 4 句西班牙语说说你「正在做什么、刚刚做了什么、打算做什么，以及为了做什么而准备某件东西」，要求在句子里自然用出至少 2 处后粘连写（含至少 1 处带重音符号的副动词或双代词不定式）和 1 处介词（para / antes de / sin）+ 不定式粘尾。",
+     "hint": "参考思路：Estoy preparando la maleta; ahora mismo estoy cerrándola. Compré un candado nuevo para ponerlo en la mochila. También tengo las llaves de Ana y voy a devolvérselas antes de salir...",
+     "rubric": [
+      "至少准确使用 2 处后粘连写，其中包含至少 1 处正确标注重音符号的词（如 cerrándola, devolvérselas, preparándolo）",
+      "至少准确使用 1 处介词加不定式粘尾结构（如 para ponerlo, sin olvidarlo, antes de enviárselo）",
+      "动词时态与双代词性数一致，表达流畅自然"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "综合写作：写一段 60–85 词的西班牙语短消息或日记《忙碌的出发前一晚》（La noche antes del viaje），记录你为了明早的旅行正在收拾哪些物品、打算把什么东西还给朋友、以及一定别忘了做什么。要求必须包含：\n1）至少 1 处「前置」的动词短语代词（如 Lo tengo que llevar / Te la voy a dejar）；\n2）至少 2 处「后粘连写」的动词短语代词（含至少 1 处不定式双代词标重音，如 devolvértelo / enviárselas，以及 1 处副动词标重音，如 buscándolo / preparándola）；\n3）至少 1 处介词（para / sin / antes de）+ 不定式粘尾。",
+     "hint": "可参考开头：Mañana salgo temprano hacia Valencia y ahora mismo estoy preparando la mochila. Todavía estoy buscándolo todo porque no quiero olvidarme de nada. Tengo la cámara de Luis y voy a devolvérsela antes de irme...",
+     "rubric": [
+      "词数在 60–85 词之间，场景具体生动，符合出发前一晚的忙碌氛围",
+      "完整落实至少 1 处前置动词短语代词、2 处后粘连写（含不定式双尾重音与副动词重音）和 1 处介词加不定式粘尾",
+      "所有粘尾重音符号、双代词变身（se lo/la/los/las）及整体站位均无错误"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "ev": "C",
+     "q": "对照下面三项清单逐词核对并修改你的 o1 短文：\n1）逐个检查所有粘尾词：不定式只粘 1 个代词时有没有多标重音？粘 2 个代词时有没有漏标 á/é/í？副动词粘代词时有没有漏标 -ándo-/-iéndo- 上的重音符号？\n2）检查有没有把双代词劈成一前一后，或者插进两个动词的夹缝中间；\n3）核对介词（para / sin / antes de）后面的不定式，确保代词确实紧粘在原形末尾。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "收官综合挑错：以下四句话中，哪一句的代词位置与重音符号全部正确？",
+     "o": [
+      "No puedo acompañarte hoy, pero mañana voy a explicártelo con calma.",
+      "No puedo acompañárte hoy, pero mañana voy a explicártelo con calma.",
+      "No puedo acompañarte hoy, pero mañana te voy a explicarlo con calma.",
+      "No puedo acompañarte hoy, pero mañana voy a explicartelo con calma."
+     ],
+     "a": 0,
+     "why": [
+      "正确！前半句不定式只粘 1 个代词 te，无需重音（acompañarte）；后半句不定式粘 2 个代词 te lo，必标重音 á（explicártelo）。",
+      "错。前半句 acompañarte 只粘 1 个代词，不应多余标注 *acompañárte。",
+      "错。后半句把双代词 te lo 劈成了一前一后（*te voy a explicarlo），严重违反整体绑定规则。",
+      "错。后半句 explicártelo 粘了 2 个代词，漏掉了必须标出的重音符号 á。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "B",
+     "q": "等价转换填空：把下面两句中的前置代词改成「整体后粘」写法（务必标对重音符号）：\n1) Se las estoy enviando ahora. → Estoy _______ ahora.\n2) Te lo quiero enseñar mañana. → Quiero _______ mañana.",
+     "a": [
+      "enviándoselas / enseñártelo",
+      "enviándoselas, enseñártelo"
+     ],
+     "e": "第 1 空副动词 enviando 粘 2 个代词 se las 必标 á（enviándoselas）；第 2 空不定式 enseñar 粘 2 个代词 te lo 必标 á（enseñártelo）。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "B",
+     "q": "下面哪一项关于西班牙语代词位置的总结完全准确？",
+     "o": [
+      "「变位动词 + 不定式／副动词」允许代词整体前置或整体后粘，但现在完成时只能前置，介词加不定式只能后粘。",
+      "只要句子里有两个动词，任何情况下代词都可以随便放前面或放后面，包括现在完成时。",
+      "把双代词放进「ir a + 不定式」时，可以把间接宾语放前面、直接宾语放后面以减轻长度。",
+      "所有代词粘在动词原形尾巴后面时，无论粘几个都必须加上重音符号。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！精准概括了双轨自由区（变位动词 + 不定式/副动词）与两大唯一站位区（现在完成时只前、介词加不定式只后）。",
+      "错。现在完成时（he visto）绝不能把代词后粘写成 *he vístolo，只能前置写作 lo he visto。",
+      "错。双代词是一个不可拆分的整体，绝不能一前一后劈开。",
+      "错。不定式只粘 1 个代词时（如 verlo, comprarla）通常不加重音符号，粘 2 个才必须标重音。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "想表达「我现在正在给她写那封信（la carta + a ella）」，下面哪一组两个句子都完全正确？",
+      "o": [
+       "Se la estoy escribiendo ahora. ＝ Estoy escribiéndosela ahora.",
+       "Se estoy escribiéndola ahora. ＝ Estoy escribiéndosela ahora.",
+       "Se la estoy escribiendo ahora. ＝ Estoy escribiendosela ahora.",
+       "Le la estoy escribiendo ahora. ＝ Estoy escribiéndolela ahora."
+      ],
+      "a": 0,
+      "why": [
+       "正确！le 遇 la 变 se la，estar + 副动词允许整体前置或整体后粘并在 -iéndo- 上补标重音符号 é；回看「双轨站位自由：动词前贴 vs. 不定式与副动词后粘」第 3 段和「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 4 段。",
+       "错。第一句把双代词 se la 劈成了一前一后（*Se estoy escribiéndola），违反绑定铁律；回看「双轨站位自由：动词前贴 vs. 不定式与副动词后粘」第 4 段。",
+       "错。第二句副动词粘代词漏掉了必须标出的重音符号 é（应为 escribiéndosela）；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 4 段。",
+       "错。两句都忘了把 *le la 变身为 se la；回看「代词站位与粘尾重音全景速查表」第 2 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "把括号里的双代词正确粘在不定式末尾（注意重音符号）：Salió de la oficina sin _______ (decir + me + lo).",
+      "a": [
+       "decírmelo"
+      ],
+      "e": "介词 sin 后只能后粘，不定式 decir 粘 2 个代词 me lo 时必须在 -ir 的 í 上标重音符号，写作 decírmelo；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 3 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "下面哪一个粘尾词的重音符号标错了（多标或漏标）？",
+      "o": [
+       "buscandote",
+       "comprarlo",
+       "devolvérselo",
+       "preparándomela"
+      ],
+      "a": 0,
+      "why": [
+       "正确（这个拼错了）！buscando 是副动词，粘上代词 te 后重音退至倒数第三音节，必须标重音写作 buscándote；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 4 段。",
+       "错（这个拼对了）。不定式 comprar 只粘 1 个代词 lo，自然重读倒数第二音节，不加重音符号；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 2 段。",
+       "错（这个拼对了）。不定式 devolver 粘 2 个代词 se lo，在 é 上正确标出了重音符号；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 3 段。",
+       "错（这个拼对了）。副动词 preparando 粘 2 个代词 me la，在 -ándo- 上正确标出了重音符号 á；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 4 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "判断下面哪一句话中，「现在完成时」和「ir a + 不定式」的代词站位全部正确？",
+      "o": [
+       "Todavía no se lo he dicho, pero esta noche voy a decírselo.",
+       "Todavía no he decírselo, pero esta noche se lo voy a decir.",
+       "Todavía no se lo he dicho, pero esta noche voy a se lo decir.",
+       "Todavía no lo se he dicho, pero esta noche voy a decirselo."
+      ],
+      "a": 0,
+      "why": [
+       "正确！现在完成时只能整体前置（se lo he dicho），ir a + 不定式可选后粘并标重音（voy a decírselo）；回看「代词站位与粘尾重音全景速查表」第 2 段。",
+       "错。现在完成时不能写成 *he decírselo，必须用助动词 he + 过去分词 dicho 并将代词前置；回看「代词站位与粘尾重音全景速查表」第 2 段。",
+       "错。后半句把双代词插进了 voy a 和 decir 的夹缝中间；回看「双轨站位自由：动词前贴 vs. 不定式与副动词后粘」第 4 段。",
+       "错。前半句语序颠倒成了 *lo se，后半句 decírselo 漏掉了重音符号 í；回看「代词站位与粘尾重音全景速查表」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "f",
+      "q": "把下面这句话的代词改为「整体后粘」写法（注意副动词重音符号）：Te llevo esperando diez minutos en la puerta. → Llevo diez minutos _______ en la puerta.",
+      "a": [
+       "esperándote"
+      ],
+      "e": "llevar + 时间 + 副动词支持双轨自由，后粘在 esperando 末尾时必须补标重音符号 á，写作 esperándote；回看「粘尾重音符号法则：为什么 verlo 无重音，而 dártelo 和 leyéndolo 必标？」第 4 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "rw",
+      "q": "修正下面这句话里的两处代词站位与重音错误：Te tengo que darlo este libro mañana para lo leer en el tren.",
+      "a": [
+       "Tengo que dártelo mañana para leerlo en el tren.",
+       "Te lo tengo que dar mañana para leerlo en el tren."
+      ],
+      "e": "前半句不能把双代词 te lo 劈开且不必再保留原名词 este libro（改为 Tengo que dártelo 或 Te lo tengo que dar）；后半句介词 para 后只能后粘写作 para leerlo；回看「代词站位与粘尾重音全景速查表」第 2 段。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.6.5",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.6",
+   "title": "leísmo 和 lo／le 的地区差别（认读为主）",
+   "summary": "认识西班牙中北部常见的 leísmo（用 le 代替指人的阳性单数直接宾语 lo）以及西班牙与拉丁美洲的代词使用差异，学会在影视、播客和阅读中一眼认懂，并掌握「听读全通、输出守标」的稳妥策略。",
+   "goals": [
+    "认懂西班牙中北部常见的 leísmo 现象（如 Le vi ayer ＝ Lo vi ayer），理解其历史来源与西班牙皇家学院（RAE）的有限认可范围。",
+    "分清被接受的「男性单数指人 leísmo」与不规范的指物 leísmo、laísmo、loísmo，能在听读语境中迅速还原代词所指。",
+    "建立「听读全兼容、口笔输出守通用标准」的清晰策略，在拉美与西班牙语境之间自如切换。"
+   ],
+   "prereq": [
+    "es.2.6.1",
+    "es.2.6.2",
+    "es.2.6.3",
+    "es.2.6.4"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "q": "热身回忆：按照前四课学过的泛西语标准规则，「昨天我在街上看见了胡安（男性，直接宾语），并把钥匙递给了他（间接宾语）」应该怎么用代词表达？",
+     "o": [
+      "Ayer lo vi en la calle y le di las llaves.",
+      "Ayer le vi en la calle y lo di las llaves.",
+      "Ayer la vi en la calle y le di las llaves.",
+      "Ayer lo vi en la calle y se di las llaves."
+     ],
+     "a": 0,
+     "why": [
+      "正确！在标准泛西语体系里，看见胡安是直接宾语用 lo（lo vi），递钥匙给他是间接宾语用 le（le di），分工明明白白。",
+      "错。这个选项把直接宾语和间接宾语完全颠倒了，递东西给某人时不能用 *lo di（那属于不规范的 loísmo）。",
+      "错。胡安是男性，直接宾语代词应为阳性 lo，而不是阴性 *la。",
+      "错。第二句的直接宾语 las llaves 还是完整名词，没有发生 L 撞 L，因此间接宾语应保持原样用 le，不要变成 *se。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "按通用标准把括号里的宾语替换为单个代词（注意区分直接宾语与间接宾语）：\n1) ¿Conoces a mi hermano? — Sí, _______ conozco muy bien.\n2) ¿Escribiste a tu profesora? — Sí, _______ escribí anoche.",
+     "a": [
+      "lo / le",
+      "lo, le"
+     ],
+     "e": "第 1 句 conocer（认识）后面直接接人，mi hermano 是阳性单数直接宾语，标准形式填 lo；第 2 句 escribir（给某人写信）里的老师是接收信息的人，作间接宾语填 le。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？",
+     "beats": [
+      {
+       "say": "前四课我们辛辛苦苦把直接宾语（lo / la / los / las）和间接宾语（le / les）的界线划得清清楚楚，结果很多同学一打开西班牙剧、马德里电台或者西班牙小说，迎面就撞上一句「¿Viste a Juan ayer? — Sí, le vi en el metro（你昨天见胡安了吗？——见到了，我在地铁里看见他了）」。你心里可能立刻咯噔一下：等等，ver 明明是直接宾语动词，怎么母语者竟然说了 le vi，难道前面白学了？别慌！你刚才撞见的，正是西班牙语世界里最著名的地区现象——leísmo（用 le 代替直接宾语 lo 的用法）。今天这一课专门以「认读和听懂」为主，带你把这块地图盲区彻底点亮。"
+      },
+      {
+       "say": "先说清楚 leísmo 的核心定义：所谓 leísmo，就是一部分母语者在指代「直接宾语」时，不用标准的 lo，而是改用了原本属于间接宾语的 le。为什么会出现这种现象呢？语言学家发现，这和西班牙语「重视人、区分人与物」的心理习惯密切相关。还记得咱们第一课学的「指人前置词 a」吗？说「我看书」是 Veo el libro，但说「我看胡安」就必须加上 a 变成 Veo a Juan。正因为指人的直接宾语前面也带上了介词 a，听起来、看起来都和间接宾语（Le di el libro a Juan）长得太像了，久而久之，西班牙中北部（以马德里、卡斯蒂利亚一带为中心）的居民就在日常说话里顺手把指代男性单数的直接宾语也换成了 le：Lo conozco 说成 Le conozco，Lo llamé 说成 Le llamé，Lo saludé 说成 Le saludé。"
+      },
+      {
+       "say": "听起来挺自然对不对？不过西班牙皇家学院（RAE）和各国语言学院对 leísmo 划出了一条非常明确的「规范红线」：只有当这个直接宾语同时满足两个条件——「指的是人」并且「是阳性单数（也就是单个男性）」时，使用 le 才被正式承认为规范用法（例如 Le vi ayer 指看见胡安，Le invité a cenar 指请卡洛斯吃饭，Le ayudé 指帮佩德罗）。除此之外，如果指的是物品（比如一本书 el libro、一台电脑 el ordenador），规范西班牙语一律要求用 lo（Lo compré, Lo perdí），不能说 *Le compré 来指代一本书；如果指的是女性单数（玛丽亚），标准用法也一律用 la（La vi, La llamé）。下面这十四组地道对照例句，请重点体会同一句话在通用标准与西班牙规范 leísmo 之间的对应关系。",
+       "ex": [
+        [
+         "¿Viste a Carlos? — Sí, lo vi. / Sí, le vi.",
+         "你看见卡洛斯了吗？——看见了。",
+         "男性单数指人：lo 是泛西语标准，le 是西班牙规范 leísmo"
+        ],
+        [
+         "Lo conozco desde hace años. / Le conozco desde hace años.",
+         "我认识他好多年了。",
+         "conocer a alguien：两种说法都规范，听读时当作完全等价"
+        ],
+        [
+         "Ayer lo llamé por teléfono. / Ayer le llamé por teléfono.",
+         "我昨天给他打了电话。",
+         "llamar a alguien：西班牙本土说 le llamé 的频率非常高"
+        ],
+        [
+         "Lo encontré en la estación. / Le encontré en la estación.",
+         "我在车站碰见他了。",
+         "encontrar a un amigo：指单个男性，le 与 lo 都常见"
+        ],
+        [
+         "Lo ayudé con las maletas. / Le ayudé con las maletas.",
+         "我帮他拿了行李。",
+         "ayudar 在各地都常接 le，西班牙更是几乎一边倒用 le"
+        ],
+        [
+         "Lo invité a mi fiesta. / Le invité a mi fiesta.",
+         "我邀请他来我的派对了。",
+         "invitar a alguien：马德里对话中常听到 le invité"
+        ],
+        [
+         "Lo saludé desde lejos. / Le saludé desde lejos.",
+         "我远远地跟他打了招呼。",
+         "saludar a alguien：认读时看到 le saludé 立刻反应为「向他打招呼」"
+        ],
+        [
+         "Lo escuché con mucha atención. / Le escuché con mucha atención.",
+         "我非常认真地听他说话。",
+         "escuchar a alguien：指听某位男性发言或讲述"
+        ],
+        [
+         "Lo esperé media hora en la puerta. / Le esperé media hora en la puerta.",
+         "我在门口等了他半个小时。",
+         "esperar a alguien：指等一位男性朋友"
+        ],
+        [
+         "¿Compraste el abrigo? — Sí, lo compré ayer.",
+         "你买那件大衣了吗？——买了，昨天买的。",
+         "指物品（el abrigo）只能用 lo，不能用规范外的 *le"
+        ],
+        [
+         "¿Dónde dejaste el móvil? — Lo dejé en la mesa.",
+         "你把手机放哪儿了？——我放桌上了。",
+         "指物品（el móvil）各地规范一律用 lo"
+        ],
+        [
+         "¿Viste a Elena esta mañana? — Sí, la vi en clase.",
+         "你今天早上看见埃莱娜了吗？——看见了，在班里见的。",
+         "指女性单数直接宾语一律用 la，不适用规范 leísmo"
+        ],
+        [
+         "¿Conoces a mis vecinos? — Sí, los conozco muy bien.",
+         "你认识我的邻居们吗？——认识，很熟。",
+         "指复数男性时，RAE 推荐优先用 los（口语偶见 les 但不推荐）"
+        ],
+        [
+         "A usted le respeto mucho. / A usted lo respeto mucho.",
+         "我非常尊敬您。",
+         "敬语 usted（无论男女）在拉美和西班牙都常出现「礼貌 leísmo」"
+        ]
+       ],
+       "bad": [
+        [
+         "*¿El libro? Sí, le leí la semana pasada.",
+         "¿El libro? Sí, lo leí la semana pasada.",
+         "el libro 是无生命物品而非男性人物，规范西班牙语不允许对物品使用 leísmo，必须用直接宾语代词 lo。"
+        ],
+        [
+         "*A mi madre le vi ayer en el mercado.",
+         "A mi madre la vi ayer en el mercado.",
+         "mi madre 是女性单数直接宾语，规范的 leísmo 仅限男性单数指人，女性直接宾语应严格使用 la。"
+        ],
+        [
+         "*¿El coche nuevo? Le lavé esta mañana.",
+         "¿El coche nuevo? Lo lavé esta mañana.",
+         "el coche 是阳性单数物品，属于非人宾语，必须用 lo，用 *le 属于不规范的指物 leísmo。"
+        ],
+        [
+         "*A mis tíos les conozco desde niño.（写作规范建议回避）",
+         "A mis tíos los conozco desde niño.",
+         "虽然西班牙部分口语里能听到复数指人 les，但 RAE 明确只认可男性单数 le，正式写作和考试应统一用 los。"
+        ]
+       ]
+      },
+      {
+       "say": "弄清了规范 leísmo 的「男性单数指人」这道核心边界后，咱们马上来做一道认读判断小测试，看看你能不能一眼分辨哪一句属于西班牙皇家学院认可的规范用法。",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "q": "认读判断：下面四句话都使用了 le 作为直接宾语代词，哪一句属于西班牙皇家学院（RAE）正式认可的「规范 leísmo」？",
+        "o": [
+         "A mi profesor de historia le vi ayer en la librería.",
+         "El diccionario de español le compré en una tienda del centro.",
+         "A mi hermana pequeña le llevé al colegio a las ocho.",
+         "Ese pastel de chocolate le probé el domingo pasado."
+        ],
+        "a": 0,
+        "why": [
+         "正确！mi profesor de historia 是阳性单数且指人，在这里作 ver 的直接宾语时用 le（le vi）是 RAE 正式接受的规范 leísmo。",
+         "错。el diccionario 是物品而不是人，对物品使用 le 属于不规范的指物 leísmo，规范写法必须用 lo。",
+         "错。mi hermana pequeña 是女性单数直接宾语，不适用男性单数指人 leísmo，规范写法必须用 la。",
+         "错。ese pastel de chocolate 是食物（物品），作 probar 的直接宾语时必须用 lo，不能用 *le。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才例句表最后一行提到了一个「礼貌 leísmo」，说对着 usted（您）的时候，拉美和西班牙都常说 Le saludo（向您致意）或者 Le llamo mañana（明天给您打电话），哪怕对方是女士也可以用 le，这是真的吗？』」哇，你的观察力太敏锐了！这确实是真的，而且在商务邮件、客服沟通和礼貌对话里非常常见！当说话人用 usted 尊称对方时，为了拉开礼貌距离、表达敬意，不仅西班牙人，很多拉丁美洲母语者（包括墨西哥、哥伦比亚、秘鲁等地）也会习惯性地把 lo / la 换成 le，比如 Mucho gusto en conocerle（很高兴认识您）、Le agradezco su ayuda（感谢您的帮助）、Le espero en mi oficina（我在办公室等您）。你在读西语正式邮件或看职场剧时遇到这种 le，不必惊讶，它就是带着礼貌滤镜的「您」。",
+       "note": "认读 leísmo 的「语境还原小贴士」：以后你在看西班牙本土电视剧（比如背景设在马德里的都市剧）、读西班牙报纸或者听西班牙播客时，只要听到 ver、conocer、llamar、esperar、invitar、encontrar、ayudar 这类直接宾语动词前面出现了 le，先别怀疑自己记错了动词属性，顺着前文找找看——只要前面提到的是一位男性（比如胡安、老板、邻居、教授）或者正在用 usted 尊称某人，这个 le 其实就是你熟悉的标准 lo（或礼貌用法的您）！记住一点就够了：leísmo 不是一套新语法，它只是西班牙中北部地区在「单个男性直接宾语」上的方言与地区习惯，而且因为马德里在西班牙媒体、影视和出版业里占比很高，你在真实语料里遇到它的概率非常大。提前认懂它，你的听力和阅读就会顺畅得多，再也不会因为一个 le 卡在原地反复琢磨半天。"
+      },
+      {
+       "say": "认读 leísmo 三句口诀：马德里常见 le 代 lo，只认单个男性人；遇物遇女不适用，老实还原 lo 与 la；敬语您也常用 le，听懂认出不犯迷。认识了西班牙的 leísmo，下一讲咱们拉开世界地图，看看拉丁美洲与西班牙各地的真实分布，顺便认清两个容易顺带碰见的「反面亲戚」——laísmo 和 loísmo！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "你在看一部马德里背景的西班牙剧时，听到女主角对朋友说：「Ayer le encontré en la plaza y le invité a un café.」结合前文她一直在谈论自己的表哥（mi primo），这句话的意思和对应泛西语标准写法是？",
+       "o": [
+        "意思是「昨天我在广场碰见他并请他喝了咖啡」，对应标准写法：Ayer lo encontré en la plaza y lo invité a un café.",
+        "意思是「昨天我在广场碰见她并请她喝了咖啡」，对应标准写法：Ayer la encontré en la plaza y la invité a un café.",
+        "意思是「昨天我把咖啡给表哥送过去了」，这句话里的 le 全都是间接宾语，不能换成 lo。",
+        "这句话有严重语法错误，西班牙任何地区都不会把 encontrar 和 invitar 跟 le 连用。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！表哥 mi primo 是阳性单数指人，encontrar 和 invitar 在西班牙中北部常发生规范 leísmo，对应泛西语标准就是 lo encontré 和 lo invité。",
+        "错。前文明确指代的是表哥（男性），不是女性，因此不是 la。",
+        "错。encontrar（碰见某人）和 invitar（邀请某人）的宾语是直接宾语，此处是西班牙规范 leísmo，完全对应标准的 lo。",
+        "错。阳性单数指人 leísmo 在西班牙中北部非常普遍且得到 RAE 认可，并非严重错误。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把下面这句带有西班牙规范 leísmo 的句子，改写成拉丁美洲及泛西语通用标准写法（只填两个代词，用斜杠隔开）：\n西班牙口语：A Mateo le conocí en Madrid y le llamo cada semana.\n通用标准：A Mateo _______ conocí en Madrid y _______ llamo cada semana.",
+       "a": [
+        "lo / lo",
+        "lo, lo"
+       ],
+       "e": "Mateo 是男性单数，在 conocer（认识）和 llamar（打电话叫/联系）中均作直接宾语，还原为泛西语通用标准写法时两空都填 lo。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "拉美 vs. 西班牙地区地图：顺带认懂 laísmo／loísmo 与输出策略",
+     "beats": [
+      {
+       "say": "刚才我们聚焦在西班牙中北部，现在把镜头拉远到整个说西班牙语的世界！全球超过五亿母语者里，大约九成生活在拉丁美洲（墨西哥、哥伦比亚、阿根廷、秘鲁、智利、中美洲和加勒比地区等），再加上西班牙南部的安达卢西亚以及加那利群岛。在这些占大多数的地区里，人们基本严格遵守「直宾 lo / la / los / las，间宾 le / les」的清晰分工，也就是语法书上说的「词源系统（sistema etimológico）」。也就是说，在墨西哥城、布宜诺斯艾利斯、波哥大或者塞维利亚，大家说「看见胡安」几乎都说 Lo vi，说「给胡安打电话」也多半说 Lo llamé，很少出现 leísmo。"
+      },
+      {
+       "say": "既然绝大多数地区都用「直宾 lo/la、间宾 le/les」，那为什么咱们 A2 阶段还要专门拿出一整课来讲地区差别呢？因为你在真实世界里接触的西班牙语材料一定是多元的：今天你可能刷到墨西哥博主的旅行视频（听到 Lo vi），明天你可能追马德里的悬疑剧（听到 Le vi），后天你甚至可能在西班牙古老的卡斯蒂利亚地区小说里，偶然撞见另外两个「反面亲戚」——laísmo（用 la 代替给女性的间接宾语 le，比如 *A Marta la dije la verdad）和 loísmo（用 lo 代替给男性的间接宾语 le，比如 *Al niño lo di un regalo）。"
+      },
+      {
+       "say": "请一定记住三者的规范地位完全不同！只有「男性单数指人的 leísmo」得到了西班牙皇家学院（RAE）的正式容忍和认可；而 laísmo（给女性做间接宾语却说 *la di / *la dije）和 loísmo（给男性做间接宾语却说 *lo di / *lo dije）在全西班牙语世界都属于明确的「不规范用法」，考试和正式写作里一律判错。至于咱们学习者自己开口和写作该怎么选？答案特别痛快，八个字：「听读全通，输出守标」！也就是说，听剧、看书、聊天时，对方说 Le vi（马德里）或 Lo vi（拉美/通用）你全都能立刻听懂；但轮到你自己说话、写作文、考 DELE 或 SIELE 时，老老实实统一使用「直宾 lo / la / los / las、间宾 le / les」这套放之四海皆准的通用标准，既符合拉美九成人口的习惯，又在西班牙本土完全正确无误，永远不会踩雷。请仔细对照下面十四组跨地区实用语料。",
+       "ex": [
+        [
+         "【拉美/通用】Ayer lo vi en el parque. 【马德里常见】Ayer le vi en el parque.",
+         "昨天我在公园看见他了。",
+         "两句都规范；学习者输出推荐左侧通用版 lo vi"
+        ],
+        [
+         "【拉美/通用】Lo quiero mucho a mi abuelo. 【马德里常见】Le quiero mucho a mi abuelo.",
+         "我非常爱我爷爷。",
+         "querer（爱某人）接男性单数时，西班牙常出现 le"
+        ],
+        [
+         "【拉美/通用】¿Lo conoces a Diego? 【马德里常见】¿Le conoces a Diego?",
+         "你认识迭戈吗？",
+         "听懂右侧 le conoces，自己提问用左侧或直接 ¿Conoces a Diego?"
+        ],
+        [
+         "【全区统一】Ayer la vi en el cine.",
+         "昨天我在电影院看见她了。",
+         "女性单数直接宾语，西班牙与拉美规范完全一致用 la"
+        ],
+        [
+         "【全区统一】El café lo tomé sin azúcar.",
+         "那杯咖啡我没加糖喝了。",
+         "物品直接宾语，西班牙与拉美规范完全一致用 lo"
+        ],
+        [
+         "【全区统一】Le di el regalo a mi hermana.",
+         "我把礼物给了我妹妹。",
+         "间接宾语不分男女，规范一律用 le（切忌 *la di）"
+        ],
+        [
+         "【全区统一】Le conté toda la historia a mi madre.",
+         "我把整件事都告诉我妈妈了。",
+         "给女性讲故事是间接宾语，必须用 le，不能受方言影响用 *la"
+        ],
+        [
+         "【全区统一】Le compré unas flores a mi abuela.",
+         "我给我奶奶买了一些花。",
+         "买花给奶奶：花是直宾，奶奶是间宾 → 规范必用 le"
+        ],
+        [
+         "【全区统一】Le escribí un mensaje a mi jefe.",
+         "我给我老板发了条消息。",
+         "写消息给男性是间接宾语，必须用 le（切忌 *lo escribí）"
+        ],
+        [
+         "【全区统一】Les traje dulces a mis amigas.",
+         "我给我的女性朋友们带了甜点。",
+         "复数间接宾语不分男女，规范一律用 les（切忌 *las traje）"
+        ],
+        [
+         "【高频固定动词】A mi hermano le gusta el fútbol.",
+         "我弟弟喜欢足球。",
+         "gustar / encantar / interesar 类动词全区永远用间接宾语 le/les"
+        ],
+        [
+         "【高频固定动词】A Sofía le duele la cabeza.",
+         "索菲娅头疼。",
+         "doler（疼）全区永远用间接宾语 le，不能说 *la duele"
+        ],
+        [
+         "【拉美特色提示】En México dicen: «Ya lo llamé a Juan».",
+         "在墨西哥人们会说：「我已经给胡安打过电话了」。",
+         "墨西哥及拉美多数地区 llamar a alguien 倾向用 lo/la，少数地区也用 le"
+        ],
+        [
+         "【礼貌敬语通用】Señora Gómez, le llamo para confirmar la cita.",
+         "戈麦斯女士，我打电话给您确认预约。",
+         "对 usted 使用礼貌 leísmo 在正式商务场合各地都很常见"
+        ]
+       ],
+       "bad": [
+        [
+         "*A Lucía la di mi número de teléfono.（典型 laísmo 错误）",
+         "A Lucía le di mi número de teléfono.",
+         "mi número de teléfono 是直接宾语，Lucía 是接收号码的间接宾语，不能因为她是女性就用 *la，规范必须用 le。"
+        ],
+        [
+         "*A mi madre la regalé un bolso por su cumpleaños.（典型 laísmo 错误）",
+         "A mi madre le regalé un bolso por su cumpleaños.",
+         "un bolso 是送出的东西（直宾），mi madre 是收礼物的间接宾语，无论在西班牙还是拉美，规范都必须用 le。"
+        ],
+        [
+         "*A mi padre lo escribí una carta muy larga.（典型 loísmo 错误）",
+         "A mi padre le escribí una carta muy larga.",
+         "una carta 是直接宾语，mi padre 是收信人（间接宾语），不能用 *lo 代替间接宾语 le。"
+        ],
+        [
+         "*A los invitados los serví café y té.（典型 loísmo 错误）",
+         "A los invitados les serví café y té.",
+         "café y té 是端上去的直接宾语，los invitados 是接收招待的复数间接宾语，必须用 les 而非 *los。"
+        ]
+       ]
+      },
+      {
+       "say": "弄清了拉美与西班牙的分布地图，也识别出了不规范的 laísmo 和 loísmo，咱们马上来做一道「规范体检」选择题，测试一下你的火眼金睛！",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "q": "地区用法辨析：下面四句话中，哪一句包含「不规范的 laísmo 或 loísmo」（在任何正式场合和考试中都会判错）？",
+        "o": [
+         "A mi amiga Paula la di las gracias por venir.",
+         "A mi amigo Pablo le vi ayer saliendo del cine.",
+         "A mi amiga Paula la vi ayer en la biblioteca.",
+         "A mi amigo Pablo lo invité a cenar el sábado."
+        ],
+        "a": 0,
+        "why": [
+         "正确！dar las gracias a alguien 中 las gracias 是直接宾语，Paula 是间接宾语，必须用 le di；用 *la di 属于典型的不规范 laísmo。",
+         "错。Pablo 是男性单数直接宾语，用 le vi 属于 RAE 认可的西班牙规范 leísmo，并不算错。",
+         "错。Paula 是女性单数直接宾语（看见她），用 la vi 是全西语世界完全正确的标准用法。",
+         "错。Pablo 是男性单数直接宾语（邀请他），用 lo invité 是拉美和泛西语完全正确的通用标准。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，如果我以后去马德里留学或者旅游，我说 Lo vi、Lo llamé，当地人会不会觉得我怪怪的呀？』」放一万个心，一点也不会！西班牙人每天看拉美影视剧、听拉美音乐、读规范教材，对 Lo vi、Lo conozco 熟悉得不得了，而且语法上它本身就是最经典、最正统的西班牙语标准。反过来，如果你在马德里呆久了，耳朵听习惯了，自然而然对单个男性朋友顺口说出 Le vi，也完全没问题。唯一要守住的底线是：不要把 le 用到物品和女性身上，也不要在给女性送东西、说话时误说出不规范的 *la di、*la dije。",
+       "note": "学习者「跨地区代词生存法则」三条：第一条，输出守标最省力——在自己的口语、作文和各类水平测试（DELE / SIELE）里，坚持「直接宾语看性数用 lo / la / los / las，间接宾语不分男女用 le / les」这套通用标准，从马德里到墨西哥城、从布宜诺斯艾利斯到波哥大，走遍二十一个西班牙语国家全部通行无阻。第二条，听读保持弹性——遇到西班牙中北部作品或母语者对男性单数说 le vi / le conozco / le llamé，或者在商务邮件里对 usted 说 le saludo / le agradezco，大脑自动把它映射为直接宾语，轻松理解不纠结。第三条，警惕方言陷阱——如果在某些西班牙地方剧或老电影里听到角色对女性说 *la dije（我告诉她）或 *la compré un regalo（我给她买了礼物），知道那是当地口语里的 laísmo 就好，听懂意思，自己坚决不模仿、不写进作文。记住这三条，你对西班牙语地区差异的掌控就已经超越很多中级学习者了。平时练听力和阅读时，不妨把西班牙本土频道和拉丁美洲播客搭配着一起听，耳朵同时熟悉马德里的规范用法与墨西哥、哥伦比亚等地的通用词源系统，既能拓宽文化视野，也能让你在实际对话中游刃有余。"
+      },
+      {
+       "say": "地区差异三句口诀：拉美九成守词源，直宾 lo la 间宾 le；马德里男单容 leísmo，遇物遇女不越界；laísmo loísmo 要避开，听读全懂输出稳。下面咱们把西班牙、拉美以及不规范用法全部收进一张清晰的总对照表！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "下面四句都想表达「我把那本书送给姐姐了」，哪一句既符合拉美标准、又符合西班牙皇家学院规范？",
+       "o": [
+        "Le regalé ese libro a mi hermana.",
+        "La regalé ese libro a mi hermana.",
+        "Lo regalé ese libro a mi hermana.",
+        "Se regalé ese libro a mi hermana."
+       ],
+       "a": 0,
+       "why": [
+        "正确！ese libro 是直接宾语，mi hermana 是接收礼物的间接宾语，无论在拉美还是西班牙，规范写法一律用 le。",
+        "错。用 *la 代替给女性的间接宾语属于不规范的 laísmo，考试和正式表达中会判错。",
+        "错。*lo 是阳性直接宾语代词，既不能作间接宾语，也不能指代女性姐姐。",
+        "错。句中直接宾语 ese libro 仍是完整名词，并未替换为 lo，因此不能把 le 变成 *se。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "改错填空：下面两句分别出现了不规范的「指物 leísmo」和「laísmo」，请写出正确规范的单个代词（用斜杠隔开）：\n1) *Ese diccionario le necesito para la clase. → 应改为：_______\n2) *A mi tía la conté las noticias ayer. → 应改为：_______",
+       "a": [
+        "lo / le",
+        "lo, le"
+       ],
+       "e": "第 1 句 ese diccionario 是阳性单数物品，作 necesitar 的直接宾语不能用指物 *le，必须改为 lo；第 2 句 mi tía 是听消息的间接宾语，不能因女性而误用 *la（laísmo），必须改为 le。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "一张表看懂西语世界 lo / la / le 规范边界与地区差异",
+     "beats": [
+      {
+       "say": "学完本课两讲，你不仅巩固了前四课打下的直接宾语与间接宾语基本功，还打开了观察整个西班牙语世界语言多样性的窗口。为了让你在以后看剧、听播客、读新闻和自己写作时，心里永远有一把清晰的尺子，我们把「泛西语通用标准」「西班牙中北部规范 leísmo」以及「不规范的越界用法」并排画成下面这张全景对照表。"
+      },
+      {
+       "say": "请重点核对表格第三列「规范态度与学习者建议」，把「什么时候听懂就行、什么时候自己坚持用通用标准、什么时候必须坚决回避」分门别类装进脑海里。",
+       "table": {
+        "h": [
+         "语法场景与现象",
+         "典型例句",
+         "规范态度与学习者建议"
+        ],
+        "r": [
+         [
+          "泛西语通用标准（拉美＋安达卢西亚等）",
+          "Ayer lo vi a Juan. / La vi a Ana. / Le di el libro.",
+          "全西语世界 100% 规范；最推荐作为学习者口语与写作输出基准"
+         ],
+         [
+          "规范 leísmo（西班牙中北部，仅限男性单数指人）",
+          "Ayer le vi a Juan. / Le conozco bien.",
+          "RAE 正式认可；听读西班牙语料高频遇到，认懂为 lo 即可"
+         ],
+         [
+          "礼貌 leísmo（敬语 usted，不分男女）",
+          "Señora, le llamo mañana. / Encantado de conocerle.",
+          "拉美与西班牙正式场合均常见；邮件和商务会话中认懂即可"
+         ],
+         [
+          "指物 leísmo（用 le 代物品）",
+          "*El coche le compré ayer. （应为 lo compré）",
+          "不规范；对无生命物品一律用 lo / la / los / las"
+         ],
+         [
+          "laísmo / loísmo（用 la/lo 代间接宾语）",
+          "*A Ana la dije la verdad. / *Al niño lo di agua.",
+          "不规范；间接宾语不分男女一律用 le / les，切勿模仿"
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "总表验收：下面哪一条关于 lo / la / le 地区差别的总结完全准确？",
+        "o": [
+         "泛西语标准是直宾 lo/la、间宾 le；西班牙中北部常用 le 代指单个男性直宾（RAE 认可），但对物品用 le 或对女性间宾用 la 均不规范。",
+         "西班牙全境都把所有直接宾语统一改成 le，包括物品、女性和复数，不再使用 lo 和 la。",
+         "拉丁美洲的西班牙语已经取消了间接宾语 le，直接宾语和间接宾语都用 lo 和 la。",
+         "laísmo（如 *A Ana la di el libro）因为能区分男女，所以比 le di 更规范、更适合写进考试作文。"
+        ],
+        "a": 0,
+        "why": [
+         "正确！这条总结精准概括了泛西语通用标准、RAE 认可的男性单数指人 leísmo 边界，以及指物 leísmo 与 laísmo 的不规范属性。",
+         "错。西班牙南部和加那利群岛以词源标准为主，即使在中北部，规范 leísmo 也只限男性单数指人，并非取代所有 lo 和 la。",
+         "错。拉丁美洲非常严格地保留了间接宾语 le / les，用来区分「给某人（le）」和「直接作用对象（lo/la）」。",
+         "错。laísmo 在西班牙皇家学院和各类正式考试中明确属于不规范用法，不要写进作文。"
+        ]
+       }
+      },
+      {
+       "say": "把这张地区与规范边界总表装进随身工具箱，以后不管是刷马德里剧集还是聊墨西哥日常，你都能从容听懂、稳妥输出。下面进入本课实战练习，检验你的认读与辨错能力！",
+       "note": "单元收官预告与学习心态：恭喜你完成了第二阶段第六单元全部五个核心语法主题——从指人前置词 a 与直接宾语、间接宾语与重复的 le、双代词排班与 le 变 se、代词双轨站位与粘尾重音，一路打通到今天西班牙与拉美的地区差异认读。很多学习者学完代词规则后，一旦在真实视频或播客里听到马德里母语者说 le vi、le conozco，就容易陷入自我怀疑，以为自己背错了规则。其实真实语言本来就像一张丰富立体的地图，既有全区通用的主干大道，也有各地独特的风景小路。只要你在听读时保持开放和敏锐，一眼认出这是西班牙中北部的规范 leísmo 或者礼貌敬语用法，而在自己开口和下笔时始终守住直宾与间宾分工清晰的通用标准，就既能无障碍拥抱整个西班牙语世界，又能写出零失误的规范句子。下一课（2-6 第 6 课）是本单元的精读与综合听力收官课《生日礼物》，我们将把整个单元的宾格、与格和双代词全部融进一篇温暖有趣的完整故事里！"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "q": "听读辨意：你在看一篇西班牙专栏文章时读到一句话：「Cuando vi a mi abuelo en la estación, le abracé fuerte y luego le ayudé a subir la maleta.」请问句中的两个 le 分别对应泛西语标准里的什么用法？",
+     "o": [
+      "第一个 le（abrazar 拥抱）是男性单数指人规范 leísmo，对应标准 lo；第二个 le（ayudar 帮助）在各地都常见，亦可对应标准 lo 或 le。",
+      "两个 le 都是不规范的指物 leísmo，因为句尾出现了行李箱 la maleta。",
+      "两个 le 指代的对象都是行李箱 la maleta，而不是爷爷 mi abuelo。",
+      "这句话存在明显的 laísmo 错误，应该把两个 le 全部改成 la。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！mi abuelo 是阳性单数人物，abrazar a alguien 的直接宾语在西班牙常发生规范 leísmo（le abracé ＝ lo abracé），ayudar 接人则各地常用 le。",
+      "错。这两个动作的对象都是爷爷（男性人物），不是行李箱，因此不属于指物 leísmo。",
+      "错。拥抱和帮助的对象显然是 mi abuelo（爷爷），la maleta 是 subir（搬上去）的宾语。",
+      "错。mi abuelo 是男性，而且 laísmo 指的是误用 la 代替女性间接宾语，与本句完全不符。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "f",
+     "ev": "B",
+     "q": "请用「泛西语通用标准」补全下面三句对话（每空填 lo、la 或 le，用斜杠隔开）：\n1) ¿Viste a Daniel ayer? — Sí, _______ vi en el metro.\n2) ¿Y hablaste con Sofía? — Sí, _______ di los apuntes de clase.\n3) ¿Compraste el regalo para tu padre? — Sí, ya _______ compré.",
+     "a": [
+      "lo / le / lo",
+      "lo, le, lo"
+     ],
+     "e": "第 1 空 Daniel 是男性单数直接宾语，通用标准填 lo；第 2 空 Sofía 是接收笔记的间接宾语，不分男女填 le；第 3 空 el regalo 是阳性单数物品直接宾语，填 lo。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "句子体检与改写：下面两句话里藏着不规范的地区口语错误（一处指物 leísmo，一处 laísmo），请把整段改写成完全规范的泛西语标准句子：\n«Ayer compré un cuaderno nuevo y le dejé en tu mesa. Luego llamé a Clara y la dije dónde estaba.»",
+     "a": [
+      "Ayer compré un cuaderno nuevo y lo dejé en tu mesa. Luego llamé a Clara y le dije dónde estaba.",
+      "Ayer compré un cuaderno nuevo y lo dejé en tu mesa. Luego la llamé a Clara y le dije dónde estaba."
+     ],
+     "e": "第一处 un cuaderno nuevo 是阳性单数物品，作 dejar 的直接宾语必须把 *le 改为 lo（lo dejé）；第二处 Clara 是听话人（间接宾语），说「告诉她」必须把不规范的 laísmo *la 改为 le（le dije）。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "跨地区改写练习：假设你的马德里朋友发来两条微信消息（带有规范 leísmo）：\n1）«¿Conoces a Javier? Ayer le vi cerca de la universidad y le saludé.»\n2）«A mi hermano le esperé veinte minutos, pero al final le encontré en la cafetería.»\n请你把这两句话「翻译」成墨西哥或拉美通用标准版本，并用一两句中文简要说明你做了哪处改动、为什么两版在规范上都站得住脚。",
+     "hint": "把指代男性单数直接宾语的 le 还原为通用标准 lo：lo vi, lo saludé, lo esperé, lo encontré。",
+     "rubric": [
+      "4 处男性单数指人直接宾语均准确改写为 lo（lo vi / lo saludé / lo esperé / lo encontré）",
+      "其余动词时态、拼写和重音符号（conoces, cafetería 等）准确无误",
+      "中文说明能清晰指出原句属于 RAE 认可的西班牙男性单数指人 leísmo，而改写版属于拉美及泛西语通用标准"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "q": "口语微解说（约 30–40 秒）：用西班牙语（也可以在最后补一句中文解释）录一段语音或写出你的发言稿，向一位刚学 A2 的西语小伙伴举例说明：为什么说「看见哥哥」时有时会听到 Lo vi、有时会听到 Le vi，但说「买了一本书」和「给妈妈讲故事」时分别只能说 Lo compré 和 Le conté una historia。",
+     "hint": "可参考结构：En Latinoamérica decimos «Lo vi a mi hermano», pero en Madrid es muy común decir «Le vi». Sin embargo, para un libro siempre decimos «Lo compré», y para mi madre siempre decimos «Le conté una historia»...",
+     "rubric": [
+      "清楚给出「指人男性单数」的 lo / le 地区对照例句，发音或拼写自然准确",
+      "正确示范「指物品用 lo」和「女性间接宾语用 le」两个不可越界的规范例句",
+      "整体逻辑清楚，体现出「听读全懂、输出守标」的实用态度"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "综合写作：写一段 60–85 词的西班牙语小短文《我的两位西语朋友》（Mis dos amigos hispanohablantes），介绍你认识的一位来自马德里的朋友和一位来自墨西哥（或其他拉美国家）的朋友，讲述你们昨天或上周一起见面、聊天的经历，并自然穿插你注意到他们说话的一点小差别。要求使用泛西语通用标准输出，并至少包含：\n1）2 处正确的直接宾语代词（至少 1 处指人、1 处指物，如 lo vi / la invité / lo compré）；\n2）2 处正确的间接宾语代词（至少 1 处指向女性，避免 laísmo，如 le conté / le di）；\n3）1 处对马德里 leísmo 现象的简单提及（例如提到马德里朋友会说 «le vi»）。",
+     "hint": "可参考开头：Tengo dos amigos muy simpáticos: Javier es de Madrid y Sofía es de México. El sábado pasado los invité a comer en un restaurante nuevo. A Javier lo conocí el año pasado en un curso de idiomas...",
+     "rubric": [
+      "词数在 60–85 词之间，内容自然连贯，真实融入西班牙与拉美两位朋友的互动场景",
+      "包含至少 2 处规范直接宾语代词（含指人与指物）及 2 处规范间接宾语代词（含指向女性，零 laísmo/loísmo）",
+      "自然提及马德里朋友使用 leísmo 的小细节，并严格保持自身输出遵循泛西语通用标准，重音符号完整"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "ev": "C",
+     "of": "o1",
+     "q": "写作自查与润色：请逐句检查你刚才写的《我的两位西语朋友》——1）有没有在指代物品时不小心写成了 *le？2）有没有在给女性朋友「说、给、买、写」东西时不小心写成了不规范的 *la？3）全文的人称动词变位和重音符号（conocí, invité, compré, conté, Sofía, México 等）是否全部准确？如有疏漏，请直接修改并输出定稿。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "结课验收 1：以下四句话中，哪一句在西班牙皇家学院（RAE）规范下是「唯一不规范」的句子？",
+     "o": [
+      "¿El bolso marrón? Le dejé encima de la silla.",
+      "A mi hermano mayor le vi ayer en la estación de tren.",
+      "A mi hermano mayor lo vi ayer en la estación de tren.",
+      "Señora Martínez, le llamo para confirmar su reserva."
+     ],
+     "a": 0,
+     "why": [
+      "正确！el bolso marrón 是无生命物品，作 dejar 的直接宾语必须用 lo（Lo dejé），用 *le 属于不规范的指物 leísmo。",
+      "错。mi hermano mayor 是男性单数人物，用 le vi 是 RAE 正式认可的西班牙规范 leísmo。",
+      "错。用 lo vi 是拉美及泛西语完全规范的通用标准写法。",
+      "错。对女性敬语 usted 使用 le llamo 属于西语世界广泛接受的礼貌 leísmo。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "C",
+     "q": "结课验收 2：按泛西语通用标准，在空格里填入最规范的代词（lo / la / le / les，用斜杠隔开）：\n1) A mi profesora de arte _______ envié el trabajo por correo.\n2) El paraguas azul _______ olvidé en el autobús.",
+     "a": [
+      "le / lo",
+      "le, lo"
+     ],
+     "e": "第 1 空 profesora 是接收作业的间接宾语，规范一律用 le（不可用 laísmo *la）；第 2 空 el paraguas 是阳性单数物品直接宾语，规范必须用 lo（不可用指物 *le）。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "结课验收 3：如果你正在准备正式的西语写作考试（如 DELE A2），以下哪一种代词使用策略最稳妥？",
+     "o": [
+      "写作时统一使用泛西语通用标准（直宾 lo/la/los/las，间宾 le/les），听力与阅读时则能识别并理解西班牙规范 leísmo。",
+      "写作时把所有直接宾语都改成 le，这样听起来更像西班牙本土人。",
+      "为了区分男女，给女性作间接宾语时写 la，给男性作间接宾语时写 lo。",
+      "为了避免出错，直接宾语和间接宾语一律不替换成代词，每次都重复完整名词。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！「听读全通、输出守标」既能在听力和阅读里无障碍理解马德里和拉美语料，又能保证写作与口语在全西语世界零失误。",
+      "错。对物品、女性和复数使用 le 属于不规范用法，在正式考试中会被直接扣分。",
+      "错。这种做法正好踩中了不规范的 laísmo 和 loísmo，违反西班牙语核心规范。",
+      "错。A2 阶段明确考查代词替换与衔接能力，一味重复完整名词会让文章显得生硬且无法展示语法掌握度。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "q": "次日复习 1：你在西班牙新闻里看到「Al nuevo director le recibieron en el aeropuerto（他们在机场迎接了新任主任）」，这里使用 le 的原因是？",
+      "o": [
+       "nuevo director 是阳性单数人物，属于西班牙中北部常见且 RAE 认可的规范 leísmo，等价于通用标准的 lo recibieron。",
+       "recibir 是一个像 gustar 一样永远只能接间接宾语的动词。",
+       "这是记者写错了一个字母，属于不规范的指物 leísmo。",
+       "这里的 le 指的是机场 el aeropuerto，而不是新任主任。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 2–3 段：阳性单数指人直接宾语在西班牙常发生规范 leísmo。",
+       "错。recibir（迎接）是标准的直接宾语动词，拉美通常说 lo recibieron。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。",
+       "错。nuevo director 是人不是物，这属于 RAE 认可的规范 leísmo，并非错字。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。",
+       "错。en el aeropuerto 是地点状语，迎接的直接宾语是 al nuevo director。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 2 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "次日复习 2：把下面这句不规范的 laísmo 改成标准西班牙语（只填正确的单个代词）：\n*A mi abuela la regalé una bufanda de lana. → A mi abuela _______ regalé una bufanda de lana.",
+      "a": [
+       "le"
+      ],
+      "e": "una bufanda 是直接宾语，mi abuela 是接收围巾的间接宾语，间接宾语不分男女必须用 le。回看「拉美 vs. 西班牙地区地图：顺带认懂 laísmo／loísmo 与输出策略」第 3 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "次日复习 3：以下四句话里，哪一句的代词在西班牙与拉丁美洲都属于完全正确的泛西语通用标准？",
+      "o": [
+       "El reloj lo compré en Sevilla y se lo regalé a mi hermana.",
+       "El reloj le compré en Sevilla y la regalé a mi hermana.",
+       "El reloj lo compré en Sevilla y la regalé a mi hermana.",
+       "El reloj le compré en Sevilla y se lo regalé a mi hermana."
+      ],
+      "a": 0,
+      "why": [
+       "正确！el reloj 是物品用 lo compré，双代词给妹妹用 se lo regalé，全区 100% 规范。回看「一张表看懂西语世界 lo / la / le 规范边界与地区差异」第 2 段。",
+       "错。既出现了不规范的指物 leísmo（*le compré），又出现了 laísmo（*la regalé）。回看「一张表看懂西语世界 lo / la / le 规范边界与地区差异」第 2 段。",
+       "错。后半句给妹妹送表需要双代词 se lo（或单说 le regalé el reloj），*la regalé 既缺物品代词又误用 laísmo。回看「拉美 vs. 西班牙地区地图：顺带认懂 laísmo／loísmo 与输出策略」第 3 段。",
+       "错。前半句对无生命物品 el reloj 使用了不规范的指物 leísmo（*le compré）。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "一周复习 1：下面哪一种情况不属于西班牙皇家学院（RAE）接受的 leísmo 范围？",
+      "o": [
+       "指代阳性单数无生命物品（如 *El libro le leí ayer）",
+       "指代阳性单数男性人物（如 A Carlos le vi ayer）",
+       "商务礼貌语境中尊称 usted（如 Señora, le llamo mañana）",
+       "在马德里口语中用 le saludé 表达「我向他（男性）打了招呼」"
+      ],
+      "a": 0,
+      "why": [
+       "正确！RAE 明确不接受对无生命物品使用 leísmo，指物必须用 lo / la / los / las。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。",
+       "错。阳性单数指人直接宾语正是 RAE 正式接受的规范 leísmo。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。",
+       "错。敬语 usted 的礼貌 leísmo 在西班牙与拉美正式场合均被广泛接受。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 5 段。",
+       "错。saludar 接单个男性人物时用 le saludé 属于规范 leísmo 范围。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "rw",
+      "q": "一周复习 2：把下面两句含有地区不规范用法的句子全部修正为泛西语通用标准：\n«¿Mi ordenador? Le llevé a reparar. Y a Marta la envié un correo.»",
+      "a": [
+       "¿Mi ordenador? Lo llevé a reparar. Y a Marta le envié un correo."
+      ],
+      "e": "mi ordenador 是物品，直接宾语必须改用 lo（Lo llevé）；Marta 是收邮件的间接宾语，必须把 laísmo *la 改为 le（le envié）。回看「拉美 vs. 西班牙地区地图：顺带认懂 laísmo／loísmo 与输出策略」第 3 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "c",
+      "q": "一周复习 3：你在听一档播客时听到主持人说「A nuestro invitado le conocemos muy bien y le admiramos mucho」，请问嘉宾（nuestro invitado）在这里充当什么成分，换作拉美通用标准该怎么说？",
+      "o": [
+       "作直接宾语（男性单数），拉美通用标准说：lo conocemos muy bien y lo admiramos mucho。",
+       "作间接宾语，拉美通用标准也只能说 le conocemos 和 le admiramos。",
+       "作直接宾语，但拉美通用标准需要把宾语改成双代词 se lo conocemos。",
+       "作主语，因此这里的 le 是反身代词，拉美标准改为 se conocemos。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！conocer（认识）和 admirar（钦佩）都接直接宾语，主持人用的是西班牙男性单数指人规范 leísmo，对应拉美标准就是 lo conocemos 和 lo admiramos。回看「一张表看懂西语世界 lo / la / le 规范边界与地区差异」第 2 段。",
+       "错。这两个动词后面直接接人，在语法上是直接宾语而非间接宾语。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 2–3 段。",
+       "错。句中没有第二个物品宾语，不需要也不能使用双代词 *se lo。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 3 段。",
+       "错。nuestro invitado 前面有指人前置词 a，明确充当宾语而不是主语。回看「什么是 leísmo：为什么马德里人常说 Le vi 而不是 Lo vi？」第 2 段。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "es.2.6.6",
+   "ver": 3,
+   "lang": "es",
+   "level": "A2",
+   "unit": "es.2.6",
+   "title": "生日礼物",
+   "summary": "围绕筹备妈妈生日礼物的温暖日常故事《El regalo de cumpleaños》展开精读与综合听力训练，集中复盘指人前置词 a、直接与间接宾语代词、重复的 le、双代词（含 le/les → se）、代词双轨站位与粘尾重音，以及西班牙与拉美的地区认读。",
+   "goals": [
+    "精读并听懂约 220 词的 A2 级叙事短文《El regalo de cumpleaños》，迅速理清人物关系和句中每一个宾格、与格及双代词的指代对象。",
+    "在真实故事情境中综合运用指人前置词 a、重复的 le、双代词（me lo / te la / se lo 等）及不定式/副动词后粘重音规则，并完成关键句听写。",
+    "仿照课文结构写出一段 65–85 词的「准备惊喜礼物」故事，准确融合单代词、双代词与复合动词代词站位。"
+   ],
+   "prereq": [
+    "es.2.6.1",
+    "es.2.6.2",
+    "es.2.6.3",
+    "es.2.6.4",
+    "es.2.6.5"
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "sec": "retrieve",
+     "t": "c",
+     "ev": "A",
+     "say": "El viernes es el cumpleaños de mamá y quiero comprarle una bufanda de lana, pero todavía no se lo he dicho a papá.",
+     "q": "听前热身：请听上面这句关于生日礼物的西班牙语录音，选出最准确的中文意思与语法拆解。",
+     "o": [
+      "周五是妈妈的生日，我想给她买一条羊毛围巾，不过我还没把这件事告诉爸爸（comprarle 后粘，se lo 前置）。",
+      "周五是爸爸的生日，妈妈想给他买一条羊毛围巾，而且已经把围巾交给爸爸了。",
+      "周五是妈妈的生日，我昨天给她买了一条羊毛围巾，并且已经把围巾送给爸爸了。",
+      "周五是妈妈的生日，我想向她借一条羊毛围巾，不过爸爸还没把围巾还给我。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！quiero comprarle 是不定式后粘间接宾语 le（给她买），todavía no se lo he dicho 是现在完成时前置双代词 se lo（把这件事告诉爸爸），全部契合录音。",
+      "错。录音中明确说的是 el cumpleaños de mamá（妈妈的生日），且 todavía no he dicho 表示「还没说」。",
+      "错。quiero comprarle 表示「我想给她买」而非「昨天买了」，后半句 se lo 指把买礼物的计划告诉爸爸，不是送围巾给爸爸。",
+      "错。comprar 是「买」而非「借」，句中也没有提到爸爸还围巾的情节。"
+     ]
+    },
+    {
+     "id": "w2",
+     "sec": "retrieve",
+     "t": "f",
+     "ev": "A",
+     "q": "快速复习填空：补全下面两句筹备生日惊喜时的高频对话（每空填一个带重音或不带重音的词/短语，用斜杠隔开）：\n1) ¿Vas a darle las flores a mamá ahora? — No, voy a _______ (dar + se + las) después de cenar.\n2) ¿Dónde está la tarjeta? — Estoy _______ (escribir + la) ahora mismo.",
+     "a": [
+      "dárselas / escribiéndola",
+      "dárselas, escribiéndola"
+     ],
+     "e": "第 1 空不定式 dar 后粘两个代词（les 遇 las 变 se → selas），必须在不定式词尾 á 上标重音写作 dárselas；第 2 空副动词 escribiendo 后粘代词 la，必须在 -iéndo- 上标重音写作 escribiéndola。"
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工",
+     "beats": [
+      {
+       "say": "欢迎来到第二阶段第六单元的收官精读与听力课！前五课咱们把西班牙语里最让人头疼也最见功力的代词家族——指人前置词 a、直接宾语、间接宾语、重复的 le、双代词变身 se、双轨站位与粘尾重音，还有西班牙和拉美的地区认读——一块块全都拆透了。今天咱们不背孤立的语法条目，而是把它们全部放进一篇温暖又有烟火气的完整故事《El regalo de cumpleaños（生日礼物）》里！主人公露西娅（Lucía）和哥哥迭戈（Diego）想在周六给妈妈准备一份意想不到的生日惊喜。先不急着查词典，跟着我一口气通读故事的上半篇，边读边在心里圈出每一个出现的人称代词。"
+      },
+      {
+       "say": "【精读原文 · 上半篇】\n«El sábado pasado fue el cumpleaños de mi madre y mi hermano Diego y yo quisimos prepararle una sorpresa muy especial. El jueves por la tarde llamé a Diego para hablar del regalo. Primero pensamos en comprarle un bolso negro, pero luego recordamos que ya tiene tres. Al final, pasamos por una librería pequeña del centro y vimos un libro precioso de fotografía antigua. Le preguntamos el precio a la dependienta y nos pareció perfecto, así que lo compramos enseguida. Diego también vio a nuestro vecino Pablo frente a la tienda; le saludó desde la esquina, pero no quiso decirle nada de la sorpresa porque Pablo habla demasiado. En casa, escondí el paquete en mi armario para no enseñárselo a mamá antes del sábado.»"
+      },
+      {
+       "say": "这段大约一百二十词的叙事读起来是不是特别顺滑、画面感扑面而来？现在咱们拿放大镜把上半篇里的每一个代词机关逐个拆开来看！第一句「quisimos prepararle una sorpresa」，这里用到了变位动词 + 不定式后粘单代词 le（为她准备），只粘一个代词所以 preparar 不需要标重音；紧接着「llamé a Diego」出现了咱们的老朋友指人前置词 a，因为迭戈是具体的人。再往后看「Le preguntamos el precio a la dependienta」，典型的「重复的 le」——前面先放 le 预告接收者，后面再补 a la dependienta 点明是问店员价格！随后「lo compramos enseguida」用阳性单数 lo 回指前面刚买到的那本摄影集 un libro。再看邻居家的小插曲：「vio a nuestro vecino Pablo... le saludó desde la esquina」，这里作者故意藏了一个马德里风格的「规范 leísmo」小彩蛋——因为 Pablo 是单个男性直接宾语，西班牙本土常说 le saludó（对应拉美通用标准就是 lo saludó），你一眼认出来了吗？最后一句更是收官级别的综合示范：「para no enseñárselo a mamá」，介词 para + 不定式没有双轨自由，双代词 se lo（le 遇 lo 变 se）只能整体粘在 enseñar 后面，而且两个代词把重音往左推了一格，因此在 á 上准确标出了重音符号 enseñárselo！下面这十四条拆解句把上半篇的所有核心表达一网打尽。",
+       "ex": [
+        [
+         "quisimos prepararle una sorpresa",
+         "我们想给她准备一个惊喜",
+         "不定式 + 1 个间接宾语代词 le，后粘无需重音符号"
+        ],
+        [
+         "llamé a Diego para hablar del regalo",
+         "我给迭戈打了电话商量礼物",
+         "llamar a alguien：具体人物作直接宾语，必加指人前置词 a"
+        ],
+        [
+         "pensamos en comprarle un bolso negro",
+         "我们曾想过给她买一个黑包",
+         "介词 en + 不定式，代词 le 只能粘在 comprar 末尾"
+        ],
+        [
+         "Le preguntamos el precio a la dependienta.",
+         "我们问了女店员价格。",
+         "重复的 le：el precio 是直宾，a la dependienta 是间宾"
+        ],
+        [
+         "nos pareció perfecto",
+         "（价格）在我们看来很合适",
+         "parecer 像 gustar 一样接间接宾语 nos（对我们来说）"
+        ],
+        [
+         "así que lo compramos enseguida",
+         "于是我们立刻买下了它",
+         "阳性单数 lo 精准回指前文的 un libro de fotografía"
+        ],
+        [
+         "vio a nuestro vecino Pablo",
+         "看见了我们的邻居巴勃罗",
+         "ver a alguien：看见具体的人，必加指人前置词 a"
+        ],
+        [
+         "le saludó desde la esquina",
+         "从街角跟他打了招呼",
+         "西班牙规范 leísmo（指单个男性 Pablo），等价于 lo saludó"
+        ],
+        [
+         "no quiso decirle nada de la sorpresa",
+         "不想跟他说任何关于惊喜的事",
+         "querer + 不定式后粘单代词 le，等价于 no le quiso decir nada"
+        ],
+        [
+         "escondí el paquete en mi armario",
+         "我把包裹藏进了我的衣柜里",
+         "esconder el paquete：指物品的直接宾语，前面不加 a"
+        ],
+        [
+         "para no enseñárselo a mamá",
+         "为了不把它给妈妈看",
+         "介词 para + 不定式只能后粘，双代词 se lo 粘尾必标重音 á"
+        ],
+        [
+         "¿Por qué no se lo dijeron a Pablo?",
+         "他们为什么没把这件事告诉巴勃罗？",
+         "双代词 se lo：le 遇 lo 变 se，lo 指代整件惊喜计划"
+        ],
+        [
+         "La dependienta nos lo envolvió muy bien.",
+         "女店员帮我们把礼物包得很好。",
+         "双代词人前物后：nos（为我们）在前，lo（书/礼物）在后"
+        ],
+        [
+         "Voy a guardarlo hasta el sábado.",
+         "我要一直把它收到周六。",
+         "ir a + 不定式后粘 1 个代词 lo，等价于 Lo voy a guardar"
+        ]
+       ],
+       "bad": [
+        [
+         "*El jueves llamé Diego para hablar del regalo.",
+         "El jueves llamé a Diego para hablar del regalo.",
+         "Diego 是具体的人物作直接宾语，动词 llamar 后面不能漏掉指人前置词 a。"
+        ],
+        [
+         "*Escondí el paquete para no se lo enseñar a mamá.",
+         "Escondí el paquete para no enseñárselo a mamá.",
+         "介词 para 后面接不定式时没有双轨自由，不能把双代词插在 para 和 enseñar 中间，必须后粘并标重音 enseñárselo。"
+        ],
+        [
+         "*Le preguntamos el precio a la dependienta y la compramos el libro.",
+         "Le preguntamos el precio a la dependienta y le compramos el libro.",
+         "向女店员买书时，女店员是间接宾语而非直接宾语，不能因为她是女性就误用不规范的 laísmo *la compramos。"
+        ],
+        [
+         "*No quiso decírle nada de la sorpresa.",
+         "No quiso decirle nada de la sorpresa.",
+         "不定式 decir 后面只粘了 1 个代词 le，重音自然落在倒数第二音节 cir 上，不要画蛇添足标成 *decírle。"
+        ]
+       ]
+      },
+      {
+       "say": "上半篇里的每一个代词机关都已经明明白白摆在桌上了，现在咱们趁热打铁，听一段从上半篇改编的听力理解题，看看你能不能在耳朵里直接锁定正确信息！",
+       "pause": {
+        "id": "t1_p1",
+        "t": "c",
+        "say": "Aunque vimos a nuestro vecino Pablo frente a la librería, no quisimos contarle nada porque nunca guarda un secreto.",
+        "q": "听力理解：请听上面这句录音，为什么露西娅和迭戈没有把惊喜计划告诉邻居巴勃罗？",
+        "o": [
+         "因为巴勃罗从来藏不住秘密（nunca guarda un secreto），所以他们不想告诉他任何事。",
+         "因为巴勃罗那天没有出门，他们根本没有在书店门口看见他。",
+         "因为巴勃罗已经替他们买了那个黑色的包送给妈妈。",
+         "因为他们忘了带钱，最后没有买下那本摄影集。"
+        ],
+        "a": 0,
+        "why": [
+         "正确！录音明确说 vimos a nuestro vecino Pablo（看见了邻居），但 no quisimos contarle nada porque nunca guarda un secreto（因为从来守不住秘密）。",
+         "错。录音前半句清楚说到 aunque vimos a nuestro vecino Pablo frente a la librería，说明确实在书店前看见他了。",
+         "错。录音里没有提到巴勃罗买黑色包，买包只是露西娅和哥哥最初放弃的想法。",
+         "错。录音焦点在于为何不对巴勃罗透露秘密，并未提及忘带钱或没买书。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，我刚才读到「para no enseñárselo a mamá」，既然前面已经有了 se，为什么后面还要再写一次 a mamá 呀？这不是重复了吗？』」问得太到位了！这就是咱们第三课讲过的「se 的句尾消歧功能」！因为 se 既可以指给妈妈（a mamá），也可以指给爸爸（a papá）、给巴勃罗（a Pablo）甚至给他们（a ellos）。前一句刚刚才提过邻居 Pablo，如果这里只说 para no enseñárselo，读者可能会恍惚一下：到底是不给巴勃罗看，还是不给妈妈看？所以作者在句尾顺手补上 a mamá，一下子就把对象钉得清清楚楚，既地道又严谨！",
+       "note": "精读阅读策略「代词追踪画线法」：读 A2 及以上长度的西班牙语故事时，如果句子里连续出现 lo、la、le、se lo、comprarle、enseñárselo 这类代词，不要跳过或者凭感觉硬猜，最省力也最有效的办法是在脑子里做「两步追踪」——第一步看「性数」：碰到 lo / la / los / las，立刻往前翻找性数一致的名词（比如看到 lo compramos，往上一行一扫就锁定了阳性单数 un libro）；第二步看「动作方向」：碰到 le / les 或双代词里的 se，立刻问自己「这个动作是给谁、问谁、告诉谁、不让谁看？」（比如 enseñárselo 里的 se 对应句尾的 a mamá，preguntamos 前面的 le 对应 a la dependienta）。只要每读一段故事都用这招顺一遍，你读长文章的速度和准确率都会肉眼可见地往上走。另外还要特别留心前半篇里出现的时态配合：故事交代背景状态（比如妈妈本来就有三个包、巴勃罗平时话太多）用的是现在时或未完成时，而推动剧情一步步向前走的关键动作（给哥哥打电话、走进书店、问女店员价格、买下摄影集、把包裹藏进衣柜）全都是干脆利落的简单过去时。把代词指代和过去时态这两条线拧在一起读，你会发现西班牙语叙事文的脉络其实非常清楚，每一个看似短小的代词背后都藏着前文已经交代好的具体人物或物件，完全不会让人摸不着头脑。"
+      },
+      {
+       "say": "上半篇小结三句口诀：人名直宾加个 a，重复 le 先把路引；介词不定只后粘，双尾重音别忘点；遇到 se 时找线索，句尾补谁一眼明。准备好了吗？下半篇周六晚上的生日派对马上开场！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t1_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "根据上半篇精读内容，句子「así que lo compramos enseguida」里的 lo 和「le saludó desde la esquina」里的 le 分别指代什么？",
+       "o": [
+        "lo 指代那本旧摄影集（un libro de fotografía antigua）；le 指代邻居巴勃罗（nuestro vecino Pablo，西班牙规范 leísmo）。",
+        "lo 指代那个黑色的包（un bolso negro）；le 指代女店员（la dependienta）。",
+        "lo 指代衣柜（mi armario）；le 指代妈妈（mi madre）。",
+        "lo 指代价格（el precio）；le 指代哥哥迭戈（Diego）。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！前文刚提到 vimos un libro precioso de fotografía antigua，因此 lo compramos 指买下那本书；后文 vio a nuestro vecino Pablo... le saludó 里的 le 是规范 leísmo，指代邻居巴勃罗。",
+        "错。黑色包在前面已经被否决了，没有买；且打招呼的对象是书店外的邻居巴勃罗，不是店员。",
+        "错。衣柜和妈妈都是后文藏包裹时的内容，并非这两处代词的指代对象。",
+        "错。价格不是被「买下」的对象，迭戈是打招呼的主语而非宾语。"
+       ]
+      },
+      {
+       "id": "t1_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把上半篇里的句子「no quiso decirle nada」改写成代词「前置」的等价表达（只填动词短语中的两个词，用空格隔开）：\nNo _______ _______ decir nada de la sorpresa.",
+       "a": [
+        "le quiso"
+       ],
+       "e": "querer + 不定式属于双轨自由结构，可以把后粘在 decir 末尾的 le 前置到变位动词 quiso 之前，写作 No le quiso decir nada，否定词 no 依然站在最前面。"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "精读下半篇《El regalo de cumpleaños》：派对惊喜与感动瞬间",
+     "beats": [
+      {
+       "say": "礼物藏进了衣柜，邻居也被稳妥地蒙在了鼓里，终于迎来了周六晚上妈妈的生日晚餐！下半篇的代词密度更高，尤其是双代词前置、副动词后粘标重音、以及对话里的一问一答人称翻转，几乎把咱们整个第六单元的精华浓缩在了短短一百词里。请集中注意力，一口气把下半篇读完，感受一家人拆礼物的温暖画面！"
+      },
+      {
+       "say": "【精读原文 · 下半篇】\n«El sábado por la noche, papá preparó una cena deliciosa y yo hice una tarta de limón. Mientras estábamos cenando, mamá nos preguntó qué planes teníamos para el domingo, pero nosotros solo sonreíamos. Después del postre, Diego fue a mi habitación a buscar el regalo y volvió trayéndolo detrás de la espalda. — ¡Feliz cumpleaños, mamá! Te lo hemos elegido entre los dos — le dije mientras se lo daba. Al abrir el paquete, mamá se emocionó muchísimo. — ¡Qué maravilla! Hace meses que quería tener este libro — exclamó, y nos abrazó a los dos. — ¿Os importa si lo hojeo ahora mismo? — preguntó feliz. — Claro que no, mamá, ¡es todo tuyo! — le respondimos riendo.»"
+      },
+      {
+       "say": "是不是读得心里暖洋洋的？咱们接着用放大镜把下半篇里六个最出彩的代词高光点全部拆解透彻！第一处「volvió trayéndolo detrás de la espalda（他把礼物藏在背后拿着走了回来）」，副动词 trayendo（来自不规则动词 traer 的副动词）后面只粘了一个代词 lo，但因为副动词原重音就在倒数第二音节，粘上 lo 后立刻推到了倒数第三音节，所以必须在 é 上准确标出重音符号 trayéndolo！第二处「Te lo hemos elegido entre los dos（这是我们俩一起给你挑的）」，现在完成时 hemos elegido 不能拆开，双代词 te lo（给你＋它）整体稳居助动词 hemos 前面。第三处「le dije mientras se lo daba（我一边把礼物递给她一边对她说）」，一句话里两次精妙对比：前半句 le dije 只有间接宾语所以保持 le 不变；后半句 se lo daba 同时出现「给她」和「把礼物」，触发 L 撞 L 变身成 se lo！第四处「nos abrazó a los dos（她拥抱了我们俩）」，用 a los dos 加强复指。第五处「¿Os importa si lo hojeo ahora mismo?（你们介意我现在就翻翻它吗？）」，妈妈用的是西班牙亲切复数 os（对你们俩），导入动词 importar（介意/要紧）接间接宾语，后面用 lo 回指那本摄影集。下面这十四条拆解句，带你把下半篇每个细节吃干榨净。",
+       "ex": [
+        [
+         "mamá nos preguntó qué planes teníamos",
+         "妈妈问我们周日有什么计划",
+         "preguntar 的听众是间接宾语，用 nos（问我们）"
+        ],
+        [
+         "fue a mi habitación a buscar el regalo",
+         "去我房间拿礼物",
+         "ir a + 地点 + a + 不定式（去做某事）的自然衔接"
+        ],
+        [
+         "volvió trayéndolo detrás de la espalda",
+         "把礼物藏在背后拿着走了回来",
+         "副动词 trayendo + 1 个代词 lo，必须补标重音 trayéndolo"
+        ],
+        [
+         "Te lo hemos elegido entre los dos.",
+         "这是我们俩一起给你挑的。",
+         "现在完成时不可拆开，双代词 te lo 整体置于 hemos 前"
+        ],
+        [
+         "le dije mientras se lo daba",
+         "我一边把它递给她一边对她说",
+         "单代词用 le dije；双代词 L 撞 L 变身用 se lo daba"
+        ],
+        [
+         "Al abrir el paquete, mamá se emocionó.",
+         "一打开包裹，妈妈激动坏了。",
+         "al + 不定式表示「一……就……」，emocionarse 为自复动词"
+        ],
+        [
+         "Hace meses que quería tener este libro.",
+         "好几个月前我就想拥有这本书了。",
+         "hace + 时间 + que + 过去未完成时，表示当时已持续很久"
+        ],
+        [
+         "nos abrazó a los dos",
+         "拥抱了我们两个人",
+         "直接宾语代词 nos 搭配 a los dos 强调复指「我们俩」"
+        ],
+        [
+         "¿Os importa si lo hojeo ahora mismo?",
+         "你们介意我现在就翻翻它吗？",
+         "importar 接间接宾语 os；hojear（翻阅）接阳性直宾 lo"
+        ],
+        [
+         "le respondimos riendo",
+         "我们笑着回答她",
+         "responder a alguien（回答某人）接间接宾语 le"
+        ],
+        [
+         "Estoy envolviéndoselo con papel azul.",
+         "我正在用蓝色包装纸给她包这个礼物。",
+         "副动词 + 双代词，必标重音 envolviéndoselo（亦可前置 Se lo estoy envolviendo）"
+        ],
+        [
+         "¿Me lo dejas ver un segundo?",
+         "能给我看一眼它吗？",
+         "双代词 me lo 整体前置，等价于 ¿Dejas vérmelo un segundo?"
+        ],
+        [
+         "Se la vamos a regalar el sábado.",
+         "我们打算周六把（那条围巾）送给她。",
+         "ir a + 不定式双代词整体前置，等价于 Vamos a regalársela"
+        ],
+        [
+         "Ya te las he guardado en el cajón.",
+         "我已经帮你把它们收进抽屉里了。",
+         "现在完成时只能整体前置，不能写成 *He guardádotelas"
+        ]
+       ],
+       "bad": [
+        [
+         "*Diego volvió trayendolo detrás de la espalda.",
+         "Diego volvió trayéndolo detrás de la espalda.",
+         "副动词 trayendo 粘上代词 lo 后重音推至倒数第三音节，必须标出重音符号 é，不能漏写。"
+        ],
+        [
+         "*Hemos te lo elegido entre los dos.",
+         "Te lo hemos elegido entre los dos.",
+         "现在完成时的助动词 hemos 和过去分词 elegido 不能被代词拆开，双代词 te lo 必须整体放在 hemos 之前。"
+        ],
+        [
+         "*Le dije «¡Feliz cumpleaños!» mientras le lo daba.",
+         "Le dije «¡Feliz cumpleaños!» mientras se lo daba.",
+         "第三人称间接宾语 le 遇上直接宾语 lo 时，不能连用 *le lo，必须把 le 变身为 se，写作 se lo daba。"
+        ],
+        [
+         "*¿Os importa si le hojeo ahora mismo?（指代书 el libro）",
+         "¿Os importa si lo hojeo ahora mismo?",
+         "el libro 是无生命物品，不能使用不规范的指物 leísmo *le，必须用直接宾语代词 lo。"
+        ]
+       ]
+      },
+      {
+       "say": "下半篇六个代词高光点全部拆解完毕！下面请听一段根据下半篇改编的母语对话录音，测试你在真实语速下捕捉双代词和人物关系的能力。",
+       "pause": {
+        "id": "t2_p1",
+        "t": "c",
+        "say": "Cuando Diego entró en el comedor trayéndolo detrás de la espalda, mamá no imaginaba nada; al verlo, se emocionó mucho y nos dio un abrazo enorme.",
+        "q": "听力理解：请听上面这句录音，下面哪一项完全符合录音描述的细节？",
+        "o": [
+         "迭戈把礼物藏在背后走进餐厅时，妈妈完全没想到；一看见礼物，她非常激动，给了我们一个大大的拥抱。",
+         "迭戈走进餐厅前就把礼物提前寄给了妈妈，所以妈妈拆开时一点也不意外。",
+         "妈妈一看见蛋糕就哭了，但忘记拥抱迭戈和露西娅。",
+         "迭戈把礼物弄丢在了餐厅里，后来大家一起帮他找了回来。"
+        ],
+        "a": 0,
+        "why": [
+         "正确！trayéndolo detrás de la espalda（藏在背后拿着）、no imaginaba nada（完全没想到）、al verlo se emocionó mucho（一看见它就非常激动）和 nos dio un abrazo enorme（给了我们大大的拥抱）全部精准对应。",
+         "错。录音明确说妈妈当时 no imaginaba nada（毫不知情），礼物是迭戈藏在背后拿进来的。",
+         "错。录音说的是 al verlo（看见礼物）和 nos dio un abrazo enorme（给了我们大拥抱），并非看见蛋糕或忘记拥抱。",
+         "错。录音里没有任何关于弄丢礼物的情节。"
+        ]
+       }
+      },
+      {
+       "say": "「你可能会问：『老师，刚才故事里出现了「Al abrir el paquete（一打开包裹）」和录音里的「al verlo（一看见它）」，这个 al + 不定式结构里的代词是不是也不能前置呀？』」答对了，举一反三的能力太棒啦！因为 al 本质上是介词 a + 定冠词 el 缩合而成的介词短语，它后面紧跟着动词原形（abrir / ver），前面并没有一个可以贴代词的变位动词，所以代词只能乖乖粘在不定式尾巴后面——al verlo（一看见他/它）、al decírselo（一告诉他/她这件事）、al comprármelo（一给我买下它）。你看，咱们第四课学的「介词 + 不定式只后粘」规律，在这里又一次完美生效！",
+       "note": "整篇故事《El regalo de cumpleaños》结构复盘与写作借鉴：这篇大约 220 词的短文其实是一份非常标准的 A2 叙事高分模板，你可以把它的「三幕结构」直接搬进自己的日记和作文里——第一幕「缘起与挑选（周四）」：交代谁的生日、原本想买什么（pensamos en comprarle...）、最后发现了什么好东西、用 lo / la 回指礼物；第二幕「保密小插曲（路上与家里）」：遇到一位朋友或邻居，制造一点「藏礼物、不剧透」的小悬念（no quiso decirle nada / para no enseñárselo a...）；第三幕「揭晓与感动（周六晚上）」：用副动词带代词描写出场画面（trayéndolo detrás de la espalda），配上一句带双代词的直接引语（Te lo hemos elegido entre los dos），最后写收礼人的惊喜反应。只要套用这个清晰的三幕骨架，再自然嵌入三到四个代词组合，你的西班牙语故事立刻就会生动饱满起来。同时别忘了，在写对话引语时，西班牙语和中文一样要跟着说话人的视角完成人称翻转：叙述者对读者说「我把礼物递给她（se lo daba）」时用第三人称，但一旦张口直接对妈妈说话，就必须翻转成第二人称「这是我们俩给你挑的（Te lo hemos elegido）」；同样地，妈妈开口反问两个孩子时，在西班牙语境里就会自然用上亲切的复数「你们介意吗（¿Os importa...?）」。平时多朗读这种带直接引语的小故事，把叙述视角和对话视角分开来体会，你的口语和写作表达都会变得非常地道自然。最后不妨闭上眼睛回放一遍露西娅和迭戈给妈妈送礼物的全过程，试着用自己的话把整个故事简短复述出来，检验一下这些代词是否真正成了你张口就来的工具。"
+      },
+      {
+       "say": "下半篇小结三句口诀：副动粘尾必标重，trayéndolo 记牢靠；完成双词全前置，hemos 之前放 te lo；单用 le 与双用 se，真实语境全贯通。接下来咱们用一张单元全景地图，把整个 2-6 单元五课语法和本篇故事一一对应起来！"
+      }
+     ],
+     "check": [
+      {
+       "id": "t2_c1",
+       "t": "c",
+       "ev": "B",
+       "q": "根据下半篇内容与语法规则，关于「Te lo hemos elegido entre los dos」和「le dije mientras se lo daba」，下列说法哪一项完全正确？",
+       "o": [
+        "两句里的 lo 都指代那本摄影集；第一句因现在完成时必须前置 te lo，第二句 le dije 为单代词不变身，se lo daba 因 L 撞 L 变身。",
+        "第一句的 te lo 可以拆开改写成 *Hemos elegido telo；第二句的 se lo 是自复动词用法。",
+        "第一句的 te 指代哥哥迭戈；第二句的 le 和 se 都指代爸爸。",
+        "两句里的 lo 都是中性代词，分别指代晚餐和柠檬蛋糕。"
+       ],
+       "a": 0,
+       "why": [
+        "正确！两句的 lo 均回指那本摄影集（el libro）；现在完成时不可拆开所以 te lo 整体前置，单间接宾语 le dije 保持 le，双代词 le + lo 触发变身成 se lo daba。",
+        "错。过去分词后面不能粘代词，不能写成 *Hemos elegido telo；且 se lo daba 里的 se 是 le 变身而来，并非自复代词。",
+        "错。这两句话都是对妈妈说的、把礼物递给妈妈的场景，因此 te、le、se 全部指向妈妈。",
+        "错。lo 明确指代的是他们两人一起挑选并递给妈妈的那本摄影集（un libro）。"
+       ]
+      },
+      {
+       "id": "t2_c2",
+       "t": "f",
+       "ev": "B",
+       "q": "把下半篇里的句子改写成括号指定的新形式（用斜杠隔开两空）：\n1) 原句：Diego volvió trayéndolo detrás de la espalda. → 若把礼物换成「鲜花（las flores）」：Diego volvió _______ detrás de la espalda.\n2) 原句：Te lo hemos elegido entre los dos. → 若把礼物换成「鲜花（las flores）」：_______ _______ hemos elegido entre los dos.",
+       "a": [
+        "trayéndolas / Te las",
+        "trayéndolas, Te las"
+       ],
+       "e": "las flores 是阴性复数名词，对应直接宾语代词 las：第 1 空副动词后粘写作 trayéndolas（保留重音 é）；第 2 空现在完成时整体前置写作 Te las。"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照",
+     "beats": [
+      {
+       "say": "读完完整的《El regalo de cumpleaños》，你有没有一种「哇，原来前面五节课学过的所有规则，全都在一篇短短的日常故事里自然出现了」的畅快感？语法从来不是为了做选择题而存在的，它就是母语者每天讲故事、传信息、省力气时用到的工具。下面这张单元收官全景地图，帮你把故事里的原句和整个 2-6 单元前五课的核心知识点一一精准连线。"
+      },
+      {
+       "say": "请顺着表格的五行从上往下逐一核对，看看哪一个知识点你已经完全融会贯通，哪一个还想再多留心两眼，随后咱们就进入包含听写在内的综合收官演练！",
+       "table": {
+        "h": [
+         "第六单元课次与核心语法",
+         "《生日礼物》课文原句示范",
+         "实战避坑核心口令"
+        ],
+        "r": [
+         [
+          "L1 直接宾语代词与指人前置词 a",
+          "llamé a Diego / vio a nuestro vecino / lo compramos",
+          "具体人直宾必加 a；物品不加 a；代词按性数 lo/la/los/las"
+         ],
+         [
+          "L2 间接宾语代词与重复的 le",
+          "Le preguntamos el precio a la dependienta. / nos pareció",
+          "接收者不分男女用 le/les；后有 a+人名时动词前常复指 le"
+         ],
+         [
+          "L3 双代词排班与 le/les → se",
+          "Te lo hemos elegido. / mientras se lo daba",
+          "人前物后莫颠倒；L 撞 L 必变 se（无 *ses）；句尾可补 a 谁消歧"
+         ],
+         [
+          "L4 代词站位与粘尾重音",
+          "prepararle / para no enseñárselo / trayéndolo",
+          "原形单省双必标；副动单双全要标；完成只前、介词只后"
+         ],
+         [
+          "L5 leísmo 与地区差别认读",
+          "vio a nuestro vecino Pablo... le saludó",
+          "马德里男单指人常见 leísmo，认懂等价 lo；自己输出守通用标准"
+         ]
+        ]
+       },
+       "pause": {
+        "id": "t3_p1",
+        "t": "c",
+        "q": "单元全景验收：下面哪一句话同时把指人前置词 a、双代词变身 se 以及副动词粘尾重音三项规则全部用对？",
+        "o": [
+         "Llamé a mi hermana ayer y ahora mismo estoy preparándoselo con mucha ilusión.",
+         "Llamé mi hermana ayer y ahora mismo estoy preparándoselo con mucha ilusión.",
+         "Llamé a mi hermana ayer y ahora mismo estoy preparandoselo con mucha ilusión.",
+         "Llamé a mi hermana ayer y ahora mismo estoy preparándolelo con mucha ilusión."
+        ],
+        "a": 0,
+        "why": [
+         "正确！llamé a mi hermana 用对了指人前置词 a，副动词 preparándoselo 同时用对了 le 变 se（selo）与副动词粘尾重音 á。",
+         "错。mi hermana 是具体人物作直接宾语，漏掉了必须加上的指人前置词 a。",
+         "错。副动词 preparando 粘上双代词 selo 后，漏掉了必须标注的重音符号 á。",
+         "错。西班牙语禁止 *le lo 连用，必须把 le 变身为 se，写作 preparándoselo。"
+        ]
+       }
+      },
+      {
+       "say": "整张第六单元代词全景地图已经清晰铺开在眼前，现在就用下面的综合听力、精听听写、改写和原创故事写作，给「宾格与与格代词」单元画上一个漂亮的句号！",
+       "note": "第六单元结语与下一单元预告：恭喜你一路闯关走到 2-6 单元的收官之战！在西班牙语 A2 学习曲线里，「宾格与与格代词」向来是拉开流利度差距的分水岭——过去你可能只能把同一个名词一遍遍重复（compré un libro y di el libro a mi madre），而从今天起，你已经能够像母语者一样轻巧自然地把它们压成 lo compramos、se lo daba、para no enseñárselo、Te lo hemos elegido。平时巩固这一单元最好的办法，就是每周挑一篇 150–200 词的西班牙语小故事，一边听音频一边圈出所有的 lo / la / le / se，顺手口头说出它指代什么。完成本课综合训练后，下一单元（2-7 单元）我们将开启西班牙语另一大经典高频主题——「por、para 与常用介词」，帮你把方向、原因、目的、时间与空间表达彻底理顺！趁着此刻全单元的代词规则都在脑海里热乎着，先稳稳拿下下面这组收官练习吧。"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "c",
+     "ev": "B",
+     "say": "Le compramos unas entradas de teatro a mi abuela, pero todavía no se las hemos dado porque queremos dárselas el domingo.",
+     "q": "综合听力选意：请听上面这句录音，选出对句中三处代词（Le / se las / dárselas）指代与位置分析完全正确的一项。",
+     "o": [
+      "三处都涉及给奶奶（mi abuela）送戏票（unas entradas，阴性复数）：Le 是重复间宾，se las 在完成时前置，dárselas 在不定式后粘并标重音。",
+      "三处都涉及给爷爷买电影票（阳性单数），其中 dárselas 的重音符号是多余的。",
+      "录音说他们上周日已经把戏票送给奶奶了，且 se las 表示奶奶自己买了票。",
+      "录音中的 Le 是不规范的指物 leísmo，应该改成 Las compramos。"
+     ],
+     "a": 0,
+     "why": [
+      "正确！unas entradas 是阴性复数（las），mi abuela 是间宾（le），因此有重复 Le compramos、现在完成时前置 se las hemos dado 以及不定式双尾标重音 dárselas。",
+      "错。录音中明确说是 unas entradas de teatro a mi abuela（给奶奶的戏票），且不定式粘双代词必须标重音 á。",
+      "错。todavía no se las hemos dado 表示「还没给」，queremos dárselas el domingo 表示「打算周日给」。",
+      "错。Le compramos... a mi abuela 是标准的重复间接宾语用法，并非指物 leísmo。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "dict",
+     "ev": "B",
+     "say": "Le compramos un libro a mamá y voy a dárselo esta noche.",
+     "q": "精听听写：请仔细听上面这句西班牙语录音，一字不差地写出完整句子（注意首字母大写、重音符号 mamá / dárselo 以及句末句号）。",
+     "a": "Le compramos un libro a mamá y voy a dárselo esta noche.",
+     "e": "重点核对四处细节：1）句首重复的间接宾语 Le；2）带重音符号的 mamá；3）不定式 dar 后粘双代词 se lo 必须标重音写作 dárselo；4）句末句号。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "rw",
+     "ev": "B",
+     "q": "综合改写：把下面两句重复啰嗦的句子，用双代词和代词后粘改写得更地道简洁（第一句用双代词整体前置，第二句用副动词后粘连写并标重音）：\n1) Ya he devuelto las llaves a Carlos. → 用双代词替换 las llaves 和 a Carlos。\n2) Estoy preparando la sorpresa ahora mismo. → 把 la sorpresa 换成代词粘在 preparando 后面。",
+     "a": [
+      "1) Ya se las he devuelto. 2) Estoy preparándola ahora mismo.",
+      "Ya se las he devuelto. Estoy preparándola ahora mismo."
+     ],
+     "e": "第 1 句 las llaves（阴性复数 → las）+ a Carlos（le → se），现在完成时只能整体前置写作 Ya se las he devuelto；第 2 句 la sorpresa（阴性单数 → la）粘在副动词后必须标重音，写作 Estoy preparándola ahora mismo。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "free",
+     "ev": "B",
+     "q": "课文续写微段落：假如周日早上，邻居巴勃罗（Pablo）在楼道里碰见了妈妈，问她昨天生日过得怎么样。请用西班牙语写 3–4 句简短对话（约 40–55 词），让妈妈兴高采烈地向巴勃罗炫耀露西娅和迭戈送她的摄影集，要求对话里至少用上 2 处本单元学过的代词结构（例如 me lo regalaron / estoy leyéndolo / se lo agradezco 等）。",
+     "hint": "可参考开头：— ¡Hola, Ana! ¿Qué tal tu cumpleaños ayer? — ¡Fenomenal, Pablo! Lucía y Diego me regalaron un libro precioso de fotografía. Me lo dieron después de cenar y ahora mismo estoy leyéndolo...",
+     "rubric": [
+      "对话自然衔接课文剧情，长度约 40–55 词，语气生动符合邻里寒暄场景",
+      "至少准确使用 2 处本单元代词结构（双代词、副动词/不定式后粘重音或重复 le）",
+      "人称变位、标点（¿ ¡）和重音符号准确无误"
+     ]
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "t": "free",
+     "ev": "C",
+     "say": "¿Cuándo fue la última vez que le preparaste un regalo o una sorpresa a alguien importante para ti? Cuéntame qué compraste, dónde lo escondiste y cómo se lo diste.",
+     "q": "听题口语微叙述（约 40–50 秒）：请听上面老师的西班牙语提问，然后用西班牙语口头讲述一次你给家人或朋友准备礼物或惊喜的真实（或虚构）小故事，回答你买了什么、藏在哪里或怎么准备的，以及最后是怎么送给对方的。",
+     "hint": "可参考骨架：El mes pasado fue el cumpleaños de mi mejor amiga y quise prepararle una sorpresa. Le compré... Lo escondí en... Al final, se lo di después de cenar y le gustó muchísimo.",
+     "rubric": [
+      "紧扣录音中的三个问题（买了什么、如何准备/藏匿、如何送出），叙事完整连贯",
+      "自然融入至少 3 处不同功能的代词（如指人 a、单代词 lo/la/le、双代词 se lo/la 或后粘形式）",
+      "过去时态（简单过去时与过去未完成时）切换基本合理，表达清楚流畅"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "ev": "C",
+     "n": 4,
+     "q": "单元综合写作：仿照课文《El regalo de cumpleaños》的三幕结构，写一篇 65–85 词的西班牙语小故事《一份难忘的礼物》（Un regalo inolvidable），讲述你（或你和家人/朋友一起）为某人准备并送出礼物的过程。要求严格使用泛西语通用标准，并至少包含以下 4 项要素：\n1）1 处指人前置词 a（如 llamé a... / vi a...）；\n2）1 处「重复的 le / les」（如 Le compré... a...）；\n3）1 处双代词（如 se lo / se la / te lo，含至少 1 次 L 撞 L 变身）；\n4）1 处不定式或副动词后粘代词（如 prepararle / dárselo / envolviéndolo，注意重音符号）。",
+     "hint": "可参考开头：El mes pasado fue el cumpleaños de mi padre y mi hermana y yo quisimos prepararle una cena sorpresa. Primero llamé a mi tío para pedirle ayuda. Luego le compramos un reloj clásico y lo escondimos en mi cuarto para no enseñárselo antes de tiempo...",
+     "rubric": [
+      "词数在 65–85 词之间，包含「挑选礼物—保密准备—送出与反应」三幕完整情节",
+      "准确涵盖全部 4 项语法要素（指人 a、重复 le/les、双代词变身 se、不定式/副动词后粘及正确重音符号）",
+      "坚持泛西语通用标准，零指物 leísmo 与 laísmo/loísmo 错误，时态与重音符号准确"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "ev": "C",
+     "of": "o1",
+     "q": "单元终极自查与定稿：请把你刚写好的《一份难忘的礼物》逐项过一遍「第六单元五关体检」——1）指人直宾有没有漏写 a？2）重复 le / les 单复数对不对？3）双代词是不是人前物后、le/les 遇 L 有没有变成 se？4）后粘在不定式双代词或副动词尾巴上的重音符号（á/é/í）有没有漏点？5）给女性送礼物时有没有守住 le、避免 laísmo？修改润色后提交最终版。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "say": "Compré unas flores para regalárselas a mi abuela, y ahora estoy llevándoselas a su casa.",
+     "q": "结课听力验收 1：请听上面这句录音，选出拼写、代词变身和重音符号全部与录音一致的书面原句。",
+     "o": [
+      "Compré unas flores para regalárselas a mi abuela, y ahora estoy llevándoselas a su casa.",
+      "Compré unas flores para regalarselas a mi abuela, y ahora estoy llevandoselas a su casa.",
+      "Compré unas flores para regalárlelas a mi abuela, y ahora estoy llevándolelas a su casa.",
+      "Compré unas flores para se las regalar a mi abuela, y ahora estoy se las llevando a su casa."
+     ],
+     "a": 0,
+     "why": [
+      "正确！介词 para + 不定式双代词后粘并标重音 regalárselas，副动词双代词后粘并标重音 llevándoselas，且 le 遇 las 正确变身为 se。",
+      "错。regalarselas 和 llevandoselas 两处都漏掉了必须标注的重音符号 á。",
+      "错。西班牙语禁止 *le las 连用，必须把 le 变身为 se，写作 regalárselas 和 llevándoselas。",
+      "错。介词 para 与不定式之间不能插入代词，estoy 与副动词之间也不能夹塞代词。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "f",
+     "ev": "C",
+     "q": "结课综合验收 2：把下面两句中的括号成分替换为最地道的代词形式（用斜杠隔开两空）：\n1) ¿Ya has enviado (las fotos a tus padres)? — Sí, ya _______ _______ he enviado.\n2) Quiero (dar el paquete a Marta) hoy. → 采用后粘连写：Quiero _______ hoy.",
+     "a": [
+      "se las / dárselo",
+      "se las, dárselo"
+     ],
+     "e": "第 1 空 tus padres（les → se）+ las fotos（las），现在完成时前置写作 se las；第 2 空 Marta（le → se）+ el paquete（lo），后粘在不定式 dar 后面并补重音写作 dárselo。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "c",
+     "ev": "C",
+     "q": "结课综合验收 3：下面四句话综合考查了第六单元全部五课核心考点，哪一句完全规范、零任何语法或重音错误？",
+     "o": [
+      "Ayer vi a mi amigo Mateo, le conté la noticia y prometí enviársela por escrito hoy.",
+      "Ayer vi mi amigo Mateo, le conté la noticia y prometí enviarsela por escrito hoy.",
+      "Ayer vi a mi amigo Mateo, lo conté la noticia y prometí se la enviar por escrito hoy.",
+      "Ayer vi a mi amigo Mateo, le conté la noticia y se prometí enviarla por escrito hoy."
+     ],
+     "a": 0,
+     "why": [
+      "正确！vi a mi amigo Mateo 用对指人 a，le conté la noticia 用对间接宾语 le，prometí enviársela 用对不定式双代词变身 se 与重音符号 á。",
+      "错。vi mi amigo 漏掉了指人前置词 a，且 enviarsela 漏掉了必须标出的重音符号 á。",
+      "错。*lo conté 属于不规范的 loísmo（应为 le conté），且 prometí 与不定式夹缝中不能插塞 se la。",
+      "错。*se prometí enviarla 把双代词 se la 劈成了一前一后，严重违反双代词整体绑定规则。"
+     ]
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "id": "r1_1",
+      "t": "c",
+      "say": "Escondí el regalo en el armario para no enseñárselo a mamá antes del sábado.",
+      "q": "次日听力复习 1：请听上面这句课文原句，为什么这里必须把 se lo 粘在 enseñar 后面并写重音符号？",
+      "o": [
+       "因为前面有介词 para，代词只能粘在不定式尾巴后面；且粘了 2 个代词推至倒数第三音节，必须标重音 enseñárselo。",
+       "因为这是一个现在完成时句子，代词必须粘在过去分词后面。",
+       "因为只要句子里出现否定词 no，代词就一律只能粘在动词后面。",
+       "因为 enseñar 是一个不规则副动词，所以后面必须加重音符号。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段：介词 + 不定式仅限后粘，粘 2 个代词必标 á / é / í。",
+       "错。enseñar 是动词原形（不定式），并非现在完成时过去分词。回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段。",
+       "错。否定词 no 与是否后粘无关，真正决定只能后粘的是介词 para。回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段。",
+       "错。enseñar 是规则不定式而非副动词，标重音是因为粘了两个代词。回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段。"
+      ]
+     },
+     {
+      "id": "r1_2",
+      "t": "f",
+      "q": "次日复习 2：补全课文里的经典双代词与副动词句（每空填一个词，用斜杠隔开）：\n1) Diego volvió _______ (traer + lo) detrás de la espalda.\n2) — ¡Feliz cumpleaños, mamá! _______ _______ hemos elegido entre los dos.",
+      "a": [
+       "trayéndolo / Te lo",
+       "trayéndolo, Te lo"
+      ],
+      "e": "第 1 空 traer 的副动词 trayendo 后粘代词 lo 必须标重音 trayéndolo；第 2 空现在完成时双代词整体前置 Te lo。回看「精读下半篇《El regalo de cumpleaños》：派对惊喜与感动瞬间」第 3 段。"
+     },
+     {
+      "id": "r1_3",
+      "t": "c",
+      "q": "次日复习 3：在课文「le dije mientras se lo daba」里，为什么前半句用 le，后半句却变成了 se？",
+      "o": [
+       "因为前半句没有直接宾语代词，单兵出场保持 le；后半句 le 遇上 lo 发生 L 撞 L，必须变身为 se。",
+       "因为前半句是在跟妈妈说话，后半句换成了跟爸爸说话。",
+       "因为 decir 永远不能接双代词，而 dar 永远不能接 le。",
+       "因为后半句是西班牙规范 leísmo，所以把 le 改成了 se。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！回看「精读下半篇《El regalo de cumpleaños》：派对惊喜与感动瞬间」第 3 段：只有第三人称 le/les 紧跟 lo/la/los/las 时才变身为 se。",
+       "错。两半句的对象都是妈妈，变身完全由是否紧跟直接宾语代词 lo 决定。回看「精读下半篇《El regalo de cumpleaños》：派对惊喜与感动瞬间」第 3 段。",
+       "错。decir 同样可以接双代词（se lo dije），dar 单兵出场也可以用 le（le di el libro）。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。",
+       "错。leísmo 是用 le 代替 lo，而这里是双代词语音变身 le → se，两者概念不同。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "id": "r2_1",
+      "t": "c",
+      "q": "一周复习 1：下面四句中，哪一句准确还原了第六单元的全部代词规范（无遗漏、无错位、无漏重音）？",
+      "o": [
+       "Le compré una novela a mi hermana y voy a dársela mañana después de comer.",
+       "La compré una novela a mi hermana y voy a dársela mañana después de comer.",
+       "Le compré una novela a mi hermana y voy a darsela mañana después de comer.",
+       "Le compré una novela a mi hermana y se voy a darla mañana después de comer."
+      ],
+      "a": 0,
+      "why": [
+       "正确！重复间接宾语 Le compré... a mi hermana 规范，ir a + 不定式双代词后粘 dársela 变身和重音全对。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。",
+       "错。前半句用 *La compré 给妹妹买书属于不规范的 laísmo，应为 Le compré。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。",
+       "错。后半句 dársela 漏掉了必须标注的重音符号 á。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。",
+       "错。*se voy a darla 把双代词劈成了一前一后，违反整体绑定原则。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。"
+      ]
+     },
+     {
+      "id": "r2_2",
+      "t": "rw",
+      "q": "一周复习 2：把下面两句中的错误全部修正为完全规范的泛西语标准句子：\n«Llamé mi primo ayer y le di los boletos. Hoy estoy buscandolos otra vez.»",
+      "a": [
+       "Llamé a mi primo ayer y le di los boletos. Hoy estoy buscándolos otra vez.",
+       "Llamé a mi primo ayer y le di los boletos. Hoy los estoy buscando otra vez."
+      ],
+      "e": "第一处 mi primo 是具体人作直接宾语，须补上指人前置词 a（Llamé a mi primo）；第二处副动词 buscando 后粘代词 los 必须标重音写作 buscándolos（或整体前置 los estoy buscando）。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。"
+     },
+     {
+      "id": "r2_3",
+      "t": "c",
+      "q": "一周复习 3：课文上半篇写到「vio a nuestro vecino Pablo frente a la tienda; le saludó desde la esquina」，如果把这句改写成拉丁美洲最常见的通用标准，应该怎么改？",
+      "o": [
+       "把 le saludó 改成 lo saludó，其余部分（包括 vio a nuestro vecino Pablo）保持不变。",
+       "把 vio a nuestro vecino Pablo 里的 a 删掉，把 le saludó 改成 se saludó。",
+       "把 le saludó 改成 la saludó，因为 tienda 是阴性名词。",
+       "把 le saludó 改成 les saludó，因为前面提到了两个主角。"
+      ],
+      "a": 0,
+      "why": [
+       "正确！Pablo 是男性单数直接宾语，西班牙常说规范 leísmo le saludó，拉美通用标准用 lo saludó，指人前置词 a 各地统一保留。回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段。",
+       "错。指人前置词 a 是全西语世界通用规范不能删，且打招呼的对象是邻居不是反身动作，不能用 *se saludó。回看「单元收官地图：故事《生日礼物》× 第六单元五课语法全景对照」第 2 段。",
+       "错。打招呼的对象是邻居巴勃罗（男性），不是商店 la tienda。回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段。",
+       "错。被问候的邻居巴勃罗是一个人，不能用复数 *les。回看「精读上半篇《El regalo de cumpleaños》：找礼物与秘密分工」第 3 段。"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

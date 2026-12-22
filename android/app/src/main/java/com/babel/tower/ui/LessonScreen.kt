@@ -48,10 +48,12 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.widthIn
@@ -60,88 +62,62 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
-import com.babel.tower.data.Lesson
+import com.babel.core.Answer
+import com.babel.core.Cta
+import com.babel.core.Grader
+import com.babel.core.LessonDoc
+import com.babel.core.LessonResult
+import com.babel.core.Line
+import com.babel.core.QType
+import com.babel.core.Question
+import com.babel.core.Step
+import com.babel.core.stripHtml
+import com.babel.tower.data.LessonSession
 import com.babel.tower.data.Sound
 import com.babel.tower.data.UnitInfo
-import com.babel.tower.data.arr
-import com.babel.tower.data.int
-import com.babel.tower.data.normFill
-import com.babel.tower.data.normOrder
-import com.babel.tower.data.normTranslate
-import com.babel.tower.data.obj
-import com.babel.tower.data.rows
-import com.babel.tower.data.s
-import com.babel.tower.data.str
-import com.babel.tower.data.strList
-import com.babel.tower.data.stripHtml
 import kotlinx.coroutines.launch
-import kotlinx.serialization.json.JsonObject
 
-/** Answer state of one page; kept for the whole lesson so paging back shows what was answered. */
-class StepUi {
-    var choice by mutableIntStateOf(-1)
-    var text by mutableStateOf("")
-    var submitted by mutableStateOf(false)
-    var correct by mutableStateOf<Boolean?>(null)
-    var hint by mutableStateOf<String?>(null)
-    var showZh by mutableStateOf(false)
-    val order = mutableStateListOf<Int>()
-    val checks = mutableStateListOf<Boolean>()
-    /** Where the answer was given on the screen (px): its brick flies up from here. */
-    var at: androidx.compose.ui.geometry.Rect? = null
-}
-
-private val INPUT = setOf("f", "rw", "tr", "dict", "free", "write", "o")
-private val CHOICE = setOf("c")
-
-/** The part of a step that asks something: the step itself, or a teach step's embedded `ask`. */
-fun questionOf(step: JsonObject): JsonObject? = when (step.s("t")) {
-    in CHOICE, in INPUT -> step
-    "teach" -> step.obj("ask")
-    else -> null
-}
-
-private fun regexes(q: JsonObject, key: String, label: String): List<Pair<Regex?, String>> =
-    q.arr(key)?.mapNotNull { e ->
-        val o = e as? JsonObject ?: return@mapNotNull null
-        val re = o.s("re")?.let { runCatching { Regex(it) }.getOrNull() }
-        re to (o.s(label) ?: "")
-    } ?: emptyList()
-
-fun evaluate(q: JsonObject, s: StepUi) {
-    val t = q.s("t")
-    val text = if (t == "o") orderText(q, s) else s.text.trim()
-    val answers = q["a"].strList()
-    val needs = regexes(q, "need", "label")
-    s.checks.clear()
-    s.checks.addAll(needs.map { it.first?.containsMatchIn(text) ?: false })
-    s.correct = when (t) {
-        "f" -> answers.any { normFill(it) == normFill(text) }
-        "o" -> normOrder(text) == normOrder(q.s("a").orEmpty())
-        "free", "write" -> s.checks.all { it }
-        "dict" -> answers.any { normTranslate(it) == normTranslate(text) }
-        else -> answers.any { normTranslate(it) == normTranslate(text) } || (needs.isNotEmpty() && s.checks.all { it })
-    }
-    s.hint = if (s.correct == true) null else regexes(q, "errs", "hint").firstOrNull { it.first?.containsMatchIn(text) == true }?.second
-    s.submitted = true
-}
-
-private fun orderText(q: JsonObject, s: StepUi): String {
-    val pieces = q["p"].strList()
-    return s.order.joinToString(" ") { pieces.getOrElse(it) { "" } }
-}
-
-fun needsAnswer(q: JsonObject?, s: StepUi) = q != null && !s.submitted
-
+/**
+ * A lesson, page by page. What comes next, what counts as right and what is asked again is [LessonSession]'s business;
+ * this only draws it. [startPage] and [preset] are for tests and previews.
+ */
 @Composable
 fun LessonScreen(
-    model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int = 0,
-    exitOnly: Boolean = false, onExitQuiz: () -> Unit = {}, onRestart: () -> Unit = {}, preset: Lesson? = null,
+    model: AppModel, unit: UnitInfo, index: Int, onClose: () -> Unit, onFinish: (LessonDoc, LessonResult?) -> Unit, startPage: Int = -1,
+    exitOnly: Boolean = false, onExitQuiz: () -> Unit = {}, onRestart: () -> Unit = {}, preset: LessonDoc? = null,
 ) {
-    var lesson by remember { mutableStateOf(preset) }
-    LaunchedEffect(unit.id, index) { if (preset == null) lesson = model.repo.loadUnit(unit)?.lessons?.getOrNull(index) }
-    val l = lesson
-    // the storey this lesson builds, close up, behind the page: the course of bricks grows as the lesson goes on
+    var session by remember { mutableStateOf(preset?.let { model.begin(it, exitOnly).apply { if (startPage >= 0) jump(startPage) } }) }
+    var missing by remember { mutableStateOf(false) }
+    LaunchedEffect(unit.id, index) {
+        if (preset != null) return@LaunchedEffect
+        val l = model.repo.lesson(model.lessonId(unit, index))
+        if (l == null) missing = true else session = model.begin(l, exitOnly).apply { if (startPage >= 0) jump(startPage) }
+    }
+    LessonStage(model, unit, session, if (missing) "这一课还在写" else "正在搬砖…") { s, world ->
+        LessonBody(model, unit, s, false, onClose, onFinish, onRestart, world)
+    }
+}
+
+/** 旧课回顾: the next-day and next-week questions of lessons already laid, as one short run at the storey they built. */
+@Composable
+fun RecallScreen(model: AppModel, onClose: () -> Unit) {
+    val lang = model.progress.lang
+    var recall by remember { mutableStateOf<RecallSession?>(null) }
+    var result by remember { mutableStateOf<LessonResult?>(null) }
+    LaunchedEffect(Unit) { recall = model.recall(lang); if (recall == null) onClose() }
+    val unit = remember {
+        val from = model.progress.dueRecalls(lang).firstOrNull()?.lesson?.substringBeforeLast('.')
+        model.units(lang).firstOrNull { it.id == from } ?: model.next(lang)?.first ?: model.units(lang).lastOrNull()
+    } ?: return
+    LessonStage(model, unit, recall?.session, "正在搬砖…") { s, world ->
+        LessonBody(model, unit, s, true, onClose, { _, r -> recall?.finish(); result = r; if (r == null) onClose() }, {}, world)
+    }
+    result?.let { r -> RecallResult(r, onClose) }
+}
+
+/** The storey this lesson builds, close up, behind the page: the course of bricks grows as the lesson goes on. */
+@Composable
+private fun LessonStage(model: AppModel, unit: UnitInfo, session: LessonSession?, waiting: String, content: @Composable (LessonSession, TowerWorld) -> Unit) {
     val world = rememberWorld()
     remember(world) { world.site = true; world.anchor = 46.0; world.set(stageFor(model, unit.lang, model.progress.done, focus = unit)); 0 }
     val top = WindowInsets.safeDrawing.getTop(LocalDensity.current)
@@ -149,125 +125,128 @@ fun LessonScreen(
         val wu = constraints.maxWidth / 195f
         LaunchedEffect(top, wu) { world.anchor = 66.0 + top / wu; world.ceiling = 50.0 + top / wu; world.focus() }
         TowerScene(world)
-        if (l == null) {
-            Text("正在搬砖…", style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
-        } else {
-            LessonBody(model, unit, l, onClose, onFinish, startPage, exitOnly, onExitQuiz, onRestart, world)
-        }
+        if (session == null) Text(waiting, style = pixelStyle(14f, Color.White, shadow = true), modifier = Modifier.align(Alignment.Center))
+        else content(session, world)
     }
 }
 
+/** The main button while a lecture waits for an answer: it takes the learner to the question. */
+const val TO_QUESTION = "去答题 ↓"
+
 @Composable
 private fun LessonBody(
-    model: AppModel, unit: UnitInfo, lesson: Lesson, onClose: () -> Unit, onFinish: (Lesson) -> Unit, startPage: Int,
-    exitOnly: Boolean, onExitQuiz: () -> Unit, onRestart: () -> Unit, world: TowerWorld,
+    model: AppModel, unit: UnitInfo, ses: LessonSession, recall: Boolean, onClose: () -> Unit, onFinish: (LessonDoc, LessonResult?) -> Unit,
+    onRestart: () -> Unit, world: TowerWorld,
 ) {
     val sfx = LocalSfx.current
-    val steps = remember(lesson.id, exitOnly) {
-        val all = lesson.raw.arr("steps")?.mapNotNull { it as? JsonObject }.orEmpty()
-        if (!exitOnly) all else all.filter { it.s("sec") == "exit" }.ifEmpty { all.filter { questionOf(it) != null }.takeLast(5) }
-    }
-    var result by remember { mutableStateOf<Pair<Int, Int>?>(null) }
-    val states = remember(lesson.id) { List(steps.size) { StepUi() } }
-    var page by remember(lesson.id) { mutableIntStateOf(startPage.coerceIn(0, maxOf(0, steps.size - 1))) }
+    val lesson = ses.lesson
+    val lang = unit.lang
     var skipAsk by remember { mutableStateOf(false) }
     var menu by remember { mutableStateOf(false) }
-    val lang = unit.lang
-    // the teacher's lectures (v3 `lecture`, or old `teach` steps read as short lectures) and the 讲义 reader over them
-    val lectures = remember(lesson.id, exitOnly) { steps.map { if (exitOnly) null else lectureOf(it) } }
-    val lectureUis = remember(lesson.id) { List(steps.size) { LectureUi() } }
-    val lecturePages = lectures.indices.filter { lectures[it] != null }
+    var tested by remember { mutableStateOf<LessonResult?>(null) }
+    /** The 讲义 reader over the lesson's lectures: which one is open. */
     var notes by remember { mutableStateOf<Int?>(null) }
-    if (steps.isEmpty()) {
+    val here = ses.page
+    if (here == null) {
         Text("这一课还没有内容。", style = pixelStyle(14f, Color.White, shadow = true)); return
     }
-    val step = steps[page]
-    val st = states[page]
-    val q = if (lectures[page] != null) null else questionOf(step)
+    val step = here.step
+    val pages = ses.pages
+    val page = ses.pageIndex
+    val q = (step as? Step.Ask)?.question
+    val given = ses.given(here.key)
+    val ok = given?.verdict?.ok != false
+    val lectures = lesson.lectures
+    val cta = ses.cta
 
-    val units = model.units(lang)
-    val floorIdx = units.indexOfFirst { it.id == unit.id }.coerceAtLeast(0)
     val slot = (lesson.id.substringAfterLast('.').toIntOrNull()?.minus(1) ?: 0).coerceIn(0, 5)
-    val reacted = remember(lesson.id) { HashSet<Int>() }
+    // answered before this screen opened (a lesson gone on with): nobody cheers for those again
+    val reacted = remember(lesson.id) { ses.state.given.keys.toHashSet() }
     // the brick of an answered page lies on the rail once it has landed there
-    val landed = remember(lesson.id) { androidx.compose.runtime.mutableStateListOf<Int>() }
+    val landed = remember(lesson.id) { mutableStateListOf<Int>().apply { addAll(ses.pages.indices.filter { ses.pages[it].key in reacted }) } }
+    // where each answer was given on the screen (px): its brick flies up from there
+    val spots = remember(lesson.id) { HashMap<String, Rect>() }
     val rail = remember { Rail() }
     val fx = LocalFx.current
     val laying = (TowerWorld.BR[lang] ?: TowerWorld.BR.getValue("ja")).map { Color(it) }
     var turn by remember { mutableIntStateOf(0) }
-    var mood by remember { mutableIntStateOf(0) }
-    var moodKey by remember { mutableIntStateOf(0) }
     var streak by remember { mutableIntStateOf(0) }
-    LaunchedEffect(page, st.submitted) {
-        if (q != null && st.submitted && reacted.add(page)) {
-            mood = if (st.correct == true) 1 else 2; moodKey++
-            world.react(st.correct == true)
-            streak = if (st.correct == true) streak + 1 else 0
+    LaunchedEffect(here.key, given != null) {
+        if (q != null && given != null && reacted.add(here.key)) {
+            world.react(ok)
+            streak = if (ok) streak + 1 else 0
             if (streak == 3) sfx?.play(Sound.Combo3) else if (streak == 5) sfx?.play(Sound.Combo5)
-            val at = page; val from = st.at
-            if (st.correct == true && from != null && rail.width > 0) fx.fly(from.center, rail.place(at), laying, wait = 230, w1 = rail.brickWidth()) {
-                landed.add(at); sfx?.play(Sound.Lay, 0.6f); fx.dust(rail.place(at), rail.brickWidth() * fx.u, 6)
-            } else { kotlinx.coroutines.delay(260); landed.add(at) }
+            val from = spots[here.key]
+            if (ok && from != null && rail.width > 0) fx.fly(from.center, rail.place(page), laying, wait = 230, w1 = rail.brickWidth()) {
+                landed.add(page); sfx?.play(Sound.Lay, 0.6f); fx.dust(rail.place(page), rail.brickWidth() * fx.u, 6)
+            } else { kotlinx.coroutines.delay(260); landed.add(page) }
         }
     }
-    val progress = (page + if (q == null || st.submitted) 1 else 0).toFloat() / steps.size
-    LaunchedEffect(progress) { world.build = slot to progress.toDouble() }
+    val progress = ses.fraction
+    // going back over old lessons builds nothing: their storey stands
+    if (!recall) LaunchedEffect(progress) { world.build = slot to progress.toDouble() }
 
     // a lecture on this page (or, from the 讲义 button, one read back): taught in the same panel, beat by beat
     val review = notes != null
-    val lecPage = notes?.let { lecturePages[it] } ?: page
-    val lec = lectures[lecPage]
-    val lui = lectureUis[lecPage]
+    val lec = notes?.let { lectures[it] } ?: step as? Step.Lecture
+    val paper: Step = if (review) lec!! else step
     val lecScroll = rememberScrollState()
-    val toQuestion = androidx.compose.runtime.rememberCoroutineScope()
+    val scope = rememberCoroutineScope()
+    val shown = lec?.let { ses.shown(it) } ?: 0
+    val checking = lec != null && ses.checking(lec)
     // where the panel and each part of the lecture sit, so the next part opens at its first line, not its last
-    var panelY by remember { mutableStateOf(0f) }
-    LaunchedEffect(lecPage, review, lui.shown, lui.phase) {
-        if (lec != null && !review && (lui.shown > 1 || lui.phase == 1)) {
+    val spread = remember(here.key, notes) { Spread() }
+    LaunchedEffect(here.key, review, shown, checking) {
+        if (lec != null && !review && (shown > 1 || checking)) {
             repeat(3) { withFrameNanos { } }
-            val y = lui.tops[if (lui.phase == 1) -1 else lui.shown - 1] ?: return@LaunchedEffect
-            lecScroll.animateScrollTo((lecScroll.value + y - panelY).toInt().coerceAtLeast(0))
+            spread.to(if (checking) "check" else "b${shown - 1}")?.let { lecScroll.animateScrollTo((lecScroll.value + it).coerceAtLeast(0)) }
         }
     }
-    LaunchedEffect(lui.sub.values.count { it.submitted }) {
-        if (lec != null && !review && lui.sub.values.any { it.submitted }) { repeat(3) { withFrameNanos { } }; lecScroll.animateScrollTo(lecScroll.maxValue) }
+    val openGiven = if (lec != null && !review) ses.open.keys.filter { ses.given(it) != null } else emptyList()
+    val seen = remember(here.key) { openGiven.toHashSet() }
+    LaunchedEffect(openGiven.size) {
+        // an answer brings its explanation: pull it into view, but never push the question itself off the top
+        val key = openGiven.firstOrNull { seen.add(it) } ?: return@LaunchedEffect
+        repeat(3) { withFrameNanos { } }
+        lecScroll.animateScrollTo((lecScroll.value + spread.reveal(key)).coerceAtLeast(0))
     }
     // while a long explanation is being read the site draws back to a strip and the page takes the room
-    val reading = lec != null && (review || lui.shown > 1 || lui.phase == 1)
+    val reading = lec != null && (review || shown > 1 || checking)
     val sky by animateFloatAsState(if (reading) 38f else 70f, tween(420), label = "sky")
     val anchor0 = remember { world.anchor }
     LaunchedEffect(reading) { world.anchor = anchor0 - if (reading) 32 else 0; world.refocus() }
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
-        // close, the lesson's sign and the skip brick over the sky; the storey shows through below them
+        // close, the lesson's sign and the menu over the sky; the storey shows through below them
         Row(Modifier.fillMaxWidth().padding(start = up(5), end = up(5), top = up(5)), verticalAlignment = Alignment.Top) {
             PixelButton(onClose, Modifier.size(up(26), up(27)), pal = Pal.Cream) { PxIcon("x") }
             Spacer(Modifier.width(up(4)))
             Box(Modifier.weight(1f), contentAlignment = Alignment.TopCenter) {
                 Column(Modifier.frame("wood").padding(start = up(7), end = up(7), top = up(3), bottom = up(5)), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(if (exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    Text(notes?.let { "讲义 · ${it + 1}/${lecturePages.size}" } ?: "${page + 1} / ${steps.size}", style = pixelStyle(11f, Color(0xFFFFE6B8), shadow = true))
+                    Text(if (ses.exitOnly) "出口小测 · ${lesson.title}" else lesson.title, style = pixelStyle(13f, Color.White, shadow = true), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(notes?.let { "讲义 · ${it + 1}/${lectures.size}" } ?: "${page + 1} / ${pages.size}", style = pixelStyle(11f, Color(0xFFFFE6B8), shadow = true))
                 }
             }
             Spacer(Modifier.width(up(4)))
-            if (!exitOnly || lecturePages.isNotEmpty()) PixelButton({ menu = true }, Modifier.size(up(26), up(27)).semantics { contentDescription = "菜单" }, pal = Pal.Cream) { PxIcon("menu") }
+            if (!recall && (!ses.exitOnly || lectures.isNotEmpty())) PixelButton({ menu = true }, Modifier.size(up(26), up(27)).semantics { contentDescription = "菜单" }, pal = Pal.Cream) { PxIcon("menu") }
             else Spacer(Modifier.width(up(26)))
         }
         Spacer(Modifier.height(up(3)))
-        StepRail(steps.size, page, lang, { i -> val s = states[i]; when { i >= page && i !in landed -> 0; s.correct == false -> 2; i < page || s.submitted -> 1; else -> 0 } }, rail = rail)
+        StepRail(pages.size, page, lang, { i -> if (i >= page && i !in landed) 0 else ses.mark(i) }, rail = rail)
         // the storey being built shows here; the foreman on it says what this page is about, and reacts
-        LaunchedEffect(page, st.submitted, reading) {
-            val answered = q != null && st.submitted
-            val ok = st.correct == true
+        LaunchedEffect(here.key, given != null, reading) {
+            val open = q != null && !q.type.closed
             val line = when {
-                answered && (q?.s("t") == "free" || q?.s("t") == "write") -> mentorLine(lang, ok, page).first to (if (ok) "要点都写到了！" else "对照要点再看看。")
-                answered -> mentorLine(lang, ok, page)
-                step.s("t") == "teach" || step.s("t") == "lecture" -> (step.s("title") ?: sectionOf(step).label) to ""
-                else -> promptFor(q) to ""
+                given != null && open -> mentorLine(lang, ok, page).first to (if (given.verdict.ok == null) "和参考写法比一比。" else if (ok) "要点都写到了！" else "对照要点再看看。")
+                given != null -> mentorLine(lang, ok, page)
+                step is Step.Lecture -> step.title to ""
+                here.again -> "刚才这题错了，再来一次。" to ""
+                q != null -> LessonSession.prompt(q) to ""
+                else -> "改一改。" to ""
             }
             if (reading) world.hush() else world.foremanSays(line.first, line.second)
         }
         Box(Modifier.fillMaxWidth().height(up(sky)), contentAlignment = Alignment.TopEnd) {
-            if (streak >= 3 && q != null && st.submitted) key(streak) {
+            if (streak >= 3 && q != null && given != null) key(streak) {
                 Row(Modifier.padding(end = up(6), top = up(5)).arrive(0, wait = 420, from = -14f).frame("gold").padding(start = up(6), end = up(7), top = up(4), bottom = up(6)), verticalAlignment = Alignment.CenterVertically) {
                     Flame(); Spacer(Modifier.width(up(3)))
                     Text("连对 $streak", style = pixelStyle(14f, C.Ink))
@@ -275,228 +254,176 @@ private fun LessonBody(
             }
         }
         // a question's sheet is only as tall as it needs to be and sits by the thumb; the site shows above it
-        key(page, notes) { BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.BottomCenter) {
+        key(here.key, notes) { BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.BottomCenter) {
             val least = (maxHeight - up(98)).coerceAtLeast(0.dp)
             Column(Modifier.fillMaxWidth().then(if (lec != null) Modifier.fillMaxHeight() else Modifier.heightIn(min = least)).padding(horizontal = up(4)).frame("cream").padding(start = up(5), end = up(5), top = up(5), bottom = up(7))) {
-                Column(Modifier.fillMaxWidth().onGloballyPositioned { panelY = it.positionInRoot().y }.verticalScroll(if (lec != null) lecScroll else rememberScrollState()).padding(horizontal = up(5))) {
+                Column(Modifier.fillMaxWidth().onGloballyPositioned { spread.top = it.positionInRoot().y; spread.height = it.size.height.toFloat() }.verticalScroll(if (lec != null) lecScroll else rememberScrollState()).padding(horizontal = up(5))) {
                     Spacer(Modifier.height(up(2)))
                     // the sheet stays; what is written on it slides in from the side the page was turned to
-                    Box(Modifier.turnIn(turn)) { SectionWindow(steps[lecPage], lecPage, steps.size) {
-                        if (lec != null) LectureContent(model, lang, lec, lui, review) { world.react(it) }
-                        else StepContent(step, st, states, steps, lang, model)
+                    Box(Modifier.turnIn(turn)) { SectionWindow(paper, if (here.again && !review) "再来一次" else null) {
+                        when (paper) {
+                            is Step.Lecture -> LectureContent(model, lang, paper, ses, review, spread) { world.react(it) }
+                            is Step.Ask -> QuestionView(paper.question, here.key, ses, lang, model) { spots[here.key] = it }
+                            is Step.Revise -> ReviseView(paper, ses)
+                        }
                     } }
                     Spacer(Modifier.height(up(if (lec != null) 6 else 2)))
                 }
             }
         } }
-        val last = page == steps.size - 1
-        val waiting = needsAnswer(q, st)
-        val isChoice = q?.s("t") in CHOICE
-        val canCheck = when {
-            !waiting -> true
-            isChoice -> false
-            q?.s("t") == "o" -> st.order.size == q["p"].strList().size
-            else -> st.text.isNotBlank()
-        }
-        val lecLabel = if (lec != null && !review) lectureLabel(lec, lui, false) else null
-        val nextLabel = when { last && exitOnly -> "交卷"; last -> "砌上这块砖"; else -> "继续" }
+        val last = cta == Cta.Finish
         val advance: () -> Unit = {
-            when {
-                last && exitOnly -> {
-                    val qs = steps.indices.filter { questionOf(steps[it]) != null }
-                    result = qs.count { states[it].correct == true } to qs.size
-                }
-                last -> onFinish(lesson)
-                else -> { turn = 1; page++; sfx?.play(Sound.Step) }
-            }
+            if (!last) { turn = 1; ses.next(); sfx?.play(Sound.Step) }
+            else if (ses.exitOnly) tested = ses.result()
+            else onFinish(lesson, ses.result())
         }
+        val nextLabel = when { !last -> "继续"; ses.exitOnly -> "交卷"; recall -> "验完了"; else -> "砌上这块砖" }
         // the tile takes its verdict first, then the plank with the explanation comes up
-        var verdict by remember(page) { mutableStateOf(st.submitted) }
-        LaunchedEffect(page, st.submitted) { if (st.submitted && !verdict) kotlinx.coroutines.delay(300); verdict = st.submitted }
-        val pending = q != null && st.submitted && !verdict && lec == null && !review
-        if (q != null && st.submitted && verdict && lec == null && !review) {
+        var verdict by remember(here.key) { mutableStateOf(given != null) }
+        LaunchedEffect(here.key, given != null) { if (given != null && !verdict) kotlinx.coroutines.delay(300); verdict = given != null }
+        val asking = q != null && !review
+        if (asking && given != null && verdict) {
             // answered: the verdict rises from the bottom on a green / red plank, with the way on
-            FeedbackSheet(q, st, lang, page, nextLabel, last, advance,
-                onRetry = if (q.s("t") in INPUT && st.correct != true) ({ st.submitted = false; st.hint = null; st.correct = null }) else null)
+            FeedbackSheet(q!!, here.key, ses, lang, page, nextLabel, last, advance)
         } else Row(
             Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(start = up(5), end = up(5), top = up(4), bottom = up(3)),
             horizontalArrangement = Arrangement.spacedBy(up(4)),
         ) {
-            PixelButton({
-                when {
-                    review -> notes = notes!!.let { if (it > 0) it - 1 else null }
-                    lec != null && lectureBack(lui) -> {}
-                    page > 0 -> { turn = -1; page-- }
-                }
-            }, Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = review || page > 0 || (lec != null && (lui.shown > 1 || lui.phase == 1))) {
-                PxIcon("back")
-            }
+            PixelButton({ if (review) notes = notes!!.let { if (it > 0) it - 1 else null } else { turn = -1; ses.back() } },
+                Modifier.width(up(30)).fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream, enabled = review || page > 0) { PxIcon("back") }
             val label = when {
-                review -> if (notes!! + 1 < lecturePages.size) "下一份讲义" else "看完了"
-                lecLabel != null -> lecLabel
-                (waiting || pending) && isChoice -> "选一个答案"
-                waiting || pending -> "检查"
+                review -> if (notes!! + 1 < lectures.size) "下一份讲义" else "看完了"
+                asking && (given != null || cta == Cta.AnswerFirst || cta == Cta.Check) -> if (q?.type == QType.Choice) "选一个答案" else "检查"
+                cta == Cta.NextBeat -> "接着讲 · ${shown + 1}/${lec!!.beats.size}"
+                cta == Cta.ToChecks -> "讲完了 · 考考我"
+                cta == Cta.AnswerFirst -> TO_QUESTION
                 else -> nextLabel
             }
-            val idle = pending || !review && lecLabel == null && !canCheck
+            val idle = asking && (given != null || cta == Cta.AnswerFirst)
             BrickButton(
                 {
                     when {
-                        review -> notes = notes!!.let { if (it + 1 < lecturePages.size) it + 1 else null }
-                        lecLabel == TO_QUESTION -> toQuestion.launch { lecScroll.animateScrollTo(lecScroll.maxValue) }
-                        lecLabel != null -> if (lectureNext(lec!!, lui)) sfx?.play(Sound.Page)
-                        waiting && q != null -> { evaluate(q, st); sfx?.play(if (st.correct == true) Sound.Correct else Sound.Wrong) }
+                        review -> notes = notes!!.let { if (it + 1 < lectures.size) it + 1 else null }
+                        cta == Cta.AnswerFirst -> ses.open.keys.firstOrNull { ses.given(it) == null }?.let(spread::to)?.let { y -> scope.launch { lecScroll.animateScrollTo((lecScroll.value + y).coerceAtLeast(0)) } }
+                        cta == Cta.Check -> { ses.next(); sfx?.play(if (ses.given(here.key)?.verdict?.ok != false) Sound.Correct else Sound.Wrong) }
+                        cta == Cta.NextBeat || cta == Cta.ToChecks -> { ses.next(); sfx?.play(Sound.Page) }
                         else -> advance()
                     }
                 },
-                Modifier.weight(1f).heightIn(min = up(32)), enabled = !idle,
-                frame = if (!review && lecLabel == null && last && !waiting && !pending) "green" else "orange",
+                Modifier.weight(1f).heightIn(min = up(32)), enabled = !idle, frame = if (!review && last && !asking) "green" else "orange",
             ) { Text(label, style = pixelStyle(16f, if (idle) Color(0xFF8A6458) else Color.White, shadow = !idle)) }
         }
     }
     if (menu) LessonMenu(
-        hasNotes = lecturePages.isNotEmpty(), canSkip = !exitOnly,
+        hasNotes = lectures.isNotEmpty(), canSkip = !ses.exitOnly,
         onDismiss = { menu = false },
-        onNotes = { menu = false; notes = lecturePages.indexOfLast { it <= page }.coerceAtLeast(0) },
+        onNotes = { menu = false; notes = lectures.indexOfLast { l -> pages.indexOfFirst { it.step === l } <= page }.coerceAtLeast(0) },
         onSkip = { menu = false; skipAsk = true },
     )
     if (skipAsk) SkipDialog(
         model.sceneBrick(lang),
         onDismiss = { skipAsk = false },
-        onSkip = { skipAsk = false; onFinish(lesson) },
+        onSkip = { skipAsk = false; onFinish(lesson, null) },
         onLater = { skipAsk = false; model.progress.skip(lesson.id); onClose() },
     )
-    result?.let { (ok, n) ->
-        val pass = n == 0 || ok * 5 >= n * 4
-        QuizResult(ok, n, pass, model.sceneBrick(lang), onLay = { onFinish(lesson) }, onLearn = onRestart, onHome = onClose)
-    }
+    tested?.let { r -> QuizResult(r.right, r.total, r.score >= .8, model.sceneBrick(lang), onLay = { onFinish(lesson, r) }, onLearn = onRestart, onHome = onClose) }
+}
+
+/** Where the parts of the page on show sit (px in the window), for scrolling to them. */
+class Spread {
+    var top = 0f
+    var height = 0f
+    private val parts = HashMap<String, Pair<Float, Float>>()
+    /** Marks a part of the page as [name]. */
+    fun mark(name: String) = Modifier.onGloballyPositioned { parts[name] = it.positionInRoot().y.let { y -> y to y + it.size.height } }
+    /** How far to scroll for [name] to start at the top of the panel. */
+    fun to(name: String): Int? = parts[name]?.let { (it.first - top).toInt() }
+    /** How far to scroll for all of [name] to show, or its start if it is too long for that. */
+    fun reveal(name: String): Int = parts[name]?.let { (a, b) -> minOf(maxOf(0f, b - top - height), maxOf(0f, a - top)).toInt() } ?: 0
 }
 
 private data class Sec(val label: String, val color: Color, val light: Color, val dark: Color)
 
-private fun sectionOf(step: JsonObject): Sec {
-    val act = step.s("act") ?: when (step.s("t")) { "teach", "lecture" -> "理解"; else -> "练习" }
-    return when (step.s("sec")) {
+private fun sectionOf(step: Step): Sec {
+    val act = step.label.ifEmpty { if (step is Step.Lecture) "理解" else "练习" }
+    return when (step.section) {
         "retrieve" -> Sec(act, Color(0xFF4F7BD8), Color(0xFF86A8F0), Color(0xFF2E54A8))
         "input" -> Sec(act, Color(0xFF4FA85A), Color(0xFF8FE08A), Color(0xFF2E7A3E))
-        "notice" -> Sec(act, Color(0xFFE8922E), Color(0xFFFFC46A), Color(0xFFB0641A))
+        "teach" -> Sec(act, Color(0xFFE8922E), Color(0xFFFFC46A), Color(0xFFB0641A))
         "practice" -> Sec(act, Color(0xFFD9504A), Color(0xFFFF8A7A), Color(0xFF9A2E34))
         "output" -> Sec(act, Color(0xFF8A5AC8), Color(0xFFB892F0), Color(0xFF5E3A96))
         else -> Sec(act, Color(0xFF9A6038), Color(0xFFC98A4E), Color(0xFF6A3E22))
     }
 }
 
-/** The step under a coloured tag naming its section, with the page count and the scene line. */
+/** The step under a coloured tag naming its section, with the scene line. */
 @Composable
-private fun SectionWindow(step: JsonObject, page: Int, total: Int, content: @Composable ColumnScope.() -> Unit) {
+private fun SectionWindow(step: Step, tag: String?, content: @Composable ColumnScope.() -> Unit) {
     val sec = sectionOf(step)
+    val scene = when (step) { is Step.Ask -> step.question.scene; is Step.Revise -> step.scene; else -> "" }
     Column(Modifier.fillMaxWidth()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.pixelNote(sec.color, C.Out).padding(start = up(4), end = up(4), top = up(1), bottom = up(1))) {
-                Text(sec.label, style = pixelStyle(12f, Color.White, shadow = true))
+                Text(tag ?: sec.label, style = pixelStyle(12f, Color.White, shadow = true))
             }
-            step.s("ctx")?.let {
+            if (scene.isNotEmpty() && scene.length <= 26) {
                 Spacer(Modifier.width(up(4)))
-                Text(it, style = pixelStyle(11f, C.Sub), maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                Text(rich(scene), style = pixelStyle(11f, C.Sub), modifier = Modifier.weight(1f))
             }
         }
+        if (scene.length > 26) Text(rich(scene), style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(3)))
         Spacer(Modifier.height(up(5)))
         content()
     }
 }
 
 @Composable
-private fun Lines(lines: List<List<String>>, st: StepUi, lang: String, model: AppModel) {
+private fun Lines(lines: List<Line>, lang: String, voice: String, model: AppModel) {
+    var showZh by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxWidth().pixelNote().padding(horizontal = up(5), vertical = up(4))) {
-        lines.forEach { row ->
-            val target = row.getOrElse(0) { "" }
-            val zh = row.getOrElse(1) { "" }
+        lines.forEach { l ->
+            if (l.text.isBlank()) { Spacer(Modifier.height(up(4))); return@forEach }
             Row(Modifier.padding(vertical = up(1)), verticalAlignment = Alignment.Top) {
-                SpeakButton { model.speaker.say(target, lang) }
+                SpeakButton { model.speaker.say(l.text, lang, voice) }
                 Spacer(Modifier.width(up(4)))
                 Column(Modifier.weight(1f).padding(top = up(1))) {
-                    Text(rich(target), style = bodyStyle(16f))
-                    if (st.showZh && zh.isNotBlank()) Text(rich(zh), style = bodyStyle(12f, C.Sub))
+                    if (l.who.isNotEmpty()) Text(l.who, style = pixelStyle(11f, C.Sub))
+                    Text(rich(l.text), style = bodyStyle(16f))
+                    if (showZh && l.zh.isNotBlank()) Text(rich(l.zh), style = bodyStyle(12f, C.Sub))
                 }
             }
         }
-        if (lines.any { it.size > 1 && it[1].isNotBlank() }) {
-            Text(
-                if (st.showZh) "收起译文" else "看译文",
-                style = pixelStyle(11f, C.Sub), modifier = Modifier.clickable { st.showZh = !st.showZh }.padding(top = up(2)),
-            )
+        if (lines.any { it.zh.isNotBlank() }) {
+            Text(if (showZh) "收起译文" else "看译文", style = pixelStyle(11f, C.Sub), modifier = Modifier.clickable { showZh = !showZh }.padding(top = up(2)))
         }
     }
     Spacer(Modifier.height(up(5)))
 }
 
+/** Going back over one's own text: the checklist, and the text itself to be changed. */
 @Composable
-private fun StepContent(step: JsonObject, st: StepUi, states: List<StepUi>, steps: List<JsonObject>, lang: String, model: AppModel) {
-    val t = step.s("t")
-    step["lines"].rows().takeIf { it.isNotEmpty() }?.let { Lines(it, st, lang, model) }
-    when (t) {
-        "teach" -> {
-            step["body"].strList().forEach { Text(rich(it), style = bodyStyle(15f), modifier = Modifier.padding(bottom = up(4))) }
-            val ex = step["ex"].rows() + step["ex2"].rows()
-            if (ex.isNotEmpty()) {
-                Spacer(Modifier.height(up(2)))
-                Heading("例句")
-                ex.forEach { row ->
-                    Row(Modifier.padding(vertical = up(2)), verticalAlignment = Alignment.Top) {
-                        SpeakButton { model.speaker.say(row.getOrElse(0) { "" }, lang) }
-                        Spacer(Modifier.width(up(4)))
-                        Column(Modifier.weight(1f).padding(top = up(1))) {
-                            Text(rich(row.getOrElse(0) { "" }), style = bodyStyle(16f))
-                            row.getOrNull(1)?.takeIf { it.isNotBlank() }?.let { Text(rich(it), style = bodyStyle(12f, C.Sub)) }
-                        }
-                    }
-                }
+private fun ReviseView(step: Step.Revise, ses: LessonSession) {
+    if (step.text.isNotEmpty()) { Text(rich(step.text), style = bodyStyle(14f)); Spacer(Modifier.height(up(4))) }
+    val ticks = ses.state.ticks[step.id].orEmpty()
+    step.checks.forEachIndexed { i, c ->
+        Row(Modifier.fillMaxWidth().clickable { ses.tick(step, i) }.padding(vertical = up(1)), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(up(9)).pixelNote(if (i in ticks) Color(0xFF6CCB6A) else Color.White, C.Out), contentAlignment = Alignment.Center) {
+                if (i in ticks) Text("✓", style = pixelStyle(9f, Color.White))
             }
-            val errs = step["err"].rows()
-            if (errs.isNotEmpty()) {
-                Spacer(Modifier.height(up(5)))
-                Heading("常见错误")
-                errs.forEach { e ->
-                    Column(Modifier.fillMaxWidth().padding(vertical = up(2))) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text("✗ " + stripHtml(e.getOrElse(0) { "" }), style = bodyStyle(15f, C.Bad))
-                            Text("  →  ", style = pixelStyle(12f, C.Dash))
-                            Text("✓ " + stripHtml(e.getOrElse(1) { "" }), style = bodyStyle(15f, C.Good))
-                        }
-                        e.getOrNull(2)?.takeIf { it.isNotBlank() }?.let { Text(it, style = bodyStyle(12f, C.Sub)) }
-                    }
-                }
-            }
-            step.obj("ask")?.let { ask ->
-                Spacer(Modifier.height(up(5)))
-                Heading("马上试试")
-                Question(ask, st, lang, model)
-            }
+            Spacer(Modifier.width(up(4)))
+            Text(rich(c), style = bodyStyle(14f), modifier = Modifier.weight(1f))
         }
-        "revise" -> {
-            val of = step.s("of")
-            val srcIdx = steps.indexOfFirst { it.s("id") == of }
-            step.s("ins")?.let { Text(it, style = bodyStyle(14f)); Spacer(Modifier.height(up(4))) }
-            val items = step["check"].strList()
-            if (st.checks.size != items.size) { st.checks.clear(); st.checks.addAll(items.map { false }) }
-            items.forEachIndexed { i, c ->
-                Row(Modifier.fillMaxWidth().clickable { st.checks[i] = !st.checks[i] }.padding(vertical = up(1)), verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.size(up(9)).pixelNote(if (st.checks.getOrElse(i) { false }) Color(0xFF6CCB6A) else Color.White, C.Out), contentAlignment = Alignment.Center) {
-                        if (st.checks.getOrElse(i) { false }) Text("✓", style = pixelStyle(9f, Color.White))
-                    }
-                    Spacer(Modifier.width(up(4)))
-                    Text(c, style = bodyStyle(14f))
-                }
-            }
-            if (srcIdx >= 0) {
-                Spacer(Modifier.height(up(5)))
-                Text("你写的（可以直接改）", style = pixelStyle(11f, C.Sub))
-                Spacer(Modifier.height(up(2)))
-                InputBox(states[srcIdx].text, { states[srcIdx].text = it }, enabled = true, minLines = 4)
-            }
-        }
-        in CHOICE, in INPUT -> Question(step, st, lang, model)
-        else -> Text(stripHtml(step.toString()), style = bodyStyle(13f, C.Sub))
+    }
+    if (step.of != null || step.draft.isNotEmpty()) {
+        Spacer(Modifier.height(up(5)))
+        Text(if (step.draft.isEmpty()) "你写的（可以直接改）" else "把这段改好", style = pixelStyle(11f, C.Sub))
+        Spacer(Modifier.height(up(2)))
+        InputBox(ses.revised(step), { ses.revise(step, it) }, enabled = true, minLines = 4)
+        ses.mistakes(step).forEach { Text("· " + it, style = bodyStyle(13f, C.Bad), modifier = Modifier.padding(top = up(2))) }
+    }
+    if (step.model.isNotEmpty() && step.checks.indices.all { it in ticks }) {
+        Spacer(Modifier.height(up(4)))
+        Column(Modifier.fillMaxWidth().pixelNote().padding(up(4))) { Text("参考写法", style = pixelStyle(11f, C.Sub)); Text(rich(step.model), style = bodyStyle(15f)) }
     }
 }
 
@@ -509,89 +436,87 @@ private fun InputBox(value: String, onChange: (String) -> Unit, enabled: Boolean
     )
 }
 
+private val GAP = Regex("_{2,}|＿{2,}")
+
+/** A question and the place to answer it. [onSpot] hears where on the screen (px) that is, once it is being answered. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-internal fun Question(q: JsonObject, st: StepUi, lang: String, model: AppModel) {
+internal fun QuestionView(q: Question, key: String, ses: LessonSession, lang: String, model: AppModel, onSpot: (Rect) -> Unit = {}) {
     val sfx = LocalSfx.current
-    val t = q.s("t")
-    val voice = q.s("voice")
-    q.s("say")?.takeIf { t != "dict" }?.let { say ->
-        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = up(4))) {
-            SpeakButton { model.speaker.say(say, lang, voice) }
+    val given = ses.given(key)
+    val a = given?.answer ?: ses.draft(key)
+    val done = given != null
+    if (q.lines.isNotEmpty()) Lines(q.lines, lang, q.voice, model)
+    if (q.type == QType.Dictation) {
+        // what is read out: the question's own line if it has one, else the answer itself; it plays once on open
+        val line = q.say.ifEmpty { q.answers.firstOrNull().orEmpty() }
+        LaunchedEffect(line) { if (!done) model.speaker.say(line, lang, q.voice) }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            SpeakButton { model.speaker.say(line, lang, q.voice) }
             Spacer(Modifier.width(up(4)))
-            Text(if (st.submitted) say else "先听，再回答（点喇叭可以重播）", style = bodyStyle(14f, if (st.submitted) C.Ink else C.Sub), modifier = Modifier.weight(1f))
+            Text("听写：听句子，把它写下来", style = pixelStyle(13f), modifier = Modifier.weight(1f))
         }
-        LaunchedEffect(say) { model.speaker.say(say, lang, voice) }
-    }
-    when (t) {
-        "dict" -> {
-            // what is read out: the question's `say` line if it has one, else the answer itself; it plays once on open
-            val line = q.s("say") ?: q.s("a") ?: q["a"].strList().firstOrNull().orEmpty()
-            LaunchedEffect(line) { if (!st.submitted) model.speaker.say(line, lang, voice) }
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                SpeakButton { model.speaker.say(line, lang, voice) }
+        if (q.zh.isNotEmpty()) Text("提示：${q.zh}", style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2)))
+    } else {
+        if (q.say.isNotEmpty()) {
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = up(4))) {
+                SpeakButton { model.speaker.say(q.say, lang, q.voice) }
                 Spacer(Modifier.width(up(4)))
-                Text("听写：听句子，把它写下来", style = pixelStyle(13f), modifier = Modifier.weight(1f))
+                Text(if (done) q.say else "先听，再回答（点喇叭可以重播）", style = bodyStyle(14f, if (done) C.Ink else C.Sub), modifier = Modifier.weight(1f))
             }
-            q.s("zh")?.let { Text("提示：$it", style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2))) }
+            LaunchedEffect(q.say) { if (!done) model.speaker.say(q.say, lang, q.voice) }
         }
-        "tr" -> {
+        if (q.type == QType.Translate) {
             Text("翻译成${com.babel.tower.data.Langs.long(lang)}", style = pixelStyle(11f, C.Sub))
-            Text(q.s("zh").orEmpty(), style = bodyStyle(17f, bold = true))
+            if (q.zh.isNotEmpty()) Text(rich(q.zh), style = bodyStyle(17f, bold = true))
         }
-        "write" -> {
-            Text(rich(q.s("prompt").orEmpty()), style = bodyStyle(15f))
-            val needs = regexes(q, "need", "label")
-            if (needs.isNotEmpty() && !st.submitted) {
-                Spacer(Modifier.height(up(3)))
-                needs.forEach { Text("· ${it.second}", style = bodyStyle(13f, C.Sub)) }
-            }
+        if (q.text.isNotEmpty()) {
+            // what is typed shows in the sentence's own gap
+            var n = 0
+            val text = if (q.type != QType.Fill) q.text else q.text.replace(GAP) { val t = if (q.blanks > 1) a.blanks.getOrNull(n++) else a.text; "<b>${t?.ifBlank { null } ?: "＿＿＿"}</b>" }
+            val size = if (q.type.closed && q.text.length < 80) 17f else 15f
+            Text(rich(text), style = bodyStyle(size, bold = q.type == QType.Choice || q.type == QType.Fill).copy(lineHeight = bodyStyle(size).fontSize * 1.5f))
         }
-        else -> q.s("q")?.let {
-            val gap = if (t == "f" && st.text.isNotBlank()) st.text else "＿＿＿"
-            Text(rich(it.replace(Regex("_{2,}"), "<b>$gap</b>")), style = bodyStyle(17f, bold = t != "rw").copy(lineHeight = bodyStyle(17f).fontSize * 1.5f))
-        }
+        if (q.type != QType.Translate && q.zh.isNotEmpty()) Text(rich(q.zh), style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(1)))
     }
-    q.s("ins")?.let { Text(it, style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2))) }
+    if (q.instruction.isNotEmpty()) Text(rich(q.instruction), style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2)))
+    if (q.hint.isNotEmpty() && !done) Text("提示：${q.hint}", style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2)))
+    if (!q.type.closed && !done) (q.needs.map { it.text } + q.rubric).filter { it.isNotEmpty() }.forEach { Text("· $it", style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(1))) }
     Spacer(Modifier.height(up(5)))
 
-    when (t) {
-        "c" -> {
-            val opts = q["o"].strList()
-            val ans = q.int("a") ?: 0
+    when {
+        q.type == QType.Choice -> {
+            val opts = q.options
             // short answers sit two by two like the words page; long ones are full-width slabs, one under another
             val short = opts.size == 4 && opts.all { stripHtml(it).length <= 9 }
-            val pick = { i: Int, box: androidx.compose.ui.geometry.Rect -> if (!st.submitted) { st.at = box; st.choice = i; st.correct = i == ans; st.submitted = true; sfx?.play(if (i == ans) Sound.Correct else Sound.Wrong) } }
-            val stateOf = { i: Int -> when { !st.submitted -> 0; i == ans -> 1; i == st.choice -> 2; else -> 3 } }
+            val pick = { i: Int, box: Rect -> if (!done) { onSpot(box); sfx?.play(if (ses.choose(key, i) == true) Sound.Correct else Sound.Wrong) } }
+            val stateOf = { i: Int -> when { !done -> 0; i == q.right -> 1; i == a.choice -> 2; else -> 3 } }
             if (short) opts.indices.chunked(2).forEach { row ->
                 Row(Modifier.fillMaxWidth().padding(bottom = up(3)), horizontalArrangement = Arrangement.spacedBy(up(3))) {
-                    row.forEach { i -> OptionTile(opts[i], null, stateOf(i), Modifier.weight(1f).arrive(i, wait = 90), center = true, late = i != st.choice) { pick(i, it) } }
+                    row.forEach { i -> OptionTile(opts[i], null, stateOf(i), Modifier.weight(1f).arrive(i, wait = 90), center = true, late = i != a.choice) { pick(i, it) } }
                 }
             } else opts.forEachIndexed { i, o ->
-                OptionTile(o, "ABCDEF".getOrElse(i) { ' ' }.toString(), stateOf(i), Modifier.fillMaxWidth().padding(bottom = up(3)).arrive(i, wait = 90), center = false, late = i != st.choice) { pick(i, it) }
+                OptionTile(o, "ABCDEF".getOrElse(i) { ' ' }.toString(), stateOf(i), Modifier.fillMaxWidth().padding(bottom = up(3)).arrive(i, wait = 90), center = false, late = i != a.choice) { pick(i, it) }
             }
         }
-        "o" -> {
-            val pieces = q["p"].strList()
-            Column(Modifier.fillMaxWidth().onGloballyPositioned { st.at = it.boundsInRoot() }.heightIn(min = up(20)).pixelNote(Color.White, C.Out).padding(up(4))) {
+        q.type == QType.Order -> {
+            Column(Modifier.fillMaxWidth().onGloballyPositioned { onSpot(it.boundsInRoot()) }.heightIn(min = up(20)).pixelNote(Color.White, C.Out).padding(up(4))) {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalArrangement = Arrangement.spacedBy(up(2))) {
-                    st.order.toList().forEach { idx ->
-                        Chip(pieces.getOrElse(idx) { "" }, Pal.Orange) { if (!st.submitted) st.order.remove(idx) }
-                    }
+                    a.order.forEach { i -> Chip(q.pieces.getOrElse(i) { "" }, Pal.Orange) { ses.type(key, a.copy(order = a.order - i)) } }
                 }
             }
             Spacer(Modifier.height(up(4)))
             FlowRow(horizontalArrangement = Arrangement.spacedBy(up(2)), verticalArrangement = Arrangement.spacedBy(up(2))) {
-                pieces.forEachIndexed { i, p ->
-                    if (i !in st.order) Chip(p, Pal.Cream) { if (!st.submitted) st.order.add(i) }
-                }
+                q.pieces.forEachIndexed { i, p -> if (i !in a.order) Chip(p, Pal.Cream) { ses.type(key, a.copy(order = a.order + i)) } }
             }
         }
-        else -> Box(Modifier.onGloballyPositioned { st.at = it.boundsInRoot() }) {
-            InputBox(
-                st.text, { st.text = it }, enabled = !st.submitted,
-                minLines = if (t == "free" || t == "write") 4 else 2,
-                placeholder = if (t == "f") "填空" else "在这里输入",
+        else -> Column(Modifier.onGloballyPositioned { onSpot(it.boundsInRoot()) }) {
+            if (q.type == QType.Fill && q.blanks > 1) for (i in 0 until q.blanks) {
+                if (i > 0) Spacer(Modifier.height(up(3)))
+                InputBox(a.blanks.getOrElse(i) { "" }, { t -> ses.type(key, Answer(blanks = List(q.blanks) { j -> if (j == i) t else a.blanks.getOrElse(j) { "" } })) }, enabled = !done, placeholder = "第 ${i + 1} 空")
+            } else InputBox(
+                a.text, { ses.type(key, Answer(text = it)) }, enabled = !done,
+                minLines = if (!q.type.closed) 4 else if (q.type == QType.Fill) 1 else 2, placeholder = if (q.type == QType.Fill) "填空" else "在这里输入",
             )
         }
     }
@@ -637,48 +562,60 @@ private fun Chip(text: String, pal: BtnPal, onClick: () -> Unit) {
     }
 }
 
+/** The verdict in a few words. */
+private fun headOf(q: Question, ok: Boolean?, close: Boolean) = when {
+    ok == null -> "写好了，和参考写法比一比"
+    !q.type.closed -> if (ok) "要点都写到了" else "对照要点再看看"
+    ok -> "答对了"
+    q.type == QType.Choice -> "选错了"
+    close -> "差一点点"
+    else -> "还不对"
+}
+
+/** Why an answer was right or wrong, the points it made, and the text to compare it with. [bare]: no box or heading of its own. */
 @Composable
-internal fun Feedback(q: JsonObject, st: StepUi, lang: String, page: Int, onRetry: (() -> Unit)?, bare: Boolean = false) {
-    val t = q.s("t")
-    val ok = st.correct == true
+internal fun Feedback(q: Question, key: String, ses: LessonSession, lang: String, bare: Boolean = false) {
+    val g = ses.given(key) ?: return
+    val v = g.verdict
+    val ok = v.ok != false
+    val open = !q.type.closed
     Column(Modifier.fillMaxWidth()) {
-        val line = if (t == "free" || t == "write") (if (ok) mentorLine(lang, true, page).first to "要点都写到了！" else mentorLine(lang, false, page).first to "对照下面的要点再看看。")
-        else mentorLine(lang, ok, page)
-        Column(if (bare) Modifier.fillMaxWidth() else Modifier.fillMaxWidth().pixelNote(if (ok) Color(0xFFE2F4D8) else Color(0xFFFBE0D8), if (ok) Color(0xFF8CC47E) else Color(0xFFE59A8A)).padding(horizontal = up(5), vertical = up(4))) {
-            val label = if (t == "free" || t == "write") line.second else if (ok) "答对了" else if (t == "c") "选错了" else "还不对"
-            if (!bare) Text(if (ok) "✓ $label" else "✗ $label", style = pixelStyle(13f, if (ok) C.Good else C.Bad))
-            if (t == "c") {
-                val why = q["why"].strList()
-                val ans = q.int("a") ?: 0
-                why.getOrNull(st.choice)?.let { if (!bare) Spacer(Modifier.height(up(2))); Text(rich(it), style = bodyStyle(15f)) }
-                if (!ok) why.getOrNull(ans)?.let { Spacer(Modifier.height(up(2))); Text(rich("正确：$it"), style = bodyStyle(14f, C.Good)) }
-            }
-            st.hint?.let { Spacer(Modifier.height(up(2))); Text(it, style = bodyStyle(14f, C.Bad)) }
+        val right = if (q.type == QType.Choice && !ok) q.why.getOrNull(q.right).orEmpty() else ""
+        if (!bare || v.hint.isNotEmpty() || right.isNotEmpty()) Column(if (bare) Modifier.fillMaxWidth() else Modifier.fillMaxWidth().pixelNote(if (ok) Color(0xFFE2F4D8) else Color(0xFFFBE0D8), if (ok) Color(0xFF8CC47E) else Color(0xFFE59A8A)).padding(horizontal = up(5), vertical = up(4))) {
+            if (!bare) Text((if (ok) "✓ " else "✗ ") + headOf(q, v.ok, v.close), style = pixelStyle(13f, if (ok) C.Good else C.Bad))
+            if (v.hint.isNotEmpty()) { if (!bare) Spacer(Modifier.height(up(2))); Text(rich(v.hint), style = bodyStyle(if (q.type == QType.Choice) 15f else 14f, if (ok || q.type == QType.Choice) C.Ink else C.Bad)) }
+            if (right.isNotEmpty()) { Spacer(Modifier.height(up(2))); Text(rich("正确：$right"), style = bodyStyle(14f, C.Good)) }
         }
-        val needs = regexes(q, "need", "label")
-        if (needs.isNotEmpty() && t != "c" && t != "f") {
-            Spacer(Modifier.height(up(4)))
-            needs.forEachIndexed { i, (_, label) ->
-                val pass = st.checks.getOrElse(i) { false }
-                Text((if (pass) "✓ " else "✗ ") + label, style = bodyStyle(13f, if (pass) C.Good else C.Bad))
-            }
+        if (open || !ok) q.needs.forEachIndexed { i, n ->
+            val pass = v.met.getOrElse(i) { false }
+            if (n.text.isNotEmpty()) Text((if (pass) "✓ " else "✗ ") + n.text, style = bodyStyle(13f, if (pass) C.Good else C.Bad), modifier = Modifier.padding(top = up(2)))
         }
-        val model = q.s("model") ?: if (t != "c" && !ok) (q.s("a") ?: q["a"].strList().firstOrNull()) else null
-        if (model != null) {
+        if (open) q.rubric.forEach { Text("□ $it", style = bodyStyle(13f, C.Sub), modifier = Modifier.padding(top = up(2))) }
+        // a right answer needs no other one next to it, unless it was put differently
+        val model = when {
+            q.type == QType.Choice -> ""
+            open -> q.model
+            !ok -> v.nearest.ifEmpty { q.answers.firstOrNull().orEmpty() }
+            else -> q.model.takeIf { Grader.key(it, q.type, lang) != Grader.key(g.answer.line(q), q.type, lang) }.orEmpty()
+        }
+        if (model.isNotEmpty()) {
             Spacer(Modifier.height(up(4)))
             Column(Modifier.fillMaxWidth().pixelNote().padding(up(4))) {
-                Text(if (q.s("model") != null) "参考写法" else "参考答案", style = pixelStyle(11f, C.Sub))
+                Text(if (open) "参考写法" else if (ok) "也可以这样写" else "参考答案", style = pixelStyle(11f, C.Sub))
                 Text(rich(model), style = bodyStyle(15f))
             }
         }
-        q.s("e")?.let {
-            Spacer(Modifier.height(up(3)))
-            Text(rich(it), style = bodyStyle(13f, C.Sub))
-        }
-        if (onRetry != null) {
-            Spacer(Modifier.height(up(4)))
-            PixelButton(onRetry, Modifier.fillMaxWidth().heightIn(min = up(24)), pal = Pal.Cream) { Text("改一改再交", style = pixelStyle(12f)) }
-        }
+        if (q.explain.isNotEmpty()) { Spacer(Modifier.height(up(3))); Text(rich(q.explain), style = bodyStyle(13f, C.Sub)) }
+        if (!bare && q.type != QType.Choice && !ok) { Spacer(Modifier.height(up(4))); Second(q, key, ses) }
+    }
+}
+
+/** A wrong typed answer: fix it, or say it was right all the same (where the answer list can't know). */
+@Composable
+private fun Second(q: Question, key: String, ses: LessonSession) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(up(3))) {
+        PixelButton({ ses.retry(key) }, Modifier.weight(1f).heightIn(min = up(24)), pal = Pal.Cream) { Text("改一改", style = pixelStyle(12f)) }
+        if (Grader.arguable(q)) PixelButton({ ses.judge(key, true) }, Modifier.weight(1f).heightIn(min = up(24)), pal = Pal.Cream) { Text("我写的也对", style = pixelStyle(12f)) }
     }
 }
 
@@ -689,9 +626,9 @@ private fun Overlay(onDismiss: () -> Unit, content: @Composable ColumnScope.(clo
 
 /** The verdict on an answered page: a green or red plank from the bottom with why, and the button onward. */
 @Composable
-private fun FeedbackSheet(q: JsonObject, st: StepUi, lang: String, page: Int, label: String, last: Boolean, onNext: () -> Unit, onRetry: (() -> Unit)?) {
-    val ok = st.correct == true
-    val t = q.s("t")
+private fun FeedbackSheet(q: Question, key: String, ses: LessonSession, lang: String, page: Int, label: String, last: Boolean, onNext: () -> Unit) {
+    val v = ses.given(key)?.verdict ?: return
+    val ok = v.ok != false
     val rise = remember(page) { androidx.compose.animation.core.Animatable(1f) }
     LaunchedEffect(page) { rise.animateTo(0f, androidx.compose.animation.core.spring(dampingRatio = .74f, stiffness = 480f)) }
     // it grows out of the button's place, pushing the page up as it comes, so nothing jumps
@@ -703,12 +640,7 @@ private fun FeedbackSheet(q: JsonObject, st: StepUi, lang: String, page: Int, la
         }
             .frame(if (ok) "good" else "bad").padding(start = up(8), end = up(8), top = up(6), bottom = up(5)),
     ) {
-        val head = when {
-            t == "free" || t == "write" -> if (ok) "要点都写到了" else "对照要点再看看"
-            ok -> "答对了"
-            t == "c" -> "选错了"
-            else -> "还不对"
-        }
+        val head = headOf(q, v.ok, v.close)
         Row(verticalAlignment = Alignment.CenterVertically) {
             // the verdict is stamped on: a seal that comes down hard
             val stamp = remember(page) { androidx.compose.animation.core.Animatable(0f) }
@@ -725,16 +657,12 @@ private fun FeedbackSheet(q: JsonObject, st: StepUi, lang: String, page: Int, la
         }
         Spacer(Modifier.height(up(3)))
         Column(Modifier.fillMaxWidth().heightIn(max = up(110)).verticalScroll(rememberScrollState())) {
-            Feedback(q, st, lang, page, null, bare = true)
+            Feedback(q, key, ses, lang, bare = true)
         }
         Spacer(Modifier.height(up(5)))
-        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(up(4))) {
-            if (onRetry != null) PixelButton(onRetry, Modifier.fillMaxHeight().heightIn(min = up(30)), pal = Pal.Cream) {
-                Text("改一改", style = pixelStyle(13f), modifier = Modifier.padding(horizontal = up(3)))
-            }
-            BrickButton(onNext, Modifier.weight(1f).heightIn(min = up(32)), frame = if (last || ok) "green" else "orange") {
-                Text(label, style = pixelStyle(16f, Color.White, shadow = true))
-            }
+        if (q.type != QType.Choice && !ok) { Second(q, key, ses); Spacer(Modifier.height(up(4))) }
+        BrickButton(onNext, Modifier.fillMaxWidth().heightIn(min = up(32)), frame = if (last || ok) "green" else "orange") {
+            Text(label, style = pixelStyle(16f, Color.White, shadow = true))
         }
     }
 }
@@ -791,6 +719,18 @@ private fun QuizResult(ok: Int, n: Int, pass: Boolean, bricks: List<Color>, onLa
     }
 }
 
+/** Old lessons gone over: how many still sit, and what happens with the rest. */
+@Composable
+private fun RecallResult(r: LessonResult, onHome: () -> Unit) {
+    Overlay({}) { close ->
+        Text(if (r.score >= .6) "旧砖还结实" else "有几块松了", style = pixelStyle(17f, if (r.score >= .6) C.Good else C.Bad))
+        Spacer(Modifier.height(up(2)))
+        Text("答对 ${r.right} / ${r.total} 题" + if (r.score >= .6) "。" else "，三天后再验一次。", style = bodyStyle(14f))
+        Spacer(Modifier.height(up(7)))
+        BrickButton({ close(onHome) }, Modifier.fillMaxWidth().heightIn(min = up(30))) { Text("回单词页", style = pixelStyle(14f, Color.White, shadow = true)) }
+    }
+}
+
 /** A small grey heading inside the page, with a rule after it. */
 @Composable
 internal fun Heading(text: String) {
@@ -799,16 +739,4 @@ internal fun Heading(text: String) {
         Spacer(Modifier.width(up(3)))
         Box(Modifier.weight(1f).height(up(1)).background(C.PaperEdge))
     }
-}
-
-/** What the mentor says over a question before it is answered. */
-private fun promptFor(q: JsonObject?): String = when (q?.s("t")) {
-    "c" -> "选一个。"
-    "f" -> "把空填上。"
-    "tr" -> "翻译一下。"
-    "dict" -> "听写，写下来。"
-    "o" -> "排一排顺序。"
-    "write", "free" -> "写几句看看。"
-    "rw" -> "改写一下。"
-    else -> "读一读。"
 }

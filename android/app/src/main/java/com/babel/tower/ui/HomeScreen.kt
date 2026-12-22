@@ -44,7 +44,7 @@ fun HomeScreen(model: AppModel, onTab: (Tab) -> Unit, onLesson: (UnitInfo, Int) 
     val lang = p.lang
     val next = model.next(lang)
     var lesson by remember { mutableStateOf<Lesson?>(null) }
-    LaunchedEffect(next) { lesson = next?.let { (u, i) -> model.repo.loadUnit(u)?.lessons?.getOrNull(i) } }
+    LaunchedEffect(next) { lesson = next?.let { (u, i) -> model.repo.loadUnit(u).lessons.getOrNull(i) } }
     val due = p.dueCards(lang).size
     val unit = next?.first
     var menu by remember { mutableStateOf(menuOpen) }

@@ -1,6 +1,8 @@
 package com.babel.tower.ui
 
 import android.content.Context
+import android.os.SystemClock
+import androidx.lifecycle.ViewModel
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.EnterTransition
@@ -23,7 +25,12 @@ import androidx.compose.ui.graphics.Color
 import com.babel.tower.data.Sound
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Text
+import androidx.compose.ui.Alignment
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -37,21 +44,46 @@ import androidx.compose.ui.Modifier
 import com.babel.tower.data.CourseIndex
 import com.babel.tower.data.CourseRepository
 import com.babel.tower.data.Dictionary
-import com.babel.tower.data.Lesson
+import com.babel.core.LessonDoc
+import com.babel.core.LessonResult
+import com.babel.core.Question
+import com.babel.tower.data.ContentDb
+import com.babel.tower.data.LessonSession
+import com.babel.tower.data.Recall
+import com.babel.tower.data.ReviewCard
 import com.babel.tower.data.Progress
 import com.babel.tower.data.Speaker
 import com.babel.tower.data.UnitInfo
 import kotlin.math.max
 
-class AppModel(context: Context) {
-    val repo = CourseRepository(context)
+/** Everything the screens work with; lives as long as the app is on screen, also through rotations. */
+class AppModel(context: Context) : ViewModel() {
+    val content = ContentDb(context)
+    val repo = CourseRepository(content)
     val progress = Progress(context)
-    val dict = Dictionary(context)
+    val dict = Dictionary(content)
     val speaker: Speaker = Speaker(context)
     val sfx = com.babel.tower.data.Sfx(context)
     val music = com.babel.tower.data.Music(context)
     val articles = com.babel.tower.data.Articles(context)
     val books = com.babel.tower.data.Books(context)
+    /** The pages open, the last one on top. */
+    val stack = mutableStateListOf<Route>()
+    /** The lesson being taken, for its clock. */
+    var session: LessonSession? = null
+    /** When the screen was last touched (elapsed ms), and whether the app is in front: study time only runs then. */
+    var touched = SystemClock.elapsedRealtime()
+    var inFront = true
+
+    /** Adds [seconds] of study, unless the phone just lies there. [LessonSession]s keep their own time too. */
+    fun studied(seconds: Int) {
+        if (!inFront || SystemClock.elapsedRealtime() - touched > IDLE) return
+        progress.addTime(progress.lang, seconds)
+        session?.addTime(seconds)
+    }
+
+    override fun onCleared() { speaker.shutdown(); sfx.release(); progress.flush() }
+
     /** A link or file shared to the app from elsewhere, waiting to be imported on the reading page. */
     var incoming by mutableStateOf<Incoming?>(null)
     /** Colours of a language's brick buttons: Japanese vermilion, Spanish terracotta, English navy. */
@@ -62,9 +94,24 @@ class AppModel(context: Context) {
     }
     var index by mutableStateOf<CourseIndex?>(null)
 
+    /** Opens the course (the first start after an update unpacks it, which takes a moment). */
     suspend fun load() {
-        if (index == null) index = repo.index()
+        if (index != null) return
+        try {
+            val i = repo.index()
+            val size = i.langs.values.flatMap { it.units }.associate { it.id to it.n }
+            progress.carryOver(repo.moved()) { size[it] ?: 0 }
+            index = i
+            problem = null
+        } catch (e: java.io.IOException) {
+            android.util.Log.e("babel", "course not unpacked", e)
+            problem = "课程没能解包，多半是手机空间不够。腾出 100 MB 后重新打开就好，学习记录不受影响。"
+        }
     }
+
+    /** Why the course can't be opened, to be told to the learner. */
+    var problem by mutableStateOf<String?>(null)
+        private set
 
     fun units(lang: String = progress.lang): List<UnitInfo> = index?.langs?.get(lang)?.units.orEmpty()
 
@@ -75,7 +122,7 @@ class AppModel(context: Context) {
      * ahead keeps building up there), then any earlier gap; put-off lessons come last.
      */
     fun next(lang: String = progress.lang, done: Set<String> = progress.done): Pair<UnitInfo, Int>? {
-        val all = units(lang).flatMap { u -> (0 until u.n).map { u to it } }
+        val all = units(lang).filter { it.ready }.flatMap { u -> (0 until u.n).map { u to it } }
         val lastId = progress.last[lang]
         val start = all.indexOfFirst { lessonId(it.first, it.second) == lastId }.coerceAtLeast(0)
         fun open(i: Int) = lessonId(all[i].first, all[i].second).let { it !in done && it !in progress.skipped }
@@ -86,22 +133,56 @@ class AppModel(context: Context) {
 
     fun laidCount(lang: String = progress.lang) = units(lang).sumOf { u -> (0 until u.n).count { lessonId(u, it) in progress.done } }
     fun totalCount(lang: String = progress.lang) = units(lang).sumOf { it.n }
+
+    /** The review cards for a finished lesson: its core words, which bring their meaning along. */
+    fun cardsFor(l: LessonDoc): List<ReviewCard> = l.words.map { progress.newCard(l.lang, it.word, l.id, it.reading, it.zh, it.example, it.exampleZh) }
+
+    /** Starts [l], or goes on where it was left. */
+    fun begin(l: LessonDoc, exitOnly: Boolean = false) = LessonSession(l, progress, exitOnly).also { session = it }
+
+    /** Questions of earlier lessons that are due again, about a dozen at a time; null when there are none. */
+    suspend fun recall(lang: String = progress.lang): RecallSession? {
+        val parts = ArrayList<Pair<Recall, List<Question>>>()
+        for (r in progress.dueRecalls(lang)) {
+            if (parts.sumOf { it.second.size } >= 10) break
+            val q = repo.review(r.lesson, r.round)
+            if (q.isEmpty()) progress.drop(r) else parts += r to q
+        }
+        return if (parts.isEmpty()) null else RecallSession(progress, lang, parts).also { session = it.session }
+    }
+
+    private companion object { const val IDLE = 180_000L }
+}
+
+/** A round of old lesson questions; [finish] books the result with each lesson they came from. */
+class RecallSession(private val progress: Progress, lang: String, private val parts: List<Pair<Recall, List<Question>>>) {
+    val session = LessonSession.recall(lang, parts.flatMap { it.second }, progress)
+    fun finish() {
+        var i = 0
+        for ((r, qs) in parts) {
+            val first = qs.map { session.given("q${i++}")?.first }.filterNotNull()
+            progress.recalled(r, if (first.isEmpty()) 1.0 else first.count { it }.toDouble() / first.size)
+        }
+    }
 }
 
 sealed interface Route {
     data class Main(val tab: Tab) : Route
     data class LessonR(val unit: UnitInfo, val index: Int) : Route
-    data class DoneR(val unit: UnitInfo, val lesson: Lesson) : Route
+    data class DoneR(val unit: UnitInfo, val lesson: LessonDoc, val result: LessonResult?) : Route
+    data object RecallR : Route
     data class ReaderR(val id: String) : Route
     data class BookR(val id: String) : Route
     data class ChapterR(val id: String, val i: Int) : Route
     data object DictR : Route
 }
 
+private const val TICK = 5
+
 @Composable
 fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     LaunchedEffect(Unit) { model.load() }
-    val stack = remember { mutableStateListOf(start) }
+    val stack = remember { model.stack.apply { if (isEmpty()) add(start) } }
     val scope = rememberCoroutineScope()
     var busy by remember { mutableStateOf(false) }
     var leaving by remember { mutableStateOf<Route?>(null) }
@@ -148,13 +229,17 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
     BackHandler(stack.size > 1) { back() }
     // something shared to the app (a link, an epub) goes to the reading page, which imports it
     LaunchedEffect(model.incoming) { if (model.incoming != null && stack.last() != Route.Main(Tab.Read)) tab(Tab.Read) }
+    // the study clock runs in lessons, word work and reading
+    val studying = stack.last().let { it is Route.LessonR || it is Route.RecallR || it is Route.ReaderR || it is Route.ChapterR || it == Route.Main(Tab.Review) }
+    LaunchedEffect(studying) { while (studying) { delay(TICK * 1000L); model.studied(TICK) } }
+    LaunchedEffect(stack.last()) { if (stack.last().let { it !is Route.LessonR && it !is Route.RecallR }) model.session = null }
     // music follows the screen: the language's own tune and street sounds at the tower, quieter in lessons
     val here = stack.last()
     val lang = model.progress.lang
     LaunchedEffect(here, lang) {
         when {
             here is Route.Main && (here.tab == Tab.Home || here.tab == Tab.Course) -> model.music.play("home_$lang", if (here.tab == Tab.Home) "day_$lang" else "")
-            here is Route.LessonR -> model.music.play("lesson", quiet = true)
+            here is Route.LessonR || here is Route.RecallR -> model.music.play("lesson", quiet = true)
             here is Route.DoneR -> model.music.play("celebrate")
             here is Route.Main && here.tab == Tab.Review -> model.music.play("review")
             else -> model.music.play("reading", quiet = true)
@@ -168,15 +253,16 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
                         is Route.Main -> when (r.tab) {
                             Tab.Home -> HomeScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
                             Tab.Course -> CourseScreen(model, onTab = ::tab, onLesson = { un, i -> go(Route.LessonR(un, i)) })
-                            Tab.Review -> WordsScreen(model, onTab = ::tab)
+                            Tab.Review -> WordsScreen(model, onTab = ::tab, onRecall = { go(Route.RecallR) })
                             Tab.Read -> ReadScreen(model, onTab = ::tab, onOpen = { go(Route.ReaderR(it)) }, onBook = { go(Route.BookR(it)) }, onChapter = { id, i -> go(Route.ChapterR(id, i)) }, onDict = { go(Route.DictR) })
                         }
                         is Route.LessonR -> LessonScreen(
                             model, r.unit, r.index,
                             onClose = { back() },
-                            onFinish = { lesson -> replace(Route.DoneR(r.unit, lesson)) },
+                            onFinish = { lesson, result -> replace(Route.DoneR(r.unit, lesson, result)) },
                         )
-                        is Route.DoneR -> DoneScreen(model, r.unit, r.lesson, onBack = { home() })
+                        is Route.DoneR -> DoneScreen(model, r.unit, r.lesson, onBack = { home() }, result = r.result)
+                        Route.RecallR -> RecallScreen(model, onClose = { back() })
                         is Route.ReaderR -> ReaderScreen(model, r.id, onBack = { back() })
                         is Route.BookR -> BookScreen(model, r.id, onBack = { back() }, onChapter = { i -> go(Route.ChapterR(r.id, i)) })
                         is Route.ChapterR -> ChapterScreen(model, r.id, r.i, onBack = { back() }, onGo = { i -> replace(Route.ChapterR(r.id, i)) })
@@ -192,13 +278,14 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
             if (l != null) GateSwap(drawer.value, lang = model.progress.lang, label = routeLabel(top), old = content(l), new = content(top))
             else content(top)()
             SideEffect { if (l == null) contents.keys.retainAll(stack.toSet()) }
+            model.problem?.let { Box(Modifier.align(Alignment.Center).padding(up(12)).pixelPanel().padding(up(9))) { Text(it, style = bodyStyle(15f)) } }
         }
     }
 }
 
 /** Sets the art-pixel scale (device px per art px) from the screen width. */
 @Composable
-fun PixelRoot(content: @Composable () -> Unit) {
+fun PixelRoot(content: @Composable BoxScope.() -> Unit) {
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val u = max(1, constraints.maxWidth / 195).toFloat()
         val fx = remember { Fx() }
@@ -211,6 +298,7 @@ fun routeLabel(r: Route): String = when (r) {
     is Route.Main -> when (r.tab) { Tab.Home -> "回到塔下"; Tab.Course -> "课程"; Tab.Review -> "单词"; Tab.Read -> "阅读" }
     is Route.LessonR -> r.unit.title
     is Route.DoneR -> "砌砖"
+    Route.RecallR -> "旧课回顾"
     is Route.ReaderR, is Route.ChapterR -> "阅读"
     is Route.BookR -> "书房"
     Route.DictR -> "词典"
