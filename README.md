@@ -5,9 +5,15 @@ BABEL Language learing app
 
 - [`docs/HANDOFF.md`](docs/HANDOFF.md)：课程编写的工作流程、进度和质量标准（写新单元前先读）。
 - [`curriculum/README.md`](curriculum/README.md)：课纲和单元文件的数据格式。
+- [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md)：安卓 app 用的课程数据库 content.db 怎么编译、长什么样。
 - [`docs/LEXICON.md`](docs/LEXICON.md)：词库扩充（补例句、加新词）的任务说明，可交给 DeepSeek 等做；配套脚本 `tools/deepseek_lexicon.py`、`tools/lexicon_merge.py`。
 - [`docs/QUESTION_BANK.md`](docs/QUESTION_BANK.md)：单元题库（每单元追加练习题）的出题说明，可交给 WorkBuddy / DeepSeek 做；配套脚本 `tools/bank_brief.py`、`tools/bank_merge.py`。
 - [`docs/INTERMISSION_IMPORT.md`](docs/INTERMISSION_IMPORT.md)：幕间休息新闻导入的联动协议。
+
+## 安卓 app
+
+`android/` 里有两个模块：`core` 是纯 Kotlin 的学习算法（课程格式、判题、FSRS 记忆调度、课时流程、日语和西英语词形还原），不依赖安卓，可以在电脑上直接测；`app` 是界面和数据存储。
+打包：`cd android && gradle :app:assembleDebug`，需要 Python 3 和 Android SDK 35。学习记录存在手机的 `babel.db`，课程和词库在只读的 `content.db`。
 
 ## 监工学习计划
 
@@ -18,6 +24,7 @@ BABEL Language learing app
 ## 工具
 
 - `python3 tools/check_curriculum.py`：检查课纲（课时 id、词条与语法课引用、题目格式）。
+- `python3 tools/build_content.py --check`：检查 `curriculum_v3/` 能不能编译进安卓 app（格式见 `docs/CONTENT_FORMAT.md`）。
 - `python3 tools/update_manifest.py`：改了数据文件或 index.html 后运行，重算 `files.json` / `sw.js` 的文件哈希和 BUILD 号，App 版才会更新缓存。
 
 ## 日语词典：导入日中词典
