@@ -1,0 +1,6837 @@
+{
+ "id": "en.4.2",
+ "title": "学术词汇 AWL 二",
+ "goal": "掌握学术分析与论证词汇，能用 preliminary findings suggest that、a subsequent analysis revealed、empirical evidence for、simulate … under、constrain … to、isolate the effect of、attribute … to、can be inferred from … only if、contradicts the claim that 与 the findings can be reconciled once 等句型报告初步与后续发现、模型限制、因果推断及研究分歧。",
+ "lessons": [
+  {
+   "id": "en.4.2.1",
+   "title": "Preliminary Findings and Subsequent Analysis",
+   "goal": "阅读水质过滤项目的阶段性研究简报，能从初步分析记录中选出尚待复核的结果并用 preliminary findings suggest that … 写成保留不确定性的摘要句，用 a subsequent analysis revealed … 说明后续分析补充或修正了哪项发现；用对 initially・uncertain・detailed・noticeable・unlikely・absence。",
+   "pre": [
+    "en.4.1.4：区分统计显著性与实际意义，并结合测量限制解释结果",
+    "en.4.1.5：限定结论适用范围并保留其他解释的可能性"
+   ],
+   "scope": "词只练本课 6 个核心，其余（laboratory・precisely・repeated 等）只要求读懂；要点 B：从初步分析记录中识别尚待复核、样本受限或缺乏对照组的结果，用 preliminary findings suggest that … 写成保留不确定性的摘要句；要点 C：用 a subsequent analysis revealed …（后接 that 从句或名词短语）说明后续分析补充了哪项细节或修正了哪项初步判断。不涉及实验证据与模型模拟（见 en.4.2.2）及因果归因（见 en.4.2.4）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 initially・uncertain・detailed・noticeable・unlikely・absence"
+    },
+    {
+     "id": "B",
+     "can": "从初步分析记录中选出尚待复核的结果，用 preliminary findings suggest that … 写成保留不确定性的摘要句"
+    },
+    {
+     "id": "C",
+     "can": "用 a subsequent analysis revealed … 说明后续分析补充或修正了哪项发现"
+    }
+   ],
+   "core": [
+    "initially",
+    "uncertain",
+    "detailed",
+    "noticeable",
+    "unlikely",
+    "absence"
+   ],
+   "gloss": [
+    "laboratory",
+    "precisely",
+    "repeated"
+   ],
+   "points": [
+    "词：initially（最初：initially reported）・uncertain（不确定的：remains uncertain）・detailed（详细的：a detailed review）・noticeable（明显的：a noticeable drop）・unlikely（不太可能的：unlikely to hold）・absence（缺乏：in the absence of）。",
+    "preliminary findings suggest that …：用于报告尚待复核的初步结果，保留不确定性；findings 为复数，动词用 suggest，不用 prove 或 definitely。",
+    "a subsequent analysis revealed …：用于说明后续分析补充或修正了先前的发现；可接 that 从句或名词短语，单数 analysis 前需加冠词 a/the，reveal 为及物动词，不加 about。",
+    "对比：初步摘要强调“初步迹象显示”（suggest），后续分析强调“进一步核查揭示了新事实或修正了原判断”（revealed）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在学术摘要中，表达“结果与该理论相容，但仍保留其他解释”应选？",
+     "o": [
+      "The results are consistent with the theory.",
+      "The results prove the theory beyond doubt.",
+      "The results exclude all other theories."
+     ],
+     "a": 0,
+     "why": [
+      "对，consistent with 保留其他解释的可能。",
+      "prove 过于绝对。",
+      "exclude 排除了其他解释。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The scope of the findings is ___ to rural clinics.",
+     "a": [
+      "limited"
+     ],
+     "e": "be limited to 表示结论适用范围受限于某对象。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在说明测量限制会影响结果解释时，常用哪个搭配？",
+     "o": [
+      "interpret the data in light of the limitation",
+      "interpret the data by the limitation",
+      "interpret the data to the limitation"
+     ],
+     "a": 0,
+     "why": [
+      "对，interpret X in light of Y。",
+      "介词搭配不对。",
+      "介词搭配不对。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "第一阶段测试中，为什么长期效果仍不确定？",
+     "o": [
+      "样本较小且缺乏对照组",
+      "过滤设备在第四周损坏",
+      "实验室未能记录细菌数量"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文提到样本小且没有对照组。",
+      "文中未提及设备损坏。",
+      "文中记录了细菌数量下降近 40%。"
+     ],
+     "lines": [
+      [
+       "Research Memo: Rural Clinic Water-Filtration Trial (Phase 1)",
+       "研究备忘录：乡村诊所水质过滤试验（第一阶段）"
+      ],
+      [
+       "Preliminary findings suggest that the new filter reduces bacterial counts by nearly 40 percent.",
+       "初步发现显示，新型过滤器可将细菌数量减少近 40%。"
+      ],
+      [
+       "However, the long-term effect remains uncertain because the trial initially covered only twelve clinics without a control group.",
+       "然而，长期效果仍不确定，因为试验最初仅覆盖了 12 家诊所，且没有对照组。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队对首月下降幅度持什么态度？",
+     "o": [
+      "虽然明显，但未经跨季节重复测试前不太可能直接成立",
+      "已经足以推广到全国所有诊所",
+      "完全是记录错误导致的"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说在没有重复测试前不太可能维持。",
+      "原文明确提醒不要过早下结论。",
+      "原文没有说是记录错误。"
+     ],
+     "lines": [
+      [
+       "Laboratory staff observed a noticeable drop in contamination during the first four weeks.",
+       "实验室人员在头四周观察到污染程度明显下降。"
+      ],
+      [
+       "Even so, the team warned that this gain is unlikely to hold without repeated testing across dry and wet seasons.",
+       "即便如此，团队警告称，若不在旱季和雨季进行重复测试，这一改善不太可能持续。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "十二周后的后续分析修正了哪项初步判断？",
+     "o": [
+      "首月下降很大程度上归因于当时缺乏强降雨，而非仅靠过滤器本身",
+      "过滤器实际上增加了细菌数量",
+      "试验诊所的数量其实不止十二家"
+     ],
+     "a": 0,
+     "why": [
+      "对，后续分析指出强降雨的缺失是重要因素。",
+      "原文未说增加细菌数量。",
+      "原文未改变诊所数量。"
+     ],
+     "lines": [
+      [
+       "Research Update: Phase 2 Review (Week 16)",
+       "研究更新：第二阶段复核（第 16 周）"
+      ],
+      [
+       "A subsequent analysis revealed that the initial drop was largely linked to the absence of heavy rainfall in the first month.",
+       "一项后续分析揭示，最初的下降在很大程度上与首月缺乏强降雨有关。"
+      ],
+      [
+       "Once seasonal storms began, bacterial levels rose again in clinics that skipped weekly cleaning.",
+       "一旦季节性暴雨开始，跳过每周清洗的诊所细菌水平再次上升。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "更详细的后续分析还补充了什么发现？",
+     "o": [
+      "只要严格遵守维护周期，过滤器依然表现稳定",
+      "无论是否维护，过滤器都无效",
+      "旱季不需要使用过滤器"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文指出遵循维护计划时过滤效果稳定。",
+      "与原文相反。",
+      "原文未如此说明。"
+     ],
+     "lines": [
+      [
+       "A more detailed subsequent analysis revealed that the filter still performed reliably, precisely when clinics followed the maintenance schedule.",
+       "一项更详细的后续分析揭示，恰好在诊所遵守维护计划时，该过滤器依然表现可靠。"
+      ],
+      [
+       "Therefore, the final report will separate preliminary observations from verified seasonal outcomes.",
+       "因此，最终报告将把初步观察结果与经季节验证的结果区分开来。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "为什么第一阶段简报用 «Preliminary findings suggest that …» 而不是 «prove that …»？",
+     "o": [
+      "结果尚待复核，需要保留不确定性",
+      "因为实验室没有收集任何数据",
+      "因为过滤器完全失败了"
+     ],
+     "a": 0,
+     "why": [
+      "对，preliminary findings 搭配 suggest 保留谨慎态度。",
+      "已经收集了四周数据。",
+      "首月观察到了明显下降。"
+     ],
+     "lines": [
+      [
+       "Preliminary findings suggest that the new filter reduces bacterial counts by nearly 40 percent.",
+       "初步发现显示，新型过滤器可将细菌数量减少近 40%。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在第二阶段更新中，«A subsequent analysis revealed that …» 起什么作用？",
+     "o": [
+      "引出后续核查所揭示的新因素，修正先前的初步解读",
+      "重复第一阶段已经确认的事实",
+      "提出一个尚未检验的猜想"
+     ],
+     "a": 0,
+     "why": [
+      "对，subsequent analysis revealed 用于交代后续分析补充或修正了什么。",
+      "它引入了降雨与维护的新发现，并非简单重复。",
+      "这是已经完成的后续分析结果。"
+     ],
+     "lines": [
+      [
+       "A subsequent analysis revealed that the initial drop was largely linked to the absence of heavy rainfall in the first month.",
+       "一项后续分析揭示，最初的下降在很大程度上与首月缺乏强降雨有关。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "preliminary findings suggest that …",
+     "ask": {
+      "t": "c",
+      "q": "下列哪句适合写在尚未完成复核的初步摘要中？",
+      "o": [
+       "Preliminary findings suggest that sleep loss slows reaction time.",
+       "Preliminary findings prove that sleep loss slows reaction time.",
+       "Preliminary findings suggests that sleep loss slows reaction time."
+      ],
+      "a": 0,
+      "why": [
+       "对，suggest 保留不确定性且与复数 findings 一致。",
+       "prove 过于绝对，不适合初步结果。",
+       "findings 为复数，动词不加 -s。"
+      ]
+     },
+     "body": [
+      "用于从初步分析记录中提炼<b>尚待复核</b>的结果，用 <b>suggest that …</b> 保留不确定性。",
+      "<b>findings</b> 是复数名词，谓语用 <b>suggest</b>（或 indicate），避免使用 prove / definitely。",
+      "常与说明限制的从句连用，如 <i>although the sample was small</i> 或 <i>the long-term effect remains uncertain</i>。"
+     ],
+     "ex": [
+      [
+       "Preliminary findings suggest that the new schedule lowers error rates.",
+       "初步发现显示，新排班表降低了出错率。"
+      ],
+      [
+       "Preliminary findings suggest that the coating slows corrosion, though long-term durability remains uncertain.",
+       "初步发现显示，该涂层能减缓腐蚀，不过长期耐用性仍不确定。"
+      ]
+     ],
+     "err": [
+      [
+       "Preliminary findings prove that the drug works.",
+       "Preliminary findings suggest that the drug may be effective.",
+       "初步发现不能用 prove 下绝对结论"
+      ],
+      [
+       "Preliminary findings suggests that costs fell.",
+       "Preliminary findings suggest that costs fell.",
+       "findings 为复数，动词用原形 suggest"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "a subsequent analysis revealed …",
+     "ask": {
+      "t": "f",
+      "q": "A ___ analysis revealed that seasonal weather affected the readings.",
+      "a": [
+       "subsequent"
+      ],
+      "e": "a subsequent analysis revealed … 表示“一项后续分析揭示……”。"
+     },
+     "body": [
+      "用于说明<b>后续分析</b>如何补充细节或修正先前的初步判断。",
+      "<b>analysis</b> 在指某一次具体分析时为可数名词，单数前须加冠词 <b>a / the</b>（如 <i>a subsequent analysis</i> / <i>a more detailed subsequent analysis</i>）。",
+      "<b>reveal</b> 是及物动词，直接接 <b>that 从句</b>或名词短语，不加 about。"
+     ],
+     "ex": [
+      [
+       "A subsequent analysis revealed that the decline occurred mainly in urban clinics.",
+       "一项后续分析揭示，下降主要发生在城市诊所。"
+      ],
+      [
+       "A subsequent analysis revealed a reporting gap in the early dataset.",
+       "一项后续分析揭示了早期数据集中的一处漏报。"
+      ]
+     ],
+     "err": [
+      [
+       "Subsequent analysis revealed about a coding error.",
+       "A subsequent analysis revealed a coding error.",
+       "单数 analysis 前加冠词，reveal 后不加 about"
+      ],
+      [
+       "A subsequent analysis revealed that to be wrong.",
+       "A subsequent analysis revealed that the initial estimate was too high.",
+       "that 后接完整从句"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词与学术搭配",
+     "ask": {
+      "t": "c",
+      "q": "The initial drop was linked to the ___ of heavy rainfall.",
+      "o": [
+       "absence",
+       "detailed",
+       "unlikely"
+      ],
+      "a": 0,
+      "why": [
+       "对，the absence of 表示“缺乏……”。",
+       "形容词，不能放在 the ___ of 结构中。",
+       "形容词，语法和词义均不符。"
+      ]
+     },
+     "body": [
+      "<b>initially</b>（最初）・<b>uncertain</b>（不确定的：remains uncertain）・<b>detailed</b>（详细的：a detailed analysis）。",
+      "<b>noticeable</b>（明显的：a noticeable change）・<b>unlikely</b>（不太可能的：unlikely to hold / unlikely that …）・<b>absence</b>（缺乏：in the absence of / the absence of）。",
+      "认读词：laboratory（实验室）・precisely（准确地）・repeated（重复的）。"
+     ],
+     "ex": [
+      [
+       "In the absence of a control group, the cause remains uncertain.",
+       "在缺乏对照组的情况下，原因仍不确定。"
+      ],
+      [
+       "The team initially reported a noticeable decline in power use.",
+       "团队最初报告了用电量的明显下降。"
+      ]
+     ],
+     "err": [
+      [
+       "unlikely that to continue",
+       "unlikely to continue",
+       "unlikely 后接 to do 或 that 从句，不混用"
+      ],
+      [
+       "in absence of data",
+       "in the absence of data",
+       "固定搭配用 in the absence of"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "分析记录显示“仅测试了 8 名受试者，平均分提高 5%”。写成初步摘要最恰当的是？",
+     "o": [
+      "Preliminary findings suggest that the method raises average scores by 5 percent.",
+      "The test proves that the method raises average scores by 5 percent.",
+      "A subsequent analysis revealed that the method failed."
+     ],
+     "a": 0,
+     "why": [
+      "对，样本小、尚待复核，用 preliminary findings suggest that …。",
+      "样本仅 8 人，不能用 prove。",
+      "记录中并未提及后续分析失败。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句准确说明了后续分析修正了初步结论？",
+     "o": [
+      "A subsequent analysis revealed that the apparent gain was due to a sampling error.",
+      "Preliminary findings suggest that a sampling error might happen.",
+      "A subsequent analysis revealed about the sampling error."
+     ],
+     "a": 0,
+     "why": [
+      "对，结构与语义都准确。",
+      "这是初步推测，不是后续分析的修正。",
+      "reveal 后不加 about。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Preliminary findings ___ (suggest) that early intervention shortens recovery time.",
+     "a": [
+      "suggest"
+     ],
+     "e": "findings 为复数，动词用原形 suggest。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A subsequent analysis ___ (reveal) that two sites had used different sensors.",
+     "a": [
+      "revealed"
+     ],
+     "e": "说明已完成后续分析的发现，用过去式 revealed。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Preliminary findings prove that the policy cuts traffic delays by 15%.",
+     "ins": "改为保留不确定性的初步摘要句",
+     "a": [
+      "Preliminary findings suggest that the policy cuts traffic delays by 15%.",
+      "Preliminary findings suggest that the policy reduces traffic delays by 15%."
+     ],
+     "need": [
+      {
+       "re": "[Pp]reliminary findings suggest that",
+       "label": "用 preliminary findings suggest that"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+       "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+      },
+      {
+       "re": "[Pp]reliminary findings suggests\\b",
+       "hint": "findings 是复数，动词用 suggest，不加 -s"
+      }
+     ],
+     "e": "将 prove 改为 suggest，保留谨慎语气。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Subsequent analysis revealed about a seasonal bias in the survey.",
+     "ins": "改正冠词与动词搭配错误",
+     "a": [
+      "A subsequent analysis revealed a seasonal bias in the survey.",
+      "The subsequent analysis revealed a seasonal bias in the survey."
+     ],
+     "need": [
+      {
+       "re": "([Aa]|[Tt]he) subsequent analysis revealed a seasonal bias",
+       "label": "冠词 + subsequent analysis revealed + 宾语"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+       "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+      },
+      {
+       "re": "revealed about\\b",
+       "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+      }
+     ],
+     "e": "补上冠词 A/The，并删去 about。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "A subsequent analysis revealed that the initial drop was linked to the absence of heavy rainfall.",
+     "zh": "一项后续分析揭示，最初的下降与缺乏强降雨有关。",
+     "e": "注意 subsequent、revealed、absence 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "在缺乏对照组的情况下，这一效果仍不确定。",
+     "a": [
+      "In the absence of a control group, the effect remains uncertain.",
+      "The effect remains uncertain in the absence of a control group.",
+      "In the absence of a control group, this effect remains uncertain."
+     ],
+     "need": [
+      {
+       "re": "absence",
+       "label": "用 absence"
+      },
+      {
+       "re": "uncertain",
+       "label": "用 uncertain"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in absence of\\b",
+       "hint": "固定搭配为 in the absence of，注意定冠词 the"
+      }
+     ],
+     "e": "in the absence of + 名词；remains uncertain。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学术研究",
+     "q": "根据记录“试运行两周，能耗下降 8%，尚未复核”，用 preliminary findings suggest that … 写一句保留不确定性的摘要句。",
+     "need": [
+      {
+       "re": "[Pp]reliminary findings suggest that",
+       "label": "preliminary findings suggest that"
+      },
+      {
+       "re": "(energy|power|8%|8 percent|eight percent)",
+       "label": "提及能耗下降 8%"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+       "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+      },
+      {
+       "re": "[Pp]reliminary findings suggests\\b",
+       "hint": "findings 是复数，动词用 suggest，不加 -s"
+      }
+     ],
+     "model": "Preliminary findings suggest that energy use fell by 8 percent during the two-week trial.",
+     "e": "保留 suggest that，不把试运行结果写成定论。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The gains are ___ (likely / unlikely) to last without repeated maintenance.",
+     "a": [
+      "unlikely"
+     ],
+     "e": "根据句意“没有重复维护就不太可能持续”，用 unlikely。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪条记录最适合写成 «preliminary findings suggest that …»？",
+     "o": [
+      "首月小样本数据显示等待时间缩短，尚未经对照组验证",
+      "三年完整审计已确认年度支出减少 12%",
+      "新规将于下月一日正式生效"
+     ],
+     "a": 0,
+     "why": [
+      "对，小样本且未复核，属于初步发现。",
+      "三年完整审计已确认，不属于初步发现。",
+      "这是行政通知，不是研究发现。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "医学试验",
+     "q": "后续复核发现，早期好转主要出现在年轻患者组。用 a subsequent analysis revealed … 写一句。",
+     "need": [
+      {
+       "re": "([Aa]|[Tt]he) subsequent analysis revealed",
+       "label": "a subsequent analysis revealed"
+      },
+      {
+       "re": "(younger|young|patient|group)",
+       "label": "说明补充或修正的发现"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+       "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+      },
+      {
+       "re": "revealed about\\b",
+       "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+      }
+     ],
+     "model": "A subsequent analysis revealed that the early improvement occurred mainly in the younger patient group.",
+     "e": "用 that 从句清楚交代后续分析修正或补充的范围。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "团队最初观察到了明显的改善。",
+     "a": [
+      "The team initially observed a noticeable improvement.",
+      "Initially, the team observed a noticeable improvement.",
+      "The team initially noticed a noticeable improvement."
+     ],
+     "need": [
+      {
+       "re": "[Ii]nitially",
+       "label": "用 initially"
+      },
+      {
+       "re": "noticeable",
+       "label": "用 noticeable"
+      }
+     ],
+     "errs": [
+      {
+       "re": "unlikely that to\\b",
+       "hint": "unlikely 后接 that 从句或 to do，两者不能混用"
+      }
+     ],
+     "e": "initially 修饰动词，noticeable 修饰名词。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Preliminary findings suggests that the new route is unlikely that to reduce congestion.",
+     "ins": "改正句中的两处错误",
+     "a": [
+      "Preliminary findings suggest that the new route is unlikely to reduce congestion."
+     ],
+     "need": [
+      {
+       "re": "[Pp]reliminary findings suggest that",
+       "label": "findings suggest that"
+      },
+      {
+       "re": "unlikely to reduce",
+       "label": "unlikely to do"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Pp]reliminary findings suggests\\b",
+       "hint": "findings 是复数，动词用 suggest，不加 -s"
+      },
+      {
+       "re": "unlikely that to\\b",
+       "hint": "unlikely 后接 that 从句或 to do，两者不能混用"
+      }
+     ],
+     "e": "findings 后用 suggest；unlikely 后接 to reduce。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "在最终报告里，研究团队决定如何处理两阶段的结果？",
+     "o": [
+      "把初步观察结果与经季节验证的结果分开呈现",
+      "删除所有第一阶段的数据",
+      "只保留首月下降 40% 的数字"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文最后一句明确说明要将两者区分开来。",
+      "原文未说删除数据。",
+      "与原文做法相反。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "下列哪句最适合作为详细复核后的补充说明？",
+     "o": [
+      "A more detailed subsequent analysis revealed that maintenance frequency mattered most.",
+      "Preliminary findings prove that maintenance frequency mattered most.",
+      "Subsequent analysis revealed about maintenance frequency."
+     ],
+     "a": 0,
+     "why": [
+      "对，冠词、修饰语和及物动词用法均正确。",
+      "初步发现不能用 prove，且语义不符。",
+      "缺冠词且 reveal 后多加了 about。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "研究简报",
+     "n": 3,
+     "prompt": "为一个城市公交专用道试点写三句研究简报：① 用 preliminary findings suggest that … 报告尚待复核的初步结果（如高峰期车速提高）② 用 a subsequent analysis revealed … 说明后续分析补充或修正了什么（如雨天或支路影响）③ 用至少一个本课核心词（initially・uncertain・detailed・noticeable・unlikely・absence）说明结论的谨慎之处。",
+     "need": [
+      {
+       "re": "[Pp]reliminary findings suggest that",
+       "label": "① 用 preliminary findings suggest that …"
+      },
+      {
+       "re": "([Aa]|[Tt]he) (more detailed )?subsequent analysis revealed",
+       "label": "② 用 a subsequent analysis revealed …"
+      },
+      {
+       "re": "initially|uncertain|detailed|noticeable|unlikely|absence",
+       "label": "③ 用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+       "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+      },
+      {
+       "re": "[Pp]reliminary findings suggests\\b",
+       "hint": "findings 是复数，动词用 suggest，不加 -s"
+      },
+      {
+       "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+       "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+      },
+      {
+       "re": "revealed about\\b",
+       "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+      },
+      {
+       "re": "unlikely that to\\b",
+       "hint": "unlikely 后接 that 从句或 to do，两者不能混用"
+      }
+     ],
+     "model": "①Preliminary findings suggest that the dedicated bus lane increased peak-hour speeds by 12 percent. ②A subsequent analysis revealed that the gain was smaller on rainy days. ③In the absence of winter data, the full-year impact remains uncertain.",
+     "e": "三句分别覆盖初步摘要、后续修正和核心词谨慎表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查你的三句简报，修改后再提交一次。",
+     "check": [
+      "① preliminary findings suggest that 保留了不确定性，未用 prove，动词 suggest 未加 -s",
+      "② a subsequent analysis revealed 前有冠词，reveal 后直接接 that 从句或名词，未加 about",
+      "③ 准确使用了至少一个本课核心词（如 initially / uncertain / detailed / noticeable / unlikely / absence）",
+      "三句话之间逻辑衔接自然，前后呼应"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "企业调研",
+     "q": "迁移：某公司员工远程办公试点两周后，初步调查显示满意度上升，但后续分析发现新员工的协作时间下降。用本课两个句型各写一句（可合写为两句）。",
+     "need": [
+      {
+       "re": "[Pp]reliminary findings suggest that",
+       "label": "preliminary findings suggest that"
+      },
+      {
+       "re": "([Aa]|[Tt]he) (more detailed )?subsequent analysis revealed",
+       "label": "a subsequent analysis revealed"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+       "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+      },
+      {
+       "re": "[Pp]reliminary findings suggests\\b",
+       "hint": "findings 是复数，动词用 suggest，不加 -s"
+      },
+      {
+       "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+       "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+      },
+      {
+       "re": "revealed about\\b",
+       "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+      }
+     ],
+     "model": "Preliminary findings suggest that remote work raised overall employee satisfaction. However, a subsequent analysis revealed that collaboration time fell among newly hired staff.",
+     "e": "先用 preliminary findings suggest that … 报告初步趋势，再用 a subsequent analysis revealed … 补充细分差异。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Without a more ___ review of the logs, the cause of the outage remains ___.",
+     "o": [
+      "detailed / uncertain",
+      "noticeable / initially",
+      "absence / unlikely"
+     ],
+     "a": 0,
+     "why": [
+      "对，a more detailed review（更详细的复核）和 remains uncertain（仍不确定）。",
+      "词性不匹配。",
+      "词性与句意均不匹配。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪句最符合学术摘要中报告初步结果的要求？",
+     "o": [
+      "Preliminary findings suggest that the workshop improves writing clarity, though long-term gains remain uncertain.",
+      "Preliminary findings prove that the workshop improves writing clarity.",
+      "Preliminary findings suggests that the workshop improves writing clarity."
+     ],
+     "a": 0,
+     "why": [
+      "对，保留不确定性且主谓一致。",
+      "prove 过度断言。",
+      "suggests 主谓不一致。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "教育评估",
+     "q": "初步数据看起来所有班级成绩都提高了，但后续分析发现只有参加了辅导班的学生有明显进步。用 a subsequent analysis revealed … 写一句。",
+     "need": [
+      {
+       "re": "([Aa]|[Tt]he) (more detailed )?subsequent analysis revealed",
+       "label": "a subsequent analysis revealed"
+      },
+      {
+       "re": "(student|tutoring|class|only|progress|gain|improv)",
+       "label": "说明后续分析的修正内容"
+      }
+     ],
+     "errs": [
+      {
+       "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+       "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+      },
+      {
+       "re": "revealed about\\b",
+       "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+      }
+     ],
+     "model": "A subsequent analysis revealed that only students who attended tutoring sessions made noticeable progress.",
+     "e": "用 a subsequent analysis revealed that … 准确限定受益群体。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Preliminary findings prove that the new battery lasts twice as long.",
+     "ins": "改为保留不确定性的初步摘要句",
+     "a": [
+      "Preliminary findings suggest that the new battery lasts twice as long.",
+      "Preliminary findings suggest that the new battery may last twice as long."
+     ],
+     "need": [
+      {
+       "re": "[Pp]reliminary findings suggest that",
+       "label": "preliminary findings suggest that"
+      }
+     ],
+     "errs": [
+      {
+       "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+       "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+      },
+      {
+       "re": "[Pp]reliminary findings suggests\\b",
+       "hint": "findings 是复数，动词用 suggest，不加 -s"
+      }
+     ],
+     "e": "将 prove 改为 suggest。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "实验室报告",
+     "q": "用 unlikely 和 absence 写一句学术谨慎表述（说明在缺乏某种条件时，结果不太可能重复出现）。",
+     "need": [
+      {
+       "re": "unlikely",
+       "label": "用 unlikely"
+      },
+      {
+       "re": "absence",
+       "label": "用 absence"
+      }
+     ],
+     "errs": [
+      {
+       "re": "in absence of\\b",
+       "hint": "固定搭配为 in the absence of，注意定冠词 the"
+      },
+      {
+       "re": "unlikely that to\\b",
+       "hint": "unlikely 后接 that 从句或 to do，两者不能混用"
+      }
+     ],
+     "model": "In the absence of repeated trials, the same result is unlikely to appear again.",
+     "e": "正确使用 in the absence of 与 be unlikely to。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The clinic ___ reported a ___ decline in infection rates.",
+      "o": [
+       "initially / noticeable",
+       "uncertain / absence",
+       "detailed / unlikely"
+      ],
+      "a": 0,
+      "why": [
+       "对，initially 修饰动词 reported，noticeable 修饰名词 decline。",
+       "词性不匹配。",
+       "词性与句意均不匹配。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：医院感染率监测"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：农业试验摘要",
+      "q": "Preliminary findings suggests that the new fertilizer definitely increases crop yield.",
+      "ins": "改正主谓一致并保留不确定性",
+      "a": [
+       "Preliminary findings suggest that the new fertilizer increases crop yield.",
+       "Preliminary findings suggest that the new fertilizer may increase crop yield."
+      ],
+      "need": [
+       {
+        "re": "[Pp]reliminary findings suggest that",
+        "label": "preliminary findings suggest that"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+        "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+       },
+       {
+        "re": "[Pp]reliminary findings suggests\\b",
+        "hint": "findings 是复数，动词用 suggest，不加 -s"
+       },
+       {
+        "re": "definitely",
+        "hint": "初步摘要应去掉 definitely 等绝对化副词"
+       }
+      ],
+      "e": "suggests → suggest，去掉 definitely。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：消费者调研",
+      "q": "后续分析揭示，销量增长主要来自老客户的重复购买。用 a subsequent analysis revealed … 写一句。",
+      "need": [
+       {
+        "re": "([Aa]|[Tt]he) (more detailed )?subsequent analysis revealed",
+        "label": "a subsequent analysis revealed"
+       },
+       {
+        "re": "(sales|growth|customer|repeat|existing|returning)",
+        "label": "说明销量增长来源"
+       }
+      ],
+      "errs": [
+       {
+        "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+        "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+       },
+       {
+        "re": "revealed about\\b",
+        "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+       }
+      ],
+      "model": "A subsequent analysis revealed that the sales growth came mainly from repeat purchases by existing customers.",
+      "e": "a subsequent analysis revealed that …。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "In the ___ of a ___ audit, the savings remain ___.",
+      "o": [
+       "absence / detailed / uncertain",
+       "noticeable / initially / unlikely",
+       "absence / unlikely / detailed"
+      ],
+      "a": 0,
+      "why": [
+       "对，in the absence of a detailed audit（在缺乏详细审计的情况下），remain uncertain（仍不确定）。",
+       "词性与语义均不符。",
+       "词义搭配不通。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：能源节约审计"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：交通政策简报",
+      "q": "试点仅持续三周，数据显示事故率下降 10%，但尚未复核。用 preliminary findings suggest that … 写一句摘要。",
+      "need": [
+       {
+        "re": "[Pp]reliminary findings suggest that",
+        "label": "preliminary findings suggest that"
+       },
+       {
+        "re": "(10%|10 percent|ten percent|accident|crash)",
+        "label": "提及事故率下降 10%"
+       }
+      ],
+      "errs": [
+       {
+        "re": "[Pp]reliminary findings (prove|proved|definitely|certainly)",
+        "hint": "初步发现尚待复核，应保留不确定性，用 suggest that，不用 prove 或 definitely"
+       },
+       {
+        "re": "[Pp]reliminary findings suggests\\b",
+        "hint": "findings 是复数，动词用 suggest，不加 -s"
+       }
+      ],
+      "model": "Preliminary findings suggest that accident rates fell by 10 percent during the three-week pilot.",
+      "e": "用 suggest that 保留不确定性。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "新语境：气候数据复核",
+      "q": "Subsequent analysis revealed about a calibration error in the older stations.",
+      "ins": "改正冠词与动词搭配错误",
+      "a": [
+       "A subsequent analysis revealed a calibration error in the older stations.",
+       "The subsequent analysis revealed a calibration error in the older stations."
+      ],
+      "need": [
+       {
+        "re": "([Aa]|[Tt]he) subsequent analysis revealed a calibration error",
+        "label": "冠词 + subsequent analysis revealed + 宾语"
+       }
+      ],
+      "errs": [
+       {
+        "re": "^[Ss]ubsequent analysis (revealed|showed|found)",
+        "hint": "analysis 在此指某一次后续分析，单数可数名词前需加冠词 a 或 the"
+       },
+       {
+        "re": "revealed about\\b",
+        "hint": "reveal 是及物动词，直接接名词或 that 从句，不加 about"
+       }
+      ],
+      "e": "补上冠词 A/The，删去 about。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.2.2",
+   "title": "Empirical Evidence and Model Simulations",
+   "goal": "读大气化学实验与气候模拟节选，用 empirical evidence for X 指明支持待检验主张的观测或实验结果，用 simulate X under Y 交代模拟对象和设定条件并将输出标为模型预测；用对 laboratory・atmosphere・chemical・rapidly・constant・severe。",
+   "pre": [
+    "en.4.2.1：preliminary findings suggest that … 与 a subsequent analysis revealed …",
+    "en.4.1.5：X is consistent with Y 与研究范围限定"
+   ],
+   "scope": "词只练本课 6 个核心，其余只要求读懂；要点 B：用 empirical evidence for X 指明哪项观测或实验结果支持待检验的主张，注意 evidence 不可数、介词用 for。要点 C：用 simulate X under Y 交代模拟对象和设定条件，并把模拟输出明确标为模型预测（model prediction / projected），不与实测结果混淆。不涉及参数范围限定（constrain X to Y，见 4.2.3）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 laboratory・atmosphere・chemical・rapidly・constant・severe"
+    },
+    {
+     "id": "B",
+     "can": "用 empirical evidence for X 指明支持待检验主张的观测或实验结果"
+    },
+    {
+     "id": "C",
+     "can": "用 simulate X under Y 交代模拟对象和设定条件，并把输出标为模型预测"
+    }
+   ],
+   "core": [
+    "laboratory",
+    "atmosphere",
+    "chemical",
+    "rapidly",
+    "constant",
+    "severe"
+   ],
+   "gloss": [
+    "mixture",
+    "climate",
+    "chamber"
+   ],
+   "points": [
+    "词：laboratory（实验室：laboratory tests）・atmosphere（大气：the upper atmosphere）・chemical（化学的：chemical reactions）・rapidly（迅速地：break down rapidly）・constant（恒定的：constant humidity）・severe（严峻的：severe drought）。",
+    "empirical evidence for X：指明支持待检验主张 X 的观测或实验结果。evidence 不可数，不加 -s；搭配介词 for（不用 of / to），如 The chamber tests provide empirical evidence for the claim that …。",
+    "simulate X under Y：交代模拟对象 X 和设定条件 Y，条件前用介词 under（如 under severe warming / under constant humidity）。",
+    "区分实证与预测：模拟输出必须标为模型预测（model projections / predicted values），不能写成实测事实或已证实的结论。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "报告尚待复核的初步结果时，哪句最得体？（en.4.2.1）",
+     "o": [
+      "Preliminary findings suggest that the cooling effect is temporary.",
+      "Preliminary findings prove that the cooling effect is temporary.",
+      "Preliminary finding suggests that the cooling effect is temporary."
+     ],
+     "a": 0,
+     "why": [
+      "对，findings 用复数，动词用 suggest 保留不确定性。",
+      "prove 过于绝对，不符合初步结果。",
+      "finding 应为复数 findings。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "A ___ analysis revealed that the initial sensor readings were biased.（en.4.2.1）",
+     "a": [
+      "subsequent"
+     ],
+     "e": "a subsequent analysis revealed … 表示后续分析补充或修正了先前发现。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "表达研究发现与既有理论相容但不排除其他解释，用哪句？（en.4.1.5）",
+     "o": [
+      "The data are consistent with the hypothesis.",
+      "The data guarantee the hypothesis.",
+      "The data are limited to the hypothesis."
+     ],
+     "a": 0,
+     "why": [
+      "对，is/are consistent with 表示相容。",
+      "guarantee 过于绝对。",
+      "be limited to 表示适用范围限于。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队为什么先在实验室开展测试？",
+     "o": [
+      "为大气中的化学反应假设提供实证证据",
+      "直接预测未来五十年的气候变化",
+      "证明旧模型已经完全失效"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 laboratory measurements provide empirical evidence for the claim。",
+      "预测气候变化是后续模型模拟的内容。",
+      "文中未说证明旧模型完全失效。"
+     ],
+     "lines": [
+      [
+       "To test whether industrial emissions break down rapidly in the upper atmosphere, the team conducted controlled laboratory tests.",
+       "为了检验工业排放物是否会在高层大气中迅速分解，研究团队开展了受控实验室测试。"
+      ],
+      [
+       "Inside a sealed chamber, they tracked a gas mixture at constant temperature and pressure.",
+       "在一个密封实验舱内，他们在恒定温度和压力下追踪了一种气体混合物。"
+      ],
+      [
+       "These laboratory measurements provide empirical evidence for the claim that the chemical reaction accelerates under intense sunlight.",
+       "这些实验室测量结果为“该化学反应在强光下会加速”这一主张提供了实证证据。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "文中 empirical evidence for 后面紧跟的内容是什么？",
+     "o": [
+      "待检验的主张",
+      "实验室仪器的型号",
+      "模型的计算速度"
+     ],
+     "a": 0,
+     "why": [
+      "对，for the claim that … 引出被实验结果支持的主张。",
+      "不是仪器型号。",
+      "不是计算速度。"
+     ],
+     "lines": [
+      [
+       "In academic writing, empirical evidence for X links observed or experimental results directly to the specific claim being tested.",
+       "在学术写作中，empirical evidence for X 将观测或实验结果直接对应到待检验的具体主张。"
+      ],
+      [
+       "Field samples collected by weather balloons offered additional empirical evidence for rapid ozone loss at high altitudes.",
+       "气象气球采集的实地样本为高空臭氧迅速损耗提供了进一步的实证证据。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队用计算机模型模拟了什么？",
+     "o": [
+      "严峻升温条件下大气的化学变化",
+      "实验舱的制造成本",
+      "气象气球的飞行路线"
+     ],
+     "a": 0,
+     "why": [
+      "对，simulate atmospheric chemistry under severe warming scenarios。",
+      "文中未提成本。",
+      "文中未提飞行路线。"
+     ],
+     "lines": [
+      [
+       "Because field observations cannot cover future climate conditions, the researchers used a numerical model to simulate atmospheric chemistry under severe warming scenarios.",
+       "由于实地观测无法覆盖未来的气候条件，研究人员用数值模型模拟了严峻升温情景下的大气化学变化。"
+      ],
+      [
+       "They also ran a baseline case to simulate the same chemical mixture under constant humidity.",
+       "他们还运行了一个基准案例，在恒定湿度条件下模拟同一种化学混合物。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "作者如何界定模拟输出的结果？",
+     "o": [
+      "将其标为模型预测，而非实测事实",
+      "将其作为已经发生的观测事实",
+      "将其作为不需要复核的最终结论"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文强调 these outputs represent model predictions rather than observed facts。",
+      "不是实测事实。",
+      "模型预测仍需检验，不是最终结论。"
+     ],
+     "lines": [
+      [
+       "The authors emphasize that these outputs represent model predictions rather than observed facts.",
+       "作者强调，这些输出代表的是模型预测，而非观测事实。"
+      ],
+      [
+       "While the projections indicate severe air-quality risks, they depend on assumptions about future emissions.",
+       "尽管这些预测显示出严峻的空气质量风险，但它们依赖于对未来排放的假设。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«provide empirical evidence for the claim» 中，哪个词不能加复数 -s？",
+     "o": [
+      "evidence",
+      "claim",
+      "measurements"
+     ],
+     "a": 0,
+     "why": [
+      "对，evidence 在学术英语中为不可数名词，不说 empirical evidences。",
+      "claim 可数。",
+      "measurements 可数。"
+     ],
+     "lines": [
+      [
+       "These laboratory measurements provide empirical evidence for the claim that the chemical reaction accelerates under intense sunlight.",
+       "这些实验室测量结果为“该化学反应在强光下会加速”这一主张提供了实证证据。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«simulate atmospheric chemistry under severe warming scenarios» 中，under 引出的是？",
+     "o": [
+      "模拟设定的条件",
+      "模拟使用的软件",
+      "模拟得出的实测结果"
+     ],
+     "a": 0,
+     "why": [
+      "对，under Y 交代模拟时设定的情景或条件。",
+      "不是软件。",
+      "不是实测结果。"
+     ],
+     "lines": [
+      [
+       "the researchers used a numerical model to simulate atmospheric chemistry under severe warming scenarios.",
+       "研究人员用数值模型模拟了严峻升温情景下的大气化学变化。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "empirical evidence for X",
+     "ask": {
+      "t": "c",
+      "q": "选出搭配正确的一项：The field data offer ___ the proposed mechanism.",
+      "o": [
+       "empirical evidence for",
+       "empirical evidences for",
+       "empirical evidence to"
+      ],
+      "a": 0,
+      "why": [
+       "对，evidence 不可数，后接介词 for 引出待检验的主张。",
+       "evidence 不可数，不能加 s。",
+       "介词用 for，不用 to。"
+      ]
+     },
+     "body": [
+      "<b>empirical evidence for X</b> 用于将观测或实验结果（实证）与待检验的主张 X 对应起来。",
+      "<b>evidence</b> 不可数，不加 <b>-s</b>，也不加不定冠词 a；常用动词有 provide / offer / support。",
+      "介词固定用 <b>for</b>，后面接具体主张（如 the hypothesis / the claim that …）。"
+     ],
+     "ex": [
+      [
+       "Satellite readings provide empirical evidence for rapid ice loss.",
+       "卫星读数为冰层迅速流失提供了实证证据。"
+      ],
+      [
+       "The laboratory trial offered empirical evidence for the new treatment.",
+       "这项实验室试验为新疗法提供了实证证据。"
+      ]
+     ],
+     "err": [
+      [
+       "empirical evidences for",
+       "empirical evidence for",
+       "evidence 不可数，不加 s"
+      ],
+      [
+       "empirical evidence to the claim",
+       "empirical evidence for the claim",
+       "搭配介词用 for"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "simulate X under Y 与模型预测标注",
+     "ask": {
+      "t": "f",
+      "q": "The model was used to simulate urban heat ___ severe drought conditions.",
+      "a": [
+       "under"
+      ],
+      "e": "simulate X under Y 中，设定条件前用介词 under。"
+     },
+     "body": [
+      "<b>simulate X under Y</b>：X 是模拟对象（如 atmospheric chemistry / traffic flow），Y 是设定条件或情景（如 severe warming / constant pressure）。",
+      "设定条件前用介词 <b>under</b>，不用 in 或 at。",
+      "汇报模拟输出时，必须标明这是<b>模型预测</b>（model predictions / projected values），不能写成实测事实。"
+     ],
+     "ex": [
+      [
+       "We used the software to simulate coastal flooding under severe storm conditions.",
+       "我们用该软件模拟了强风暴条件下的沿海洪涝。"
+      ],
+      [
+       "The simulated outputs are model predictions rather than field measurements.",
+       "模拟输出是模型预测，而非实地测量值。"
+      ]
+     ],
+     "err": [
+      [
+       "simulate X in severe conditions",
+       "simulate X under severe conditions",
+       "设定条件前用 under"
+      ],
+      [
+       "The simulation proved that rainfall fell.",
+       "The simulation predicted that rainfall would fall.",
+       "模拟结果是模型预测，不用 proved"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "The gas breaks down ___ once exposed to intense light.",
+      "o": [
+       "rapidly",
+       "constant",
+       "severe"
+      ],
+      "a": 0,
+      "why": [
+       "对，副词 rapidly 修饰动词短语 breaks down。",
+       "constant 是形容词，不能修饰动词。",
+       "severe 是形容词，语义也不符。"
+      ]
+     },
+     "body": [
+      "<b>laboratory</b>（实验室：laboratory tests）・<b>atmosphere</b>（大气：the upper atmosphere）・<b>chemical</b>（化学的：chemical reactions）。",
+      "<b>rapidly</b>（迅速地：decline rapidly）・<b>constant</b>（恒定的：constant temperature）・<b>severe</b>（严峻的：severe drought）。",
+      "读懂：mixture（混合物）・climate（气候）・chamber（实验舱）。"
+     ],
+     "ex": [
+      [
+       "The sample was kept at a constant temperature in the laboratory.",
+       "样本在实验室中被保持在恒定温度下。"
+      ],
+      [
+       "Severe pollution can alter the chemical balance of the atmosphere.",
+       "严重污染会改变大气的化学平衡。"
+      ]
+     ],
+     "err": [
+      [
+       "a rapidly change",
+       "a rapid change",
+       "名词前用形容词 rapid，动词前/后用副词 rapidly"
+      ],
+      [
+       "in atmosphere",
+       "in the atmosphere",
+       "atmosphere 前通常加定冠词 the"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句准确指明了实证证据支持的主张？",
+     "o": [
+      "The chamber tests provide empirical evidence for the cooling hypothesis.",
+      "The chamber tests provide empirical evidences of the cooling hypothesis.",
+      "The chamber tests provide empirical evidence to the cooling hypothesis."
+     ],
+     "a": 0,
+     "why": [
+      "对，evidence 不可数，介词用 for。",
+      "evidence 不可数，且此处应用 for。",
+      "介词应用 for。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确交代了模拟条件并把输出标为模型预测？",
+     "o": [
+      "We simulated crop yields under severe drought; the projected decline is a model prediction.",
+      "We simulated crop yields in severe drought; the decline is an observed fact.",
+      "We simulated crop yields under severe drought; the output proved the decline occurred."
+     ],
+     "a": 0,
+     "why": [
+      "对，simulate X under Y 且明确标为 model prediction。",
+      "介词错且把模拟说成观测事实。",
+      "模拟输出不能说 proved。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The field measurements provide ___ evidence for the claim that emissions peak in winter.",
+     "a": [
+      "empirical"
+     ],
+     "e": "empirical evidence for 表示支持某主张的实证证据。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The team ran a computer model to ___ air circulation under constant wind speed.",
+     "a": [
+      "simulate"
+     ],
+     "e": "simulate X under Y 表示在设定条件下模拟某对象。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The laboratory results give empirical evidences to the claim that the chemical reacts fast.",
+     "ins": "改正句中的两处搭配错误",
+     "a": [
+      "The laboratory results give empirical evidence for the claim that the chemical reacts fast.",
+      "The laboratory results provide empirical evidence for the claim that the chemical reacts fast."
+     ],
+     "need": [
+      {
+       "re": "empirical evidence for",
+       "label": "用 empirical evidence for"
+      }
+     ],
+     "errs": [
+      {
+       "re": "empirical evidences",
+       "hint": "evidence 不可数，不能加 s"
+      },
+      {
+       "re": "evidence (to|of|about) the claim",
+       "hint": "指明支持的主张时，介词用 for"
+      }
+     ],
+     "e": "evidences → evidence；to → for。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We simulated the gas flow in constant pressure, and the output proved a 20% drop.",
+     "ins": "修正介词，并把输出改标为模型预测",
+     "a": [
+      "We simulated the gas flow under constant pressure, and the output predicted a 20% drop.",
+      "We simulated the gas flow under constant pressure, and the model predicted a 20% drop.",
+      "We simulated the gas flow under constant pressure, and the output is a model prediction of a 20% drop."
+     ],
+     "need": [
+      {
+       "re": "[Ss]imulat\\w* .* under constant pressure",
+       "label": "simulate X under Y"
+      },
+      {
+       "re": "predict|project|model",
+       "label": "标为模型预测"
+      }
+     ],
+     "errs": [
+      {
+       "re": "simulat\\w* .* (in|at) constant pressure",
+       "hint": "设定条件前用 under，不用 in/at"
+      },
+      {
+       "re": "\\bproved\\b",
+       "hint": "模拟输出是模型预测，不能用 proved"
+      }
+     ],
+     "e": "in → under；proved → predicted / model prediction。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "These laboratory tests provide empirical evidence for the claim.",
+     "zh": "这些实验室测试为该主张提供了实证证据。",
+     "e": "注意 laboratory、empirical evidence for 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "该模型在严峻升温条件下模拟了大气化学变化。",
+     "a": [
+      "The model simulated atmospheric chemistry under severe warming conditions.",
+      "The model simulates atmospheric chemistry under severe warming conditions.",
+      "The model simulated chemical changes in the atmosphere under severe warming."
+     ],
+     "need": [
+      {
+       "re": "[Ss]imulat",
+       "label": "用 simulate"
+      },
+      {
+       "re": "under severe",
+       "label": "under + severe 条件"
+      },
+      {
+       "re": "atmosphere|atmospheric",
+       "label": "用 atmosphere/atmospheric"
+      },
+      {
+       "re": "chemical|chemistry",
+       "label": "用 chemical/chemistry"
+      }
+     ],
+     "errs": [
+      {
+       "re": "simulat\\w* .* (in|at) severe",
+       "hint": "设定条件前用 under，不用 in/at"
+      }
+     ],
+     "e": "simulate X under severe warming conditions。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "气候研究",
+     "q": "写一句：实地观测为“该气体在高层大气中迅速分解”这一主张提供了实证证据。用 empirical evidence for 与 rapidly。",
+     "need": [
+      {
+       "re": "empirical evidence for",
+       "label": "用 empirical evidence for"
+      },
+      {
+       "re": "rapidly",
+       "label": "用 rapidly"
+      },
+      {
+       "re": "atmosphere",
+       "label": "用 atmosphere"
+      }
+     ],
+     "errs": [
+      {
+       "re": "empirical evidences",
+       "hint": "evidence 不可数，不能加 s"
+      },
+      {
+       "re": "evidence (to|about|on) the claim",
+       "hint": "介词用 for"
+      }
+     ],
+     "model": "Field observations provide empirical evidence for the claim that the gas breaks down rapidly in the upper atmosphere.",
+     "e": "empirical evidence for + 主张。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A subsequent ___ revealed that the chemical reaction slowed down at lower temperatures.（结合 4.2.1）",
+     "a": [
+      "analysis"
+     ],
+     "e": "a subsequent analysis revealed …。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "以下哪项属于模型预测，而不是实证证据？",
+     "o": [
+      "A simulated 3°C rise under a severe emissions scenario",
+      "Temperature records from fifty weather stations",
+      "Chemical readings from a sealed laboratory chamber"
+     ],
+     "a": 0,
+     "why": [
+      "对，simulated … under … 是模型预测。",
+      "气象站记录是实地观测，属实证证据。",
+      "实验舱读数是实验结果，属实证证据。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "环境报告",
+     "q": "写一句：研究团队在恒定湿度条件下模拟了烟雾扩散，并注明结果仅为模型预测。用 simulate … under … 和 constant。",
+     "need": [
+      {
+       "re": "[Ss]imulat\\w* .* under .*constant",
+       "label": "simulate X under constant …"
+      },
+      {
+       "re": "predict|project|model",
+       "label": "标为模型预测"
+      }
+     ],
+     "errs": [
+      {
+       "re": "simulat\\w* .* (in|at) .*constant",
+       "hint": "设定条件前用 under，不用 in/at"
+      },
+      {
+       "re": "\\b(prove|proved|proves)\\b",
+       "hint": "模拟输出是模型预测，不用 prove"
+      }
+     ],
+     "model": "The team simulated smoke dispersion under constant humidity, noting that the results are model predictions.",
+     "e": "交代模拟对象、设定条件与模型预测属性。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "严峻的干旱会迅速改变当地的化学平衡。",
+     "a": [
+      "Severe drought can rapidly alter the local chemical balance.",
+      "A severe drought can rapidly change the local chemical balance.",
+      "Severe droughts rapidly change the local chemical balance."
+     ],
+     "need": [
+      {
+       "re": "[Ss]evere",
+       "label": "用 severe"
+      },
+      {
+       "re": "rapidly",
+       "label": "用 rapidly"
+      },
+      {
+       "re": "chemical",
+       "label": "用 chemical"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a rapidly (change|shift)",
+       "hint": "修饰动词用 rapidly，修饰名词用 rapid"
+      }
+     ],
+     "e": "severe drought；rapidly alter/change；chemical balance。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Our chamber data offer empirical evidences of the claim that dust cools the atmosphere.",
+     "ins": "改正这句话",
+     "a": [
+      "Our chamber data offer empirical evidence for the claim that dust cools the atmosphere."
+     ],
+     "need": [
+      {
+       "re": "empirical evidence for",
+       "label": "用 empirical evidence for"
+      }
+     ],
+     "errs": [
+      {
+       "re": "empirical evidences",
+       "hint": "evidence 不可数，不加 s"
+      },
+      {
+       "re": "evidence of the claim",
+       "hint": "支持某主张用 empirical evidence for"
+      }
+     ],
+     "e": "evidences of → evidence for。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "为什么课文里的研究人员既做实验室测试，又做数值模拟？",
+     "o": [
+      "实验室提供当前条件下的实证证据，模型用于预测未来气候情景",
+      "实验室测试太贵，所以用模型替代",
+      "两者得到的结果完全一样，可以互相替换"
+     ],
+     "a": 0,
+     "why": [
+      "对，实地与实验无法覆盖未来气候，故需模型模拟，且两者性质不同。",
+      "文中未说替代。",
+      "实证结果与模型预测性质不同，不能混为一谈。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "Which sentence best distinguishes observed data from model output?",
+     "o": [
+      "While laboratory readings provide empirical evidence for faster decay, the 2050 figures are simulated model predictions.",
+      "Both laboratory readings and the 2050 simulated figures are empirical evidence for faster decay.",
+      "The 2050 simulated figures prove that faster decay has already occurred."
+     ],
+     "a": 0,
+     "why": [
+      "对，清晰区分了实验室实证与模拟预测。",
+      "不能把未来模拟数值当实证证据。",
+      "模拟输出不能证明已经发生。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "研究摘要",
+     "n": 3,
+     "prompt": "为一份大气污染研究写三句英文摘要：① 用 empirical evidence for X 说明实验室测试支持哪项主张；② 用 simulate X under Y 说明模型在什么条件下模拟了什么；③ 说明模拟输出只是模型预测，并用本课至少两个核心词（laboratory・atmosphere・chemical・rapidly・constant・severe）。",
+     "need": [
+      {
+       "re": "empirical evidence for",
+       "label": "① empirical evidence for X"
+      },
+      {
+       "re": "[Ss]imulat\\w* .* under",
+       "label": "② simulate X under Y"
+      },
+      {
+       "re": "predict|project|model",
+       "label": "③ 标为模型预测"
+      },
+      {
+       "re": "laboratory|atmosphere|chemical|rapidly|constant|severe",
+       "label": "用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "empirical evidences",
+       "hint": "evidence 不可数，不能加 s"
+      },
+      {
+       "re": "evidence (to|about|on) the claim",
+       "hint": "支持主张用介词 for"
+      },
+      {
+       "re": "simulat\\w* .* (in|at) (severe|constant|extreme|high|low)",
+       "hint": "设定条件前用 under"
+      },
+      {
+       "re": "\\b(prove|proved|proves)\\b",
+       "hint": "模拟输出是模型预测，不用 prove"
+      }
+     ],
+     "model": "①Laboratory tests provide empirical evidence for the claim that the chemical breaks down rapidly. ②We used a numerical model to simulate the atmosphere under severe warming and constant humidity. ③These outputs are model predictions rather than observed facts.",
+     "e": "三句各自判分，检验实证、模拟与预测标注。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① empirical evidence 不可数，后面用介词 for 引出待检验的主张",
+      "② simulate X under Y 中条件前用 under，交代清楚模拟对象和设定条件",
+      "③ 模拟输出是否明确标为模型预测（model predictions / projections），没有写成 proved",
+      "④ 是否准确使用了本课核心词（laboratory・atmosphere・chemical・rapidly・constant・severe）"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "交通规划",
+     "q": "迁移：写一句关于城市交通规划的英文，说明团队在严峻暴雨条件下模拟了交通流量，并把结果标为模型预测。用 simulate … under … 和 severe。",
+     "need": [
+      {
+       "re": "[Ss]imulat\\w* .* under .*severe",
+       "label": "simulate X under severe …"
+      },
+      {
+       "re": "predict|project|model",
+       "label": "标为模型预测"
+      }
+     ],
+     "errs": [
+      {
+       "re": "simulat\\w* .* (in|at) .*severe",
+       "hint": "设定条件前用 under"
+      },
+      {
+       "re": "\\b(prove|proved|proves)\\b",
+       "hint": "模拟结果是模型预测，不用 prove"
+      }
+     ],
+     "model": "The planners simulated traffic flow under severe storm conditions, treating the delay estimates as model predictions.",
+     "e": "将 simulate X under Y 迁移到交通规划场景。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The reaction remained stable because the ___ temperature did not vary.",
+     "o": [
+      "constant",
+      "severe",
+      "rapidly"
+     ],
+     "a": 0,
+     "why": [
+      "对，constant 表示恒定的。",
+      "severe 表示严峻的，语义不符。",
+      "rapidly 是副词，不能修饰名词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "Which sentence uses «empirical evidence for» correctly?",
+     "o": [
+      "The clinic trial provides empirical evidence for the drug's rapid effect.",
+      "The clinic trial provides empirical evidences for the drug's rapid effect.",
+      "The clinic trial provides empirical evidence to the drug's rapid effect."
+     ],
+     "a": 0,
+     "why": [
+      "对，evidence 不可数，搭配 for。",
+      "evidence 不可数，不加 s。",
+      "介词应用 for。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "公共卫生",
+     "q": "写一句：研究人员在严峻寒潮条件下模拟了医院急诊需求，并把结果标为模型预测。用 simulate … under …。",
+     "need": [
+      {
+       "re": "[Ss]imulat\\w* .* under",
+       "label": "simulate X under Y"
+      },
+      {
+       "re": "predict|project|model",
+       "label": "标为模型预测"
+      }
+     ],
+     "errs": [
+      {
+       "re": "simulat\\w* .* (in|at) (severe|extreme|cold)",
+       "hint": "设定条件前用 under"
+      },
+      {
+       "re": "\\b(prove|proved|proves)\\b",
+       "hint": "模拟输出是模型预测，不用 prove"
+      }
+     ],
+     "model": "Researchers simulated emergency room demand under severe cold-wave conditions and labeled the figures as model predictions.",
+     "e": "simulate X under Y + 模型预测标注。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The field survey offers empirical evidences to the claim that the chemical spreads fast.",
+     "ins": "改正这句话",
+     "a": [
+      "The field survey offers empirical evidence for the claim that the chemical spreads fast.",
+      "The field survey offers empirical evidence for the claim that the chemical spreads rapidly."
+     ],
+     "need": [
+      {
+       "re": "empirical evidence for",
+       "label": "empirical evidence for"
+      }
+     ],
+     "errs": [
+      {
+       "re": "empirical evidences",
+       "hint": "evidence 不可数，不加 s"
+      },
+      {
+       "re": "evidence (to|of) the claim",
+       "hint": "介词用 for"
+      }
+     ],
+     "e": "evidences to → evidence for。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "材料测试",
+     "q": "写一句：在实验室里，这种化学涂层在恒定压力下迅速硬化。用 laboratory、chemical、constant、rapidly 中的至少三个词。",
+     "need": [
+      {
+       "re": "(laboratory|chemical|constant|rapidly).*?(laboratory|chemical|constant|rapidly).*?(laboratory|chemical|constant|rapidly)",
+       "label": "至少使用三个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "a rapidly",
+       "hint": "rapidly 是副词，不能直接修饰名词"
+      }
+     ],
+     "model": "In the laboratory, the chemical coating hardened rapidly under constant pressure.",
+     "e": "准确搭配本课核心词。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Airborne sensors recorded a ___ drop in oxygen levels.",
+      "o": [
+       "rapid",
+       "rapidly",
+       "constant"
+      ],
+      "a": 0,
+      "why": [
+       "对，名词 drop 前用形容词 rapid。",
+       "rapidly 是副词。",
+       "constant 与 drop 语义矛盾。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：高空监测"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：教育研究",
+      "q": "The classroom experiment provides empirical evidence ___ the claim that spaced practice improves recall.",
+      "a": [
+       "for"
+      ],
+      "e": "empirical evidence for X。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：电网规划",
+      "q": "写一句：工程师在严峻高温条件下模拟了电网负荷，并说明输出是模型预测。用 simulate … under …。",
+      "need": [
+       {
+        "re": "[Ss]imulat\\w* .* under",
+        "label": "simulate X under Y"
+       },
+       {
+        "re": "predict|project|model",
+        "label": "标为模型预测"
+       }
+      ],
+      "errs": [
+       {
+        "re": "simulat\\w* .* (in|at) (severe|high|extreme)",
+        "hint": "设定条件前用 under"
+       },
+       {
+        "re": "\\b(prove|proved|proves)\\b",
+        "hint": "模拟输出是模型预测，不用 prove"
+       }
+      ],
+      "model": "Engineers simulated power-grid load under severe heat conditions, noting that the peak figures are model predictions.",
+      "e": "simulate X under Y + 模型预测。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The ___ storm forced the research vessel to return to port.",
+      "o": [
+       "severe",
+       "constant",
+       "chemical"
+      ],
+      "a": 0,
+      "why": [
+       "对，severe storm 表示强风暴。",
+       "constant 语义不符。",
+       "chemical 语义不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：海洋科考"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：医学审稿",
+      "q": "These hospital records provide empirical evidences of the claim that early screening reduces risk.",
+      "ins": "改正这句话",
+      "a": [
+       "These hospital records provide empirical evidence for the claim that early screening reduces risk."
+      ],
+      "need": [
+       {
+        "re": "empirical evidence for",
+        "label": "empirical evidence for"
+       }
+      ],
+      "errs": [
+       {
+        "re": "empirical evidences",
+        "hint": "evidence 不可数，不加 s"
+       },
+       {
+        "re": "evidence of the claim",
+        "hint": "介词用 for"
+       }
+      ],
+      "e": "evidences of → evidence for。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：审稿说明",
+      "q": "用一句中文或英文说明：为什么不能把 simulate X under Y 的输出直接写成“已证实的实测事实”？",
+      "need": [
+       {
+        "re": "预测|模型|假设|条件|prediction|projection|assumption|model",
+        "label": "说明模拟输出的性质"
+       }
+      ],
+      "model": "模拟输出依赖于设定条件和模型假设，属于模型预测（model predictions），而非实际观测到的事实。",
+      "e": "区分模型预测与实证观测。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.2.3",
+   "title": "Constraining Parameters and Isolating Effects",
+   "goal": "读一份坡地作物水分模型的方法节选，掌握用 constrain X to Y 报告模型允许的取值范围、用 isolate the effect of X 写明检验因素及保持一致的条件；用对 continuous・extreme・precisely・strictly・curve・depth。",
+   "pre": [
+    "en.4.2.2：用 empirical evidence for X 对应证据与主张，用 simulate X under Y 交代模拟条件",
+    "en.4.1.3：用 derive X from Y 说明派生指标的来源"
+   ],
+   "scope": "词只练本课 6 个核心（continuous・extreme・precisely・strictly・curve・depth），crop・slope・mineral 只要求读懂；要点 B：用 constrain X to Y 报告模型允许的取值范围，介词用 to，写清受限参数 X 与上下限或允许集合 Y。要点 C：用 isolate the effect of X 写明要检验的因素 X，并用 by holding … constant / while keeping … unchanged 交代比较时保持一致的条件。不涉及归因（attribute X to Y，见 4.2.4）与冲突调和（见 4.2.5）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 continuous・extreme・precisely・strictly・curve・depth"
+    },
+    {
+     "id": "B",
+     "can": "用 constrain X to Y 报告模型允许的取值范围"
+    },
+    {
+     "id": "C",
+     "can": "用 isolate the effect of X 写明要检验的因素和比较时保持一致的条件"
+    }
+   ],
+   "core": [
+    "continuous",
+    "extreme",
+    "precisely",
+    "strictly",
+    "curve",
+    "depth"
+   ],
+   "gloss": [
+    "crop",
+    "slope",
+    "mineral"
+   ],
+   "points": [
+    "词：continuous（持续的：continuous irrigation）・extreme（极端的：extreme values）・precisely（精确地：measured precisely）・strictly（严格地：strictly within bounds）・curve（曲线：a growth curve）・depth（深度：root-zone depth）。",
+    "constrain X to Y：用于报告模型允许的取值范围；X 是受限变量或参数，Y 是具体区间或集合，搭配介词 to（不用 into），如 We constrain root-zone depth to the range of 15 to 60 cm。",
+    "isolate the effect of X：用于说明研究如何单独检验因素 X 的作用；effect 前加 the、后接 of，并交代比较时保持一致的条件（by holding … constant / while keeping … fixed）。",
+    "学术写作中，报告参数范围时须给出具体边界或单位，写控制条件时须指明哪几项变量保持不变，不能只说“controlled other factors”。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在 en.4.2.2 中，交代模拟对象和设定条件时，条件前用哪个介词？「simulate crop yield ___ dry conditions」",
+     "o": [
+      "under",
+      "into",
+      "by"
+     ],
+     "a": 0,
+     "why": [
+      "对，simulate X under Y 表示在 Y 条件下模拟 X。",
+      "into 不用于引出模拟条件。",
+      "by 引出方式或施事，不引出设定条件。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The field trials provide empirical evidence ___ the claim that mulch reduces evaporation.",
+     "a": [
+      "for"
+     ],
+     "e": "empirical evidence for X：支持某主张的实证证据用介词 for。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句符合 en.4.1.3「说明派生指标来源」的表达？",
+     "o": [
+      "We derive the moisture index from daily sensor readings.",
+      "We derive daily sensor readings to the moisture index.",
+      "We derive the moisture index on daily sensor readings."
+     ],
+     "a": 0,
+     "why": [
+      "对，derive X from Y 表示从原始数据 Y 推导出指标 X。",
+      "方向和介词都错了。",
+      "介词应为 from，不是 on。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队为什么要限制模型中的根区深度取值？",
+     "o": [
+      "避免极端假设扭曲生长曲线",
+      "因为现场无法测量土壤深度",
+      "为了减少试验田的数量"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说明排除极端假设以防扭曲生长曲线。",
+      "原文并未说无法测量，反而提到传感器读数。",
+      "文中没有提到减少试验田数量。"
+     ],
+     "lines": [
+      [
+       "To model hillside crop yield reliably, our team first calibrated a root-zone moisture equation.",
+       "为了可靠地模拟坡地作物产量，我们团队首先校准了一个根区水分方程。"
+      ],
+      [
+       "We constrain root-zone depth to values between 15 and 60 centimeters so that extreme assumptions do not distort the growth curve.",
+       "我们将根区深度限制在 15 至 60 厘米之间，以免极端假设扭曲生长曲线。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队如何单独检验持续灌溉的作用？",
+     "o": [
+      "在所有试验地块上保持坡度和矿物质含量一致",
+      "只在坡度最陡的地块进行灌溉",
+      "把矿物质含量设为随机变化"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文用 by holding slope and mineral content constant 说明保持这两项一致。",
+      "原文不是只选最陡地块，而是保持坡度一致。",
+      "原文是保持恒定，不是随机变化。"
+     ],
+     "lines": [
+      [
+       "Next, we designed a paired plot test to isolate the effect of continuous irrigation on weekly growth.",
+       "接着，我们设计了配对地块试验，以单独检验持续灌溉对每周生长的影响。"
+      ],
+      [
+       "We achieved this by holding slope and mineral content constant across all twelve plots.",
+       "我们通过在全部十二块试验田上保持坡度和矿物质含量恒定来实现这一点。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于水分传感器，原文强调了什么？",
+     "o": [
+      "每个深度的流量都得到精确记录，且输出严格限定在非负值",
+      "传感器只在极端天气下工作",
+      "模型允许输出负值以反映干旱"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 precisely recorded 和 strictly constrained to non-negative values。",
+      "文中未说只在极端天气工作。",
+      "模型明确将输出限制在非负值。"
+     ],
+     "lines": [
+      [
+       "Water flow at each depth was recorded precisely every thirty minutes throughout the growing season.",
+       "整个生长季内，每个深度的水流每三十分钟都被精确记录一次。"
+      ],
+      [
+       "In the final run, predicted runoff is strictly constrained to non-negative values along the entire response curve.",
+       "在最终运行中，整条响应曲线上的预测径流量被严格限定为非负值。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "如果不同地块的矿物质含量不同，会带来什么问题？",
+     "o": [
+      "无法判断产量变化究竟来自灌溉还是土壤差异",
+      "生长曲线会自动变成直线",
+      "模型将无法读取传感器数据"
+     ],
+     "a": 0,
+     "why": [
+      "对，变量未保持一致时，无法单独分离出灌溉的作用。",
+      "文中没有这一说法。",
+      "传感器数据读取不受此影响。"
+     ],
+     "lines": [
+      [
+       "Without keeping mineral levels uniform, the team could not isolate the effect of irrigation from baseline soil differences.",
+       "如果不保持矿物质水平一致，团队就无法将灌溉的影响与基线土壤差异分离开来。"
+      ],
+      [
+       "The appendix lists every parameter bound so that readers can verify how each input was constrained.",
+       "附录列出了每项参数的边界，以便读者核实各个输入是如何受限的。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在「We constrain root-zone depth to values between 15 and 60 centimeters」中，to 后面的成分交代了什么？",
+     "o": [
+      "模型允许的取值范围",
+      "实验持续的时间长度",
+      "被排除的试验地块编号"
+     ],
+     "a": 0,
+     "why": [
+      "对，constrain X to Y 中 Y 交代受限变量 X 允许的取值范围。",
+      "这里给的是厘米范围，不是时间。",
+      "不是地块编号。"
+     ],
+     "lines": [
+      [
+       "We constrain root-zone depth to values between 15 and 60 centimeters so that extreme assumptions do not distort the growth curve.",
+       "我们将根区深度限制在 15 至 60 厘米之间，以免极端假设扭曲生长曲线。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在「isolate the effect of continuous irrigation … by holding slope and mineral content constant」中，by 后面的结构起什么作用？",
+     "o": [
+      "写明比较时保持一致的条件",
+      "说明模型输出的单位",
+      "指出研究的局限性"
+     ],
+     "a": 0,
+     "why": [
+      "对，用 by holding … constant 交代控制不变的条件。",
+      "不涉及输出单位。",
+      "不是局限性，而是实验控制方法。"
+     ],
+     "lines": [
+      [
+       "Next, we designed a paired plot test to isolate the effect of continuous irrigation on weekly growth. We achieved this by holding slope and mineral content constant across all twelve plots.",
+       "接着，我们设计了配对地块试验，以单独检验持续灌溉对每周生长的影响。我们通过在全部十二块试验田上保持坡度和矿物质含量恒定来实现这一点。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 constrain X to Y 报告取值范围",
+     "ask": {
+      "t": "c",
+      "q": "哪句正确报告了模型参数的允许范围？",
+      "o": [
+       "We constrain the parameter to values between 0 and 1.",
+       "We constrain the parameter into values between 0 and 1.",
+       "We constrain to the parameter between 0 and 1."
+      ],
+      "a": 0,
+      "why": [
+       "对，constrain X to Y 介词用 to，X 紧跟动词后。",
+       "不用介词 into。",
+       "宾语 X 不能放在 to 后面。"
+      ]
+     },
+     "body": [
+      "<b>constrain X to Y</b>（主动）或 <b>X is constrained to Y</b>（被动）用于报告模型允许变量 X 取值的区间或集合 Y。",
+      "搭配介词固定用 <b>to</b>，Y 常为具体区间（between 15 and 60 cm / the range of 0 to 1）或集合（non-negative values）。",
+      "可在前面加副词 <b>strictly</b> 强调边界不可突破：is strictly constrained to …。"
+     ],
+     "ex": [
+      [
+       "The model constrains soil depth to values between 15 and 60 cm.",
+       "该模型将土壤深度限制在 15 至 60 厘米之间。"
+      ],
+      [
+       "Predicted flow is strictly constrained to non-negative values.",
+       "预测流量被严格限定为非负值。"
+      ]
+     ],
+     "err": [
+      [
+       "constrain the parameter into 0–1",
+       "constrain the parameter to 0–1",
+       "constrain 搭配介词 to，不用 into"
+      ],
+      [
+       "constrain to depth between 15 and 60 cm",
+       "constrain depth to between 15 and 60 cm",
+       "受限变量 X 紧跟在 constrain 后，to 引出取值范围 Y"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "用 isolate the effect of X 写清检验因素与一致条件",
+     "ask": {
+      "t": "f",
+      "q": "The study aims to isolate the effect ___ continuous irrigation by holding slope constant.",
+      "a": [
+       "of"
+      ],
+      "e": "固定搭配 isolate the effect of X。"
+     },
+     "body": [
+      "<b>isolate the effect of X (on Y)</b> 表示把因素 X 的影响从其他干扰因素中分离出来单独检验。",
+      "effect 前须加定冠词 <b>the</b>，后接介词 <b>of</b>（不接 on/for 来引出待检验因素 X）。",
+      "通常配合 <b>by holding … constant</b> 或 <b>while keeping … unchanged</b>，写明比较时哪些条件保持一致。"
+     ],
+     "ex": [
+      [
+       "We isolate the effect of continuous irrigation by holding slope constant.",
+       "我们通过保持坡度恒定来单独检验持续灌溉的作用。"
+      ],
+      [
+       "To isolate the effect of temperature, the team kept mineral content unchanged.",
+       "为了单独检验温度的影响，团队保持矿物质含量不变。"
+      ]
+     ],
+     "err": [
+      [
+       "isolate effect of irrigation",
+       "isolate the effect of irrigation",
+       "单数 effect 前需加定冠词 the"
+      ],
+      [
+       "isolate the effect on irrigation",
+       "isolate the effect of irrigation",
+       "待检验因素前用 of；on 引出受影响的结果指标"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "The sensor recorded water flow ___ every thirty minutes.",
+      "o": [
+       "precisely",
+       "extreme",
+       "depth"
+      ],
+      "a": 0,
+      "why": [
+       "对，副词 precisely 修饰动词 recorded，表示精确地。",
+       "extreme 是形容词，不能修饰动词。",
+       "depth 是名词，不能修饰动词。"
+      ]
+     },
+     "body": [
+      "<b>continuous</b>（持续的：continuous irrigation）・<b>extreme</b>（极端的：extreme values）・<b>precisely</b>（精确地：measured precisely）。",
+      "<b>strictly</b>（严格地：strictly constrained）・<b>curve</b>（曲线：growth curve）・<b>depth</b>（深度：root-zone depth）。",
+      "认读词：<b>crop</b>（作物）・<b>slope</b>（坡度）・<b>mineral</b>（矿物质）。"
+     ],
+     "ex": [
+      [
+       "Extreme assumptions can distort the entire growth curve.",
+       "极端假设会扭曲整条生长曲线。"
+      ],
+      [
+       "Root-zone depth was measured precisely before irrigation began.",
+       "灌溉开始前，根区深度经过了精确测量。"
+      ]
+     ],
+     "err": [
+      [
+       "strict constrained",
+       "strictly constrained",
+       "修饰过去分词 constrained 须用副词 strictly"
+      ],
+      [
+       "measure precise",
+       "measure precisely",
+       "修饰动词 measure 须用副词 precisely"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "In the simulation, daily intake is ___ to values between 10 and 40 liters.",
+     "o": [
+      "constrained",
+      "isolated",
+      "derived"
+     ],
+     "a": 0,
+     "why": [
+      "对，is constrained to 表示被限定在某取值范围内。",
+      "isolated 表示分离，不接取值范围。",
+      "derived 搭配 from，表示推导来源。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句写清了要检验的因素以及保持一致的条件？",
+     "o": [
+      "We isolate the effect of shade by holding soil depth constant.",
+      "We isolate the effect of shade on the growth curve.",
+      "We isolate the effect of shade in twelve hillside plots."
+     ],
+     "a": 0,
+     "why": [
+      "对，同时交代了检验因素（shade）和保持一致的条件（holding soil depth constant）。",
+      "只写了结果指标，未交代保持一致的条件。",
+      "只写了地块数量，未说明哪项条件保持一致。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The model constrains root-zone ___ (深度) to between 15 and 60 centimeters.",
+     "a": [
+      "depth"
+     ],
+     "e": "核心词 depth（深度）。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "To ___ the effect of continuous watering, we kept mineral levels identical.",
+     "a": [
+      "isolate"
+     ],
+     "e": "动词原形 isolate：isolate the effect of X。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The model only allows the growth rate to stay between 0% and 12%.",
+     "ins": "用 constrain X to Y 改写，保留数值和单位",
+     "a": [
+      "The model constrains the growth rate to between 0% and 12%.",
+      "The model constrains the growth rate to values between 0% and 12%.",
+      "The growth rate is constrained to between 0% and 12%."
+     ],
+     "need": [
+      {
+       "re": "[Cc]onstrain\\w*",
+       "label": "用 constrain"
+      },
+      {
+       "re": "\\bto\\b",
+       "label": "介词 to"
+      },
+      {
+       "re": "0%",
+       "label": "保留下限 0%"
+      },
+      {
+       "re": "12%",
+       "label": "保留上限 12%"
+      }
+     ],
+     "errs": [
+      {
+       "re": "constrain\\w*\\s+[\\w\\s-]+\\s+into\\b",
+       "hint": "constrain 搭配介词 to，不用 into"
+      },
+      {
+       "re": "constrain\\w*\\s+for\\b",
+       "hint": "用 constrain X to Y，不用 for"
+      }
+     ],
+     "e": "用 constrain X to Y 替代 only allows … to stay。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We constrain the output into non-negative values.",
+     "ins": "改正这句话中的介词错误",
+     "a": [
+      "We constrain the output to non-negative values."
+     ],
+     "need": [
+      {
+       "re": "[Cc]onstrain\\w*\\s+the\\s+output\\s+to\\s+non-negative\\s+values",
+       "label": "constrain X to Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "constrain\\w*\\s+[\\w\\s-]+\\s+into\\b",
+       "hint": "constrain 后接介词 to，不是 into"
+      }
+     ],
+     "e": "into → to。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "We isolate the effect of continuous irrigation by holding slope constant.",
+     "zh": "我们通过保持坡度恒定来单独检验持续灌溉的作用。",
+     "e": "注意 continuous 和 holding slope constant。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "极端假设会扭曲整条生长曲线。",
+     "a": [
+      "Extreme assumptions can distort the entire growth curve.",
+      "Extreme assumptions will distort the entire growth curve.",
+      "Extreme assumptions distort the entire growth curve.",
+      "Extreme assumptions may distort the whole growth curve."
+     ],
+     "need": [
+      {
+       "re": "[Ee]xtreme",
+       "label": "用 extreme"
+      },
+      {
+       "re": "curve",
+       "label": "用 curve"
+      }
+     ],
+     "errs": [
+      {
+       "re": "extremely assumptions",
+       "hint": "修饰名词 assumptions 用形容词 extreme，不用副词 extremely"
+      }
+     ],
+     "e": "extreme assumptions；growth curve。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "农业建模",
+     "q": "根据记录写一句方法说明：模型将土壤湿度（soil moisture）严格限定在 20% 到 80% 之间。用 strictly 和 constrain X to Y。",
+     "need": [
+      {
+       "re": "[Ss]trictly",
+       "label": "用 strictly"
+      },
+      {
+       "re": "[Cc]onstrain\\w*",
+       "label": "用 constrain"
+      },
+      {
+       "re": "\\bto\\b",
+       "label": "介词 to"
+      },
+      {
+       "re": "20%",
+       "label": "保留 20%"
+      },
+      {
+       "re": "80%",
+       "label": "保留 80%"
+      }
+     ],
+     "errs": [
+      {
+       "re": "constrain\\w*\\s+[\\w\\s-]+\\s+into\\b",
+       "hint": "constrain 搭配介词 to，不用 into"
+      },
+      {
+       "re": "\\bstrict\\s+constrain",
+       "hint": "修饰动词或分词用副词 strictly，不用形容词 strict"
+      }
+     ],
+     "model": "The model strictly constrains soil moisture to values between 20% and 80%.",
+     "e": "可用主动或被动，保留 strictly 与 to。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The researchers simulated crop yield ___ extreme heat conditions.（en.4.2.2）",
+     "a": [
+      "under"
+     ],
+     "e": "simulate X under Y：在 Y 条件下模拟 X。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "在「To isolate the effect of fertilizer, the team kept irrigation depth and slope unchanged」中，哪项是要检验的因素？",
+     "o": [
+      "fertilizer",
+      "irrigation depth",
+      "slope"
+     ],
+     "a": 0,
+     "why": [
+      "对，of 后面的 fertilizer 是待检验因素。",
+      "irrigation depth 是保持一致的条件。",
+      "slope 也是保持一致的条件。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "实验设计",
+     "q": "写一句实验说明：为了单独检验光照时长（light duration）的影响，我们保持温度（temperature）不变。用 isolate the effect of X。",
+     "need": [
+      {
+       "re": "[Ii]solate\\w*\\s+the\\s+effect\\s+of\\s+light\\s+duration",
+       "label": "isolate the effect of X"
+      },
+      {
+       "re": "temperature",
+       "label": "写明保持一致的条件 temperature"
+      },
+      {
+       "re": "constant|unchanged|fixed|uniform|same",
+       "label": "表达保持一致"
+      }
+     ],
+     "errs": [
+      {
+       "re": "isolate\\w*\\s+effect\\s+of\\b",
+       "hint": "effect 前需要定冠词 the：isolate the effect of"
+      },
+      {
+       "re": "isolate\\w*\\s+the\\s+effect\\s+(?:on|for|from)\\s+light",
+       "hint": "待检验因素前用 of，不用 on/for/from"
+      }
+     ],
+     "model": "To isolate the effect of light duration, we held temperature constant.",
+     "e": "先交代检验因素，再用 held/kept … constant 交代一致条件。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "每个深度的水流都经过了精确测量。",
+     "a": [
+      "Water flow at each depth was measured precisely.",
+      "The water flow at each depth was precisely measured.",
+      "Water flow at every depth was measured precisely."
+     ],
+     "need": [
+      {
+       "re": "depth",
+       "label": "用 depth"
+      },
+      {
+       "re": "precisely",
+       "label": "用 precisely"
+      }
+     ],
+     "errs": [
+      {
+       "re": "measured\\s+precise\\b|precise\\s+measured",
+       "hint": "修饰动词 measured 用副词 precisely，不用形容词 precise"
+      }
+     ],
+     "e": "at each depth；measured precisely。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We tried to isolate effect of mineral content by keeping slope constant.",
+     "ins": "改正这句话",
+     "a": [
+      "We tried to isolate the effect of mineral content by keeping slope constant."
+     ],
+     "need": [
+      {
+       "re": "isolate\\s+the\\s+effect\\s+of\\s+mineral\\s+content",
+       "label": "补上定冠词 the"
+      }
+     ],
+     "errs": [
+      {
+       "re": "isolate\\w*\\s+effect\\s+of\\b",
+       "hint": "单数 effect 前须加定冠词 the"
+      }
+     ],
+     "e": "isolate effect of → isolate the effect of。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "在方法部分附录中列出所有参数边界的主要目的是什么？",
+     "o": [
+      "让读者能够核实每个输入变量是如何受限的",
+      "展示传感器品牌和价格",
+      "替代正文中的实验结论"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文明确说明 so that readers can verify how each input was constrained。",
+      "文中未提及传感器价格。",
+      "附录不是为了替代结论。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪句同时写对了参数范围与词性搭配？",
+     "o": [
+      "Predicted runoff is strictly constrained to non-negative values.",
+      "Predicted runoff is strict constrained into non-negative values.",
+      "Predicted runoff is strictly constrained for non-negative values."
+     ],
+     "a": 0,
+     "why": [
+      "对，副词 strictly + constrained to。",
+      "strict 词性错，into 介词错。",
+      "介词应为 to，不是 for。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "方法节选",
+     "n": 3,
+     "prompt": "为一项电池温控模型研究写三句方法说明：① 用 constrain X to Y 报告模型将工作温度限制在 10°C 到 45°C 之间 ② 用 isolate the effect of X 说明如何通过保持放电速率（discharge rate）恒定来单独检验持续冷却（continuous cooling）的作用 ③ 用本课其余核心词中的至少一个（extreme・precisely・strictly・curve・depth）补充一条测量或曲线边界说明。",
+     "need": [
+      {
+       "re": "[Cc]onstrain\\w*.*\\bto\\b.*10",
+       "label": "① 用 constrain X to Y 报告温度范围"
+      },
+      {
+       "re": "[Ii]solate\\w*\\s+the\\s+effect\\s+of\\s+continuous\\s+cooling",
+       "label": "② 用 isolate the effect of continuous cooling"
+      },
+      {
+       "re": "extreme|precisely|strictly|curve|depth",
+       "label": "③ 用本课其余核心词之一"
+      }
+     ],
+     "errs": [
+      {
+       "re": "constrain\\w*\\s+[\\w\\s-]+\\s+into\\b",
+       "hint": "constrain 搭配介词 to，不用 into"
+      },
+      {
+       "re": "isolate\\w*\\s+effect\\s+of\\b",
+       "hint": "effect 前须加定冠词 the：isolate the effect of"
+      },
+      {
+       "re": "\\bstrict\\s+constrain",
+       "hint": "修饰动词或分词用副词 strictly"
+      },
+      {
+       "re": "measured\\s+precise\\b|recorded\\s+precise\\b",
+       "hint": "修饰动词用副词 precisely"
+      }
+     ],
+     "model": "①We constrain operating temperature to values between 10°C and 45°C. ②To isolate the effect of continuous cooling, we held the discharge rate constant across all trials. ③Cell voltage was recorded precisely so that extreme spikes would not distort the decay curve.",
+     "e": "三句各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条核对你的三句方法说明，修改后重新提交。",
+     "check": [
+      "① constrain X to Y 介词是 to，且保留了 10°C 和 45°C",
+      "② isolate the effect of X 带了定冠词 the，并写明保持 discharge rate 恒定",
+      "③ 至少用对了一个其余核心词，副词 strictly / precisely 未误用为形容词"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "交通仿真",
+     "q": "迁移：为城市交通模型写一句方法说明——通过保持车道数量（lane count）不变，单独检验信号灯配时（signal timing）的影响。用 isolate the effect of X。",
+     "need": [
+      {
+       "re": "[Ii]solate\\w*\\s+the\\s+effect\\s+of\\s+signal\\s+timing",
+       "label": "isolate the effect of signal timing"
+      },
+      {
+       "re": "lane\\s+count",
+       "label": "保持一致的条件 lane count"
+      },
+      {
+       "re": "constant|unchanged|fixed|uniform|same",
+       "label": "表达保持不变"
+      }
+     ],
+     "errs": [
+      {
+       "re": "isolate\\w*\\s+effect\\s+of\\b",
+       "hint": "effect 前须加定冠词 the"
+      },
+      {
+       "re": "isolate\\w*\\s+the\\s+effect\\s+(?:on|for|from)\\s+signal",
+       "hint": "待检验因素前用 of，不用 on/for/from"
+      }
+     ],
+     "model": "We isolate the effect of signal timing by keeping lane count unchanged across all corridors.",
+     "e": "先交代待检验因素，再用 keeping/holding … unchanged/constant 写明一致条件。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The team removed ___ outliers so they would not distort the demand curve.",
+     "o": [
+      "extreme",
+      "precisely",
+      "depth"
+     ],
+     "a": 0,
+     "why": [
+      "对，形容词 extreme 修饰名词 outliers。",
+      "precisely 是副词，不能修饰名词。",
+      "depth 语义不合。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了 constrain X to Y？",
+     "o": [
+      "We constrain annual emissions to values below 500 tons.",
+      "We constrain annual emissions into values below 500 tons.",
+      "We constrain to annual emissions below 500 tons."
+     ],
+     "a": 0,
+     "why": [
+      "对，constrain X to Y 结构完整、介词正确。",
+      "介词不能用 into。",
+      "宾语 X 应紧跟 constrain。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "临床试验",
+     "q": "写一句研究设计说明：为了单独检验剂量（dosage）的影响，我们在所有组中保持给药时间（dosing time）恒定。用 isolate the effect of X。",
+     "need": [
+      {
+       "re": "[Ii]solate\\w*\\s+the\\s+effect\\s+of\\s+dosage",
+       "label": "isolate the effect of dosage"
+      },
+      {
+       "re": "dosing\\s+time",
+       "label": "保持一致的条件 dosing time"
+      },
+      {
+       "re": "constant|unchanged|fixed|uniform|same",
+       "label": "表达保持恒定"
+      }
+     ],
+     "errs": [
+      {
+       "re": "isolate\\w*\\s+effect\\s+of\\b",
+       "hint": "effect 前须加定冠词 the"
+      },
+      {
+       "re": "isolate\\w*\\s+the\\s+effect\\s+(?:on|for|from)\\s+dosage",
+       "hint": "待检验因素前用 of"
+      }
+     ],
+     "model": "To isolate the effect of dosage, we held dosing time constant across all groups.",
+     "e": "isolate the effect of dosage + held dosing time constant。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The simulation restricts soil depth to stay between 20 cm and 50 cm.",
+     "ins": "用 constrain X to Y 改写，保留单位",
+     "a": [
+      "The simulation constrains soil depth to between 20 cm and 50 cm.",
+      "The simulation constrains soil depth to values between 20 cm and 50 cm.",
+      "Soil depth is constrained to between 20 cm and 50 cm."
+     ],
+     "need": [
+      {
+       "re": "[Cc]onstrain\\w*",
+       "label": "用 constrain"
+      },
+      {
+       "re": "\\bto\\b",
+       "label": "介词 to"
+      },
+      {
+       "re": "20\\s*cm",
+       "label": "保留 20 cm"
+      },
+      {
+       "re": "50\\s*cm",
+       "label": "保留 50 cm"
+      }
+     ],
+     "errs": [
+      {
+       "re": "constrain\\w*\\s+[\\w\\s-]+\\s+into\\b",
+       "hint": "constrain 搭配介词 to，不用 into"
+      }
+     ],
+     "e": "用 constrain X to Y 替换 restricts … to stay。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "实验室报告",
+     "q": "写一句：在持续监测（continuous monitoring）期间，每个深度的压力都被精确记录。用 continuous、depth、precisely。",
+     "need": [
+      {
+       "re": "[Cc]ontinuous",
+       "label": "用 continuous"
+      },
+      {
+       "re": "depth",
+       "label": "用 depth"
+      },
+      {
+       "re": "precisely",
+       "label": "用 precisely"
+      }
+     ],
+     "errs": [
+      {
+       "re": "recorded\\s+precise\\b|measured\\s+precise\\b",
+       "hint": "修饰动词用副词 precisely"
+      }
+     ],
+     "model": "During continuous monitoring, pressure at each depth was recorded precisely.",
+     "e": "同时用对三个核心词。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The forecast ___ flattens out after the third year.",
+      "o": [
+       "curve",
+       "strictly",
+       "extreme"
+      ],
+      "a": 0,
+      "why": [
+       "对，名词 curve 作主语，指预测曲线。",
+       "strictly 是副词。",
+       "extreme 是形容词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：经济预测（原文是作物生长曲线）"
+     },
+     {
+      "t": "f",
+      "ev": "B",
+      "ctx": "新语境：水文模型",
+      "q": "The model constrains river flow ___ values between 5 and 80 cubic meters per second.",
+      "a": [
+       "to"
+      ],
+      "e": "constrain X to Y 用介词 to。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：零售定价实验",
+      "q": "写一句：我们通过保持广告预算（ad budget）不变，单独检验折扣幅度（discount size）的影响。用 isolate the effect of X。",
+      "need": [
+       {
+        "re": "[Ii]solate\\w*\\s+the\\s+effect\\s+of\\s+discount\\s+size",
+        "label": "isolate the effect of discount size"
+       },
+       {
+        "re": "ad\\s+budget",
+        "label": "保持一致的条件 ad budget"
+       },
+       {
+        "re": "constant|unchanged|fixed|uniform|same",
+        "label": "表达保持不变"
+       }
+      ],
+      "errs": [
+       {
+        "re": "isolate\\w*\\s+effect\\s+of\\b",
+        "hint": "effect 前须加定冠词 the"
+       }
+      ],
+      "model": "We isolate the effect of discount size by keeping the ad budget unchanged.",
+      "e": "检验因素 + 一致条件。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The pipeline requires ___ monitoring to detect pressure drops early.",
+      "o": [
+       "continuous",
+       "depth",
+       "curve"
+      ],
+      "a": 0,
+      "why": [
+       "对，continuous monitoring 表示持续监测。",
+       "depth 是名词，语义不合。",
+       "curve 语义不合。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：管道监测"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：风电模型改错",
+      "q": "The wind model constrains blade speed into values below 30 rpm.",
+      "ins": "改正这句话",
+      "a": [
+       "The wind model constrains blade speed to values below 30 rpm."
+      ],
+      "need": [
+       {
+        "re": "constrains\\s+blade\\s+speed\\s+to\\s+values\\s+below\\s+30\\s+rpm",
+        "label": "constrain X to Y"
+       }
+      ],
+      "errs": [
+       {
+        "re": "constrain\\w*\\s+[\\w\\s-]+\\s+into\\b",
+        "hint": "constrain 搭配介词 to，不用 into"
+       }
+      ],
+      "e": "into → to。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：方法审阅",
+      "q": "用一句话说明：只写「We isolated the effect of pricing」为什么在方法部分还不够完整？",
+      "need": [
+       {
+        "re": "条件|变量|不变|恒定|一致|constant|unchanged|control",
+        "label": "指出缺少保持一致的条件"
+       }
+      ],
+      "model": "因为还没有写明比较时哪些其他变量或条件保持一致（例如 by holding … constant）。",
+      "e": "isolate the effect of X 需配合交代保持一致的条件。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.2.4",
+   "title": "Attributing Outcomes and Checking Assumptions",
+   "goal": "读城市拥堵收费试点评估简报，掌握用 attribute X to Y 区分待解释的结果和推定原因、用 X can be inferred from Y only if Z 写明学术推断所需的假设并核查依据；用对 considerably・indirect・presumably・unexpected・hence・origin。",
+   "pre": [
+    "en.2.7.5：用条件与事实两步核对阅读推断",
+    "en.4.2.1：preliminary findings suggest that 与后续分析修正先前发现"
+   ],
+   "scope": "词只练本课 6 个核心，commuter・toll・subway 只要求读懂；要点 B：用 attribute X to Y 区分待解释的结果 X 和推定原因 Y，主动语态不可漏掉宾语 X、介词用 to。要点 C：用 X can be inferred from Y only if Z 写明从观测结果 Y 得出结论 X 所需的假设 Z，并根据材料判断假设 Z 是否有依据。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 considerably・indirect・presumably・unexpected・hence・origin"
+    },
+    {
+     "id": "B",
+     "can": "用 attribute X to Y 区分待解释的结果和推定原因"
+    },
+    {
+     "id": "C",
+     "can": "用 X can be inferred from Y only if Z 写明推断所需的假设并判断其是否有依据"
+    }
+   ],
+   "core": [
+    "considerably",
+    "indirect",
+    "presumably",
+    "unexpected",
+    "hence",
+    "origin"
+   ],
+   "gloss": [
+    "commuter",
+    "toll",
+    "subway"
+   ],
+   "points": [
+    "词：considerably（显著地：fell considerably）・indirect（间接的：an indirect effect）・presumably（大概、据推测：presumably reflects）・unexpected（出乎意料的：an unexpected drop）・hence（因此：hence the team concluded）・origin（起源、来源：multiple origins）。",
+    "attribute X to Y：X 是待解释的结果，Y 是推定原因，搭配介词 to（不用 for / by / from）。主动语态必须带宾语 X（We attribute the drop to the toll），不可写成 attribute to Y；被动语态为 X is attributed to Y。",
+    "X can be inferred from Y only if Z：X 是推出的结论，Y 是观测结果或数据，Z 是推论成立所需的假设。infer 后接介词 from（不用 by / of）；写完假设 Z 后，须对照材料核查 Z 是否成立。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "在阅读推断题里，要确认一条推论成立，需要核对哪两项？（en.2.7.5）",
+     "o": [
+      "文中对所有人有效的条件 + 材料中该对象的具体事实",
+      "标题里的关键词 + 第一句的时间",
+      "作者的个人态度 + 结尾的礼貌用语"
+     ],
+     "a": 0,
+     "why": [
+      "对，条件与事实合起来才构成有效推断。",
+      "这只能定位话题，不能验证推论。",
+      "这与事实推断无关。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "Preliminary findings ___ that the policy reduced peak traffic.（en.4.2.1，保留不确定性）",
+     "a": [
+      "suggest"
+     ],
+     "e": "preliminary findings suggest that … 用于报告尚待复核的初步结果。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "哪句符合 en.4.2.3 的「单独检验某因素作用」写法？",
+     "o": [
+      "We isolated the effect of pricing by holding service frequency constant.",
+      "We isolated the effect for pricing with different frequencies.",
+      "We isolated pricing effect under random frequencies."
+     ],
+     "a": 0,
+     "why": [
+      "对，isolate the effect of X，并交代保持一致的条件。",
+      "effect 后用 of，且比较条件未保持一致。",
+      "缺少 the 与 of，且条件未控制。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "早期评论员把进城车流量下降归因于什么？",
+     "o": [
+      "新实施的市中心拥堵通行费",
+      "地铁线路的信号检修",
+      "大型雇主扩大居家办公"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 Early commentators attributed the decline in traffic to the new toll。",
+      "这是研究团队怀疑影响地铁客流的因素。",
+      "这是后文核查记录时发现的同期变化。"
+     ],
+     "lines": [
+      [
+       "Six months after the city introduced a downtown congestion toll, morning car traffic fell considerably.",
+       "市中心拥堵通行费实施六个月后，早高峰汽车流量显著下降。"
+      ],
+      [
+       "Early commentators attributed the decline in traffic to the new toll.",
+       "早期评论员将车流量下降归因于这项新通行费。"
+      ],
+      [
+       "However, transit logs also recorded an unexpected drop in subway commuter trips during the third month.",
+       "然而，交通日志也在第三个月记录到地铁通勤客流出现出乎意料的下降。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "研究团队怀疑第三个月地铁客流下降与什么有关？",
+     "o": [
+      "间接因素，例如两条主干线路的信号维修",
+      "通行费标准在第三个月突然翻倍",
+      "市中心所有停车场免费开放"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文提到 indirect factors, such as signal repairs on two main lines。",
+      "原文未提及通行费翻倍。",
+      "原文未提及停车场免费。"
+     ],
+     "lines": [
+      [
+       "The evaluation team warned against treating every shift as a direct outcome of pricing.",
+       "评估团队提醒，不要把每一项变化都视为定价的直接结果。"
+      ],
+      [
+       "They suggested that the sudden dip in subway use might be attributed to indirect factors, such as signal repairs on two main lines.",
+       "他们指出，地铁使用量的骤降可能归因于间接因素，例如两条主干线路的信号维修。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "要从「车流计数下降」推断「出行习惯发生持久转变」，报告指出必须满足什么前提？",
+     "o": [
+      "其他出行条件在试点期间保持不变",
+      "地铁票价必须同步下调一半",
+      "所有通勤者都填写了满意问卷"
+     ],
+     "a": 0,
+     "why": [
+      "对，only if other travel conditions remained unchanged。",
+      "原文未提票价下调。",
+      "原文未提问卷要求。"
+     ],
+     "lines": [
+      [
+       "The report then tested a broader claim about commuter behavior.",
+       "报告随后检验了一项关于通勤者行为的更宽泛主张。"
+      ],
+      [
+       "A lasting shift in travel habits can be inferred from lower traffic counts only if other travel conditions remained unchanged.",
+       "只有在其他出行条件保持不变的前提下，才能从车流计数下降推断出出行习惯发生了持久转变。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "核查记录后，团队对「其他出行条件保持不变」这一假设的判断是什么？",
+     "o": [
+      "缺乏依据，因为同期停车费率调整且多家雇主扩大了远程办公",
+      "完全成立，因为试点期间没有其他政策变动",
+      "无法核查，因为市政府丢失了停车记录"
+     ],
+     "a": 0,
+     "why": [
+      "对，两项同期变化直接说明该假设缺乏依据。",
+      "与原文相反。",
+      "原文已查到具体记录，并非无法核查。"
+     ],
+     "lines": [
+      [
+       "City records showed that parking fees rose and several major employers expanded remote work during the same period; hence, that assumption lacks support.",
+       "市政记录显示，同期停车费上涨且多家大型雇主扩大了远程办公；因此，该假设缺乏依据。"
+      ],
+      [
+       "The observed traffic drop has more than one origin and presumably reflects a combination of measures.",
+       "观测到的车流下降不止一个来源，大概反映了多项措施的叠加作用。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «attributed the decline in traffic to the new toll» 中，哪一项是待解释的结果（X）？",
+     "o": [
+      "the decline in traffic",
+      "the new toll",
+      "early commentators"
+     ],
+     "a": 0,
+     "why": [
+      "对，attribute 后紧跟的宾语 X 是待解释的结果，to 后面的 Y 是推定原因。",
+      "这是推定原因 Y。",
+      "这是作出归因的主体。"
+     ],
+     "lines": [
+      [
+       "Early commentators attributed the decline in traffic to the new toll.",
+       "早期评论员将车流量下降归因于这项新通行费。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «A lasting shift in travel habits can be inferred from lower traffic counts only if other travel conditions remained unchanged» 中，哪个部分是推论所需的假设（Z）？",
+     "o": [
+      "other travel conditions remained unchanged",
+      "lower traffic counts",
+      "a lasting shift in travel habits"
+     ],
+     "a": 0,
+     "why": [
+      "对，only if 引导的是推断成立必须依赖的假设 Z。",
+      "这是观测结果 Y。",
+      "这是试图得出的结论 X。"
+     ],
+     "lines": [
+      [
+       "A lasting shift in travel habits can be inferred from lower traffic counts only if other travel conditions remained unchanged.",
+       "只有在其他出行条件保持不变的前提下，才能从车流计数下降推断出出行习惯发生了持久转变。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "用 attribute X to Y 区分结果与原因",
+     "ask": {
+      "t": "c",
+      "q": "哪句正确表达「研究者把产量下降归因于土壤偏干」？",
+      "o": [
+       "Researchers attributed the yield drop to dry soil.",
+       "Researchers attributed dry soil to the yield drop.",
+       "Researchers attributed to dry soil the yield drop."
+      ],
+      "a": 0,
+      "why": [
+       "对，X（the yield drop）是结果，Y（dry soil）是原因。",
+       "把结果和原因的位置颠倒了。",
+       "不能把 to Y 直接放在 attribute 后面。"
+      ]
+     },
+     "body": [
+      "<b>attribute X to Y</b>：X 是<b>待解释的结果</b>，Y 是<b>推定原因</b>，介词固定用 <b>to</b>。",
+      "主动语态必须写出宾语 X：Analysts attribute the delay to staffing shortages. 不可漏掉 X 直接写 attribute to。",
+      "被动语态同样保持顺序：The sudden dip might be attributed to indirect factors."
+     ],
+     "ex": [
+      [
+       "The authors attribute the revenue gain to higher renewal rates.",
+       "作者将营收增长归因于更高的续约率。"
+      ],
+      [
+       "Part of the error can be attributed to uncalibrated sensors.",
+       "部分误差可归因于未校准的传感器。"
+      ]
+     ],
+     "err": [
+      [
+       "attribute the drop for the toll",
+       "attribute the drop to the toll",
+       "归因搭配用介词 to，不用 for / by / from"
+      ],
+      [
+       "We attribute to the toll.",
+       "We attribute the drop to the toll.",
+       "主动语态不可漏掉待解释的结果 X"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "用 X can be inferred from Y only if Z 写明推断假设",
+     "ask": {
+      "t": "f",
+      "q": "Higher demand can be inferred ___ rising prices only if supply remained fixed.",
+      "a": [
+       "from"
+      ],
+      "e": "be inferred from Y 表示「从观测结果 Y 推断出」。"
+     },
+     "body": [
+      "<b>X can be inferred from Y only if Z</b>：X 是结论，Y 是观测数据，Z 是推论成立所需的<b>假设</b>。",
+      "结论 X 作主语时用被动语态 <b>can be inferred from Y</b>，介词用 <b>from</b>（不用 by / of）。",
+      "学术阅读中写明假设 Z 后，要继续核查材料里 Z 是否有依据（has support / lacks support）。"
+     ],
+     "ex": [
+      [
+       "Better learning can be inferred from higher scores only if test difficulty stayed constant.",
+       "只有在试卷难度保持不变的前提下，才能从更高的分数推断出学习效果更好。"
+      ],
+      [
+       "A drop in infection can be inferred from fewer clinic visits only if testing access did not decline.",
+       "只有在检测可及性未下降的前提下，才能从就诊人数减少推断出感染率下降。"
+      ]
+     ],
+     "err": [
+      [
+       "can be inferred by lower counts",
+       "can be inferred from lower counts",
+       "infer 后接来源用介词 from"
+      ],
+      [
+       "can infer from lower counts",
+       "can be inferred from lower counts",
+       "结论作主语时用被动语态"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词",
+     "ask": {
+      "t": "c",
+      "q": "Parking fees rose at the same time; ___, the assumption lacks support.",
+      "o": [
+       "hence",
+       "origin",
+       "indirect"
+      ],
+      "a": 0,
+      "why": [
+       "对，hence 表示「因此」，引出逻辑结果。",
+       "origin 是名词「来源」。",
+       "indirect 是形容词「间接的」。"
+      ]
+     },
+     "body": [
+      "<b>considerably</b>（显著地：fell considerably）・<b>unexpected</b>（出乎意料的：an unexpected drop）・<b>indirect</b>（间接的：indirect factors）。",
+      "<b>presumably</b>（大概、据推测：presumably reflects）・<b>hence</b>（因此，副词，前用分号或句号）・<b>origin</b>（起源、来源：multiple origins）。",
+      "认读：commuter（通勤者）・toll（通行费）・subway（地铁）。"
+     ],
+     "ex": [
+      [
+       "Costs fell considerably after the warehouse moved.",
+       "仓库搬迁后，成本显著下降。"
+      ],
+      [
+       "The outbreak had an unexpected origin outside the port.",
+       "这次疫情的来源出乎意料，位于港区之外。"
+      ]
+     ],
+     "err": [
+      [
+       "Hence that the claim fails.",
+       "Hence, the claim fails.",
+       "hence 是副词，后面不加 that"
+      ],
+      [
+       "rose considerable",
+       "rose considerably",
+       "修饰动词用副词 considerably"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "句中 «The team attributed the slower delivery times to port congestion» 说明什么？",
+     "o": [
+      "待解释的结果是配送变慢，推定原因是港口拥堵",
+      "待解释的结果是港口拥堵，推定原因是配送变慢",
+      "港口拥堵与配送变慢没有关系"
+     ],
+     "a": 0,
+     "why": [
+      "对，X 是 slower delivery times，Y 是 port congestion。",
+      "因果顺序反了。",
+      "句意正是提出归因。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "材料显示：某市今年流感住院人数减少，但同期两家大型医院缩减了呼吸科床位。据此判断 «Lower infection rates can be inferred from fewer hospitalizations only if hospital capacity remained unchanged» 中的假设是否成立？",
+     "o": [
+      "缺乏依据，因为两家医院缩减了床位",
+      "有充分依据，因为住院人数确实减少了",
+      "无法判断，因为材料没提医院床位"
+     ],
+     "a": 0,
+     "why": [
+      "对，床位缩减直接推翻了 capacity remained unchanged 的假设。",
+      "住院人数减少是观测结果 Y，不能证明假设 Z 成立。",
+      "材料明确提到了床位缩减。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The analysts attributed the sharp rise in complaints ___ the software update.",
+     "a": [
+      "to"
+     ],
+     "e": "attribute X to Y 固定搭配介词 to。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Higher productivity can be ___ from shorter hours only if output quality stayed constant.",
+     "a": [
+      "inferred"
+     ],
+     "e": "X can be inferred from Y only if Z。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Analysts think the drop in sales was caused by bad weather. (attribute ... to ...)",
+     "ins": "用 attribute X to Y 改写，区分结果与原因",
+     "a": [
+      "Analysts attribute the drop in sales to bad weather.",
+      "Analysts attributed the drop in sales to bad weather."
+     ],
+     "need": [
+      {
+       "re": "[Aa]nalysts attribute[sd]? the drop in sales to bad weather",
+       "label": "用 attribute X to Y 区分结果与原因"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\battribute[sd]?\\s+to\\b",
+       "hint": "主动语态不可漏掉待解释的结果 X"
+      },
+      {
+       "re": "\\battribute[sd]?\\b[^.?!]{1,50}\\b(for|by|from)\\b",
+       "hint": "归因介词用 to，不用 for / by / from"
+      }
+     ],
+     "e": "结果 X 是 the drop in sales，原因 Y 是 bad weather。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Stronger demand can infer by higher sales only if prices did not fall.",
+     "ins": "改正这句话中的两处语法/搭配错误",
+     "a": [
+      "Stronger demand can be inferred from higher sales only if prices did not fall."
+     ],
+     "need": [
+      {
+       "re": "can be inferred from higher sales only if",
+       "label": "被动语态 + inferred from + only if"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcan\\s+infer\\s+from\\b",
+       "hint": "结论作主语时用被动语态 can be inferred"
+      },
+      {
+       "re": "\\binferred\\s+(by|of|in)\\b",
+       "hint": "infer 后接观测来源用 from"
+      }
+     ],
+     "e": "infer → be inferred，by → from。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The observed drop has more than one origin and presumably reflects a combination of measures.",
+     "zh": "观测到的下降不止一个来源，大概反映了多项措施的叠加作用。",
+     "e": "照原文写，注意 origin 与 presumably。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "试点后，早高峰车流量显著下降，但第三个月出现了出乎意料的波动。",
+     "a": [
+      "After the pilot, morning traffic fell considerably, but an unexpected fluctuation appeared in the third month.",
+      "After the trial, morning traffic dropped considerably, but there was an unexpected shift in the third month."
+     ],
+     "need": [
+      {
+       "re": "considerably",
+       "label": "用 considerably"
+      },
+      {
+       "re": "unexpected",
+       "label": "用 unexpected"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(fell|dropped|declined)\\s+considerable\\b",
+       "hint": "修饰动词用副词 considerably"
+      }
+     ],
+     "e": "considerably 修饰动词；unexpected 修饰名词。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学术报告",
+     "q": "根据记录：某大学图书馆借阅量下降，馆长认为原因在于电子书资源扩充。用 attribute X to Y 写一句。",
+     "need": [
+      {
+       "re": "[Aa]ttribute[sd]?\\b.*\\bto\\b",
+       "label": "用 attribute X to Y"
+      },
+      {
+       "re": "(borrow|loan|book|circulation|drop|decline|decrease)",
+       "label": "写明待解释的结果 X"
+      },
+      {
+       "re": "(e-?book|digital|electronic)",
+       "label": "写明推定原因 Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]ttributes?\\s+to\\b",
+       "hint": "主动语态不可漏掉宾语 X"
+      },
+      {
+       "re": "\\battribute[sd]?\\b[^.?!]{1,60}\\b(for|by|from)\\b",
+       "hint": "归因搭配用介词 to"
+      }
+     ],
+     "model": "The director attributes the decline in library borrowing to the expansion of e-books.",
+     "e": "先写结果（借阅量下降），再用 to 引出原因（电子书扩充）。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "A subsequent analysis ___ that the early estimate was too high.（en.4.2.1）",
+     "a": [
+      "revealed"
+     ],
+     "e": "a subsequent analysis revealed … 用于说明后续分析修正了先前发现。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "下面哪句中的 hence 用法正确？",
+     "o": [
+      "Two rival stores closed in May; hence, our local sales rose.",
+      "Two rival stores closed in May, hence that our local sales rose.",
+      "Two rival stores closed in May, hence our local sales rose."
+     ],
+     "a": 0,
+     "why": [
+      "对，hence 是副词，前用分号或句号，后加逗号。",
+      "hence 后不加 that，且前面不能只用逗号连两个分句。",
+      "两个独立分句不能只用逗号和 hence 连接。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "政策评估",
+     "q": "用 X can be inferred from Y only if Z 写一句：只有在检测标准保持不变的前提下，才能从不合格率下降推断出产品质量提升。",
+     "need": [
+      {
+       "re": "can be inferred from",
+       "label": "用 can be inferred from"
+      },
+      {
+       "re": "only if",
+       "label": "用 only if 引出假设"
+      },
+      {
+       "re": "(quality|improvement|better)",
+       "label": "结论 X"
+      },
+      {
+       "re": "(defect|failure|reject|rate)",
+       "label": "观测结果 Y"
+      },
+      {
+       "re": "(standard|criteria|criterion|test|inspection)",
+       "label": "假设 Z"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcan\\s+infer\\s+from\\b",
+       "hint": "结论作主语用被动语态 can be inferred"
+      },
+      {
+       "re": "\\binferred\\s+(by|of|in)\\b",
+       "hint": "介词用 from"
+      }
+     ],
+     "model": "Higher product quality can be inferred from a lower defect rate only if inspection standards remained unchanged.",
+     "e": "X＝higher product quality，Y＝a lower defect rate，Z＝inspection standards remained unchanged。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "这项变化大概源于间接因素，因此不能单凭车流数据下结论。",
+     "a": [
+      "This change presumably stems from indirect factors; hence, we cannot draw conclusions from traffic data alone.",
+      "The shift presumably has indirect origins; hence, we cannot conclude from traffic data alone."
+     ],
+     "need": [
+      {
+       "re": "presumably",
+       "label": "用 presumably"
+      },
+      {
+       "re": "indirect",
+       "label": "用 indirect"
+      },
+      {
+       "re": "hence",
+       "label": "用 hence"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Hh]ence\\s+that\\b",
+       "hint": "hence 后不加 that"
+      }
+     ],
+     "e": "注意 presumably、indirect、hence 的搭配与标点。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The authors attributed to the new policy the sharp drop in emissions.",
+     "ins": "调整语序，使 attribute X to Y 自然准确",
+     "a": [
+      "The authors attributed the sharp drop in emissions to the new policy."
+     ],
+     "need": [
+      {
+       "re": "attributed the sharp drop in emissions to the new policy",
+       "label": "attribute X to Y 正确语序"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\battributed\\s+to\\s+the\\s+new\\s+policy\\s+the\\b",
+       "hint": "把待解释的结果 X 放在 attribute 后面，原因 Y 放在 to 后面"
+      }
+     ],
+     "e": "先宾语 X，再 to Y。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "回顾课文，为什么团队认为「出行习惯发生持久转变」的推论站不住脚？",
+     "o": [
+      "因为同期停车费上涨且远程办公扩大，使「其他条件不变」的假设缺乏依据",
+      "因为早高峰车流量根本没有下降",
+      "因为地铁客流在第三个月大幅上升"
+     ],
+     "a": 0,
+     "why": [
+      "对，假设 Z 在材料中被同期变化推翻。",
+      "原文明确说早高峰车流量显著下降。",
+      "原文说地铁客流出现了意外下降。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "哪一句最适合放进学术评审意见中？",
+     "o": [
+      "Greater energy savings can be inferred from lower power bills only if winter temperatures were comparable.",
+      "Greater energy savings can infer from lower power bills only if winter temperatures were comparable.",
+      "Greater energy savings can be inferred by lower power bills only if winter temperatures were comparable."
+     ],
+     "a": 0,
+     "why": [
+      "对，结构与介词完全准确。",
+      "结论作主语应为被动语态 can be inferred。",
+      "介词应用 from，不用 by。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "研究评估备忘录",
+     "n": 3,
+     "prompt": "某医院试点预约系统后，候诊时间显著缩短，但同期医院新增了两名医生。请写三句评估意见：① 用 attribute X to Y 说明不能把候诊时间缩短完全归因于新预约系统 ② 用 X can be inferred from Y only if Z 写出从候诊时间缩短推断系统有效所需的假设（医护人手不变） ③ 用本课至少两个核心词（considerably・indirect・presumably・unexpected・hence・origin）说明该假设缺乏依据。",
+     "need": [
+      {
+       "re": "[Aa]ttribute[sd]?\\b.*\\bto\\b",
+       "label": "① 用 attribute X to Y"
+      },
+      {
+       "re": "can be inferred from.*only if",
+       "label": "② 用 X can be inferred from Y only if Z"
+      },
+      {
+       "re": "(considerably|indirect|presumably|unexpected|hence|origin)",
+       "label": "③ 用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]ttributes?\\s+to\\b",
+       "hint": "主动语态不可漏掉结果 X"
+      },
+      {
+       "re": "\\battribute[sd]?\\b[^.?!]{1,60}\\b(for|by|from)\\b",
+       "hint": "归因介词用 to"
+      },
+      {
+       "re": "\\bcan\\s+infer\\s+from\\b",
+       "hint": "用被动语态 can be inferred"
+      },
+      {
+       "re": "\\binferred\\s+(by|of|in)\\b",
+       "hint": "介词用 from"
+      },
+      {
+       "re": "\\b[Hh]ence\\s+that\\b",
+       "hint": "hence 后不加 that"
+      }
+     ],
+     "model": "① We cannot attribute the shorter waiting times entirely to the new booking system. ② System effectiveness can be inferred from shorter waiting times only if staffing levels remained constant. ③ Waiting times fell considerably after two doctors joined; hence, that assumption lacks support and the gain presumably has more than one origin.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① attribute X to Y 中，X 是待解释的结果，Y 是推定原因，介词用 to",
+      "② X can be inferred from Y only if Z 使用被动语态和介词 from，假设 Z 具体可核查",
+      "③ 至少用对两个本课核心词，hence 前用分号或句号且不加 that"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "商业分析",
+     "q": "迁移：某连锁店下调咖啡价格后销量大增，但同期门店延长了营业时间。用 X can be inferred from Y only if Z 写一句，点出推断「降价刺激了需求」所需的假设。",
+     "need": [
+      {
+       "re": "can be inferred from",
+       "label": "用 can be inferred from"
+      },
+      {
+       "re": "only if",
+       "label": "用 only if"
+      },
+      {
+       "re": "(hour|open|operating|schedule|time)",
+       "label": "写明营业时间不变这一假设"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcan\\s+infer\\s+from\\b",
+       "hint": "用被动语态 can be inferred"
+      },
+      {
+       "re": "\\binferred\\s+(by|of|in)\\b",
+       "hint": "介词用 from"
+      }
+     ],
+     "model": "Stronger price-driven demand can be inferred from higher coffee sales only if store operating hours remained unchanged.",
+     "e": "明确结论 X、观测结果 Y 与可核查假设 Z。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The study traced the contamination to an industrial ___ upstream.",
+     "o": [
+      "origin",
+      "hence",
+      "presumably"
+     ],
+     "a": 0,
+     "why": [
+      "对，origin 表示「来源、起源」，名词作宾语。",
+      "hence 是副词。",
+      "presumably 是副词。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确使用了 attribute X to Y？",
+     "o": [
+      "The report attributes the budget overrun to rising material costs.",
+      "The report attributes rising material costs to the budget overrun.",
+      "The report attributes to rising material costs the budget overrun."
+     ],
+     "a": 0,
+     "why": [
+      "对，结果（预算超支）在前，原因（材料涨价）在 to 后。",
+      "因果顺序颠倒。",
+      "语序错误。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "教育评估",
+     "q": "某校推行新教材后平均分上升，但同期削减了难题比例。用 X can be inferred from Y only if Z 写一句，写明从分数上升推断教材有效所需的假设，并加一句说明该假设缺乏依据。",
+     "need": [
+      {
+       "re": "can be inferred from",
+       "label": "用 can be inferred from"
+      },
+      {
+       "re": "only if",
+       "label": "用 only if"
+      },
+      {
+       "re": "(lack|no support|not supported|unsupported|fails|does not hold|invalid)",
+       "label": "说明假设缺乏依据"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcan\\s+infer\\s+from\\b",
+       "hint": "用被动语态 can be inferred"
+      },
+      {
+       "re": "\\binferred\\s+(by|of|in)\\b",
+       "hint": "介词用 from"
+      }
+     ],
+     "model": "The effectiveness of the new textbook can be inferred from higher average scores only if exam difficulty stayed constant. Because the share of hard items was reduced, that assumption lacks support.",
+     "e": "先写明推断假设，再依据材料判断。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "Researchers attributed the lower attendance for the rainstorm.",
+     "ins": "改正这句话中的介词错误",
+     "a": [
+      "Researchers attributed the lower attendance to the rainstorm."
+     ],
+     "need": [
+      {
+       "re": "attributed the lower attendance to the rainstorm",
+       "label": "attribute X to Y"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\battribute[sd]?\\b[^.?!]{1,60}\\b(for|by|from)\\b",
+       "hint": "归因介词用 to"
+      }
+     ],
+     "e": "for → to。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "运营简报",
+     "q": "写一句：维修后停机时间显著减少，大概得益于更早的故障预警。用 considerably 和 presumably。",
+     "need": [
+      {
+       "re": "considerably",
+       "label": "用 considerably"
+      },
+      {
+       "re": "presumably",
+       "label": "用 presumably"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b(fell|dropped|decreased|declined|reduced)\\s+considerable\\b",
+       "hint": "修饰动词用副词 considerably"
+      }
+     ],
+     "model": "Downtime fell considerably after the repair, presumably due to earlier fault alerts.",
+     "e": "considerably 修饰动词，presumably 引出推测。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "The policy had an ___ effect on local shops by shifting foot traffic to another street.",
+      "o": [
+       "indirect",
+       "origin",
+       "hence"
+      ],
+      "a": 0,
+      "why": [
+       "对，indirect 表示「间接的」。",
+       "origin 是名词。",
+       "hence 是副词。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：街区商业影响"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：电网报告",
+      "q": "Operators attributed the peak-load drop by mild weather.",
+      "ins": "改正介词错误",
+      "a": [
+       "Operators attributed the peak-load drop to mild weather."
+      ],
+      "need": [
+       {
+        "re": "attributed the peak-load drop to mild weather",
+        "label": "attribute X to Y"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\battribute[sd]?\\b[^.?!]{1,60}\\b(for|by|from)\\b",
+        "hint": "介词用 to"
+       }
+      ],
+      "e": "by → to。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：招聘分析",
+      "q": "用 X can be inferred from Y only if Z 写一句：只有在筛选标准保持不变的前提下，才能从录用率上升推断出候选人水平提高。",
+      "need": [
+       {
+        "re": "can be inferred from",
+        "label": "can be inferred from"
+       },
+       {
+        "re": "only if",
+        "label": "only if"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bcan\\s+infer\\s+from\\b",
+        "hint": "用被动语态 can be inferred"
+       },
+       {
+        "re": "\\binferred\\s+(by|of|in)\\b",
+        "hint": "介词用 from"
+       }
+      ],
+      "model": "Stronger candidate quality can be inferred from a higher offer rate only if screening standards remained unchanged.",
+      "e": "结论 X、观测结果 Y、假设 Z 三部分齐全。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "Two sensors failed during the test; ___, the readings from that day were excluded.",
+      "o": [
+       "hence",
+       "unexpected",
+       "indirect"
+      ],
+      "a": 0,
+      "why": [
+       "对，hence 表示「因此」。",
+       "形容词，语法不符。",
+       "形容词，语法不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：传感器数据清洗"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：农业研究",
+      "q": "用 attribute X to Y 写一句：作者将今年早熟归因于春季偏暖。",
+      "need": [
+       {
+        "re": "[Aa]ttribute[sd]?\\b.*\\bto\\b",
+        "label": "attribute X to Y"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Aa]ttributes?\\s+to\\b",
+        "hint": "不可漏掉待解释的结果 X"
+       },
+       {
+        "re": "\\battribute[sd]?\\b[^.?!]{1,60}\\b(for|by|from)\\b",
+        "hint": "介词用 to"
+       }
+      ],
+      "model": "The authors attribute this year's earlier harvest to a warmer spring.",
+      "e": "结果 X 在前，原因 Y 在 to 后。"
+     },
+     {
+      "t": "c",
+      "ev": "C",
+      "ctx": "新语境：公共卫生核查",
+      "q": "材料：某地区今年交通事故死亡人数下降，但同期高速公路因修路封闭了三个月。据此判断 «Safer driving can be inferred from fewer fatalities only if total traffic volume remained stable» 的假设是否有依据？",
+      "o": [
+       "缺乏依据，因为修路封路导致总车流量不稳定",
+       "有依据，因为死亡人数确实下降了",
+       "有依据，因为修路不会影响车流量"
+      ],
+      "a": 0,
+      "why": [
+       "对，封路三个月使总车流量保持稳定的假设缺乏依据。",
+       "死亡人数下降是观测结果 Y，不是假设 Z 的证据。",
+       "封路会直接改变车流量。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.2.5",
+   "title": "Contradicting Claims and Reconciling Findings",
+   "goal": "读两项远程医疗随访研究的对比综述，先核对研究对象、指标和条件是否可比，再用 X contradicts the claim that … 指出具体冲突，用 the findings can be reconciled once X is distinguished from Y 结合定义或样本差异解释表面分歧；用对 disagreement・opposing・prior・partly・dismiss・differently。",
+   "pre": [
+    "en.4.1.5：X is consistent with Y 与结论适用范围",
+    "en.4.2.4：attribute X to Y 与检查推断假设"
+   ],
+   "scope": "词只练本课 6 个核心，latter・widely・similarly 只要求读懂；要点 B：核对两项研究的对象、指标和条件是否可比，再用 X contradicts the claim that … 写出其中一项结果与另一项的哪条具体主张冲突（contradict 为及物动词，不加 with/to）。要点 C：用 the findings can be reconciled once X is distinguished from Y 解释表面冲突，并引用给定材料中的定义或样本差异（reconcile 用被动 can be reconciled，distinguish 搭配 from）。",
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 disagreement・opposing・prior・partly・dismiss・differently"
+    },
+    {
+     "id": "B",
+     "can": "核对研究可比性并用 X contradicts the claim that … 指出与哪条具体主张冲突"
+    },
+    {
+     "id": "C",
+     "can": "用 the findings can be reconciled once X is distinguished from Y 并引用定义或样本差异解释表面冲突"
+    }
+   ],
+   "core": [
+    "disagreement",
+    "opposing",
+    "prior",
+    "partly",
+    "dismiss",
+    "differently"
+   ],
+   "gloss": [
+    "latter",
+    "widely",
+    "similarly"
+   ],
+   "points": [
+    "词：disagreement（分歧：a sharp disagreement）・opposing（对立的：opposing conclusions）・prior（先前的：a prior study）・partly（部分地：partly explained by）・dismiss（摒弃、否定：dismiss a finding）・differently（不同地：defined differently）。",
+    "X contradicts the claim that …：先核对两项研究的对象、指标和条件是否可比，再写出结果 X 与哪条具体主张冲突。contradict 是及物动词，直接接宾语，不说 contradict with / to。",
+    "the findings can be reconciled once X is distinguished from Y：用于解释表面冲突并引用材料中的定义或样本差异。findings 作主语时用被动 can be reconciled；distinguish 搭配介词 from（不用 with）。",
+    "读懂：latter（后者）・widely（广泛地）・similarly（类似地）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "复习 en.4.1.5：表示“发现与某理论相容”用哪个搭配？",
+     "o": [
+      "is consistent with",
+      "is consistent to",
+      "is consistent from"
+     ],
+     "a": 0,
+     "why": [
+      "对，consistent 搭配 with。",
+      "不用 to。",
+      "不用 from。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The authors attribute the lower readmission rate ___ weekly follow-up calls.",
+     "a": [
+      "to"
+     ],
+     "e": "en.4.2.4：attribute X to Y。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "比较两项研究的结果前，首先应核对什么？",
+     "o": [
+      "研究对象、指标和条件是否可比",
+      "哪篇论文发表得更晚",
+      "哪篇论文的标题更短"
+     ],
+     "a": 0,
+     "why": [
+      "对，先确认可比性再判断是否真正冲突。",
+      "发表先后不决定可比性。",
+      "标题长短与可比性无关。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两项研究在哪些方面看似可比？",
+     "o": [
+      "患者群体、医院类型和 30 天观察期都相同",
+      "样本量完全一致且都在同一家医院",
+      "两项研究都得出了再入院率下降 18% 的结论"
+     ],
+     "a": 0,
+     "why": [
+      "对，都是城市医院的心衰患者、30 天观察期。",
+      "样本量分别是 1,200 和 1,150，且跨四家医院。",
+      "新研究没有发现总体再入院率下降。"
+     ],
+     "lines": [
+      [
+       "A prior study by Lin et al. (2023) tracked 1,200 heart-failure patients at four urban hospitals and claimed that weekly video check-ins reduced 30-day readmissions by 18%.",
+       "林等人（2023）的一项先前研究追踪了四家城市医院的 1,200 名心衰患者，主张每周视频随访能将 30 天再入院率降低 18%。"
+      ],
+      [
+       "Similarly, Patel et al. (2025) followed 1,150 heart-failure patients across four urban hospitals over the same 30-day window, yet found no drop in total readmissions.",
+       "类似地，帕特尔等人（2025）在四家城市医院追踪了 1,150 名心衰患者，观察期同为 30 天，却未发现总再入院率下降。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "为什么审稿人认为两项研究存在尖锐分歧？",
+     "o": [
+      "对象和条件看似可比，但新结果与先前的主张直接冲突",
+      "两项研究发表在完全不同的学科期刊上",
+      "新研究没有报告患者人数"
+     ],
+     "a": 0,
+     "why": [
+      "对，在对象和窗口一致的前提下，结论相反。",
+      "文中未提期刊差异。",
+      "新研究报告了 1,150 名患者。"
+     ],
+     "lines": [
+      [
+       "Because both studies examined the same patient group under comparable conditions, the opposing conclusions sparked a sharp disagreement among reviewers.",
+       "由于两项研究在可比条件下考察了同一患者群体，对立的结论在审稿人中引发了尖锐分歧。"
+      ],
+      [
+       "At first glance, Patel’s result contradicts the claim that weekly video check-ins lower 30-day readmissions.",
+       "乍看之下，帕特尔的结果与“每周视频随访能降低 30 天再入院率”这一主张相冲突。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "两项研究对“再入院”的定义有什么不同？",
+     "o": [
+      "前者只计非计划急诊再入院，后者还把计划内复查入院算了进去",
+      "前者只统计老年患者，后者只统计年轻患者",
+      "前者观察 30 天，后者观察 90 天"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是两项研究在指标定义上的核心差异。",
+      "文中未提年龄差异。",
+      "两项研究观察期都是 30 天。"
+     ],
+     "lines": [
+      [
+       "However, a closer reading of the methods section shows that the two teams defined readmissions differently.",
+       "然而，细读方法部分就会发现，两个团队对“再入院”的定义不同。"
+      ],
+      [
+       "Lin et al. counted only unplanned emergency readmissions, whereas the latter study combined unplanned readmissions with scheduled follow-up admissions for routine procedures.",
+       "林等人只统计非计划急诊再入院，而后者将非计划再入院与常规诊疗的计划内复查入院合并计算。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "综述作者最后对这两项研究持什么态度？",
+     "o": [
+      "不应轻易否定任何一项，区分两种入院类型后表面冲突即可调和",
+      "应全面否定先前的 2023 年研究",
+      "应停止一切远程医疗随访项目"
+     ],
+     "a": 0,
+     "why": [
+      "对，作者指出分歧部分源于指标口径不同，区分后可调和。",
+      "作者明确说不应匆忙否定任何一项。",
+      "文中没有这一建议。"
+     ],
+     "lines": [
+      [
+       "Therefore, clinicians should not dismiss either study; the disagreement is partly a result of inconsistent outcome definitions.",
+       "因此，临床医生不应否定任何一项研究；这一分歧部分源于结果指标定义不一致。"
+      ],
+      [
+       "In fact, the findings can be reconciled once unplanned readmissions are distinguished from scheduled admissions, a distinction now widely adopted in hospital reporting.",
+       "事实上，一旦将非计划再入院与计划内入院区分开来，两项发现便可调和；这一区分如今已在医院报告中广泛采用。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "句子 «Patel’s result contradicts the claim that …» 中，contradicts 后面怎么接宾语？",
+     "o": [
+      "直接接 the claim，不加介词",
+      "必须加 with 再接 the claim",
+      "必须加 to 再接 the claim"
+     ],
+     "a": 0,
+     "why": [
+      "对，contradict 是及物动词，直接接宾语。",
+      "contradict with 是常见中式误用。",
+      "不加 to。"
+     ],
+     "lines": [
+      [
+       "At first glance, Patel’s result contradicts the claim that weekly video check-ins lower 30-day readmissions.",
+       "乍看之下，帕特尔的结果与“每周视频随访能降低 30 天再入院率”这一主张相冲突。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«the findings can be reconciled once unplanned readmissions are distinguished from scheduled admissions» 中，为什么用 can be reconciled？",
+     "o": [
+      "findings 是“被调和”的对象，要用被动语态",
+      "reconcile 只能用于将来时",
+      "once 后面只能跟被动语态"
+     ],
+     "a": 0,
+     "why": [
+      "对，研究发现本身不能主动调和，需用被动 can be reconciled。",
+      "与将来时无关。",
+      "once 从句视语义可用主动或被动。"
+     ],
+     "lines": [
+      [
+       "In fact, the findings can be reconciled once unplanned readmissions are distinguished from scheduled admissions.",
+       "事实上，一旦将非计划再入院与计划内入院区分开来，两项发现便可调和。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "X contradicts the claim that …",
+     "ask": {
+      "t": "c",
+      "q": "哪句表达正确？",
+      "o": [
+       "The new trial contradicts the claim that the drug works within an hour.",
+       "The new trial contradicts with the claim that the drug works within an hour.",
+       "The new trial is contradict the claim that the drug works within an hour."
+      ],
+      "a": 0,
+      "why": [
+       "对，contradict 直接接宾语 the claim。",
+       "不加 with。",
+       "不能用 be + 动词原形。"
+      ]
+     },
+     "body": [
+      "先核对两项研究的<b>对象、指标和条件</b>是否可比，再用 <b>X contradicts the claim that …</b> 指出结果 X 与哪条具体主张冲突。",
+      "<b>contradict</b> 是及物动词，直接接宾语，不加 with / to / against。",
+      "that 从句须写清被反驳的<b>具体主张</b>，不要只笼统说 contradicts the prior study。"
+     ],
+     "ex": [
+      [
+       "The 2025 survey contradicts the claim that remote workers log fewer hours.",
+       "2025 年的调查与“远程办公者工时更少”的主张相冲突。"
+      ],
+      [
+       "Our field data contradict the claim that the coating resists salt water.",
+       "我们的实地数据与“该涂层耐盐水”的主张相矛盾。"
+      ]
+     ],
+     "err": [
+      [
+       "contradicts with the claim",
+       "contradicts the claim",
+       "contradict 为及物动词，不加 with"
+      ],
+      [
+       "contradicts to the claim",
+       "contradicts the claim",
+       "不加 to"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "the findings can be reconciled once X is distinguished from Y",
+     "ask": {
+      "t": "f",
+      "q": "The findings can be reconciled once short-term gains are distinguished ___ long-term retention.",
+      "a": [
+       "from"
+      ],
+      "e": "distinguish X from Y，搭配介词 from。"
+     },
+     "body": [
+      "用于解释两项研究的<b>表面冲突</b>，并点出材料中支持这一解释的<b>定义或样本差异</b>。",
+      "<b>the findings can be reconciled</b> 用被动语态，表示“这些发现可以得到调和”。",
+      "<b>once X is distinguished from Y</b> 中，distinguish 搭配介词 <b>from</b>（不用 with）；若 X 为复数，用 are distinguished from。"
+     ],
+     "ex": [
+      [
+       "The findings can be reconciled once urban commuters are distinguished from suburban drivers.",
+       "一旦将城区通勤者与郊区驾车者区分开来，两项发现便可调和。"
+      ],
+      [
+       "The findings can be reconciled once gross revenue is distinguished from net profit.",
+       "一旦将总营收与净利润区分开来，两项发现便可调和。"
+      ]
+     ],
+     "err": [
+      [
+       "distinguished with Y",
+       "distinguished from Y",
+       "distinguish 搭配 from，不用 with"
+      ],
+      [
+       "the findings can reconcile",
+       "the findings can be reconciled",
+       "findings 作主语用被动语态"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课的词",
+     "ask": {
+      "t": "c",
+      "q": "Reviewers should not ___ the prior study before checking its sample criteria.",
+      "o": [
+       "dismiss",
+       "disagreement",
+       "differently"
+      ],
+      "a": 0,
+      "why": [
+       "对，dismiss 为动词，意为“否定、摒弃”。",
+       "disagreement 是名词。",
+       "differently 是副词。"
+      ]
+     },
+     "body": [
+      "<b>disagreement</b>（分歧：a sharp disagreement）・<b>opposing</b>（对立的：opposing conclusions）・<b>prior</b>（先前的：a prior study）。",
+      "<b>partly</b>（部分地：partly due to / partly explained by）・<b>dismiss</b>（否定、摒弃：dismiss a claim）・<b>differently</b>（不同地：defined differently）。",
+      "读懂：latter（后者）・widely（广泛地）・similarly（类似地）。"
+     ],
+     "ex": [
+      [
+       "The disagreement is partly due to opposing definitions of the baseline.",
+       "这一分歧部分源于对基准线的对立定义。"
+      ],
+      [
+       "A prior study measured adherence differently, so we cannot dismiss its results.",
+       "一项先前研究对依从性的测量方式不同，因此我们不能否定其结果。"
+      ]
+     ],
+     "err": [
+      [
+       "dismiss about the study",
+       "dismiss the study",
+       "dismiss 是及物动词，直接接宾语"
+      ],
+      [
+       "prior than the trial",
+       "prior to the trial",
+       "作介词短语时用 prior to，作定语直接说 a prior trial"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "两项研究对象都是本科生，但 A 测词汇量、B 测口语流利度。能否直接说 B contradicts A 的核心主张？",
+     "o": [
+      "不能，因为两项研究的指标不同，不可直接比较",
+      "能，只要对象都是本科生就可以",
+      "能，因为 B 的样本更大"
+     ],
+     "a": 0,
+     "why": [
+      "对，指标不同，不满足可比条件。",
+      "对象相同但指标不同，不能直接判为冲突。",
+      "样本大小不改变指标不可比的事实。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句准确使用本课句型 C？",
+     "o": [
+      "The findings can be reconciled once full-time staff are distinguished from contractors.",
+      "The findings can reconcile once full-time staff are distinguished with contractors.",
+      "The findings can be reconciled once full-time staff distinguish from contractors."
+     ],
+     "a": 0,
+     "why": [
+      "对，被动 can be reconciled 且搭配 distinguished from。",
+      "reconcile 需被动，且 distinguish 不用 with。",
+      "staff 是被区分的对象，需用 are distinguished from。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The updated audit ___ the claim that overtime costs fell last quarter.",
+     "a": [
+      "contradicts"
+     ],
+     "e": "单数主语 audit，用 contradicts，直接接 the claim。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The findings can be ___ once routine visits are distinguished from emergency admissions.",
+     "a": [
+      "reconciled"
+     ],
+     "e": "can be reconciled（被动）。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The 2025 report contradicts with the claim that battery life stays stable in winter.",
+     "ins": "改正这句话中的搭配错误",
+     "a": [
+      "The 2025 report contradicts the claim that battery life stays stable in winter."
+     ],
+     "need": [
+      {
+       "re": "contradicts the claim that",
+       "label": "contradicts 直接接 the claim that"
+      }
+     ],
+     "errs": [
+      {
+       "re": "contradicts? (with|to|against)\\b",
+       "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+      },
+      {
+       "re": "\\b(is|are|was|were) contradict\\b",
+       "hint": "不要把 be 动词和动词原形 contradict 连用"
+      }
+     ],
+     "e": "去掉 with：contradicts the claim that。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The findings can reconcile once paid leave is distinguished with unpaid leave.",
+     "ins": "改正这句话中的两处错误",
+     "a": [
+      "The findings can be reconciled once paid leave is distinguished from unpaid leave."
+     ],
+     "need": [
+      {
+       "re": "can be reconciled",
+       "label": "被动 can be reconciled"
+      },
+      {
+       "re": "distinguished from",
+       "label": "distinguished from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "findings can reconcile\\b",
+       "hint": "findings 作主语时用被动语态：can be reconciled"
+      },
+      {
+       "re": "distinguished (with|to)\\b",
+       "hint": "distinguish 搭配介词 from，不用 with 或 to"
+      }
+     ],
+     "e": "can reconcile → can be reconciled；with → from。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The disagreement is partly due to opposing definitions.",
+     "zh": "这一分歧部分源于对立的定义。",
+     "e": "照原文拼写：disagreement、partly、opposing。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "两个团队对再入院的定义不同，因此我们不应否定这项先前研究。",
+     "a": [
+      "The two teams defined readmissions differently, so we should not dismiss the prior study.",
+      "Because the two teams defined readmissions differently, we should not dismiss the prior study.",
+      "The two teams defined readmissions differently, so we should not dismiss this prior study."
+     ],
+     "need": [
+      {
+       "re": "differently",
+       "label": "用 differently"
+      },
+      {
+       "re": "dismiss",
+       "label": "用 dismiss"
+      },
+      {
+       "re": "prior",
+       "label": "用 prior"
+      }
+     ],
+     "errs": [
+      {
+       "re": "dismiss (about|of|to)\\b",
+       "hint": "dismiss 是及物动词，直接接宾语"
+      },
+      {
+       "re": "prior than\\b",
+       "hint": "说 a prior study 或 prior to，不说 prior than"
+      }
+     ],
+     "e": "defined … differently；dismiss the prior study。"
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "学术综述",
+     "q": "两项可比研究都测了同一批诊所的候诊时间；2024 年报告称网上预约能缩短候诊时间，但 2025 年数据未见缩短。用 X contradicts the claim that … 写一句。",
+     "need": [
+      {
+       "re": "contradicts? the claim that",
+       "label": "X contradicts the claim that …"
+      },
+      {
+       "re": "wait(ing)? time|appointment|booking",
+       "label": "写明具体主张"
+      }
+     ],
+     "errs": [
+      {
+       "re": "contradicts? (with|to|against)\\b",
+       "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+      },
+      {
+       "re": "\\b(is|are|was|were) contradict\\b",
+       "hint": "不要把 be 动词和动词原形 contradict 连用"
+      }
+     ],
+     "model": "The 2025 data contradict the claim that online booking reduces waiting time.",
+     "e": "data 可配复数 contradict 或单数 contradicts。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "The two teams reached ___ conclusions even though they used the same dataset.",
+     "a": [
+      "opposing"
+     ],
+     "e": "opposing conclusions（对立的结论）。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "材料：A 统计“所有离职员工”，B 只统计“自愿离职员工”。用句型 C 解释表面分歧时，X 和 Y 应填什么？",
+     "o": [
+      "voluntary departures 和 total turnover（或 involuntary layoffs）",
+      "两家公司的成立年份",
+      "两项调查的问卷页数"
+     ],
+     "a": 0,
+     "why": [
+      "对，这正是材料中造成表面分歧的定义差异。",
+      "成立年份未解释统计口径差异。",
+      "问卷页数与定义无关。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "方法审读",
+     "q": "材料：A 项研究统计“所有缺勤（含病假）”，B 项只统计“无故缺勤”。用 the findings can be reconciled once X is distinguished from Y 写一句解释。",
+     "need": [
+      {
+       "re": "[Tt]he findings can be reconciled once",
+       "label": "the findings can be reconciled once"
+      },
+      {
+       "re": "(is|are) distinguished from",
+       "label": "is/are distinguished from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "findings can reconcile\\b",
+       "hint": "findings 作主语用被动：can be reconciled"
+      },
+      {
+       "re": "distinguished (with|to)\\b",
+       "hint": "distinguish 搭配 from，不用 with / to"
+      }
+     ],
+     "model": "The findings can be reconciled once excused sick leave is distinguished from unexcused absences.",
+     "e": "引用材料中的定义差异即可。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "表面上的分歧部分源于两项研究对样本的划分方式不同。",
+     "a": [
+      "The apparent disagreement is partly due to how the two studies defined the sample differently.",
+      "The apparent disagreement is partly because the two studies divided the sample differently.",
+      "The disagreement is partly because the two studies grouped the sample differently."
+     ],
+     "need": [
+      {
+       "re": "disagreement",
+       "label": "用 disagreement"
+      },
+      {
+       "re": "partly",
+       "label": "用 partly"
+      },
+      {
+       "re": "differently",
+       "label": "用 differently"
+      }
+     ],
+     "errs": [
+      {
+       "re": "dismiss (about|of|to)\\b",
+       "hint": "dismiss 是及物动词，直接接宾语"
+      }
+     ],
+     "e": "disagreement + partly + differently。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "We should not dismiss about the prior study just because its results look opposing.",
+     "ins": "改正这句话中的搭配错误",
+     "a": [
+      "We should not dismiss the prior study just because its results look opposing.",
+      "We should not dismiss the prior study just because it reached opposing results."
+     ],
+     "need": [
+      {
+       "re": "dismiss the prior study",
+       "label": "dismiss 直接接宾语"
+      }
+     ],
+     "errs": [
+      {
+       "re": "dismiss (about|of|to)\\b",
+       "hint": "dismiss 是及物动词，直接接宾语，不加 about"
+      }
+     ],
+     "e": "去掉 about：dismiss the prior study。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "回顾课文：林等人与帕特尔等人的研究之所以能调和，关键依据是什么？",
+     "o": [
+      "前者只计非计划急诊再入院，后者把计划内复查入院也算了进去",
+      "两项研究分别在不同国家进行",
+      "后者的患者人数比前者少 50 人"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是指标定义的差异。",
+      "文中未提国家差异。",
+      "50 人的样本差不足以解释方向相反的结果。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "以下哪组词能最准确地填入“The ___ is ___ explained by how the two trials measured recovery ___.”？",
+     "o": [
+      "disagreement / partly / differently",
+      "opposing / prior / dismiss",
+      "dismiss / partly / opposing"
+     ],
+     "a": 0,
+     "why": [
+      "对，名词 disagreement、副词 partly、副词 differently 词性与句义都契合。",
+      "词性不符。",
+      "词性不符。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "文献综述备忘录",
+     "n": 3,
+     "prompt": "你正在审读两项关于“校园午休政策与下午注意力”的研究：两项研究对象都是中学生、条件可比，但 A 称延长午休提高了下午测试成绩，B 未见提高；细读方法发现 A 测的是“阅读理解”，B 测的是“限时计算”。写三句：① 用 X contradicts the claim that … 指出表面冲突 ② 用 the findings can be reconciled once X is distinguished from Y 结合指标差异解释 ③ 用本课至少一个核心词（disagreement・opposing・prior・partly・dismiss・differently）给出审读建议。",
+     "need": [
+      {
+       "re": "contradicts? the claim that",
+       "label": "① X contradicts the claim that …"
+      },
+      {
+       "re": "[Tt]he findings can be reconciled once .* (is|are) distinguished from",
+       "label": "② the findings can be reconciled once X is distinguished from Y"
+      },
+      {
+       "re": "disagreement|opposing|prior|partly|dismiss|differently",
+       "label": "③ 用本课至少一个核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "contradicts? (with|to|against)\\b",
+       "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+      },
+      {
+       "re": "findings can reconcile\\b",
+       "hint": "findings 作主语用被动：can be reconciled"
+      },
+      {
+       "re": "distinguished (with|to)\\b",
+       "hint": "distinguish 搭配 from，不用 with / to"
+      },
+      {
+       "re": "dismiss (about|of|to)\\b",
+       "hint": "dismiss 是及物动词，直接接宾语"
+      }
+     ],
+     "model": "①Study B contradicts the claim that a longer lunch break raises afternoon test scores. ②The findings can be reconciled once reading comprehension is distinguished from timed arithmetic. ③We should not dismiss the prior study, as the disagreement is partly due to how performance was measured differently.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照反馈逐条检查，在原输入框里修改，改完再提交一次。原来的答案会保留。",
+     "check": [
+      "① contradicts 后直接接 the claim that，不加 with/to，且写清具体主张",
+      "② the findings can be reconciled 用被动，once 后用 is/are distinguished from",
+      "③ 明确引用了阅读理解与限时计算的指标差异",
+      "④ 核心词词性与搭配准确（dismiss 直接接宾语）"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "行业研究简报",
+     "q": "迁移：两项可比的零售研究都考察了会员折扣；新研究发现总利润率未升反降，与旧研究“会员折扣能提升整体利润率”的主张冲突。用 X contradicts the claim that … 写一句。",
+     "need": [
+      {
+       "re": "contradicts? the claim that",
+       "label": "X contradicts the claim that …"
+      },
+      {
+       "re": "margin|profit",
+       "label": "写明利润率主张"
+      }
+     ],
+     "errs": [
+      {
+       "re": "contradicts? (with|to|against)\\b",
+       "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+      },
+      {
+       "re": "\\b(is|are|was|were) contradict\\b",
+       "hint": "不要把 be 动词和动词原形 contradict 连用"
+      }
+     ],
+     "model": "The new retail study contradicts the claim that member discounts raise overall profit margins.",
+     "e": "contradicts + the claim that …。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "The ___ between the two reports is ___ explained by their sample age ranges.",
+     "o": [
+      "disagreement / partly",
+      "dismiss / prior",
+      "opposing / differently"
+     ],
+     "a": 0,
+     "why": [
+      "对，名词 disagreement 作主语，副词 partly 修饰 explained。",
+      "词性不符。",
+      "词性不符。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪句正确运用了本课的冲突表达？",
+     "o": [
+      "The follow-up survey contradicts the claim that transit subsidies cut car use.",
+      "The follow-up survey contradicts with the claim that transit subsidies cut car use.",
+      "The follow-up survey is contradict the claim that transit subsidies cut car use."
+     ],
+     "a": 0,
+     "why": [
+      "对，contradicts 直接接 the claim that。",
+      "多加了 with。",
+      "动词形式错。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "临床研究对比",
+     "q": "材料：A 项研究纳入的是“轻症门诊患者”，B 项纳入的是“重症住院患者”。用 the findings can be reconciled once X is distinguished from Y 写一句解释表面冲突。",
+     "need": [
+      {
+       "re": "[Tt]he findings can be reconciled once",
+       "label": "the findings can be reconciled once"
+      },
+      {
+       "re": "(is|are) distinguished from",
+       "label": "is/are distinguished from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "findings can reconcile\\b",
+       "hint": "findings 作主语用被动：can be reconciled"
+      },
+      {
+       "re": "distinguished (with|to)\\b",
+       "hint": "distinguish 搭配 from，不用 with / to"
+      }
+     ],
+     "model": "The findings can be reconciled once mild outpatients are distinguished from severe inpatients.",
+     "e": "引用样本差异完成调和句。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "B",
+     "q": "The field trial contradicts with the claim that the filter removes all fine dust.",
+     "ins": "改正这句话",
+     "a": [
+      "The field trial contradicts the claim that the filter removes all fine dust."
+     ],
+     "need": [
+      {
+       "re": "contradicts the claim that",
+       "label": "contradicts the claim that"
+      }
+     ],
+     "errs": [
+      {
+       "re": "contradicts? (with|to|against)\\b",
+       "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+      }
+     ],
+     "e": "去掉 with。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "A",
+     "ctx": "同行评审",
+     "q": "写一句审稿意见：不要因为结果对立就否定那项先前研究。用上 opposing、dismiss 和 prior。",
+     "need": [
+      {
+       "re": "opposing",
+       "label": "用 opposing"
+      },
+      {
+       "re": "dismiss",
+       "label": "用 dismiss"
+      },
+      {
+       "re": "prior",
+       "label": "用 prior"
+      }
+     ],
+     "errs": [
+      {
+       "re": "dismiss (about|of|to)\\b",
+       "hint": "dismiss 是及物动词，直接接宾语"
+      },
+      {
+       "re": "prior than\\b",
+       "hint": "说 the prior study，不说 prior than"
+      }
+     ],
+     "model": "Do not dismiss the prior study simply because it reports opposing results.",
+     "e": "三个核心词全部到位且搭配正确。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Because the two labs calibrated their sensors ___, we should not ___ the earlier measurements.",
+      "o": [
+       "differently / dismiss",
+       "opposing / disagreement",
+       "prior / partly"
+      ],
+      "a": 0,
+      "why": [
+       "对，副词 differently 修饰 calibrated，动词 dismiss 接宾语。",
+       "词性不符。",
+       "词性不符。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：实验室传感器校准"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：能源政策评估",
+      "q": "The regional dataset contradicts against the claim that peak pricing cuts evening demand.",
+      "ins": "改正这句话",
+      "a": [
+       "The regional dataset contradicts the claim that peak pricing cuts evening demand."
+      ],
+      "need": [
+       {
+        "re": "contradicts the claim that",
+        "label": "contradicts the claim that"
+       }
+      ],
+      "errs": [
+       {
+        "re": "contradicts? (with|to|against)\\b",
+        "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+       }
+      ],
+      "e": "去掉 against。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：教育评估",
+      "q": "材料：A 项研究统计“入学人数”，B 项统计“毕业人数”。用 the findings can be reconciled once X is distinguished from Y 写一句。",
+      "need": [
+       {
+        "re": "[Tt]he findings can be reconciled once",
+        "label": "the findings can be reconciled once"
+       },
+       {
+        "re": "(is|are) distinguished from",
+        "label": "is/are distinguished from"
+       }
+      ],
+      "errs": [
+       {
+        "re": "findings can reconcile\\b",
+        "hint": "findings 作主语用被动：can be reconciled"
+       },
+       {
+        "re": "distinguished (with|to)\\b",
+        "hint": "distinguish 搭配 from，不用 with / to"
+       }
+      ],
+      "model": "The findings can be reconciled once enrollment figures are distinguished from graduation rates.",
+      "e": "区分入学与毕业两项指标。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "The ___ between the two forecasts is ___ driven by their ___ assumptions about inflation.",
+      "o": [
+       "disagreement / partly / opposing",
+       "dismiss / prior / differently",
+       "opposing / partly / disagreement"
+      ],
+      "a": 0,
+      "why": [
+       "对，名词 disagreement、副词 partly、形容词 opposing 均准确。",
+       "词性不符。",
+       "位置颠倒。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：宏观经济预测"
+     },
+     {
+      "t": "free",
+      "ev": "B",
+      "ctx": "新语境：软件工程调研",
+      "q": "两项可比调研都针对大型研发团队；新调研显示代码审查并未拖慢发布节奏，与旧报告“严格代码审查会延长发布周期”的主张冲突。用 X contradicts the claim that … 写一句。",
+      "need": [
+       {
+        "re": "contradicts? the claim that",
+        "label": "X contradicts the claim that …"
+       },
+       {
+        "re": "review|release|cycle",
+        "label": "写明具体主张"
+       }
+      ],
+      "errs": [
+       {
+        "re": "contradicts? (with|to|against)\\b",
+        "hint": "contradict 是及物动词，直接接宾语，不加 with / to / against"
+       }
+      ],
+      "model": "The new survey contradicts the claim that strict code reviews lengthen release cycles.",
+      "e": "contradicts + the claim that …。"
+     },
+     {
+      "t": "rw",
+      "ev": "C",
+      "ctx": "新语境：供应链分析",
+      "q": "The findings can reconcile once domestic orders are distinguished with export orders.",
+      "ins": "改正这句话中的两处错误",
+      "a": [
+       "The findings can be reconciled once domestic orders are distinguished from export orders."
+      ],
+      "need": [
+       {
+        "re": "can be reconciled",
+        "label": "被动 can be reconciled"
+       },
+       {
+        "re": "distinguished from",
+        "label": "distinguished from"
+       }
+      ],
+      "errs": [
+       {
+        "re": "findings can reconcile\\b",
+        "hint": "findings 作主语用被动：can be reconciled"
+       },
+       {
+        "re": "distinguished (with|to)\\b",
+        "hint": "distinguish 搭配 from，不用 with / to"
+       }
+      ],
+      "e": "can be reconciled；distinguished from。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.4.2.6",
+   "title": "单元阅读：Why Two Models Disagree About Urban Heat",
+   "goal": "读一篇分析两个城市热岛模型分歧的学术短文，掌握 climate・concrete・absorb 三个核心词，并综合运用本单元前 5 课的学术表达（重点复习 attribute X to Y 与 the findings can be reconciled once X is distinguished from Y）解释研究分歧。",
+   "pre": [
+    "本单元第 1–5 课"
+   ],
+   "scope": "不新增句型；climate・concrete・absorb 是新核心词；brick・shade・roof 只要求读懂。本文是为本课写的城市气候模型对比短文，重点复习第 4 课的 attribute X to Y 和第 5 课的 the findings can be reconciled once X is distinguished from Y，同时复现本单元其余核心句型。",
+   "read": {
+    "title": "Why Two Models Disagree About Urban Heat",
+    "lines": [
+     [
+      "Two urban climate models recently produced sharply different forecasts for summer heat in the same riverside city.",
+      "最近，两个城市气候模型对同一座滨河城市的夏季高温给出了截然不同的预测。"
+     ],
+     [
+      "Model A predicted that dense downtown blocks would remain nearly four degrees warmer than surrounding suburbs after sunset.",
+      "模型 A 预测，日落后高密度市中心街区的温度将比周边郊区高出近四度。"
+     ],
+     [
+      "Model B simulated the same city under identical wind and humidity settings, yet projected a difference of less than two degrees.",
+      "模型 B 在相同的风速和湿度设定下模拟了同一座城市，却预测温差不到两度。"
+     ],
+     [
+      "At first glance, the second result seemed to contradict the claim that dense concrete districts trap extreme nighttime heat.",
+      "乍一看，第二个结果似乎与“密集的混凝土城区会锁住极端夜间热量”的主张相矛盾。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "A closer review of the model parameters revealed why the two teams reached opposing conclusions.",
+      "对模型参数的进一步审查揭示了两个团队得出相反结论的原因。"
+     ],
+     [
+      "Model A constrained surface materials to dark asphalt, brick, and concrete, which absorb solar radiation rapidly during the afternoon.",
+      "模型 A 将地表材料限定为深色沥青、砖块和混凝土，这些材料在午后会迅速吸收太阳辐射。"
+     ],
+     [
+      "Its authors therefore attributed the steep nighttime warming to heat stored in walls and pavements.",
+      "因此，其作者将夜间急剧升温归因于墙体和路面储存的热量。"
+     ],
+     [
+      "Model B, by contrast, included pale roofs and street trees that provide shade across residential blocks.",
+      "相比之下，模型 B 纳入了浅色屋顶以及为住宅街区提供遮阴的行道树。"
+     ],
+     [
+      "As a result, it attributed much of the remaining heat to traffic exhaust rather than building surfaces alone.",
+      "因此，它将剩余的大部分热量归因于交通尾气，而非仅仅归因于建筑表面。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Field sensors installed across twelve intersections later provided empirical evidence for both mechanisms.",
+      "后来在十二个路口安装的实地传感器为这两种机制都提供了实证依据。"
+     ],
+     [
+      "Preliminary findings suggest that air temperature at street level responds strongly to tree shade during the afternoon.",
+      "初步发现表明，街道层面的气温在午后对树荫反应强烈。"
+     ],
+     [
+      "A subsequent analysis revealed, however, that surface temperature on exposed concrete remains elevated well past midnight.",
+      "然而，后续分析揭示，暴露在外的混凝土表面温度在午夜过后很久仍然居高不下。"
+     ],
+     [
+      "Crucially, Model A had reported surface temperature, whereas Model B had reported air temperature two meters above the ground.",
+      "关键在于，模型 A 报告的是地表温度，而模型 B 报告的是离地两米处的气温。"
+     ],
+     [
+      "The two metrics move together only if wind mixing is strong enough to transfer surface heat into the air.",
+      "只有当风力混合足够强、能将地表热量传递到空气中时，这两个指标才会同步变化。"
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "Once city planners looked at the definitions, the apparent disagreement became much easier to interpret.",
+      "一旦城市规划者查看了定义，这种表面上的分歧就变得容易解释得多。"
+     ],
+     [
+      "The findings can be reconciled once surface temperature is distinguished from near-ground air temperature.",
+      "一旦将地表温度与近地面气温区分开来，这些发现就可以得到调和。"
+     ],
+     [
+      "Both models are useful, provided that engineers specify which layer of the urban climate they intend to cool.",
+      "只要工程师明确他们打算降温的是城市气候中的哪一层，这两个模型就都是有用的。"
+     ],
+     [
+      "Adding shade lowers daytime air heat quickly, while replacing dark concrete reduces the heat absorbed after dusk.",
+      "增加遮阴能迅速降低白天气温，而替换深色混凝土则能减少黄昏后吸收并留存的热量。"
+     ]
+    ]
+   },
+   "ev": [
+    {
+     "id": "A",
+     "can": "用对 climate・concrete・absorb 并准确概括两套城市热岛模型的分歧与调和"
+    },
+    {
+     "id": "B",
+     "can": "准确运用 attribute X to Y 区分待解释的结果与推定原因"
+    },
+    {
+     "id": "C",
+     "can": "准确运用 the findings can be reconciled once X is distinguished from Y 解释表面冲突"
+    }
+   ],
+   "core": [
+    "climate",
+    "concrete",
+    "absorb"
+   ],
+   "gloss": [
+    "brick",
+    "shade",
+    "roof"
+   ],
+   "points": [
+    "内容：两个城市气候模型对同一滨河城市夏季夜间温差预测不同（近 4 度 vs 不到 2 度） → 参数差异（模型 A 仅限沥青、砖块和混凝土，归因于墙体和路面储热；模型 B 纳入浅色屋顶与行道树荫，归因于交通尾气） → 十二个路口的实地传感器证实两种机制 → 关键差异在于指标定义（地表温度 vs 离地两米气温） → 区分两项指标后结果得以调和。",
+    "词：climate（气候：urban climate models）・concrete（混凝土：exposed concrete / dark concrete）・absorb（吸收：absorb solar radiation / heat absorbed after dusk）；认读：brick・shade・roof。",
+    "重点复习句型 B：attribute X to Y（把结果 X 归因于原因 Y，搭配介词 to；主动语态必须带宾语 X，如 Its authors attributed the warming to heat stored in walls）。",
+    "重点复习句型 C：the findings can be reconciled once X is distinguished from Y（一旦将 X 与 Y 区分开来，这些发现便可调和；distinguish 搭配介词 from，不用 with）。"
+   ],
+   "v": 2,
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "The team attributed the drop in air quality ___ heavy truck traffic.（第 4 课）",
+     "o": [
+      "to",
+      "for",
+      "by"
+     ],
+     "a": 0,
+     "why": [
+      "对，attribute X to Y 固定搭配介词 to。",
+      "不用 for。",
+      "不用 by。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "f",
+     "q": "The findings can be reconciled once daily averages are distinguished ___ peak readings.（第 5 课）",
+     "a": [
+      "from"
+     ],
+     "e": "distinguish X from Y，搭配介词 from。"
+    },
+    {
+     "id": "r3",
+     "sec": "retrieve",
+     "act": "回忆",
+     "t": "c",
+     "q": "Model B simulated the same city ___ identical wind and humidity settings.（第 2 课）",
+     "o": [
+      "under",
+      "into",
+      "over"
+     ],
+     "a": 0,
+     "why": [
+      "对，simulate X under Y 用 under 引出设定条件。",
+      "不用 into。",
+      "不用 over。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "关于 Model A 和 Model B 的预测结果，哪项符合第一段？",
+     "o": [
+      "在相同风速和湿度设定下，Model B 预测的夜间温差远小于 Model A",
+      "两个模型采用了不同的风速设定，因此结果不同",
+      "Model A 预测郊区比市中心更热"
+     ],
+     "a": 0,
+     "why": [
+      "对，Model A 预测近 4 度，Model B 在相同风速和湿度下预测不到 2 度。",
+      "原文明确说明是 identical wind and humidity settings。",
+      "原文说市中心比周边郊区更热。"
+     ],
+     "lines": [
+      [
+       "Two urban climate models recently produced sharply different forecasts for summer heat in the same riverside city.",
+       "最近，两个城市气候模型对同一座滨河城市的夏季高温给出了截然不同的预测。"
+      ],
+      [
+       "Model A predicted that dense downtown blocks would remain nearly four degrees warmer than surrounding suburbs after sunset.",
+       "模型 A 预测，日落后高密度市中心街区的温度将比周边郊区高出近四度。"
+      ],
+      [
+       "Model B simulated the same city under identical wind and humidity settings, yet projected a difference of less than two degrees.",
+       "模型 B 在相同的风速和湿度设定下模拟了同一座城市，却预测温差不到两度。"
+      ],
+      [
+       "At first glance, the second result seemed to contradict the claim that dense concrete districts trap extreme nighttime heat.",
+       "乍一看，第二个结果似乎与“密集的混凝土城区会锁住极端夜间热量”的主张相矛盾。"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "Model B 与 Model A 在参数设定上的主要区别是什么？",
+     "o": [
+      "Model B 纳入了浅色屋顶和提供遮阴的行道树",
+      "Model B 只考虑了深色沥青和混凝土",
+      "Model B 排除了交通尾气的影响"
+     ],
+     "a": 0,
+     "why": [
+      "对，Model B included pale roofs and street trees that provide shade。",
+      "这是 Model A 的设定。",
+      "相反，Model B 将大部分剩余热量归因于交通尾气。"
+     ],
+     "lines": [
+      [
+       "A closer review of the model parameters revealed why the two teams reached opposing conclusions.",
+       "对模型参数的进一步审查揭示了两个团队得出相反结论的原因。"
+      ],
+      [
+       "Model A constrained surface materials to dark asphalt, brick, and concrete, which absorb solar radiation rapidly during the afternoon.",
+       "模型 A 将地表材料限定为深色沥青、砖块和混凝土，这些材料在午后会迅速吸收太阳辐射。"
+      ],
+      [
+       "Its authors therefore attributed the steep nighttime warming to heat stored in walls and pavements.",
+       "因此，其作者将夜间急剧升温归因于墙体和路面储存的热量。"
+      ],
+      [
+       "Model B, by contrast, included pale roofs and street trees that provide shade across residential blocks.",
+       "相比之下，模型 B 纳入了浅色屋顶以及为住宅街区提供遮阴的行道树。"
+      ],
+      [
+       "As a result, it attributed much of the remaining heat to traffic exhaust rather than building surfaces alone.",
+       "因此，它将剩余的大部分热量归因于交通尾气，而非仅仅归因于建筑表面。"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "实地传感器与后续分析揭示了两个模型最关键的指标差异是什么？",
+     "o": [
+      "Model A 报告地表温度，Model B 报告离地两米处的气温",
+      "Model A 只在午后测量，Model B 只在午夜测量",
+      "Model A 的传感器装在郊区，Model B 装在路口"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文明确指出 Model A reported surface temperature, whereas Model B reported air temperature two meters above the ground。",
+      "原文未说两模型只在单一时段测量。",
+      "十二个路口的传感器是后来安装用于验证两种机制的。"
+     ],
+     "lines": [
+      [
+       "Field sensors installed across twelve intersections later provided empirical evidence for both mechanisms.",
+       "后来在十二个路口安装的实地传感器为这两种机制都提供了实证依据。"
+      ],
+      [
+       "Preliminary findings suggest that air temperature at street level responds strongly to tree shade during the afternoon.",
+       "初步发现表明，街道层面的气温在午后对树荫反应强烈。"
+      ],
+      [
+       "A subsequent analysis revealed, however, that surface temperature on exposed concrete remains elevated well past midnight.",
+       "然而，后续分析揭示，暴露在外的混凝土表面温度在午夜过后很久仍然居高不下。"
+      ],
+      [
+       "Crucially, Model A had reported surface temperature, whereas Model B had reported air temperature two meters above the ground.",
+       "关键在于，模型 A 报告的是地表温度，而模型 B 报告的是离地两米处的气温。"
+      ],
+      [
+       "The two metrics move together only if wind mixing is strong enough to transfer surface heat into the air.",
+       "只有当风力混合足够强、能将地表热量传递到空气中时，这两个指标才会同步变化。"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "sec": "input",
+     "act": "理解",
+     "t": "c",
+     "q": "根据第四段，城市规划者如何看待这两个模型？",
+     "o": [
+      "只要明确降温目标针对哪一层，两个模型都有实用价值",
+      "必须淘汰 Model A，只保留 Model B",
+      "增加遮阴和替换深色混凝土的效果完全相同"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 Both models are useful, provided that engineers specify which layer of the urban climate they intend to cool。",
+      "原文并未否定 Model A。",
+      "原文指出遮阴迅速降低白天气温，替换深色混凝土减少黄昏后吸收留存的热量，作用不同。"
+     ],
+     "lines": [
+      [
+       "Once city planners looked at the definitions, the apparent disagreement became much easier to interpret.",
+       "一旦城市规划者查看了定义，这种表面上的分歧就变得容易解释得多。"
+      ],
+      [
+       "The findings can be reconciled once surface temperature is distinguished from near-ground air temperature.",
+       "一旦将地表温度与近地面气温区分开来，这些发现就可以得到调和。"
+      ],
+      [
+       "Both models are useful, provided that engineers specify which layer of the urban climate they intend to cool.",
+       "只要工程师明确他们打算降温的是城市气候中的哪一层，这两个模型就都是有用的。"
+      ],
+      [
+       "Adding shade lowers daytime air heat quickly, while replacing dark concrete reduces the heat absorbed after dusk.",
+       "增加遮阴能迅速降低白天气温，而替换深色混凝土则能减少黄昏后吸收并留存的热量。"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "在 «Its authors therefore attributed the steep nighttime warming to heat stored in walls and pavements» 中，哪部分是待解释的结果（X），哪部分是推定原因（Y）？",
+     "o": [
+      "X = the steep nighttime warming；Y = heat stored in walls and pavements",
+      "X = heat stored in walls and pavements；Y = the steep nighttime warming",
+      "X = its authors；Y = the steep nighttime warming"
+     ],
+     "a": 0,
+     "why": [
+      "对，attribute X to Y 中，X 是结果，Y 是原因。",
+      "顺序颠倒了。",
+      "its authors 是主语（作出归因的人），不是结果 X。"
+     ],
+     "lines": [
+      [
+       "Its authors therefore attributed the steep nighttime warming to heat stored in walls and pavements.",
+       "因此，其作者将夜间急剧升温归因于墙体和路面储存的热量。"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "c",
+     "q": "«The findings can be reconciled once surface temperature is distinguished from near-ground air temperature» 的作用是什么？",
+     "o": [
+      "通过区分两项定义不同的指标，说明表面冲突可以调和",
+      "彻底推翻其中一项模型的结论",
+      "证明两项指标在任何条件下都完全相等"
+     ],
+     "a": 0,
+     "why": [
+      "对，reconcile 表示调和表面分歧，once X is distinguished from Y 点明调和的前提。",
+      "调和不是否定某一方。",
+      "相反，正是因为两项指标不同才产生表面分歧。"
+     ],
+     "lines": [
+      [
+       "The findings can be reconciled once surface temperature is distinguished from near-ground air temperature.",
+       "一旦将地表温度与近地面气温区分开来，这些发现就可以得到调和。"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "sec": "notice",
+     "act": "理解",
+     "t": "teach",
+     "title": "复习句型 B：attribute X to Y",
+     "ask": {
+      "t": "c",
+      "q": "哪一句的归因表达完全正确？",
+      "o": [
+       "Model B attributed much of the heat to traffic exhaust.",
+       "Model B attributed to traffic exhaust.",
+       "Model B attributed much of the heat for traffic exhaust."
+      ],
+      "a": 0,
+      "why": [
+       "对，主动语态带宾语 X，并用介词 to 引出原因 Y。",
+       "主动语态缺少宾语 X。",
+       "介词误用，应为 to 而非 for。"
+      ]
+     },
+     "body": [
+      "<b>结构</b>：主动语态为 <b>attribute X（结果）to Y（原因）</b>；被动语态为 <b>X is attributed to Y</b>。",
+      "<b>常见陷阱</b>：主动语态不可省去宾语 X 直接写 attribute to Y；介词固定用 <b>to</b>，不用 for / by / from。",
+      "<b>语境功能</b>：在对比不同模型或研究时，用于清晰交代各方分别将现象归因于什么机制。"
+     ],
+     "ex": [
+      [
+       "The authors attributed the nighttime warming to heat stored in concrete walls.",
+       "作者将夜间升温归因于混凝土墙体储存的热量。"
+      ],
+      [
+       "Much of the afternoon cooling was attributed to street tree shade.",
+       "午后大部分降温被归因于行道树的树荫。"
+      ]
+     ],
+     "err": [
+      [
+       "The report attributes to traffic exhaust.",
+       "The report attributes the heat to traffic exhaust.",
+       "主动语态必须写出宾语 X"
+      ],
+      [
+       "They attributed the gap by different sensors.",
+       "They attributed the gap to different sensors.",
+       "归因搭配介词 to"
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "sec": "notice",
+     "act": "回忆",
+     "t": "teach",
+     "title": "复习句型 C：the findings can be reconciled once X is distinguished from Y",
+     "ask": {
+      "t": "f",
+      "q": "The findings can be reconciled once surface heat is ___ from air temperature.",
+      "a": [
+       "distinguished"
+      ],
+      "e": "被动语态 is distinguished from。"
+     },
+     "body": [
+      "<b>结构</b>：<b>the findings can be reconciled once X is distinguished from Y</b>（一旦将 X 与 Y 区分开来，这些发现便可调和）。",
+      "<b>搭配要点</b>：distinguish X <b>from</b> Y，介词用 from，不用 with；若 X 为复数，用 are distinguished from。",
+      "<b>语境功能</b>：用于回应两项研究或模型的表面分歧，指出双方测量的对象、口径或样本边界其实不同。"
+     ],
+     "ex": [
+      [
+       "The findings can be reconciled once surface temperature is distinguished from near-ground air temperature.",
+       "一旦将地表温度与近地面气温区分开来，这些发现就可以得到调和。"
+      ],
+      [
+       "The two reports can be reconciled once short-term spikes are distinguished from seasonal averages.",
+       "一旦将短期峰值与季节平均值区分开来，这两份报告就可以得到调和。"
+      ]
+     ],
+     "err": [
+      [
+       "once X is distinguished with Y",
+       "once X is distinguished from Y",
+       "distinguish 搭配 from，不用 with"
+      ],
+      [
+       "The findings can reconcile once ...",
+       "The findings can be reconciled once ...",
+       "findings 作主语时用被动 be reconciled"
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "sec": "notice",
+     "act": "辨别",
+     "t": "teach",
+     "title": "本课核心词与认读词",
+     "ask": {
+      "t": "c",
+      "q": "Dark concrete surfaces ___ solar radiation rapidly during the afternoon.",
+      "o": [
+       "absorb",
+       "climate",
+       "shade"
+      ],
+      "a": 0,
+      "why": [
+       "对，absorb 表示吸收（热量、辐射、水分等）。",
+       "climate 是名词，意为气候。",
+       "shade 是名词，意为树荫、遮阴。"
+      ]
+     },
+     "body": [
+      "<b>climate</b>（气候：urban climate models / local climate）。",
+      "<b>concrete</b>（混凝土，不可数名词：dark concrete / exposed concrete）。",
+      "<b>absorb</b>（吸收：absorb solar radiation / heat absorbed after dusk）。",
+      "认读：<b>brick</b>（砖块）・<b>shade</b>（遮阴、树荫）・<b>roof</b>（屋顶）。"
+     ],
+     "ex": [
+      [
+       "Engineers must specify which layer of the urban climate they want to cool.",
+       "工程师必须明确他们想降温的是城市气候中的哪一层。"
+      ],
+      [
+       "Replacing dark concrete reduces the amount of heat absorbed after sunset.",
+       "替换深色混凝土可以减少日落后吸收的热量。"
+      ]
+     ],
+     "err": [
+      [
+       "dark concretes absorb heat",
+       "dark concrete absorbs heat",
+       "concrete 作“混凝土”讲时不可数，不加 -s"
+      ],
+      [
+       "absorb in solar radiation",
+       "absorb solar radiation",
+       "absorb 是及物动词，直接接宾语"
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句正确使用了本课核心词？",
+     "o": [
+      "Exposed concrete absorbs solar heat rapidly in summer.",
+      "Exposed concretes absorb solar heat rapidly in summer.",
+      "Exposed concrete absorbs in solar heat rapidly in summer."
+     ],
+     "a": 0,
+     "why": [
+      "对，concrete 不可数，absorb 直接接宾语。",
+      "concrete 作混凝土讲时不加 -s。",
+      "absorb 为及物动词，不加 in。"
+     ]
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句的调和表达完全正确？",
+     "o": [
+      "The findings can be reconciled once daytime peaks are distinguished from nighttime averages.",
+      "The findings can be reconciled once daytime peaks are distinguished with nighttime averages.",
+      "The findings can reconcile once daytime peaks are distinguished from nighttime averages."
+     ],
+     "a": 0,
+     "why": [
+      "对，be reconciled 用被动，distinguish 搭配 from。",
+      "distinguish 不用 with。",
+      "findings 作主语需用被动 can be reconciled。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Model A attributed the steep nighttime warming ___ heat stored in walls and pavements.",
+     "a": [
+      "to"
+     ],
+     "e": "attribute X to Y，填 to。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Dark asphalt and ___ absorb solar radiation rapidly during the afternoon.",
+     "a": [
+      "concrete"
+     ],
+     "e": "concrete（混凝土），不可数。"
+    },
+    {
+     "id": "p5",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The team attributed to traffic exhaust for the remaining heat.",
+     "ins": "改正这句话的归因结构",
+     "a": [
+      "The team attributed the remaining heat to traffic exhaust."
+     ],
+     "need": [
+      {
+       "re": "[Aa]ttributed\\s+the\\s+remaining\\s+heat\\s+to\\s+traffic\\s+exhaust",
+       "label": "attribute X to Y 正确语序与介词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]ttributes?\\s+to\\b",
+       "hint": "主动语态必须带宾语 X：attribute X to Y"
+      },
+      {
+       "re": "\\b[Aa]ttributed\\s+to\\s+traffic\\s+exhaust\\s+for\\b",
+       "hint": "结果 X 放前面，原因 Y 放 to 后面，不用 for"
+      }
+     ],
+     "e": "主动语态为 attribute X to Y。"
+    },
+    {
+     "id": "p6",
+     "sec": "practice",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "The findings can be reconciled once surface temperature is distinguished with air temperature.",
+     "ins": "改正这句话中的介词错误",
+     "a": [
+      "The findings can be reconciled once surface temperature is distinguished from air temperature."
+     ],
+     "need": [
+      {
+       "re": "distinguished\\s+from",
+       "label": "distinguished from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+       "hint": "distinguish X from Y，介词用 from，不用 with"
+      }
+     ],
+     "e": "distinguish X from Y。"
+    },
+    {
+     "id": "p7",
+     "sec": "practice",
+     "act": "回忆",
+     "lv": "改",
+     "t": "dict",
+     "a": "The findings can be reconciled once surface temperature is distinguished from near-ground air temperature.",
+     "zh": "一旦将地表温度与近地面气温区分开来，这些发现就可以得到调和。",
+     "e": "注意 reconciled 和 distinguished from 的拼写。"
+    },
+    {
+     "id": "p8",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "深色混凝土在午后会迅速吸收太阳辐射。",
+     "a": [
+      "Dark concrete absorbs solar radiation rapidly during the afternoon.",
+      "Dark concrete absorbs solar radiation rapidly in the afternoon.",
+      "Dark concrete rapidly absorbs solar radiation in the afternoon."
+     ],
+     "need": [
+      {
+       "re": "[Dd]ark\\s+concrete",
+       "label": "dark concrete"
+      },
+      {
+       "re": "absorbs?",
+       "label": "用 absorb"
+      },
+      {
+       "re": "solar\\s+(radiation|heat)",
+       "label": "太阳辐射/热量"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconcretes\\b",
+       "hint": "concrete 作混凝土讲时不可数，不加 -s"
+      },
+      {
+       "re": "\\babsorb(s|ed|ing)?\\s+in\\b",
+       "hint": "absorb 是及物动词，直接接宾语"
+      }
+     ],
+     "e": "Dark concrete absorbs solar radiation rapidly in the afternoon."
+    },
+    {
+     "id": "p9",
+     "sec": "practice",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "气候报告",
+     "q": "用 «attribute X to Y» 写一句：该研究将城市夜间升温归因于密集的混凝土建筑。",
+     "need": [
+      {
+       "re": "[Aa]ttribute[ds]?\\s+.+\\s+to\\s+",
+       "label": "attribute X to Y"
+      },
+      {
+       "re": "concrete",
+       "label": "用 concrete"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]ttributes?\\s+to\\b",
+       "hint": "主动语态不能省去宾语 X"
+      },
+      {
+       "re": "\\bconcretes\\b",
+       "hint": "concrete 不可数，不加 -s"
+      }
+     ],
+     "model": "The study attributes urban nighttime warming to dense concrete buildings.",
+     "e": "注意 X（升温）在动词后，Y（原因）在 to 后。"
+    },
+    {
+     "id": "m1",
+     "sec": "mix",
+     "act": "回忆",
+     "lv": "改",
+     "t": "f",
+     "q": "Field sensors provided empirical ___ for both warming mechanisms.（第 2 课）",
+     "a": [
+      "evidence"
+     ],
+     "e": "evidence 不可数，不加 -s。"
+    },
+    {
+     "id": "m2",
+     "sec": "mix",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "«At first glance, the second result seemed to contradict the claim that dense concrete districts trap extreme nighttime heat» 中，为什么作者用 seemed to？",
+     "o": [
+      "因为这只是表面冲突，后文揭示两模型测的指标其实不同",
+      "因为作者不确定混凝土是否会吸热",
+      "因为第二个模型的数据完全造假"
+     ],
+     "a": 0,
+     "why": [
+      "对，seemed to 为后文通过区分指标来调和分歧埋下伏笔。",
+      "原文肯定混凝土会迅速吸收太阳辐射。",
+      "原文认为两个模型都有价值。"
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ctx": "论文讨论",
+     "q": "用 «the findings can be reconciled once X is distinguished from Y» 写一句：一旦将室内温度与室外气候区分开来，这两项发现就可以调和。",
+     "need": [
+      {
+       "re": "[Tt]he\\s+findings\\s+can\\s+be\\s+reconciled\\s+once",
+       "label": "the findings can be reconciled once"
+      },
+      {
+       "re": "distinguished\\s+from",
+       "label": "distinguished from"
+      },
+      {
+       "re": "climate",
+       "label": "用 climate"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+       "hint": "distinguish 搭配 from，不用 with"
+      },
+      {
+       "re": "\\bfindings\\s+can\\s+reconcile\\b",
+       "hint": "findings 作主语用被动 can be reconciled"
+      }
+     ],
+     "model": "The findings can be reconciled once indoor temperature is distinguished from outdoor climate.",
+     "e": "注意被动语态 can be reconciled 与 is distinguished from。"
+    },
+    {
+     "id": "m4",
+     "sec": "mix",
+     "act": "表达",
+     "lv": "用",
+     "t": "tr",
+     "zh": "工程师必须明确他们打算降温的是城市气候中的哪一层。",
+     "a": [
+      "Engineers must specify which layer of the urban climate they intend to cool.",
+      "Engineers need to specify which layer of the urban climate they intend to cool.",
+      "Engineers must specify which layer of the urban climate they plan to cool."
+     ],
+     "need": [
+      {
+       "re": "urban\\s+climate",
+       "label": "urban climate"
+      },
+      {
+       "re": "specify|clarify|state",
+       "label": "明确说明"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bclimates\\s+they\\b",
+       "hint": "此处指同一座城市的气候，用单数 urban climate"
+      }
+     ],
+     "e": "urban climate。"
+    },
+    {
+     "id": "m5",
+     "sec": "mix",
+     "act": "改写",
+     "lv": "改",
+     "t": "rw",
+     "q": "Model B's result contradicts with the claim that concrete traps heat.",
+     "ins": "改正这句话的动词搭配",
+     "a": [
+      "Model B's result contradicts the claim that concrete traps heat."
+     ],
+     "need": [
+      {
+       "re": "contradicts\\s+the\\s+claim",
+       "label": "contradict 直接接宾语"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bcontradict(s|ed|ing)?\\s+(with|to)\\b",
+       "hint": "contradict 是及物动词，直接接宾语，不加 with 或 to"
+      }
+     ],
+     "e": "contradict 直接接宾语。"
+    },
+    {
+     "id": "m6",
+     "sec": "mix",
+     "act": "理解",
+     "lv": "认",
+     "t": "c",
+     "q": "根据第三段，地表温度与离地两米处的气温在什么条件下才会同步变化？",
+     "o": [
+      "只有当风力混合足够强、能将地表热量传递到空气中时",
+      "只要午后有充足的树荫时",
+      "只要在午夜过后停止交通时"
+     ],
+     "a": 0,
+     "why": [
+      "对，原文说 only if wind mixing is strong enough to transfer surface heat into the air。",
+      "树荫主要影响午后街道气温。",
+      "原文未提及午夜停止交通。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "act": "辨别",
+     "t": "c",
+     "q": "下列哪一句在学术写作中存在语法或搭配错误？",
+     "o": [
+      "The two models attribute to different surface materials for the gap.",
+      "The findings can be reconciled once air temperature is distinguished from surface temperature.",
+      "Dark concrete absorbs solar radiation rapidly during the afternoon."
+     ],
+     "a": 0,
+     "why": [
+      "对，主动语态 attribute 必须紧接宾语 X，且用 to 引出原因 Y，不用 for。",
+      "正确。",
+      "正确。"
+     ]
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "act": "表达",
+     "t": "write",
+     "ctx": "学术摘要",
+     "n": 3,
+     "prompt": "为城市规划会议写一段三句的简短摘要：① 用 «attribute X to Y» 说明 Model A 将夜间升温归因于混凝土等材料储存的热量 ② 用 «the findings can be reconciled once X is distinguished from Y» 说明区分地表温度与气温即可调和分歧 ③ 用本课核心词（climate・concrete・absorb 至少其一）给出一条降温建议。",
+     "need": [
+      {
+       "re": "[Aa]ttribute[ds]?\\s+.+\\s+to\\s+",
+       "label": "① attribute X to Y"
+      },
+      {
+       "re": "reconciled\\s+once\\s+.+\\s+distinguished\\s+from",
+       "label": "② reconciled once X is distinguished from Y"
+      },
+      {
+       "re": "climate|concrete|absorb",
+       "label": "③ 用本课核心词"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]ttributes?\\s+to\\b",
+       "hint": "主动语态必须带宾语 X"
+      },
+      {
+       "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+       "hint": "distinguish 搭配 from，不用 with"
+      },
+      {
+       "re": "\\bconcretes\\b",
+       "hint": "concrete 不可数，不加 -s"
+      }
+     ],
+     "model": "①Model A attributes nighttime warming to heat stored in dark concrete and brick. ②The findings can be reconciled once surface temperature is distinguished from near-ground air temperature. ③To cool the urban climate, planners can add tree shade and reduce the heat absorbed by dark concrete.",
+     "e": "三处各自判分，算三次独立表达。"
+    },
+    {
+     "id": "o3",
+     "sec": "output",
+     "act": "修订",
+     "t": "revise",
+     "of": "o2",
+     "ins": "对照自查清单逐条核对你的三句摘要，修改后再次提交。",
+     "check": [
+      "① attribute X to Y 是否写全了结果 X，且介词为 to",
+      "② reconciled 是否用了被动语态，distinguished 后是否为 from",
+      "③ concrete 是否未加 -s，absorb 是否直接接宾语",
+      "三句衔接自然，符合学术摘要语气"
+     ]
+    },
+    {
+     "id": "o4",
+     "sec": "output",
+     "act": "表达",
+     "t": "free",
+     "ctx": "政策简报",
+     "q": "迁移：两份能源报告对写字楼夏季耗电量的结论看似矛盾。请用 «the findings can be reconciled once X is distinguished from Y» 写一句调和说明（例如区分制冷耗电与总耗电）。",
+     "need": [
+      {
+       "re": "[Tt]he\\s+findings\\s+can\\s+be\\s+reconciled\\s+once",
+       "label": "the findings can be reconciled once"
+      },
+      {
+       "re": "distinguished\\s+from",
+       "label": "distinguished from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+       "hint": "distinguish 搭配 from，不用 with"
+      },
+      {
+       "re": "\\bfindings\\s+can\\s+reconcile\\b",
+       "hint": "findings 作主语用被动 can be reconciled"
+      }
+     ],
+     "model": "The findings can be reconciled once cooling demand is distinguished from total electricity use.",
+     "e": "新语境迁移：用区分指标定义的方式调和分歧。"
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "本文认为两个城市气候模型产生表面分歧的根本原因之一是什么？",
+     "o": [
+      "它们分别报告了地表温度和离地两米处的气温",
+      "它们使用了完全不同的风速和湿度数据",
+      "其中一个模型忽略了夏季日照"
+     ],
+     "a": 0,
+     "why": [
+      "对，这是第三、四段点明的核心原因。",
+      "第一段说风速和湿度设定相同。",
+      "原文未说忽略夏季日照。"
+     ],
+     "ev": "A"
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "act": "辨别",
+     "lv": "认",
+     "t": "c",
+     "q": "哪一句的归因句型完全正确？",
+     "o": [
+      "Researchers attributed the elevated surface heat to exposed concrete.",
+      "Researchers attributed to exposed concrete for the elevated surface heat.",
+      "Researchers attributed the elevated surface heat by exposed concrete."
+     ],
+     "a": 0,
+     "why": [
+      "对，attribute X to Y 结构完整、介词正确。",
+      "缺少宾语 X 且误用 for。",
+      "介词误用 by。"
+     ],
+     "ev": "B"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "rw",
+     "ev": "A",
+     "q": "Dark concretes absorb in heat rapidly after noon.",
+     "ins": "改正这句话中的两处词汇用法错误",
+     "a": [
+      "Dark concrete absorbs heat rapidly after noon.",
+      "Dark concrete absorbs heat rapidly in the afternoon."
+     ],
+     "need": [
+      {
+       "re": "[Dd]ark\\s+concrete\\s+absorbs\\s+heat",
+       "label": "concrete 不可数且 absorb 直接接宾语"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bconcretes\\b",
+       "hint": "concrete 不可数，不加 -s"
+      },
+      {
+       "re": "\\babsorb(s|ed|ing)?\\s+in\\b",
+       "hint": "absorb 为及物动词，不加 in"
+      }
+     ],
+     "e": "concrete 不可数，谓语用 absorbs，直接接宾语 heat。"
+    },
+    {
+     "id": "e4",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "B",
+     "ctx": "环境研究",
+     "q": "用 «attribute X to Y» 写一句：该团队将午后气温下降归因于行道树的遮阴。",
+     "need": [
+      {
+       "re": "[Aa]ttribute[ds]?\\s+.+\\s+to\\s+",
+       "label": "attribute X to Y"
+      },
+      {
+       "re": "shade|trees?",
+       "label": "树荫/行道树"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\b[Aa]ttributes?\\s+to\\b",
+       "hint": "主动语态必须带宾语 X"
+      }
+     ],
+     "model": "The team attributed the afternoon drop in air temperature to street tree shade.",
+     "e": "attribute X to Y。"
+    },
+    {
+     "id": "e5",
+     "sec": "exit",
+     "act": "表达",
+     "lv": "用",
+     "t": "free",
+     "ev": "C",
+     "ctx": "学术综述",
+     "q": "用 «the findings can be reconciled once X is distinguished from Y» 写一句：一旦将地表温度与近地面气温区分开来，这些发现就可以得到调和。",
+     "need": [
+      {
+       "re": "[Tt]he\\s+findings\\s+can\\s+be\\s+reconciled\\s+once",
+       "label": "the findings can be reconciled once"
+      },
+      {
+       "re": "distinguished\\s+from",
+       "label": "distinguished from"
+      }
+     ],
+     "errs": [
+      {
+       "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+       "hint": "distinguish 搭配 from，不用 with"
+      },
+      {
+       "re": "\\bfindings\\s+can\\s+reconcile\\b",
+       "hint": "用被动 can be reconciled"
+      }
+     ],
+     "model": "The findings can be reconciled once surface temperature is distinguished from near-ground air temperature.",
+     "e": "注意被动语态与介词 from。"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "Replacing dark ___ reduces the heat absorbed after dusk.",
+      "o": [
+       "concrete",
+       "climate",
+       "shade"
+      ],
+      "a": 0,
+      "why": [
+       "对，替换深色混凝土可减少黄昏后吸收的热量。",
+       "climate 意为气候，不合句意。",
+       "shade 意为遮阴，不能说替换深色遮阴。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：词汇回顾"
+     },
+     {
+      "t": "rw",
+      "ev": "B",
+      "ctx": "新语境：改错",
+      "q": "The report attributes the slow recovery by tight credit conditions.",
+      "ins": "改正这句话的介词错误",
+      "a": [
+       "The report attributes the slow recovery to tight credit conditions."
+      ],
+      "need": [
+       {
+        "re": "attributes\\s+the\\s+slow\\s+recovery\\s+to",
+        "label": "attribute X to Y"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\b[Aa]ttributes?\\s+to\\b",
+        "hint": "主动语态必须带宾语 X"
+       }
+      ],
+      "e": "attribute X to Y，介词用 to。"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：交通研究",
+      "q": "两项研究对新地铁线客流量的结论不一致。用 «the findings can be reconciled once X is distinguished from Y» 写一句，说明区分工作日客流与周末客流即可调和。",
+      "need": [
+       {
+        "re": "[Tt]he\\s+findings\\s+can\\s+be\\s+reconciled\\s+once",
+        "label": "the findings can be reconciled once"
+       },
+       {
+        "re": "distinguished\\s+from",
+        "label": "distinguished from"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+        "hint": "distinguish 搭配 from，不用 with"
+       },
+       {
+        "re": "\\bfindings\\s+can\\s+reconcile\\b",
+        "hint": "用被动 can be reconciled"
+       }
+      ],
+      "model": "The findings can be reconciled once weekday ridership is distinguished from weekend ridership.",
+      "e": "distinguished from。"
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "哪一句正确使用了 absorb？",
+      "o": [
+       "Dry soil absorbs rainwater much faster than paved concrete.",
+       "Dry soil absorbs in rainwater much faster than paved concrete.",
+       "Dry soil absorbs to rainwater much faster than paved concrete."
+      ],
+      "a": 0,
+      "why": [
+       "对，absorb 为及物动词，直接接宾语。",
+       "不加 in。",
+       "不加 to。"
+      ],
+      "ev": "A",
+      "ctx": "新语境：水文观察"
+     },
+     {
+      "t": "c",
+      "q": "哪一句正确表达了“作者将产量下降归因于持续干旱”？",
+      "o": [
+       "The authors attributed the yield drop to severe drought.",
+       "The authors attributed to severe drought for the yield drop.",
+       "The authors attributed the yield drop from severe drought."
+      ],
+      "a": 0,
+      "why": [
+       "对，attribute X to Y 结构准确。",
+       "主动语态缺宾语且误用 for。",
+       "介词误用 from。"
+      ],
+      "ev": "B",
+      "ctx": "新语境：农业报告"
+     },
+     {
+      "t": "free",
+      "ev": "C",
+      "ctx": "新语境：医学综述",
+      "q": "两项临床试验对某药物的起效速度结论不同。用 «the findings can be reconciled once X is distinguished from Y» 写一句，说明区分轻症患者与重症患者即可调和。",
+      "need": [
+       {
+        "re": "[Tt]he\\s+findings\\s+can\\s+be\\s+reconciled\\s+once",
+        "label": "the findings can be reconciled once"
+       },
+       {
+        "re": "distinguished\\s+from",
+        "label": "distinguished from"
+       }
+      ],
+      "errs": [
+       {
+        "re": "\\bdistinguish(ed|ing)?\\s+[^.,;]{1,40}\\s+with\\b",
+        "hint": "distinguish 搭配 from，不用 with"
+       },
+       {
+        "re": "\\bfindings\\s+can\\s+reconcile\\b",
+        "hint": "用被动 can be reconciled"
+       }
+      ],
+      "model": "The findings can be reconciled once mild cases are distinguished from severe cases.",
+      "e": "注意复数名词用 are distinguished from。"
+     }
+    ]
+   }
+  }
+ ]
+}
