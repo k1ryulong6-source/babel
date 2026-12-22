@@ -157,7 +157,7 @@ class Progress(context: Context, private val db: UserDb = UserDb(context)) {
     }
 
     /** Saved state of a lesson left midway (see LessonState.save). */
-    fun savedLesson(id: String): String? = db.all("SELECT state FROM started WHERE lesson=?", id) { it.getString(0) }.firstOrNull()
+    fun savedLesson(id: String): String? { if (id !in started) return null; db.flush(); return db.all("SELECT state FROM started WHERE lesson=?", id) { it.getString(0) }.firstOrNull() }
 
     fun saveLesson(id: String, progress: Float, state: () -> String) {
         if (started[id] != progress) started = started + (id to progress)

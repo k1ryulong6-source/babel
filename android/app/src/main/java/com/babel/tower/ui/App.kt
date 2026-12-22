@@ -25,7 +25,12 @@ import androidx.compose.ui.graphics.Color
 import com.babel.tower.data.Sound
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Text
+import androidx.compose.ui.Alignment
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -92,11 +97,21 @@ class AppModel(context: Context) : ViewModel() {
     /** Opens the course (the first start after an update unpacks it, which takes a moment). */
     suspend fun load() {
         if (index != null) return
-        val i = repo.index()
-        val size = i.langs.values.flatMap { it.units }.associate { it.id to it.n }
-        progress.carryOver(repo.moved()) { size[it] ?: 0 }
-        index = i
+        try {
+            val i = repo.index()
+            val size = i.langs.values.flatMap { it.units }.associate { it.id to it.n }
+            progress.carryOver(repo.moved()) { size[it] ?: 0 }
+            index = i
+            problem = null
+        } catch (e: java.io.IOException) {
+            android.util.Log.e("babel", "course not unpacked", e)
+            problem = "课程没能解包，多半是手机空间不够。腾出 100 MB 后重新打开就好，学习记录不受影响。"
+        }
     }
+
+    /** Why the course can't be opened, to be told to the learner. */
+    var problem by mutableStateOf<String?>(null)
+        private set
 
     fun units(lang: String = progress.lang): List<UnitInfo> = index?.langs?.get(lang)?.units.orEmpty()
 
@@ -264,13 +279,14 @@ fun BabelApp(model: AppModel, start: Route = Route.Main(Tab.Home)) {
             if (l != null) GateSwap(drawer.value, lang = model.progress.lang, label = routeLabel(top), old = content(l), new = content(top))
             else content(top)()
             SideEffect { if (l == null) contents.keys.retainAll(stack.toSet()) }
+            model.problem?.let { Box(Modifier.align(Alignment.Center).padding(up(12)).pixelPanel().padding(up(9))) { Text(it, style = bodyStyle(15f)) } }
         }
     }
 }
 
 /** Sets the art-pixel scale (device px per art px) from the screen width. */
 @Composable
-fun PixelRoot(content: @Composable () -> Unit) {
+fun PixelRoot(content: @Composable BoxScope.() -> Unit) {
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val u = max(1, constraints.maxWidth / 195).toFloat()
         CompositionLocalProvider(LocalU provides u) { content() }

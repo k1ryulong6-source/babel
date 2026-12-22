@@ -5,6 +5,7 @@ import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import java.io.ByteArrayInputStream
 import java.io.File
+import java.io.IOException
 import java.util.zip.InflaterInputStream
 
 /**
@@ -26,7 +27,7 @@ class ContentDb(context: Context) {
         dir.listFiles()?.forEach { it.delete() }
         val part = File(dir, "$version.part")
         app.assets.open("content.db").use { from -> part.outputStream().use { from.copyTo(it, 1 shl 18); it.fd.sync() } }
-        check(part.renameTo(file)) { "could not unpack the course" }
+        if (!part.renameTo(file)) throw IOException("could not rename $part")
         return file
     }
 
