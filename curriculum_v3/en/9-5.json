@@ -1,0 +1,4722 @@
+{
+ "id": "en.9.5",
+ "title": "莎士比亚",
+ "goal": "en.9 文学与经典英语：独白精读（一）；独白精读（二）；双关和文字游戏；无韵诗和散文：谁说诗、谁说白话；莎士比亚的造词和词性活用（名词当动词用）",
+ "lessons": [
+  {
+   "id": "en.9.5.1",
+   "title": "独白精读（一）",
+   "en": "Close Reading a Soliloquy (I): Hamlet",
+   "goal": "精读《哈姆雷特》经典独白「生存还是毁灭」，拆解戏剧独白（soliloquy）的思辨结构、核心隐喻链与 1600 年关键词义。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上个单元我们学了早期现代英语的古今变义词。读莎士比亚剧本时，如果一个眼熟的简单词按现代词义放进句子显得荒唐拧巴，第一步该怎么应对？",
+     "o": [
+      "直接跳过这个词，凭前后文猜个大概",
+      "拉响「荒谬警报」，优先怀疑它发生了古今词义偏移并核查 1600 年原义",
+      "一律把它当成现代词义的反义词来翻译",
+      "认定是早期印刷厂排错了字母"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 跳过关键词往往会漏掉整句台词的核心转折，比如 wherefore、soft、counsel 都不能跳过。",
+      "✓ 记得很准，熟词讲不通正是撞上古今假朋友的典型信号，查一下历史原义往往豁然开朗。",
+      "✗ 词义演变有贬降、褒升、放慢、转移等多种方向，并不能机械地按现代词义取反。",
+      "✗ 绝大多数情况下这些词在 1600 年都是完全规范的词义，并不是印刷厂的排版失误。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在莎士比亚剧本里，如果某句台词前面标着 [Aside]，这代表舞台上发生了什么？",
+     "o": [
+      "演员走到后台去换衣服",
+      "角色扭头向观众吐露心声，舞台约定台上其他人物听不见这句悄悄话",
+      "所有演员一起大声合唱",
+      "整场戏正式结束并落幕"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 演员离场通常会标 Exit 或 Exeunt，而不是表示内心悄悄话的 Aside。",
+      "✓ 准确，Aside（旁白）是演员直接对观众说出的简短心声，用来制造台上不知情、台下全知道的戏剧张力。",
+      "✗ Aside 通常由单个角色低声或侧身说出，并不是全体演员一起合唱。",
+      "✗ 场幕结束会标注 Scene ends 或 Exeunt，Aside 经常穿插在正常对话中间。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "To be, or not to be, that is the question:",
+       "生存还是毁灭，这是一个值得考虑的问题："
+      ],
+      [
+       "Whether 'tis nobler in the mind to suffer",
+       "默然忍受命运的暴虐的毒箭，"
+      ],
+      [
+       "The slings and arrows of outrageous fortune,",
+       "或是挺身反抗人世的无涯的苦难，"
+      ],
+      [
+       "Or to take arms against a sea of troubles,",
+       "通过斗争把它们扫清，"
+      ],
+      [
+       "And by opposing end them.",
+       "这两种行为，哪一种更高贵？"
+      ]
+     ],
+     "q": "这是《哈姆雷特》第三幕第一场开篇五句。哈姆雷特用两个鲜明的意象对比了人生的两种态度：to suffer the slings and arrows（忍受投石与冷箭）和 to take arms against a sea of troubles（拿起武器反抗苦海）。这种对比主要刻画了哪两种选择？",
+     "o": [
+      "出门旅行还是留在家中读书",
+      "被动忍受命运的折磨，还是主动拿起武器反抗、甚至以终结生命来终结苦难",
+      "向敌人投降还是立刻举行婚礼",
+      "成为一名水手还是成为一名弓箭手"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 整段话围绕生与死、忍耐与抗争展开，并不是在讨论旅行或读书的日常安排。",
+      "✓ 一眼看穿了核心冲突：一边是咬牙忍受命运冷箭（被动），一边是举兵抗击苦海直至终结一切（主动）。",
+      "✗ 句中没有任何关于投降或婚礼的线索，核心焦点是面对人生痛苦时的哲学抉择。",
+      "✗ 投石冷箭（slings and arrows）和苦海（sea of troubles）都是比喻命运与苦难的意象，不是真在选职业。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "To die—to sleep;",
+       "死了；睡着了；"
+      ],
+      [
+       "To sleep, perchance to dream—ay, there's the rub:",
+       "睡着了也许还会做梦；嗯，阻碍就在这儿："
+      ],
+      [
+       "For in that sleep of death what dreams may come,",
+       "因为当我们摆脱了这具朽腐的皮囊以后，在那死的睡眠里，究竟将要做些什么梦，"
+      ],
+      [
+       "When we have shuffled off this mortal coil,",
+       "那不能不使我们踌躇顾虑。"
+      ]
+     ],
+     "q": "在这几行里，哈姆雷特突然打断自己说「ay, there's the rub」。结合上下文，句中的 rub 在 1600 年最准确的意思是？",
+     "o": [
+      "按摩或擦拭",
+      "草地滚球场上的凸起障碍，引申为「症结、绊脚石、棘手难题」",
+      "一条温暖的毛毯",
+      "一阵轻柔的海风"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 现代日常英语里 rub 常作动词「摩擦、揉搓」，但放在「症结就在这儿」的转折语境里明显讲不通。",
+      "✓ 非常敏锐，rub 原指伊丽莎白时代草地滚球游戏里让球偏离轨道的地面障碍，这里引申为「真正的症结/难题」。",
+      "✗ 虽然前文提到了睡眠和做梦，但 rub 并不是毛毯，而是突然冒出来的思维障碍。",
+      "✗ rub 源自滚球运动术语，用来比喻卡住推理的障碍，与海风毫无关系。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "什么是戏剧独白（Soliloquy）？拆解《哈姆雷特》的思辨骨架",
+     "beats": [
+      {
+       "say": "欢迎来到《莎士比亚》单元！上一单元我们打通了早期现代英语的语言关，这一单元我们直接走进莎士比亚最迷人的艺术核心——从独白、双关、诗白切换，一直读到造词和整场戏。今天先从英语文学里辨识度最高的一段独白入手：《哈姆雷特》第三幕第一场的「To be, or not to be」。动刀精读前，先分清三个常被混用的戏剧术语：soliloquy（独白）、monologue（长篇发言）和 aside（旁白）。同样是一个人说一大段话，monologue 是说给台上其他角色听的（比如国王发表战前演说）；而 soliloquy 是角色独自一人在台上（或以为自己独自一人），把最赤裸的内心思考大声讲出来，让观众直接偷窥他的大脑运作。",
+       "note": "soliloquy（独白）= 角色独处时剖白内心；monologue = 面向台上其他人的长篇发言；aside = 对观众的简短悄悄话。",
+       "ex": [
+        [
+         "Soliloquy（独白）",
+         "哈姆雷特独自踱步思索「To be, or not to be」",
+         "来自拉丁语 solus（独自）+ loqui（说），直通角色内心世界"
+        ],
+        [
+         "Monologue（长篇独白/演说）",
+         "安东尼在凯撒葬礼上面向罗马市民发表长篇演讲",
+         "场上有很多听众，目的是说服或打动台上其他人"
+        ],
+        [
+         "Aside（旁白）",
+         "罗密欧藏在树下小声问观众「Shall I hear more?」",
+         "篇幅简短，台上其他角色按剧场约定「听不见」"
+        ]
+       ]
+      },
+      {
+       "say": "现在正式拆解这段独白的开篇第一句：To be, or not to be, that is the question。你肯定听过无数次，但有没有数过它的音节？To BE, / or NOT / to BE, / that IS / the QUES-tion——一共十一个音节，比标准五步抑扬格多出了末尾一个轻读音节 -tion！在英诗格律里，这种多出一个轻音尾巴的行尾叫「阴性尾韵/柔尾行」（feminine ending）。莎士比亚在这里用上十一音节，妙就妙在它让整句话悬在半空、落不下来，刚好呼应哈姆雷特悬而未决的痛苦。更绝的是，通篇三十三行独白里，哈姆雷特竟然从头到尾没有用过一次 I 或 my！他全用抽象不定式（To be、To die）和泛指的 we、us，把自己的切肤之痛包装成了一场全人类的哲学辩论。",
+       "note": "开篇 11 音节柔尾行制造「悬而未决」感；通篇回避第一人称 I，暴露哈姆雷特用抽象思辨逃避行动的性格。",
+       "ex": [
+        [
+         "To be, or not to be, that is the question:",
+         "生存还是毁灭，这是一个值得考虑的问题：（《哈姆雷特》3.1）",
+         "11 音节柔尾行（ques-tion 轻音收尾），自带迟疑与开放感"
+        ],
+        [
+         "to suffer / to take arms / To die / to sleep / to dream",
+         "通篇密集使用不定式与 we/us，刻意回避 I",
+         "体现王子试图以哲学普遍性来审视个人绝境"
+        ],
+        [
+         "Whether 'tis nobler in the mind to suffer...",
+         "在精神上哪一种更高贵……",
+         "他追问的不是「哪一种更舒服」，而是「哪一种更高贵（nobler）」"
+        ]
+       ]
+      },
+      {
+       "say": "紧接着，哈姆雷特把问题劈成左右两扇门：左边是忍耐——to suffer the slings and arrows of outrageous fortune（忍受暴虐命运的投石与冷箭）；右边是反抗——to take arms against a sea of troubles, and by opposing end them（拿起武器反抗一片苦难之海，并用反抗终结它们）。留意一下右边这个大胆的「混合隐喻」（mixed metaphor）：对着「一片大海」拿起刀剑（take arms against a sea），怎么可能打得赢呢？莎士比亚绝不是写糊涂了！对着怒海挥剑，本身就暗示着抗争的徒劳——你挥剑砍向苦海，最后能终结苦海的唯一方式，往往是连自己一起沉下去。一句比喻里同时藏着反抗的悲壮与毁灭的暗示。",
+       "note": "take arms against a sea of troubles（挥剑抗苦海）是有意的混合隐喻，暗含反抗之壮烈与徒劳。",
+       "ex": [
+        [
+         "The slings and arrows of outrageous fortune,",
+         "暴虐命运射来的投石与冷箭，（《哈姆雷特》3.1）",
+         "outrageous 在 1600 年意为「残暴无理的、狂暴的」（violent/excessive）"
+        ],
+        [
+         "Or to take arms against a sea of troubles,",
+         "或是拿起武器反抗一片苦难的海洋，",
+         "把刀兵（arms）与大海（sea）撞在一起，凸显人力对抗命运的悬殊"
+        ],
+        [
+         "And by opposing end them.",
+         "并用反抗将它们一举终结。",
+         "end them 暗藏双关：既指消灭麻烦，也暗示通过死亡结束痛苦"
+        ]
+       ]
+      },
+      {
+       "say": "顺着「终结痛苦」的念头，哈姆雷特自然滑向了死亡，并且立刻给死亡披上了一层极其诱人的柔和外衣：To die—to sleep, / No more; and by a sleep to say we end / The heart-ache and the thousand natural shocks / That flesh is heir to: 'tis a consummation / Devoutly to be wished。你看他的推理有多丝滑：死，不过就是睡一觉罢了（No more）；睡着了，肉体生来注定继承的（that flesh is heir to）千般心痛与打击就一笔勾销。他还用了一个带着宗教圆满感的词 consummation（完满的终结），说那是「值得虔诚企盼的归宿」。读到这里，天平几乎已经彻底倒向「死即是解脱」了。",
+       "note": "死亡 → 睡眠 → 终结肉体千般苦痛 → 值得虔诚企盼的归宿（consummation）：推理看似步步顺滑。",
+       "ex": [
+        [
+         "To die—to sleep, / No more;",
+         "死了——睡着了，仅此而已；",
+         "用破折号与短停顿模拟脑中灵光一闪的自我说服"
+        ],
+        [
+         "The heart-ache and the thousand natural shocks / That flesh is heir to:",
+         "血肉之躯生来注定要承受的心痛与千般自然打击：",
+         "heir to = 合法继承人，把痛苦比作人类出生时自带的遗产"
+        ],
+        [
+         "'tis a consummation / Devoutly to be wished.",
+         "那是多么值得虔诚企盼的完满归宿。",
+         "consummation 意为「圆满完成」，devoutly 带有宗教祈祷般的庄重"
+        ]
+       ]
+      },
+      {
+       "say": "就在天平快要落地的那一刹那，哈姆雷特猛地踩了刹车！他把刚才那两个词重复了一遍，却顺藤摸瓜摸出了一根尖刺：To die, to sleep; / To sleep, perchance to dream—ay, there's the rub。你看这个逻辑急转弯有多精妙：既然你把死比作睡觉，那睡觉就「或许会做梦」（perchance to dream）啊！如果人死后摆脱了尘世躯壳，在死亡的长眠里迎来的不是安宁，而是更可怕的噩梦呢？一句 ay, there's the rub（嗯，症结就在这儿！）直接把前面辛辛苦苦搭起来的「死亡解脱论」推翻了。整段独白就像一盘高水平国际象棋，哈姆雷特自己跟自己下棋，每走一步好棋，下一秒又自己找出破绽将军。",
+       "note": "核心急转弯：既然死 = 睡，那睡就可能做梦（perchance to dream）——「ay, there's the rub」一语反转全局。",
+       "ex": [
+        [
+         "To sleep, perchance to dream—ay, there's the rub:",
+         "睡着了，或许会做梦——嗯，症结就在这儿：",
+         "perchance = perhaps（或许）；ay /aɪ/ = yes（嗯、正是）"
+        ],
+        [
+         "Must give us pause.",
+         "那不能不叫我们驻足踌躇。",
+         "pause 一词精准点出整部《哈姆雷特》的核心主题：迟疑与停顿"
+        ]
+       ]
+      },
+      {
+       "say": "读这段独白前半部分时，有三个很常见的误解需要提前拆掉。第一，把 soliloquy 和 monologue 混为一谈，其实关键就看台上有没有其他倾听角色——哈姆雷特说这段话时，虽然克劳狄斯和波洛涅斯躲在帷幕后偷听，但哈姆雷特自己以为是在独处自语，所以属于标准的 soliloquy。第二，把 ay, there's the rub 里的 ay 读成感叹词 /eɪ/，其实在早期现代英语里 ay（也拼作 aye）读作 /aɪ/，意思是「是的、没错」。第三，以为哈姆雷特整段话只是在软弱抱怨，其实他通篇像哲学家一样层层推演、不断反驳自己，展现的是极度清醒又极度折磨人的理智。",
+       "note": "三大避坑：区分 soliloquy 与 monologue；ay 读 /aɪ/ 意为 yes；读出哈姆雷特严密的自我辩驳逻辑。",
+       "bad": [
+        [
+         "把所有长段台词都笼统称作 monologue",
+         "区分对象：独处时剖析内心叫 soliloquy，面向场上众人发言叫 monologue",
+         "分辨清这两者，就能立刻判断角色是在「坦露真心」还是在「演给别人看」"
+        ],
+        [
+         "把 ay, there's the rub 里的 ay 读成 hey 的尾音 /eɪ/",
+         "准确读作 /aɪ/（同 eye），意为「是的、正是」",
+         "ay / aye 至今仍在议会表决「赞成票（The ayes have it）」中读作 /aɪ/"
+        ],
+        [
+         "把 rub 按现代词义理解成「摩擦、揉搓」",
+         "按 1600 年草地滚球术语理解为「障碍、症结、棘手处」",
+         "现代习语 There's the rub（问题就出在这儿）正是从哈姆雷特这一句流传下来的"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：刚才提到克劳狄斯和波洛涅斯躲在帷幕后面偷听，那哈姆雷特说这段独白时，到底知不知道有人偷听？在四百年的莎剧舞台史上，导演们还真为此争论不休！传统演法认为他完全不知情，是在彻底孤独中敞开心扉；但也有不少现代导演安排他在中途突然察觉帷幕微动，于是故意把话讲给偷听者听。无论哪一种演法，你只要读懂了文本本身那套「提问 → 分岔 → 设想 → 自我反驳」的严密骨架，在剧场里看任何版本都能立刻看出门道。",
+       "note": "独白四步骨架：抛出大问题 → 权衡忍耐与反抗 → 设想死如睡眠 → 以「做梦」反转自我说服。",
+       "pause": {
+        "t": "c",
+        "q": "莎士比亚在《哈姆雷特》独白开篇第一行「To be, or not to be, that is the question:」中刻意多加了第 11 个轻读音节（-tion），这种格律处理最直接的效果是？",
+        "o": [
+         "不小心数错了五步抑扬格的音节数",
+         "用轻音收尾（柔尾行）制造悬而未决、迟疑开放的语气，贴合人物内心的挣扎",
+         "为了和下一行的 suffer 押上严格全韵",
+         "为了加快语速，表现哈姆雷特心情非常欢快"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 莎士比亚到成熟期对五步抑扬格的掌控炉火纯青，11 音节柔尾行是他表达迟疑与思考的招牌技法。",
+         "✓ 精准到位，轻音尾巴让句子在声学上「悬在半空落不下来」，与哈姆雷特反复犹豫的心境严丝合缝。",
+         "✗ 这段独白是无韵诗（blank verse），question 和下一行的 suffer 根本不押韵。",
+         "✗ 整段独白探讨生死痛苦，情绪沉重深邃，柔尾行表达的是迟疑与思索，绝不是欢快。"
+        ]
+       }
+      },
+      {
+       "say": "第一讲我们搭好了《哈姆雷特》独白的思辨骨架：先分清直通内心的 soliloquy 与面向众人的 monologue，再跟着哈姆雷特走完「提出生死命题 → 对比忍耐与挥剑抗苦海 → 设想死如安眠 → 以 perchance to dream 一语急转弯」的完整逻辑链。看懂了他的推理路线，下一讲我们继续往独白下半段深挖，拆解 mortal coil、undiscovered country、conscience 和 thought 这几个份量极重的关键词。",
+       "note": "前半段路线图：悬问（To be）→ 分岔（suffer vs take arms）→ 诱惑（sleep）→ 急刹（rub / dream）。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "通读「To be, or not to be」整段独白，哈姆雷特全篇几乎不用第一人称 I，而是反复使用不定式和 we/us。这一语言选择最主要反映了他怎样的心理特征？",
+       "o": [
+        "他忘记了自己叫什么名字",
+        "他习惯用宏大的哲学思考和普遍人性来审视个人绝境，体现了高度理智却也因此迟疑不决的性格",
+        "他其实是在替别人背诵一篇演讲稿",
+        "早期现代英语规定独白里不能使用代词 I"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 哈姆雷特头脑极为清醒，并没有失忆或忘记自己的身份。",
+        "✓ 读得很透，回避 I 而改用 we/us 和抽象不定式，精准刻画出他把个人危机拔高为哲学思辨、从而陷入过度思考的性格。",
+        "✗ 这是他在台上剖白内心挣扎的独白（soliloquy），并非背诵他人演讲稿。",
+        "✗ 早期现代英语并无此类规定，莎士比亚其他独白（如《麦克白》《理查三世》）里就大量使用第一人称 I。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "现代英语习语「There's the rub（问题就出在这儿 / 棘手之处就在这里）」直接源自《哈姆雷特》这一段独白。rub 最初的词义来自哪项活动？",
+       "o": [
+        "厨房里搓洗餐具",
+        "草地滚球（bowls）比赛中阻碍滚球前进的地面凸起或障碍",
+        "铁匠铺里打磨刀剑",
+        "裁缝店里熨烫布料"
+       ],
+       "a": 1,
+       "why": [
+        "✗ rub 的这个习语比喻并非来自厨房家务，而是源自伊丽莎白时代风靡的户外游戏。",
+        "✓ 记得很牢，草地滚球场上的不平整障碍（rub）会让球突然偏航，正如「死后做梦」的担忧让哈姆雷特的念头突然转向。",
+        "✗ 打磨刀剑与滚球偏航的比喻来源不同，rub 在这里指路途或球道上的阻碍。",
+        "✗ 裁缝熨烫布料并不是这个经典莎士比亚意象的词源出处。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "隐喻链与变义关键词：mortal coil、conscience 与 thought",
+     "beats": [
+      {
+       "say": "沿着刚才「ay, there's the rub」的急转弯往下走，独白下半段迎来了英语文学史上密度最高的一串意象与古今变义词。很多读者读到后半段时只背下了几句金句，却没发现其中有四个词在 1600 年的含义比今天更深、更带劲：mortal coil、undiscovered country、conscience 和 thought。今天把这四个词逐一剥开，你才能真正看懂哈姆雷特最后怎么从「敢不敢死」，拐到了「为什么人一想太多就成了懦夫」。",
+       "note": "下半段四大核心解码词：mortal coil、undiscovered country (bourn)、conscience、thought。",
+       "ex": [
+        [
+         "When we have shuffled off this mortal coil,",
+         "当我们摆脱了这尘世的纷扰皮囊，",
+         "coil 在 1600 年原指「喧嚣纷扰」（turmoil），同时暗含缠绕之物"
+        ],
+        [
+         "The undiscovered country, from whose bourn / No traveller returns,",
+         "那从未被发现的国度，从它的边界从未有旅人归来，",
+         "bourn = boundary（边界、疆界）"
+        ],
+        [
+         "Thus conscience does make cowards of us all;",
+         "于是顾虑（或良知与意识）使我们全都成了懦夫；",
+         "conscience 兼含「良知」与「过度清醒的意识/顾虑」"
+        ]
+       ]
+      },
+      {
+       "say": "先拆第一个名句：When we have shuffled off this mortal coil。现代读者看到 coil，脑子里多半蹦出一根盘绕的弹簧或电线，于是纳闷为什么人死了要甩掉一根「必死的弹簧」。其实这里藏着 1600 年的古义和双关！在莎士比亚的时代，coil 最常见的意思是「喧嚣、骚动、没完没了的麻烦」（turmoil / bustle），所以 this mortal coil 指的是「尘世间凡人避不开的喧嚣与苦累」。与此同时，动词 shuffle off 意思是像甩掉沉重枷锁或旧外衣一样「抖落、摆脱」，这就让 coil 顺带浮现出第二层画面——缠绕在灵魂外面的肉身皮囊。一语双关，既写尘世烦扰，又写肉身束缚。",
+       "note": "shuffle off this mortal coil：既指摆脱「尘世喧嚣纷扰」（1600 年原义），又暗含褪去「缠绕灵魂的肉身」。",
+       "ex": [
+        [
+         "shuffle off = shake off / slip out of",
+         "像脱掉紧身旧衣或抖落镣铐一样摆脱",
+         "至今在现代英语新闻和文学里仍常用 shuffle off this mortal coil 委婉指代「去世」"
+        ],
+        [
+         "mortal coil（1600 年义：尘世纷扰 + 肉身缠绕）",
+         "mortal 意为「凡人的、终有一死的」",
+         "对比现代单纯指「线圈」的 coil，古义让画面厚重许多"
+        ],
+        [
+         "What dreams may come / When we have shuffled off this mortal coil",
+         "摆脱这尘世纷扰之后，究竟会降临怎样的梦",
+         "主语从句一路延宕，最后才砸出谓语 Must give us pause"
+        ]
+       ]
+      },
+      {
+       "say": "再看哈姆雷特列举完人间种种不公（暴君的傲慢、法律的拖延、官吏的横暴、失恋的痛苦）之后，抛出的另一个传世意象：The dread of something after death, / The undiscovered country, from whose bourn / No traveller returns, puzzles the will（对死后未知之物的恐惧——那从未被发现的国度，从它的疆界从未有旅人归来——困扰着我们的意志）。这里有两个妙处：词义上，bourn（/bɔrn/）是古词「边界、疆域」；剧情上，这句话藏着一个极其耐人寻味的反讽！等等——第一幕里，哈姆雷特不是刚刚亲眼见过他父王的鬼魂从死后世界回来吗？他在这里却说「从未有旅人归来」，这悄悄暴露了他心底最深的不安：他至今仍不能确定那个鬼魂究竟是父王真灵，还是诱他下地狱的魔鬼幻象。",
+       "note": "The undiscovered country, from whose bourn no traveller returns：既写出对未知的敬畏，又暗藏对第一幕鬼魂真假的深层怀疑。",
+       "ex": [
+        [
+         "The undiscovered country, from whose bourn / No traveller returns,",
+         "那从未被发现的国度，从它的疆界从未有旅人归来，",
+         "把死亡比作大航海时代地图上尚未标绘的未知大陆"
+        ],
+        [
+         "puzzles the will, / And makes us rather bear those ills we have / Than fly to others that we know not of?",
+         "困扰着意志，使我们宁愿忍受眼前的苦难，也不敢飞向未知的折磨？",
+         "know not of 再次出现上单元学的无 do 否定"
+        ],
+        [
+         "rather bear those ills we have / Than fly to others",
+         "宁愿忍受已知的痛，也不敢奔向未知的险",
+         "精准道破人类面对不确定性时的心理本能"
+        ]
+       ]
+      },
+      {
+       "say": "接下来是全段独白的收束金句，也是最容易被现代词义读窄的两行：Thus conscience does make cowards of us all; / And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought。如果你只按现代词义把 conscience 译成「良心」，把 thought 译成「思想」，就会觉得怪怪的：良心怎么会让人变成懦夫呢？其实在 1600 年，conscience 兼有两层意思——除了道德上的「良知」，它更广泛地指「清醒的自我意识、反复权衡的顾虑」（consciousness / anxious reflection）。而紧接着的 thought，在早期现代英语里也常常专指「忧郁的苦思、过度思虑」（anxious brooding）！两句合起来，意思豁然开朗：正是过度清醒的思前想后，把决心的健康红润（native hue）涂上了一层惨白病态的灰霜（sicklied o'er with the pale cast）。",
+       "note": "1600 年的 conscience 兼指「清醒意识/思虑」，thought 常指「忧郁苦思」；过度思虑让决心变得病态苍白。",
+       "ex": [
+        [
+         "Thus conscience does make cowards of us all;",
+         "于是过度的顾虑（与良知）使我们全都成了懦夫；",
+         "此处用助动词 does 放在肯定句里重读强调：确实使我们成了懦夫"
+        ],
+        [
+         "And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought,",
+         "于是决心的本来红润气色，被苦思冥想涂上了一层病态的惨白，",
+         "o'er = over（上单元缩略词）；native hue = 天生健康的红润脸色"
+        ],
+        [
+         "And enterprises of great pitch and moment / With this regard their currents turn awry, / And lose the name of action.",
+         "伟大而紧要的事业也因此改变了流向，失去了「行动」之名。",
+         "把行动的流产比作大河改道（currents turn awry）"
+        ]
+       ]
+      },
+      {
+       "say": "最后退后一步，听一听整段独白的「声音导演术」。莎士比亚不仅写思想，更用声音让你用耳朵感受到哈姆雷特的精神状态。前面权衡死如睡眠时，他用一连串短促停顿（caesura）模拟思绪的跳跃：To die—to sleep, / No more；To sleep, perchance to dream—ay, there's the rub。到了结尾痛斥过度思考时，看这一句的辅音编排：Is sicklied o'er with the pale cast of thought——sicklied、cast 里的 /s/ 嘶嘶声，配上 pale、cast 里的冷硬爆破音，读出口来真有一股病恹恹、冷冰冰的虚弱感！难怪全段独白最后四个词狠狠落在 lose the name of action 上，把「想得太多、动得太少」的悲剧主题钉得死死的。",
+       "note": "声韵服务心理：破折号停顿模拟思绪转折，/s/ 与冷硬辅音渲染「病态苍白」的窒息感。",
+       "ex": [
+        [
+         "To die—to sleep, / No more; ... To sleep, perchance to dream—ay, there's the rub:",
+         "句中强停顿（caesura）像大脑一次次踩下急刹车",
+         "朗读时在破折号处明显停住，舞台张力立刻出来"
+        ],
+        [
+         "lose the name of action",
+         "失去了「行动」之名（只剩空想，不再是行动）",
+         "整部《哈姆雷特》最具穿透力的核心评语之一"
+        ]
+       ]
+      },
+      {
+       "say": "读下半段时，最容易踩进三个词义和解读误区。第一，把 Thus conscience does make cowards of us all 死译成「所以良心让我们都成了懦夫」，忽略了它和下一行 pale cast of thought 的呼应——这里讲的不只是道德负罪感，更是「反复权衡利弊的清醒意识」。第二，把 sicklied o'er 里的 sicklied 当成形容词，其实莎士比亚把形容词 sickly 直接活用成了动词的过去分词（被染上病容），这种「词性活用」我们将在第五课专门细讲！第三，把 native hue of resolution 里的 hue 理解成无关痛痒的「颜色」，其实它具体指人充满活力时脸上「天生健康的红润气色」，与后面的 pale（苍白）构成鲜明的医学气色对比。",
+       "note": "三大避坑：conscience 兼指思虑意识；sicklied 是形容词活用为动词；native hue vs pale 是健康气色与病容的对比。",
+       "bad": [
+        [
+         "把 conscience 只理解为「道德良心」，读不懂为什么它和 thought 并列",
+         "结合 1600 年词义，同时读出「良知」与「反复权衡的清醒意识/顾虑」",
+         "前后两行（conscience + pale cast of thought）共同指向「过度思考扼杀行动」"
+        ],
+        [
+         "把 mortal coil 按字面硬译成「会死的弹簧圈」",
+         "按 1600 年古义理解为「尘世的喧嚣纷扰（及肉身羁绊）」",
+         "coil 在伊丽莎白时代常指 turmoil / fuss（骚动与烦扰）"
+        ],
+        [
+         "忽略 native hue（健康血色）与 pale cast（苍白病容）的视觉对比",
+         "把两行当成「健康红润的决心被苦思染成病态苍白」的完整医学意象来读",
+         "莎士比亚极善用身体与疾病意象来具象化抽象心理活动"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：哈姆雷特说完这段千古名篇之后，接下来发生了什么？他是不是立刻提剑去报仇了？并没有！独白刚落音，他抬头看见奥菲莉亚走过来，立刻换上一副温柔又带距离的腔调说：Soft you now! The fair Ophelia!（且慢！美丽的奥菲莉亚！）。刚刚还在九天之上探讨全人类生死的王子，转眼就被拉回冰冷猜忌的现实宫廷。这就是莎士比亚独白的真正威力：它像一束猛然打在主角脸上的追光，暂停外部剧情，让我们看清他灵魂深处的裂缝，然后再把追光一撤，推他回到残酷的戏剧冲突中去。",
+       "note": "独白就像舞台追光：暂停外部动作、解剖灵魂裂缝，紧接着以 Soft you now! 切回现实冲突。",
+       "pause": {
+        "t": "c",
+        "q": "在独白结尾「Thus conscience does make cowards of us all; / And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought」中，莎士比亚通过 native hue 和 pale cast 构成了一组怎样的意象对比？",
+        "o": [
+         "白天与黑夜的天气对比",
+         "决心原本健康红润的气色，被过度苦思染上病态苍白的医学气色对比",
+         "华丽宫殿与破旧茅屋的建筑对比",
+         "春天鲜花与冬天白雪的季节对比"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 两句里没有提到太阳、月亮或昼夜交替，关键词是 hue（气色）、sicklied（染上病容）和 pale（苍白）。",
+         "✓ 看得极准，native hue 是自然健康的红润血色，sicklied o'er with the pale cast 则是被病态苍白覆盖，形象写出过度思考如何抽干行动的活力。",
+         "✗ 句中没有任何关于宫殿或茅屋的建筑意象，全程用的是人体健康与疾病的比喻。",
+         "✗ 虽然 pale 常让人联想到白色，但配合动词 sicklied（染病）明确指向人的病态脸色，而不是冬雪。"
+        ]
+       }
+      },
+      {
+       "say": "第二讲我们把《哈姆雷特》独白下半段的精华全拆透了：mortal coil 写出尘世纷扰与肉身羁绊，undiscovered country 既写出死后未知的敬畏又暗藏对鬼魂的疑虑，conscience 与 pale cast of thought 则精准钉住了「过度思虑抽干行动活力」的悲剧核心。把上下两讲合起来，这段独白就不再只是几句孤立的名言警句，而是一场有起承转合、有声音呼吸的灵魂风暴。下一课，我们换一位截然不同的莎士比亚主角，去读另一段同样震撼人心的经典独白。",
+       "note": "下半段精髓：mortal coil（尘世纷扰）→ undiscovered country（未知疆界）→ conscience/thought（思虑扼杀行动）。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在「The undiscovered country, from whose bourn / No traveller returns」这句台词中，bourn 的意思是？",
+       "o": [
+        "船只、帆船",
+        "边界、疆界（boundary）",
+        "国王的宝座",
+        "燃烧的火焰"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 虽然下一行提到了 traveller（旅人），但 bourn 并不是交通工具或船只。",
+        "✓ 准确，bourn（/bɔrn/）是早期现代英语里表示「疆界、边界」的词，from whose bourn 即「从它的边界」。",
+        "✗ 国王的宝座是 throne，与表示边界的 bourn 拼写和含义都不同。",
+        "✗ 表示「燃烧」的词拼作 burn，与带 o 的古名词 bourn（边界）不是同一个词。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为什么说哈姆雷特感叹「from whose bourn no traveller returns（从未有旅人从死亡国度归来）」暗藏着耐人寻味的戏剧反讽？",
+       "o": [
+        "因为哈姆雷特自己刚刚去过死亡国度旅游回来",
+        "因为他在第一幕里明明亲眼见过父王的鬼魂现身，此处却说从未有旅人归来，暗露他对鬼魂真假的深层怀疑",
+        "因为丹麦当时禁止国民出国旅行",
+        "因为这句话其实是另一个角色不小心说串了台词"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 哈姆雷特并没有死而复生或去过冥界，他探讨的是对死亡未知的普遍恐惧。",
+        "✓ 读出了文本背后的潜台词：虽然第一幕见到了鬼魂，但他内心依然疑神疑鬼，不确定那究竟是不是真正的亡灵。",
+        "✗ 这里的 traveller 和 undiscovered country 都是比喻死者的隐喻，并不是在讨论丹麦的出境政策。",
+        "✗ 这段独白由哈姆雷特独自完成，不存在其他角色说串台词的情况。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "莎士比亚独白（Soliloquy）vs 中国传统戏曲的「独白/唱段」",
+     "beats": [
+      {
+       "say": "很多中国读者第一次看莎士比亚独白，会觉得有点「不真实」：现实生活里哪有人一个人站在空房间里，把心里话大声背三十多行诗呢？其实，把莎士比亚的 soliloquy 和我们熟悉的中国传统戏曲（比如京剧、昆曲）一对照，你马上就能懂舞台艺术的共通密码！中国戏曲里，主角独自上场也有大段「定场诗」「自报家门」和「内心独唱」（比如《牡丹亭·游园》里杜丽娘的唱段，或《窦娥冤》里的独白）。它们和莎剧独白一样，都打破了日常生活的写实外壳——剧场不是用来录日常监控的，而是允许观众直接听见人物灵魂深处的回声。",
+       "note": "莎剧独白与中国戏曲独唱共享同一舞台约定：打破日常写实，把不可见的内心风暴变成可听见的语言。",
+       "ex": [
+        [
+         "莎剧 soliloquy：哈姆雷特独自剖析生死与行动",
+         "无韵诗五步抑扬格，靠语调顿挫与意象推进思辨",
+         "不借助配乐，纯粹用语言的音乐性撑起心理张力"
+        ],
+        [
+         "中国戏曲独唱：主角在锣鼓丝竹中唱出内心悲喜",
+         "靠唱腔、板式和身段把心理情绪放大外化",
+         "两者都在「暂停外部剧情、放大内心世界」上异曲同工"
+        ]
+       ]
+      },
+      {
+       "say": "不过，两者在「推进方式」上也有一个很有趣的差别。中国传统戏曲的内心唱段，往往偏向「抒情与咏叹」——把一种浓烈的情绪（如思春、悲愤、忠义）反复渲染、回环咏叹，唱得荡气回肠；而莎士比亚成熟期的悲剧独白（尤其是《哈姆雷特》），往往是一场「实时直播的思想辩论」——人物走上台时其实还没有答案，他一边说一边想，上一句刚说服自己「死就像睡觉一样安宁」，下一句立刻自己找出破绽「睡着了可能会做梦」。所以读莎士比亚独白，重点不只是感受情绪浓不浓，更要紧盯他「在哪一个词上突然改了主意」。",
+       "note": "莎剧独白的核心看点在于「边说边想、自我反驳」的实时思维转折，而不只是静态抒情。",
+       "ex": [
+        [
+         "思辨转折点：To sleep, perchance to dream—ay, there's the rub:",
+         "前一句还在赞美死后安息，一个 dream 立刻推翻前论",
+         "抓住独白里的逻辑急刹车，就抓住了角色的灵魂"
+        ]
+       ]
+      },
+      {
+       "say": "再看语言结构对翻译的影响。中文习惯把长句切成整齐对仗的四字短语，所以朱生豪等经典中译本把 To be, or not to be 译成「生存还是毁灭」，把 slings and arrows 译成「暴虐的毒箭」，读起来气势磅礴、极富汉语美感。但对照英文原文去读时，你会发现英文里那些更朴素、更具体的动词和身体感——比如 shuffle off（像甩掉旧衣一样抖落）、rub（滚球场上的凸起障碍）、sicklied o'er（涂上一层病态苍白）。把优秀中译的气韵和英文原词的精准质感合在一起品，你才能领略到莎士比亚原汁原味的震撼。",
+       "note": "中译重气势对仗，英文原词重具体动作与身体质感（shuffle off / rub / sicklied o'er），对照精读收获最大。",
+       "ex": [
+        [
+         "原文：sicklied o'er with the pale cast of thought / 经典中译：蒙上了一层苍白的病容",
+         "对照阅读既能欣赏汉语节奏，又能摸到英文形容词活用为动词的巧思",
+         "不依赖单一译本，回归原词体会双层质感"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "阅读莎士比亚成熟期的悲剧独白（如《哈姆雷特》「To be, or not to be」）时，最应该紧盯的阅读焦点是什么？",
+        "o": [
+         "只背诵开头第一句，后面的内容都是重复抒情可以跳过",
+         "追踪人物「边说边想、自我反驳」的逻辑转折点（如 ay, there's the rub）以及具体意象如何推动思考",
+         "寻找每一行末尾是否押上了严格的 ABAB 尾韵",
+         "把所有比喻都按现代字面意思拆成写实说明文"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 独白最精彩的地方恰恰在后面层层递进与自我推翻的推理过程，只背第一句会错过整段灵魂。",
+         "✓ 抓住了精读莎剧独白的核心法门：紧盯思维急转弯与核心意象链，看人物如何在说话过程中完成自我辩论。",
+         "✗ 《哈姆雷特》这段独白用的是无韵诗（blank verse），行尾不押韵，靠的是五步抑扬格与内在逻辑。",
+         "✗ 把隐喻拆成干巴巴的字面说明会毁掉莎士比亚把抽象心理具象化的艺术感染力。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：补全《哈姆雷特》独白里标志思辨急转弯的经典原句（填两个英文单词，中间用空格隔开）：「To sleep, perchance to dream—ay, there's ____ ____:」",
+     "ans": [
+      "the rub"
+     ],
+     "e": "rub 原指草地滚球场上的障碍物，there's the rub 意为「症结/难题就在这儿」，一语反转了前文「死如安眠」的推理。回看「什么是戏剧独白（Soliloquy）？拆解《哈姆雷特》的思辨骨架」第 5 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "rw",
+     "q": "改写：把下面这句早期现代英语台词用现代日常英语清楚地转述出来（保留核心含义，把 'tis、nobler、outrageous fortune 解释清楚）：「Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune」",
+     "ans": [
+      "Whether it is nobler in the mind to endure the cruel attacks of violent fortune",
+      "Whether it is more noble in the mind to suffer the harsh blows of cruel fortune",
+      "Whether it is nobler mentally to endure the cruel blows of outrageous fortune"
+     ],
+     "e": "还原 'tis 为 it is，注意 outrageous 在 1600 年意为「残暴无理的、狂暴的」（cruel / violent），slings and arrows 比喻命运无情的打击。回看「什么是戏剧独白（Soliloquy）？拆解《哈姆雷特》的思辨骨架」第 3 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把独白结尾这两行译成准确流畅的现代中文（注意体现 conscience 的「顾虑/意识」义以及 native hue 与 pale cast 的对比）：「Thus conscience does make cowards of us all; / And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought.」",
+     "ans": [
+      "于是过度的顾虑使我们全都成了懦夫；于是决心原本红润健康的气色，也被苦思冥想涂上了一层病态的苍白。",
+      "就这样，顾虑与意识让我们都变成了懦夫；决心天生的红润气色，也被过度思虑蒙上了一层苍白的病容。",
+      "于是思前想后的顾虑使我们全都成了懦夫，决心的健康本色也被忧虑涂上了一层病态的惨白。"
+     ],
+     "e": "这里把 1600 年的 conscience（顾虑、清醒意识）和 thought（过度苦思）以及 native hue（天生红润血色）与 pale cast（苍白病容）的对比准确译出。回看「隐喻链与变义关键词：mortal coil、conscience 与 thought」第 4 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "下面关于《哈姆雷特》独白中「When we have shuffled off this mortal coil」的解读，哪一项最全面准确？",
+     "o": [
+      "字面意思是「当我们洗牌洗完这根弹簧圈的时候」",
+      "mortal coil 在 1600 年原指「尘世凡人的喧嚣与烦扰」，配合动词 shuffle off（抖落、摆脱），同时暗含褪去束缚灵魂的肉身皮囊之意",
+      "这句话表示哈姆雷特决定立刻换一套新衣服去参加晚宴",
+      "coil 在这里指一条毒蛇，指代杀死老国王的毒药"
+     ],
+     "a": 1,
+     "why": [
+      "✗ shuffle off 在这里不是打牌洗牌，coil 也不是机械弹簧，按现代字面硬译会完全偏离原意。",
+      "✓ 非常准确，既抓住了 1600 年 coil 表「喧嚣烦扰」（turmoil）的历史词义，又品出了它与肉身羁绊的双重意象。",
+      "✗ shuffle off 只是把尘世烦扰比作脱掉沉重外衣或枷锁，并不是真的在讲换衣服赴宴。",
+      "✗ 虽然老国王确实死于毒药，但这里 mortal coil 泛指全人类（we）背负的尘世烦扰与凡人之躯，不是指毒蛇。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "请完成下面 3 项简短的英文/中英结合分析练习：\n1. 用 2–3 句中文梳理《哈姆雷特》「To be, or not to be」独白的四步思辨路线（开篇提问 → 两种选择 → 死亡如眠 → 哪个词引发了急转弯）。\n2. 从 rub、mortal coil、bourn、conscience、thought 中任选 2 个，分别写出它们在 1600 年的词义，并各用 1 句中文说明为什么按这个古义读比按现代常见义读更贴合独白。\n3. 模仿莎士比亚「Whether 'tis nobler... or to...」的权衡结构，用英文写 1 组 2–3 行的现代生活小独白（比如在深夜犹豫要不要辞职、换城市或表白），至少用上 1 个具体隐喻。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单检查你的 3 项分析与仿写，优化任何不够精准的表述：",
+     "checklist": [
+      "第 1 项清楚点出了核心转折点「perchance to dream / ay, there's the rub」如何推翻了前文「死如安眠」的推论",
+      "第 2 项准确区分了所选 2 个词的 1600 年原义与现代常见义，没有把 conscience 窄化为单一「良心」或把 coil 硬译为「弹簧」",
+      "第 3 项的英文仿写确实呈现出「两种选择的权衡」，并且融入了至少 1 个具体可感的意象隐喻"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "离开本课前最后确认一次：下面哪一项完整概括了《哈姆雷特》「To be, or not to be」独白最核心的艺术魅力？",
+     "o": [
+      "它用严谨押韵的四行诗记录了哈姆雷特一天的饮食起居",
+      "它以独处剖白的 soliloquy 形式，借 11 音节柔尾行、层层自我反驳的思辨骨架与高密度身体/航海隐喻，把个人生死危机升华为「过度思考扼杀行动」的普遍人类困境",
+      "它通篇反复使用第一人称 I 宣泄愤怒，几乎没有逻辑推理",
+      "它证明了早期现代英语里所有的词义都和今天一模一样"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 这段独白是无韵诗（不押尾韵），探讨的是生死与行动的哲学困境，而不是记录日常起居。",
+      "✓ 总结得既精准又透彻，把形式（soliloquy 与柔尾行）、结构（自我反驳）与意象主题全部串成了一条线。",
+      "✗ 恰恰相反，哈姆雷特全篇刻意回避第一人称 I，以极其冷静严密的哲学推理不断审视并反驳自己。",
+      "✗ 本课恰恰拆解了 rub、coil、conscience、thought、outrageous 等多个古今词义偏移的关键词。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文说说：今天精读完「To be, or not to be」之后，哪一句原词或哪一个隐喻（比如挥剑抗苦海、there's the rub、未知国度、还是决心的红润气色被苦思涂白）最打动你？为什么？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "放慢语速、在破折号和分号处留出清晰的思考停顿，大声朗读独白最经典的八行：To be, or not to be, that is the question: / Whether 'tis nobler in the mind to suffer / The slings and arrows of outrageous fortune, / Or to take arms against a sea of troubles, / And by opposing end them. To die—to sleep, / No more... / To sleep, perchance to dream—ay, there's the rub:"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：在戏剧术语里，soliloquy（独白）和 monologue（长篇发言）最核心的区别是什么？",
+      "o": [
+       "soliloquy 必须押韵，monologue 不能押韵",
+       "soliloquy 是角色独自一人（或以为独处）时剖析内心，monologue 是面向台上其他角色的长篇发言",
+       "soliloquy 只能不超过两行，monologue 必须超过一百行",
+       "soliloquy 只出现在喜剧里，monologue 只出现在悲剧里"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 两者都既可以是无韵诗也可以是散文，是否押韵并不是区分它们的标准。",
+       "✓ 记得很准，关键看场上有没有「倾听的对象」：对己吐露心声是 soliloquy，对台上众人讲话是 monologue。",
+       "✗ 像《哈姆雷特》这段著名的 soliloquy 就长达三十三行，长度并不是划分两者的依据。",
+       "✗ 悲剧和喜剧里都大量使用 soliloquy 与 monologue，它们不受剧种限制。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在《哈姆雷特》独白「Thus conscience does make cowards of us all」里，1600 年的 conscience 除了「道德良心」之外，还包含哪一层与后文 thought 呼应的意思？",
+      "o": [
+       "勇敢无畏的冲动",
+       "清醒的自我意识与反复权衡的顾虑（consciousness / anxious reflection）",
+       "对金钱财富的贪婪",
+       "身体上的剧烈疼痛"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 句子说的是 conscience 使人变成懦夫（cowards），与「勇敢冲动」恰好相反。",
+       "✓ 准确，1600 年的 conscience 涵盖「过度清醒的意识与思虑」，与下一行 pale cast of thought 完美衔接。",
+       "✗ 整段独白探讨的是生死与行动的犹豫，与金钱贪婪没有任何关系。",
+       "✗ 前文虽然提到肉体打击，但这里的 conscience 指向精神层面的思考与顾虑，不是肉体疼痛。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "读到台词「To sleep, perchance to dream—ay, there's the rub」时，perchance 和 ay 分别是什么意思？",
+      "o": [
+       "perchance = 永远；ay = 从不",
+       "perchance = 或许、也许（perhaps）；ay = 是的、嗯（yes，读 /aɪ/）",
+       "perchance = 机会；ay = 眼睛",
+       "perchance = 必然；ay = 哎呀（表示喜悦）"
+      ],
+      "a": 1,
+      "why": [
+       "✗ perchance 带有 chance（偶然、可能）的词根，表示「或许」而不是「永远」；ay 表示肯定而不是「从不」。",
+       "✓ 完全正确，perchance 是副词「或许」，ay 读作 /aɪ/ 意为「是的、正是」，引出关键的思维障碍 rub。",
+       "✗ perchance 是副词而不是名词「机会」；ay 虽然与 eye 同音，但意思是「是的」而不是「眼睛」。",
+       "✗ perchance 表示不确定性「也许」，与「必然」正好相反；ay 也不是表示喜悦的感叹词。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：为什么说哈姆雷特用「take arms against a sea of troubles（拿起武器反抗苦海）」这个混合隐喻是神来之笔，而不是写错比喻？",
+      "o": [
+       "因为丹麦士兵平时确实习惯拿着长剑去砍海水",
+       "对着茫茫大海挥剑本身就充满人力难以胜天的悲壮与徒劳感，恰好暗合他既想抗争又预感可能同归于尽的心境",
+       "因为海里藏着敌军的战船，他是在写实描述海战",
+       "因为莎士比亚当时忘了 sea 是不可数名词"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 这显然不是写实的军事训练，而是高度浓缩的诗歌意象。",
+       "✓ 理解得极深，混合隐喻故意制造刀剑与大海的荒诞悬殊感，把抗争的悲壮与终结自身的暗流写进同一句里。",
+       "✗ 全段独白在讨论普遍人生的痛苦与生死抉择，并不是在描写某场真实海战。",
+       "✗ a sea of troubles 是极其地道的英文固定搭配，与可数不可数语法无关。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在现代英语文章里，如果看到一句「Before shuffling off this mortal coil, the writer completed his final novel」，画线短语的委婉意思是？",
+      "o": [
+       "在出国旅行之前",
+       "在离世、告别尘世喧嚣与凡人之躯之前",
+       "在退休卖掉公司之前",
+       "在整理完书房电线之前"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 这个出自《哈姆雷特》的经典短语指代的是离开人世，而不是普通的出国旅行。",
+       "✓ 记性很好，shuffle off this mortal coil 至今仍是英文报刊和文学里非常常用的「去世、辞世」的典雅委婉表达。",
+       "✗ 它指代的是生命的终结，而不是职业生涯里的退休或商业买卖。",
+       "✗ 不能把 coil 按字面理解成电线，这里的 mortal coil 源自莎士比亚对尘世烦扰与肉身的经典隐喻。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "哈姆雷特用「And enterprises of great pitch and moment / With this regard their currents turn awry, / And lose the name of action」给独白收尾，这句话把「想太多导致无法行动」比作什么画面？",
+      "o": [
+       "大树被狂风连根拔起",
+       "奔涌向前的大河因中途受阻而偏离河道（currents turn awry），最终不再称得上是「行动」",
+       "城堡的城墙年久失修倒塌",
+       "蜡烛燃尽熄灭在黑暗中"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 句中的核心意象词是 currents（水流、河道）和 turn awry（偏离方向），而不是大树被风吹倒。",
+       "✓ 画面抓得很准，伟大紧要的事业本该像江河奔流，却因反复顾虑（this regard）而偏离航向、沦为空谈。",
+       "✗ 句中没有出现城堡或城墙意象，用的是水流改道（currents turn awry）来比喻决心落空。",
+       "✗ 蜡烛熄灭是莎士比亚《麦克白》独白里的经典意象（Out, out, brief candle!），而不是这一句的比喻。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.5.2",
+   "title": "独白精读（二）",
+   "en": "Close Reading of a Soliloquy (II)",
+   "goal": "精读《麦克白》第五幕第五场「Tomorrow, and tomorrow, and tomorrow」独白，掌握时间意象、舞台隐喻与压缩句法的拆读方法。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上一课读哈姆雷特的独白时，我们看到莎士比亚用长句和反复的动词不定式来推进思辨。在「To die, to sleep—No more」里，短停顿和破折号主要起什么作用？",
+     "o": [
+      "把思考的节奏勒住，表现说话者一边说一边修正自己的念头",
+      "表示说话者忘记了后面的台词，需要由旁白接话",
+      "纯粹为了把一行五步抑扬格凑满十个音节",
+      "说明这一句应该改用散文来读，不再保留诗歌节奏"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 莎士比亚常用行中停顿和自我打断，让听众听见角色此刻正在心里权衡与转折。",
+      "✗ 独白是角色内心的实时展开，停顿属于戏剧表达手段，并不是台词遗忘或旁白提示。",
+      "✗ 凑音节通常依靠词序调整或省音，而破折号和短句转折服务的是情绪与思辨节奏。",
+      "✗ 哈姆雷特这段独白始终保持无韵诗的节奏框架，停顿是在诗行内部制造张力。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "莎士比亚独白里经常出现「以死喻睡」「以心为海」这类隐喻。下面哪一种读法最接近我们上一课练过的拆解步骤？",
+     "o": [
+      "先找出本体和喻体，再顺着隐喻延伸出的动词与名词去抓完整画面",
+      "把所有比喻直接删掉，只留最简单的主谓宾就能读懂全部含义",
+      "逐词查现代词典里的第一条释义，把每个词的意思机械拼在一起",
+      "先背诵整段中文译文，再倒回去对照英文单词的字母拼写"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 莎士比亚的隐喻往往一整串向前延伸，抓住本体、喻体和配套动词就能把全句串通。",
+      "✗ 删掉比喻会丢掉独白的情感重量和逻辑线索，很多核心判断就藏在隐喻的延伸里。",
+      "✗ 早期现代英语里不少词义和今天不同，只看现代词典第一条很容易把诗意读歪。",
+      "✗ 先背译文会让你绕开英文句法结构，下次遇到没见过的独白还是无从下手。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "She should have died hereafter;",
+       "她本该晚些时候再死；"
+      ],
+      [
+       "There would have been a time for such a word.",
+       "那样本该有工夫来听这个噩耗。"
+      ],
+      [
+       "Tomorrow, and tomorrow, and tomorrow,",
+       "明天，又一个明天，又一个明天，"
+      ],
+      [
+       "Creeps in this petty pace from day to day,",
+       "就这样以琐碎的步子一天天爬行，"
+      ],
+      [
+       "To the last syllable of recorded time;",
+       "直到史册记载的最后一个音节；"
+      ]
+     ],
+     "q": "麦克白听到王后死讯后，说出「Tomorrow, and tomorrow, and tomorrow, / Creeps in this petty pace from day to day」。这里的动词 creeps 为什么用单数第三人称，又传达出什么感受？",
+     "o": [
+      "三个 tomorrow 被当成一个整体单调重复的时间流，creeps 写出时间缓慢拖沓、毫无生气的压迫感",
+      "因为莎士比亚写错了主谓一致，本来应该写成 creep 才合乎语法",
+      "creeps 指的是王后悄悄离开城堡，用来描写她的行动方式",
+      "三个 tomorrow 代表三天假期，creeps 表示麦克白盼望时间快点过去"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 三个重复的明天合成了同一股漫无止境的时间，单数动词 creeps 像沉重脚步一样拖着人往前走。",
+      "✗ 早期现代英语允许把并列名词视为单一概念配单数动词，这里更是刻意强化单一重复感。",
+      "✗ 这句的主语是重复的 tomorrow，不是王后，描写的是麦克白眼中失去意义的时间本身。",
+      "✗ 麦克白此刻四面楚歌又失去妻子，语气是彻底的麻木与虚无，而不是盼望轻松假期。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "And all our yesterdays have lighted fools",
+       "我们所有的昨天，都曾为愚人照亮"
+      ],
+      [
+       "The way to dusty death. Out, out, brief candle!",
+       "通往尘土之死的道路。熄灭吧，熄灭吧，短暂的蜡烛！"
+      ],
+      [
+       "Life's but a walking shadow, a poor player",
+       "人生不过是一个行走的影子，一个可怜的演员"
+      ],
+      [
+       "That struts and frets his hour upon the stage",
+       "在舞台上昂首阔步、焦虑折腾他的那一小时"
+      ],
+      [
+       "And then is heard no more. It is a tale",
+       "然后便再也听不见声息。它是一个故事"
+      ],
+      [
+       "Told by an idiot, full of sound and fury,",
+       "由痴人讲述，充满喧哗与骚动，"
+      ],
+      [
+       "Signifying nothing.",
+       "却毫无意义。"
+      ]
+     ],
+     "q": "这一段连续用了「蜡烛」「行走的影子」「可怜的演员」「痴人讲的故事」四个意象。它们共同指向的核心判断是什么？",
+     "o": [
+      "人生短暂、喧闹而脆弱，折腾一阵之后就会归于寂静与虚无",
+      "麦克白决定退位后去剧院当演员，把自己的经历写成剧本",
+      "人生虽然辛苦，但只要努力演好一小时就能名垂青史",
+      "昨天发生的事能照亮未来，帮助聪明人避开死亡与错误"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 从 brief candle 到 walking shadow、poor player、signifying nothing，四个意象层层收紧，把人生推向虚无。",
+      "✗ 舞台和演员是莎士比亚常用的世界隐喻，麦克白并没有真的打算去剧团谋生。",
+      "✗ 台词明确说 and then is heard no more 与 signifying nothing，否定的是名声和长久意义。",
+      "✗ 麦克白说的是 lighted fools the way to dusty death，语气带着尖刻的反讽，而不是乐观教训。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "时间如何「爬行」：拆读开头的重复与压缩",
+     "beats": [
+      {
+       "say": "这一课我们精读《麦克白》第五幕第五场里最著名的一段独白。先看背景：敌军已经兵临城下，侍从突然跑来报告，麦克白夫人死了。按常理，一个人听到妻子去世，可能会痛哭或者暴怒。可麦克白开口第一句却是冷得发僵的「She should have died hereafter」。这里一定要注意 should have done 的语气：它不是道德责备，而是「她本该晚些时候再死，那样我本该有时间来承受这个消息」。紧接着他没有继续谈妻子，而是把目光转向了时间本身，连着说出三个 tomorrow。这种开场一下子就把个人悲剧拉成了对整个人生的厌倦。",
+       "note": "开场先定调：麻木、疲惫，连悲伤都来不及展开。",
+       "ex": [
+        [
+         "She should have died hereafter;",
+         "她本该晚些时候再死；",
+         "hereafter 在这里不是「来世」，而是「以后、晚些时候」"
+        ],
+        [
+         "There would have been a time for such a word.",
+         "那样本该有工夫来听这个消息。",
+         "such a word 指刚传来的「王后已死」这个噩耗"
+        ],
+        [
+         "Tomorrow, and tomorrow, and tomorrow,",
+         "明天，又一个明天，又一个明天，",
+         "三次重复配合停顿，念起来像沉重而单调的钟摆"
+        ]
+       ]
+      },
+      {
+       "say": "我们细看第三行和第四行的节奏。如果按五步抑扬格来念，「To-MOR-row, and to-MOR-row, and to-MOR-row」一共十一个音节，行尾多出一个轻读音节，叫做阴性行尾。你大声读一遍就会发现，每一遍 tomorrow 后面都有逗号拉住气息，三个重复把节奏拖得又慢又沉。到了下一行，「Creeps in this petty pace from day to day」，动词 creeps 放在行首，紧接着 petty pace 是一对清塞音 p 的头韵。清塞音短促、碎小，听起来就像小碎步挪动。莎士比亚不用走、跑或飞，偏偏用爬行，是因为在绝望的人眼里，时间根本不是奔流，而是粘在脚底拖着走的泥巴。",
+       "note": "用声音感受意义：重复拖慢节奏，p 音头韵写出琐碎步子。",
+       "ex": [
+        [
+         "Creeps in this petty pace from day to day,",
+         "以这般琐碎的步子一天天爬行，",
+         "petty pace 的 /p/ 头韵听起来短促而憋闷"
+        ],
+        [
+         "from day to day",
+         "日复一日",
+         "连用两个短词，把日子压成毫无差别的机械重复"
+        ],
+        [
+         "The hours creep along when you wait for bad news. (仿写)",
+         "等待坏消息时，时间一小时一小时地爬过去。",
+         "现代英语里 creep along 仍常用来形容时间难熬"
+        ]
+       ]
+      },
+      {
+       "say": "接下来第五行非常精彩：「To the last syllable of recorded time」。这里把「有记载的历史时间」比作一部写满文字的大书，书的尽头不是最后一年或最后一天，而是「最后一个音节」。为什么选 syllable 这个词？因为音节是语言里极小的一个声音单位。历史那么漫长，在麦克白嘴里却被缩成一行行念完就散的字句。而且 syllable 这个词暗中埋下了伏笔：后面他会把人生说成一个「由痴人讲述的故事」，前后都落在「语言与声音」这条线索上。精读莎士比亚时，看到看似顺手挑的名词，往往要多留一个心眼，它常常在几行之后呼应回来。",
+       "note": "意象伏笔：last syllable（音节）提前呼应结尾的 tale（故事）。",
+       "ex": [
+        [
+         "To the last syllable of recorded time;",
+         "直到史册记载的最后一个音节；",
+         "recorded time 把历史写成一本会翻到终页的书"
+        ],
+        [
+         "the last syllable",
+         "最后一个音节",
+         "把宏大时间缩微成转瞬即逝的微小声音"
+        ],
+        [
+         "Every chapter of history ends on a quiet syllable. (仿写)",
+         "历史的每一章最终都会落在一个无声的音节上。",
+         "体会把时间语言化的隐喻写法"
+        ]
+       ]
+      },
+      {
+       "say": "再往下看第六行和第七行，句法出现了一个经典的跨行连读，也就是诗行末尾没有标点，意思直接流向下一行：「And all our yesterdays have lighted fools / The way to dusty death」。先找主谓宾：主语是 all our yesterdays（我们所有的昨天），动词是 have lighted（照亮了，这里用的是 light 的旧式过去分词 lighted），间接宾语是 fools（愚人们），直接宾语是 the way to dusty death（通往尘土之死的道路）。你有没有觉得这里的反讽特别冷？在日常说法里，「照亮前路」本该是好事，可麦克白把昨天比作一盏灯，照亮的却只是傻瓜走向坟墓尘土的路。",
+       "note": "跨行句拆法：别在行尾断意，先找「主语 + have lighted + 谁 + 哪条路」。",
+       "ex": [
+        [
+         "And all our yesterdays have lighted fools",
+         "我们所有的昨天，都曾为愚人照亮",
+         "跨行连读，读到 fools 时意思还没完，必须接下一行"
+        ],
+        [
+         "The way to dusty death.",
+         "通往尘土之死的道路。",
+         "dusty death 的 /d/ 头韵沉重低沉，呼应圣经里「归于尘土」的传统意象"
+        ],
+        [
+         "light someone the way",
+         "给某人照路",
+         "双宾语结构，lighted fools the way 相当于 lighted the way for fools"
+        ]
+       ]
+      },
+      {
+       "say": "第七行读到 dusty death 戛然而止，句号刚落，麦克白突然爆出一句短促的祈使句：「Out, out, brief candle!」这五个音节像一阵冷风吹过来，把前面七行连绵的叹息一把掐断。为什么前面说「照亮道路」，这里马上喊「熄灭吧，短暂的蜡烛」？因为蜡烛就是生命的隐喻。刚说完昨天的灯把人领向死亡，他立刻对生命这支短烛下了逐客令。连喊两个 out，语气既像催促蜡烛快点灭掉，又像在驱赶不愿再看下去的现实。你在朗读时，前面几行可以压低声音、拖慢速度，到了 Out, out 突然收紧气息，戏剧张力马上就出来了。",
+       "note": "句中急停：dusty death 后的句号接 Out, out，是全段最明显的情绪转折。",
+       "ex": [
+        [
+         "Out, out, brief candle!",
+         "熄灭吧，熄灭吧，短暂的蜡烛！",
+         "省略动词 go 或 burn，用两个副词 out 直接当命令"
+        ],
+        [
+         "brief candle",
+         "短暂的蜡烛",
+         "以燃烧很快的蜡烛比喻人脆弱而短暂的一生"
+        ],
+        [
+         "Out, damned spot! (《麦克白》5.1)",
+         "滚出去，该死的血迹！",
+         "对比麦克白夫人梦游时的台词，夫妻二人都用重复的 Out 表达崩溃"
+        ]
+       ]
+      },
+      {
+       "say": "读这一段开头时，学习者最容易在三个地方踩坑。第一个坑是把 hereafter 当成现代宗教语境里的「来世」，结果把第一句读成「她本该在来世死去」，逻辑完全不通；在莎士比亚时期，hereafter 最常见的意思就是「以后、晚些时候」。第二个坑是把 such a word 按字面理解成「这样一个单词」，其实 word 在早期现代英语里常指「消息、噩耗」。第三个坑是在行尾强行停顿，把 have lighted fools 单独理解成「把愚人点着了」，忽略了跨行后真正的双宾语结构。遇到诗行，一定要以标点而不是换行为断句依据。",
+       "note": "三个高频误读：hereafter 的古义、word 指消息、跨行双宾语不能在行尾切断。",
+       "bad": [
+        [
+         "误读：She should have died hereafter = 她本该在来世死去。",
+         "正解：她本该晚些时候再死（现在战事吃紧，没工夫哀悼）。",
+         "hereafter 在此指「以后、日后」，和后一句「本该有时间」直接呼应。"
+        ],
+        [
+         "误读：for such a word = 为了这样一个单词。",
+         "正解：为了听这样一个噩耗（消息）。",
+         "word 在莎剧里常指「消息、口信」，如 bring word（带信）。"
+        ],
+        [
+         "误读：have lighted fools = 把愚人们点燃了。",
+         "正解：为愚人们照亮了（通往死亡的）路。",
+         "跨行句要把下一行的 the way to dusty death 接上，构成 light sb. the way。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：第一句里麦克白说「She should have died hereafter」，听起来这么冷血，他是不是根本不在乎妻子？其实未必。放到第五幕的处境里看，麦克白已经杀红了眼，连番背叛和恐惧早就把他的神经磨麻木了。前几行他甚至先说自己「几乎忘了恐惧是什么滋味」。现在城外大军压境，连妻子也死了，他不是没感觉，而是已经彻底耗空，连正常悲痛的力气都没有了。所以那句「她本该晚些时候再死」，背后藏着的是一种被命运逼到墙角的疲惫，而不是轻飘飘的冷漠。",
+       "note": "结合剧情读语气：麻木不等于不在乎，而是长期高压后的情感枯竭。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句最能准确说明「There would have been a time for such a word」里的虚拟语气含义？",
+        "o": [
+         "如果她不是偏偏死在今天，本来还会有合适的时间来消化和哀悼这个消息",
+         "麦克白保证未来一定会腾出时间，为王后举办盛大的葬礼",
+         "麦克白认为王后生前说过的话太多，现在终于有时间整理了",
+         "这句话在抱怨侍从报告得太晚，耽误了今天的军事部署"
+        ],
+        "a": 0,
+        "why": [
+         "✓ would have been 是对过去的虚拟假设，暗示「本来可以有时间，但眼下根本没有」。",
+         "✗ would have been 表达的是未能实现的虚拟情况，不是对未来的承诺或计划。",
+         "✗ such a word 指的是刚传来的死讯，并不是指王后生前留下的遗言或谈话。",
+         "✗ 麦克白并未指责侍从迟报，而是感叹消息偏偏落在兵临城下这个毫无喘息的时刻。"
+        ]
+       }
+      },
+      {
+       "say": "我们来把前半段收拢成三条抓手。第一，先定情绪基调：麦克白开场用虚拟语气和三个重复的 tomorrow，把失去妻子的瞬间化成了对整个时间的麻木厌倦。第二，抓声音与跨行句法：留意 creeps 和 petty pace 的节奏感，跨行时按标点把 have lighted fools the way 连成一个双宾语整句。第三，留意伏笔与急停：last syllable 提前牵出结尾的故事隐喻，而 Out, out, brief candle 用急促祈使句把生命比作即将熄灭的短烛。",
+       "note": "前半段三步：定虚拟语气和重复基调 -> 按标点拆跨行双宾语 -> 抓声音与急停。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在「And all our yesterdays have lighted fools / The way to dusty death」中，fools 在语法上充当什么成分？",
+       "o": [
+        "动词 have lighted 的间接宾语，意思是「为愚人们照亮了那条路」",
+        "主语 all our yesterdays 的同位语，说明昨天都是愚蠢的",
+        "介词 to 的宾语，表示死亡属于愚人",
+        "动词 lighted 的主语，表示愚人们点亮了昨天的路"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 这里是双宾语结构 light sb. the way，fools 是动作受益对象（带反讽），the way 是直接宾语。",
+        "✗ all our yesterdays 位于动词之前作主语，fools 紧跟在及物动词 lighted 之后，不是同位语。",
+        "✗ 介词 to 后面接的是 dusty death，fools 在 the way 之前，和介词 to 没有直接搭配。",
+        "✗ 主语是 all our yesterdays，fools 位于动词之后，不能回过去充当主语。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为什么说「To the last syllable of recorded time」里的 syllable 是一个有前后呼应的词？",
+       "o": [
+        "它把历史时间比作念出来的字句，提前呼应了后文「人生是一个痴人讲的故事」",
+        "它说明麦克白正在教士兵如何正确划分英文单词的音节",
+        "它是当时苏格兰法律文书里用来计算年份的官方计量单位",
+        "它表示这段独白必须用一字一顿的散文方式朗诵，不能押韵"
+       ],
+       "a": 0,
+       "why": [
+        "✓ syllable 把时间语言化，和后文的 tale、told、sound、signifying 织成了同一张隐喻网。",
+        "✗ 麦克白此刻面对的是兵败和丧妻的绝境，不可能在这里谈论语音教学问题。",
+        "✗ syllable 始终是语言学里的「音节」，并不是苏格兰历史上的纪年单位。",
+        "✗ 这段独白本身就是无韵诗，syllable 属于内容层面的比喻，不是朗诵指令。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "影子、演员与喧哗：读懂后半段的四重隐喻",
+     "beats": [
+      {
+       "say": "喊完「Out, out, brief candle!」之后，独白进入后半段，也是英语文学里被引用得最多的一串句子。我们先看第一句：「Life's but a walking shadow」。这里的 but 不是「但是」，而是早期现代英语以及书面英语里常见的副词用法，相当于 only 或 merely，意思是「不过只是」。所以整句意思是「人生不过是一个行走的影子」。前面刚把生命比作蜡烛，蜡烛一灭，影子自然就散了。而且在伊丽莎白时代的剧场行话里，shadow 还有一层妙义：当时的观众和作家常常把舞台上的演员叫作 shadows，因为他们只是真人的倒影。这一个词，悄悄把「蜡烛」顺滑地过渡到了下一句的「演员」。",
+       "note": "一词双关搭桥：shadow 既承接蜡烛的阴影，又暗指舞台上的演员。",
+       "ex": [
+        [
+         "Life's but a walking shadow,",
+         "人生不过是一个行走的影子，",
+         "but = only / merely，是莎剧高频词义"
+        ],
+        [
+         "If we shadows have offended... (《仲夏夜之梦》5.1)",
+         "如果我们这些影子冒犯了各位……",
+         "迫克在谢幕词里直接用 shadows 自称演员"
+        ],
+        [
+         "Fame is but a passing shadow in history. (仿写)",
+         "名声在历史中不过是一道掠过的影子。",
+         "在正式写作里保留 is but a 的简洁强调效果"
+        ]
+       ]
+      },
+      {
+       "say": "影子一落，舞台隐喻立刻摊开：「a poor player / That struts and frets his hour upon the stage / And then is heard no more」。先看 poor player：player 在莎士比亚时代就是「演员」，poor 在这里不只是「穷」，更有「可怜、蹩脚、微不足道」的怜悯和轻蔑。再看两个传神的动词：strut 是昂首阔步、摆架子地走台步，fret 是焦躁不安、反复折腾，在剧场里也带有用力过猛地演戏的味道。最妙的是宾语 his hour：不是「他的一生」，而是「属于他的那短短一小时」。一个二流演员在台上又摆架子又焦虑，拼命折腾完这短短一小时，退场之后，就再也听不见一丝声息。",
+       "note": "两个动作写尽一生：strut（虚张声势）+ fret（焦虑折腾），最后归于 no more。",
+       "ex": [
+        [
+         "a poor player",
+         "一个可怜（蹩脚）的演员",
+         "player 在早期现代英语里常指剧团演员"
+        ],
+        [
+         "That struts and frets his hour upon the stage",
+         "在舞台上昂首阔步、焦虑折腾他的那一小时",
+         "hour 用作时间宾语，强调上场时间极短"
+        ],
+        [
+         "And then is heard no more.",
+         "然后便再也听不见声息。",
+         "用被动语态 is heard，把人彻底降成台下观众耳中的一阵声响"
+        ]
+       ]
+      },
+      {
+       "say": "顺着「听不见声息」这条听觉线索，麦克白给出最后一个、也是最彻底的隐喻：「It is a tale / Told by an idiot, full of sound and fury, / Signifying nothing」。先拆结构：It 指代人生，核心主干只有四个词 It is a tale。后面连着三个修饰成分层层加码：第一层过去分词短语 told by an idiot（由痴人讲述的），第二层形容词短语 full of sound and fury（充满喧哗与骚动的），第三层现在分词短语 signifying nothing（却毫无意义的）。你看莎士比亚多会用长短落差：前面几行一口气铺了那么多形容词和从句，最后突然落到两个孤零零的词——Signifying nothing，半行未满，后面的沉默比台词本身更响。",
+       "note": "收尾结构：主干 It is a tale + 三重后置修饰，最后落在断行短句 Signifying nothing。",
+       "ex": [
+        [
+         "It is a tale / Told by an idiot,",
+         "它是一个故事，由痴人讲述，",
+         "过去分词短语 told by an idiot 作后置定语修饰 tale"
+        ],
+        [
+         "full of sound and fury,",
+         "充满喧哗与骚动，",
+         "后来被福克纳直接拿来作名著《喧哗与骚动》的书名"
+        ],
+        [
+         "Signifying nothing.",
+         "却毫无意义。",
+         "signify 意为「意味着、表达」，半行收尾制造强烈的虚空停顿"
+        ]
+       ]
+      },
+      {
+       "say": "把全段从头到尾串起来，你会发现这根本不是一堆零散的抱怨，而是一条严丝合缝的意象链。开头是时间（tomorrow），时间像书一样写到最后一个音节（syllable）；昨天的灯照亮通往尘土的路（lighted），灯收束成一支短暂的蜡烛（brief candle）；蜡烛投下行走的影子（walking shadow），影子一转成了台上的演员（poor player）；演员折腾完一小时再无声息（heard no more），无声又引出满是喧哗却毫无意义的故事（tale / sound and fury / signifying nothing）。每一个意象都从上一个意象里长出来，像多米诺骨牌一样，把人生的价值一块一块推倒。",
+       "note": "意象链条：时间 -> 音节 -> 灯光 -> 蜡烛 -> 影子 -> 演员 -> 声息 -> 故事。",
+       "ex": [
+        [
+         "candle -> walking shadow -> poor player",
+         "蜡烛 -> 行走的影子 -> 可怜的演员",
+         "视觉意象顺着光影和剧场双关自然滑移"
+        ],
+        [
+         "last syllable -> heard no more -> sound and fury",
+         "最后音节 -> 再无声息 -> 喧哗与骚动",
+         "听觉与语言线索贯穿全篇，收束在 signifying nothing"
+        ],
+        [
+         "The noise fades, leaving nothing behind. (仿写)",
+         "喧嚣退去，身后什么也没留下。",
+         "体会由「有声」跌入「无义」的反差节奏"
+        ]
+       ]
+      },
+      {
+       "say": "读完结构，我们再看一个非常实用的精读技巧：抓「反差词对」。莎士比亚写虚无，从来不干巴巴地说「life is meaningless」，而是先给你一个听起来很响亮、很用力、很有光亮的词，紧接着用另一个词把它戳破。比如 lighted（照亮）配 dusty death（尘土之死），candle（烛光）配 brief（短暂），struts（昂首阔步）配 poor（可怜），sound and fury（喧哗与骚动）配 signifying nothing（毫无意义）。当你自己分析诗歌或散文时，只要把文本里互相拆台的词对圈出来，作者藏在字面底下的态度和讽刺就会自己浮出水面。",
+       "note": "精读工具：圈出互相拆台的「反差词对」，比单纯背词汇更能抓住讽刺和悲剧感。",
+       "ex": [
+        [
+         "lighted vs. dusty death",
+         "照亮 vs. 尘土之死",
+         "光明动词搭配死亡终点，制造冷峻反讽"
+        ],
+        [
+         "struts and frets vs. heard no more",
+         "卖力折腾 vs. 再无声息",
+         "台上的大动静衬托退场后的彻底寂静"
+        ],
+        [
+         "sound and fury vs. signifying nothing",
+         "喧哗骚动 vs. 毫无意义",
+         "声音最大的地方，意义恰好归零"
+        ]
+       ]
+      },
+      {
+       "say": "后半段同样有三个容易滑过去的误解。第一，看见 Life's but 就下意识把 but 翻成「但是」，结果怎么读都缺半句话；只要记住「be + but + 名词」在文学英语里等于「不过只是」，一下就能读通。第二，把 player 当成现代意义上的「运动员」或「玩家」，或者把 idiot 当成日常骂人的「蠢货」；在莎剧语境里，player 是「演员」，idiot 接近「心智不全、不知所云的痴人」，重点不是骂人，而是说讲故事的人根本不理解自己在讲什么。第三，忽略 Signifying nothing 是一个半行残句，以为只是随手换行，其实这是剧作家刻意留给演员的沉默空白。",
+       "note": "三大避坑点：but 作「只是」、player/idiot 的古义、残行留白的戏剧功能。",
+       "bad": [
+        [
+         "误读：Life's but a walking shadow = 人生，但是一个行走的影子。",
+         "正解：人生不过是一个行走的影子。",
+         "be + but + 名词短语时，but 是副词，相当于 only / merely。"
+        ],
+        [
+         "误读：a poor player = 一个穷困的运动员。",
+         "正解：一个可怜（蹩脚）的演员。",
+         "紧接 upon the stage 可确认 player 指舞台演员，poor 侧重可怜、平庸。"
+        ],
+        [
+         "误读：full of sound and fury = 充满美妙的音乐与激情。",
+         "正解：充满喧哗与狂躁的骚动。",
+         "fury 是狂怒、暴烈之气，和 sound 连用形容吵闹混乱却空洞的动静。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么莎士比亚要让一个犯下弑君大罪的反派说出这么震撼、这么有哲理的独白？这正是莎士比亚写悲剧的高明之处。如果麦克白只是一个单纯残忍的恶棍，他的覆灭最多让人觉得解气，不会让人震撼。正因为他始终清醒，看得见自己把人生熬成了一出毫无意义的闹剧，观众才会在谴责他罪行的同时，感受到一种更深层的寒意：当一个人为了权力亲手毁掉良知、信任和爱，哪怕坐上了王位，剩下的也只是一连串漫无目的的明天。换句话说，这段独白不是莎士比亚本人的「人生格言」，而是麦克白亲手造就的结局写照。",
+       "note": "区分「角色观点」与「作者观点」：独白展现的是麦克白堕落后的精神荒原。",
+       "pause": {
+        "t": "c",
+        "q": "在「It is a tale / Told by an idiot, full of sound and fury, / Signifying nothing」里，Signifying nothing 用来修饰哪个词？",
+        "o": [
+         "修饰前面的 tale（以及主语 It 所指的人生），说明这个喧闹的故事毫无意义",
+         "修饰 idiot，表示这个痴人没有发出任何声音",
+         "修饰 fury，表示狂怒的情绪其实非常温柔",
+         "修饰上一句里的 stage，表示舞台上没有道具"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 三个修饰成分 told by an idiot、full of sound and fury、signifying nothing 并列说明这个 tale 的荒诞本质。",
+         "✗ 前面刚说 full of sound and fury，并不是没有声音，而是声音很大却没有意义。",
+         "✗ signifying nothing 意为「不意味着任何事」，并不是形容情绪温柔。",
+         "✗ stage 在上一句已经结束，本句的中心名词是 tale。"
+        ]
+       }
+      },
+      {
+       "say": "把后半段的要点也收成三句话。第一，认准关键古义和虚词：but 表示「不过只是」，player 是「演员」，shadow 兼有「阴影」与「演员」的双重含义。第二，顺着意象链和修饰链读长句：从蜡烛到影子、演员、故事，看清 It is a tale 后面三层修饰如何一步步收紧到半行留白的 Signifying nothing。第三，用「反差词对」和「角色处境」去理解深意：这段话的震撼，来自麦克白在彻底空虚中依然保持的冷峻清醒。",
+       "note": "后半段三步：辨古义虚词 -> 串意象与修饰链 -> 结合反差词对和角色处境。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "「Life's but a walking shadow」中，but 的词性和意思最接近下面哪一个？",
+       "o": [
+        "副词，相当于 only 或 merely（不过只是）",
+        "连词，相当于 however（然而、但是）",
+        "介词，相当于 except（除了……之外）",
+        "动词，相当于 becomes（变成了）"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 在 be + but + 名词短语的古典结构中，but 作副词表示「只不过、仅仅」。",
+        "✗ 这里前面没有转折分句，but 并不是连接两个独立句子的转折连词。",
+        "✗ 如果翻成「除了一个行走的影子」，整句在语义上会缺少主语补足语。",
+        "✗ 句子里已经有缩写的动词 is（Life's），but 不可能再充当谓语动词。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为什么说「walking shadow」在整段独白的意象过渡里起到了「桥梁」作用？",
+       "o": [
+        "影子既承接前一句的蜡烛光影，又在莎剧语境里暗指舞台上的演员，自然引出 poor player",
+        "因为麦克白当时正站在夕阳下看着自己的影子走路，提醒他天快黑了",
+        "shadow 是当时英语里「故事」的同义词，直接连到最后的 tale",
+        "walking shadow 用来形容敌军正举着树枝悄悄靠近城堡"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 蜡烛熄灭后影子消散，同时伊丽莎白剧场常称演员为 shadows，一词把前后两个比喻无缝接上。",
+        "✗ 这里是抽象的人生隐喻，并不是在描写城堡窗外的自然光照变化。",
+        "✗ shadow 并不等于「故事」，它连接的是蜡烛与演员，再由演员的「听不见声息」引出故事。",
+        "✗ 敌军砍树伪装进军是紧接着后文侍从报告的情节，并不是这里 walking shadow 的字面含义。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "kind": "contrast",
+     "t": "lecture",
+     "title": "同一座人生舞台：麦克白 vs. 杰奎斯与哈姆雷特",
+     "beats": [
+      {
+       "say": "学莎士比亚独白，最能打开眼界的办法是做「横向对照」。「人生如戏、世界如舞台」不是麦克白独有的比喻。在喜剧《皆大欢喜》（As You Like It）第二幕第七场里，忧郁的贵族杰奎斯也说过一句家喻户晓的台词：「All the world's a stage, / And all the men and women merely players」。你看，同样用了 stage 和 players，可两个人的口气天差地别。杰奎斯像个坐在林中旁观世态的评论家，不慌不忙地把人的一生分成婴儿、学童、恋人、士兵等七个阶段，带着一丝讽刺，却依然保留着观察世界的好奇和从容；而麦克白只给了演员「可怜的一小时」，说完就一把拉黑幕布。",
+       "note": "同题对照：同一个「舞台与演员」隐喻，在喜剧旁观者和悲剧绝望者嘴里分量完全不同。",
+       "ex": [
+        [
+         "All the world's a stage, / And all the men and women merely players. (《皆大欢喜》2.7)",
+         "全世界是一个舞台，所有的男男女女不过是一些演员。",
+         "杰奎斯用全景视角从容铺陈人生七幕，语气偏冷眼旁观"
+        ],
+        [
+         "Life's but a walking shadow, a poor player / That struts and frets his hour upon the stage",
+         "人生不过是一个行走的影子，一个可怜的演员在舞台上折腾他的那一小时",
+         "麦克白把人生压扁成短短一小时的焦虑折腾，随后彻底寂灭"
+        ]
+       ]
+      },
+      {
+       "say": "我们还可以把这一课的麦克白，和上一课的哈姆雷特放在一起比一比。两段独白都在面对死亡与人生意义，但句法节奏截然不同。哈姆雷特在「To be, or not to be」里不断发问、假设、拐弯：whether... or...、ay, there's the rub、who would fardels bear，他的句子像在迷宫里来回试探，因为他还站在选择的路口，心里仍有犹豫与挣扎。而麦克白在第五幕已经没有路可选了，整段独白里一个问号都没有！他全是陈述句和一声短促的祈使句 Out, out，每个意象都像判决书一样往下砸。对比这两段，你会更清楚：句型本身就是角色心理的晴雨表。",
+       "note": "句法映照心理：哈姆雷特多疑问与权衡，麦克白全是陈述与宣判。",
+       "ex": [
+        [
+         "To be, or not to be, that is the question: (《哈姆雷特》3.1)",
+         "生存还是毁灭，这是一个值得考虑的问题：",
+         "疑问、选择与长句推演，展现思辨中的犹豫与张力"
+        ],
+        [
+         "It is a tale / Told by an idiot... Signifying nothing. (《麦克白》5.5)",
+         "它是一个由痴人讲述的故事……毫无意义。",
+         "零问号、全断言，展现走投无路后的彻底冷却与死心"
+        ]
+       ]
+      },
+      {
+       "say": "所以以后无论你在读莎士比亚，还是读现代英语的散文和演讲，遇到熟面孔的比喻时，别急着贴一个「又是人生如戏」的标签就滑过去。多问自己两个问题：第一，说话人给这个比喻配了什么形容词和动词？是 merely players（只是演员）还是 poor player that struts and frets（可怜又焦虑折腾的演员）？第二，整段话用的是疑问句、长假设句，还是斩钉截铁的陈述句与残行急停？抓住这两点，哪怕是同一个老比喻，你也能读出完全不同的灵魂和温度。",
+       "note": "阅读迁移法则：看修饰词的温度，看句型的松紧，就能读穿任何熟悉比喻的新意。",
+       "pause": {
+        "t": "c",
+        "q": "对比《哈姆雷特》3.1 和《麦克白》5.5 两段独白，下面哪一项最准确地概括了它们在句法与心理上的区别？",
+        "o": [
+         "哈姆雷特多用疑问与选择句来反复权衡，麦克白几乎全用断言式陈述句，表现出彻底绝望后的死心",
+         "哈姆雷特全篇用祈使句命令别人行动，麦克白全篇用疑问句向侍从求助",
+         "哈姆雷特的独白完全使用散文，麦克白的独白则全部采用两行一押的英雄双韵体",
+         "两段独白都以乐观的语气鼓励听众珍惜当下，句法节奏几乎完全一致"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 哈姆雷特仍在生死与行动之间犹豫，所以多设问和条件；麦克白已走到绝境，通篇是冷峻的宣判。",
+         "✗ 实际情况正好相反，哈姆雷特多思辨发问，麦克白只在「Out, out, brief candle!」用了一句祈使。",
+         "✗ 两段经典独白的主体都是无韵诗（五步抑扬格不押韵），并不是散文或押韵双行诗。",
+         "✗ 两段独白都在直面死亡与虚无，尤其是麦克白这一段呈现出极深的幻灭感，绝非乐观劝勉。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "补全《麦克白》5.5 的经典诗句，注意早期现代英语里表示「不过只是」的虚词：Life's ____ a walking shadow, a poor player.",
+     "ans": [
+      "but"
+     ],
+     "e": "这里填 but。在早期现代英语和书面文学英语中，be + but + 名词短语里的 but 作副词，意为「不过只是（only / merely）」，不能误作转折连词「但是」。回看「影子、演员与喧哗：读懂后半段的四重隐喻」第 1 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "c",
+     "q": "在「Tomorrow, and tomorrow, and tomorrow, / Creeps in this petty pace from day to day」中，作者把 petty pace 放在 creeps 之后，最主要的表达效果是什么？",
+     "o": [
+      "用 /p/ 头韵和「琐碎步子」的意象配合单数动词 creeps，强化日子缓慢、单调、令人窒息的拖沓感",
+      "表示麦克白非常欣赏城堡里安静平和的日常生活节奏",
+      "说明时间过得太快，一眨眼就走完了漫长的一生",
+      "表示明天将有小股敌军悄悄爬上城墙发动夜袭"
+     ],
+     "a": 0,
+     "why": [
+      "✓ creeps 写出缓慢爬行，petty pace 的短促 /p/ 头韵把每一天压缩成毫无意义的小碎步，拖沓感扑面而来。",
+      "✗ 麦克白此刻正处于崩溃与麻木之中，petty（琐碎、微不足道）带有明显的贬义与厌倦。",
+      "✗ 表达时间飞逝通常会用 fly 或 rush，而 creeps in this petty pace 强调的是难熬的缓慢与重复。",
+      "✗ 这里的主语是重复的 tomorrow，是时间隐喻，并不是在描写城外的具体战术动作。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "请把下面这句跨行诗翻译成自然准确的中文，注意保留双宾语结构和冷峻的反讽语气：And all our yesterdays have lighted fools / The way to dusty death.",
+     "ans": [
+      "我们所有的昨天，都曾为愚人照亮通往尘土之死的道路。",
+      "我们所有的昨天，都替愚人们照亮了通向尘土之死的路。"
+     ],
+     "e": "翻译时不能在行尾切断，要把 have lighted fools the way 按双宾语「为愚人照亮了……的路」连起来翻，dusty death 译作「尘土之死」或「化为尘土的死亡」以保留原诗的沉重感。回看「时间如何「爬行」：拆读开头的重复与压缩」第 4 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "rw",
+     "q": "把下面这句现代平白的话改写得更有莎剧式的凝练隐喻感，要求保留「不过只是（is but a）」结构，并加入一对形成反差的意象词：Life is only a short show full of loud noise that means nothing in the end.",
+     "ans": [
+      "Life is but a brief show, full of loud noise, signifying nothing in the end.",
+      "Life is but a loud, fleeting show, full of noise and rush, signifying nothing."
+     ],
+     "e": "改写时用 is but a 替代 is only a，再借用后置分词或形容词短语（如 full of...、signifying nothing）把「喧闹」与「毫无意义」直接拉出反差，节奏会立刻紧绷起来。回看「影子、演员与喧哗：读懂后半段的四重隐喻」第 3 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "n": 3,
+     "q": "用英文写一段 100–140 词的短评，分析《麦克白》5.5 这段独白中你印象最深的两个意象（例如 brief candle、walking shadow、poor player 或 a tale told by an idiot），说明它们之间是如何衔接的，以及它们如何体现麦克白此刻的心境。可以顺带对照一句《皆大欢喜》或《哈姆雷特》的独白。",
+     "hints": [
+      "先点出剧情处境：hearing of Lady Macbeth's death / numb exhaustion rather than loud grief",
+      "分析意象衔接：from brief candle to walking shadow and poor player",
+      "点出反差词对：full of sound and fury vs. signifying nothing"
+     ],
+     "model": "When Macbeth hears of his wife's death, he responds not with tears but with numb exhaustion. In this soliloquy, Shakespeare links the images of a brief candle and a poor player through the bridge of a walking shadow. Once the candle goes out, the shadow vanishes; at the same time, shadow echoes the Elizabethan stage, where actors were often called shadows. By picturing life as an actor who struts and frets his hour and then is heard no more, Macbeth shrinks human ambition into a noisy, fleeting performance. Unlike Hamlet, who weighs choices through restless questions, Macbeth speaks in flat declarations that end in signifying nothing."
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面的清单检查并修改你的短评，确认分析既贴合文本，又没有误读古义。",
+     "checklist": [
+      "是否明确解释了至少两个意象的含义，而不是只把英文原句抄一遍？",
+      "是否说清了意象之间怎么衔接，或点出了「喧闹 vs. 虚无」这类反差词对？",
+      "提到 player、shadow、hereafter 或 but 时，是否符合莎士比亚时期的语境含义？",
+      "全文是否避免把麦克白的话直接等同于莎士比亚本人的人生宣言，而是紧扣他的角色处境？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "下面哪一项最能准确说明麦克白说出「It is a tale / Told by an idiot, full of sound and fury, / Signifying nothing」时的修辞特点？",
+     "o": [
+      "用三重后置修饰把「喧闹激烈」推到顶点，再以半行残句 Signifying nothing 骤然归零",
+      "用一连串反问句向观众征求意见，希望得到关于人生意义的答案",
+      "用押韵的对偶短句表现麦克白心情好转、准备重整旗鼓的斗志",
+      "把人生比作一部结构严谨的史书，说明每个人的努力都会被历史铭记"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 三层修饰层层叠加出吵闹感，最后用短短两个词的残行收束，声音与意义的落差制造出冷峻的虚无感。",
+      "✗ 全段独白没有出现任何问句，麦克白不是在向观众请教，而是在做彻底死心的宣判。",
+      "✗ 这里是无韵诗而非押韵对句，表达的是彻底的幻灭与枯竭，而不是重振斗志。",
+      "✗ 开头提到 recorded time 也是为了说它会走到 last syllable，结尾更直接否定了一切长久意义。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用中文或英文写 2–3 句话回答：如果让你把《麦克白》5.5 里「蜡烛 -> 影子 -> 演员 -> 故事」这条意象链讲给没读过莎士比亚的朋友听，你会怎么用最直白的话说明它为什么让人震撼？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "慢速朗读这几行原诗，注意在三个 tomorrow 之间拉出沉重停顿，在 Out, out 处突然收紧气息，最后在 Signifying nothing 前略作停顿再轻落收尾：Tomorrow, and tomorrow, and tomorrow, / Creeps in this petty pace from day to day... Out, out, brief candle! / Life's but a walking shadow, a poor player / That struts and frets his hour upon the stage / And then is heard no more. It is a tale / Told by an idiot, full of sound and fury, / Signifying nothing."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "在《麦克白》5.5 开头「She should have died hereafter; / There would have been a time for such a word」中，hereafter 和 such a word 分别指什么？",
+      "o": [
+       "hereafter 指「以后、晚些时候」，such a word 指「王后去世的噩耗」",
+       "hereafter 指「天堂来世」，such a word 指「王后临终前写下的一个单词」",
+       "hereafter 指「就在刚才」，such a word 指「士兵汇报的胜仗消息」",
+       "hereafter 指「永远不再」，such a word 指「麦克白发誓要说出的宣言」"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 结合后一句「本该有时间来听这个消息」，hereafter 是「晚些时候」，word 是早期现代英语里的「消息」。",
+       "✗ 把 hereafter 当成宗教里的「来世」会让整句语义断裂，word 也不是单个词汇。",
+       "✗ 侍从刚报告的是王后死讯而非胜仗，hereafter 指向未来而非过去。",
+       "✗ 这两句用虚拟语气表达此刻无暇哀悼的疲惫，并不是在发誓或宣告计划。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "回忆《麦克白》5.5 的舞台隐喻，补全两个描绘演员在台上神态的动词：a poor player / That ____ and ____ his hour upon the stage.",
+      "ans": [
+       "struts, frets",
+       "struts and frets"
+      ],
+      "e": "这里填 struts 和 frets。strut 写虚张声势地昂首阔步，fret 写焦虑不安地反复折腾，两个动词合起来把人一生卖力却徒劳的姿态刻画得入木三分。回看「影子、演员与喧哗：读懂后半段的四重隐喻」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "为什么说《麦克白》5.5 的「walking shadow」在结构上起到了承上启下的作用？",
+      "o": [
+       "它既承接前一句 brief candle 的光影意象，又暗含伊丽莎白剧场把演员称作 shadows 的双关，顺势引出 poor player",
+       "它直接点出了麦克白晚上失眠在走廊散步的日常习惯",
+       "它是 recorded time 的同义替换，用来提醒观众时间还很充裕",
+       "它表示麦克白相信人死后影子还会继续留在舞台上演出"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 蜡烛投下影子，而剧场又习惯称演员为 shadows，一个词就把「烛光」和「舞台」两条意象无缝接通。",
+       "✗ 这里是高度凝练的人生隐喻，并不是在写城堡走廊里的失眠细节。",
+       "✗ 整段强调的恰恰是生命短暂如蜡烛、短如一小时，绝不是时间充裕。",
+       "✗ 下一句紧接着说 and then is heard no more，强调的是退场后的彻底消逝。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "下面哪一句对「Life's but a walking shadow」中 but 的用法解释正确？",
+      "o": [
+       "but 在这里作副词，意为「不过只是（only / merely）」，强调人生的轻薄虚幻",
+       "but 在这里作转折连词，用来反驳前一句「蜡烛短暂」的观点",
+       "but 在这里作介词，意思是「除了行走的影子之外，人生还有很多东西」",
+       "but 是早期现代英语的拼写错误，现代版本应该删掉不读"
+      ],
+      "a": 0,
+      "why": [
+       "✓ be + but + 名词短语是莎剧和古典散文里很常见的结构，but 相当于 only 或 merely。",
+       "✗ 这句与前一句 brief candle 语气一脉相承，都在写生命的短暂虚幻，并不是转折反驳。",
+       "✗ 若理解为「除了」，句子的意思会变得反过来，与整段虚无基调完全矛盾。",
+       "✗ 这是完全规范的古典英语副词用法，至今在正式书面语里依然可见。"
+      ]
+     },
+     {
+      "t": "tr",
+      "q": "把这句结尾翻译成简洁有力的中文：It is a tale / Told by an idiot, full of sound and fury, / Signifying nothing.",
+      "ans": [
+       "它是一个由痴人讲述的故事，充满喧哗与骚动，却毫无意义。",
+       "它是一个痴人讲的故事，充满喧哗与狂躁，毫无意义。"
+      ],
+      "e": "翻译时保留主干「它是一个故事」和三层后置修饰的推进节奏，最后把 signifying nothing 落在短促有力的「却毫无意义」上，最能还原原诗的落差。回看「影子、演员与喧哗：读懂后半段的四重隐喻」第 3 段。"
+     },
+     {
+      "t": "c",
+      "q": "对比《皆大欢喜》里的「All the world's a stage」与《麦克白》5.5 的「a poor player」，两者最大的差异在于什么？",
+      "o": [
+       "杰奎斯以冷眼旁观的从容铺陈人生七幕，麦克白则用 poor、struts and frets 和 his hour 把人生压扁成一场短促空虚的折腾",
+       "杰奎斯认为演员是非常崇高的职业，麦克白则痛恨剧场里的所有观众",
+       "杰奎斯讲的是历史上的真实人物，麦克白讲的是神话里的神明故事",
+       "两段话的语气和情绪完全相同，只是麦克白把句子写得更长"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 同一个舞台比喻，通过不同的修饰词、时间尺度和情绪基调，在喜剧与悲剧中呈现出截然不同的温度。",
+       "✗ 两段话都不是在评价现实里的演员职业或观众，而是借舞台来谈论人生本身。",
+       "✗ 杰奎斯讲的是泛指一切人的七个人生阶段，麦克白讲的也是抽象的 life，而非特定神明。",
+       "✗ 实际上麦克白把舞台比喻压缩得更短促、更冷酷，与杰奎斯的铺陈语气正好形成反差。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.5.3",
+   "title": "双关和文字游戏",
+   "en": "Puns and Wordplay in Shakespeare",
+   "goal": "识别莎士比亚剧作中常见的同音双关与一词多义双关，理解文字游戏如何在喜剧逗乐之外承载悲剧反讽与政治暗讽。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上一课读《麦克白》5.5「Life's but a walking shadow, a poor player」时，我们发现 shadow 在这里同时牵动了哪两层意思？",
+     "o": [
+      "既承接前一句蜡烛熄灭后的「阴影」，又暗含伊丽莎白剧场把演员称为「shadows」的行话",
+      "既指城堡外面的树荫，又指麦克白年轻时养过的一匹黑马",
+      "既指历史记载的文字，又指舞台上用来打光的油灯",
+      "既指麦克白夫人的名字，又指苏格兰冬天漫长的黑夜"
+     ],
+     "a": 0,
+     "why": [
+      "✓ shadow 一词两用，把「烛光与阴影」自然过渡到下一句的「舞台与演员」，这就是隐微的文字双关。",
+      "✗ 原文讨论的是生命如烛、如影、如戏的抽象隐喻，并没有提到树荫或战马。",
+      "✗ 历史文字对应的是前面的 recorded time 与 last syllable，而不是 shadow 这个词。",
+      "✗ 莎士比亚没有用 shadow 指代王后的姓名，这里核心是光影与剧场演员的双重联系。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在早期现代英语的语境下，如果一个英文词按现代最常见的意思读起来有点奇怪或平淡，我们应该先怎么做？",
+     "o": [
+      "结合上下文听发音、查一词多义和早期义项，看看作者是不是借同一个音或同一个词藏了第二层意思",
+      "直接把它当作印刷厂排错的拼写失误，跳过不读",
+      "强行按现代词典的第一条解释去背，不要管上下文逻辑",
+      "把整句改成现代口语，把所有有歧义的词全部删掉"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 莎剧是写来在剧场大声念给观众听的，读出声并查多义项往往能立刻发现埋在词里的第二层含义。",
+      "✗ 莎剧里的双关大多经过精心设计，直接当错字跳过会漏掉角色最锋利的讽刺或笑点。",
+      "✗ 只认现代第一释义会错过早期词义和双关结构，导致台词看起来莫名其妙。",
+      "✗ 删掉歧义词等于抽掉了台词的机锋，也就读不出莎士比亚语言真正的弹性。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Now is the winter of our discontent",
+       "如今我们不满的寒冬"
+      ],
+      [
+       "Made glorious summer by this sun of York;",
+       "已被约克家族的这轮太阳（之子）化作辉煌的盛夏；"
+      ],
+      [
+       "— Richard III, Act 1, Scene 1",
+       "——《理查三世》第一幕第一场"
+      ]
+     ],
+     "q": "《理查三世》开场这句名言里的「this sun of York」为什么让剧场观众一听就明白有两层意思？",
+     "o": [
+      "sun（太阳）和 son（儿子）读音完全相同，既呼应前面的 winter/summer，又指约克公爵之子爱德华四世",
+      "因为约克郡当时正好发生罕见的日食，理查在播报天气",
+      "sun 在早期现代英语里是「国王」的唯一正式头衔",
+      "这句话只是随便挑了一个和 summer 押韵的词，没有别的意思"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 剧场里听到的 /sʌn/ 同时指向「带来盛夏的太阳」和「约克公爵之子」，而且爱德华四世的徽章恰好就是太阳。",
+      "✗ 这里用寒冬与盛夏比喻内战结束、新王登基的政治局势，并不是在播报自然天气。",
+      "✗ sun 从来不是国王的正式法理头衔，这里靠的是同音双关与家族徽章的巧妙贴合。",
+      "✗ sun 和 summer 并不押尾韵，而是通过季节意象与同音词 son 共同支撑政治含义。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Ask for me tomorrow, and you shall find me a grave man.",
+       "明天再来找我，你会发现我成了一个严肃（躺进坟墓）的人。"
+      ],
+      [
+       "— Mercutio, Romeo and Juliet, Act 3, Scene 1",
+       "——茂丘西奥，《罗密欧与朱丽叶》第三幕第一场"
+      ]
+     ],
+     "q": "《罗密欧与朱丽叶》里，平时爱开玩笑的茂丘西奥中剑垂死时说出这句「you shall find me a grave man」。这里的双关为什么让人觉得格外心酸？",
+     "o": [
+      "grave 既作形容词指「严肃庄重」，又作名词指「坟墓」；他临死还拿自己的死开玩笑，苦涩反衬出他的倔强与悲剧感",
+      "因为茂丘西奥打算明天改行去修墓地，顺便通知罗密欧",
+      "因为 grave 在这里只表示「年纪很大」，说明他活到了晚年",
+      "因为茂丘西奥觉得自己的伤很轻，明天就能严肃地回去上班"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 平时最不正经的人说「明天我就变得很 grave（严肃 / 进坟墓了）」，用黑色幽默压住剧痛，悲剧冲击力加倍。",
+      "✗ 他已经受了致命一剑，这句话是对自己即将死去的清醒自嘲，并非改行打算。",
+      "✗ grave 作为形容词是「庄重、严肃」，并不是「年迈」，而且茂丘西奥正值青年。",
+      "✗ 下一句他紧接着说自己完了、诅咒两大家族，显然非常清楚自己熬不过今天。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "耳朵先听懂的玩笑：同音双关（Homophone Puns）",
+     "beats": [
+      {
+       "say": "读莎士比亚时，如果你只用眼睛默读，很容易错过一半的精彩。因为莎剧首先是为伦敦剧场的观众写来「听」的，不是贴在书桌上看拼写的。在耳朵主导的剧场里，最常见的一类文字游戏就是「同音双关」（homophone pun）——两个拼写不同、意思无关的词，念出来却一模一样。演员嘴唇一碰，观众脑子里同时跳出两幅画面。因为印刷拼写固定了，遇到带机锋的词，先大声念出来，用耳朵找它的同音兄弟。",
+       "note": "同音双关靠听觉触发：纸面拼写只能印一个词，但舞台念白同时激活两个词。",
+       "ex": [
+        [
+         "sun / son (/sʌn/)",
+         "太阳 / 儿子",
+         "莎剧最经典的同音对，常把王权、天气和血缘揉在一处"
+        ],
+        [
+         "sole / soul (/soʊl/)",
+         "鞋底 / 灵魂",
+         "《裘力斯·凯撒》和《罗密欧与朱丽叶》都用过这对双关"
+        ]
+       ]
+      },
+      {
+       "say": "我们先看最著名的一对：sun 和 son。除了刚读过的《理查三世》开场「this sun of York」，《哈姆雷特》第一幕第二场里还有一个更犀利的例子。篡位娶了母后的新王克劳狄斯假意关怀哈姆雷特，问他：「How is it that the clouds still hang on you?」（怎么乌云还笼罩着你？）这里把忧郁比作乌云，还顺口叫了他一声 my son。哈姆雷特冷冷回敬了一句：「Not so, my lord; I am too much i' the sun.」表面上顺着天气比喻说「没有乌云，我晒太阳晒得太多了」，耳朵一听却是「我当儿子当得太多了」——既指不愿被继父叫儿子，又暗讽被新王这道「王权太阳」照得喘不过气。短短六个词，一口气顶回了两层讽刺。",
+       "note": "政治双关：哈姆雷特借 too much i' the sun 表面接天气梗，暗里拒绝认继父为父。",
+       "ex": [
+        [
+         "How is it that the clouds still hang on you? (《哈姆雷特》1.2)",
+         "怎么乌云还笼罩在你脸上？",
+         "克劳狄斯用乌云比喻哈姆雷特的丧服与阴郁神色"
+        ],
+        [
+         "Not so, my lord; I am too much i' the sun. (《哈姆雷特》1.2)",
+         "并非如此，陛下；我晒太阳（当儿子）实在太多了。",
+         "i' the 是 in the 的缩读，sun 同时双关 son"
+        ],
+        [
+         "He stood too close to the king's sun to breathe freely. (仿写)",
+         "他离国王那道耀眼的日光太近，反而难以喘息。",
+         "体会 sun 兼具「恩宠」与「压迫」的政治隐喻"
+        ]
+       ]
+      },
+      {
+       "say": "再来看《裘力斯·凯撒》第一幕第一场开场，一场把市井小人物写活的同音连环炮。罗马的护民官嫌街上的市民不好好干活、跑来看凯撒凯旋，气冲冲地盘问一个补鞋匠是做什么行当的。补鞋匠一点也不怵，慢悠悠地说自己是「a mender of bad soles」。护民官听成了「修补败坏灵魂（souls）的人」，以为他在装神弄鬼，更加火大。补鞋匠接着又说自己「meddle with no tradesman's matters, nor women's matters, but with awl」。这里 with awl 念出来就是 with all（或者「只用锥子干活」）。你看，莎士比亚让底层工匠用一连串同音双关把高官绕得团团转，三言两语就立住了罗马街头机敏又带刺的市井气氛。",
+       "note": "喜剧机锋：小人物用 soles/souls 和 awl/all 戏弄傲慢官员，立刻活跃开场气氛。",
+       "ex": [
+        [
+         "a mender of bad soles (《裘力斯·凯撒》1.1)",
+         "一个修补坏鞋底（坏灵魂）的人",
+         "soles（鞋底）与 souls（灵魂）同音，补鞋匠故意逗官员"
+        ],
+        [
+         "I live by the awl (《裘力斯·凯撒》1.1 语境)",
+         "我靠锥子（一切）谋生",
+         "awl（鞋匠锥子）与 all 同音，构成市井职业双关"
+        ],
+        [
+         "You have dancing shoes / With nimble soles; I have a soul of lead. (《罗密欧与朱丽叶》1.4)",
+         "你们穿着鞋底轻盈的舞鞋；我却怀着一颗沉如铅的灵魂。",
+         "罗密欧用 nimble soles 对比 soul of lead，把轻快与沉重并置"
+        ]
+       ]
+      },
+      {
+       "say": "有时候，同音双关甚至会把发音相近但并不完全相同的词拉到一起，叫做「谐音双关」。尤其要注意：四百年前的伊丽莎白英语发音和今天的现代英语不完全一样，所以有些在今天听起来只是「有点像」的词，在莎士比亚的伦敦剧场里几乎一模一样。比如《无事生非》的剧名 Much Ado About Nothing：在当时，nothing 里的 th 常常发成接近 /t/ 的音，和 noting（观察、留意、听音符）几乎同音！整部喜剧讲的恰恰就是大家互相偷听、误读、捕风捉影（noting），结果闹出一场空（nothing）。知道这层语音背景，连剧名本身都瞬间多了一层狡黠的笑意。",
+       "note": "历史语音提示：16 世纪英语发音与今天不同，Much Ado About Nothing 暗藏 noting（窥探、听信）的谐音。",
+       "ex": [
+        [
+         "Much Ado About Nothing (剧名)",
+         "无事生非 / 因偷听误读而大惊小怪",
+         "早期发音中 nothing 与 noting 相近，点破全剧「误听传闻」的主线"
+        ],
+        [
+         "Not on thy sole, but on thy soul, harsh Jew (《威尼斯商人》4.1)",
+         "不是磨在你的鞋底上，而是磨在你的灵魂上，冷酷的犹太人",
+         "格拉西安诺直接把 sole 和 soul 放在同一行对照，强化指责"
+        ],
+        [
+         "Words can sound the same yet pull a sentence in two directions. (仿写)",
+         "读音相同的词，可以把一句话同时拽向两个方向。",
+         "概括同音双关在剧场台词中的核心机制"
+        ]
+       ]
+      },
+      {
+       "say": "那我们在自己阅读莎剧时，怎么快速识别可能藏着同音双关的地方？记住三个信号。第一，看对手戏里的「答非所问」：克劳狄斯问乌云，哈姆雷特答太阳；官员问职业，补鞋匠说修补坏鞋底——对话看似偏题，八成藏着双关。第二，看同一行里成对出现的相似词，如 nimble soles 和 soul of lead。第三，拿不准时把关键词念出声，顺手想一想常见短词的同音兄弟（如 sun/son、sole/soul、knight/night、deer/dear）。",
+       "note": "识别三信号：答非所问、同行并置、读出声找短词同音兄弟。",
+       "ex": [
+        [
+         "dear / deer",
+         "亲爱的 / 鹿",
+         "《麦克白》和《亨利四世》常把「心爱之人」和「猎物鹿」双关在一起"
+        ],
+        [
+         "knight / night",
+         "骑士 / 黑夜",
+         "《亨利四世》里福斯塔夫常拿骑士身份与夜游混在一起打趣"
+        ]
+       ]
+      },
+      {
+       "say": "学同音双关时，最容易出现三个偏差。第一个是只看印刷拼写，结果把哈姆雷特的 too much i' the sun 死板理解成「大殿里阳光太刺眼」，完全没听出他在顶撞继父叫自己 son。第二个是把所有双关都当成低级冷笑话，觉得悲剧里不该出现文字游戏；其实莎士比亚恰恰擅长在紧绷的宫廷对峙里用双关藏刀。第三个是过度脑补，把没有任何上下文支撑的普通词强行往同音词上靠。判断是不是双关，要看第二层意思能不能和当前剧情、人物关系严丝合缝地扣上——扣得上才是妙笔，扣不上就是想多了。",
+       "note": "三个避坑点：只看拼写不念声、低估双关的严肃力量、脱离剧情过度脑补。",
+       "bad": [
+        [
+         "误读：I am too much i' the sun = 我在外面晒太久太阳中暑了。",
+         "正解：我「晒太阳 / 当儿子」当得太多了，暗讽继父的虚伪亲热。",
+         "结合前一句克劳狄斯刚叫他 my son，sun/son 的政治讽刺才完整。"
+        ],
+        [
+         "误读：a mender of bad soles = 一个专门传教修补灵魂的牧师。",
+         "正解：一个故意拿「鞋底（soles）」和「灵魂（souls）」谐音戏弄官员的补鞋匠。",
+         "补鞋匠真实职业是修鞋，双关是他用来调侃傲慢护民官的武器。"
+        ],
+        [
+         "误读：双关只适合喜剧，悲剧里出现双关属于作者跑偏。",
+         "正解：悲剧里常借双关制造尖锐反讽或人物的强颜欢笑。",
+         "哈姆雷特、理查三世、茂丘西奥都在高度紧张或濒死时使用双关。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：中文翻译读莎士比亚的时候，这些英文同音双关怎么全都不见了？确实，同音双关是翻译里最头疼的「硬骨头」。比如 sun 和 son 在英文里同音，翻成中文「太阳」和「儿子」读音完全不沾边；sole 和 soul 在中文里「鞋底」和「灵魂」也搭不上界。所以译者往往只能二选一，再在页脚加一条注释。这也正是我们为什么要直接读英文原句的最大理由之一：很多时候，翻译只能把骨架搬过来，而藏在读音碰撞里的那一下电光石火，只有回到英文原词才能亲耳听见。",
+       "note": "读原文的价值：同音双关在跨语翻译中几乎必然折损，回看原词才能听见双声道。",
+       "pause": {
+        "t": "c",
+        "q": "《罗密欧与朱丽叶》1.4 里，罗密欧对要去舞会的朋友说「You have dancing shoes / With nimble soles; I have a soul of lead」。这句里的双关起什么作用？",
+        "o": [
+         "用同音词 soles（鞋底）和 soul（灵魂）形成对照，反衬朋友们步履轻快而自己心情沉重如铅",
+         "表示罗密欧的鞋底坏了，需要找补鞋匠换一块铅底",
+         "说明罗密欧非常擅长跳踢踏舞，鞋子特别响亮",
+         "表示朋友们的灵魂都很轻浮，罗密欧在严肃地批评他们的品德"
+        ],
+        "a": 0,
+        "why": [
+         "✓ nimble soles（轻盈的鞋底）和 soul of lead（沉如铅的灵魂）借同音拉出轻与重的鲜明对比，写出罗密欧失恋时的低落。",
+         "✗ 原文说的是 soul of lead（铅做的灵魂），是心情沉重的比喻，并不是鞋底真装了铅。",
+         "✗ 罗密欧此刻拒绝跳舞，强调的是自己沉重得迈不开步，而不是炫耀舞技。",
+         "✗ 罗密欧只是在自嘲自己提不起兴致，并没有在道德上谴责朋友轻浮。"
+        ]
+       }
+      },
+      {
+       "say": "我们把同音双关收成三条记忆点。第一，剧场台词先用耳朵读：拼写虽然固定，但舞台念白会同时唤醒 sun/son、sole/soul、awl/all 这类同音词对。第二，盯紧三个触发信号：对话里看似偏题的顶嘴、同行并排的相似词，以及和角色关系严密咬合的第二层含义。第三，记住同音双关绝不只是逗乐工具：它既能让补鞋匠戏弄官员，也能让哈姆雷特在众目睽睽之下不动声色地刺向篡位新王。",
+       "note": "同音双关三步：读出声 -> 盯答非所问与并行词 -> 结合人物关系验真。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在《哈姆雷特》1.2 中，哈姆雷特回答克劳狄斯「I am too much i' the sun」，为什么这句答话带着锋利的抗拒？",
+       "o": [
+        "sun 与 son 同音，既顺着前文「乌云」比喻反唇相讥，又暗指自己受够了被篡位的继父当作儿子看待",
+        "因为丹麦冬天太热，哈姆雷特抱怨宫殿里没有遮阳帘",
+        "因为哈姆雷特想辞去王子身份，去乡下当一名农夫",
+        "因为 sun 在当时表示「悲伤」，哈姆雷特是在承认自己确实很沮丧"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 克劳狄斯刚用 clouds 问他为何阴郁并称他为 my son，哈姆雷特借 sun/son 同音一语双关地顶回两层压迫。",
+        "✗ 这里延续的是宫廷政治和丧父之痛的隐喻，并不是在讨论丹麦的实际气候。",
+        "✗ 哈姆雷特并未表达归隐务农的意愿，他的锋芒完全对准眼前的继父克劳狄斯。",
+        "✗ sun 并不表示悲伤，它是故意反接前文的 clouds，再暗藏 son 的身份抗拒。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "《裘力斯·凯撒》1.1 里，补鞋匠自称「a mender of bad soles」时，他真正想制造的对话效果是什么？",
+       "o": [
+        "借 soles（鞋底）与 souls（灵魂）同音，故意把严肃的护民官绕糊涂，展现市井百姓的机敏戏谑",
+        "向罗马官员正式申请成为神庙里的祭司",
+        "承认自己修鞋手艺不好，主动请求官员免除他的税款",
+        "暗示罗马士兵的靴子质量太差，无法继续打仗"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 补鞋匠明知官员想听直白职业，偏偏用 soles/souls 玩起文字游戏，用机智化解高官的盛气凌人。",
+        "✗ 他随后马上点明自己靠锥子（awl）谋生，并没有申请神庙职位的意思。",
+        "✗ bad soles 指的是顾客穿坏的鞋底，并不是说补鞋匠自己手艺差或要求减税。",
+        "✗ 这一场戏发生在街头市民庆祝凯撒凯旋时，讨论的不是军靴采购问题。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "一词两面：一词多义双关（Polysemy）与悲剧反讽",
+     "beats": [
+      {
+       "say": "除了靠读音相同的「同音双关」，莎士比亚手里还有一把更锋利的刀，叫做「一词多义双关」——同一个拼写、同一个词，在句中同时撑开两个甚至三个意思。如果说同音双关像两张叠在一起的照片，那多义双关就像一块多面切割的棱镜，转一个角度就照出完全不同的颜色。在悲剧里，莎士比亚尤其喜欢让一个词一面带着体面、轻松或日常的含义，另一面却直指鲜血、死亡或背叛。观众先听懂温和的那一面，半拍之后才反应过来冷酷的那一面，那种从脊背升上来的凉意，比直接喊痛更难忘。",
+       "note": "一词多义双关：同一个词在句中同时生效两层含义，常制造「先轻后重」的反讽落差。",
+       "ex": [
+        [
+         "grave",
+         "形容词「严肃庄重」 / 名词「坟墓」",
+         "茂丘西奥临终一句 a grave man 把玩笑与死亡焊在一起"
+        ],
+        [
+         "gild / guilt (搭配多义与谐音)",
+         "镀金 / 罪责",
+         "麦克白夫人把涂血说成 gild the faces of the grooms，冷酷又讽刺"
+        ],
+        [
+         "heavy",
+         "物理上的「沉重」 / 情绪上的「忧郁痛苦」",
+         "莎剧里高频把身体重量和心理压迫叠加在同一个词上"
+        ]
+       ]
+      },
+      {
+       "say": "我们回到开头读过的那句经典台词细品一遍：《罗密欧与朱丽叶》第三幕第一场，茂丘西奥替罗密欧出头，被提伯尔特刺中要害。罗密欧急忙安慰他说伤口不会很深。茂丘西奥低头看了一眼伤口，苦笑着说：「No, 'tis not so deep as a well, nor so wide as a church-door; but 'tis enough, 'twill serve: ask for me tomorrow, and you shall find me a grave man.」你看这组铺垫多绝：先用井口和教堂大门的夸张比喻轻描淡写地说「没那么深，没那么宽，但够用了」，紧接着抛出 a grave man。平时爱插科打诨、一刻都正经不起来的茂丘西奥，明天终于要变成「严肃的人」了——因为他要躺进「坟墓」了。一个 grave，把人物一生的性格和此刻的死亡压缩成了一个字。",
+       "note": "悲剧反讽巅峰：a grave man 用轻巧自嘲包住致命伤口，比号啕大哭更令人心碎。",
+       "ex": [
+        [
+         "'tis not so deep as a well, nor so wide as a church-door; but 'tis enough, 'twill serve",
+         "它没有井那么深，也没有教堂门那么宽；但够用了，足够送命了",
+         "'tis = it is，'twill = it will；用 understatement（低调陈述）压住剧痛"
+        ],
+        [
+         "ask for me tomorrow, and you shall find me a grave man.",
+         "明天来找我，你会发现我成了一个严肃（进坟墓）的人。",
+         "grave 同时激活「庄重严肃」与「坟墓」双义"
+        ],
+        [
+         "He met the worst news with a dry joke that broke everyone's heart. (仿写)",
+         "他用一句冷幽默迎向最坏的消息，反而让所有人心碎。",
+         "体会用玩笑掩盖绝望的戏剧张力"
+        ]
+       ]
+      },
+      {
+       "say": "再来看一个同样震撼、却带着阴森寒意的例子。《麦克白》第二幕第二场，麦克白刚杀完熟睡的国王邓肯，捧着染血的匕首吓得魂不附体。麦克白夫人接过匕首，打算把血涂在门外醉倒的侍从脸上嫁祸给他们，口中冷冷说出一句：「If he do bleed, / I'll gild the faces of the grooms withal; / For it must seem their guilt.」先看 gild 这个动词：意思是「给……镀金」，把国王尊贵的鲜血比作耀眼的金漆，已经冷得让人发抖；紧接着后半句用 guilt（罪责）接住，而 gild（镀金）在发音和字根联想上又牵着 gilt（镀金层，和 guilt 完全同音）！一层词义上的「镀金涂血」，叠上一层读音上的「gilt/guilt（金饰与罪孽）」，把麦克白夫人此刻冷酷、精于算计又沉迷王权金冠的野心照得一清二楚。",
+       "note": "冷酷双关：《麦克白》里 gild（镀金）与 guilt（罪责）叠加，把王权野心和血腥嫁祸绑在一起。",
+       "ex": [
+        [
+         "I'll gild the faces of the grooms withal;",
+         "我就用他的血给侍从们的脸镀上一层金；",
+         "withal 是早期现代英语「用它、借此」；gild 暗含金色与尊贵血统"
+        ],
+        [
+         "For it must seem their guilt.",
+         "因为这必须看起来像他们的罪行。",
+         "gilt（镀金）与 guilt（罪责）同音，把涂血和嫁祸焊成一体"
+        ],
+        [
+         "Power can gild a crime, yet never wash away the guilt. (仿写)",
+         "权力可以给罪行镀上金边，却洗不掉背后的罪责。",
+         "借用 gild 与 guilt 的对照写凝练议论句"
+        ]
+       ]
+      },
+      {
+       "say": "除了悲剧里的刀光剑影，一词多义双关在莎士比亚的爱情戏和喜剧里也玩得行云流水，常常变成机智男女之间的「语言过招」。比如《罗密欧与朱丽叶》里，罗密欧初次遇见朱丽叶时，两人围绕 palm（手掌 / 朝圣者棕榈枝）、pilgrim（朝圣者）、saint（圣徒）和 prayer（祈祷 / 请求）一问一答，把一场舞会初见悄悄写成了一首十四行诗。在《驯悍记》或《无事生非》里，男女主角更经常抓住对方刚说出的一个动词或名词，立刻把它掰到另一个词义上顶回去。这种打乒乓球一样的文字接招，英文叫 wit combat（机智交锋），在莎士比亚笔下，能接住对方双关的人，往往就是智力与气场势均力敌的对手或恋人。",
+       "note": "对话里的「机智交锋」：接住对方抛出的词并掰向第二层词义，是莎剧塑造聪明角色的核心手法。",
+       "ex": [
+        [
+         "palm",
+         "手掌 / 朝圣者手执的棕榈枝",
+         "罗密欧与朱丽叶用 palm 既指牵手，又把彼此的接触升格为朝圣礼"
+        ],
+        [
+         "measure",
+         "舞步节拍 / 适度与分寸",
+         "喜剧里常借 measure 同时谈论跳舞节奏和做人分寸"
+        ],
+        [
+         "A sharp reply catches the other speaker's word and turns its meaning around. (仿写)",
+         "机敏的回敬会接住对方的话头，把词义顺手翻到另一面。",
+         "总结 wit combat 的对话节奏"
+        ]
+       ]
+      },
+      {
+       "say": "读一词多义双关时，怎么防止自己只看懂表层而漏掉底下的含义？用两步检验法。第一步，看「搭配错位」：gild（镀金）通常配画框雕像，怎么会配侍从的脸和流血？动词与宾语搭配诡异，往往藏着隐喻或双关。第二步，查「语境反差」：爱耍嘴皮子的茂丘西奥突然自称 grave man，当字面义和人物性格或生死处境撞车时，立刻查第二词性或第二释义，双关机关马上弹开。",
+       "note": "两步检验法：找「搭配错位」（如 gild + 血），查「语境反差」（爱开玩笑的人自称 grave）。",
+       "ex": [
+        [
+         "gild + blood / faces",
+         "镀金 + 鲜血 / 脸庞",
+         "异常搭配提醒读者：作者在把血腥涂抹和金色王权并置"
+        ],
+        [
+         "joker + grave man",
+         "爱开玩笑的人 + 严肃（坟墓）之人",
+         "人物性格与字面义冲突，立刻触发第二层词义"
+        ]
+       ]
+      },
+      {
+       "say": "拆读一词多义双关时，有三个常见误区要避开。第一个是「非此即彼」：不少读者查到 grave 有「坟墓」的意思后，就以为这句话只表示「进坟墓的人」，把「严肃庄重」给扔了；其实双关的妙处恰恰在于「两个意思同时成立」，少了「平时爱闹、明天终于严肃」那一层，苦涩的自嘲就少了一半。第二个是忽略缩读和古旧虚词，比如把 'tis、'twill 或 withal 当成生僻难词卡住，其实它们只是 it is、it will 和 with it 的压缩形式。第三个是只背中文注释里的「此处一语双关」，却不去对照英文原词的两个具体词性和释义，结果换一段文本还是认不出来。",
+       "note": "三大误区：把双关读成二选一、被缩读词卡住、只记结论不拆原词双义。",
+       "bad": [
+        [
+         "误解：a grave man 只表示「一个死在坟墓里的人」，和「严肃」无关。",
+         "正解：grave 同时保留「严肃庄重」和「坟墓」两层意思，双义共存才构成自嘲。",
+         "双关不是擦掉第一义，而是让第一义和第二义同时在读者脑中共振。"
+        ],
+        [
+         "误解：withal 是一个高深难懂的哲学名词。",
+         "正解：withal 是早期现代英语的副词或介词，在这里相当于 with it（用它）。",
+         "先还原 'tis / 'twill / withal 等常见旧式缩词，句子骨架马上清晰。"
+        ],
+        [
+         "误解：只要记住「莎士比亚爱写双关」这个结论就行，不用细究具体词义。",
+         "正解：必须落实到具体词的两层义项与搭配反差，才能真正读出讽刺和情绪。",
+         "精读的核心是看见语言怎么干活，而不是背诵贴标签式的文学评价。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：现代人经常觉得双关语（pun）有点油滑、像是冷笑话，为什么莎士比亚时代的观众却把双关当成高雅机智的标志？这里有一个很重要的语言史背景。在 16 世纪末的英国，英语正处在词汇大爆炸、拼写还没完全统一的青春期，修辞学在学校里是必修的核心课程。当时的读书人和剧场观众把「一词多用、同音巧合」看作思维敏捷、驾驭语言能力强的证明，并不觉得它低俗。就连最庄重的布道词和宫廷演讲里，演说家也常常使用双关来加深听众的记忆。所以走进莎剧时，我们需要把现代人对「谐音梗」的轻视先放一放，重新听见它里面锋利的智力与悲怆。",
+       "note": "历史视角：文艺复兴时期修辞传统把双关视为思维敏锐的标志，而非廉价冷笑话。",
+       "pause": {
+        "t": "c",
+        "q": "在《麦克白》2.2「I'll gild the faces of the grooms withal; / For it must seem their guilt」中，gild 与 guilt 的并置主要传达了什么？",
+        "o": [
+         "把涂抹国王鲜血冷酷地说成「镀金」，再借 gilt/guilt 同音直指嫁祸与罪责，凸显麦克白夫人追逐金冠时的冷血算计",
+         "说明麦克白夫人准备送给侍从们一大笔金币作为封口费",
+         "表示国王的侍从们本来就穿着镀金的铠甲，所以不用再伪装",
+         "说明麦克白夫人已经后悔杀害国王，决定向侍从们认罪"
+        ],
+        "a": 0,
+        "why": [
+         "✓ gild（镀金）将鲜血与金色王权挂钩，并与 guilt（罪责）形成音义回响，把她的冷峻野心刻画得极为刺骨。",
+         "✗ 前半句条件是 If he do bleed（如果他还在流血），她用来「镀金」的是国王的血，不是金币。",
+         "✗ 这里讲的是把血抹在醉倒的侍从脸上制造假现场，并不是在描写侍从的铠甲材质。",
+         "✗ 第二幕第二场里，麦克白夫人此时正强装镇定、主动替慌乱的丈夫善后，远未到后来梦游崩溃的阶段。"
+        ]
+       }
+      },
+      {
+       "say": "我们把一词多义双关也收成三条要点。第一，双关不是二选一，而是让一个词的两层含义同时在句中生效，像茂丘西奥的 grave 同时承载「严肃」与「坟墓」。第二，阅读时盯紧「搭配错位」和「语境反差」，它们是发现隐藏多义词最可靠的雷达。第三，放回文艺复兴的修辞语境去看，莎士比亚的双关既是喜剧里火花四溅的机智交锋，也是悲剧里压住剧痛、刺穿野心的冷峻反讽。",
+       "note": "多义双关三步：双义共存 -> 查搭配错位与语境反差 -> 结合修辞语境品温度。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "为什么说茂丘西奥临死前说「you shall find me a grave man」不能只按「坟墓」来理解？",
+       "o": [
+        "因为只有同时保留「严肃庄重」和「坟墓」两层意思，才能体现爱开玩笑的他临终自嘲的苦涩反差",
+        "因为 grave 在莎士比亚时代还没有「坟墓」这个名词含义",
+        "因为茂丘西奥其实并没有受伤，他只是想吓唬罗密欧",
+        "因为 a grave man 在语法上只能作动词短语，不能指人"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 双关的感染力来自双义共振：一个生前最爱胡闹的人，明天终于「正经」了，却是因为躺进了坟墓。",
+        "✗ grave 作为名词「坟墓」在古英语时期就已存在，莎士比亚正是借它的词性双义来写这句名言。",
+        "✗ 茂丘西奥此刻已被提伯尔特刺中要害，几行之后便被扶下台死去。",
+        "✗ a grave man 是标准的名词短语，grave 在表层语法上作形容词，在联想上触发名词「坟墓」。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "下面哪一项最符合我们在阅读莎剧时发现一词多义双关的「语境反差」线索？",
+       "o": [
+        "某个熟词按字面义读起来和说话人一贯的性格或眼前的生死处境明显撞车，促使我们去查它的第二释义",
+        "句子里出现了一个超过十个字母的拉丁语长词，说明一定有双关",
+        "台词末尾出现了句号，说明这一句一定包含谐音笑话",
+        "角色在舞台上连续说三次同一个叹词，就必然是一词多义双关"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 字面义与场景或性格冲突时（如濒死玩笑者自称 grave、把涂血说成 gild），往往就是作者埋下双关的机关。",
+        "✗ 莎士比亚最锋利的双关反而多落在简短的日常词上（如 sun、sole、grave、gild），而不是冗长生僻词。",
+        "✗ 标点符号用来标示停顿与句末，与是否存在双关没有直接对应关系。",
+        "✗ 连续重复同一个词属于反复修辞（如 tomorrow），并不等同于一词多义双关。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "kind": "contrast",
+     "t": "lecture",
+     "title": "悲剧双关 vs. 喜剧与现代广告双关：为什么分量不同？",
+     "beats": [
+      {
+       "say": "学完莎士比亚的同音双关和一词多义双关，你可能会想到：今天的英语里也到处都是双关啊！报纸大标题、咖啡店招牌、喜剧脱口秀里天天都在玩谐音梗。那莎士比亚悲剧里的双关，和现代轻松幽默里的双关到底差在哪儿？差别不在「技巧本身」，而在「风险和代价」。现代招牌或脱口秀里的双关，目的是制造一下轻松的会心一笑，笑完就过去了，不需要背负人物命运的重量；可莎士比亚常常把双关放进生死关头或权力博弈里，让笑意和寒意撞在同一个词上。",
+       "note": "同技不同重：文字游戏技巧相同，决定分量的是它背后的处境与代价。",
+       "ex": [
+        [
+         "a mender of bad soles (《裘力斯·凯撒》1.1)",
+         "修补坏鞋底（坏灵魂）的人",
+         "喜剧式机锋：用轻巧谐音化解权力压迫，带来爽快的笑意"
+        ],
+        [
+         "you shall find me a grave man (《罗密欧与朱丽叶》3.1)",
+         "你会发现我成了一个严肃（进坟墓）的人",
+         "悲剧式反讽：代价是生命本身，玩笑越轻，痛感越重"
+        ]
+       ]
+      },
+      {
+       "say": "我们也可以把莎士比亚的双关和现代英语新闻标题里的双关并排看一眼。现代英文媒体（尤其是英国报刊和《经济学人》）其实继承了非常深厚的莎剧文字游戏传统，经常在标题里用一词多义来压缩信息，比如把一家航空公司的危机写成「A bumpy landing for the airline」，或者把一场茶饮品牌官司写成「Storm in a teacup」。这类标题和莎剧一样，都讲究「一词撬动两层意思」；但新闻双关追求的是干脆利落、点到即止，而莎士比亚会把一个双关织进整场戏的意象网里，让它和人物性格、前后剧情一起发酵。",
+       "note": "古今延续：现代英文报刊标题依然热爱一词多义双关，只是偏重精炼点题，莎剧则重在织入人物命运。",
+       "ex": [
+        [
+         "A bumpy landing for the airline. (仿写新闻标题)",
+         "航空公司迎来一场颠簸的着陆（艰难收场）。",
+         "现代媒体借 landing 同时指飞机降落和商业结局，干脆利落"
+        ],
+        [
+         "Not so, my lord; I am too much i' the sun. (《哈姆雷特》1.2)",
+         "并非如此，陛下；我晒太阳（当儿子）太多了。",
+         "莎剧双关直接绑定弑父篡位的主线冲突，牵动整部剧的暗流"
+        ]
+       ]
+      },
+      {
+       "say": "把这条古今线索连起来，你以后读英语的耳朵就会灵敏很多。不管是在莎士比亚的剧场里，还是在《经济学人》的标题、甚至美剧的台词里，遇到一个词在语境里显得「太巧了」或者「答得有点偏」，先别急着怀疑自己理解错，停半秒念一念它的发音、想一想它的第二层意思。能听出英语里这种「弦外之音」，就说明你已经跨过了逐字查词的阶段，真正开始读懂英语语言的弹性与机锋了。",
+       "note": "迁移能力：练出对「同音」和「双义」的敏感度，读莎剧和读现代英文报刊都能直接受益。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一项最准确地概括了莎士比亚悲剧双关与现代轻松双关（如招牌、冷笑话）的核心区别？",
+        "o": [
+         "两者底层都是同音或多义技巧，但悲剧双关承载着人物的生死、权力冲突或深刻痛苦，笑意与寒意同时生效",
+         "莎士比亚只用一词多义双关，现代英语只用同音双关",
+         "莎士比亚的双关完全不需要观众听懂，现代双关则必须写得很长",
+         "悲剧双关只能用在第一幕开场，绝不能出现在角色临终之前"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 技巧本身一脉相承，真正拉开分量差距的是语境里的情感代价与戏剧冲突。",
+         "✗ 莎士比亚和现代英语都会同时使用同音双关和一词多义双关，并非各自独占一种。",
+         "✗ 莎剧是演给剧场观众实时听的，需要观众当场听懂才能产生戏剧效果。",
+         "✗ 茂丘西奥的 a grave man 正是出现在第三幕临终前，成为全剧转折的经典一刻。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "补全《理查三世》开场这句包含同音双关的经典台词（填入一个名词，使它既呼应 summer，又与 son 同音）：Now is the winter of our discontent / Made glorious summer by this ____ of York.",
+     "ans": [
+      "sun"
+     ],
+     "e": "这里填 sun。sun 与 son 同音，既承接前文的 winter 和 summer 构成季节意象，又指代约克公爵之子爱德华四世（其徽章也正是太阳）。回看「耳朵先听懂的玩笑：同音双关（Homophone Puns）」第 1 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "c",
+     "q": "在《罗密欧与朱丽叶》中，茂丘西奥中剑后说「Ask for me tomorrow, and you shall find me a grave man」。下面哪种翻译最能保留原句的双关韵味？",
+     "o": [
+      "明天来找我，你会发现我成了一个正经严肃——躺进坟墓——的人。",
+      "明天来找我，我已经搬到城外的教堂旁边住了。",
+      "明天来找我，我的伤口就会彻底痊愈，重新开心起来。",
+      "明天来找我，我要把所有的剑都埋进土里。"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 这种译法把 grave 的「严肃」和「坟墓」两层含义同时点出，保留了人物临终苦笑的反讽。",
+      "✗ 原句并不是在说搬家地址，而是用 grave 双关自己的死亡。",
+      "✗ 茂丘西奥清楚自己受了致命伤，这句话是对死亡的清醒自嘲，并非乐观预测痊愈。",
+      "✗ 句子说的是 find me a grave man（发现我成了那样的人），并不是要把武器埋进土里。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "请把《裘力斯·凯撒》1.1 中补鞋匠的这句双关台词翻译成中文，并在括号里点出它暗藏的同音双关词：I am, indeed, sir, a surgeon to old shoes... a mender of bad soles.",
+     "ans": [
+      "先生，我的确是旧鞋的外科医生……一个修补坏鞋底（同音双关：坏灵魂）的人。",
+      "先生，我确实是专治旧鞋的医生……修补破鞋底（谐音：败坏灵魂）的手艺人。"
+     ],
+     "e": "翻译时要把表层职业「修补坏鞋底」翻准，再把 soles 与 souls（灵魂）同音这一层点明，才能看出补鞋匠为何能把傲慢的官员绕晕。回看「耳朵先听懂的玩笑：同音双关（Homophone Puns）」第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "rw",
+     "q": "仿照现代新闻标题或莎剧双关的思路，把下面这句平直的句子改写成一句带双关的英文短评（提示：可借用 sole/soul、sun/son 或 heavy/light 等词，让同一个词或同音词同时指向两层意思）：The prince pretended to be cheerful in the bright palace, though he hated being treated as the new king's son.",
+     "ans": [
+      "The prince stood in the new king's sun, yet hated being called his son.",
+      "Too much in the king's sun, the prince refused to be his son."
+     ],
+     "e": "改写时把「宫殿的明亮王权（sun）」和「被当作儿子（son）」借同音词并置在一句里，就能用极少字数写出莎剧式的机锋与反讽。回看「耳朵先听懂的玩笑：同音双关（Homophone Puns）」第 2 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "n": 3,
+     "q": "用英文写一段 100–140 词的赏析短文，从本课读过的莎剧双关中任选两个例子（建议一个同音双关如 sun/son 或 soles/souls，一个一词多义双关如 grave man 或 gild/guilt），解释每个双关的两层意思分别是什么，并说明为什么它们不只是搞笑，而是推动了剧情或人物塑造。",
+     "hints": [
+      "先区分类型：homophone pun (sun/son, soles/souls) vs. polysemy pun (grave)",
+      "每个例子写清双层含义：On the surface..., yet at the same time...",
+      "点出戏剧效果：political defiance / tragic irony / witty self-defense"
+     ],
+     "model": "Shakespeare's puns are far more than lighthearted jokes; they often reveal character and sharpen conflict. In Hamlet, when Claudius asks why clouds still hang on him, Hamlet replies that he is \"too much i' the sun.\" Because sun and son sound identical, Hamlet plays along with the weather metaphor on the surface while rejecting his uncle's claim to be his father. Similarly, in Romeo and Juliet, the dying Mercutio tells Romeo, \"you shall find me a grave man.\" Here, the single word grave means both serious and tomb. By joking about his own death, this lively character turns a simple play on words into unforgettable tragic irony."
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面的清单检查并修改你的赏析短文，确保分析准确且紧扣文本。",
+     "checklist": [
+      "是否选了两个不同的莎剧双关例子，并准确区分了同音双关与一词多义双关？",
+      "对每个例子，是否都写清楚了「字面第一层意思」和「暗藏第二层意思」？",
+      "是否结合具体剧情或角色性格，说明了这个双关带来的讽刺、反抗或悲剧效果？",
+      "引用的莎剧原词拼写是否准确（如 sun、grave、soles、gild/guilt）？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "读莎士比亚时，如果你发现角色对一个问题给出了看似略微偏题的回答（比如别人问乌云，他答太阳；别人问职业，他答修补坏鞋底），最可能说明什么？",
+     "o": [
+      "说话人很可能借同音词或一词多义在玩文字游戏，需要读出声并结合人物关系找出第二层含义",
+      "这一段台词在印刷过程中把前后两页装订错了顺序",
+      "说话人没有听清对方的问题，属于舞台表演里的即兴失误",
+      "说明这里开始转为无意义的押韵儿歌，可以直接跳过不读"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 「答非所问」是莎剧双关最常见的触发信号，大声念出来或查第二释义往往立刻就能听出弦外之音。",
+      "✗ 莎剧经典场次里的这类机智对答经过无数次版本校勘，都是剧作家精心设计的语言交锋。",
+      "✗ 莎士比亚的台词高度凝练，看似岔开话题的顶嘴恰恰用来展现人物的锋芒和态度。",
+      "✗ 跳过这些看似偏题的句子，往往会错过整场戏最核心的性格刻画或政治暗讽。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用中文或英文写 2–3 句话回答：本课的几个双关里（sun/son、soles/souls、grave man、gild/guilt），哪一个最打动你？为什么它在跨语翻译成中文时很难完整保留？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "把下面三句经典双关台词大声朗读出来，注意在关键词上稍微加重语气并略作停顿，让耳朵听见「一音双义」的效果：1) Now is the winter of our discontent / Made glorious summer by this sun of York. 2) Not so, my lord; I am too much i' the sun. 3) Ask for me tomorrow, and you shall find me a grave man."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "《理查三世》开场「Made glorious summer by this sun of York」中，sun 同时指向哪两层意思？",
+      "o": [
+       "既指驱散寒冬带来盛夏的「太阳」，又同音双关「约克公爵之子（son）」爱德华四世",
+       "既指夏天的暴雨，又指约克郡的城墙",
+       "既指白天的光照，又指理查自己手里的佩剑",
+       "既指太阳神阿波罗，又指舞台上方悬挂的烛台"
+      ],
+      "a": 0,
+      "why": [
+       "✓ sun 与 son 同音，既延续 winter/summer 的季节比喻，又贴合约克家族爱德华四世的出身与太阳徽章。",
+       "✗ 句中没有任何雨或城墙的意象，双关的核心落在 sun/son 这一对同音词上。",
+       "✗ 这里说的是约克家族的新王爱德华四世，并不是指理查随身的武器。",
+       "✗ 台词指向的是英国玫瑰战争后的政治格局，而不是神话神祇或剧场照明道具。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "补全《罗密欧与朱丽叶》3.1 茂丘西奥临终前的经典双关词：Ask for me tomorrow, and you shall find me a ____ man.",
+      "ans": [
+       "grave"
+      ],
+      "e": "这里填 grave。它既作形容词表示「严肃庄重」，又暗指名词「坟墓」，让爱开玩笑的茂丘西奥在临终一刻留下充满悲剧反讽的自嘲。回看「一词两面：一词多义双关（Polysemy）与悲剧反讽」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "在《裘力斯·凯撒》1.1 中，补鞋匠说自己是「a mender of bad soles」，他借用了哪一对同音词来逗弄护民官？",
+      "o": [
+       "soles（鞋底）与 souls（灵魂）",
+       "shoes（鞋子）与 shows（演出）",
+       "mender（修补匠）与 mentor（导师）",
+       "bad（坏的）与 bed（床铺）"
+      ],
+      "a": 0,
+      "why": [
+       "✓ soles 和 souls 发音完全相同，补鞋匠用这个双关故意把傲慢的罗马官员绕得一头雾水。",
+       "✗ shoes 和 shows 读音不同，且这一句中并没有用这两个词来构造双关。",
+       "✗ mender 和 mentor 读音和词义都相去甚远，并不是这句台词的文字游戏所在。",
+       "✗ bad 和 bed 元音不同，且与补鞋匠的职业及官员的误解毫无关系。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "《无事生非》的英文剧名「Much Ado About Nothing」在莎士比亚时代的读音里暗藏了哪个词的谐音？",
+      "o": [
+       "noting（观察、偷听、捕风捉影），正好呼应全剧众人因误听传闻而大闹一场的主线",
+       "knitting（编织毛衣），呼应剧中人物喜欢做针线活的日常",
+       "nodding（点头打瞌睡），暗示观众看这部喜剧会犯困",
+       "nothing 在任何时期都没有谐音，剧名纯粹是随手起的"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 16 世纪英语中 nothing 与 noting 发音非常接近，一个剧名同时点出「捕风捉影」和「闹剧一场空」。",
+       "✗ knitting 既与剧名读音差别很大，也与《无事生非》的爱情误会主线无关。",
+       "✗ nodding 并不是剧名双关的对象，这部喜剧以唇枪舌剑的机智对话著称。",
+       "✗ 结合早期现代英语语音史，noting 与 nothing 的双关早已被文学史界广泛证实。"
+      ]
+     },
+     {
+      "t": "tr",
+      "q": "翻译《哈姆雷特》1.2 中这句带双关的顶嘴，并在括号里简短点出双关含义：Not so, my lord; I am too much i' the sun.",
+      "ans": [
+       "并非如此，陛下；我晒太阳（同音双关：当儿子）实在太多了。",
+       "不是这样，陛下；我身处日光之下（谐音：被当作儿子）已经太多了。"
+      ],
+      "e": "翻译时保留对前文乌云比喻的回应「晒太阳 / 身处日光下」，再点明 sun 与 son 同音，才能传达哈姆雷特拒绝认篡位继父为父的尖锐抗拒。回看「耳朵先听懂的玩笑：同音双关（Homophone Puns）」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "在《麦克白》2.2「I'll gild the faces of the grooms withal; / For it must seem their guilt」中，为什么说这里同时用到了隐喻和音义双关？",
+      "o": [
+       "gild（镀金）冷酷地把国王的鲜血比作金漆，同时在读音上与 gilt/guilt（镀金层/罪责）形成刺骨回响",
+       "因为 gild 和 grooms 押头韵，表示侍从们都非常富有",
+       "因为麦克白夫人打算把匕首熔化成金子藏起来",
+       "因为 guilt 在早期现代英语里只表示「金色」，没有「罪责」的意思"
+      ],
+      "a": 0,
+      "why": [
+       "✓ gild 既指涂上金色的尊贵鲜血，又借 gilt 与 guilt 同音把王权野心和栽赃罪行牢牢绑在一起。",
+       "✗ 侍从们只是醉倒在门外的普通仆人，台词并不是在称赞他们富有。",
+       "✗ 麦克白夫人打算把染血的匕首放回侍从身边嫁祸给他们，并不是要熔化武器。",
+       "✗ guilt 的核心义就是「罪责、罪行」，与 gilt（镀金）同音才造就了这句冷酷双关。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.5.4",
+   "title": "无韵诗和散文：谁说诗、谁说白话",
+   "en": "Blank Verse vs. Prose: Who Speaks Poetry, Who Speaks Everyday Speech",
+   "goal": "看懂莎士比亚剧本中无韵诗与散文的排版差异和分工规律，理解「诗转散文」或「散文转诗」如何揭示角色身份、情绪崩溃与说服策略。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上一课我们读了《裘力斯·凯撒》1.1 里补鞋匠用 soles/souls 逗弄罗马护民官的段落。除了双关机智之外，这一类街头小人物在莎剧里通常用哪种文体说话？",
+     "o": [
+      "多数时候说散文（白话），贴近日常口语和市井逗趣的节奏",
+      "必须全程用每行十音节的押韵十四行诗来对话",
+      "只能用拉丁语朗诵，不能说英语",
+      "只说单音节叹词，从不使用完整句子"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 莎剧里工匠、丑角、仆人等市井人物在常态对话中通常说散文，语感自然灵活，便于抖机灵和打趣。",
+      "✗ 十四行诗只偶尔嵌入贵族恋人的对话（如罗密欧与朱丽叶初见），并不是街头工匠的常规台词形式。",
+      "✗ 莎剧面向伦敦大众演出，市井小人物说的是地道的伊丽莎白英语，而非拉丁语。",
+      "✗ 补鞋匠等人恰恰口才出众，经常用成串完整的散文句子把高官绕晕。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在前两课精读哈姆雷特和麦克白的独白时，我们接触过莎士比亚最常用的诗行形式「无韵诗（blank verse）」。它的核心节奏特征是什么？",
+     "o": [
+      "五步抑扬格（每行通常十个音节、轻重交替），且行尾不押韵",
+      "每行固定五个单词，且每两行末尾必须押完全相同的韵",
+      "不讲究任何轻重节拍，全靠标点符号随意换行",
+      "每行只有四个音节，专门用来写女巫的咒语"
+     ],
+     "a": 0,
+     "why": [
+      "✓ blank verse 指的就是不押韵的五步抑扬格（unrhymed iambic pentameter），既有庄重节拍又接近自然语流。",
+      "✗ 五步抑扬格按音节和音步计算，不是按单词个数，而且 blank 的意思正是「不押韵」。",
+      "✗ 无韵诗有清晰的内在节拍骨架，并非随意换行；自由换行排版的是散文。",
+      "✗ 短促的四步扬抑格常见于女巫咒语或精灵歌谣，并不是无韵诗的主体。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "But soft, what light through yonder window breaks?",
+       "且慢，那边窗口透出的是什么光芒？"
+      ],
+      [
+       "It is the east, and Juliet is the sun.",
+       "那是东方，而朱丽叶就是太阳。"
+      ],
+      [
+       "— Romeo and Juliet, Act 2, Scene 2",
+       "——《罗密欧与朱丽叶》第二幕第二场"
+      ]
+     ],
+     "q": "翻开英文原版莎剧时，上面这两行每行行首大写、右侧参差不齐，一眼就能认出是无韵诗。莎士比亚在这里让罗密欧用无韵诗说话，最直接的效果是什么？",
+     "o": [
+      "借助平稳庄重的五步抑扬格节拍，烘托年轻贵族抬头仰望恋人时的深情与崇高感",
+      "说明罗密欧正在大声朗读一封别人写给他的商业信件",
+      "表示罗密欧此刻神志不清，已经失去了组织正常句子的能力",
+      "说明这两句是喜剧里的插科打诨，用来逗笑前排站票观众"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 无韵诗自带庄重舒展的音乐性，非常适合承载高贵身份、热烈爱情或重大抉择。",
+      "✗ 莎剧里宣读信件反而通常改用散文，以便和角色平时说话的诗行区分开。",
+      "✗ 这两行格律工整、比喻清澈，恰恰体现出罗密欧此刻神采飞扬的抒情状态。",
+      "✗ 阳台幽会是全剧最浪漫抒情的段落之一，并不是插科打诨的滑稽戏。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Out, damned spot! out, I say!—One: two: why, then, 'tis time to do't.—Hell is murky!—Fie, my lord, fie! a soldier, and afeard?",
+       "滚出去，该死的血迹！滚出去，我说！——一响，两响：哼，该动手了。——地狱真黑啊！——呸，大人，呸！堂堂军人，还害怕吗？"
+      ],
+      [
+       "— Lady Macbeth, Macbeth, Act 5, Scene 1",
+       "——麦克白夫人，《麦克白》第五幕第一场"
+      ]
+     ],
+     "q": "麦克白夫人是苏格兰王后，前四幕几乎全说气势逼人的无韵诗；可到了第五幕梦游这一场，莎士比亚突然把她的台词全部改成了散文。这一切换最核心的戏剧含义是什么？",
+     "o": [
+      "象征她高贵的自控力与理智彻底崩塌，内心碎片再也撑不起工整的诗行节拍",
+      "说明她退位成了普通女仆，所以必须改说底层人物的白话",
+      "说明印刷厂排到第五幕时纸张不够，只好把诗行挤成散文段",
+      "表示她此刻心情格外轻松，正在和身旁的医生闲聊家常"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 贵族从无韵诗跌入破碎散文，是莎士比亚表达精神失常、理性瓦解或伪装发疯的经典信号。",
+      "✗ 她此时仍是王后，身份并未降为女仆；改变的是她的精神秩序，而不是社会阶级。",
+      "✗ 这种文体切换在整部莎剧里高度自觉且与剧情严密呼应，绝非印刷厂省纸所致。",
+      "✗ 台词里反复提到血迹、敲钟和地狱，是极度惊恐的梦游呓语，绝不是轻松闲聊。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "一眼分清诗和白话：莎剧里的默认分工",
+     "beats": [
+      {
+       "say": "第一次翻开英文原版莎士比亚剧本时，很多人只盯着生词看，却忽略了一个摆在页面上、不用查词典就能看懂的视觉密码：排版。你在页边扫一眼就能发现，有的台词每行长度差不多、每一行开头不管前面有没有句号都大写字母，右侧参差不齐——那是「诗体」，绝大多数是不押韵的五步抑扬格「无韵诗」（blank verse）。另一些台词像普通小说一样从左排到右、顶满页宽自动换行、只有新句子开头才大写——那是「散文」（prose），也就是白话。别小看这个排版区别：莎士比亚从来不是随手混着写，诗和散文在他的剧场里，是一套精密的「人物身份与情绪仪表盘」。",
+       "note": "页面视觉密码：每行首字母大写、右侧参差 = 诗体（多为无韵诗）；顶满页宽自然换行 = 散文。",
+       "ex": [
+        [
+         "Friends, Romans, countrymen, lend me your ears; (《裘力斯·凯撒》3.2)",
+         "朋友们，罗马人，同胞们，请听我一言；",
+         "标准无韵诗行，行首大写，十音节五步抑扬格节拍分明"
+        ],
+        [
+         "What a piece of work is a man! how noble in reason! (《哈姆雷特》2.2)",
+         "人是一件多么了不起的杰作！理性多么高贵！",
+         "排成连续段落的散文，句式自由奔放，不受十音节限制"
+        ]
+       ]
+      },
+      {
+       "say": "我们先看最基础的「默认分工」。在伊丽莎白时代的剧场里，社会等级非常分明，语言文体也跟着走。大致规律是：国王、王后、王子、将军、贵族男女在正式场合、抒发深情、谋划大事或内心独白时，默认说「无韵诗」。为什么是无韵诗，而不是押韵诗？因为押韵诗听起来像背诵好的歌谣或格言，太刻意；而五步抑扬格的「轻—重—轻—重」节奏，恰恰最接近英语自然说话时的心跳和呼吸，只是比日常白话多了一层庄重、克制与高扬的弧度。观众一听见无韵诗的节拍响起来，耳朵就会自动调高专注度：大事要发生了。",
+       "note": "无韵诗的默认主场：贵族、政治议事、炽热爱情、重大内心独白。",
+       "ex": [
+        [
+         "But soft, what light through yonder window breaks? (《罗密欧与朱丽叶》2.2)",
+         "且慢，那边窗口透出的是什么光芒？",
+         "十个音节整齐推进，营造夜色下的仰望与深情"
+        ],
+        [
+         "Now is the winter of our discontent / Made glorious summer by this sun of York; (《理查三世》1.1)",
+         "如今我们不满的寒冬，已被约克之子化作辉煌盛夏；",
+         "权谋开场独白用无韵诗，自带冷峻厚重的气场"
+        ]
+       ]
+      },
+      {
+       "say": "那么，什么人、什么场合默认说「散文」呢？最显眼的一类是底层平民和喜剧人物：补鞋匠、掘墓人、酒馆伙计、奶妈、宫廷弄臣，还有像《亨利四世》里整天混在酒馆的胖骑士福斯塔夫。他们说的是接地气、带俏皮话、随时可以打岔和插科打诨的散文。除了人物身份之外，还有几类固定「文体功能」也默认用散文：第一，舞台上念出来的信件或布告（比如麦克白写给妻子的家书），用散文才能让观众耳朵一听就分清「这是在念纸上的字」；第二，轻松随意的日常寒暄与调侃。你看，哪怕是同一场戏，散文一出场，空气里的紧绷感立刻就松了一格。",
+       "note": "散文的默认主场：市井平民、喜剧丑角、宣读信件、轻松日常闲聊。",
+       "ex": [
+        [
+         "They met me in the day of success... (《麦克白》1.5 读信)",
+         "他们在胜利之日遇见了我……",
+         "麦克白夫人高声朗读丈夫来信时用散文，读完立刻转回无韵诗发表独白"
+        ],
+        [
+         "A mender of bad soles. (《裘力斯·凯撒》1.1)",
+         "一个修补坏鞋底的人。",
+         "街头工匠用散文抖机灵，节奏轻快不受诗行拘束"
+        ]
+       ]
+      },
+      {
+       "say": "除了无韵诗和散文这两大主力，莎士比亚偶尔还会插进第三种文体：「押韵诗」（rhymed verse）。押韵诗在整部戏里占比最小，正因稀少，每次出现都带着明显的特殊信号。最常见的有三种用法：第一，场次结尾的「双行押韵收尾」（rhyming couplet），就像舞台落幕前敲响的一记铜锣，比如哈姆雷特第二幕结尾那句「The play's the thing / Wherein I'll catch the conscience of the king」，一押韵，观众就知道这一场戏痛快收官了；第二，超自然角色念咒，比如《麦克白》里三个女巫用短促的押韵四步扬抑格念「Fair is foul, and foul is fair」，听起来像阴森童谣；第三，剧中的歌曲、谜语或极度讲究形式感的情话。",
+       "note": "押韵诗的特殊信号：场末双韵收官、女巫精灵咒语、歌曲与谜语。",
+       "ex": [
+        [
+         "The play's the thing / Wherein I'll catch the conscience of the king. (《哈姆雷特》2.2)",
+         "这出戏正是我要的机关，我要借它捉住国王的良心。",
+         "thing / king 押尾韵，干脆利落地结束整场戏"
+        ],
+        [
+         "Fair is foul, and foul is fair: / Hover through the fog and filthy air. (《麦克白》1.1)",
+         "美即是丑，丑即是美：盘旋在迷雾与污浊的空气里。",
+         "女巫用短促押韵句打破常规五步抑扬格，制造诡异氛围"
+        ],
+        [
+         "A rhyming couplet at the end of a scene works like a closing curtain. (仿写)",
+         "场次末尾的一对押韵诗行，作用就像落下的帷幕。",
+         "当年露天剧场没有幕布，押韵双行就是听觉幕布"
+        ]
+       ]
+      },
+      {
+       "say": "把这三种文体放到 1600 年前后伦敦环球剧场的真实环境里想一想：剧场是大白天露天的，没有聚光灯、音响和厚幕布。剧作家最可靠的「灯光师」和「配乐师」，就是台词本身的节奏——无韵诗一响，观众知道进入正经核心；散文一落，节奏转松或要出笑料；押韵双行一敲，说明这一场结束了、下面要换场。分清诗和散文，是在脑子里把四百年前的剧场音效重新打开。",
+       "note": "剧场视角：没有灯光和幕布的露天舞台，靠「无韵诗 / 散文 / 押韵」充当音效和幕布。",
+       "ex": [
+        [
+         "blank verse = elevated focus",
+         "无韵诗 = 庄重聚焦",
+         "提示观众进入高强度的政治、爱情或悲剧核心"
+        ],
+        [
+         "prose = everyday / comic / fractured",
+         "散文 = 日常、幽默或失序",
+         "语流自然松弛，或反过来映照内心秩序的瓦解"
+        ],
+        [
+         "rhymed couplet = exit signal / magic",
+         "押韵双行 = 退场信号或超自然力量",
+         "收束场次或把女巫、精灵与凡人隔离开"
+        ]
+       ]
+      },
+      {
+       "say": "在理解默认分工时，初学者最容易掉进三个想当然的误区。第一个误区是「诗一定比散文高级、散文一定写得粗糙」。其实莎士比亚的散文照样雄辩动人，比如《威尼斯商人》里夏洛克那段震撼人心的「Hath not a Jew eyes?」，还有《哈姆雷特》里赞美人类「What a piece of work is a man!」，全都是散文写的，力量丝毫不输任何诗行。第二个误区是以为「只有穷人才说散文，贵族永远只说诗」——下一节我们会看到，贵族打破常规改说散文，往往才是全剧最精彩的转折。第三个误区是把「无韵诗」误解成「没有节奏的自由诗」，忘了 blank 指的是不押韵，五步抑扬格的节拍一直在底下规律跳动。",
+       "note": "三大误区：把散文当低级、把身份分工当死规矩、把无韵诗误当无节奏自由诗。",
+       "bad": [
+        [
+         "误解：散文在莎剧里就是凑数的口水话，远不如无韵诗精彩。",
+         "正解：莎士比亚把许多富有穿透力的雄辩与心理崩溃都写成了散文。",
+         "夏洛克的控诉与哈姆雷特对人性的感叹都是散文名篇，质感并不低于诗体。"
+        ],
+        [
+         "误解：只要看到贵族角色，就不用看排版，他肯定全程说无韵诗。",
+         "正解：贵族角色一旦发疯、装疯、微服私访或刻意冷嘲，常常会立刻切回散文。",
+         "正是因为有「默认规矩」，打破规矩的那一刻才充满戏剧信息。"
+        ],
+        [
+         "误解：blank verse 就是完全不讲格律、随便换行的现代自由诗。",
+         "正解：blank verse 是「不押韵的五步抑扬格」，没有尾韵，但有清晰的轻重节拍。",
+         "读出声时仍能听见每行大约五个轻重交替的稳健拍子。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么莎士比亚读信要用散文，而且读完信下一秒角色就能无缝接回无韵诗？你可以翻到《麦克白》第一幕第五场看一眼。麦克白夫人手里拿着丈夫从前线寄来的信，先用散文把信里的奇遇念完；信纸刚一放下，她开口第一句「Glamis thou art, and Cawdor; and shalt be / What thou art promised」立刻切回铿锵有力的无韵诗！这就像电影里突然切了一个特写镜头、背景音乐骤然响起：散文代表「客观文本、别人的话」，无韵诗一回来，代表「麦克白夫人自己的野心和声音上线了」。这种文体切换不需要任何舞台说明，光靠耳朵就能听出层次。",
+       "note": "声音特写：读信（散文）-> 放下信纸独白（无韵诗），听觉上像电影切入特写。",
+       "pause": {
+        "t": "c",
+        "q": "在莎士比亚的露天剧场里，场次末尾经常突然出现两行押尾韵的诗句（如 The play's the thing / Wherein I'll catch the conscience of the king），它最主要的实用和戏剧功能是什么？",
+        "o": [
+         "像听觉上的「落幕信号」一样，干脆有力地收束这一场戏，提示观众情绪落点与换场",
+         "提醒台下观众这一场戏全是喜剧，接下来要一起大笑",
+         "说明刚才那段台词其实是女巫悄悄替角色念的咒语",
+         "表示演员忘记了无韵诗的节奏，临时编了两句顺口溜救急"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 当年露天剧场没有拉合的大幕，场末押韵双行就像一声清晰的收束锣响，既定格角色决心又宣告换场。",
+         "✗ 悲剧场次结尾同样大量使用押韵双行（如《哈姆雷特》和《麦克白》），并非喜剧专属。",
+         "✗ 女巫咒语用的是短促的四步扬抑格，而场末双韵保持五步抑扬格，用于正常角色的退场收尾。",
+         "✗ 场末双韵是伊丽莎白戏剧高度成熟的惯用技法，绝不是演员忘词后的临时发挥。"
+        ]
+       }
+      },
+      {
+       "say": "把第一部分收拢成三条速查规则。第一，先看页面左边：每行大写、右侧参差是诗体，顶满页宽自然换行是散文。第二，记清默认分工：贵族与庄重深情多用无韵诗，市井平民、喜剧斗嘴与宣读信件多用散文，场末收束和超自然咒语会点缀押韵诗。第三，把文体当剧场音效来读：在没有灯光和幕布的年代，诗和散文的排布就是莎士比亚调动观众注意力的隐形导演。",
+       "note": "第一部分三步：看左页边认文体 -> 记三大默认分工 -> 当作剧场音效来读。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "翻开一本英文原版莎士比亚剧本，你看到一段台词每行都顶满页面右侧才自动换行，只有句号后才大写首字母。这段台词属于哪种文体？",
+       "o": [
+        "散文（prose）",
+        "无韵诗（blank verse）",
+        "十四行诗（sonnet）",
+        "英雄双韵体（heroic couplet）"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 顶满页宽自然换行、不按诗行强制大写行首，正是剧本中散文（prose）最直观的排版标志。",
+        "✗ 无韵诗按每行约十个音节断行，行首一律大写，右侧不会顶满对齐。",
+        "✗ 十四行诗是固定十四行、按格律和韵脚排布的诗体，不会排成连续散文段落。",
+        "✗ 英雄双韵体属于两行一押韵的五步抑扬格诗行，同样逐行断开并大写行首。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "《麦克白》1.1 中女巫念出「Fair is foul, and foul is fair: / Hover through the fog and filthy air」，莎士比亚在这里故意不用无韵诗而改用短促押韵诗，主要意图是什么？",
+       "o": [
+        "打破凡人世界平稳的五步抑扬格节奏，用诡异跳动的咒语感把超自然力量与常人区分开",
+        "说明女巫的文化程度比苏格兰贵族更高，擅长写正规颂诗",
+        "方便女巫在念完这两句后立刻把信件递给麦克白",
+        "因为第一幕第一场太短，必须押韵才能凑够演出时间"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 短促的四步扬抑格加上响亮尾韵，听起来像诡异歌谣，一下子把超自然世界从凡人的无韵诗里剥离出来。",
+        "✗ 这里追求的不是高雅学识，而是异界生物令人不安的咒语质感。",
+        "✗ 第一幕第一场女巫并未递信，读信是第一幕第五场麦克白夫人的情节。",
+        "✗ 押韵并不会拉长演出时间，改变格律服务的是戏剧氛围与角色属性区分。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "打破规矩的那一刻：为什么贵族突然改说白话？",
+     "beats": [
+      {
+       "say": "弄清了默认分工之后，真正好戏才刚刚开场。读莎士比亚最过瘾的瞬间，往往不是「贵族说诗、平民说白话」，而是「规矩被打破的那一秒」——当一个本来一直在说工整无韵诗的大人物，突然改说散文；或者一个原本在说散文的人，突然抬高声音说起无韵诗。在文学阅读里，规矩是用来制造「期待」的，而打破规矩才会制造「震撼」。每当你在莎剧里看见同一个角色在前后两场、甚至同一场对话里突然切换了文体，立刻拿笔在页边画个星号：那里一定藏着人物心理、伪装策略或权力关系的剧烈变动。",
+       "note": "精读重点：与其死背谁该说诗，不如盯紧「同一个角色突然切换文体」的转折点。",
+       "ex": [
+        [
+         "blank verse -> prose",
+         "无韵诗 -> 散文",
+         "常标示理性崩溃、假装发疯、卸下面具或冷酷嘲讽"
+        ],
+        [
+         "prose -> blank verse",
+         "散文 -> 无韵诗",
+         "常标示情绪突然升腾、身份觉醒或正式摊牌"
+        ]
+       ]
+      },
+      {
+       "say": "第一种「诗转散文」是「理智崩溃」，最典型的是麦克白夫人。前几幕她冷峻果断，台词全是铁板一块的无韵诗；到了第五幕第一场，内疚彻底吞噬了她，她端着蜡烛梦游上台，嘴里只剩断断续续的散文：「Out, damned spot! out, I say! ... What, will these hands ne'er be clean?」五步抑扬格的整齐心跳不见了。《奥赛罗》第四幕也如此：奥赛罗被嫉妒逼到崩溃前，台词同样从宏大无韵诗碎成了混乱散文。",
+       "note": "信号一（崩溃）：工整的无韵诗象征理智与秩序；诗行碎成散文，就是内心失控的听觉现场。",
+       "ex": [
+        [
+         "Out, damned spot! out, I say! (《麦克白》5.1)",
+         "滚出去，该死的血迹！滚出去，我说！",
+         "破碎散文配合破折号，再现梦游时支离破碎的恐惧"
+        ],
+        [
+         "What, will these hands ne'er be clean? (《麦克白》5.1)",
+         "怎么，这双手永远都洗不干净了吗？",
+         "昔日高傲的王后跌入散文，连一句平稳诗行都撑不起来"
+        ]
+       ]
+      },
+      {
+       "say": "第二种「诗转散文」是「戴上面具或卸下面具」，代表是哈姆雷特。独自深思生死或与挚友霍拉旭交心时，他说无韵诗；只要波洛涅斯或新王派来的同窗来试探，他立刻滑进散文——既方便装疯说双关语绕晕政敌，也方便在「What a piece of work is a man! ... what is this quintessence of dust?」里剥掉华丽诗意，赤裸摊开幻灭与锋利。",
+       "note": "信号二（伪装与坦率）：哈姆雷特用散文装疯敷衍政敌，也用散文直白倾吐看破红尘的冷峻。",
+       "ex": [
+        [
+         "What a piece of work is a man! how noble in reason! how infinite in faculty! (《哈姆雷特》2.2)",
+         "人是一件多么了不起的杰作！理性多么高贵！才能多么无穷！",
+         "虽然是散文，但连用感叹排比，节奏同样富有感染力"
+        ],
+        [
+         "And yet, to me, what is this quintessence of dust? (《哈姆雷特》2.2)",
+         "然而对我来说，这泥土的精华又算什么呢？",
+         "前扬后抑，散文末尾冷冷一落，反差感丝毫不输无韵诗"
+        ]
+       ]
+      },
+      {
+       "say": "第三种「散文里的爆发力」，来自「被迫害者或反派的冷峻直击」。来看《威尼斯商人》第三幕第一场，高利贷者夏洛克面对基督徒商人的羞辱，说出了文学史上最震耳欲聋的一段散文独白：「Hath not a Jew eyes? hath not a Jew hands, organs, dimensions, senses, affections, passions? ... If you prick us, do we not bleed? if you tickle us, do we not laugh? if you poison us, do we not die? and if you wrong us, shall we not revenge?」莎士比亚为什么不让夏洛克用优雅的无韵诗讲这段话？因为散文去掉了贵族诗歌的距离感，像一连串直抵胸口的短促质问，赤裸、滚烫、不容回避。同样，在《奥赛罗》里，阴险的伊阿古平时和蠢笨的罗德里戈密谋时也常说散文，把肮脏交易摊得像菜市场算账一样冷血。",
+       "note": "信号三（直击与冷峻）：散文剥掉诗意的修饰，让控诉更赤裸、让阴谋更冷酷。",
+       "ex": [
+        [
+         "Hath not a Jew eyes? hath not a Jew hands, organs, dimensions, senses, affections, passions? (《威尼斯商人》3.1)",
+         "犹太人没有眼睛吗？犹太人没有手、器官、体格、感官、情感、激情吗？",
+         "一连串散文反问配同类名词堆叠，压迫感步步紧逼"
+        ],
+        [
+         "If you prick us, do we not bleed? ... and if you wrong us, shall we not revenge? (《威尼斯商人》3.1)",
+         "刺我们，我们不流血吗？……你们欺侮我们，我们不复仇吗？",
+         "四组工整条件反问句，用散文写出雷霆般的力量"
+        ]
+       ]
+      },
+      {
+       "say": "那反过来，什么时候会出现「散文突然切回无韵诗」？最迷人的例子常出现在爱情戏和觉醒戏里。比如《无事生非》里，嘴硬心软的培尼狄克和贝特丽丝平时互怼全是连珠炮一样的散文，谁也不肯先认输；可到了后来真正动心、卸下防备、或者遇到严肃危机时，台词就会悄悄抬升为无韵诗。《亨利四世》里的浪荡王子哈尔也是如此：在酒馆里和福斯塔夫鬼混、互相挖苦时，他满口油滑散文；等大家一散场，只剩他独自一人，他立刻切换成端庄沉稳的无韵诗，说出自己迟早要洗心革面、继承王位的雄心。你看，诗行一响，王子的真身就露出来了。",
+       "note": "反向切换（散转诗）：油滑玩笑收起、真情流露或王者身份觉醒时，台词会立刻抬升回无韵诗。",
+       "ex": [
+        [
+         "I know you all, and will awhile uphold / The unyoked humour of your idleness: (《亨利四世·上》1.2)",
+         "我都看透你们了，且暂时陪着你们放纵一会儿闲散的胡闹：",
+         "哈尔王子刚送走酒友，立刻从酒馆散文切回沉稳无韵诗"
+        ],
+        [
+         "prose banter -> blank verse confession",
+         "散文斗嘴 -> 无韵诗表白",
+         "喜剧里双方从针锋相对走向真心相爱时的经典节奏抬升"
+        ]
+       ]
+      },
+      {
+       "say": "分析文体切换时，有三个细微的误区需要留意。第一，不要把「说散文」一刀切地等同于「角色发疯了」——哈姆雷特对同窗说散文是装疯和冷峻自嘲，夏洛克说散文是赤裸控诉，布鲁图斯演讲用散文是刻意显得冷静理性，必须结合具体情境判断。第二，不要以为散文就没有修辞和节奏：夏洛克的散文用了一连串排比反问，哈姆雷特的散文用了工整的感叹递进，只是它不按十音节断行而已。第三，读中文译本时常常看不出诗与散文的差别，因为很多中文译文把诗体也翻成了散文段；所以遇到关键场次，最好瞄一眼英文原文排版，一眼就能抓住译文里悄悄消失的文体切换。",
+       "note": "三大避坑点：散文不只代表发疯、散文同样讲究排比节奏、看英文原版排版才能不漏掉切换。",
+       "bad": [
+        [
+         "误解：只要贵族改说散文，就一定意味着他精神失常了。",
+         "正解：贵族改说散文可能是精神崩溃，也可能是装疯试探、卸下防备、冷血密谋或刻意讲道理。",
+         "麦克白夫人是真崩溃，哈尔王子是混迹酒馆，布鲁图斯是讲逻辑，不能一概而论。"
+        ],
+        [
+         "误解：散文就是随便乱说，没有任何修辞结构和节奏设计。",
+         "正解：莎士比亚的散文常密布排比、反问、递进与对照，只是脱离了十音节诗行限制。",
+         "比如夏洛克连续四个 If you..., do we not...?，节奏感极强。"
+        ],
+        [
+         "误解：读中文全译本就能完整看出哪里是无韵诗、哪里是散文。",
+         "正解：不少中文译本为了通顺会把无韵诗也排成散文段，对照英文原版排版才能准确识别。",
+         "养成扫一眼英文左页边大写的习惯，几秒钟就能确认文体。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：如果同一个场景里，一个人说无韵诗，另一个人却回他散文，这代表什么？这在莎剧里其实经常发生，叫做「错位对话」，通常直接照出两个人的立场鸿沟。比如一方端着贵族架子或者满怀深情在说诗，另一方却冷冷地用散文泼一盆冷水，把高调拉回地面；或者像《奥赛罗》里，真诚的苔丝狄蒙娜说诗，插科打诨的小丑回散文。甚至在同一个人的独白里，莎士比亚也会让角色从散文慢慢爬升进诗行，或者从诗行突然跌落进散文。只要你学会盯紧这些「文体接缝」，读莎剧就会像看导演分镜脚本一样通透。",
+       "note": "同场错位：甲说诗、乙回散文，常常一眼暴露两人的阶级距离、情感温差或立场冲突。",
+       "pause": {
+        "t": "c",
+        "q": "《威尼斯商人》3.1 中，夏洛克那段著名的「Hath not a Jew eyes? ... If you prick us, do we not bleed?」是用散文写成的。莎士比亚在这里选择散文，最核心的表达效果是什么？",
+        "o": [
+         "剥去贵族诗歌的距离感，用连珠炮般的排比反问制造赤裸、滚烫、不容回避的控诉力量",
+         "因为夏洛克当时正在剧场里朗读一份威尼斯法庭寄来的商业合同",
+         "因为这段话没有任何修辞技巧，只是角色随口抱怨的日常闲话",
+         "说明夏洛克已经彻底发疯，失去了正常的逻辑思维能力"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 散文去掉了高雅诗行的装饰缓冲，配合密实的反问排比，让被压迫者的愤怒直刺人心。",
+         "✗ 这段话是夏洛克面对萨拉里诺等人的当面痛斥，并不是在宣读书面合同。",
+         "✗ 恰恰相反，这段散文拥有极为严密的排比和类比结构，是英语散文修辞的经典范本。",
+         "✗ 夏洛克在这段话里逻辑极其清晰尖锐，用散文是为了制造直白有力的情感冲击，而非表现疯癫。"
+        ]
+       }
+      },
+      {
+       "say": "把第二部分也总结成三条读法。第一，盯紧「破例时刻」：贵族突然改说散文、或者油滑角色突然切回无韵诗，往往就是全场的心理与剧情拐点。第二，区分散文的多种戏剧功能：它既能表现麦克白夫人的崩溃，也能承载哈姆雷特的装疯与坦率、夏洛克的赤裸控诉，绝不能一刀切。第三，读关键场次时瞄一眼英文原文的换行与行首大写，你就能立刻看见莎士比亚藏在文体接缝里的导演意图。",
+       "note": "第二部分三步：盯破例切换 -> 辨别崩溃/伪装/直击等不同功能 -> 对照英文排版看接缝。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "《亨利四世·上》第一幕第二场中，哈尔王子和酒馆朋友插科打诨时说散文，等大家离开、他独自一人表露将来要洗心革面继承王位时，立刻切换成无韵诗。这一切换说明什么？",
+       "o": [
+        "散文是他混迹市井的保护色，切回无韵诗则揭示出他内心始终清醒的王者身份与政治抱负",
+        "因为酒馆里太吵，他只好改说无韵诗让后排观众听清",
+        "说明他喝醉了酒，开始胡言乱语",
+        "说明他正在大声背诵父王写给他的一封家书"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 文体切换直接区分了哈尔王子的两副面孔：对外的市井伪装用散文，对内的王室真身用无韵诗。",
+        "✗ 音量大小与文体无关，改变文体是为了向观众揭示角色真实的内在身份与立场。",
+        "✗ 无韵诗的工整节拍恰恰表现出他极度的冷静、清醒和长远谋划，而不是醉酒失态。",
+        "✗ 在莎剧里念家书反而会用散文，这里是他自己发自内心的独白，所以切回无韵诗。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为什么说麦克白夫人在第五幕梦游时从无韵诗跌入散文，具有极强的悲剧感染力？",
+       "o": [
+        "她前几幕一直用沉稳强硬的无韵诗掌控局面，如今连诗行节拍都撑不住，从声音上直观呈现出她的彻底瓦解",
+        "因为她改用散文后，说的话变得非常幽默风趣，缓解了悲剧气氛",
+        "因为她在梦游时终于学会了普通百姓的方言，准备隐居乡下",
+        "因为莎士比亚在第五幕规定所有女性角色都必须说散文"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 前后文体的强烈落差，让观众无需任何旁白解说，光听台词的破碎节奏就感受到她精神防线的崩塌。",
+        "✗ 梦游一场气氛阴森压抑，散文里满是血迹与惊恐，绝非幽默调剂。",
+        "✗ 她反复惊呼血迹和地狱，完全困在弑君的罪恶感里，并没有隐居乡下的念头。",
+        "✗ 莎剧并无此类死板规定，第五幕里许多女性贵族角色依然全程使用无韵诗。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "kind": "contrast",
+     "t": "lecture",
+     "title": "同一座讲坛，两种文体：布鲁图斯的散文 vs. 安东尼的无韵诗",
+     "beats": [
+      {
+       "say": "如果要在整部莎士比亚全集里找出一场戏，把「散文和无韵诗的区别」演得最淋漓尽致，那一定是《裘力斯·凯撒》第三幕第二场——凯撒遇刺后的广场葬礼演讲。先后走上同一个讲坛的，是两位地位同样显赫的罗马大人物：刺杀凯撒的主谋布鲁图斯，以及凯撒的忠臣马克·安东尼。按常理，两位罗马贵族在国葬上发表公开演说，本该都说无韵诗。可莎士比亚偏偏做了一个极妙的设计：布鲁图斯全程说「散文」，而紧随其后上台的安东尼全程说「无韵诗」。光看这个文体对决，胜负其实已经埋下伏笔。",
+       "note": "经典对照：《裘力斯·凯撒》3.2 葬礼演讲，两位罗马贵族分别选用散文与无韵诗争夺民心。",
+       "ex": [
+        [
+         "Romans, countrymen, and lovers! hear me for my cause, and be silent, that you may hear: (布鲁图斯，散文)",
+         "罗马人，同胞们，朋友们！请为了我的大义听我说，保持安静，好让你们听清：",
+         "对称工整的散文，诉诸冷静、理性与共和国的抽象道义"
+        ],
+        [
+         "Friends, Romans, countrymen, lend me your ears; / I come to bury Caesar, not to praise him. (安东尼，无韵诗)",
+         "朋友们，罗马人，同胞们，请听我一言；我来是为了埋葬凯撒，不是为了赞美他。",
+         "五步抑扬格的鼓点节拍，把人群一步步带进滚烫的情感浪潮"
+        ]
+       ]
+      },
+      {
+       "say": "细看两段开场，差别非常耐人寻味。布鲁图斯的散文像法庭辩护词一样对称、冷静、讲逻辑：「not that I loved Caesar less, but that I loved Rome more」（不是我爱凯撒少，而是我爱罗马多）。他选择散文，是因为他想把自己摆成一个不煽情、讲道理的理性公民，让群众用头脑做判断。可广场上情绪沸腾的罗马平民，真的只听干巴巴的逻辑吗？轮到安东尼上台，他把「Friends」抢先放在最前面拉近距离，紧接着用无韵诗沉稳又有推力的节拍，一遍遍敲打「Brutus is an honourable man」（布鲁图斯是个正人君子），再配合凯撒带血的斗篷和遗嘱。诗歌的韵律就像海浪，一波波把群众的情绪推到沸点，彻底掀翻了布鲁图斯刚刚搭好的理性阵地。",
+       "note": "策略分胜负：布鲁图斯用理性散文讲道义，安东尼用有节拍推力的无韵诗点燃群众情绪。",
+       "ex": [
+        [
+         "Not that I loved Caesar less, but that I loved Rome more. (布鲁图斯，散文)",
+         "不是我爱凯撒少，而是我爱罗马多。",
+         "高度工整的散文对偶句，清晰冷静，但偏抽象克制"
+        ],
+        [
+         "Yet Brutus says he was ambitious; / And Brutus is an honourable man. (安东尼，无韵诗)",
+         "然而布鲁图斯说他有野心；而布鲁图斯是个正人君子。",
+         "借无韵诗的反复节拍把褒义词一点点反讽成刺耳的控诉"
+        ]
+       ]
+      },
+      {
+       "say": "这场「散文对决无韵诗」的好戏，也正好为本单元第六课精读安东尼葬礼演讲做好了铺垫。记住这个核心眼光：在莎士比亚手里，诗和散文不是死板的「贵族 vs. 平民」标签，而是两种性格截然不同的语言工具——散文适合冷静说理、直白坦率、市井逗乐或呈现破碎失序；无韵诗则自带心跳般的节拍推力，擅长抒情、煽动、营造崇高与戏剧张力。读懂了谁在什么时候选了哪种工具，你就真正摸到了莎士比亚调度全场的指挥棒。",
+       "note": "终极心得：把散文和无韵诗看作两种语言工具，问一句「作者为什么在此刻选它」，一切豁然开朗。",
+       "pause": {
+        "t": "c",
+        "q": "在《裘力斯·凯撒》3.2 的葬礼演讲中，同样身为罗马贵族，布鲁图斯说散文、安东尼说无韵诗，这一对比最主要体现了什么？",
+        "o": [
+         "布鲁图斯试图用冷静对称的散文诉诸理性与道义，安东尼则借无韵诗的节奏推力层层点燃群众情绪",
+         "说明布鲁图斯出身平民不会写诗，而安东尼出身贵族只懂诗歌",
+         "说明布鲁图斯在演讲时已经精神失常，安东尼则头脑清醒",
+         "说明莎士比亚写到安东尼时突然改变了剧本格式，忘记前面写过散文"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 两人同为罗马显贵，文体分叉纯粹出于说服策略与性格差异：理性冷峻的散文对上富有煽动节拍的无韵诗。",
+         "✗ 布鲁图斯是罗马名门贵族，他在全剧其他绝大多数场次里都说非常典雅的无韵诗。",
+         "✗ 布鲁图斯演讲时思路极其清醒工整，这里用散文不是表现疯癫，而是表现理性克制。",
+         "✗ 这是莎士比亚戏剧史上最著名的刻意文体对照之一，绝非笔误或遗忘。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "在莎士比亚剧本中，贵族角色在正式场合、抒发深情或发表重大独白时，最常使用的文体是不押韵的五步抑扬格，英文称为 ____ verse。",
+     "ans": [
+      "blank"
+     ],
+     "e": "这里填 blank。blank verse（无韵诗）指的是不押尾韵的五步抑扬格（unrhymed iambic pentameter），既有自然语流又具庄重节拍，是莎剧的主力诗体。回看「一眼分清诗和白话：莎剧里的默认分工」第 1 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "c",
+     "q": "下面四个莎剧片段中，哪一个最典型地体现了「贵族角色因精神崩溃、理智瓦解，而从无韵诗跌入破碎散文」？",
+     "o": [
+      "《麦克白》5.1 中麦克白夫人梦游时断断续续地喊「Out, damned spot! out, I say! ... Hell is murky!」",
+      "《罗密欧与朱丽叶》2.2 中罗密欧在阳台下仰望说出「But soft, what light through yonder window breaks?」",
+      "《哈姆雷特》2.2 结尾哈姆雷特用押韵双行收尾「The play's the thing / Wherein I'll catch the conscience of the king」",
+      "《裘力斯·凯撒》1.1 中街头补鞋匠开玩笑说自己是「a mender of bad soles」"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 麦克白夫人前四幕一直以冷峻工整的无韵诗控场，到第五幕梦游时诗行彻底碎成散文，直观呈现理智崩塌。",
+      "✗ 罗密欧这段台词是标准舒展的无韵诗，展现的是深情仰望而非精神崩溃。",
+      "✗ 哈姆雷特用押韵双行收尾是清醒决断的场末落幕信号，并非跌入散文。",
+      "✗ 补鞋匠本就是市井平民，用散文抖机灵属于默认分工，而不是贵族崩溃切换。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "请把《威尼斯商人》3.1 中夏洛克这句充满力量的散文排比反问翻译成自然有力的中文：If you prick us, do we not bleed? if you tickle us, do we not laugh? if you poison us, do we not die? and if you wrong us, shall we not revenge?",
+     "ans": [
+      "刺我们，我们不流血吗？挠我们，我们不发笑吗？毒我们，我们不死吗？你们欺侮我们，我们不复仇吗？",
+      "如果你们刺伤我们，我们难道不会流血吗？如果你们逗挠我们，我们难道不会发笑吗？如果你们毒害我们，我们难道不会死吗？如果你们欺凌我们，我们难道不会复仇吗？"
+     ],
+     "e": "翻译时要保留四个「如果……，我们不……吗？」的短促排比节奏，前三个铺垫共同的人性反应，最后一个急转落到「复仇（revenge）」，把散文的直击压迫感完整译出来。回看「打破规矩的那一刻：为什么贵族突然改说白话？」第 4 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "rw",
+     "q": "模仿《裘力斯·凯撒》3.2 布鲁图斯冷静对称的散文句式（Not that I..., but that I...），把下面这句平淡的解释改写成更有力量、对称工整的一句英文散文：I did not turn down the offer because I disliked the team, I turned it down because I wanted to protect my principles.",
+     "ans": [
+      "Not that I disliked the team, but that I valued my principles more.",
+      "It was not that I disliked the team, but that I prized my principles more."
+     ],
+     "e": "改写时套用布鲁图斯经典的「Not that I..., but that I... more」对称散文结构，去掉冗余重复，就能在不用诗行格律的情况下照样写出利落、克制而有分量的说理节奏。回看「同一座讲坛，两种文体：布鲁图斯的散文 vs. 安东尼的无韵诗」第 2 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "n": 3,
+     "q": "用英文写一段 100–140 词的短文，说明莎士比亚在剧本中如何运用无韵诗（blank verse）和散文（prose）的切换来刻画人物或推动冲突。要求至少举两个本课读过的具体角色例子（如麦克白夫人、哈姆雷特、夏洛克、哈尔王子或布鲁图斯与安东尼）。",
+     "hints": [
+      "先点出默认规律：noble characters in blank verse vs. commoners/letters in prose",
+      "重点分析打破规矩的时刻：Lady Macbeth's sleepwalking / Hamlet's mask of madness / Brutus vs. Antony",
+      "总结文体作为戏剧工具的作用：not merely a class label, but a window into mind and strategy"
+     ],
+     "model": "In Shakespeare's plays, the choice between blank verse and prose is far more than a simple social label. While noble characters usually speak in rhythmic blank verse and commoners often speak in prose, the most striking moments happen when a character breaks the rule. In Macbeth, Lady Macbeth commands earlier scenes in steady blank verse, yet during her Act 5 sleepwalking she collapses into fragmented prose, letting the audience hear her shattered mind. Similarly, in Julius Caesar, Brutus addresses the Roman crowd in balanced prose to sound calm and logical, whereas Mark Antony replies in blank verse, using its pulsing rhythm to stir the crowd's emotions. Through these shifts, form itself becomes drama."
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面的清单检查并修改你的英文短文，确认分析既准确又有具体文本支撑。",
+     "checklist": [
+      "是否清楚区分了无韵诗（blank verse）和散文（prose）各自的常见分工？",
+      "是否举了至少两个具体莎剧角色或场次的例子，而不是泛泛而谈？",
+      "是否解释了「文体切换」背后的心理或策略原因（崩溃、伪装、说理或煽情）？",
+      "是否避免了把散文简单等同于「粗糙低级」或「只有发疯才说散文」的片面说法？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "下面关于莎士比亚剧本中「诗与散文」的说法，哪一项最准确？",
+     "o": [
+      "默认情况下贵族与庄重场次多用无韵诗、平民与信件多用散文，而打破默认的文体切换往往揭示人物心理崩溃、伪装或说服策略",
+      "无韵诗和散文的区别仅仅在于印刷排版好看与否，与人物性格和剧情毫无关系",
+      "莎剧里凡是写得精彩动人的名段全都是押韵诗，散文里没有经典台词",
+      "只要看到英文页面每行开头大写，就说明这段台词是散文"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 既有清晰默认分工，又善用「破例切换」制造心理与戏剧张力，这正是莎士比亚驾驭诗与散文的精髓。",
+      "✗ 排版差异背后对应的是露天剧场的听觉节奏、人物状态与导演调度，绝不是纯装饰。",
+      "✗ 夏洛克「Hath not a Jew eyes?」和哈姆雷特「What a piece of work is a man!」都是震撼人心的散文名段。",
+      "✗ 每行行首一律大写、右侧参差不齐是诗体（多为无韵诗）的标志，散文只在新句开头大写。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用中文或英文写 2–3 句话回答：如果以后你翻开一部陌生的英文原版莎剧，在还没逐词细读之前，你会怎么利用本课学的「诗体与散文排版线索」先快速判断一场戏的气氛和转折点？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "交替朗读下面两段文体不同的台词，用声音感受散文的急促直击与无韵诗的稳健推力：1) (散文) If you prick us, do we not bleed? if you tickle us, do we not laugh? if you poison us, do we not die? and if you wrong us, shall we not revenge? 2) (无韵诗) Friends, Romans, countrymen, lend me your ears; / I come to bury Caesar, not to praise him."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "在莎士比亚剧本中，以下哪一种情况在常态下最倾向于使用散文（prose）？",
+      "o": [
+       "角色在舞台上大声朗读一封信件，或街头平民在插科打诨",
+       "两位贵族恋人在月光阳台下互诉衷肠",
+       "女巫在荒原上围着大锅念诵诡异咒语",
+       "国王在场次结尾用两句响亮的话收束全场准备退场"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 宣读信件和平民喜剧对话是散文最经典的默认主场，便于观众用耳朵一眼区分语境。",
+       "✗ 贵族恋人的深情告白（如《罗密欧与朱丽叶》阳台戏）是无韵诗的典型主场。",
+       "✗ 女巫咒语通常采用短促跳动的押韵四步扬抑格，与普通散文截然不同。",
+       "✗ 场次结尾的收束落幕信号通常使用押尾韵的双行诗（rhyming couplet）。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "在没有拉合幕布的露天剧场里，莎士比亚常在场次末尾使用两行押尾韵的诗句来发出「收束换场」的听觉信号，这种结构英文称为 rhyming ____。",
+      "ans": [
+       "couplet"
+      ],
+      "e": "这里填 couplet。rhyming couplet（押韵双行诗）像一声清脆的落幕铜锣，常出现在场次结尾（如 The play's the thing / Wherein I'll catch the conscience of the king），给观众明确的收束感。回看「一眼分清诗和白话：莎剧里的默认分工」第 4 段。"
+     },
+     {
+      "t": "c",
+      "q": "《哈姆雷特》第二幕里，王子在面对波洛涅斯和两位来打探口风的同窗时经常改说散文，主要原因是？",
+      "o": [
+       "散文既方便他装疯卖傻、借机锋话敷衍政敌，也能让他卸下华丽修饰直白表达对人性的幻灭",
+       "因为哈姆雷特此时已经彻底忘了怎么说无韵诗",
+       "因为丹麦宫廷规定王子和朋友聊天禁止使用任何比喻",
+       "说明哈姆雷特正在照本宣科地念一封母亲写的信"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 哈姆雷特在诗与散文间切换极为自觉，用散文作为装疯的面具和冷峻自嘲的直白表达。",
+       "✗ 只要独处或面对挚友霍拉旭，他立刻恢复极其精炼的无韵诗，说明他完全掌控着语言。",
+       "✗ 他在散文里照样用了大量精妙比喻（如 quintessence of dust），并不是禁用比喻。",
+       "✗ 这场对话是他与同窗面对面的即兴交锋，并非宣读母亲的信件。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "关于《裘力斯·凯撒》3.2 中布鲁图斯（散文）和安东尼（无韵诗）的两场葬礼演讲，下面哪一项分析最准确？",
+      "o": [
+       "布鲁图斯用工整散文诉诸公民的冷静理性，安东尼用无韵诗的反复节拍激发群众情绪，最终扭转全场局势",
+       "布鲁图斯因为说散文而彻底赢得民心，安东尼的无韵诗无人倾听",
+       "两人说的其实都是押韵儿歌，只是排版方式不同",
+       "布鲁图斯是罗马平民，安东尼是罗马贵族，所以两人按阶级分别选了不同文体"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 这场同台对决展示了两种文体的说服差异：理性冷静的散文不敌富有节拍与情感推力的无韵诗。",
+       "✗ 剧情结局正好相反，安东尼的演讲彻底点燃了罗马民众的怒火，把刺杀者赶出了罗马城。",
+       "✗ 布鲁图斯是工整散文，安东尼是不押韵的五步抑扬格无韵诗，两人都不是押韵儿歌。",
+       "✗ 两人同为罗马显赫贵族，文体分叉源于演讲策略与人物气质，而不是社会阶级。"
+      ]
+     },
+     {
+      "t": "tr",
+      "q": "把布鲁图斯这句经典的对称散文翻译成简洁有力的中文：Not that I loved Caesar less, but that I loved Rome more.",
+      "ans": [
+       "不是我爱凯撒少，而是我爱罗马多。",
+       "并非我不够爱凯撒，而是我更爱罗马。"
+      ],
+      "e": "翻译时保持前后对称的「不是……，而是……」句式，把 less 与 more 的对比落得干脆利落，才能还原布鲁图斯冷静克制的散文说理风格。回看「同一座讲坛，两种文体：布鲁图斯的散文 vs. 安东尼的无韵诗」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "为什么我们在精读莎士比亚关键场次时，最好瞄一眼英文原版的排版而不是只看中文译文？",
+      "o": [
+       "因为英文原版一眼就能看出哪里从无韵诗切成了散文（或相反），而不少中文译文会把诗体也排成散文段，抹平这一戏剧信号",
+       "因为英文原版会把所有双关语都用红色字体标出来",
+       "因为中文译文从来不翻译剧中的人物名字",
+       "因为英文原版里每个词旁边都附带了现代国际音标"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 英文原版的行首大写和断行排版直接保留了文体切换的视觉线索，能帮你一眼抓住人物崩溃、装疯或觉醒的瞬间。",
+       "✗ 常规英文原版并不会用红字标出双关，识别双关依然要靠读出声和查多义。",
+       "✗ 中文译本当然会翻译或音译人物姓名，漏掉的主要是文体排版与语音双关。",
+       "✗ 英文原版剧本本身并不附带现代音标，需要读者结合节奏与注释体会。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.5.5",
+   "title": "莎士比亚的造词和词性活用（名词当动词用）",
+   "en": "Shakespeare's Word-Making and Functional Shift",
+   "goal": "看懂莎士比亚常用的词性活用（尤其是名词、形容词直接作动词）与构词手段（un- 前缀、复合词），学会在阅读莎剧和现代英语时按句法位置倒推陌生用法。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上一课我们学习了莎剧里无韵诗和散文的切换。下面哪一种情况最能说明「打破默认文体」带来的戏剧信息？",
+     "o": [
+      "前四幕一直说工整无韵诗的麦克白夫人，在第五幕梦游时跌入支离破碎的散文，直观呈现理智崩塌",
+      "街头补鞋匠在罗马广场上用散文和护民官开玩笑",
+      "麦克白夫人在第一幕第五场用散文朗读丈夫寄来的书信",
+      "罗密欧在月光阳台下用无韵诗仰望朱丽叶的窗口"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 贵族从无韵诗突然跌入散文，打破了原有的节奏秩序，无需旁白就能让观众听出她内心的彻底瓦解。",
+      "✗ 街头平民用散文属于莎剧的常规默认分工，并没有打破角色原有的文体轨道。",
+      "✗ 在舞台上大声读信改用散文也是常态规范，目的是让观众区分「念信」与「自语」。",
+      "✗ 贵族恋人抒发深情用无韵诗是默认主场，并未发生文体破例切换。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "莎剧里像「Life's but a walking shadow」中的 but、或者「you shall find me a grave man」中的 grave，提醒我们在读早期现代英语时要养成什么习惯？",
+     "o": [
+      "不要把一个词钉死在现代最常见的单一词性或义项上，而是根据它在句子里的位置和上下文重新判断功能",
+      "只要看到熟词出现在陌生的位置，就直接认定是古人写错了语法",
+      "只记住每个词在现代口语里的第一种词性，其他用法一概略过",
+      "把所有出现熟词僻义的句子全部跳过，只读现代人熟悉的句子"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 早期现代英语词性边界比现代更灵活，看清句法位置和上下文就能顺手读懂熟词的跨界用法。",
+      "✗ 莎士比亚的跨界词性往往是刻意制造压缩感与戏剧张力的修辞选择，并非语法笔误。",
+      "✗ 只认单一词性会在莎剧里频频撞墙，比如把动词化的名词硬当名词读就完全读不通。",
+      "✗ 莎剧最凝练传神的表达常常就藏在这些跨界词里，跳过会丢掉大量精髓。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Grace me no grace, nor uncle me no uncle:",
+       "别跟我一口一个「大人」，也别跟我套近乎叫「叔父」："
+      ],
+      [
+       "I am no traitor's uncle; and that word 'grace'",
+       "我不是叛徒的叔父；而「大人」这个词"
+      ],
+      [
+       "In an ungracious mouth is but profane.",
+       "从不仁不义的嘴里说出来，不过是亵渎。"
+      ],
+      [
+       "— Duke of York, Richard II, Act 2, Scene 3",
+       "——约克公爵，《理查二世》第二幕第三场"
+      ]
+     ],
+     "q": "在约克公爵怒斥叛乱的侄子时说出的「Grace me no grace, nor uncle me no uncle」里，第一个 grace 和第一个 uncle 在句子里被当成了什么词性来用？",
+     "o": [
+      "直接被活用成及物动词，意思是「别冲我叫『大人』，别冲我叫『叔父』」",
+      "用来修饰 me 的前置形容词，意思是「优雅的我和叔父般的我」",
+      "放在句首的两个呼语名词，后面漏掉了真正的谓语动词",
+      "两个表示否定语气的副词，相当于 never 和 not"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 它们位于祈使句句首、直接带宾语 me 和 no grace / no uncle，把名词硬生生扳成了动作感十足的及物动词。",
+      "✗ 英语形容词不能放在代词 me 前面直接作定语，这里明显是祈使句的动词位置。",
+      "✗ 这并不是漏掉动词的残句，而是莎剧里非常经典的「名词动词化」愤怒句式。",
+      "✗ 句中的否定词是 no，grace 和 uncle 承担的是「以这个称呼来叫我」的动作。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Come, you spirits",
+       "来吧，你们这些附身于歹念的邪灵，"
+      ],
+      [
+       "That tend on mortal thoughts, unsex me here,",
+       "请在此刻剥去我的女性柔弱，"
+      ],
+      [
+       "And fill me from the crown to the toe top-full",
+       "将我从头顶到脚尖灌满"
+      ],
+      [
+       "Of direst cruelty!",
+       "最凛冽的残酷！"
+      ],
+      [
+       "— Lady Macbeth, Macbeth, Act 1, Scene 5",
+       "——麦克白夫人，《麦克白》第一幕第五场"
+      ]
+     ],
+     "q": "麦克白夫人为了狠下心筹划弑君，喊出「unsex me here」。莎士比亚在这里造出的 unsex 一词，靠的是哪一种构词思路？",
+     "o": [
+      "在名词 sex 前加上表示「剥除、逆转」的前缀 un-，直接合成及物动词，意思是「剥去我的女性特质与柔弱」",
+      "把 under 和 sex 拼在一起，意思是「隐藏我的真实身份」",
+      "这是一个从古代苏格兰方言直接照抄过来的医学术语",
+      "un- 在这里表示「加倍强化」，意思是让我更有女人味"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 前缀 un- 加在名词或动词前表示「反向剥离」，unsex me here 一词就把她主动割舍柔情与怜悯的狠绝推到顶点。",
+      "✗ 这里的 un- 是否定/剥除前缀，并不是 under 的缩写。",
+      "✗ unsex 是莎士比亚式的大胆英语派生词，并非现成的古代医学名词。",
+      "✗ 紧接着后文写「灌满最凛冽的残酷」，可见 unsex 指的是剥除当时观念中的女性柔和，而非强化。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "名词直接当动词：读懂莎士比亚的词性活用（Functional Shift）",
+     "beats": [
+      {
+       "say": "读莎士比亚的英文原句时，你会经常遇到一种让人眼前一亮的现象：单词每一个字母都认识，可放进句子里偏偏长在了「不该在的位置」上。比如 uncle（叔父）、boy（男孩）、knee（膝盖）、window（窗户）、proud（骄傲的），本来老老实实当名词或形容词，到了莎士比亚笔下，摇身一变就成了带宾语的及物动词！这种不加任何后缀、直接把一个词从一种词性「借调」到另一种词性的手法，语言学里叫「词性活用」（functional shift 或 conversion），修辞学里叫 anthimeria。早期现代英语正处在语法松动、规则尚未僵化的阶段，莎士比亚把这种自由发挥到了极致。",
+       "note": "词性活用（functional shift）：不加词缀，直接把名词或形容词放进动词槽位里干活。",
+       "ex": [
+        [
+         "Grace me no grace, nor uncle me no uncle. (《理查二世》2.3)",
+         "别跟我叫「大人」，也别跟我攀「叔父」。",
+         "把称呼名词 grace 和 uncle 直接动词化，愤怒干脆"
+        ],
+        [
+         "Thank me no thankings, nor proud me no prouds. (《罗密欧与朱丽叶》3.5)",
+         "别跟我说谢，也别跟我端「骄傲」的架子。",
+         "连形容词 proud 都被一口气活用成了动词和复数名词"
+        ]
+       ]
+      },
+      {
+       "say": "为什么莎士比亚这么爱把名词直接当动词用？原因有两个：第一是「极致压缩」，把原本要说五六个词的动作压进一个词里，正好塞进十个音节的无韵诗行；第二是「画面爆炸力」。来看《安东尼与克莉奥佩特拉》第五幕第二场里一个拍案叫绝的句子：埃及艳后宁死不愿被押去罗马游街，她说如果被俘，就会看到「Some squeaking Cleopatra boy my greatness」（某个尖嗓子的克莉奥佩特拉用男孩的腔调糟蹋扮演我的威严）。注意背景：当年莎士比亚剧团里所有女性角色都由变声期前的男孩来演！所以 boy my greatness 一个动词 boy，同时压进了「由童伶扮演」「把我的高贵演成廉价滑稽戏」两层意思，还顺手开了剧场本身的玩笑。",
+       "note": "压缩与画面感：boy my greatness 一个词顶半句解释，顺带触发「男童演女王」的剧场自嘲。",
+       "ex": [
+        [
+         "Some squeaking Cleopatra boy my greatness (《安东尼与克莉奥佩特拉》5.2)",
+         "某个尖嗓子的克莉奥佩特拉用男童腔调演坏我的威严",
+         "boy 由名词变及物动词，意为「像男孩那样扮演、贬低扮演」"
+        ],
+        [
+         "To knee his throne (《李尔王》2.4 语境：could I... knee the throne)",
+         "跪伏在他的王座前乞怜",
+         "把身体部位名词 knee 动词化，比 kneel before 更具屈辱画面感"
+        ],
+        [
+         "He eyed the locked door in silence. (仿写)",
+         "他沉默地盯紧了那扇上锁的门。",
+         "现代英语里 eye、hand、shoulder 也是同源的身体名词动词化"
+        ]
+       ]
+      },
+      {
+       "say": "再看几个高频又传神的例子。在《凯撒》和《暴风雨》等剧里，莎士比亚常常把自然现象、动作结果甚至人名拿来当动词。比如《哈姆雷特》第三幕第二场，哈姆雷特叮嘱演员别演得用力过猛，说出了英语史上著名的「It out-Herods Herod」（比希律王还要希律王——当年宗教剧里的希律王以暴跳如雷、大喊大叫著称）。还有《冬天的故事》里的「he has... out-villained villainy」，以及《麦克白》里把动词变名词、名词变动词的来回切换。你发现没有？每次莎士比亚把名词扔进动词槽位，句子里的「物」就一下子动了起来，变得有手有脚、带体温、带情绪。",
+       "note": "人名与抽象词也能动词化：out-Herod Herod（比希律王还浮夸暴躁）把历史典故压成动作。",
+       "ex": [
+        [
+         "It out-Herods Herod. (《哈姆雷特》3.2)",
+         "这简直比希律王还要浮夸暴躁。",
+         "把人名 Herod 加上 out- 变成及物动词，意为「在狂暴浮夸上超过希律王」"
+        ],
+        [
+         "He out-talked everyone in the room. (仿写)",
+         "他在辩论声势上压过了屋里所有人。",
+         "现代英语仍大量沿用 out- + 动词/名词 表示「在某方面胜过」"
+        ],
+        [
+         "The storm windowed the old roof overnight. (仿写)",
+         "暴风雨一夜之间把旧屋顶掀出了好几个窟窿（窗户）。",
+         "体会名词动词化带来的瞬间动作画面"
+        ]
+       ]
+      },
+      {
+       "say": "遇到这种「熟词跑到陌生词性位置」的句子，我们怎么在三秒钟内把它读通？用「槽位倒推法」。第一步，先锁定英语句子的主干槽位——祈使句开头、助动词后面、主语后面紧跟着带宾语的位置，不管站在这里的是 uncle、boy 还是 proud，它此刻就是「动词」。第二步，用「把 X 的特征变成动作」来套解：uncle me = 拿「叔父」这个词叫我；boy my greatness = 用「男孩」的方式来演我的威严；knee the throne = 用「膝盖」对着王座（屈膝乞怜）。只要先看位置再看词义，再大胆的词性活用也难不住你。",
+       "note": "槽位倒推法：先由句法位置锁定词性，再用「以 X 的方式作用于宾语」还原动作义。",
+       "ex": [
+        [
+         "uncle + me + no uncle",
+         "别冲我叫「叔父」",
+         "祈使句句首 + 宾语 me -> 判定为动词「称呼为叔父」"
+        ],
+        [
+         "boy + my greatness",
+         "像男童那样演我的威严",
+         "情态动词结构后 + 宾语 my greatness -> 判定为动词"
+        ],
+        [
+         "Spot the verb slot first, then turn the noun into an action. (仿写)",
+         "先找准动词槽位，再把名词转成动作去理解。",
+         "通用于莎剧与现代英语的拆句口诀"
+        ]
+       ]
+      },
+      {
+       "say": "词性活用里还有一类反向操作：把动词、形容词或小词活用成名词。比如《第十二夜》第一幕第五场里小丑费斯特的经典名言：「Better a witty fool, than a foolish wit.」这里 wit 本来是「机智、才智」，在这里直接当可数名词指「自以为聪明的机灵鬼」。还有《皆大欢喜》里的「your If is the only peace-maker; much virtue in If」，连条件连词 if 都被当成了名词来讨论！记住这一点，以后在莎剧里看到冠词 a、the 或形容词性物主代词 my、your 后面跟了一个动词或连词，别发愣，它此刻已经被临时「提拔」成了名词。",
+       "note": "反向活用：连词 if、抽象词 wit 前面加上 a / your，立刻变成具体可指代的名词。",
+       "ex": [
+        [
+         "Better a witty fool, than a foolish wit. (《第十二夜》1.5)",
+         "宁做一个机智的傻瓜，也不做一个愚蠢的聪明人。",
+         "wit 由抽象「机智」转化为具体可数名词「聪明人」"
+        ],
+        [
+         "Much virtue in If. (《皆大欢喜》5.4)",
+         "一个「如果」里面大有玄机（大有用处）。",
+         "把条件连词 if 直接名词化，机智调侃骑士决斗的台阶艺术"
+        ]
+       ]
+      },
+      {
+       "say": "理解词性活用时，有三个坑容易绊倒人。第一个是「硬按原词性翻译」，比如看到 Grace me no grace，硬把第一个 grace 当名词「优雅」翻，整句话根本拼不成语法。第二个是忽略祈使句或倒装句的动词位置，看到 no uncle 就以为整句没有谓语。第三个是以为词性活用是莎士比亚的专属古董，自己写现代英语时不敢理解像 chair a meeting、table a proposal、dog someone's steps 这样一脉相承的表达。其实英语从古到今，词性边界一直比中文想象的灵活得多。",
+       "note": "三个避坑点：别硬套原词性、认清祈使句动词位、别把活用当成已灭绝的古董。",
+       "bad": [
+        [
+         "误读：Grace me no grace = 优雅的我，没有优雅。",
+         "正解：别冲我叫「大人（Your Grace）」。",
+         "第一个 grace 在祈使句句首作及物动词，意思是「以『大人』称呼我」。"
+        ],
+        [
+         "误读：boy my greatness = 我的伟大的男孩。",
+         "正解：由男童来扮演（糟蹋）我的威严。",
+         "boy 后紧跟名词短语 my greatness 作宾语，且受前面 shall see 支配，作不带 to 的动词原形。"
+        ],
+        [
+         "误读：只有莎士比亚才把名词当动词用，现代规范英语禁止这种写法。",
+         "正解：现代英语同样大量使用名词动词化，如 chair a meeting、book a flight、eye a prize。",
+         "区别只在于莎士比亚把这种机制用得更密集、更具诗意冲击力。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么中文读者读莎士比亚的词性活用，其实天生有一点优势？想一想古汉语！我们在中学文言文里早就学过「名词作动词」和「意动用法」——比如「驴不胜怒，蹄之」（用蹄子踢它）、「左右欲刃相如」（用刀杀相如）、「孟尝君客我」（把我当客人看待）。英语里的 knee the throne（用膝盖对着王座）、uncle me（把我叫叔父）、boy my greatness（用男童演我的威严），底层逻辑和文言文的词类活用简直如出一辙！拿文言文的语感往回一搭桥，这些莎剧名句立刻就通透了。",
+       "note": "跨语搭桥：莎剧的 noun-to-verb 和古汉语「蹄之」「客我」逻辑相通，一搭桥就懂。",
+       "pause": {
+        "t": "c",
+        "q": "在《罗密欧与朱丽叶》3.5 中，卡普莱特老爷大发雷霆对女儿喊「Thank me no thankings, nor proud me no prouds」。这里的 proud me 最准确的含义是？",
+        "o": [
+         "别冲我摆出「骄傲」的腔调（别拿「我自豪/我不稀罕」这套话来顶我）",
+         "请你在客人面前夸奖我是一个非常骄傲的父亲",
+         "因为我太骄傲了，所以不接受你的感谢",
+         "proud 在这里拼写错了，本意应该是 prove（证明）"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 和 uncle me no uncle 同款句式，老爷气极了，把女儿刚说出的 thankful 和 proud 顺手扳成动词顶回去。",
+         "✗ 前面带着否定宾语 no prouds，表达的是勃然大怒的拒绝，而不是请女儿夸奖自己。",
+         "✗ 主语是隐含的祈使对象「你（朱丽叶）」，并不是老爷自称太骄傲。",
+         "✗ 这是莎士比亚刻意模仿日常气急败坏时复读对方字眼的修辞，绝非拼写错误。"
+        ]
+       }
+      },
+      {
+       "say": "把第一部分收成三条抓手。第一，认准词性活用的核心：不改词形、不加后缀，直接把名词、形容词或人名放进动词槽位（如 uncle、boy、knee、out-Herod）。第二，记住「槽位倒推法」：先看它在句中占了谁的位置，再用「以 X 的特征作用于宾语」还原动作义。第三，联结古汉语的词类活用和现代英语的动词化现象，你会发现这正是英语最鲜活的造血能力之一。",
+       "note": "词性活用三步：认准跨界词 -> 按句法槽位倒推动作义 -> 打通古今语感。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在《安东尼与克莉奥佩特拉》5.2「I shall see / Some squeaking Cleopatra boy my greatness」中，boy 活用作动词传达了怎样的双层效果？",
+       "o": [
+        "既指在罗马街头滑稽剧里被尖嗓男童扮演而颜面扫地，又暗中调侃伊丽莎白剧场本就由男童演女角的现实",
+        "表示埃及艳后希望自己的儿子将来能继承她的伟大王位",
+        "说明克莉奥佩特拉打算女扮男装逃出亚历山大城",
+        "表示男孩子们在街头高声赞美埃及艳后的伟大功绩"
+       ],
+       "a": 0,
+       "why": [
+        "✓ boy my greatness 把「男童演员」压进一个及物动词里，既写出女王对沦为笑柄的厌恶，又构成绝妙的剧场元幽默。",
+        "✗ 句子说的是 some squeaking Cleopatra（某个尖嗓子假扮的克莉奥佩特拉），并不是她的亲生儿子。",
+        "✗ 台词讲的是她害怕被俘去罗马游街受辱，并没有女扮男装逃跑的计划。",
+        "✗ squeaking（尖声怪叫）带有鲜明贬义，表达的是被低俗戏弄，绝不是高声赞美。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在《哈姆雷特》3.2 中，哈姆雷特批评演戏用力过猛的演员时说「It out-Herods Herod」。这里的构词和含义是？",
+       "o": [
+        "在人名 Herod 前加 out- 构成及物动词，意思是「在狂暴浮夸的演法上比希律王还过火」",
+        "意思是把扮演希律王的演员赶出剧院大门",
+        "意思是这段戏应该放在室外演，不能在室内演",
+        "意思是演员忘了希律王的台词，跳过了整段戏"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 前缀 out- 表示「超过、胜过」，把传统宗教剧里以咆哮著称的希律王变成动词，一语刺中浮夸演技。",
+        "✗ out- 在这里不是「赶出去」，而是「在某种特质上超越某人」，与现代英语 outdo、outperform 同源。",
+        "✗ 句中谈的是演员表演风格过于夸张，和演出场地在室内还是室外无关。",
+        "✗ 哈姆雷特批评的是演员「咆哮得太卖力」，而不是忘词漏演。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "un- 前缀、复合词与「莎士比亚造词」的真相",
+     "beats": [
+      {
+       "say": "除了把现成词跨界活用，莎士比亚还以庞大的词汇创造力闻名于世。你一定听说过「莎士比亚发明了一千七百个英文单词」的说法。不管具体数字怎么算，先看他最拿手的三种「拼装造词法」，因为这三种方法你今天读英文原著、看新闻、甚至自己猜生词时都能直接用上。第一种是「un- 前缀反向造词」，比如开头读过的 unsex（剥去女性柔弱）、《哈姆雷特》里的 unhand（放开手：「Unhand me, gentlemen」）、《麦克白》里的 unmake（毁掉、瓦解）。这个 un- 不是简单的「不」，而是「把原本存在的状态硬生生拆掉」。",
+       "note": "构词法一（un- 反向动词）：unsex、unhand、unmake 表示「强行剥离或撤销既有状态」。",
+       "ex": [
+        [
+         "Unhand me, gentlemen. (《哈姆雷特》1.4)",
+         "放开我，诸位先生。",
+         "un- + hand（手/抓住）= 放开手，比 let go of me 更利落有力"
+        ],
+        [
+         "unsex me here (《麦克白》1.5)",
+         "此刻剥去我的女性柔弱",
+         "un- + sex = 剥除性别赋予的柔情，写出狠绝的自我改造"
+        ],
+        [
+         "The undiscover'd country (《哈姆雷特》3.1)",
+         "那片未被发现的国度（死亡）",
+         "un- + 过去分词构成凝练的否定形容词"
+        ]
+       ]
+      },
+      {
+       "say": "第二种是「复合词打包」（compounding）：把两个简短的日常词用连字符或直接拼在一起，制造出像电影特写一样鲜明的画面。比如《罗密欧与朱丽叶》序诗里的 star-cross'd（星辰交错的、命运多舛的：「A pair of star-cross'd lovers take their life」），当时人相信星象决定命运，两个词就把「注定悲剧」全装进去了；还有《奥赛罗》里的 green-eyed（「the green-eyed monster」指嫉妒）、《仲夏夜之梦》里的 eyeball（眼球）、《麦克白》里的 blood-boltered（血迹结块的）。你看，英语复合词的魅力在于：只要拆开看左右两半，几乎不用查词典就能把画面拼出来。",
+       "note": "构词法二（复合词打包）：star-crossed、green-eyed、eyeball 把一整幅画面压进一个词。",
+       "ex": [
+        [
+         "A pair of star-cross'd lovers take their life (《罗密欧与朱丽叶》序诗)",
+         "一对命运多舛（被星辰阻挠）的恋人结束了生命",
+         "star（星象）+ crossed（阻挠、作对）= 命中注定遭厄运的"
+        ],
+        [
+         "the green-eyed monster (《奥赛罗》3.3)",
+         "绿眼怪物（嫉妒）",
+         "green-eyed 形象写出嫉妒如猫科猛兽般盯视猎物的寒意"
+        ],
+        [
+         "A cold-blooded plan / A heart-stopping moment (仿写)",
+         "冷血的计划 / 令人心跳骤停的瞬间",
+         "现代英语里最常见的「名词/形容词 + 分词」复合结构一脉相承"
+        ]
+       ]
+      },
+      {
+       "say": "第三种是「拉丁大词配盎格鲁-撒克逊短词」的冷热对撞。文艺复兴时期，大量拉丁语和法语长词涌入英语。莎士比亚并不排斥这些庄重华丽的拉丁借词，但他最绝的一招，是把一个滚雷般的多音节拉丁词，紧挨着几个短小直白的本土单音节词放在一起！来看《麦克白》第二幕第二场弑君后那两行震动人心的名句：「No, this my hand will rather / The multitudinous seas incarnadine, / Making the green one red.」前一行两个气势磅礴的拉丁长词 multitudinous（浩瀚无垠的）和 incarnadine（把……染成绯红），紧接着下一行四个最朴素的日常小词：Making the green one red（把碧绿的海染成一片血红）。拉丁词撑起浩瀚震撼，本土短词一刀落回刺目的血色。",
+       "note": "构词法三（拉丁长词 + 本土短词）：multitudinous / incarnadine 紧接 the green one red，华丽与刺目形成巨震。",
+       "ex": [
+        [
+         "The multitudinous seas incarnadine,",
+         "反倒会把浩瀚无垠的大海染成绯红，",
+         "multitudinous（无数的、浩瀚的）与 incarnadine（染红）均为庄重拉丁词"
+        ],
+        [
+         "Making the green one red.",
+         "把那片碧绿染成鲜红。",
+         "紧接四个极简本土单音节词，把华丽诗句拉回触目惊心的现实"
+        ],
+        [
+         "He followed a grand Latinate phrase with four plain monosyllables. (仿写)",
+         "他在华丽的拉丁语短语之后紧接了四个朴素的单音节词。",
+         "学会观察长短词混排制造的节奏反差"
+        ]
+       ]
+      },
+      {
+       "say": "此外，莎士比亚还留下了几十条至今每天挂在英语母语者嘴边的固定习语。哪怕一个人从没看过莎剧，说话时也几乎每天都在「引用莎士比亚」。比如《奥赛罗》里的 wear my heart upon my sleeve（把心戴在袖子上——喜怒形于色）、《暴风雨》里的 melt into thin air（消失得无影无踪）、《驯悍记》里的 break the ice（打破僵局）、《麦克白》里的 be-all and the end-all（全部意义、终极目标），以及《哈姆雷特》里的 method in madness（疯癫中自有章法）。这些表达之所以活了四百年还不老，是因为它们都把抽象心理钉在了看得见摸得着的具体动作上。",
+       "note": "活在日常里的莎剧习语：把抽象心情钉在具体画面上，所以四百年不过时。",
+       "ex": [
+        [
+         "I will wear my heart upon my sleeve (《奥赛罗》1.1)",
+         "我才不会把心戴在袖子上（让别人一眼看穿）",
+         "原文是反派伊阿古发誓自己绝不露真心的反话，后演变为「直率表露心迹」"
+        ],
+        [
+         "melted into air, into thin air (《暴风雨》4.1)",
+         "融化在空气里，化作稀薄空气",
+         "演变为现代高频习语 vanish into thin air（凭空消失）"
+        ],
+        [
+         "the be-all and the end-all (《麦克白》1.7)",
+         "全部与终结（头等大事）",
+         "用最简单的动词 be 和 end 加上 all 造出响亮复合名词"
+        ]
+       ]
+      },
+      {
+       "say": "把这些构词规律收成一把阅读猜词钥匙：以后在莎剧或者 19 世纪以后的高阶英语文章里撞见陌生词，别急着第一时间查词典，先做三步拆解。第一步，切前缀后缀：看到 un-、out-、be-、-less、-ful，先剥离词缀看词根（unhand -> un + hand，out-Herod -> out + Herod）。第二步，劈复合词：看到连字符或双词拼接（star-cross'd、green-eyed），把左右两半拆开组合画面。第三步，看句法槽位：如果熟词站在动词或名词的陌生位置上，立刻启用词性活用去套解。用这三步，你能自己攻克莎剧里一大半的「纸老虎」生词。",
+       "note": "阅读猜词三步：切词缀（un-/out-）-> 劈复合词 -> 看句法槽位判活用。",
+       "ex": [
+        [
+         "un- + hand -> unhand",
+         "剥除「抓住的手」-> 放开手",
+         "剥离反向前缀 un-，词根一眼就认得"
+        ],
+        [
+         "star + cross'd -> star-cross'd",
+         "星象 + 阻挠 -> 命运多舛的",
+         "劈开复合词两半，结合文化背景还原画面"
+        ]
+       ]
+      },
+      {
+       "say": "谈到「莎士比亚造词」，有三个流行误区需要提前纠偏。第一，不要迷信「莎士比亚凭空发明了一千七百个词」这个旧传说——过去《牛津英语词典》编纂时大量检索莎士比亚文本，就把最早见于他笔下的词记成首现；近几十年随着更多 16 世纪小册子和手稿数字化，学者发现其中不少词其实在他之前已经在民间口语或别处出现过，只是莎士比亚最擅长把它们写进流传千古的名句里。第二，别把 incarnadine 这类拉丁词当成「炫耀难词」，要看它和下一句 the green one red 的反差配合。第三，引用 wear one's heart upon one's sleeve 时，要知道原剧里伊阿古说的是「绝不把心戴在袖子上给寒鸦啄」，和今天的褒义用法语气略有反转。",
+       "note": "三大纠偏：破除「凭空造 1700 词」神话、看拉丁词与短词的配合、了解习语原剧语境。",
+       "bad": [
+        [
+         "误解：只要词典里写着出自莎士比亚的词，都是他一个人关在屋里凭空编出来的。",
+         "正解：许多词当时已在伦敦街头流传，莎士比亚的天才在于敏锐捕捉、大胆拼接并用名句让它们定型流传。",
+         "现代语料库研究修正了早年偏高的「首创词数」，但这丝毫不减他驾驭语言的功力。"
+        ],
+        [
+         "误解：The multitudinous seas incarnadine 只是在堆砌生僻大词炫技。",
+         "正解：这两个拉丁大词与紧接着的 Making the green one red 形成巨响与朴素的对照，放大血洗不清的恐惧。",
+         "把两行连起来读，才能听出莎士比亚对词长和语体的精密控制。"
+        ],
+        [
+         "误解：be-all and end-all 是麦克白用来赞美自己幸福人生的词。",
+         "正解：麦克白是在弑君前挣扎——如果刺杀这一刀就是「全部终结（没有后果）」，他就敢干。",
+         "原剧语境充满焦虑与犹豫，后来才泛化为「最重要的全部」。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然很多词不是莎士比亚一个人凭空发明的，那为什么大家还是说他「重塑了英语」？想一想两个事实就明白了。第一，在没有词典、拼写还很混乱的 1600 年前后，一个人能否把街头的新词、拉丁语的学术词和诗歌的复合词无缝揉进鲜活的戏剧对话里，让上万名观众听一遍就记住，这本身就是顶级的语言塑造力。第二，就算只算他把名词活用作动词、用 un- 造反向动词、用复合词凝练意象这些示范，就给后来四百年的英语作家和日常说话人留下了用不完的模版。他不是锁在书房里的造词机器，而是站在英语青春期十字路口、把整门语言的弹性拉到最大的那个人。",
+       "note": "历史定位：莎士比亚的伟大不在于凭空杜撰生词，而在于把英语的构词与活用潜能推向巅峰。",
+       "pause": {
+        "t": "c",
+        "q": "在《麦克白》2.2「The multitudinous seas incarnadine, / Making the green one red」中，莎士比亚把两个多音节拉丁词和四个极简短词紧挨着排在一起，主要效果是什么？",
+        "o": [
+         "先用庄重宏大的拉丁词撑开浩瀚大海的气势，再以四个朴素短词一刀落回刺目的血红，强化罪孽洗刷不清的震撼",
+         "因为麦克白在第二行突然忘了更多拉丁语长词，只好改用小学生词汇凑数",
+         "说明麦克白打算把大海涂成绿色来掩盖自己的罪行",
+         "表示这两行分别由两个不同身份的角色轮流念出"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 华丽多音节词与赤裸单音节词并置，就像先推开宏大远景再骤然切到染血特写，视觉与听觉冲击倍增。",
+         "✗ 莎士比亚刻意用本土极简词解释并收束拉丁长词，让剧场里各个阶层的观众都能听懂且深受震撼。",
+         "✗ 原句意思是「把碧绿的大海（the green one）染成血红（red）」，并不是把海涂成绿色。",
+         "✗ 这两行全都是麦克白看着自己染血的双手时的连续台词，并非两人对答。"
+        ]
+       }
+      },
+      {
+       "say": "把第二部分也收拢成三条实用收获。第一，掌握莎剧三大构词手段：表示剥离的 un- 动词（unsex、unhand）、画面感饱满的复合词（star-cross'd、green-eyed），以及拉丁大词配本土短词的节奏反差。第二，阅读陌生词时先用「切词缀、劈复合、看槽位」三步自己拆解，再查词典验证。第三，客观认识「莎士比亚造词」：他真正的魔力不是凭空杜撰，而是把当时流动的英语素材炼成了流传四百年的鲜活表达。",
+       "note": "第二部分三步：认三大构词法 -> 拆词猜义三步走 -> 客观理解莎氏语言遗产。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "《罗密欧与朱丽叶》序诗里称两位主角为「a pair of star-cross'd lovers」。按复合词拆解法，star-cross'd 的字面构词逻辑是什么？",
+       "o": [
+        "由 star（星象命运）与 crossed（阻挠、作对）复合而成，意为「被星辰阻挠的、命运多舛的」",
+        "由 star（星星）与 across（穿过）拼成，意为「喜欢在夜晚横穿街道的情侣」",
+        "意思是两位恋人在天台上看流星时相识",
+        "意思是两人戴着星星形状的十字架项链"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 文艺复兴时期人们认为星象主宰命运，cross 作动词有「阻挠、违逆」之意，合起来便是「命中注定遭厄运的」。",
+        "✗ 这里的 cross'd 是动词 cross（阻挠）的过去分词，不是介词 across（横穿）。",
+        "✗ 两人是在凯普莱特家族的假面舞会上初见，star-cross'd 指的是整部悲剧的宿命阴影。",
+        "✗ 词中并无首饰含义，而是高度凝练的命运隐喻。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "现代语言学研究对「莎士比亚凭空发明了 1700 个英文单词」这一常见说法给出了怎样的修正？",
+       "o": [
+        "其中不少词在他之前已存在于民间口语或早期文本，他的核心贡献是敏锐捕捉、大胆构词并用经典台词让它们流传定型",
+        "研究证明莎士比亚一个新词也没造过，所有台词全照抄自古代拉丁词典",
+        "研究证明他其实发明了一万七千个词，且全都是现代科学术语",
+        "研究证明这些词都是后人在 19 世纪替他补写进剧本里的"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 数字化早期语料库缩小了「绝对首创」的数量，但更凸显了莎士比亚在活用词性、复合构词和传播定型上的非凡才华。",
+        "✗ 莎士比亚依然留下了大量独创复合词、un- 动词与惊艳的词性活用，绝非照抄旧词典。",
+        "✗ 他写的是戏剧与诗歌，而不是现代科技术语，且早期估算本来就是偏高而非偏低。",
+        "✗ 这些词汇都实实在在印在 16、17 世纪的四开本与第一对开本中，并非 19 世纪伪造。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "kind": "contrast",
+     "t": "lecture",
+     "title": "四百年前的 uncle me vs. 今天的 Google it：同一台英语造词引擎",
+     "beats": [
+      {
+       "say": "学完莎士比亚的词性活用，你可能会觉得这是四百年前古典戏剧里的奇观。其实恰恰相反，你每天刷手机、开会、聊天时，都在用同一台语法引擎！今天我们在现代英语里顺口说「Google it」（搜一下）、「Uber to the airport」（打优步去机场）、「chair a meeting」（主持会议）、「bookmark a page」（收藏网页）、「ghost someone」（突然断联），甚至商业邮件里的「impact the budget」「table a motion」——全都是「名词直接当动词用」（verbing），和莎士比亚当年的 uncle me、boy my greatness、knee the throne 走的是完全一样的路子。",
+       "note": "古今同源：莎剧里的 uncle me、boy my greatness 和今天的 Google it、ghost someone 是同一套机制。",
+       "ex": [
+        [
+         "Grace me no grace, nor uncle me no uncle. (《理查二世》2.3)",
+         "别跟我叫「大人」，也别跟我攀「叔父」。",
+         "16 世纪舞台上的名词动词化，用来压缩情绪、增强讽刺"
+        ],
+        [
+         "Just Google it and bookmark the page. (现代日常)",
+         "直接搜一下，再把网页收藏起来。",
+         "21 世纪日常口语把品牌名和物品名词无缝变成动词"
+        ]
+       ]
+      },
+      {
+       "say": "不过，古今两种「名词变动词」在风格上有一个很有意思的差别。现代职场和互联网里的名词动词化（如 email、text、message、chair、greenlight），大多追求「效率与省字」，用熟了之后几乎感受不到修辞味，变成了普通中性动词；而莎士比亚在诗行里做词性活用，追求的是「陌生化与冲击力」——你一听见 boy my greatness 或 unsex me here，大脑会微微震一下，被迫停半拍去感受里面压缩着的屈辱、狠绝或讽刺。一个是日常高速路，一个是诗歌聚光灯，但底下烧的是同一桶燃料。",
+       "note": "风格分化：现代 verbing 偏效率省字，莎剧词性活用偏陌生化与戏剧冲击力。",
+       "ex": [
+        [
+         "She chaired the meeting and tabled two proposals. (现代职场)",
+         "她主持了会议并提出了两项议案。",
+         "实用高效，已经完全融入标准正式书面语"
+        ],
+        [
+         "Some squeaking Cleopatra boy my greatness (《安东尼与克莉奥佩特拉》5.2)",
+         "某个尖嗓子克莉奥佩特拉用男童腔调演坏我的威严",
+         "陌生化冲击力极强，迫使听众同时听见剧情与剧场反讽"
+        ]
+       ]
+      },
+      {
+       "say": "明白这条古今脉络之后，你读英语的视野会宽一大截。面对莎士比亚，你不会再被「词典里标的是名词、这里怎么成了动词」吓住；面对现代英语新闻、科技文章和播客里层出不穷的新动词（比如 adulting、weaponize、platform、unfriend），你也能一眼看穿它的构词逻辑——甚至连 unfriend 里的 un- 反向动词，都可以一路追溯到哈姆雷特喊出的那声「Unhand me」。语言从来不是标本，它一直活在每一次大胆的跨界里。",
+       "note": "长远收获：打通莎剧与现代新词的构词逻辑，遇到陌生新动词也能从容拆解。",
+       "pause": {
+        "t": "c",
+        "q": "对比莎士比亚的「boy my greatness」「unhand me」和现代英语里的「Google it」「unfriend someone」，下面哪一项概括最准确？",
+        "o": [
+         "两者背后的英语词性活用与 un- 反向构词机制完全同源，只是现代口语偏效率普及，莎剧偏诗意与戏剧冲击力",
+         "莎士比亚的用法属于完全灭绝的古代语法，现代英语已经不再允许名词直接当动词",
+         "现代英语的 unfriend 是从法语直接借来的，和英语的 un- 前缀无关",
+         "莎士比亚只把名词变形容词，现代英语才开始把名词变动词"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 从 16 世纪的 unhand / boy 到 21 世纪的 unfriend / Google，同一套灵活的构词引擎一直在英语里运转。",
+         "✗ 现代英语每天都在产生大量名词动词化新词，这项机制不仅没有灭绝，反而依然非常活跃。",
+         "✗ unfriend 正是英语原生反向前缀 un- 加名词 friend 构成的动词，和 unhand、unsex 逻辑一致。",
+         "✗ 莎士比亚最著名的词性活用恰恰是把名词（uncle、boy、knee）直接活用为及物动词。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "补全《麦克白》1.5 中麦克白夫人用反向前缀 un- 造出的著名动词（意为「剥去我的女性柔弱」）：Come, you spirits / That tend on mortal thoughts, ____ me here.",
+     "ans": [
+      "unsex"
+     ],
+     "e": "这里填 unsex。前缀 un- 加在名词 sex 前构成及物动词，表示强行剥除当时观念中的女性柔和与怜悯，把她狠下心弑君的决心压进了一个震撼的词里。回看「un- 前缀、复合词与「莎士比亚造词」的真相」第 1 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "c",
+     "q": "在《第十二夜》1.5「Better a witty fool, than a foolish wit」中，第二个 wit 发生了怎样的词性/用法变化？",
+     "o": [
+      "由原本表示「机智、才智」的抽象名词，转化为指代「聪明人、机灵鬼」的可数具体名词",
+      "被活用成了表示「快速奔跑」的不及物动词",
+      "被活用成了表示转折语气的并列连词",
+      "是 with 的古代拼写简写形式"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 前面加上冠词 a 和形容词 foolish 后，wit 变成可数名词「自以为聪明的人」，与前半句 witty fool 形成精妙回文对照。",
+      "✗ 前面有 a foolish 修饰，明显位于名词槽位，不是动词。",
+      "✗ 它位于句末作比较对象，并不是连接分句的连词。",
+      "✗ 这里与介词 with 无关，而是围绕 wit / witty 与 fool / foolish 做的对称文字游戏。"
+     ]
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "请把《理查二世》2.3 中约克公爵怒斥侄子的这句词性活用名句翻译成自然有力的中文：Grace me no grace, nor uncle me no uncle.",
+     "ans": [
+      "别跟我叫「大人」，也别跟我攀「叔父」。",
+      "别冲我一口一个「大人」，也别冲我叫「叔父」。"
+     ],
+     "e": "翻译时要把动词化的 grace 和 uncle 还原为动作「叫我『大人』」「跟我套近乎叫『叔父』」，用短促有力的否定祈使语气传达约克公爵拒绝认叛徒作侄子的怒火。回看「名词直接当动词：读懂莎士比亚的词性活用（Functional Shift）」第 1 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "rw",
+     "q": "模仿《麦克白》2.2「拉丁长词紧接极简短词」的对照手法，或使用「名词动词化」压缩下面这句略显啰嗦的现代英文：He used his elbow to push his way through the crowded hallway and looked closely at the exit.",
+     "ans": [
+      "He elbowed his way through the crowded hallway and eyed the exit.",
+      "He elbowed through the crowded hallway and eyed the exit."
+     ],
+     "e": "把 used his elbow to push 压成动词 elbowed，把 looked closely at 压成动词 eyed，借身体部位名词的动词化立刻让句子变得紧凑而富有动作画面感。回看「名词直接当动词：读懂莎士比亚的词性活用（Functional Shift）」第 2 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "n": 3,
+     "q": "用英文写一段 100–140 词的短评，介绍莎士比亚如何通过词性活用（如名词变动词）或构词法（un- 前缀、复合词）让英语更具表现力。要求至少引用两个本课读过的莎剧例子，并联系一个现代英语里类似的例子（如 Google it、chair a meeting、unfriend 等）。",
+     "hints": [
+      "说明机制：functional shift (turning nouns into verbs) and un- / compound word-making",
+      "举两个莎剧实例：uncle me no uncle / boy my greatness / unsex me here / star-cross'd",
+      "联系现代英语：the same flexible engine powers modern expressions like unfriend or chair a meeting"
+     ],
+     "model": "Shakespeare's language feels alive because he pushes English word-making to its limits. One of his sharpest tools is functional shift—putting a familiar noun directly into a verb slot. In Richard II, York snaps, \"uncle me no uncle,\" compressing anger and rejection into a single bold verb. In Macbeth, Lady Macbeth cries, \"unsex me here,\" using the prefix un- to strip away tenderness in one stark word. Far from being dead relics, these exact patterns still drive English today whenever we say \"chair a meeting,\" \"Google it,\" or \"unfriend someone.\" Shakespeare simply turned an everyday engine of English into unforgettable theater."
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面的清单检查并修改你的短评，确保例子准确、分析清楚。",
+     "checklist": [
+      "是否准确解释了词性活用（noun-to-verb）或 un-/复合词构词的工作方式？",
+      "是否至少引用了两个具体的莎剧原句或词汇，且拼写准确？",
+      "是否把莎剧里的构词机制自然联系到了现代英语里的同类用法？",
+      "是否避免了「莎士比亚凭空发明了一千七百个词」这样过于绝对的旧说法？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "阅读莎士比亚时，如果看到一个你熟悉的名词突然站在助动词后面、后面还紧跟着宾语（如 shall see... boy my greatness），最稳妥的解码步骤是？",
+     "o": [
+      "先按句法槽位确认它在此处作及物动词，再结合上下文用「以该名词的方式作用于宾语」还原动作义",
+      "直接把它改回名词词性，并把后面的宾语删掉",
+      "认为这一行印刷出错，跳到下一场戏继续读",
+      "把它当成感叹词，只表达惊讶，不参与句子意思"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 槽位倒推法是攻克英语词性活用的通用钥匙，只要认准动词位置再把名词转化成动作，意思立刻清晰。",
+      "✗ 强行改回名词并删掉宾语会彻底破坏原句语法和核心含义。",
+      "✗ 这类大胆的动词化正是莎剧最富画面感的修辞精华，并非印刷错字。",
+      "✗ 它在句子中承担关键的谓语动作，绝不是孤立的感叹词。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用中文或英文写 2–3 句话回答：本课的莎剧词性活用和构词例子里（uncle me、boy my greatness、unsex、star-cross'd、out-Herod），哪一个让你最有画面感？顺便举一个你在日常现代英语里见过的「名词当动词用」的词。"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "大声朗读下面三句莎剧原句，体会词性活用与长短词对撞的节奏力量：1) Grace me no grace, nor uncle me no uncle. 2) Come, you spirits / That tend on mortal thoughts, unsex me here. 3) No, this my hand will rather / The multitudinous seas incarnadine, / Making the green one red."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "在《理查二世》2.3「Grace me no grace, nor uncle me no uncle」中，莎士比亚把名词 grace 和 uncle 直接用作什么成分？",
+      "o": [
+       "祈使句中的及物动词，意思是「别冲我叫『大人』，别跟我攀『叔父』」",
+       "修饰后面名词的普通形容词",
+       "表示地点的介词短语",
+       "连接前后两个分句的从属连词"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 两个名词直接占据祈使句谓语槽位并带宾语 me，构成怒气十足的词性活用（functional shift）。",
+       "✗ 它们后面直接跟着宾格代词 me，不可能是修饰名词的前置形容词。",
+       "✗ 句中没有介词引导，这里完全是动宾结构。",
+       "✗ 真正起并列连接作用的是中间的 nor，grace 和 uncle 是核心动作词。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "《哈姆雷特》1.4 中，哈姆雷特挣脱拉住他的朋友时，用前缀 un- 加名词 hand 造出了一个利落的动词：「____ me, gentlemen.」",
+      "ans": [
+       "Unhand",
+       "unhand"
+      ],
+      "e": "这里填 Unhand。反向前缀 un- 加在 hand 前面表示「把抓着的手移开、放开」，比普通的 let go of me 更简洁有力。回看「un- 前缀、复合词与「莎士比亚造词」的真相」第 1 段。"
+     },
+     {
+      "t": "c",
+      "q": "下面哪一个现代英语表达和莎士比亚的「unsex me」「unhand me」属于完全相同的构词模式？",
+      "o": [
+       "unfriend someone（取消好友关系）",
+       "unhappy child（不开心的孩子）",
+       "underwater cave（水下洞穴）",
+       "universal law（普遍规律）"
+      ],
+      "a": 0,
+      "why": [
+       "✓ unfriend 同样是「反向前缀 un- + 名词」直接构成及物动词，表示「撤销、剥离某种关系或状态」。",
+       "✗ unhappy 里的 un- 加在形容词前构成否定形容词，并不是名词派生的反向动词。",
+       "✗ underwater 是介词 under + 名词构成的复合形容词，并非反向前缀 un-。",
+       "✗ universal 来自拉丁语词根 uni-（单一、整体），与否定/反向前缀 un- 无关。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "《麦克白》2.2 中「The multitudinous seas incarnadine, / Making the green one red」的语言技巧核心是什么？",
+      "o": [
+       "先用两个多音节拉丁大词铺出浩瀚气势，再紧接四个极简本土单音节词，用冷热长短反差放大染血的震撼",
+       "全句只使用单音节词，追求儿歌般的轻快节奏",
+       "用一连串同音双关来逗笑台下观众",
+       "故意把动词和主语全部省略，让句子变成残片"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 拉丁长词 multitudinous、incarnadine 与本土极简短词 Making the green one red 紧挨对撞，是莎剧词汇调度的典范。",
+       "✗ 前一行包含五音节的 multitudinous 和四音节的 incarnadine，绝非全单音节词。",
+       "✗ 这里是弑君后的极度惊恐时刻，并无逗乐双关。",
+       "✗ 前后两行句法完整清晰（this my hand will incarnadine..., making...），并非无主残片。"
+      ]
+     },
+     {
+      "t": "tr",
+      "q": "请把《罗密欧与朱丽叶》序诗里这句包含经典复合词的诗行翻译成流畅的中文：A pair of star-cross'd lovers take their life.",
+      "ans": [
+       "一对命运多舛的恋人结束了他们的生命。",
+       "一对被星辰阻挠、命运多舛的恋人自尽身亡。"
+      ],
+      "e": "翻译时把复合词 star-cross'd 准确译出「命运多舛 / 被星象阻挠」的宿命感，take their life 译作「结束生命」，简洁庄重地还原悲剧序幕。回看「un- 前缀、复合词与「莎士比亚造词」的真相」第 2 段。"
+     },
+     {
+      "t": "c",
+      "q": "在《安东尼与克莉奥佩特拉》5.2 中，克莉奥佩特拉说「Some squeaking Cleopatra boy my greatness」，我们应该如何拆解这里的 boy？",
+      "o": [
+       "通过动词槽位判断它是及物动词，意为「像尖嗓男童那样扮演并贬低我的威严」",
+       "它是修饰 Cleopatra 的形容词，表示「年轻英俊的」",
+       "它是句子的主语，表示「一个男孩看见了我的伟大」",
+       "它是介词 by 的古代拼写变体"
+      ],
+      "a": 0,
+      "why": [
+       "✓ boy 紧跟在感官动词 see 的宾语 some squeaking Cleopatra 之后并带宾语 my greatness，属于标准的名词动词化。",
+       "✗ 修饰 Cleopatra 的形容词是前面的 squeaking，boy 位于其后充当动词。",
+       "✗ 本句主语是 I，some squeaking Cleopatra 是 see 的宾语，boy 是宾语补足语里的动词原形。",
+       "✗ boy 绝非介词 by 的拼写变体，它直接呼应伊丽莎白剧场由男童饰演女性角色的背景。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.5.6",
+   "title": "一场戏的精读",
+   "en": "Close Reading of a Scene",
+   "goal": "综合运用本单元所学，通读《裘力斯·凯撒》第三幕第二场安东尼葬礼演说，分析反讽重复、证据举证、情感停顿与无韵诗节奏如何一步步扭转全场局势。",
+   "read": {
+    "title": "《裘力斯·凯撒》第三幕第二场（安东尼葬礼演说节选）",
+    "lines": [
+     [
+      "Friends, Romans, countrymen, lend me your ears;",
+      "朋友们，罗马人，同胞们，请听我一言；"
+     ],
+     [
+      "I come to bury Caesar, not to praise him.",
+      "我来是为了埋葬凯撒，不是为了赞美他。"
+     ],
+     [
+      "The evil that men do lives after them;",
+      "人所做的恶事，死后仍会流传；"
+     ],
+     [
+      "The good is oft interred with their bones;",
+      "人所做的善事，常随枯骨一同埋葬；"
+     ],
+     [
+      "So let it be with Caesar. The noble Brutus",
+      "凯撒就让他这样吧。高贵的布鲁图斯"
+     ],
+     [
+      "Hath told you Caesar was ambitious:",
+      "已经告诉你们，凯撒怀有野心："
+     ],
+     [
+      "If it were so, it was a grievous fault,",
+      "倘若果真如此，那确是重罪，"
+     ],
+     [
+      "And grievously hath Caesar answer'd it.",
+      "而凯撒也已惨重地偿付了代价。"
+     ],
+     [
+      "Here, under leave of Brutus and the rest—",
+      "今天，承蒙布鲁图斯和诸位的准许——"
+     ],
+     [
+      "For Brutus is an honourable man;",
+      "因为布鲁图斯是个正人君子；"
+     ],
+     [
+      "So are they all, all honourable men—",
+      "他们全都是，全都是正人君子——"
+     ],
+     [
+      "Come I to speak in Caesar's funeral.",
+      "我才来到凯撒的葬礼上说几句话。"
+     ],
+     [
+      "He was my friend, faithful and just to me:",
+      "他是我的朋友，对我忠实而公正："
+     ],
+     [
+      "But Brutus says he was ambitious;",
+      "但布鲁图斯说他怀有野心；"
+     ],
+     [
+      "And Brutus is an honourable man.",
+      "而布鲁图斯是个正人君子。"
+     ],
+     [
+      "He hath brought many captives home to Rome",
+      "他曾把无数俘虏带回罗马，"
+     ],
+     [
+      "Whose ransoms did the general coffers fill:",
+      "他们的赎金充实了国家的国库："
+     ],
+     [
+      "Did this in Caesar seem ambitious?",
+      "凯撒这样做，像是怀有野心吗？"
+     ],
+     [
+      "When that the poor have cried, Caesar hath wept:",
+      "每当穷人哭泣时，凯撒便随之落泪："
+     ],
+     [
+      "Ambition should be made of sterner stuff:",
+      "野心本该是由更冷硬的材料铸成的："
+     ],
+     [
+      "Yet Brutus says he was ambitious;",
+      "然而布鲁图斯说他怀有野心；"
+     ],
+     [
+      "And Brutus is an honourable man.",
+      "而布鲁图斯是个正人君子。"
+     ],
+     [
+      "You all did see that on the Lupercal",
+      "你们全都亲眼看见，在牧神节上"
+     ],
+     [
+      "I thrice presented him a kingly crown,",
+      "我三次向他献上王冠，"
+     ],
+     [
+      "Which he did thrice refuse: was this ambition?",
+      "他三次都拒绝了：这也算野心吗？"
+     ],
+     [
+      "Yet Brutus says he was ambitious;",
+      "然而布鲁图斯说他怀有野心；"
+     ],
+     [
+      "And, sure, he is an honourable man.",
+      "而他当然是个正人君子。"
+     ],
+     [
+      "I speak not to disprove what Brutus spoke,",
+      "我说话不是为了反驳布鲁图斯说过的话，"
+     ],
+     [
+      "But here I am to speak what I do know.",
+      "我站在这里，只是说出我所知道的事实。"
+     ],
+     [
+      "You all did love him once, not without cause:",
+      "你们曾经全都爱戴他，并非没有缘由："
+     ],
+     [
+      "What cause withholds you then, to mourn for him?",
+      "那如今又是什么缘由，拦着你们不为他哀悼？"
+     ],
+     [
+      "O judgment! thou art fled to brutish beasts,",
+      "啊，理智！你已逃到蠢笨的野兽身上去了，"
+     ],
+     [
+      "And men have lost their reason. Bear with me;",
+      "人类已经失去了理性。请原谅我；"
+     ],
+     [
+      "My heart is in the coffin there with Caesar,",
+      "我的心就在那口棺材里，与凯撒同在，"
+     ],
+     [
+      "And I must pause till it come back to me.",
+      "我必须停下来，等它回到我胸口。"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在第四课对比《裘力斯·凯撒》3.2 的两场演说时，布鲁图斯和安东尼分别选用了哪种文体？",
+     "o": [
+      "布鲁图斯用冷静对称的散文诉诸理性，安东尼用富有节拍推力的无韵诗点燃群众情绪",
+      "布鲁图斯用押韵十四行诗抒情，安东尼用街头散文讲笑话",
+      "两人全都用女巫式的四步扬抑格短句朗诵",
+      "布鲁图斯说无韵诗，安东尼说散文"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 文体对决是这场戏的底层支架：布鲁图斯的理性散文搭建阵地，安东尼的无韵诗用鼓点般的节奏把阵地彻底掀翻。",
+      "✗ 两人都不曾使用十四行诗，安东尼更不是在用散文讲笑话，而是用无韵诗实施精密的政治翻盘。",
+      "✗ 四步扬抑格短句属于《麦克白》女巫咒语的特殊节奏，与罗马广场演说无关。",
+      "✗ 顺序正好相反，是布鲁图斯先说散文，安东尼后说无韵诗。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "前几课我们反复练习过早期现代英语的动词与代词形式。在安东尼的演说里出现「Hath told you」「thou art fled」时，它们对应的现代英语分别是？",
+     "o": [
+      "has told you 与 you have fled",
+      "had told you 与 they are fled",
+      "will tell you 与 we were fled",
+      "does tell you 与 you will flee"
+     ],
+     "a": 0,
+     "why": [
+      "✓ hath 是 has 的早期第三人称单数形式；不及物移动动词 flee 在早期英语中常用 be 作完成时助动词，thou art fled 即 you have fled。",
+      "✗ hath 对应现在时 has 而不是过去时 had；thou 是第二人称单数而不是复数 they。",
+      "✗ 两处均不表将来时，hath 和 art 都是现在时态标记。",
+      "✗ hath 等于 has 而非 does，art fled 表示已经逃离的完成状态，不是将来动作。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Friends, Romans, countrymen, lend me your ears;",
+       "朋友们，罗马人，同胞们，请听我一言；"
+      ],
+      [
+       "I come to bury Caesar, not to praise him.",
+       "我来是为了埋葬凯撒，不是为了赞美他。"
+      ],
+      [
+       "The noble Brutus / Hath told you Caesar was ambitious:",
+       "高贵的布鲁图斯已经告诉你们，凯撒怀有野心："
+      ],
+      [
+       "If it were so, it was a grievous fault,",
+       "倘若果真如此，那确是重罪，"
+      ],
+      [
+       "And grievously hath Caesar answer'd it.",
+       "而凯撒也已惨重地偿付了代价。"
+      ]
+     ],
+     "q": "安东尼一上台面对的是一群刚刚为布鲁图斯欢呼、对自己满怀敌意的群众。他开口说「I come to bury Caesar, not to praise him」，还称布鲁图斯为 noble Brutus，这一步开场策略的核心是什么？",
+     "o": [
+      "先放低姿态、假意顺从对方前提并遵守不攻击刺杀者的约定，悄悄拆掉听众的心理防线",
+      "真心赞同布鲁图斯刺杀凯撒，准备当场加入刺杀者阵营",
+      "打算草草念完三句话就下台，不想替凯撒说任何好话",
+      "故意在第一句就激怒台下群众，逼他们冲上讲台"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 刺杀者允许他发言的条件是不许指责他们；安东尼先以「Friends」拉近距离、顺着对方的话头走，才能让敌对人群听下去。",
+      "✗ 后面整篇演说一步步拆解布鲁图斯的论据并激起暴动，可见他绝非真心赞同刺杀。",
+      "✗ 这句「我不是来赞美他的」属于典型的反话开场（欲扬先抑），随后他便用三条铁证赞美凯撒。",
+      "✗ 此时台下刚被布鲁图斯说服，若正面硬顶只会被轰下台，所以他先柔后刚。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "He hath brought many captives home to Rome / Whose ransoms did the general coffers fill:",
+       "他曾把无数俘虏带回罗马，他们的赎金充实了国家国库："
+      ],
+      [
+       "When that the poor have cried, Caesar hath wept:",
+       "每当穷人哭泣时，凯撒便随之落泪："
+      ],
+      [
+       "I thrice presented him a kingly crown, / Which he did thrice refuse: was this ambition?",
+       "我三次向他献上王冠，他三次都拒绝了：这也算野心吗？"
+      ],
+      [
+       "Yet Brutus says he was ambitious; / And, sure, he is an honourable man.",
+       "然而布鲁图斯说他怀有野心；而他当然是个正人君子。"
+      ]
+     ],
+     "q": "安东尼每摆出一个凯撒爱民、无私的具体事实，紧接着就重复一次「Yet Brutus says he was ambitious; And Brutus is an honourable man」。随着重复次数增加，honourable（正人君子）的听觉效果发生了什么变化？",
+     "o": [
+      "每重复一次就和前面的铁证撞一次车，原本正面的褒义词被一点点掏空，反转为极其刺耳的反讽",
+      "重复越多，听众就越相信布鲁图斯真的是一位无可挑剔的君子",
+      "安东尼因为紧张忘词，只好反复念同一句台词拖延时间",
+      "这句话在第四次出现时变成了普通的散文，不再押韵"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 这正是莎剧最经典的「反讽递进」：事实摆得越扎实，后面那句「正人君子」听起来就越虚伪荒诞。",
+      "✗ 紧接着台下市民就开始嘀咕凯撒并无野心、甚至怒斥刺杀者是叛徒，说明褒义词已被彻底反转。",
+      "✗ 这是高度精密的修辞推进，从 For... 到 But... 再到 Yet... And, sure...，语气一次比一次锋利。",
+      "✗ 整篇演说始终保持无韵诗的五步抑扬格节拍，从未跌回散文。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "t": "c",
+     "say": "O judgment! thou art fled to brutish beasts, / And men have lost their reason. Bear with me; / My heart is in the coffin there with Caesar, / And I must pause till it come back to me.",
+     "lines": [
+      [
+       "O judgment! thou art fled to brutish beasts,",
+       "啊，理智！你已逃到蠢笨的野兽身上去了，"
+      ],
+      [
+       "And men have lost their reason. Bear with me;",
+       "人类已经失去了理性。请原谅我；"
+      ],
+      [
+       "My heart is in the coffin there with Caesar,",
+       "我的心就在那口棺材里，与凯撒同在，"
+      ],
+      [
+       "And I must pause till it come back to me.",
+       "我必须停下来，等它回到我胸口。"
+      ]
+     ],
+     "q": "安东尼演说到这里，突然哽咽停顿，说「我的心就在凯撒的棺材里，我必须停下来等它回来」。这个停顿除了表现悲伤之外，在政治演说上还有什么精明的算计？",
+     "o": [
+      "用真实的情感溃堤打动群众，同时留出沉默窗口，让前面埋下的怀疑在人群低声议论中自己发酵爆发",
+      "说明安东尼讲累了，准备直接把讲台让给下一位演说者",
+      "说明安东尼把讲稿掉进了凯撒的棺材里，需要弯腰去捡",
+      "用来向台下炫耀自己刚刚背完了一段拉丁语悼词"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 紧接着他停顿的这几秒里，罗马市民互相交头接耳，情绪彻底倒向凯撒——最顶级的煽动往往在沉默里完成。",
+      "✗ 他并没有退场，等群众情绪发酵后，他立刻拿出凯撒的遗嘱和带血斗篷发起第二波总攻。",
+      "✗ My heart is in the coffin 是感人的情感隐喻，并不是指字面上的讲稿掉落。",
+      "✗ 这里没有任何炫耀学问的意图，相反他刻意塑造一个悲痛欲绝、不善辞令的「老实朋友」形象。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "步步拆墙：安东尼如何用「顺着说」翻转全场",
+     "beats": [
+      {
+       "say": "作为本单元的收官精读课，我们把前面五课的工具——独白拆读、双关识别、诗与散文、词性活用——全部带进莎士比亚戏剧史上最著名的一场政治说服戏：《裘力斯·凯撒》第三幕第二场。先看局势：凯撒刚被布鲁图斯等人刺死，布鲁图斯先用冷静工整的散文把罗马群众说得心服口服，人群甚至高喊要拥护布鲁图斯。安东尼获准上台时被定死了两条死规矩：不许指责刺杀者，只许说凯撒的好话。换成普通人，要么硬顶被轰下台，要么干巴巴念完悼词草草收场。可安东尼用短短三十五行无韵诗，硬是把一场敌对的葬礼翻成了暴动前夜。",
+       "note": "开场困局：人群已倒向布鲁图斯，且安东尼被禁止直接指责刺杀者，必须以柔克刚。",
+       "ex": [
+        [
+         "Friends, Romans, countrymen, lend me your ears;",
+         "朋友们，罗马人，同胞们，请听我一言；",
+         "刻意把 Friends 放在首位，比布鲁图斯的 Romans, countrymen, and lovers 更显亲近"
+        ],
+        [
+         "lend me your ears",
+         "借我你们的耳朵（请听我说）",
+         "经典的借代（metonymy），用「耳朵」代指注意力，比 listen to me 更有画面感"
+        ],
+        [
+         "I come to bury Caesar, not to praise him.",
+         "我来是为了埋葬凯撒，不是为了赞美他。",
+         "表面顺从刺杀者定下的禁令，实为欲扬先抑的开场钩子"
+        ]
+       ]
+      },
+      {
+       "say": "来看安东尼的第一步棋：「以退为进」。他开口第一句「I come to bury Caesar, not to praise him」直接表态自己守规矩、不搞个人崇拜；接着用一条谁也没法反驳的俗语「The evil that men do lives after them; / The good is oft interred with their bones」（人做的恶事身后留名，善事常随枯骨埋葬）顺水推舟说「So let it be with Caesar」。注意下一个极小的虚拟条件词：If it were so! 他没有说「凯撒有野心」，而是说「高贵的布鲁图斯告诉你们凯撒有野心；倘若果真如此（If it were so），那确是重罪，而凯撒也已惨重偿命」。短短一个 If，不动声色地把「既定事实」降格成了「布鲁图斯的单方面说法」。",
+       "note": "第一步（偷换前提）：一个虚拟语气 If it were so，悄悄把「凯撒有野心」降格为「待检验的说法」。",
+       "ex": [
+        [
+         "The evil that men do lives after them; / The good is oft interred with their bones;",
+         "人做的恶事身后流传，善事常随枯骨埋葬；",
+         "oft = often，interred = 埋葬；用格言体拉近常识认同"
+        ],
+        [
+         "If it were so, it was a grievous fault, / And grievously hath Caesar answer'd it.",
+         "倘若果真如此，那确是重罪，而凯撒也已惨重偿命。",
+         "虚拟语气 If it were so 悄悄埋下怀疑的种子；grievous / grievously 词根呼应加重痛惜"
+        ]
+       ]
+      },
+      {
+       "say": "第二步棋是「三条铁证配三次反讽」。安东尼绝不和布鲁图斯在抽象概念上辩论什么是「自由」或「共和国」，他直接甩出罗马百姓看得见、摸得着的三件具体往事：第一，凯撒打胜仗把俘虏赎金全充进了国家国库（general coffers），自己没私吞；第二，穷人哭泣时凯撒跟着落泪（When that the poor have cried, Caesar hath wept），动摇了「野心家冷血」的标签；第三，牧神节上安东尼三次献上王冠，凯撒三次亲手推开（thrice presented... thrice refuse），而且台下群众全都是亲眼见证人（You all did see）。证据从「国库」到「怜悯」再到「亲眼拒冠」，一层比一层贴近听众的切身记忆。",
+       "note": "第二步（具体铁证）：用国库赎金、同情穷人、三拒王冠三件可核验的事实，直击布鲁图斯的抽象指控。",
+       "ex": [
+        [
+         "Whose ransoms did the general coffers fill:",
+         "他们的赎金充实了国家国库：",
+         "did... fill 是早期现代英语的强调/凑音节助动词用法；coffers 指国库钱箱"
+        ],
+        [
+         "Ambition should be made of sterner stuff:",
+         "野心本该是由更冷硬的材料铸成的：",
+         "st- 辅音与短词干脆利落，反衬凯撒的柔软仁慈"
+        ],
+        [
+         "I thrice presented him a kingly crown, / Which he did thrice refuse: was this ambition?",
+         "我三次献上王冠，他三次拒绝：这也算野心吗？",
+         "thrice（三次）对称重复，把反问推到听众眼前"
+        ]
+       ]
+      },
+      {
+       "say": "最毒辣的一招，是把每一条铁证后面都焊上一句一模一样的副歌：「Brutus is an honourable man」。你把四次出现排成一列，就能听见刀刃一步步出鞘的声音。第一次：「For Brutus is an honourable man; So are they all, all honourable men」——听起来客客气气，像是真在尊重许可；第二次接在「凯撒对我忠实公正」之后：「But Brutus says... And Brutus is an honourable man」——出现了一丝裂纹；第三次接在「凯撒为穷人落泪」之后：「Yet Brutus says...」——转折词从 But 升级成更刺耳的 Yet；第四次接在「三拒王冠」之后：「Yet Brutus says... And, sure, he is an honourable man」——加了一个轻飘飘的 sure（当然啦），整句话的褒义彻底塌方，变成了全场都听得懂的尖刻嘲讽。",
+       "note": "第三步（副歌反转）：For -> But -> Yet -> And, sure，同一句赞美在连词微调与铁证夹击下彻底反讽化。",
+       "ex": [
+        [
+         "For Brutus is an honourable man; / So are they all, all honourable men",
+         "因为布鲁图斯是个正人君子；他们全都是正人君子",
+         "第一次出现，表层恭敬，实际把所有刺杀者捆在一起立成靶子"
+        ],
+        [
+         "Yet Brutus says he was ambitious; / And, sure, he is an honourable man.",
+         "然而布鲁图斯说他有野心；而他当然是个正人君子。",
+         "Yet + sure 把反讽拉满，未说一个脏字却已击穿对方信誉"
+        ]
+       ]
+      },
+      {
+       "say": "紧接着，安东尼打出了整段演说里最暗藏锋芒的一记双关和情感停顿！先看这句：「O judgment! thou art fled to brutish beasts, / And men have lost their reason.」留神那个形容词 brutish（野蛮蠢笨的）——念出声来，brutish 的开头就是 Brutus 的谐音！在表面严守「不许骂布鲁图斯」的禁令下，安东尼借「理智逃到野兽（brutish beasts）身上」的感叹，一箭双雕地把布鲁图斯的名字和野兽贴在了一起。紧接着他突然收住声音：「Bear with me; My heart is in the coffin there with Caesar, / And I must pause till it come back to me.」不讲道理了，直接亮出一颗碎在棺材里的心，转身背对群众抹泪——讲台一静，人群的怒火自己就烧起来了。",
+       "note": "第四步（暗藏双关与情感留白）：brutish 谐音暗刺 Brutus，随后以「心在棺材里」的停顿引爆群众自发议论。",
+       "ex": [
+        [
+         "O judgment! thou art fled to brutish beasts,",
+         "啊，理智！你已逃到蠢笨的野兽身上去了，",
+         "呼告修辞（apostrophe）呼唤抽象的「理智」，同时借 brutish 暗讽 Brutus"
+        ],
+        [
+         "My heart is in the coffin there with Caesar, / And I must pause till it come back to me.",
+         "我的心就在那口棺材里与凯撒同在，我必须停下来等它回来。",
+         "用脆弱停顿替代强硬说教，让听众自己得出「凯撒冤死」的结论"
+        ]
+       ]
+      },
+      {
+       "say": "精读这场戏时，初学者有三个常见的浅读误区。第一，把「I come to bury Caesar, not to praise him」和「I speak not to disprove what Brutus spoke」当成老实话来读，没听出这是修辞学里经典的「欲扬先抑 / 声称不说却偏偏说了」（paralipsis）。第二，忽略连接词和副词的细微升级——从 For 到 But、Yet 再到 sure，少了这一步细读，就看不出反讽是怎么一寸寸长出来的。第三，只盯着台词里的逻辑辩论，忘了舞台上的「道具和动作」：棺材里的凯撒遗体就摆在讲台旁边，安东尼伸手一指「in the coffin there with Caesar」，视觉冲击和台词是合在一起干活的。",
+       "note": "三大避坑点：识破「声称不说却偏偏说」的反话、追踪连词升级、把舞台道具纳入阅读视野。",
+       "bad": [
+        [
+         "误读：安东尼说 I speak not to disprove what Brutus spoke，说明他真的没想反驳布鲁图斯。",
+         "正解：他刚用三条铁证彻底反驳了布鲁图斯，再补一句「我可不是为了反驳他」，既守住了口头承诺，又显得自己客观克制。",
+         "这种「嘴上说不提、实际全说了」的修辞叫 paralipsis（欲言又止/明贬实褒的逆用）。"
+        ],
+        [
+         "误读：四次 honourable man 意思都一样，只是莎士比亚顺手凑字数。",
+         "正解：四次重复构成精密的语义反转弧线，从表层礼貌滑向赤裸反讽。",
+         "对比每次前面的连词（For / But / Yet / And, sure），能清晰听见语气阶梯。"
+        ],
+        [
+         "误读：读剧本只要看文字就行，不用管舞台上有什么东西。",
+         "正解：there with Caesar 指向台上真实摆放的凯撒灵柩，文字必须结合舞台空间才能体会威力。",
+         "剧本永远是立体演出，读到 here / there / this 时要在脑中看见演员的手势与道具。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：安东尼是真的悲痛，还是全都在演戏？这正是莎士比亚写人物最迷人的地方——两者并不矛盾。前一场独处对着凯撒遗体时，安东尼发自肺腑地痛哭过、发誓要为挚友复仇；可一走上罗马广场的讲坛，他又立刻变成了一名冷静高明的政治演说家。他的悲痛是真的，他利用这份悲痛精准拿捏停顿的时机、一步步点燃群众怒火的算计也是真的。莎士比亚很少把人物写成非黑即白的纸片人，正是「真情」和「权谋」拧在一起，才让安东尼这段演讲四百年来依然让人拍案叫绝。",
+       "note": "人物立体感：真情痛惜与政治操盘在安东尼身上同时成立，并不互相抵消。",
+       "pause": {
+        "t": "c",
+        "q": "在「O judgment! thou art fled to brutish beasts」一句中，莎士比亚特意选用 brutish（野蛮的）来修饰 beasts，除了字面意思外还藏着什么妙处？",
+        "o": [
+         "brutish 与刺杀主谋 Brutus 读音相近，在不违反「不得直接辱骂布鲁图斯」约定的前提下暗刺对手",
+         "因为罗马广场上当时正好跑进来一群野兽打断了演讲",
+         "因为 brutish 在早期现代英语里是「聪明理性」的意思",
+         "这是印刷厂把 British（英国的）误拼成了 brutish"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 借同源谐音把 Brutus 的名字悄悄和野兽挂钩，既守住了表面规矩，又让敏锐的听众听出刺骨暗讽。",
+         "✗ 这里是抽象呼告修辞，感叹理智离开人类逃到了野兽身上，并不是广场真闯进了动物。",
+         "✗ brutish 正是「粗野、无理性、兽性的」，与前一句的 judgment 和后一句的 reason 形成反差。",
+         "✗ 这是古罗马背景下的经典双关用词，和英国拼写没有任何关系。"
+        ]
+       }
+      },
+      {
+       "say": "把安东尼这段演说的结构收成三条脉络。第一，开场以退为进：用 Friends 拉近距离，用「来埋葬而非赞美」解除防备，用虚拟语气 If it were so 动摇既定前提。第二，中段铁证夹击副歌：用充实国库、同情穷人、三拒王冠三条具体事实，把四次重复的 honourable man 一步步磨成讽刺利刃。第三，收束以情留白：借 brutish 暗刺对手，再用「心在棺材里」的停顿把舞台沉默变成引爆民心的导火索。",
+       "note": "全段三步：以退为进拆前提 -> 三条铁证反转副歌 -> 暗讽加留白引爆民心。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "安东尼在开场说「The noble Brutus / Hath told you Caesar was ambitious: / If it were so, it was a grievous fault」。这里的 If it were so 起到了什么关键作用？",
+       "o": [
+        "用虚拟语气悄悄把「凯撒有野心」从既定事实降格为「布鲁图斯的一面之词」，为后文举证反驳埋下伏笔",
+        "表示安东尼完全同意凯撒犯了重罪，不再需要任何讨论",
+        "说明安东尼不确定布鲁图斯有没有在上一场演讲过",
+        "表示凯撒其实还活着，并没有在刺杀中死去"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 一字千钧的虚拟条件句，表面客气地顺着说「假如真是那样」，暗地里已经把前提打上了大大的问号。",
+        "✗ 紧接着后文他连举三条反证并反问 was this ambition?，可见他绝非同意这一指控。",
+        "✗ 台下群众刚听完布鲁图斯的演说，If it were so 怀疑的是「凯撒是否真有野心」，不是怀疑布鲁图斯是否发过言。",
+        "✗ 紧接着下一行就是 grievously hath Caesar answer'd it（凯撒已惨重偿命），棺材就摆在眼前。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "安东尼举出哪三条具体事实来动摇「凯撒怀有野心」的指控？",
+       "o": [
+        "俘虏赎金全数充入国家国库、见穷人哭泣便随之落泪、在牧神节上三次拒绝王冠",
+        "凯撒曾亲自编写罗马法典、修建剧场、免除贵族税赋",
+        "凯撒从未打过仗、从未离开罗马、从未结交朋友",
+        "凯撒生前指定布鲁图斯继承王位、把私产赠给元老院、宣布解散军队"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 充实国库（公私分明）、为穷人落泪（心怀仁慈）、三拒王冠（不贪王权），三条事实层层逼近听众亲身记忆。",
+        "✗ 原文并未提及编写法典、修剧场或免除贵族税赋，精读必须紧扣文本实证。",
+        "✗ 凯撒正是以军事战功著称的统帅，第一条证据就提到他带回无数俘虏。",
+        "✗ 凯撒的遗嘱内容在后文才揭晓（把私产与园林留给罗马全体市民），而非赠给元老院或指定布鲁图斯。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "声响与节奏：无韵诗、头韵和句法如何放大演说威力",
+     "beats": [
+      {
+       "say": "拆完了安东尼的谋略布局，我们再用耳朵细听一遍他的语言声音——因为同一套道理，用干巴巴的公文写出来，和用莎士比亚的无韵诗念出来，煽动力差着十万八千里。先听第一行：「Friends, RO-mans, COUN-try-men, lend ME your EARS」。开头的 Friends 一个重音先牢牢抓住全场，随后十个音节的五步抑扬格像行军鼓点一样推开。紧接着下一行：「I COME to BUR-y CAE-sar, NOT to PRAISE him」。注意行尾的 him 是多出来的第十一个轻读音节（阴性行尾），把整句的语气轻轻一落，显得谦卑克制，没有咄咄逼人的锋芒。",
+       "note": "开场声音设计：重音 Friends 抓场，十音节稳步推进，第二行阴性行尾制造谦卑克制的错觉。",
+       "ex": [
+        [
+         "I come to bury Caesar, not to praise him.",
+         "我来是为了埋葬凯撒，不是为了赞美他。",
+         "bury 与 praise 构成精准对称反义词，行尾轻落 him 柔化锋芒"
+        ],
+        [
+         "The evil that men do lives after them; / The good is oft interred with their bones;",
+         "人做的恶事身后流传；善事常随枯骨埋葬；",
+         "evil / good、lives / interred 两对反义词整齐对称，像箴言般容易上口"
+        ],
+        [
+         "And grievously hath Caesar answer'd it.",
+         "而凯撒也已惨重地偿付了代价。",
+         "grievous 与 grievously 紧邻回响，把痛惜感悄悄送进听众心里"
+        ]
+       ]
+      },
+      {
+       "say": "再听他怎么用「词序倒装」和「跨行连读」制造悬念。来看第九到第十二行：「Here, under leave of Brutus and the rest— / For Brutus is an honourable man; / So are they all, all honourable men— / Come I to speak in Caesar's funeral.」你看，主语和动词 Come I（早期英语的动主倒装）被硬生生押后到了第四行！中间插进了整整两行破折号里的「赞美插话」。这种把主干吊在半空的延迟句法，让听众在听见「我来发言」之前，先被塞了满耳朵的 honourable men，像提前埋好了一根导火索。",
+       "note": "悬念句法：插语推迟主谓 Come I，让 honourable men 在主干落地前就抢先刻进听众耳朵。",
+       "ex": [
+        [
+         "Here, under leave of Brutus and the rest— ... Come I to speak in Caesar's funeral.",
+         "今天，承蒙布鲁图斯和诸位的准许……我才来到凯撒的葬礼上发言。",
+         "under leave of = 经……许可；Come I 为诗体倒装，强化庄重语感"
+        ],
+        [
+         "So are they all, all honourable men",
+         "他们全都是，全都是正人君子",
+         "all 的紧邻重复（epizeuxis）带着微妙的过度强调，暗藏反讽苗头"
+        ]
+       ]
+      },
+      {
+       "say": "往下读到举证段落时，留意莎士比亚如何用「反问句」把话语权交给台下。第一条证据后，他问：「Did this in Caesar seem ambitious?」；第三条证据后，他把反问压缩成短短三个词：「was this ambition?」；到收尾前，他又连着推出：「You all did love him once, not without cause: / What cause withholds you then, to mourn for him?」你看，前面用双重否定 not without cause（并非没有缘由）勾起旧情，紧接着用一个首尾呼应的顶针词 cause（not without cause -> What cause）追问「那现在又是什么缘由拦着你们哀悼」。台下群众顺着他的问句在心里一答，就已经不知不觉站到了他这边。",
+       "note": "互动推力：短促反问 + 顶针词 cause，把听众从被动旁观者拽成主动点头的人。",
+       "ex": [
+        [
+         "Did this in Caesar seem ambitious? / was this ambition?",
+         "凯撒这样做像是怀有野心吗？/ 这也算野心吗？",
+         "反问越来越短、越来越逼近，节奏步步加速"
+        ],
+        [
+         "You all did love him once, not without cause: / What cause withholds you then, to mourn for him?",
+         "你们曾经全都爱戴他，并非没有缘由：那如今又是什么缘由拦着你们不为他哀悼？",
+         "not without cause 双重否定 + cause 顶针回扣，情感步步紧逼"
+        ]
+       ]
+      },
+      {
+       "say": "除了句法，再听听安东尼怎么玩「辅音声音」。在说「Ambition should be made of sterner stuff」时，sterner stuff 一对清脆冷硬的 /st/ 头韵，听起来真的像冷铁一样硬邦邦的；前面「cried / wept」短促单音节写出穷人与凯撒的柔软共情，紧接着 sterner stuff 突然转硬，把「冷酷野心」和「落泪凯撒」的落差直接演进耳朵里。还有结尾那句「O judgment! thou art fled to brutish beasts」，brutish beasts 两个重重的爆破音 /b/ 连发，念出来像咬牙切齿吐出去一样，顺带把 Brutus 的名字 /br/ 声母狠狠钉进了野兽身上。",
+       "note": "声音修辞：sterner stuff 的 /st/ 写出冷硬，brutish beasts 的 /b/ 爆破音暗咬 Brutus。",
+       "ex": [
+        [
+         "Ambition should be made of sterner stuff:",
+         "野心本该是由更冷硬的材料铸成的：",
+         "sterner stuff 的 /st/ 头韵质感冰冷坚硬"
+        ],
+        [
+         "thou art fled to brutish beasts,",
+         "你已逃到蠢笨的野兽身上去了，",
+         "brutish beasts 的 /b/ 头韵和 Brutus 形成凌厉听觉联想"
+        ]
+       ]
+      },
+      {
+       "say": "把本单元学过的五把钥匙放在一起，你现在已经拥有了一套完整的「莎士比亚精读工具箱」：第一把是「背景与处境」（先看角色站在哪一刻、对谁说）；第二把是「句法拆骨」（跨行连读按标点断句、还原倒装和 hath/art/did 等早期形态）；第三把是「意象与双关」（盯紧同音双关、一词多义和反差词对）；第四把是「文体与节奏」（看无韵诗与散文的切换、听头韵与阴性行尾）；第五把是「演说与舞台」（想象台词落地时的停顿、道具与听众反应）。带着这五把钥匙，你已经可以自己翻开任何一部英文原版莎剧从容开读了。",
+       "note": "莎剧精读五把钥匙：处境 -> 句法 -> 意象双关 -> 文体节奏 -> 舞台与听众。",
+       "ex": [
+        [
+         "When that the poor have cried, Caesar hath wept:",
+         "每当穷人哭泣时，凯撒便随之落泪：",
+         "when that 是早期现代英语的复合引导词，相当于现代的 when"
+        ],
+        [
+         "And I must pause till it come back to me.",
+         "我必须停下来，等它回到我胸口。",
+         "till it come 使用早期虚拟式动词原形 come（现代多写作 comes）"
+        ]
+       ]
+      },
+      {
+       "say": "在语法细节上，这场戏里有三个早期现代英语小机关，提前认清就不会卡壳。第一，第十九行的「When that the poor have cried」里，when that 并不是两个词拼错，而是早期英语常用的「连词 + that」加强结构（如 if that、since that），直接当 when 理解即可。第二，最后一行「till it come back to me」里，主语是单数 it，动词却用原形 come 而不是 comes——这是早期英语在 till、if、lest 引导的时间或条件从句里常用的虚拟式（subjunctive）。第三，第十七行和二十五行里的「did... fill」「did thrice refuse」，这里的 did 不一定表示强烈强调，在莎剧诗行里常用来调节音节数、维持五步抑扬格的平稳节拍。",
+       "note": "三个早期语法小机关：when that (= when)、till it come (虚拟式原形)、did + 动词原形 (调音节)。",
+       "bad": [
+        [
+         "误读：When that the poor have cried = 当那个穷人哭的时候。",
+         "正解：每当穷人们哭泣的时候（the poor 指穷人群体，when that 整体相当于 when）。",
+         "when that 是早期现代英语常见连词结构，that 不作指示代词「那个」。"
+        ],
+        [
+         "误读：till it come back 是莎士比亚忘了加第三人称单数 -s。",
+         "正解：till 引导的未实现时间从句在早期英语中常用虚拟式动词原形 come。",
+         "类似表达如 till death do us part，至今仍留在传统婚礼誓词里。"
+        ],
+        [
+         "误读：Which he did thrice refuse 必须重读 did 表示「他确实三次拒绝了」。",
+         "正解：在早期现代英语无韵诗里，助动词 did 常作为中性过去时变体，用来配齐十音节节拍。",
+         "读出声时重音落在 thrice 和 refuse 上，节奏自然流畅。"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：布鲁图斯的演讲真的写得很差吗？其实一点也不差。布鲁图斯的散文逻辑清晰、句式端庄，刚讲完时罗马民众确实被他彻底折服了。可他犯了两个致命错误：第一，他以为群众的决定是靠冷静推理做出来的，讲完就放心地独自走开，把讲台和群众全部留给了安东尼；第二，他只给了抽象的大词——自由、荣誉、野心——却没给能留存在记忆里的具体画面。安东尼恰恰反其道而行：给你国库的钱箱、凯撒为穷人落的泪、三次推开的王冠，再给你一口摆在眼前的棺材。这场戏四百年来一直被政治学和修辞学奉为教材，正是因为它拍出了「抽象说理」败给「具体画面加节奏共情」的全过程。",
+       "note": "修辞启示：抽象大词容易赢得一时鼓掌，具体画面加上情感节奏才能真正改写人心。",
+       "pause": {
+        "t": "c",
+        "q": "在「When that the poor have cried, Caesar hath wept」和「till it come back to me」这两处早期现代英语用法中，下面哪项解析完全正确？",
+        "o": [
+         "when that 整体相当于现代的 when；till it come 使用了早期英语时间从句里的虚拟式动词原形",
+         "that 修饰 the poor 表示「那个穷人」；come 是印刷厂漏印了字母 s",
+         "when that 表示「在什么地方」；come 是过去分词",
+         "这两句都属于故意写错语法的市井散文"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 早期英语常用「连词 + that」引导从句，也常在 till/if 后用动词原形表尚未实现的虚拟状态。",
+         "✗ the poor 前已有定冠词 the，表示穷人群体，that 不会再作限定词；come 是规范的早期虚拟式。",
+         "✗ when that 指时间而非地点，come 在此作从句谓语动词原形，不是过去分词。",
+         "✗ 安东尼全程说的是典雅严谨的无韵诗，两处都是 16 世纪末标准书面语用法。"
+        ]
+       }
+      },
+      {
+       "say": "最后把声音与语法要点收拢成三句话。第一，无韵诗不是摆设：安东尼靠重音起势、阴性行尾、插语延迟主干和头韵爆破音，把说服力直接送进听众耳朵。第二，认清三个早期英语小机关（when that、虚拟式 till it come、调音节的 did），阅读原版莎剧就能少走弯路。第三，恭喜你走完莎士比亚整个单元——现在你手里有了处境、句法、双关、文体和舞台五把钥匙，可以自信推开四百年前剧场的大门了。",
+       "note": "单元收官：声音节奏 + 早期语法小机关 + 五把精读钥匙，从容步入莎剧原文。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "安东尼在「You all did love him once, not without cause: / What cause withholds you then, to mourn for him?」中，重复使用 cause 一词最主要的效果是什么？",
+       "o": [
+        "用前一句的双重否定勾起群众昔日爱戴凯撒的正当理由，再紧接顶针追问，逼听众直面自己此刻的冷漠与矛盾",
+        "因为安东尼词汇量不够，一时想不出 reason 的同义词",
+        "用来提醒群众记住凯撒生前打赢的某场战役的名称",
+        "把两行无韵诗强行改成押尾韵的双行诗"
+       ],
+       "a": 0,
+       "why": [
+        "✓ not without cause 与 What cause 首尾相接，把群众过去的情感认同直接推成当下的道德追问，极难回避。",
+        "✗ 紧接着下一句他就用到了 judgment 和 reason，这里重复 cause 是高度自觉的顶针修辞。",
+        "✗ cause 在此意为「缘由、理由」，并非某场具体战役的名称。",
+        "✗ 两行末尾分别是 cause 和 him，并不押尾韵，依然是标准的无韵诗。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在「Here, under leave of Brutus and the rest— / For Brutus is an honourable man; / So are they all, all honourable men— / Come I to speak in Caesar's funeral」中，莎士比亚把主干 Come I 押后到第四行，主要制造了什么效果？",
+       "o": [
+        "借破折号插语拉出悬念，让 honourable men 在主干落地前抢先占据听众耳朵，悄然埋下反讽伏笔",
+        "说明安东尼说话结巴，一时找不到主语和动词",
+        "表示中间两行是台下群众插嘴说的话，不是安东尼说的",
+        "说明这一段改成了散文，不再受诗行结构约束"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 延迟主干的掉尾句结构配合两行反复强调「全都是正人君子」，表层恭顺、实则把靶子高高立起。",
+        "✗ 安东尼全程言辞精密、张弛有度，延迟主干是古典演说常用的悬念句法。",
+        "✗ 整段四行都是安东尼一气呵成的无韵诗台词，群众在他停顿之后才开始插话。",
+        "✗ 四行严格保持五步抑扬格断行，属于规范的无韵诗。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "kind": "contrast",
+     "t": "lecture",
+     "title": "回头看整个单元：安东尼的演说与哈姆雷特、麦克白的独白有何不同？",
+     "beats": [
+      {
+       "say": "走到莎士比亚单元的最后一课，我们把这六课读过的三座高峰放在同一张地图上看一眼：第一课的哈姆雷特（《哈姆雷特》3.1）、第二课的麦克白（《麦克白》5.5），还有今天的马克·安东尼（《裘力斯·凯撒》3.2）。三段全都是流传四百年的无韵诗名篇，可它们面对的「听众」完全不同。哈姆雷特和麦克白说的是「独白」（soliloquy）——台上几乎没有倾听对象，他们是在和自己的良心、恐惧与绝望对话；而安东尼说的是「公开演说」（oration），台下站着几百名情绪躁动的罗马平民，他说的每一个词、每一次停顿，都像瞄准镜一样对准群众的心跳。",
+       "note": "体裁对照：独白向内剖开自我（哈姆雷特、麦克白），公开演说向外撬动人心（安东尼）。",
+       "ex": [
+        [
+         "To be, or not to be... / Tomorrow, and tomorrow, and tomorrow...",
+         "生存还是毁灭…… / 明天，又一个明天……",
+         "独白（soliloquy）：向内思辨或宣判，听众主要是角色自己与剧场观众"
+        ],
+        [
+         "Friends, Romans, countrymen, lend me your ears;",
+         "朋友们，罗马人，同胞们，请听我一言；",
+         "公开演说（oration）：向外说服，每句都算准了台下人群的即时反应"
+        ]
+       ]
+      },
+      {
+       "say": "因为对象不同，三段文字里修辞工具的用法也截然不同。哈姆雷特发问，是真在问自己「活着忍受还是反抗」；麦克白一个问号都不用，因为他对人生已经死心；可安东尼的问号（Did this in Caesar seem ambitious? / was this ambition?）根本不是在问自己，而是抛给群众的「反问陷阱」——答案早就写在了问题里，只等台下点头。同样，麦克白用「蜡烛、影子、演员」描绘内心的虚无，安东尼却用「国库、穷人的眼泪、王冠、棺材」把政治冲突拉到群众伸手可及的眼前。",
+       "note": "同工具不同用法：哈姆雷特用问句求索，麦克白弃用问句宣判，安东尼用反问句给听众设局。",
+       "ex": [
+        [
+         "Who would fardels bear...? (《哈姆雷特》3.1)",
+         "谁愿意忍受重担……？",
+         "向内发问，展现思想的挣扎与犹豫"
+        ],
+        [
+         "was this ambition? (《裘力斯·凯撒》3.2)",
+         "这也算野心吗？",
+         "向外反问，引导听众主动推翻对手的指控"
+        ]
+       ]
+      },
+      {
+       "say": "这一课也是从莎士比亚过渡到下一单元《钦定本圣经》和后续演讲名篇的绝佳桥梁。你会发现，安东尼手里玩的那些经典技巧——反复的副歌、具体的意象、三点递进、借情感留白打动听众——在后世林肯、道格拉斯、罗斯福的英语演讲名篇里依然处处可见。学完这一单元，你带走的不只是几句莎士比亚名言，更是一双能听懂英语「言外之意、节奏之骨、说服之术」的耳朵。",
+       "note": "承上启下：安东尼的演说修辞直接连向后世英语散文与经典政治演讲。",
+       "pause": {
+        "t": "c",
+        "q": "对比哈姆雷特、麦克白与安东尼三段无韵诗名篇里的「问句用法」，下面哪一项概括最准确？",
+        "o": [
+         "哈姆雷特多用问句向内思辨权衡，麦克白几乎不用问句直接宣判虚无，安东尼则用反问句向外引导群众推翻对手",
+         "三个人都只用陈述句，从不在台词里使用任何问号",
+         "哈姆雷特用反问煽动罗马群众，安东尼用疑问表达自己不想活了",
+         "三段台词的听众对象和句型目的完全一样，没有任何区别"
+        ],
+        "a": 0,
+        "why": [
+         "✓ 同为无韵诗，问句的有无与方向（向内求索 vs. 零问号死心 vs. 向外设局）精准对应了三种截然不同的心理与戏剧处境。",
+         "✗ 哈姆雷特和安东尼的台词中都有多个核心问句，只有麦克白 5.5 全段没有问号。",
+         "✗ 人物与功能完全颠倒：煽动罗马群众的是安东尼，思辨生死的是哈姆雷特。",
+         "✗ 前两段是向内的内心独白，第三段是向外的政治演说，听众对象与修辞策略截然不同。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "补全安东尼演说中用反讽重复逐步掏空对手信誉的核心副歌句：Yet Brutus says he was ambitious; / And Brutus is an ____ man.",
+     "ans": [
+      "honourable",
+      "honorable"
+     ],
+     "e": "这里填 honourable（美式拼写 honorable 亦可）。安东尼在三条铁证后反复叠加这句表层赞美，配合 For -> But -> Yet -> And, sure 的微调，把正面褒义词一步步磨成刺耳的反讽。回看「步步拆墙：安东尼如何用「顺着说」翻转全场」第 4 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "dict",
+     "say": "Friends, Romans, countrymen, lend me your ears; I come to bury Caesar, not to praise him.",
+     "q": "听读安东尼葬礼演说开场两行无韵诗，准确听写完整英文句子（注意人名大写与标点）。",
+     "ans": [
+      "Friends, Romans, countrymen, lend me your ears; I come to bury Caesar, not to praise him.",
+      "Friends, Romans, countrymen, lend me your ears; I come to bury Caesar, not to praise him"
+     ],
+     "e": "听写要点：Friends 排在最前拉近距离，lend me your ears 是经典借代短语，Caesar 注意拼写（C-a-e-s-a-r），bury 与 praise 构成精准对称反义词。回看「声响与节奏：无韵诗、头韵和句法如何放大演说威力」第 1 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "请把安东尼演说中这句带有冷硬头韵的反讽金句翻译成自然有力的中文：When that the poor have cried, Caesar hath wept: / Ambition should be made of sterner stuff.",
+     "ans": [
+      "每当穷人哭泣时，凯撒便随之落泪：野心本该是由更冷硬的材料铸成的。",
+      "穷人哭泣时，凯撒跟着落泪：野心理应是由更坚硬无情的材料做成的。"
+     ],
+     "e": "翻译时把 when that 按「每当、当……时」处理，hath wept 译作「落泪」，sterner stuff 译出「更冷硬的材料」的质感，就能完整还原凯撒的仁慈与「野心家」标签之间的反差。回看「步步拆墙：安东尼如何用「顺着说」翻转全场」第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "rw",
+     "q": "把下面两句略显平淡的现代英语，模仿安东尼「具体事实 + 短促反问」的演说节奏改写得更有说服力：He shared his winnings with the whole community and refused the highest title three times. That does not look like greed.",
+     "ans": [
+      "He shared his winnings with the whole community; he thrice refused the highest title: was this greed?",
+      "He filled the common coffers with his winnings and thrice refused the highest title: did this seem like greed?"
+     ],
+     "e": "把末尾平铺直叙的否定句改成短促有力的反问（was this greed? / did this seem like greed?），把判断权抛给听众自己点头，立刻就有了莎剧广场演说的推动力。回看「声响与节奏：无韵诗、头韵和句法如何放大演说威力」第 3 段。"
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "n": 2,
+     "q": "请写一篇 300 词以上的英文精读分析短文，深入剖析《裘力斯·凯撒》第三幕第二场安东尼葬礼演说（本课选段）是如何一步步翻转敌对人群情绪的。文章应包含：1) 开场「以退为进」的策略与虚拟语气 If it were so 的作用；2) 三条具体铁证与四次「honourable man」如何配合制造反讽递进；3) 声音节奏（无韵诗、brutish 双关、反问句或结尾停顿）如何完成临门一脚；4) 简短对照本单元前面读过的哈姆雷特或麦克白独白，说明公开演说与内心独白在修辞方向上的差异。",
+     "hints": [
+      "开篇点明处境与破冰策略：hostile crowd, promise not to blame the conspirators, Friends first, If it were so",
+      "中段拆解反讽引擎：three concrete proofs (ransoms, tears for the poor, thrice refusing the crown) vs. the shifting tone of honourable man (For -> But -> Yet -> And, sure)",
+      "分析声音、双关与留白：blank verse momentum, brutish beasts echoing Brutus, the calculated pause (My heart is in the coffin)",
+      "收尾做单元横向对照：oration aimed outward at a crowd vs. Hamlet's or Macbeth's inward soliloquy"
+     ],
+     "model": "In Act 3, Scene 2 of Julius Caesar, Mark Antony steps onto the pulpit facing a hostile Roman crowd that has just cheered Brutus's prose defense of the assassination. Bound by his promise not to attack the conspirators directly, Antony begins by disarming his listeners. Putting \"Friends\" ahead of \"Romans\" and \"countrymen,\" he declares that he comes \"to bury Caesar, not to praise him.\" Yet with a single conditional phrase—\"If it were so\"—he quietly demotes Brutus's claim of Caesar's ambition from settled fact to mere allegation.\n\nFrom that opening crack, Antony builds an unstoppable engine of verbal irony. Rather than debating abstract republican ideals as Brutus did, he offers three concrete, verifiable memories: Caesar filled Rome's public coffers with captives' ransoms, wept when the poor cried, and thrice refused a kingly crown on the Lupercal before the crowd's own eyes. After each proof, Antony strikes the same refrain: \"And Brutus is an honourable man.\" As the conjunctions sharpen from \"For\" to \"But,\" then \"Yet,\" and finally \"And, sure,\" the praise hollows out until \"honourable\" rings like a bitter accusation.\n\nShakespeare amplifies this political reversal through sound, wordplay, and silence. Delivered in pulsing blank verse rather than Brutus's cool prose, the speech accelerates through clipped rhetorical questions such as \"was this ambition?\" and a veiled pun in \"brutish beasts,\" whose opening syllable subtly links Brutus to savagery. Then Antony stops altogether, claiming his heart lies \"in the coffin there with Caesar.\" That brief pause lets grief look unmistakable while giving the crowd room to voice the anger he has planted. Unlike Hamlet's inward questioning or Macbeth's bleak declarations of despair, Antony's rhetoric aims wholly outward—turning poetry, evidence, and silence into an instrument that moves a crowd to mutiny."
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面的清单检查并修改你的 300 词以上英文精读分析，确保文本证据扎实、结构清晰。",
+     "checklist": [
+      "字数是否达到 300 词以上，并且分段清晰（开场策略、铁证与反讽、声音与停顿、单元对照）？",
+      "是否引用了具体的英文原词或短句（如 If it were so、honourable man、thrice refuse、brutish beasts）作为分析依据？",
+      "是否清楚说明了四次 honourable man 的语气是如何一步步反转的，而不只是笼统说「他用了反讽」？",
+      "是否在结尾自然对照了哈姆雷特或麦克白的独白，点出公开演说与内心独白的修辞差异？"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "纵观《裘力斯·凯撒》3.2 安东尼的整段葬礼演说，他之所以能彻底推翻布鲁图斯刚刚赢得的民心，最核心的综合原因是什么？",
+     "o": [
+      "以守规矩的谦卑姿态破冰，用三条具体可感的铁证一步步反讽掏空对手信誉，并借无韵诗节奏、反问与情感停顿点燃群众共鸣",
+      "靠一上台就大声辱骂布鲁图斯并威逼群众立刻拿起武器",
+      "靠宣读冗长的罗马法律条文证明刺杀行为程序不合法",
+      "靠完全放弃无韵诗、改用比布鲁图斯更冷静的散文讲大道理"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 破冰姿态、具体证据、副歌反讽、声韵节奏与情感留白环环相扣，构成了英语文学史上最经典的说服范本之一。",
+      "✗ 安东尼全程表面遵守不直接指责刺杀者的承诺，正是这种克制反话才让敌对人群听进了他的每一句话。",
+      "✗ 他几乎不谈抽象法律程序，而是紧扣国库、眼泪、王冠和棺材等鲜活画面直击人心。",
+      "✗ 他全程坚持使用富有节拍推力的无韵诗，正是以此压倒了布鲁图斯冷静克制的散文。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用中文或英文写 3–4 句话回顾整个「莎士比亚」单元：从哈姆雷特与麦克白的独白、双关、无韵诗与散文、词性活用到今天的安东尼演说，哪一把精读钥匙让你以后读英文原版戏剧或演讲时最有底气？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "带着演说家的气场大声朗读安东尼最经典的反讽推进段落，注意在每次「honourable man」上逐次加深微妙的嘲讽，并在最后两行放慢、压低声音停顿：You all did see that on the Lupercal / I thrice presented him a kingly crown, / Which he did thrice refuse: was this ambition? / Yet Brutus says he was ambitious; / And, sure, he is an honourable man. ... Bear with me; / My heart is in the coffin there with Caesar, / And I must pause till it come back to me."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "在《裘力斯·凯撒》3.2 中，安东尼把「Friends, Romans, countrymen」里的 Friends 放在最前面，而前一位演讲者布鲁图斯把「Romans」放在最前面。这个词序差别最主要体现了什么？",
+      "o": [
+       "安东尼先以情感亲近拉拢人心，布鲁图斯则先以公民身份和政治责任呼吁理性",
+       "说明安东尼记错了罗马公民的正式称呼顺序",
+       "说明安东尼只打算对台下认识他的几个私交朋友讲话",
+       "因为 Friends 的音节数比 Romans 长，方便凑满诗行"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 一个先喊「罗马人」讲大义，一个先喊「朋友们」套近乎，开场第一个词就已经定下了理性与共情的胜负伏笔。",
+       "✗ 两位都是精通修辞的罗马政治家，词序安排完全出于各自截然不同的说服策略。",
+       "✗ 安东尼把全场素昧平生的罗马平民统统叫作 Friends，正是为了迅速消融敌意。",
+       "✗ Friends 只有单音节，反而比双音节的 Romans 更短，放在句首是为了重音抓场与情感破冰。"
+      ]
+     },
+     {
+      "t": "f",
+      "q": "补全安东尼演说中用借代（metonymy）请听众专注倾听的经典开场短语：Friends, Romans, countrymen, ____ me your ears.",
+      "ans": [
+       "lend"
+      ],
+      "e": "这里填 lend。lend me your ears 用「把耳朵借给我」代指「请听我一言」，比直白的 listen to me 更有亲切谦逊的戏剧画面感。回看「步步拆墙：安东尼如何用「顺着说」翻转全场」第 1 段。"
+     },
+     {
+      "t": "c",
+      "q": "安东尼说出「O judgment! thou art fled to brutish beasts」时，为什么说 brutish 一词暗藏机锋？",
+      "o": [
+       "brutish 既指「野蛮蠢笨的」，又在读音上谐音暗刺主谋 Brutus，在不违背口头约定的情况下把对手和野兽联系起来",
+       "brutish 是凯撒生前养过的一只猎犬的名字",
+       "brutish 在这里表示「高贵典雅的」，用来赞美罗马元老院",
+       "brutish 是早期英语里「勇敢的」拼写形式"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 借助头韵爆破音 /b/ 和名字谐音，安东尼在表面严守禁令的同时给布鲁图斯贴上了冷酷无理的标签。",
+       "✗ 剧中并无此猎犬情节，brutish 是形容词，意为「兽性的、粗野无理的」。",
+       "✗ brutish 带有鲜明贬义，与高贵典雅正好相反。",
+       "✗ 它的词根来自 brute（野兽），意为野蛮蠢笨，与勇敢无关。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "在安东尼的演说里，下面哪一条早期现代英语语法解析是正确的？",
+      "o": [
+       "「When that the poor have cried」中的 when that 相当于现代英语的 when，「till it come back」中的 come 是早期时间从句的虚拟式动词原形",
+       "「hath wept」表示将来时态，意思是「将来一定会哭泣」",
+       "「Come I to speak」是语法错误，因为莎剧里绝不允许动主倒装",
+       "「interred」的意思是「互相谈论」，和埋葬无关"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 认识 when that 复合连词和 till 后接虚拟式原形，是读懂早期现代英语诗文而不误判语法的实用基本功。",
+       "✗ hath 是 has 的早期形式，hath wept 是现在完成时，并不是将来时。",
+       "✗ 动主倒装（Come I）在无韵诗里极为常见，既调节轻重节拍，也增强庄重感。",
+       "✗ interred 来自动词 inter（埋葬、安葬），与前面的 bury 和后面的 bones 直接呼应。"
+      ]
+     },
+     {
+      "t": "tr",
+      "q": "请把安东尼演说结尾处打动全场的这句名言翻译成自然动人的中文：My heart is in the coffin there with Caesar, / And I must pause till it come back to me.",
+      "ans": [
+       "我的心就在那口棺材里，与凯撒同在，我必须停下来，等它回到我胸口。",
+       "我的心此刻正留在那边棺材里陪伴凯撒，我必须暂停片刻，等它回到我身上。"
+      ],
+      "e": "翻译时保留 there 指向台上灵柩的现场感，以及 pause（停顿）带来的情感留白，就能还原安东尼以悲痛沉默引爆群众共鸣的瞬间。回看「步步拆墙：安东尼如何用「顺着说」翻转全场」第 5 段。"
+     },
+     {
+      "t": "c",
+      "q": "回顾整个「莎士比亚」单元，下面哪一套阅读步骤最适合用来拆解一段从未见过的英文原版莎剧台词？",
+      "o": [
+       "先看排版辨诗/散文并了解剧情处境，再按标点拆跨行句法与早期词形，接着查双关、词性活用与意象链，最后念出声感受节奏与舞台停顿",
+       "先逐词查现代词典第一条释义，把所有比喻和双关全部删掉，再按换行符每行强行断句",
+       "跳过英文原文，只看中文故事梗概就能掌握全部语言技巧",
+       "只背诵剧中的人名和幕次编号，不需要分析句型和文体"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 这套由表及里、从排版处境到句法双关再到声音舞台的五步法，整合了本单元全部六课的核心能力。",
+       "✗ 强行按换行断句和只查现代第一释义，恰恰是读莎剧最容易踩空的几大误区。",
+       "✗ 故事梗概会丢失同音双关、诗散文切换和无韵诗节奏等最核心的语言艺术。",
+       "✗ 记忆人名幕次无法提升真正的英文原文精读与赏析能力。"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
