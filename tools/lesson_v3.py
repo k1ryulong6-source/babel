@@ -8,6 +8,10 @@ EMPTY_WHY = re.compile(r"^\s*(对|不对|错|正确|错误)[。.！!]?\s*$")
 QTYPES = {"c", "f", "tr", "rw", "dict", "o", "free", "write", "revise"}
 
 
+POSWARN = []
+POSREF = re.compile(r"选项\s*[A-Da-d①-④1-4]|[A-D]\s*项|选\s*[A-D](?![a-z])|第\s*[一二三四1-4]\s*个选项")
+
+
 def zh_len(s):
     return len(re.findall(r"[\u4e00-\u9fff]", s or ""))
 
@@ -21,6 +25,8 @@ def check_q(q, where, errs):
         if len(q.get("why", [])) != len(q.get("o", [])):
             errs.append(f"{where}: why 条数和选项数不同")
         for w in q.get("why", []):
+            if isinstance(w, str) and POSREF.search(w):
+                POSWARN.append(f"{where}: 解析里写了选项位置「{POSREF.search(w).group(0)}」——app 会打乱选项，直接引用选项内容")
             if EMPTY_WHY.match(w) or zh_len(w) < 6:
                 errs.append(f"{where}: 空解析「{w}」——要说为什么")
     if t in ("f", "tr", "rw") and zh_len(q.get("e", "")) < 6:
@@ -45,6 +51,13 @@ def check_lesson(L):
     lectures = [s for s in steps if s.get("t") == "lecture"]
     if not lectures:
         errs.append(f"{lid}: 没有 lecture")
+    for c in L.get("core", []):
+        if isinstance(c, list) and c:
+            c = c[0]
+        elif isinstance(c, dict):
+            c = c.get("w") or c.get("es") or c.get("en") or c.get("ja") or ""
+        if not isinstance(c, str) or len(c.split()) > 4 or re.search(r"[.?!¿¡,，。：:；;（(]", c):
+            warns.append(f"{lid}: core「{c}」不是单词或词组（core 只放词，整句和语法说明放讲解里）")
     qcount, express, lec_chars, ex_total = 0, 0, 0, 0
     for s in steps:
         w = f"{lid}/{s.get('id')}"
@@ -151,6 +164,8 @@ def check_lesson(L):
         warns.append(f"{lid}: 估时 {total:.0f} 分，不在 24–32")
     if ratio < 0.4:
         errs.append(f"{lid}: 讲课只占 {ratio:.0%}，要 ≥40%")
+    warns.extend(POSWARN)
+    POSWARN.clear()
     return errs, warns
 
 
