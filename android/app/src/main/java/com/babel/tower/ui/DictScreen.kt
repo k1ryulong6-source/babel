@@ -81,7 +81,7 @@ fun DictScreen(model: AppModel, onBack: () -> Unit, initial: String = "") {
                 }
                 Spacer(Modifier.height(up(4)))
                 LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = up(3))) {
-                    items(results.orEmpty(), key = { it.word }) { e -> Entry(e) { model.speaker.say(e.word, lang) } }
+                    items(results.orEmpty(), key = { it.word }) { e -> Entry(e) { model.sayWord(e.word, e.reading, lang) } }
                     if (results == null) item { Text("正在打开词库…", style = pixelStyle(13f, C.Sub), modifier = Modifier.padding(up(8))) }
                 }
             }

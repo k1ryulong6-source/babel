@@ -14,7 +14,7 @@ data class Page(val step: Step, val again: Boolean = false) {
     val key get() = if (again) "!" + step.id else step.id
 }
 
-/** Where the learner is in a lesson. Immutable; every change goes through [LessonFlow]. Saved with [save] at each step. */
+/** Where the learner is in a lesson. Immutable; every change goes through [LessonFlow]. Saved with [LessonFlow.save] at each step. */
 data class LessonState(
     val page: Int = 0,
     /** Lecture step id → beats shown so far. */
@@ -30,13 +30,14 @@ data class LessonState(
     val ticks: Map<String, Set<Int>> = emptyMap(),
     val seconds: Int = 0,
 ) {
-    fun save(): String {
+    /** [mark]: what tells whether a question is still the same one when this is read back. */
+    internal fun save(mark: (String) -> Int): String {
         fun ans(a: Answer) = JsonArray(listOf(JsonPrimitive(a.choice), JsonPrimitive(a.text), JsonArray(a.blanks.map(::JsonPrimitive)), JsonArray(a.order.map { JsonPrimitive(it) })))
-        fun giv(g: Given) = JsonArray(listOf(ans(g.answer), JsonPrimitive(g.tries), g.first?.let(::JsonPrimitive) ?: JsonNull, g.verdict.ok?.let(::JsonPrimitive) ?: JsonNull))
+        fun giv(key: String, g: Given) = JsonArray(listOf(ans(g.answer), JsonPrimitive(g.tries), g.first?.let(::JsonPrimitive) ?: JsonNull, g.verdict.ok?.let(::JsonPrimitive) ?: JsonNull, JsonPrimitive(mark(key))))
         return JsonObject(mapOf(
             "page" to JsonPrimitive(page), "sec" to JsonPrimitive(seconds),
             "beats" to JsonObject(beats.mapValues { JsonPrimitive(it.value) }), "chk" to JsonArray(checking.map(::JsonPrimitive)),
-            "given" to JsonObject(given.mapValues { giv(it.value) }), "earlier" to JsonObject(earlier.mapValues { giv(it.value) }),
+            "given" to JsonObject(given.mapValues { giv(it.key, it.value) }), "earlier" to JsonObject(earlier.mapValues { giv(it.key, it.value) }),
             "drafts" to JsonObject(drafts.mapValues { ans(it.value) }), "ticks" to JsonObject(ticks.mapValues { (_, t) -> JsonArray(t.map { JsonPrimitive(it) }) }),
         )).toString()
     }
@@ -59,9 +60,9 @@ data class LessonResult(val right: Int, val total: Int, val seconds: Int, val go
 
 /**
  * The rules of going through one lesson: what comes next, what blocks, what is asked again. Holds no state itself.
- * [exitOnly]: the short test for a lesson the learner says they already know.
+ * [exitOnly]: the short test for a lesson the learner says they already know. [kana]: see [Grader.grade].
  */
-class LessonFlow(val lesson: LessonDoc, val exitOnly: Boolean = false) {
+class LessonFlow(val lesson: LessonDoc, val exitOnly: Boolean = false, private val kana: Kana = Kana.NONE) {
     private val lang = lesson.lang
     private val base: List<Page> = lesson.steps.let { all ->
         if (!exitOnly) all else all.filter { it.section == "exit" }.ifEmpty { all.filterIsInstance<Step.Ask>().takeLast(5) }
@@ -130,7 +131,7 @@ class LessonFlow(val lesson: LessonDoc, val exitOnly: Boolean = false) {
     fun answer(s: LessonState, key: String, a: Answer? = s.drafts[key]): LessonState {
         val q = open(s)[key] ?: return s
         if (key in s.given || a == null || !a.given(q)) return s
-        val v = Grader.grade(q, a, lang)
+        val v = Grader.grade(q, a, lang, kana)
         val before = s.earlier[key]
         return s.copy(given = s.given + (key to Given(a, v, (before?.tries ?: 0) + 1, if (before != null) before.first else v.ok)), drafts = s.drafts - key)
     }
@@ -185,22 +186,31 @@ class LessonFlow(val lesson: LessonDoc, val exitOnly: Boolean = false) {
             all.filter { !it.second }.map { it.first })
     }
 
-    /** Back from [LessonState.save]; anything that no longer fits the lesson is dropped. */
-    fun restore(text: String): LessonState = runCatching {
-        val o = Json.parseToJsonElement(text) as JsonObject
-        fun ans(e: Any?): Answer = (e as JsonArray).let { a -> Answer(a[0].str()!!.toInt(), a[1].str().orEmpty(), positional(a[2]), (a[3] as JsonArray).map { it.str()!!.toInt() }) }
-        val questions = base.flatMap { p ->
+    /** Every question of the lesson by key, the repeated ones too. */
+    private val questions: Map<String, Question> by lazy {
+        base.flatMap { p ->
             when (val st = p.step) {
                 is Step.Ask -> listOf(st.id to st.question, "!${st.id}" to st.question)
                 is Step.Lecture -> st.checks.mapIndexed { i, q -> "${st.id}/c$i" to q } + st.beats.mapIndexedNotNull { i, b -> b.pause?.let { "${st.id}/p$i" to it } }
                 else -> emptyList()
             }
         }.toMap()
+    }
+
+    private fun mark(key: String) = questions[key]?.let { (it.text + it.options + it.pieces + it.blanks).hashCode() } ?: 0
+
+    fun save(s: LessonState): String = s.save(::mark)
+
+    /** Back from [save]. What no longer fits the lesson is dropped: an update of the course may have changed a question since. */
+    fun restore(text: String): LessonState = runCatching {
+        val o = Json.parseToJsonElement(text) as JsonObject
+        fun ans(e: Any?): Answer = (e as JsonArray).let { a -> Answer(a[0].str()!!.toInt(), a[1].str().orEmpty(), positional(a[2]), (a[3] as JsonArray).map { it.str()!!.toInt() }) }
         fun givens(name: String) = o.obj(name).orEmpty().mapNotNull { (k, v) ->
             val q = questions[k] ?: return@mapNotNull null
             val a = v as JsonArray
+            if (a.getOrNull(4)?.str()?.toInt()?.let { it != mark(k) } == true) return@mapNotNull null
             val answer = ans(a[0]).takeIf { it.given(q) } ?: return@mapNotNull null
-            k to Given(answer, Grader.grade(q, answer, lang).copy(ok = a[3].str()?.toBoolean()), a[1].str()!!.toInt(), a[2].str()?.toBoolean())
+            k to Given(answer, Grader.grade(q, answer, lang, kana).copy(ok = a[3].str()?.toBoolean()), a[1].str()!!.toInt(), a[2].str()?.toBoolean())
         }.toMap()
         val s = LessonState(
             beats = o.obj("beats").orEmpty().mapValues { it.value.str()!!.toInt() }, checking = o["chk"].strList().toSet(),

@@ -44,9 +44,13 @@ import androidx.compose.ui.Modifier
 import com.babel.tower.data.CourseIndex
 import com.babel.tower.data.CourseRepository
 import com.babel.tower.data.Dictionary
+import com.babel.core.Ask
+import com.babel.core.Kana
 import com.babel.core.LessonDoc
 import com.babel.core.LessonResult
 import com.babel.core.Question
+import com.babel.core.byEar
+import com.babel.core.unheard
 import com.babel.tower.data.ContentDb
 import com.babel.tower.data.LessonSession
 import com.babel.tower.data.Recall
@@ -54,6 +58,7 @@ import com.babel.tower.data.ReviewCard
 import com.babel.tower.data.Progress
 import com.babel.tower.data.Speaker
 import com.babel.tower.data.UnitInfo
+import com.babel.tower.data.WordItem
 import kotlin.math.max
 
 /** Everything the screens work with; lives as long as the app is on screen, also through rotations. */
@@ -103,6 +108,8 @@ class AppModel(context: Context) : ViewModel() {
             progress.carryOver(repo.moved()) { size[it] ?: 0 }
             index = i
             problem = null
+            dict.loadHomographs()
+            progress.refreshCards(content.version) { from, cards -> currentCards(from, cards) }
         } catch (e: java.io.IOException) {
             android.util.Log.e("babel", "course not unpacked", e)
             problem = "课程没能解包，多半是手机空间不够。腾出 100 MB 后重新打开就好，学习记录不受影响。"
@@ -137,26 +144,44 @@ class AppModel(context: Context) : ViewModel() {
     /** The review cards for a finished lesson: its core words, which bring their meaning along. */
     fun cardsFor(l: LessonDoc): List<ReviewCard> = l.words.map { progress.newCard(l.lang, it.word, l.id, it.reading, it.zh, it.example, it.exampleZh) }
 
+    /** What cards made [from] a lesson or a word book would say if they were made now. */
+    private suspend fun currentCards(from: String, cards: List<ReviewCard>): List<ReviewCard> {
+        val lang = cards.first().lang
+        if (from.startsWith("book:")) return dict.lookup(lang, cards.map { it.word }).map { WordItem.of(it) }.map { progress.newCard(lang, it.word, from, it.reading, it.meaning, it.example, it.exampleZh) }
+        val words = cards.mapTo(HashSet()) { it.word }
+        return if (from.startsWith("$lang.")) repo.lesson(from)?.let(::cardsFor).orEmpty().filter { it.word in words } else emptyList()
+    }
+
+    /** No voice on the phone for [lang]: what has to be heard isn't asked. */
+    private fun mute(lang: String) = speaker.speaks(lang) == false
+
+    /** The ways a word can be asked on this phone. */
+    fun asks(lang: String): Set<Ask> = setOfNotNull(Ask.Meaning, Ask.Word, Ask.Listen.takeIf { !mute(lang) })
+
+    /** Reads a single word aloud. */
+    fun sayWord(word: String, reading: String, lang: String) = speaker.say(dict.spoken(lang, word, reading), lang)
+
     /** Starts [l], or goes on where it was left. */
-    fun begin(l: LessonDoc, exitOnly: Boolean = false) = LessonSession(l, progress, exitOnly).also { session = it }
+    fun begin(l: LessonDoc, exitOnly: Boolean = false) =
+        LessonSession(if (mute(l.lang)) l.unheard() else l, progress, exitOnly, kana = dict.kana).also { session = it }
 
     /** Questions of earlier lessons that are due again, about a dozen at a time; null when there are none. */
     suspend fun recall(lang: String = progress.lang): RecallSession? {
         val parts = ArrayList<Pair<Recall, List<Question>>>()
         for (r in progress.dueRecalls(lang)) {
             if (parts.sumOf { it.second.size } >= 10) break
-            val q = repo.review(r.lesson, r.round)
+            val q = repo.review(r.lesson, r.round).filterNot { it.byEar && mute(lang) }
             if (q.isEmpty()) progress.drop(r) else parts += r to q
         }
-        return if (parts.isEmpty()) null else RecallSession(progress, lang, parts).also { session = it.session }
+        return if (parts.isEmpty()) null else RecallSession(progress, lang, parts, dict.kana).also { session = it.session }
     }
 
     private companion object { const val IDLE = 180_000L }
 }
 
 /** A round of old lesson questions; [finish] books the result with each lesson they came from. */
-class RecallSession(private val progress: Progress, lang: String, private val parts: List<Pair<Recall, List<Question>>>) {
-    val session = LessonSession.recall(lang, parts.flatMap { it.second }, progress)
+class RecallSession(private val progress: Progress, lang: String, private val parts: List<Pair<Recall, List<Question>>>, kana: Kana = Kana.NONE) {
+    val session = LessonSession.recall(lang, parts.flatMap { it.second }, progress, kana)
     fun finish() {
         var i = 0
         for ((r, qs) in parts) {

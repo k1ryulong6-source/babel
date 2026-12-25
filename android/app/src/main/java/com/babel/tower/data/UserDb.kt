@@ -5,6 +5,10 @@ import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import android.util.Log
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonNull
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
@@ -45,6 +49,37 @@ class UserDb(context: Context) : SQLiteOpenHelper(context.applicationContext, "b
 
     /** Waits until everything asked for so far is on disk. */
     fun flush() { writer.submit {}.get(5, TimeUnit.SECONDS) }
+
+    private val tables get() = all("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' AND name<>'android_metadata'") { it.getString(0) }
+
+    /** Every row of every table, for a backup: table → {"cols": […], "rows": [[…]…]}. */
+    fun dump(): JsonObject = inTransaction { db ->
+        JsonObject(tables.associateWith { t ->
+            db.rawQuery("SELECT * FROM $t", null).use { c ->
+                val rows = ArrayList<JsonArray>(c.count)
+                while (c.moveToNext()) rows += JsonArray(c.columnNames.indices.map { i ->
+                    when (c.getType(i)) { Cursor.FIELD_TYPE_NULL -> JsonNull; Cursor.FIELD_TYPE_INTEGER -> JsonPrimitive(c.getLong(i)); Cursor.FIELD_TYPE_FLOAT -> JsonPrimitive(c.getDouble(i)); else -> JsonPrimitive(c.getString(i)) }
+                })
+                JsonObject(mapOf("cols" to JsonArray(c.columnNames.map(::JsonPrimitive)), "rows" to JsonArray(rows)))
+            }
+        })
+    }
+
+    /** Puts a [dump] in the place of what is here, all of it or, if anything goes wrong, nothing. */
+    fun load(dump: JsonObject) = inTransaction { db ->
+        for (t in tables) {
+            db.execSQL("DELETE FROM $t")
+            val o = dump[t] as? JsonObject ?: continue
+            val here = db.rawQuery("SELECT * FROM $t LIMIT 0", null).use { it.columnNames.toSet() }
+            // columns this version doesn't know are left out; ones it has more take their default
+            val cols = (o["cols"] as JsonArray).map { (it as JsonPrimitive).content }.withIndex().filter { it.value in here }
+            val sql = "INSERT INTO $t(${cols.joinToString(",") { it.value }}) VALUES(${cols.joinToString(",") { "?" }})"
+            for (r in o["rows"] as JsonArray) db.execSQL(sql, cols.map { (i, _) ->
+                val v = (r as JsonArray)[i] as JsonPrimitive
+                when { v is JsonNull -> null; v.isString -> v.content; else -> v.content.toLongOrNull() ?: v.content.toDouble() }
+            }.toTypedArray())
+        }
+    }
 
     private companion object {
         // word.due and the like are epoch days; review.at is milliseconds

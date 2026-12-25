@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from content import lexicon, normalize  # noqa: E402
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 SCHEMA = """
 CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL) WITHOUT ROWID;
@@ -38,6 +38,8 @@ CREATE TABLE dict(lang TEXT NOT NULL, word TEXT NOT NULL, reading TEXT NOT NULL,
 CREATE TABLE form(lang TEXT NOT NULL, form TEXT NOT NULL, base TEXT NOT NULL, why TEXT NOT NULL, PRIMARY KEY(lang, form, base)) WITHOUT ROWID;
 CREATE TABLE phrase(lang TEXT NOT NULL, head TEXT NOT NULL, pattern TEXT NOT NULL, base TEXT NOT NULL, zh TEXT NOT NULL,
   bends INTEGER NOT NULL, col INTEGER NOT NULL, PRIMARY KEY(lang, head, pattern)) WITHOUT ROWID;
+CREATE TABLE kana(run TEXT PRIMARY KEY, readings TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE homograph(word TEXT PRIMARY KEY) WITHOUT ROWID;
 CREATE TABLE migrate(old TEXT NOT NULL, ord INTEGER NOT NULL, new TEXT NOT NULL, PRIMARY KEY(old, ord)) WITHOUT ROWID;
 CREATE TABLE blob(name TEXT NOT NULL, part INTEGER NOT NULL, data BLOB NOT NULL, PRIMARY KEY(name, part));
 """
@@ -130,13 +132,15 @@ def write(out, lex, stages, units, lessons):
     fill("dict", lex.dict_rows())
     fill("form", lex.form_rows())
     fill("phrase", lex.phrase_rows())
+    fill("kana", lex.kana_rows())
+    fill("homograph", lex.homograph_rows())
     data = lex.ja_index()
     # Android 的游标一行放不下 2MB，大块数据切开存
     fill("blob", (("ja.index", i, data[o:o + 500_000]) for i, o in enumerate(range(0, len(data), 500_000))))
     db.commit()
     # 版本号 = 内容的哈希：内容没变就不必在手机上重新解包
     h = hashlib.sha256()
-    for t in ("stage", "unit", "lesson", "lex", "book", "dict", "form", "phrase", "migrate", "blob"):
+    for t in ("stage", "unit", "lesson", "lex", "book", "dict", "form", "phrase", "kana", "homograph", "migrate", "blob"):
         for row in db.execute(f"SELECT * FROM {t}"):
             h.update(repr(row).encode())
     fill("meta", [("schema", str(SCHEMA_VERSION)), ("version", h.hexdigest()[:16])])

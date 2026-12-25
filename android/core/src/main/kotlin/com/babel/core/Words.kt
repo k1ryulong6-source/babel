@@ -18,7 +18,7 @@ data class WordQuiz(val word: QuizWord, val ask: Ask, val options: List<String>,
 
 object WordQuizzer {
     /** Weak words are recognised, stronger ones recalled. [allowed]: what the screen (or a muted phone) can show. */
-    fun ask(m: Memory?, allowed: Set<Ask> = setOf(Ask.Meaning, Ask.Word)): Ask {
+    fun ask(m: Memory?, allowed: Set<Ask> = setOf(Ask.Meaning, Ask.Word), word: String = ""): Ask {
         val s = m?.stability ?: 0.0
         val want = when {
             s < 4 -> listOf(Ask.Meaning)
@@ -26,7 +26,7 @@ object WordQuizzer {
             s < 40 -> listOf(Ask.Listen, Ask.Word, Ask.Meaning)
             else -> listOf(Ask.Spell, Ask.Listen, Ask.Word, Ask.Meaning)
         }
-        return want.firstOrNull { it in allowed } ?: allowed.first()
+        return want.firstOrNull { it in allowed && (it != Ask.Spell || writable(word)) } ?: allowed.first()
     }
 
     /**
@@ -54,11 +54,33 @@ object WordQuizzer {
     }
 
     /** 送信；发送 → {送信, 发送} */
-    private fun senses(m: String) = m.split('；', ';', '，', ',', '、', '…').map { it.replace(Regex("（.*?）|\\(.*?\\)"), "").trim() }.filter { it.isNotEmpty() }.toSet()
+    private fun senses(m: String) = m.split('；', ';', '，', ',', '、', '…').map { it.replace(BRACKETS, "").trim() }.filter { it.isNotEmpty() }.toSet()
 
-    /** A spelled answer, judged like a fill-in; the reading counts too in Japanese. */
-    fun spelled(w: QuizWord, text: String, lang: String): Verdict =
-        Grader.grade(Question("", QType.Fill, "", answers = listOfNotNull(w.word, w.reading.takeIf { lang == "ja" && it.isNotEmpty() })), Answer(text = text), lang)
+    /** Short enough to be asked for in writing, and one thing to write: not 「no … nada / ningún」. */
+    private fun writable(word: String) = word.length <= 24 && word.split(' ').size <= 3 && word.none { it in "/／…〜～+" } && "..." !in word
+
+    /**
+     * Help with a word to be written: its first letter and a ring for each of the others (たべる → た○○). Several words
+     * can have the meaning on show; only one of them fits this too.
+     */
+    fun clue(w: QuizWord, lang: String): String {
+        var first = true
+        return forms(w, lang).last().map { c -> if (!c.isLetterOrDigit() && c != 'ー') { if (c == ' ') first = true; c } else if (first) { first = false; c } else '○' }.joinToString("")
+    }
+
+    /** What can be written for [w], the form a clue is given for last: without brackets or article; in Japanese also in kana. */
+    private fun forms(w: QuizWord, lang: String): List<String> {
+        val bare = w.word.replace(BRACKETS, "").trim()
+        val open = w.word.filter { it !in "（）()" }.replace(" ", if (lang == "ja") "" else " ").trim()
+        val short = when (lang) { "es" -> bare.replace(Regex("^(el|la|los|las|un|una) "), ""); "en" -> bare.replace(Regex("^(to|a|an|the) "), ""); else -> bare }
+        val kana = w.reading.split('・', '／', '/', '、', ',').map { it.trim() }.filter { lang == "ja" && it.isNotEmpty() }
+        return (listOf(w.word, open, bare, short) + kana.reversed()).filter { it.isNotEmpty() }
+    }
+
+    private val BRACKETS = Regex("（.*?）|\\(.*?\\)")
+
+    /** A spelled answer, judged like a fill-in. [Verdict.close]: a letter or an accent off. */
+    fun spelled(w: QuizWord, text: String, lang: String): Verdict = Grader.grade(Question("", QType.Fill, "", answers = forms(w, lang)), Answer(text = text), lang)
 }
 
 object ReviewOrder {

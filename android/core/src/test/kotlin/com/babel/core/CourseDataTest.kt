@@ -40,7 +40,7 @@ class CourseDataTest {
                     }
                     if (asked != r.getInt(3)) bad += "$id asked $asked of ${r.getInt(3)}"
                     questions += asked
-                    if (flow.restore(s.save()) != s) bad += "$id doesn't survive saving"
+                    if (flow.restore(flow.save(s)) != s) bad += "$id doesn't survive saving"
                     for ((w, qs) in CourseJson.review(String(unpack(r.getBytes(5))))) for (q in qs) {
                         questions++
                         if (q.type.closed && Grader.grade(q, answerTo(q), l.lang).ok != true) bad += "$id/$w/${q.id} rejects its own answer"

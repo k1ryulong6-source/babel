@@ -2,10 +2,12 @@ package com.babel.tower.data
 
 import android.database.Cursor
 import com.babel.core.JapaneseText
+import com.babel.core.Kana
 import com.babel.core.Latin
 import com.babel.core.Phrase
 import com.babel.core.PhraseDef
 import com.babel.core.PhraseFinder
+import com.babel.core.Speech
 import com.babel.core.TextMap
 import com.babel.core.WordIndex
 import com.babel.core.rows
@@ -33,6 +35,16 @@ class Dictionary(private val content: ContentDb) {
     private val books = HashMap<String, Map<String, List<String>>>()
     private val phrases = HashMap<String, PhraseFinder>()
     private var japanese: JapaneseText? = null
+    private var homographs: Set<String> = emptySet()
+    private val readings = HashMap<String, List<String>>()
+
+    /** The readings of a run of kanji, for judging answers typed in kana. Called where an answer is handed in; each run is read once. */
+    val kana = Kana { run -> readings.getOrPut(run) { content.one("SELECT readings FROM kana WHERE run=?", run) { it.getString(0).split(' ') }.orEmpty() } }
+
+    suspend fun loadHomographs() { homographs = withContext(Dispatchers.IO) { content.all("SELECT word FROM homograph") { it.getString(0) }.toHashSet() } }
+
+    /** How to have [word] read aloud on its own. */
+    fun spoken(lang: String, word: String, reading: String) = Speech.word(word, reading, lang == "ja" && word in homographs)
 
     /** The word books of a language: book id → words in learning order. */
     suspend fun books(lang: String): Map<String, List<String>> = mutex.withLock {

@@ -7,6 +7,7 @@ import zlib
 LANGS = ("ja", "es", "en")
 LEX_FILES = {"ja": "ja/words.json", "es": "es/words.json", "en": "data/words.json"}
 KANJI = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf々]")
+KANJI_RUN = re.compile(r"([\u4e00-\u9fff\u3400-\u4dbf々〆ヶ]+)")
 TENSES = {"pres": "现在时", "indef": "简单过去时", "imperf": "未完成过去时", "fut": "将来时", "cond": "条件式", "subj": "虚拟现在时"}
 PERSONS = ("yo", "tú", "él", "nosotros", "vosotros", "ellos")
 PARTICLES = {"up", "down", "out", "off", "over", "away", "back", "through", "around", "along", "into", "apart", "aside", "forward"}
@@ -23,6 +24,17 @@ def fnv(s):
     for b in s.encode():
         h = ((h ^ b) * 0x01000193) & 0xFFFFFFFF
     return h
+
+
+def hiragana(s):
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
+
+
+def kanji_readings(word, reading):
+    """(取り扱う, とりあつかう) → [(取, と), (扱, あつか)]；对不上就返回空。"""
+    parts = KANJI_RUN.split(word)
+    m = re.fullmatch("".join("(.+?)" if i % 2 else re.escape(hiragana(p)) for i, p in enumerate(parts)), hiragana(reading))
+    return list(zip(parts[1::2], m.groups())) if m else []
 
 
 def pairs(v):
@@ -60,6 +72,7 @@ class Lexicon:
 
     def ja_dict(self):
         d, z = {}, {}
+        self.jmdict = d
         for i in range(64):
             d.update(self.json(f"ja/d/{i}.json"))
             p = self.root / f"ja/z/{i}.json"
@@ -171,6 +184,36 @@ class Lexicon:
             return re.search(r"(ar|er|ir|ír|arse|erse|irse)$", w) is not None
         e, d = self.lex["en"].get(w), self.dicts["en"].get(w)
         return w == "be" or any(s[0].startswith("v") for s in (e["senses"] if e else [])) or any(s[0] == "v." for s in (d[1] if d else []))
+
+    def common_ja(self):
+        """常用词的（写法, 读音）：JMdict 里标了常用的词条，加上 yomi.txt 的常用词。"""
+        for v in self.jmdict.values():
+            for e in v:
+                if isinstance(e, list) and e[3]:
+                    yield from ((w, r) for w in e[0] for r in e[1])
+        for line in (self.root / "ja/yomi.txt").read_text(encoding="utf-8").splitlines():
+            p = line.split("\t")
+            if len(p) > 3 and p[3]:
+                yield p[0], p[1]
+
+    def kana_rows(self):
+        """汉字段 → 它的读音（空格隔开，常见的在前）。判题时认得「わたし」就是「私」。"""
+        seen = {}
+        for w, r in self.common_ja():
+            for run, kana in kanji_readings(w, r):
+                n = seen.setdefault(run, {})
+                n[kana] = n.get(kana, 0) + 1
+        return [(run, " ".join(sorted(n, key=lambda k: -n[k]))) for run, n in seen.items()]
+
+    def homograph_rows(self):
+        """一个写法有几个常用读音的词（辛い：からい、つらい）：朗读单词时要念给定的读音，不能让语音引擎猜。"""
+        first = {}
+        for v in self.jmdict.values():
+            for e in v:
+                if isinstance(e, list) and e[3] and e[1]:
+                    for w in e[0]:
+                        first.setdefault(w, set()).add(e[1][0])
+        return [(w,) for w, r in first.items() if len(r) > 1]
 
     def ja_index(self):
         """日语分词用的全部词形，按 UTF-16 排序，app 里二分查找（见 core 的 WordIndex）。

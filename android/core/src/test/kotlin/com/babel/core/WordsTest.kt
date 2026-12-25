@@ -74,6 +74,19 @@ class WordsTest {
         assertEquals(Ask.Spell, WordQuizzer.ask(Memory(80.0, 5.0, 0, 80), Ask.entries.toSet()))
     }
 
+    @Test fun wordsAreWritten() {
+        val all = Ask.entries.toSet(); val firm = Memory(80.0, 5.0, 0, 80)
+        assertEquals(Ask.Listen, WordQuizzer.ask(firm, all, "no … nada / ningún"))
+        fun ok(w: QuizWord, text: String, lang: String) = WordQuizzer.spelled(w, text, lang).ok
+        val eat = QuizWord("食べる", "たべる", "吃")
+        assertEquals(listOf(true, true, false), listOf("食べる", "たべる", "のむ").map { ok(eat, it, "ja") }); assertEquals("た○○", WordQuizzer.clue(eat, "ja"))
+        val part = QuizWord("パート (タイム)", "", "临时工")
+        assertEquals(listOf(true, true), listOf("パート", "パートタイム").map { ok(part, it, "ja") })
+        val mail = QuizWord("el buzón de voz", "", "语音信箱")
+        assertEquals(listOf(true, true, false), listOf("el buzón de voz", "Buzón de voz", "buzon de voz").map { ok(mail, it, "es") })
+        assertTrue(WordQuizzer.spelled(mail, "buzon de voz", "es").close); assertEquals("b○○○○ d○ v○○", WordQuizzer.clue(mail, "es"))
+    }
+
     @Test fun streakSurvivesUntilTodayIsOver() {
         assertEquals(3, ReviewOrder.streak(setOf(7, 8, 9), 10)); assertEquals(1, ReviewOrder.streak(setOf(8, 10), 10)); assertEquals(0, ReviewOrder.streak(setOf(7), 10))
     }

@@ -18,8 +18,10 @@ class ContentDb(context: Context) {
 
     val db: SQLiteDatabase by lazy { SQLiteDatabase.openDatabase(unpacked().path, null, SQLiteDatabase.OPEN_READONLY or SQLiteDatabase.NO_LOCALIZED_COLLATORS) }
 
+    /** Changes with every change of the course or the word lists. */
+    val version: String by lazy { app.assets.open("content.version").use { it.readBytes().decodeToString().trim() } }
+
     private fun unpacked(): File {
-        val version = app.assets.open("content.version").use { it.readBytes().decodeToString().trim() }
         val file = File(dir, "$version.db")
         if (file.exists()) return file
         dir.mkdirs()

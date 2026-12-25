@@ -6,6 +6,7 @@ import androidx.compose.runtime.setValue
 import com.babel.core.Answer
 import com.babel.core.Cta
 import com.babel.core.Given
+import com.babel.core.Kana
 import com.babel.core.LessonDoc
 import com.babel.core.LessonFlow
 import com.babel.core.LessonResult
@@ -18,17 +19,17 @@ import com.babel.core.Step
 /**
  * A lesson being taken: [LessonFlow]'s rules with the state a screen shows. The screen draws what this holds and calls
  * its functions; every step is saved, so a lesson left midway goes on where it was.
- * [keep] = false for tests and reviews, which are not resumed.
+ * [keep] = false for tests and reviews, which are not resumed. [kana]: the readings of kanji, for judging.
  */
-class LessonSession(val lesson: LessonDoc, private val progress: Progress, val exitOnly: Boolean = false, private val keep: Boolean = !exitOnly) {
-    val flow = LessonFlow(lesson, exitOnly)
+class LessonSession(val lesson: LessonDoc, private val progress: Progress, val exitOnly: Boolean = false, private val keep: Boolean = !exitOnly, kana: Kana = Kana.NONE) {
+    val flow = LessonFlow(lesson, exitOnly, kana)
     var state by mutableStateOf((if (keep) progress.savedLesson(lesson.id) else null)?.let(flow::restore) ?: LessonState())
         private set
 
     private fun set(s: LessonState) {
         if (s == state) return
         state = s
-        if (keep) progress.saveLesson(lesson.id, flow.progress(s)) { s.save() }
+        if (keep) progress.saveLesson(lesson.id, flow.progress(s)) { flow.save(s) }
     }
 
     val pages: List<Page> get() = flow.pages(state)
@@ -74,8 +75,8 @@ class LessonSession(val lesson: LessonDoc, private val progress: Progress, val e
 
     companion object {
         /** Lesson questions due again, made into a short lesson of their own. */
-        fun recall(lang: String, questions: List<Question>, progress: Progress) = LessonSession(
-            LessonDoc("$lang.review", "旧课回顾", "", emptyList(), questions.mapIndexed { i, q -> Step.Ask("q$i", "retrieve", "回顾", q.copy(id = "q$i")) }), progress, keep = false,
+        fun recall(lang: String, questions: List<Question>, progress: Progress, kana: Kana = Kana.NONE) = LessonSession(
+            LessonDoc("$lang.review", "旧课回顾", "", emptyList(), questions.mapIndexed { i, q -> Step.Ask("q$i", "retrieve", "回顾", q.copy(id = "q$i")) }), progress, keep = false, kana = kana,
         )
 
         /** What a question wants done, for screens without their own words for it. */

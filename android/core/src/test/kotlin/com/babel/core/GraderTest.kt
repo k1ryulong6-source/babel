@@ -51,4 +51,29 @@ class GraderTest {
         assertTrue(Pattern("(", "").met("anything")); assertFalse(Pattern("(", "").hit("anything"))
         assertFalse(Pattern("^\\s*[A-Z]", "大写").met("lina"))
     }
+
+    private val kana = Kana { mapOf("私" to "わたし わたくし", "学生" to "がくせい", "食" to "た く", "橋" to "はし", "箸" to "はし", "十一" to "じゅういち", "時" to "とき じ")[it]?.split(' ').orEmpty() }
+    private fun ja(answer: String, text: String, type: QType = QType.Rewrite, ask: String = "") =
+        Grader.grade(Question("x", type, ask, answers = listOf(answer)), Answer(text = text), "ja", kana).ok
+
+    @Test fun kanjiOrKanaIsTheKeyboardsChoice() {
+        assertEquals(true, ja("私は学生です。", "わたしは学生です")); assertEquals(true, ja("わたしはがくせいです。", "私は学生です"))
+        assertEquals(true, ja("十一時に食べる", "11時にたべる")); assertEquals(true, ja("11時に食べる", "じゅういちじに食べる"))
+        assertEquals(false, ja("橋を渡る", "箸を渡る"))                    // two words that only sound alike
+        assertEquals(false, ja("私は学生です。", "わたしはがくせだ"))
+        assertEquals(false, ja("学生", "がくせい", QType.Fill, "___（填入 2 个汉字）")); assertEquals(false, ja("がくせい", "学生", QType.Fill, "写出「学生」的读音"))
+    }
+
+    @Test fun englishShortFormsNumbersAndSpelling() {
+        fun en(answer: String, text: String, type: QType = QType.Translate, ask: String = "") = Grader.grade(Question("x", type, ask, answers = listOf(answer)), Answer(text = text), "en").ok
+        assertEquals(true, en("I would like some tea.", "I'd like some tea")); assertEquals(true, en("She'd already left.", "She had already left."))
+        assertEquals(true, en("It's been raining.", "It has been raining")); assertEquals(true, en("This is Grace's umbrella.", "this is Grace’s umbrella"))
+        assertEquals(true, en("The train's just left.", "The train has just left.")); assertEquals(true, en("Let's go.", "Let us go"))
+        assertEquals(true, en("We'll wait fifteen minutes.", "We will wait 15 minutes")); assertEquals(true, en("I'm thirty-two.", "I am 32."))
+        assertEquals(true, en("Meet me at 3 p.m.", "Meet me at 3pm")); assertEquals(true, en("My favorite color is gray.", "My favourite colour is grey."))
+        assertEquals(false, en("It's four o'clock.", "It's for o'clock")); assertEquals(false, en("I'd go.", "I'll go."))
+        assertEquals(false, en("fifteen", "15", QType.Fill)); assertEquals(false, en("don't", "do not", QType.Fill, "写出 do not 的缩写"))
+        assertEquals(false, en("My favorite color", "My favourite colour", QType.Rewrite, "把这句改成美式拼写"))
+        assertEquals(true, Grader.grade(q(QType.Rewrite, "Tengo treinta y cinco años."), Answer(text = "tengo 35 años"), "es").ok)
+    }
 }

@@ -88,7 +88,7 @@ fun WordsScreen(model: AppModel, onTab: (Tab) -> Unit, onRecall: () -> Unit = {}
     var bookMenu by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     fun start(extra: Boolean) { scope.launch {
-        session = WordSession.plan(p, model.dict, lang, book, if (extra) 5 else minOf(10, newLeft), repair = !extra, allowed = setOf(Ask.Meaning, Ask.Word, Ask.Listen))
+        session = WordSession.plan(p, model.dict, lang, book, if (extra) 5 else minOf(10, newLeft), repair = !extra, allowed = model.asks(lang))
     } }
 
     val s = session
@@ -257,7 +257,7 @@ private fun ColumnScope.Session(model: AppModel, lang: String, s: WordSession, w
             else -> s.quiz?.let { q -> val w = s.item ?: s.items[0]; androidx.compose.runtime.key(q) {
                 val answered = s.verdict != null
                 val repair = w.card != null
-                LaunchedEffect(q) { if (q.ask == Ask.Listen) { kotlinx.coroutines.delay(350); model.speaker.say(w.word, lang) } }
+                LaunchedEffect(q) { if (q.ask == Ask.Listen) { kotlinx.coroutines.delay(350); model.sayWord(w.word, w.reading, lang) } }
                 Box(Modifier.dropIn(16f) { sfx?.play(Sound.Lay, 0.4f) }.onGloballyPositioned { tablet = it.boundsInRoot() }) {
                     WordTablet(model, lang, w, repair = repair, cracked = repair, reveal = answered, ask = q.ask, healed = s.verdict?.ok == true)
                 }
@@ -323,7 +323,7 @@ private fun WordTablet(model: AppModel, lang: String, w: WordItem, repair: Boole
                     Text(if (repair) "补" else "新", style = pixelStyle(11f, Color.White, shadow = true))
                 }
                 Spacer(Modifier.weight(1f))
-                if (reveal || ask != Ask.Word) SpeakButton { model.speaker.say(w.word, lang) }
+                if (reveal || ask != Ask.Word) SpeakButton { model.sayWord(w.word, w.reading, lang) }
             }
             Column(Modifier.fillMaxWidth().padding(top = up(if (reveal) 0 else 10), bottom = up(4)), horizontalAlignment = Alignment.CenterHorizontally) {
                 if (ask == Ask.Meaning || reveal) Text(w.word, style = pixelStyle(if (w.word.length > 10) 22f else 36f), textAlign = TextAlign.Center)

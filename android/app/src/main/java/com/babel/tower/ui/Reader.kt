@@ -345,7 +345,7 @@ private fun WordCard(model: AppModel, lang: String, surface: String, e: DictEntr
             Text(word, style = pixelStyle(18f))
             Spacer(Modifier.width(up(4)))
             Text(e?.reading.orEmpty(), style = bodyStyle(13f, C.Sub), modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-            SpeakButton { model.speaker.say(word, lang) }
+            SpeakButton { model.sayWord(word, e?.reading.orEmpty(), lang) }
             Spacer(Modifier.width(up(3)))
             CloseKey { close {} }
         }

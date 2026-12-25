@@ -16,6 +16,14 @@ import com.babel.core.WordQuizzer
 /** One word in a session: from a word book (new, [card] = null) or due again. */
 data class WordItem(val word: String, val reading: String, val meaning: String, val pos: String, val example: String, val exampleZh: String, val card: ReviewCard? = null) {
     val quiz get() = QuizWord(word, reading, meaning, pos)
+
+    companion object {
+        /** A new word, as its word book has it. */
+        fun of(e: DictEntry): WordItem {
+            val x = e.examples.firstOrNull()
+            return WordItem(e.word, e.reading, shortMeaning(e.meaning), e.senses.firstOrNull()?.first.orEmpty(), x?.first.orEmpty(), x?.second.orEmpty())
+        }
+    }
 }
 
 /** First sense only, short enough for a button. */
@@ -69,11 +77,18 @@ class WordSession(
         return verdict?.ok == true
     }
 
+    /** Hands in a written word ([Ask.Spell]). */
     fun spell(text: String): Boolean {
         val q = quiz ?: return false
-        if (verdict == null) settle(WordQuizzer.spelled(q.word, text, lang))
+        if (verdict == null && text.isNotBlank()) settle(WordQuizzer.spelled(q.word, text, lang))
         return verdict?.ok == true
     }
+
+    /** What may be shown with a word to be written: 「た○○」. */
+    val clue get() = quiz?.takeIf { it.ask == Ask.Spell }?.let { WordQuizzer.clue(it.word, lang) }.orEmpty()
+
+    /** 「想不起来」 */
+    fun giveUp() { if (quiz != null && verdict == null) settle(Verdict(false)) }
 
     private fun settle(v: Verdict) {
         verdict = v
@@ -82,7 +97,9 @@ class WordSession(
         val first = w.word !in missedWords && w.word !in doneWords
         val ms = clock() - shownAt
         if (w.card != null) {
-            if (first) { progress.grade(w.card, Fsrs.rate(ok, ms, q.options.sumOf { it.length }), q.ask, ms); if (ok) repaired++ }
+            // writing takes longer than picking; a letter or an accent off is remembered, though not well
+            val chars = if (q.ask == Ask.Spell) 60 + 8 * w.word.length else q.options.sumOf { it.length }
+            if (first) { progress.grade(w.card, if (v.close) Rating.Hard else Fsrs.rate(ok, ms, chars), q.ask, ms); if (ok) repaired++ }
         } else if (ok && w.word !in doneWords) save(w, if (first) Rating.Good else Rating.Hard)
         if (ok) { if (w.word !in doneWords) doneWords += w.word } else { if (w.word !in missedWords) missedWords += w.word; queue += w }
     }
@@ -108,7 +125,7 @@ class WordSession(
             return
         }
         item = w
-        quiz = WordQuizzer.quiz(w.quiz, WordQuizzer.ask(w.card?.memory, allowed), pool)
+        quiz = WordQuizzer.quiz(w.quiz, WordQuizzer.ask(w.card?.memory, allowed, w.word), pool)
         shownAt = clock()
     }
 
@@ -128,10 +145,7 @@ class WordSession(
                 val e = lex[c.word] ?: if (c.meaning.isBlank()) dict.find(lang, c.word) else null
                 WordItem(c.word, c.reading, shortMeaning(c.meaning.ifBlank { e?.meaning ?: "（没查到释义）" }), e?.senses?.firstOrNull()?.first.orEmpty(), c.example, c.exampleZh, c)
             }
-            val news = dict.lookup(lang, words.asSequence().filter { it !in known }.take(fresh).toList()).map { e ->
-                val x = e.examples.firstOrNull()
-                WordItem(e.word, e.reading, shortMeaning(e.meaning), e.senses.firstOrNull()?.first.orEmpty(), x?.first.orEmpty(), x?.second.orEmpty())
-            }
+            val news = dict.lookup(lang, words.asSequence().filter { it !in known }.take(fresh).toList()).map { WordItem.of(it) }
             if (repairs.isEmpty() && news.isEmpty()) return null
             // wrong options come from the same level: the current book, and the words already learned
             val pool = dict.lookup(lang, words.shuffled().take(400)).map { it.quizWord() } +

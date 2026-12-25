@@ -27,7 +27,8 @@ data class Answer(val choice: Int = -1, val text: String = "", val blanks: List<
 data class Verdict(val ok: Boolean?, val hint: String = "", val met: List<Boolean> = emptyList(), val close: Boolean = false, val nearest: String = "")
 
 object Grader {
-    fun grade(q: Question, a: Answer, lang: String): Verdict {
+    /** [kana]: the readings of kanji, so that わたし is as good as 私. */
+    fun grade(q: Question, a: Answer, lang: String, kana: Kana = Kana.NONE): Verdict {
         val text = a.line(q)
         if (q.type == QType.Choice) return Verdict(a.choice == q.right, q.why.getOrElse(a.choice) { "" })
         val met = q.needs.map { it.met(plain(text)) }
@@ -40,9 +41,13 @@ object Grader {
             }
             return Verdict(ok, mistake, met)
         }
-        val mine = key(text, q.type, lang)
-        val keys = q.answers.flatMap { x -> readings(x, lang).map { x to key(it, q.type, lang) } }
+        // asked for the short form, "do not" won't do: it is compared like a dictation, as written
+        val exact = Variants.exacting(q)
+        val how = if (exact && q.type != QType.Order) QType.Dictation else q.type
+        val mine = key(text, how, lang)
+        val keys = q.answers.flatMap { x -> readings(x, lang).map { x to key(it, how, lang) } }
         if (keys.any { it.second == mine }) return Verdict(true, met = q.needs.map { true })
+        if (!exact && q.type != QType.Order && q.answers.any { x -> readings(x, lang).any { Variants.same(it, text, q.type, lang, kana) } }) return Verdict(true, met = q.needs.map { true })
         // a sentence of one's own can be right without being on the list, if it makes every point and no known mistake
         val sentence = q.type == QType.Translate || q.type == QType.Rewrite
         if (sentence && q.needs.any { it.readable } && met.all { it } && mistake.isEmpty()) return Verdict(true, met = met)
@@ -67,11 +72,11 @@ object Grader {
         else t.replace(Regex("(?<=\\p{L})'(?=\\p{L})"), "").map { if (it.isLetterOrDigit()) it else ' ' }.joinToString("").trim().replace(Regex(" +"), " ")
     }
 
-    private val SHORT = listOf("won't" to "will not", "can't" to "cannot", "can not" to "cannot", "shan't" to "shall not", "n't" to " not", "'re" to " are", "'ll" to " will", "'ve" to " have", "'m" to " am")
+    private val SHORT = listOf("won't" to "will not", "can't" to "cannot", "can not" to "cannot", "shan't" to "shall not", "n't" to " not", "'re" to " are", "'ll" to " will", "'ve" to " have", "'m" to " am", "let's" to "let us")
     private val IS = Regex("\\b(it|that|he|she|there|here|what|who|where|how|this)'s\\b")
     private fun expand(s: String) = SHORT.fold(s) { a, (x, y) -> a.replace(x, y) }.replace(IS, "$1 is")
 
-    private val RUBY = Regex("([\\u4e00-\\u9fff々〆ヶ]+)[（(]([ぁ-ゖァ-ヺー]+)[）)]")
+    internal val RUBY = Regex("([\\u4e00-\\u9fff々〆ヶ]+)[（(]([ぁ-ゖァ-ヺー]+)[）)]")
 
     /** Japanese answers carry readings, 鞄（かばん）: writing either the kanji or the kana is right. */
     private fun readings(s: String, lang: String): List<String> =

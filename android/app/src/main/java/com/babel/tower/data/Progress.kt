@@ -21,7 +21,7 @@ import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
-import java.time.LocalDate
+import java.time.LocalDateTime
 
 /** One word waiting to be "repaired" (spaced review). Meaning is a snapshot taken when it was learned. */
 data class ReviewCard(
@@ -89,7 +89,7 @@ class Progress(context: Context, private val db: UserDb = UserDb(context)) {
 
     // ----------------------------------------------------------------------------------------------------- settings
 
-    fun today(): Long = LocalDate.now().toEpochDay()
+    fun today(): Long = dayOf(LocalDateTime.now())
 
     fun setLanguage(code: String) { lang = code; put("lang", code) }
 
@@ -243,6 +243,27 @@ class Progress(context: Context, private val db: UserDb = UserDb(context)) {
     private fun SQLiteDatabase.set(key: String, value: String) = execSQL("INSERT OR REPLACE INTO kv(key, value) VALUES(?,?)", arrayOf(key, value))
 
     fun flush() = db.flush()
+
+    /**
+     * Meaning, reading and example were copied onto each card when it was made. After an update of the course ([version])
+     * they are read again with [current], so that a mistake corrected there doesn't live on in the reviews.
+     */
+    suspend fun refreshCards(version: String, current: suspend (from: String, cards: List<ReviewCard>) -> List<ReviewCard>) {
+        if (kv["content"] == version) return
+        val new = cards.groupBy { it.lang to it.lessonId }.flatMap { (from, c) -> current(from.second, c) }.associateBy { it.lang to it.word }
+        val changed = ArrayList<ReviewCard>()
+        cards = cards.map { c ->
+            val n = new[c.lang to c.word] ?: return@map c
+            c.copy(reading = n.reading, meaning = n.meaning, example = n.example, exampleZh = n.exampleZh).also { if (it != c) changed += it }
+        }
+        db.write { d -> changed.forEach { d.put(it) } }
+        put("content", version)
+    }
+
+    companion object {
+        /** A day ends at four in the morning: studying past midnight still belongs to the evening before. */
+        fun dayOf(now: LocalDateTime): Long = now.minusHours(4).toLocalDate().toEpochDay()
+    }
 
     // --------------------------------------------------------------------------------------------- app 0.6 and older
 

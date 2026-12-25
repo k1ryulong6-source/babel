@@ -32,12 +32,12 @@ class SessionTest {
         s = flow.draft(flow.retry(s, "e1"), "e1", Answer(text = "voy")).go(Cta.Check)
         assertEquals(true, s.given["e1"]!!.verdict.ok); assertEquals(2, s.given["e1"]!!.tries)
 
-        val back = flow.restore(s.save())
+        val back = flow.restore(flow.save(s))
         assertEquals(s, back)
 
         s = s.go(Cta.Next)
         assertEquals("!r1", flow.page(s)!!.key)
-        assertEquals("!r1", flow.page(flow.restore(s.save()))!!.key)
+        assertEquals("!r1", flow.page(flow.restore(flow.save(s)))!!.key)
         s = flow.answer(s, "!r1", Answer(choice = 1)).go(Cta.Next)
         s = flow.answer(s, "!e1", Answer(text = "voy"))
         assertEquals(Cta.Finish, flow.cta(s)); assertNull(flow.next(s)); assertEquals(1f, flow.progress(s), 0f)
@@ -62,6 +62,27 @@ class SessionTest {
     @Test fun brokenSaveStartsOver() {
         assertEquals(LessonState(), flow.restore("{oops"))
         assertEquals(LessonState(), flow.restore("""{"page":0,"given":{"gone":[[0,"",[],[]],1,true,true]}}"""))
+    }
+
+    @Test fun aQuestionChangedByAnUpdateIsAskedAgain() {
+        val saved = flow.save(flow.answer(LessonState(), "r1", Answer(choice = 1)))
+        assertEquals(setOf("r1"), flow.restore(saved).given.keys)
+        assertTrue(LessonFlow(CourseJson.lesson(json.replace("\"o\":[\"a\",\"b\"],\"a\":1", "\"o\":[\"b\",\"a\"],\"a\":0"))).restore(saved).given.isEmpty())
+    }
+
+    @Test fun withoutAVoiceNothingHasToBeHeard() {
+        val l = CourseJson.lesson("""{"id":"es.1.1.1","title":"T","steps":[{"t":"dict","id":"a","q":"","say":"hola","a":["hola"]},{"t":"f","id":"b","q":"_","a":["x"]},
+          {"t":"lecture","id":"c","title":"L","beats":[{"say":"1","pause":{"t":"c","q":"?","say":"hola","o":["a","b"],"a":0}}],"check":[{"t":"dict","say":"sí","a":["sí"]},{"t":"f","q":"_","a":["x"]}]}]}""").unheard()
+        assertEquals(listOf("b", "c"), l.steps.map { it.id })
+        l.lectures.single().let { assertNull(it.beats[0].pause); assertEquals(1, it.checks.size) }
+    }
+
+    @Test fun onlyTheSentenceIsReadAloud() {
+        assertEquals("日曜日、映画を見ない？", Speech.text("日曜日（にちようび）、<b>映画（えいが）を　見（み）ない</b>？", "ja"))
+        assertEquals("雀の子を犬君が逃がしつる。", Speech.text("雀の子を犬君が逃がしつる。（つ＝有意动作完了）", "ja"))
+        assertEquals("coffee", Speech.text("coffee /ˈkɑfi/", "en")); assertEquals("He, she had but newly dried.", Speech.text("He/she had but newly dried. (仿写)", "en"))
+        assertEquals("decir, digo", Speech.text("decir → digo", "es")); assertEquals("你好", Speech.text("你好", "en"))
+        assertEquals("つらい", Speech.word("辛い", "つらい", true)); assertEquals("食べる", Speech.word("食べる", "たべる", false))
     }
 
     @Test fun reviseFindsKnownMistakes() = assertTrue(flow.mistakes(flow.lesson.steps[3] as Step.Revise, "es malo") == listOf("h"))
