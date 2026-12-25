@@ -134,7 +134,7 @@
      "a": 0,
      "why": [
       "✓ 安娜说 I'm tired today，肯说老师 He is busy, but he is very kind，和课文完全一致。",
-      "✗ 说 busy 的是李老师，安娜说的是 tired，人和状态对错了。",
+      "✗ busy 说的是李老师，tired 说的是安娜，人和状态对错了。",
       "✗ 安娜是肯的朋友，来自西班牙；李老师的情况文中只提了忙和人好。"
      ],
      "act": "理解",
@@ -424,7 +424,7 @@
        ]
       },
       {
-       "say": "顺带聊聊读音，这能帮你听懂真人说话。在句子里，am、is、are 通常不重读，会弱化得很轻：am 常弱成 /əm/ 甚至只剩 /m/，are 弱成 /ər/，is 直接粘在前面的词尾。所以你耳朵里听到的往往不是字正腔圆的 I am，而是轻快的 I'm；不是 they are，而是短短的 they're。只有特意强调「确实是」的时候，be 才重读，比如别人怀疑你不是学生，你说 I AM a student，意思是「我真的是学生」。",
+       "say": "顺带聊聊读音，这能帮你听懂真人说话。在句子里，am、is、are 通常不重读，会弱化得很轻：am 常弱成 /əm/ 甚至只剩 /m/，are 弱成 /ɚ/，is 直接粘在前面的词尾。所以你耳朵里听到的往往不是字正腔圆的 I am，而是轻快的 I'm；不是 they are，而是短短的 they're。只有特意强调「确实是」的时候，be 才重读，比如别人怀疑你不是学生，你说 I AM a student，意思是「我真的是学生」。",
        "ex": [
         [
          "We're in the same class.",
@@ -707,12 +707,12 @@
         [
          "I am China.",
          "I'm from China.",
-         "China 是国家名，I am China 等于说「我就是中国」；说国籍要用 from 或 Chinese。"
+         "China 是国家名，I am China 等于说「我就是中国」；说来处用 from，说国籍用 Chinese。"
         ]
        ]
       },
       {
-       "say": "提前划清一条边界：be 只和名词、形容词、地方搭档，不往动作词前面凑。比如「我住在东京」是 I live in Tokyo，live 本身就是动词，不能多加 am 说成 I am live in Tokyo；同样，「我在这里工作」是 I work here，也不能写成 I am work here。这类动作句第 6 单元细讲，现在先记一条自查法：一句话里如果已经有了 live、come、work 这样的动作词，就别再加 am、is、are，避免一句话里挤进两个动词。",
+       "say": "提前划清一条边界：现阶段 be 只和名词、形容词、地方搭档，不往 live、work 这种原形动作词前面凑（以后会学 I'm working 这类形式，那时动作词要变形）。比如「我住在东京」是 I live in Tokyo，live 本身就是动词，不能多加 am 说成 I am live in Tokyo；同样，「我在这里工作」是 I work here，也不能写成 I am work here。这类动作句第 6 单元细讲，现在先记一条自查法：一句话里如果已经有了 live、come、work 这样的动作词，就别再加 am、is、are，避免一句话里挤进两个动词。",
        "ex": [
         [
          "I live in Tokyo.",
@@ -1018,8 +1018,8 @@
      ],
      "need": [
       {
-       "re": "(?i)I'm a student",
-       "label": "I am → I'm"
+       "re": "(?i)I'm a student\\b.*\\bI'm from China",
+       "label": "两处 I am → I'm"
       },
       {
        "re": "(?i)you're my friend",
@@ -1057,12 +1057,16 @@
      ],
      "need": [
       {
-       "re": "(?i)Mr\\.? Lee is",
+       "re": "(?i)Mr\\.? (Lee|Li)('s| is)",
        "label": "Mr. Lee is…"
       },
       {
        "re": "(?i)\\bhe('s| is) (very )?busy",
        "label": "He is busy"
+      },
+      {
+       "re": "(?i)\\b(kind|nice)\\b",
+       "label": "人很好：kind / nice"
       }
      ],
      "errs": [
@@ -1091,13 +1095,13 @@
        "label": "用 I'm 或 I am"
       },
       {
-       "re": "(?i)\\bfrom\\b|\\b(happy|tired|busy|hungry)\\b",
+       "re": "(?i)\\bfrom\\b|\\b(happy|tired|busy|hungry|fine|good|great|excited|nervous|cold|sick|sad|sleepy)\\b",
        "label": "③ 说来自哪里或现在的状态"
       }
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看「谁配 am、is、are」第 3 段：I 只配 am，说 I am 或 I'm"
       },
       {
@@ -1211,7 +1215,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看「谁配 am、is、are」第 3 段：I 只配 am，说 I am 或 I'm"
       },
       {
@@ -1279,6 +1283,10 @@
        {
         "re": "(?i)\\bshe('s| is) (very )?tired",
         "label": "She is tired"
+       },
+       {
+        "re": "(?i)('s| is) a nurse\\b",
+        "label": "is a nurse"
        }
       ],
       "errs": [
@@ -1315,7 +1323,7 @@
       ],
       "errs": [
        {
-        "re": "(?i)\\bI (is|are)\\b",
+        "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
         "hint": "回看「谁配 am、is、are」第 3 段：I 只配 am，说 I am 或 I'm"
        },
        {
@@ -1711,7 +1719,7 @@
        ]
       },
       {
-       "say": "为什么 I am not 不能缩成 amn't？试着读一下就知道了：m 和 n 紧挨着非常拗口，说快了直接糊成一团。历史上确实出现过 amn't、an't，后来演变成 ain't；现在歌词和电影里常听到 ain't，但它属于不规范口语，正式场合和考试别用。标准英语里，I 的否定只有 I am not 和 I'm not。",
+       "say": "为什么 I am not 不能缩成 amn't？试着读一下就知道了：m 和 n 紧挨着非常拗口，说快了直接糊成一团。历史上确实出现过 amn't、an't，后来有了 ain't（苏格兰、爱尔兰一些地方口语里现在还说 amn't）；现在歌词和电影里常听到 ain't，但它属于不规范口语，正式场合和考试别用。标准英语里，I 的否定只有 I am not 和 I'm not。",
        "bad": [
         [
          "I amn't late.",
@@ -1764,7 +1772,7 @@
        ]
       },
       {
-       "say": "你可能会问：那中文的「没」怎么办？「我还没准备好」「他没生病」，听着像过去，有人就想搬出 didn't 或 don't。其实这些说的都是眼下的状态：现在还没好、现在没病。英语照样只在 be 后加 not：I'm not ready，He isn't sick。至于 don't，它是给 live、like 这类动作词配的（第 6 单元学），be 句里用不着它。",
+       "say": "你可能会问：那中文的「没」怎么办？「我还没准备好」「他没生病」，听着像过去，有人就想搬出 didn't 或 don't。其实这些说的都是眼下的状态：现在还没好、现在没病。英语照样只在 be 后加 not：I'm not ready，He isn't sick。至于 don't，它是给 live、like 这类动作词配的（第 6 单元学），说「是不是、怎么样」的 be 句里用不着它（Don't be late! 这种叫人别做什么的话，以后再学）。",
        "ex": [
         [
          "I'm not ready yet.",
@@ -1983,7 +1991,7 @@
        ]
       },
       {
-       "say": "再看怎么答。英语回答一般疑问句，很少光秃秃回一个 Yes 或 No，更常见的是「简短回答」：Yes 或 No，加上代词和 be。Are you ready? 答 Yes, I am 或 No, I'm not。Is Tom here? 答 Yes, he is 或 No, he isn't。盯紧代词切换：别人问 you，你答 I；问 Tom，答 he；问 the coffee，答 it；问 you 指「你们」时，答 we。",
+       "say": "再看怎么答。英语回答一般疑问句，光回一个 Yes 或 No 有时显得生硬，常用的是「简短回答」：Yes 或 No，加上代词和 be。Are you ready? 答 Yes, I am 或 No, I'm not。Is Tom here? 答 Yes, he is 或 No, he isn't。盯紧代词切换：别人问 you，你答 I；问 Tom，答 he；问 the coffee，答 it；问 you 指「你们」时，答 we。",
        "table": [
         [
          "问句",
@@ -2055,7 +2063,7 @@
        }
       },
       {
-       "say": "简短回答有条硬规矩：Yes 那一边不能缩写。能说 No, I'm not，不能说 Yes, I'm；能说 No, he isn't，不能说 Yes, he's。为什么？因为在 Yes, I am 里，am 垫在句尾，必须读得清晰带重音，而缩写天生是轻读的，站在句尾立不住。No 那边缩写没问题，因为重音落在了句尾的 not 或 n't 身上。以后学 Yes, I can、Yes, I do 也是同一条理：简短回答的最后一个词要完整吐出来。",
+       "say": "简短回答有条硬规矩：Yes 那一边不能缩写。能说 No, I'm not，不能说 Yes, I'm；能说 No, he isn't，不能说 Yes, he's。为什么？因为在 Yes, I am 里，am 垫在句尾，必须读得清晰带重音，而缩写天生是轻读的，站在句尾立不住。No 那边缩写没问题，因为重音落在了句尾的 not 或 isn't、aren't 这个词身上。以后学 Yes, I can、Yes, I do 也是同一条理：Yes 开头的简短回答，最后一个词要完整吐出来。",
        "ex": [
         [
          "Is it cold? — Yes, it is.",
@@ -2097,9 +2105,9 @@
        ],
        "bad": [
         [
-         "You are a teacher?",
+         "Are you are a teacher?",
          "Are you a teacher?",
-         "不倒装的问句带惊讶或确认的口气，平常第一次提问要把 are 提到前面。"
+         "提问是把 are 搬到前面，不是再添一个；搬走以后，you 后面就不再留 are。"
         ]
        ]
       },
@@ -2119,7 +2127,7 @@
        ]
       },
       {
-       "say": "顺带说下语调和口气。一般疑问句句尾往上扬，Are you ready? 的 ready 带升调；简短回答往下落，Yes, I am 的 am 用降调，听着干脆利落。日常关心别人常问 Are you OK?，提醒对方再确认一下常问 Are you sure?（你确定吗），英语这句语气比中文直问「你确定？」温和些。",
+       "say": "顺带说下语调和口气。一般疑问句句尾往上扬，Are you ready? 的 ready 带升调；简短回答往下落，Yes, I am 的 am 用降调，听着干脆利落。日常关心别人常问 Are you OK?，提醒对方再确认一下常问 Are you sure?（你确定吗），这句的口气全看语调，轻轻地问是关心，问得太重就像在怀疑对方。",
        "ex": [
         [
          "Are you sure?",
@@ -2149,7 +2157,7 @@
        ]
       },
       {
-       "say": "最后看名字放哪儿。萨姆问 Are you ready, Lisa? 把名字放在句尾，前面加逗号。中文更爱把称呼放开头：「丽莎，你准备好了吗？」英语两头都能放，Lisa, are you ready? 同样自然，放句首像是先喊一声吸引对方注意，放句尾显得更随口亲切。注意称呼和问句之间必须用逗号隔开，问号留在整句末尾。名字放句尾时，升调落在名字前面那个词上，名字轻轻带过就行。",
+       "say": "最后看名字放哪儿。萨姆问 Are you ready, Lisa? 把名字放在句尾，前面加逗号。中文更爱把称呼放开头：「丽莎，你准备好了吗？」英语两头都能放，Lisa, are you ready? 同样自然，放句首像是先喊一声吸引对方注意，放句尾显得更随口亲切。注意称呼和问句之间必须用逗号隔开，问号留在整句末尾。名字放句尾时，升调从名字前面那个词开始，名字顺着往上轻轻带过就行。",
        "ex": [
         [
          "Are you ready, Lisa?",
@@ -2353,7 +2361,7 @@
      "id": "p2",
      "sec": "practice",
      "t": "c",
-     "q": "你想问同学：「她是你们的老师吗？」哪句对？",
+     "q": "你想问同学：「她是你们的老师吗？」第一次这么问，哪句最自然？",
      "o": [
       "Is she your teacher?",
       "She is your teacher?",
@@ -2415,7 +2423,7 @@
        "hint": "回看「not 放在哪」第 1、2 段：not 放在 be 后面，说 I'm not…、He isn't…"
       },
       {
-       "re": "(?i)\\b(don't|doesn't|do not|does not) (be )?(hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
+       "re": "(?i)\\b(I|you|he|she|it|we|they) (don't|doesn't|do not|does not) be\\b|\\b(don't|doesn't|do not|does not) (hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
        "hint": "回看「not 放在哪」第 7 段：be 句直接在 be 后加 not，don't 是给动作词用的"
       }
      ],
@@ -2484,7 +2492,7 @@
        "hint": "回看「not 放在哪」第 4 段：没有 amn't，I am not 只缩写成 I'm not"
       },
       {
-       "re": "(?i)\\b(don't|doesn't|do not|does not) (be )?(hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
+       "re": "(?i)\\b(I|you|he|she|it|we|they) (don't|doesn't|do not|does not) be\\b|\\b(don't|doesn't|do not|does not) (hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
        "hint": "回看「not 放在哪」第 7 段：be 句直接在 be 后加 not，don't 是给动作词用的"
       },
       {
@@ -2544,7 +2552,7 @@
      "q": "你第一次见到一位新同学。写一句一般疑问句，问对方是不是学生，或者是不是来自某个地方。",
      "need": [
       {
-       "re": "(?i)^\\s*(are you|is he|is she)\\b[^.?!]*\\?",
+       "re": "(?i)(?<!where )(?<!who )(?<!how )\\bare you\\b[^.?!]*\\?",
        "label": "Are you…?"
       }
      ],
@@ -2572,7 +2580,7 @@
      "q": "朋友问你：「Are you hungry?」你不饿，但是有点冷。先用简短回答，再补一句说明。先大声说出来（No 那句用降调），再写下来对照参考答案。",
      "need": [
       {
-       "re": "(?i)\\bno,? I('m| am) not\\b",
+       "re": "(?i)\\bno[,.!]? I('m| am) not\\b",
        "label": "No, I'm not."
       },
       {
@@ -2586,7 +2594,7 @@
        "hint": "回看「not 放在哪」第 4 段：没有 amn't，I am not 只缩写成 I'm not"
       },
       {
-       "re": "(?i)\\b(don't|doesn't|do not|does not) (be )?(hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
+       "re": "(?i)\\b(I|you|he|she|it|we|they) (don't|doesn't|do not|does not) be\\b|\\b(don't|doesn't|do not|does not) (hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
        "hint": "回看「not 放在哪」第 7 段：be 句直接在 be 后加 not，don't 是给动作词用的"
       },
       {
@@ -2704,7 +2712,7 @@
         "hint": "回看「not 放在哪」第 1、2 段：not 放在 be 后面，说 I'm not…、He isn't…"
        },
        {
-        "re": "(?i)\\b(don't|doesn't|do not|does not) (be )?(hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
+        "re": "(?i)\\b(I|you|he|she|it|we|they) (don't|doesn't|do not|does not) be\\b|\\b(don't|doesn't|do not|does not) (hungry|cold|ready|late|sick|sure|happy|tired|busy|a|an)\\b",
         "hint": "回看「not 放在哪」第 7 段：be 句直接在 be 后加 not，don't 是给动作词用的"
        },
        {
@@ -2937,7 +2945,7 @@
        "say": "中文说东西离不开各种量词：一把伞、一支笔、一个苹果、一位老师。英语省事多了，这些量词统统换成小小的 a 或 an：an umbrella，a pen，an apple，a teacher。不过它也有两件让人犯嘀咕的事：第一，什么时候用 a，什么时候用 an？对话里同样是伞，肯说 an umbrella，米娅却说 a nice umbrella。第二，中文说「我是学生」不加「一个」，英语偏要说 I'm a student。这一讲把两件事一并理清。"
       },
       {
-       "say": "先说第二件，它更要紧。英语里说到「一个人」「一样东西」，单数名词很少光着头出门，前面得戴顶「帽子」，最常见的帽子就是 a 或 an。所以「我是学生」是 I'm a student，「她是护士」是 She's a nurse，「这是一支笔」是 It's a pen。中文说身份习惯不加「一个」，我们写着说着就顺手把 a 省了。这是中文母语者最常踩的坑之一——漏了 a 对方也能懂，可听着一眼就不地道。",
+       "say": "先说第二件，它更要紧。英语里说到「一个人」「一样东西」，单数名词很少光着头出门，前面得戴顶「帽子」，最常见的帽子就是 a 或 an。所以「我是学生」是 I'm a student，「她是护士」是 She's a nurse，「这是一支笔」是 It's a pen。中文说身份习惯不加「一个」，我们写着说着就顺手把 a 省了。这是中文母语者最常踩的坑之一——漏了 a 对方也能懂，可一听就不地道。",
        "ex": [
         [
          "I'm a student.",
@@ -3013,7 +3021,7 @@
        ]
       },
       {
-       "say": "盯紧我说的是「读音」，不是「字母」。大多数时候两者对得上，但有几个高频词专考你有没有真听音。hour 写着 h 开头，可 h 不发音，读 /ˈaʊər/，开头是元音，所以是 an hour。反过来，university 写着 u 开头，读音却是 /ju/，第一个音是辅音 /j/，所以是 a university；同理还有 a uniform、a useful book。前几单元学的音标这就派上用场了：拿不准时，瞄一眼音标的第一个音。",
+       "say": "盯紧我说的是「读音」，不是「字母」。大多数时候两者对得上，但有几个高频词专考你有没有真听音。hour 写着 h 开头，可 h 不发音，读 /ˈaʊɚ/，开头是元音，所以是 an hour。反过来，university 写着 u 开头，读音却是 /ju/，第一个音是辅音 /j/，所以是 a university；同理还有 a uniform、a useful book。前几单元学的音标这就派上用场了：拿不准时，瞄一眼音标的第一个音。",
        "table": [
         [
          "词",
@@ -3149,7 +3157,7 @@
        ]
       },
       {
-       "say": "再划清什么时候不加 a，免得学会以后到处乱戴帽子。第一，人名前不加：I'm Ken，不说 I'm a Ken。第二，名词前已经戴了 my、your、this 这类「帽子」，就不再叠戴 a——一个名词只戴一顶帽。中文能说「一个我的包」，英语只说 This is my bag。第三，两个以上的复数不加 a（下一课细讲）。第四，水、咖啡这类数不清的东西一般不加 a，后面单元会学。",
+       "say": "再划清什么时候不加 a，免得学会以后到处乱戴帽子。第一，人名前不加：I'm Ken，不说 I'm a Ken。第二，名词前已经戴了 my、your、this 这类「帽子」，就不再叠戴 a——一个名词只戴一顶帽。中文能说「我的一个包」，英语只说 This is my bag。第三，两个以上的复数不加 a（下一课细讲）。第四，水、咖啡这类数不清的东西一般不加 a，后面单元会学。",
        "ex": [
         [
          "This is my bag.",
@@ -3166,12 +3174,12 @@
         [
          "This is a my bag.",
          "This is my bag.",
-         "my 已经限定了是哪个包，a 和 my 不同时用；中文说「一个我的包」，英语不这样叠。"
+         "my 已经限定了是哪个包，a 和 my 不同时用；中文能说「我的一个包」，英语不这样叠。"
         ]
        ]
       },
       {
-       "say": "听音规则还带来一个很有意思的现象：单个字母也按读音挑 a / an。字母 S 读 /ɛs/，M 读 /ɛm/，L 读 /ɛl/，全是元音开头，所以买衣服问尺码常听见 Is it an S or an M? 而 T 读 /ti/，辅音开头，所以是 a T-shirt。日常缩写也照样按读音走，比如 an MBA、a USB。这最能说明英语的脾气：a 和 an 不看字母长相，只听嘴巴发出的第一个音。多读几遍，让耳朵替你拿主意。",
+       "say": "听音规则还带来一个很有意思的现象：单个字母也按读音挑 a / an。字母 S 读 /ɛs/，M 读 /ɛm/，L 读 /ɛl/，全是元音开头，所以问尺码写成 S、M 时，要说 Is it an S or an M?（口语里也常直接说 small、medium） 而 T 读 /ti/，辅音开头，所以是 a T-shirt。日常缩写也照样按读音走，比如 an MBA、a USB。这最能说明英语的脾气：a 和 an 不看字母长相，只听嘴巴发出的第一个音。多读几遍，让耳朵替你拿主意。",
        "ex": [
         [
          "Is it an S or an M?",
@@ -3216,7 +3224,7 @@
        "a": 0,
        "why": [
         "✓ 回看第 4 段：hour 的 h 不发音，开头是元音音，用 an。",
-        "✗ 看的是读音不是字母，hour 读 /ˈaʊər/，元音开头，不用 a。",
+        "✗ 看的是读音不是字母，hour 读 /ˈaʊɚ/，元音开头，不用 a。",
         "✗ hour 是单数可数名词，前面要有冠词，不能空着。"
        ]
       }
@@ -3307,7 +3315,7 @@
        ]
       },
       {
-       "say": "This is 还有个高频大用处：介绍人。对话里肯说 this is my sister, Emi。中文说「这位是」「这是我朋友」，英语就说 This is…。头一回介绍，不用 She is Ms. Ono，更别说 It is Ms. Ono——it 指东西，用来指人很失礼。介绍完再接着聊这个人，才换 he 或 she：This is Ms. Ono. She is my teacher。打电话报家门，英语也用 this：Hi, this is Lin（你好，我是林），不用 I am Lin，这点和中文习惯不太一样，记熟了接电话立刻显地道。",
+       "say": "This is 还有个高频大用处：介绍人。对话里肯说 this is my sister, Emi。中文说「这位是」「这是我朋友」，英语就说 This is…。头一回介绍，不用 She is Ms. Ono，更别说 It is Ms. Ono——it 指东西，用来指人很失礼。介绍完再接着聊这个人，才换 he 或 she：This is Ms. Ono. She is my teacher。打电话报家门，英语也用 this：Hi, this is Lin（你好，我是林），一般不说 I am Lin，这点和中文习惯不太一样，记熟了接电话立刻显地道。",
        "ex": [
         [
          "This is Ms. Ono.",
@@ -3436,7 +3444,7 @@
        ]
       },
       {
-       "say": "最后留心语调。上一课说过，Is this…? 这类 yes / no 问句句尾用升调；而 What's this? 这种 what 开头的问句，句尾一般用降调——因为 what 已经亮明了「我在问」，不必再靠升调提醒对方。要是拿升调问 What's this?，听着像没听清对方刚才的话、在让对方再说一遍。正好借今天的对话，在真实句子里把两种语调彻底分开练熟。",
+       "say": "最后留心语调。上一课说过，Is this…? 这类 yes / no 问句句尾用升调；而 What's this? 这种 what 开头的问句，句尾一般用降调——因为 what 已经亮明了「我在问」，不必再靠升调提醒对方。要是拿升调问 What's this?，有时听着就像没听清对方刚才的话、在让对方再说一遍。正好借今天的对话，在真实句子里把两种语调彻底分开练熟。",
        "ex": [
         [
          "Is this a gift?",
@@ -3630,7 +3638,7 @@
      "a": 0,
      "why": [
       "✓ 回看「a 和 an」第 4 段：hour 的 h 不发音，开头是元音，用 an。",
-      "✗ 看的是读音不是字母，hour 读 /ˈaʊər/，元音开头，不能用 a。",
+      "✗ 看的是读音不是字母，hour 读 /ˈaʊɚ/，元音开头，不能用 a。",
       "✗ hour 是单数可数名词，前面要有冠词，不能空着。"
      ],
      "act": "辨别",
@@ -3804,14 +3812,14 @@
      "q": "你在英语课上看到一样不认识的东西。写一句话问老师它是什么。",
      "need": [
       {
-       "re": "(?i)\\bwhat('s| is) this\\b",
+       "re": "(?i)\\bwhat('s| is) (this|that|it)\\b|\\bwhat do you call (this|that|it)\\b",
        "label": "What's this?"
       }
      ],
      "errs": [
       {
        "re": "(?i)\\bthis is what\\b|\\bwhat this is\\s*\\?",
-       "hint": "回看「What's this?」第 1 段：问句把 what 放在最前面，说 What is this?"
+       "hint": "回看「This is… 和 What's this?」第 1 段：问句把 what 放在最前面，说 What is this?"
       }
      ],
      "model": "Excuse me, what's this in English?",
@@ -3828,11 +3836,11 @@
      "q": "你带朋友 Leo 参加聚会。用两句话先把他介绍给大家，再说他的职业（比如 cook, engineer, teacher）。先大声说出来（an engineer 要连读），再写下来对照参考答案。",
      "need": [
       {
-       "re": "(?i)\\bthis is (my friend,? )?leo\\b",
+       "re": "(?i)\\bthis is ([\\w' -]+,? )?leo\\b",
        "label": "This is Leo."
       },
       {
-       "re": "(?i)\\b(he's|he is) (a|an)\\b",
+       "re": "(?i)\\b(he's|he is|leo is) (a|an)\\b",
        "label": "He's a / an…"
       }
      ],
@@ -3897,7 +3905,7 @@
       "errs": [
        {
         "re": "(?i)\\bthis is what\\b|\\bwhat this is\\s*\\?",
-        "hint": "回看「What's this?」第 1 段：问句把 what 放在最前面，说 What is this?"
+        "hint": "回看「This is… 和 What's this?」第 1 段：问句把 what 放在最前面，说 What is this?"
        },
        {
         "re": "(?i)\\ba (apple|egg|umbrella|hour|engineer|old|eraser|orange|interesting|English|artist|office|onion)\\b",
@@ -3956,7 +3964,7 @@
       ],
       "need": [
        {
-        "re": "(?i)\\ba cook\\b",
+        "re": "(?i)\\ba (cook|chef)\\b",
         "label": "a cook"
        },
        {
@@ -4002,11 +4010,11 @@
       "q": "新同事 Ryo 第一天上班。写两句：把他介绍给你的组长，再说他是做什么的。",
       "need": [
        {
-        "re": "(?i)\\bthis is ryo\\b",
+        "re": "(?i)\\bthis is ([\\w' -]+,? )?ryo\\b",
         "label": "This is Ryo."
        },
        {
-        "re": "(?i)\\b(he's|he is) (a|an)\\b",
+        "re": "(?i)\\b(he's|he is|ryo is) (a|an)\\b",
         "label": "He's a / an…"
        }
       ],
@@ -4085,7 +4093,7 @@
      "o": [
       "/p/ 和 /b/、/t/ 和 /d/、/k/ 和 /g/",
       "/m/ 和 /n/、/l/ 和 /r/",
-      "/a/ 和 /e/、/i/ 和 /o/"
+      "/a/ 和 /ɛ/、/i/ 和 /o/"
      ],
      "a": 0,
      "why": [
@@ -4395,7 +4403,7 @@
        }
       },
       {
-       "say": "还有两小拨词，数量不多，当生词顺手记下来就行。第一拨以 o 结尾：日常最常见的蔬菜 potato、tomato 加 -es（potatoes、tomatoes），但外来词或缩写词 photo、piano 只加 -s（photos、pianos）。第二拨以 f 或 fe 结尾：knife → knives，leaf → leaves，wife → wives，把 f 变 v 再加 -es，读起来也更顺嘴；也有少数例外，像 roof → roofs。入门阶段高频的就表里这几个，先把它们认熟，以后碰见别的再顺手查词典。",
+       "say": "还有两小拨词，数量不多，当生词顺手记下来就行。第一拨以 o 结尾：日常最常见的蔬菜 potato、tomato 加 -es（potatoes、tomatoes），但 photo、piano 这些只加 -s（photos、pianos）。第二拨以 f 或 fe 结尾：knife → knives，leaf → leaves，wife → wives，把 f 变 v 再加 -es，读起来也更顺嘴；也有少数例外，像 roof → roofs。入门阶段高频的就表里这几个，先把它们认熟，以后碰见别的再顺手查词典。",
        "table": [
         [
          "单数",
@@ -4577,7 +4585,7 @@
        ]
       },
       {
-       "say": "聊到穿戴和日用品，还有一类自带双胞胎结构的词：由左右两半拼成的东西，英语固定当复数用。jeans 牛仔裤、pants 长裤、glasses 眼镜、shoes 鞋、socks 袜子都是。夸人牛仔裤好看说 The jeans are nice，用的就是 are；中文说「一条牛仔裤」，英语这里没有单数说法。要数「一条、两双」，得靠 a pair of（比如 a pair of jeans），后面单元会细讲。",
+       "say": "聊到穿戴和日用品，还有一类自带双胞胎结构的词：由左右两半拼成的东西，英语固定当复数用。jeans 牛仔裤、pants 长裤、glasses 眼镜都是。shoes 鞋、socks 袜子总是成双出现，平时也多用复数，不过单独一只可以说 a shoe、a sock。夸人牛仔裤好看说 The jeans are nice，用的就是 are；中文说「一条牛仔裤」，英语这里没有单数说法。要数「一条、两双」，得靠 a pair of（比如 a pair of jeans），后面单元会细讲。",
        "ex": [
         [
          "The jeans are nice.",
@@ -4651,7 +4659,7 @@
          "结尾 /s/"
         ],
         [
-         "bags /bægz/",
+         "bags /bæɡz/",
          "包（复数）",
          "结尾 /z/"
         ],
@@ -4783,7 +4791,7 @@
          "s 短促，但要出声"
         ],
         [
-         "three bags /θri bægz/",
+         "three bags /θri bæɡz/",
          "三个包",
          "结尾 /z/ 要有振动"
         ]
@@ -4796,7 +4804,7 @@
         ],
         [
          "bags 读成 /bæks/",
-         "bags 读 /bægz/",
+         "bags 读 /bæɡz/",
          "g 是浊音，后面的 s 要读浊音 /z/；读成清音就和 backs 混在一起了。"
         ]
        ]
@@ -4916,7 +4924,7 @@
      "t": "lecture",
      "kind": "contrast",
      "title": "对比：拼写和读音，们和 -s",
-     "board": "拼写看字母：s, x, ch, sh → -es；辅音＋y → -ies｜读音看最后一个音：/s/、/z/、/ɪz/｜-es 一般读 /ɪz/；-s 读 /s/ 或 /z/｜中文「们」只给人、可省；英语 -s 给所有可数名词、不能省",
+     "board": "拼写看字母：s, x, ch, sh → -es；辅音＋y → -ies｜读音看最后一个音：/s/、/z/、/ɪz/｜-es 一般读 /ɪz/；-s 多半读 /s/ 或 /z/（oranges、nurses 读 /ɪz/）｜中文「们」只给人、可省；英语 -s 给所有可数名词、不能省",
      "beats": [
       {
        "say": "这一讲把拼写和读音并排对照，帮你把两套规则彻底理顺。它们大方向合拍：拼写加 -es 的词多半读 /ɪz/，只加 -s 的多半读 /s/ 或 /z/。但拼写看的是字母、读音看的是声音，总有几处对不齐。下面这张表，前三行是规规矩矩对得上的，后三行是要格外留神的。看表时把每个复数念出声，顺着最右一栏逐个核对。",
@@ -4984,7 +4992,7 @@
        }
       },
       {
-       "say": "第二组把中文的「们」和英语的 -s 摆一块。这是思维习惯的差别：中文「们」只给人、常常能省、前面一有数字就不加；英语 -s 给所有可数名词、不能省、前面有数字照样要加，比如 three students、five boxes。再盯住 a 和复数的关系：一个是 a student，三个是 three students，复数前面绝不再放 a，也不规则复数 children 后面也别再多画一个 -s。",
+       "say": "第二组把中文的「们」和英语的 -s 摆一块。这是思维习惯的差别：中文「们」只给人、常常能省、前面一有数字就不加；英语 -s 给所有可数名词、不能省、前面有数字照样要加，比如 three students、five boxes。再盯住 a 和复数的关系：一个是 a student，三个是 three students，复数前面绝不再放 a，不规则复数 children 后面也别再多画一个 -s。",
        "table": [
         [
          "中文",
@@ -5223,7 +5231,7 @@
      "q": "介绍你班上的两位同学（或两位朋友）：用一句话说他们是什么人，用 They are… 和一个复数名词。先大声说出来（注意复数结尾的 s 要出声），再写下来对照参考答案。",
      "need": [
       {
-       "re": "(?i)\\bthey('re| are) (\\w+ )?\\w+(s|es|ren|men)\\b",
+       "re": "(?i)\\bthey('re| are) ([\\w-]+ ){0,3}(\\w+(s|es|ren|men)|people)\\b",
        "label": "They are＋复数名词"
       }
      ],
@@ -5235,6 +5243,10 @@
       {
        "re": "(?i)\\b(boxs|buss|watchs|dishs|classs|citys|babys|familys|keies|toies|childs|childrens|mans|womans|mens|womens|peoples|foots|tooths)\\b",
        "hint": "回看「复数怎么拼」第 2–4、7 段：s、x、ch、sh 后加 -es；辅音＋y 变 -ies；child、man、woman 等是不规则复数"
+      },
+      {
+       "re": "(?i)\\bthey('re| are) (my |good |new )*(student|teacher|nurse|doctor|friend|cook|engineer|classmate)\\b(?! \\w+s\\b)",
+       "hint": "回看「复数怎么拼」第 8 段：they 是复数，名词也要用复数，说 They are students"
       }
      ],
      "model": "They are students from Korea.",
@@ -5352,7 +5364,7 @@
         "label": "buses"
        },
        {
-        "re": "(?i)\\bare (very )?late\\b",
+        "re": "(?i)\\bare (very |both |so )?late\\b",
         "label": "are late"
        }
       ],
@@ -5475,7 +5487,7 @@
      "id": "i1",
      "sec": "input",
      "t": "c",
-     "q": "本报名参加一个周末跑步俱乐部，教练艾米在登记信息。先读前半段：本多大年纪？艾米一开始听成了多少？留意 forty 和 fourteen：差一个音节，意思差了二十六岁。",
+     "q": "本报名参加一个周末跑步俱乐部，教练艾米在登记信息。先读前半段：本多大年纪？艾米一开始听成了多少？留意 forty 和 fourteen：只差重音和词尾，意思差了二十六岁。",
      "o": [
       "本四十岁，艾米一开始听成了十四岁",
       "本十四岁，艾米听成了四十岁",
@@ -5727,7 +5739,7 @@
        ]
       },
       {
-       "say": "把 -teen 和 -ty 并排一比，差别其实很清楚，就看三处：重音位置、元音长短、词尾声音。thirteen 重音在后，teen 拉长收鼻音 /in/；thirty 重音在前，ty 短促一带而过，美式还常带出轻轻的闪音。自己练的时候，不妨故意把重音夸张一点：thir-TEEN，THIR-ty，先让嘴上分家，耳朵自然就分清了。",
+       "say": "把 -teen 和 -ty 并排一比，差别其实很清楚，就看三处：重音位置、元音长短、词尾声音。thirteen 重音在后，teen 拉长收鼻音 /in/；thirty 重音在前，ty 短促一带而过，美式还常带出轻轻的闪音。自己练的时候，不妨故意把重音夸张一点：thir-TEEN，THIR-ty，先让嘴上分家，耳朵自然就分清了。再提个醒：-teen 后面紧跟名词时（fifteen dollars），重音常会挪到前面，这时就靠 /in/ 的长音和末尾的 n 来认。",
        "table": [
         [
          "-teen",
@@ -5795,12 +5807,12 @@
        ]
       },
       {
-       "say": "我们把最爱踩坑的几个拼写集中拎出来看一眼：四十 forty 没有 u（读音变短，拼写跟着减了 u），十四 fourteen 却留着 u；十五 fifteen 和五十 fifty 都用 fif，不写 five；十八 eighteen、八十 eighty 只有一个 t；九十 ninety 留着 e，不写 ninty。虽然标价、日期、房号常直接写阿拉伯数字，但写年龄、小数目和支票金额时仍要完整拼出单词，写完顺手扫一眼这几个词很值。",
+       "say": "我们把最爱踩坑的几个拼写集中拎出来看一眼：四十 forty 没有 u（这是约定俗成的写法，直接记住就行），十四 fourteen 却留着 u；十五 fifteen 和五十 fifty 都用 fif，不写 five；十八 eighteen、八十 eighty 只有一个 t；九十 ninety 留着 e，不写 ninty。虽然标价、日期、房号常直接写阿拉伯数字，但写文章里的小数目、填支票金额时，还是常要完整拼出单词，写完顺手扫一眼这几个词很值。",
        "bad": [
         [
          "fourty",
          "forty",
-         "四十的拼写去掉了 four 里的 u，因为读音里的元音变了，fourteen 才保留 u。"
+         "四十的拼写去掉了 four 里的 u，这是约定俗成的写法；four 和 fourteen 都保留 u。"
         ],
         [
          "fiveteen",
@@ -5830,7 +5842,7 @@
        ]
       },
       {
-       "say": "说到电话号码和房间号，英语都是逐位读，不按整数念。0 在号码里通常读 oh，和字母 O 同音，读 zero 也行。念一长串数字时会按分组停顿，比如课文里的 090-5517-3208，就读成 oh-nine-oh，停一下，five-five-one-seven，再停一下，three-two-oh-eight。遇到连着两个相同的数，美国人习惯照读 five-five，英国人常说 double five。",
+       "say": "说到电话号码，英语一般逐位读，不按整数念；305 这样的三位房间号也常逐位读，两位的就直接念，比如 Room eleven。0 在号码里通常读 oh，和字母 O 同音，读 zero 也行。念一长串数字时会按分组停顿，比如课文里的 090-5517-3208，就读成 oh-nine-oh，停一下，five-five-one-seven，再停一下，three-two-oh-eight。遇到连着两个相同的数，美国人习惯照读 five-five，英国人常说 double five。",
        "ex": [
         [
          "oh-nine-oh, five-five-one-seven",
@@ -5845,7 +5857,7 @@
         [
          "Room three-oh-five.",
          "305 房间。",
-         "房间号也逐位读"
+         "三位的房间号常逐位读"
         ]
        ]
       },
@@ -5885,7 +5897,7 @@
        ]
       },
       {
-       "say": "收尾记三句：第一，0 到 12 单独背，13 到 19 加 -teen 重音在后，20 到 90 加 -ty 重音在前，嘴上先把重音分清，耳朵才不会听岔。第二，拼写盯紧 forty、fifteen、fifty、eighteen、ninety，21 到 99 加连字符不加 and，整百前面有具体数字时不加复数。第三，电话和房号逐位读，0 常读 oh，听不清就拆开一位一位确认，先求准再求快，平时报门牌号、手机号都可以随口练熟。"
+       "say": "收尾记三句：第一，0 到 12 单独背，13 到 19 加 -teen 重音在后，20 到 90 加 -ty 重音在前，嘴上先把重音分清，耳朵才不会听岔。第二，拼写盯紧 forty、fifteen、fifty、eighteen、ninety，21 到 99 加连字符不加 and，整百前面有具体数字时不加复数。第三，电话号码逐位读，305 这样的房号也常这样读，0 常读 oh，听不清就拆开一位一位确认，先求准再求快，平时报门牌号、手机号都可以随口练熟。"
       }
      ],
      "check": [
@@ -6236,7 +6248,7 @@
         [
          "fifteen",
          "fifty",
-         "元音：长 /i/／短 /ɪ/"
+         "词尾：长 /in/／短 /i/"
         ],
         [
          "eighteen",
@@ -6395,7 +6407,7 @@
      "act": "翻译",
      "lv": "用",
      "t": "tr",
-     "zh": "我儿子十二岁，我女儿十五岁。",
+     "zh": "我儿子十二岁，我女儿十五岁。（数字用英语单词写）",
      "a": [
       "My son is twelve, and my daughter is fifteen.",
       "My son is twelve, and my daughter is fifteen",
@@ -6412,11 +6424,11 @@
      ],
      "need": [
       {
-       "re": "(?i)\\btwelve\\b",
+       "re": "(?i)\\bson('s| is) twelve\\b",
        "label": "twelve"
       },
       {
-       "re": "(?i)\\bfifteen\\b",
+       "re": "(?i)\\bdaughter('s| is) fifteen\\b",
        "label": "fifteen"
       }
      ],
@@ -6544,7 +6556,7 @@
      "q": "朋友问：“How old is your brother?” 写一句回答（年龄自己定，用英语单词写数字）。",
      "need": [
       {
-       "re": "(?i)\\b(he's|he is)\\s+(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|\\d+)",
+       "re": "(?i)\\b(he's|he is|my brother is|my brother's)\\s+(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|\\d+)",
        "label": "He's＋数字"
       }
      ],
@@ -6594,7 +6606,7 @@
       "q": "你在奶奶家看到一张旧桌子（table）。写一句问奶奶它有多少年了。",
       "need": [
        {
-        "re": "(?i)\\bhow old is (the|this) table\\b",
+        "re": "(?i)\\bhow old is (the|this|that|your) (old )?table\\b",
         "label": "How old is the table?"
        }
       ],
@@ -6629,7 +6641,7 @@
       ],
       "need": [
        {
-        "re": "(?i)\\bmy dog('s| is) three\\b",
+        "re": "(?i)\\bmy dog('s| is) (three|3)\\b",
         "label": "My dog is three"
        }
       ],
@@ -6693,7 +6705,7 @@
         "label": "I'm＋数字"
        },
        {
-        "re": "(?i)\\b(and you|how about you)\\b",
+        "re": "(?i)\\b(and you|how about you|what about you|how old are you)\\b",
         "label": "And you? / How about you?"
        }
       ],
@@ -7161,7 +7173,7 @@
        ]
       },
       {
-       "say": "顺手把英语的称呼习惯理一理。Mr. 对男性，Ms. 对女性，后面要接“姓”，不能接“名”：Ms. Mori 的 Mori 是姓。不少学习者容易说出 Mr. Tom、Ms. Anna，在英语里听起来就像把“王先生”叫成了“小明先生”，挺别扭。只知道对方的名，就直接叫名字：Hi, Anna；面对长辈、老师或不太熟的人，又知道姓，就用 Mr. 或 Ms. 加姓，既自然又礼貌。",
+       "say": "顺手把英语的称呼习惯理一理。Mr. 对男性，Ms. 对女性，后面一般接“姓”，不接“名”：Ms. Mori 的 Mori 是姓。不少学习者容易说出 Mr. Tom、Ms. Anna，在英语里听起来就像把“王先生”叫成了“小明先生”，挺别扭。只知道对方的名，就直接叫名字：Hi, Anna；面对长辈、老师或不太熟的人，又知道姓，就用 Mr. 或 Ms. 加姓，既自然又礼貌。",
        "ex": [
         [
          "Hello, Ms. Mori.",
@@ -7178,12 +7190,12 @@
         [
          "Hello, Ms. Anna.",
          "Hello, Anna. / Hello, Ms. Smith.",
-         "Mr.、Ms. 后面接姓，不接名；只知道名字就直接叫名字。"
+         "Mr.、Ms. 后面通常接姓，不接名；只知道名字就直接叫名字。"
         ]
        ]
       },
       {
-       "say": "收尾记三句：第一，自我介绍按“名字、年龄、来处、现在在哪、工作、身边的人”排下来，结构清晰，听的人一眼就能跟上，自己顺着这条线往下说也不容易卡壳忘词。第二，再次提到同一个东西或城市用 it，工作地点用 at，单数身份前加 a / an，复数前不加。第三，介绍别人先报名字和关系，接着用 he、she、they 往下说，Mr. 和 Ms. 后面记得接姓不接名，别把头衔和名字混着叫。"
+       "say": "收尾记三句：第一，自我介绍按“名字、年龄、来处、现在在哪、工作、身边的人”排下来，结构清晰，听的人一听就能跟上，自己顺着这条线往下说也不容易卡壳忘词。第二，再次提到同一个东西或城市用 it，工作地点用 at，单数身份前加 a / an，复数前不加。第三，介绍别人先报名字和关系，接着用 he、she、they 往下说，Mr. 和 Ms. 后面记得接姓不接名，别把头衔和名字混着叫。"
       }
      ],
      "check": [
@@ -7418,10 +7430,10 @@
        ]
       },
       {
-       "say": "写好了，还要开口读。自我介绍通常是当面说的，朗读时抓三件事：第一，信息词重读、小词轻带——名字、城市、职业要咬清，am、is、a、at 轻轻滑过，比如 I'm an enGINeer at a CAR company，an engineer 还会自然连读成 a-nengineer；第二，逗号和句号处留半拍气口，尤其是报完名字和数字后，给听众一点消化时间；第三，自问自答时，问句 Is my English good? 语调上扬，回答 No, it isn't 落下来，节奏感马上就出来了。",
+       "say": "写好了，还要开口读。自我介绍通常是当面说的，朗读时抓三件事：第一，信息词重读、小词轻带——名字、城市、职业要咬清，am、is、a、at 轻轻滑过，比如 I'm an engiNEER at a CAR company，an engineer 还会自然连读成 a-nengineer；第二，逗号和句号处留半拍气口，尤其是报完名字和数字后，给听众一点消化时间；第三，自问自答时，问句 Is my English good? 语调上扬，回答 No, it isn't 落下来，节奏感马上就出来了。",
        "ex": [
         [
-         "I'm an enGINeer at a CAR company.",
+         "I'm an engiNEER at a CAR company.",
          "我是一家汽车公司的工程师。",
          "信息词重读，an、at、a 轻读"
         ],
@@ -7513,7 +7525,7 @@
         [
          "第 3 课",
          "a / an、This is",
-         "an engineer, a car company, This is my first class"
+         "an engineer, a car company, This is my first English class"
         ],
         [
          "第 4 课",
@@ -7546,7 +7558,7 @@
          "第 2 课"
         ],
         [
-         "You are a student?",
+         "You are a student?（第一次问）",
          "Are you a student?",
          "第 2 课"
         ],
@@ -7685,7 +7697,8 @@
       "This is Lina. She is twenty years old, and she is a university student.",
       "This is Lina. She is twenty years old, and she is a university student",
       "This is Lina. She's twenty. She's a university student.",
-      "This is Lina. She's twenty. She's a university student"
+      "This is Lina. She's twenty. She's a university student",
+      "This is Lina. She's twenty, and she's a college student."
      ],
      "need": [
       {
@@ -7697,13 +7710,13 @@
        "label": "twenty"
       },
       {
-       "re": "(?i)\\ba university student\\b",
+       "re": "(?i)\\ba (university|college) student\\b",
        "label": "a university student"
       }
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看第 1 课：I 只配 am，说 I'm"
       },
       {
@@ -7761,11 +7774,15 @@
       {
        "re": "(?i)\\b(engineer|car company)\\b",
        "label": "说出工作"
+      },
+      {
+       "re": "(?i)\\b(chengdu|china)\\b",
+       "label": "说出来自哪里"
       }
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看第 1 课：I 只配 am，说 I'm"
       },
       {
@@ -7836,7 +7853,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看第 1 课：I 只配 am，说 I'm"
       },
       {
@@ -7872,7 +7889,7 @@
        "hint": "回看第 5 课：forty、ninety、fifteen、fifty、eighteen 的拼写"
       },
       {
-       "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|\\w+)\\b",
+       "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|Busan|Kyoto|Guangzhou|Shenzhen|Hangzhou|Nanjing|Wuhan|Chongqing|Tianjin|Suzhou|Qingdao|Dalian|Xi'an)\\b",
        "hint": "回看「精读讲解（二）」第 6 段：地名小的在前、大的在后，说 from Chengdu, China"
       },
       {
@@ -7944,7 +7961,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看第 1 课：I 只配 am，说 I'm"
       },
       {
@@ -7972,7 +7989,7 @@
        "hint": "回看第 4 课：复数前不加 a"
       },
       {
-       "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|\\w+)\\b",
+       "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|Busan|Kyoto|Guangzhou|Shenzhen|Hangzhou|Nanjing|Wuhan|Chongqing|Tianjin|Suzhou|Qingdao|Dalian|Xi'an)\\b",
        "hint": "回看「精读讲解（二）」第 6 段：地名小的在前、大的在后，说 from Chengdu, China"
       },
       {
@@ -8004,7 +8021,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bI (is|are)\\b",
+       "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
        "hint": "回看第 1 课：I 只配 am，说 I'm"
       },
       {
@@ -8095,7 +8112,7 @@
         "hint": "回看第 4 课：复数前不加 a"
        },
        {
-        "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|\\w+)\\b",
+        "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|Busan|Kyoto|Guangzhou|Shenzhen|Hangzhou|Nanjing|Wuhan|Chongqing|Tianjin|Suzhou|Qingdao|Dalian|Xi'an)\\b",
         "hint": "回看「精读讲解（二）」第 6 段：地名小的在前、大的在后，说 from Chengdu, China"
        },
        {
@@ -8113,13 +8130,13 @@
       "q": "向朋友介绍你的两个孩子（或两位家人）：写两句，说他们多大或是什么人。",
       "need": [
        {
-        "re": "(?i)\\bthey('re| are)\\b|\\b(he|she)('s| is)\\b",
+        "re": "(?i)\\bthey('re| are)\\b|\\b(he|she)('s| is)\\b|\\bmy (\\w+ )?\\w+('s| is| are)\\b",
         "label": "They're… / He's…"
        }
       ],
       "errs": [
        {
-        "re": "(?i)\\bI (is|are)\\b",
+        "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
         "hint": "回看第 1 课：I 只配 am，说 I'm"
        },
        {
@@ -8200,7 +8217,7 @@
       ],
       "errs": [
        {
-        "re": "(?i)\\bI (is|are)\\b",
+        "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
         "hint": "回看第 1 课：I 只配 am，说 I'm"
        },
        {
@@ -8236,7 +8253,7 @@
         "hint": "回看第 5 课：forty、ninety、fifteen、fifty、eighteen 的拼写"
        },
        {
-        "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|\\w+)\\b",
+        "re": "(?i)\\bfrom (China|Japan|Korea),? (Chengdu|Beijing|Shanghai|Osaka|Tokyo|Seoul|Busan|Kyoto|Guangzhou|Shenzhen|Hangzhou|Nanjing|Wuhan|Chongqing|Tianjin|Suzhou|Qingdao|Dalian|Xi'an)\\b",
         "hint": "回看「精读讲解（二）」第 6 段：地名小的在前、大的在后，说 from Chengdu, China"
        }
       ],
@@ -8271,11 +8288,15 @@
        {
         "re": "(?i)\\bshe('s| is) (very )?(kind|nice)",
         "label": "She is kind."
+       },
+       {
+        "re": "(?i)\\bour (\\w+ )?teacher\\b",
+        "label": "our teacher"
        }
       ],
       "errs": [
        {
-        "re": "(?i)\\bI (is|are)\\b",
+        "re": "(?i)\\bI is\\b|(?<!and )\\bI are\\b",
         "hint": "回看第 1 课：I 只配 am，说 I'm"
        },
        {

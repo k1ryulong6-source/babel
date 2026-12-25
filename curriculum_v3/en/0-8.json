@@ -438,7 +438,7 @@
        ]
       },
       {
-       "say": "交新朋友或出国旅行时，can 问能力特别好用。问路前对方可能先问你：Can you speak English? 你可以答 Yes, a little. 或 Yes, I can. 反过来，你也能问外国朋友：Can you speak Chinese? 很多人也会问 Do you speak Chinese?，两句都地道：Do you speak…? 偏问平时用不用，语气更轻松；Can you speak…? 偏问会不会，更直接，也常拿来确认能不能沟通。日常问别人会不会做某事，用 can 最稳。",
+       "say": "交新朋友或出国旅行时，can 问能力特别好用。问路前对方可能先问你：Can you speak English? 你可以答 Yes, a little. 或 Yes, I can. 反过来，你也能问外国朋友：Can you speak Chinese? 很多人也会问 Do you speak Chinese?，两句都地道。问语言时，Do you speak…? 其实更常用，也更客气，同样是在问会不会；Can you speak…? 问得更直接，也常拿来确认能不能沟通。至于游泳、开车这些本事，还是用 Can you…? 问。",
        "ex": [
         [
          "Can you speak English? — Yes, a little.",
@@ -448,7 +448,7 @@
         [
          "Do you speak Chinese?",
          "你说中文吗？",
-         "也很常用，问平时用不用"
+         "问会不会某种语言，更常用"
         ]
        ],
        "note": "口语短回答也可以不用 can：Yes, a little. / Not really. 都很自然。不过做练习时，先把 Yes, I can. / No, I can't. 练熟。"
@@ -1130,10 +1130,10 @@
      "t": "free",
      "ev": "B",
      "ctx": "咖啡店",
-     "q": "你和朋友在咖啡店，旁边桌有一个空座位。先大声说出来，再写下来，对照参考答案：问旁边的人能不能坐在这里。",
+     "q": "你和朋友在咖啡店，旁边桌有一个空座位。先大声说出来，再写下来，对照参考答案：问旁边的人能不能坐在这里（用 can）。",
      "need": [
       {
-       "re": "(?i)^\\s*can i\\b",
+       "re": "(?i)\\bcan (i|we)\\b",
        "label": "用 Can I…? 请求许可"
       }
      ],
@@ -1258,7 +1258,7 @@
       "q": "写一句英语，问朋友会不会做饭。",
       "need": [
        {
-        "re": "(?i)^\\s*can you cook",
+        "re": "(?i)\\bcan you cook\\b",
         "label": "Can you cook?"
        }
       ],
@@ -1321,7 +1321,7 @@
       "q": "你在图书馆想借同学的词典。写一句英语请求。",
       "need": [
        {
-        "re": "(?i)^\\s*can i borrow",
+        "re": "(?i)\\bcan i borrow\\b",
         "label": "Can I borrow…?"
        }
       ],
@@ -1596,7 +1596,7 @@
        "note": "怎么判断加不加 -ing？问自己一句：like 后面放的是东西还是动作。是东西直接放，是动作就给它加上 -ing。"
       },
       {
-       "say": "那为什么非加 -ing 不可？因为 like 后面只收“东西”，也就是名词。英语的动词没法直接冒充名词，必须戴上 -ing 这顶帽子，才能变成“做这件事”。cook 是做饭的动作，cooking 是“做饭这件事”。你看 I like music 和 I like cooking，骨架一模一样：主语 ＋ like ＋ 一个东西。语法书管它叫动名词，先别背术语，记住这句就够：-ing 把动作变成一件事。中文没这道手续，所以我们最容易漏掉它。",
+       "say": "那为什么非加 -ing 不可？因为 like 后面只收“东西”，也就是名词。英语的动词一般不能直接当名词放在这里，要戴上 -ing 这顶帽子，才能变成“做这件事”。cook 是做饭的动作，cooking 是“做饭这件事”。你看 I like music 和 I like cooking，骨架一模一样：主语 ＋ like ＋ 一个东西。语法书管它叫动名词，先别背术语，记住这句就够：-ing 把动作变成一件事。中文没这道手续，所以我们最容易漏掉它。",
        "ex": [
         [
          "Cooking is fun.",
@@ -1688,8 +1688,8 @@
          "主语 she 是第三人称单数，一般现在时的 like 要加 -s。"
         ],
         [
-         "He likes dance.",
-         "He likes dancing.",
+         "He likes swim.",
+         "He likes swimming.",
          "likes 后面接动作也要用 -ing，三单 -s 不能代替 -ing。"
         ]
        ]
@@ -1876,7 +1876,7 @@
      "board": "-ing 拼写：① 直接加（cook → cooking）② 去掉不发音的 e（dance → dancing）③ 短元音＋一个辅音，双写（swim → swimming, shop → shopping）④ ie → y（lie → lying）｜问：Do you like ＋ -ing? — Yes, I do. / No, I don't.｜What do you like doing? — I like ＋ -ing.｜What's your hobby?",
      "beats": [
       {
-       "say": "回头看看 Ben 的两句话：I like dancing，I like swimming。有没有注意到一个细节？dance 加 -ing 时结尾的 e 不见了，swim 加 -ing 时反而多出一个 m。这不是拼错，而是英语的 -ing 拼写规律。这一讲我们先把这四条规矩摸透——后三条都和第 1 单元的元音读音息息相关——再学怎么自然地问别人爱好、怎么接话。",
+       "say": "回头看看 Ben 的两句话：I like dancing，I like swimming。有没有注意到一个细节？dance 加 -ing 时结尾的 e 不见了，swim 加 -ing 时反而多出一个 m。这不是拼错，而是英语的 -ing 拼写规律。这一讲我们先把这四条规矩摸透——第二、三条和第 1 单元的元音读音息息相关——再学怎么自然地问别人爱好、怎么接话。",
        "ex": [
         [
          "I like dancing.",
@@ -2086,7 +2086,7 @@
        }
       },
       {
-       "say": "你可能会问：-ing 怎么读？它读 /ɪŋ/，回想第 2 单元学过的 -ng：舌根抬起抵住软腭，气流从鼻腔走，最后别把 g 爆破出来。常见两个小毛病：一是读成前鼻音 /ɪn/，把 cooking 读成 cookin；二是后面接元音开头的词时硬断开，其实自然连读就好，比如 playing a game 读成 playing‿a game。还有人会问：这个 -ing 和以后要学的进行时 I am cooking 一样吗？拼写完全通用，今天学会直接受用；只是意思不同，今天表“做这件事”，进行时表“正在做”，第 1 学期会讲。",
+       "say": "你可能会问：-ing 怎么读？它读 /ɪŋ/，回想第 2 单元学过的 -ng：舌根抬起抵住软腭，气流从鼻腔走，最后别把 g 爆破出来。常见两个小毛病：一是读成前鼻音 /ɪn/，把 cooking 读成 cookin（母语者很随意时也会这么说，但初学先把 /ɪŋ/ 读准）；二是后面接元音开头的词时硬断开，其实自然连读就好，比如 playing a game 读成 playing‿a game。还有人会问：这个 -ing 和以后要学的进行时 I am cooking 一样吗？拼写完全通用，今天学会直接受用；只是意思不同，今天表“做这件事”，进行时表“正在做”，第 1 学期会讲。",
        "ex": [
         [
          "I love cooking.",
@@ -2290,7 +2290,7 @@
        "note": "两句合在一起更顺耳：I can swim, and I love swimming. 前半句 swim 在 can 后用原形，后半句 swimming 在 love 后带 -ing。同一个动词换了模样，全看它前面站着谁。"
       },
       {
-       "say": "第二组对比：like＋名词和 like＋-ing。I like music 和 I like dancing 骨架相同，后面都是“一个东西”，-ing 相当于给动作穿上了名词的外套。所以能放名词的地方，就能放 -ing：I like coffee、I like cooking、Cooking is fun、My hobby is cooking。反过来，需要动词原形的位置——比如 can 后面、Do you…? 的谓语——就不能塞 -ing，既不说 I can swimming，也不说 Do you swimming?。",
+       "say": "第二组对比：like＋名词和 like＋-ing。I like music 和 I like dancing 骨架相同，后面都是“一个东西”，-ing 相当于给动作穿上了名词的外套。所以很多能放名词的地方，也能放 -ing：I like coffee、I like cooking、Cooking is fun、My hobby is cooking。反过来，需要动词原形的位置——比如 can 后面、Do you…? 的谓语——就不能塞 -ing，既不说 I can swimming，也不说 Do you swimming?。",
        "table": [
         [
          "位置",
@@ -2465,13 +2465,13 @@
      ],
      "need": [
       {
-       "re": "(?i)hates (going )?shopping",
+       "re": "(?i)hates ((going )?shopping|to shop|to go shopping)",
        "label": "hates shopping"
       }
      ],
      "errs": [
       {
-       "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake|travel)\\b",
+       "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance(?!\\s+(?:music|class))|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake)\\b",
        "hint": "回看「like / love / hate」第 2 段：like 后面接动作要用 -ing，说 like cooking"
       },
       {
@@ -2526,13 +2526,13 @@
        "label": "② don't like 或 hate＋-ing"
       },
       {
-       "re": "(?i)(do you like|what do you like|what's your hobby|what is your hobby)[^?]*\\?",
+       "re": "(?i)(do you (also |really )?like|what do you like|what are your hobbies|what's your hobby|what is your hobby)[^?]*\\?",
        "label": "③ 问对方的爱好"
       }
      ],
      "errs": [
       {
-       "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake|travel)\\b",
+       "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance(?!\\s+(?:music|class))|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake)\\b",
        "hint": "回看「like / love / hate」第 2 段：like 后面接动作要用 -ing，说 like cooking"
       },
       {
@@ -2588,7 +2588,7 @@
      "lv": "用",
      "t": "f",
      "ev": "B",
-     "q": "Ken loves ___ (run) in the park.",
+     "q": "Ken loves ___ (run，用 -ing 形式) in the park.",
      "a": [
       "running"
      ],
@@ -2611,7 +2611,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake|travel)\\b",
+       "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance(?!\\s+(?:music|class))|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake)\\b",
        "hint": "回看「like / love / hate」第 2 段：like 后面接动作要用 -ing，说 like cooking"
       },
       {
@@ -2650,7 +2650,7 @@
       "t": "f",
       "ev": "B",
       "ctx": "新语境：周末",
-      "q": "We love ___ (ride) our bikes on Sundays.",
+      "q": "We love ___ (ride，用 -ing 形式) our bikes on Sundays.",
       "a": [
        "riding"
       ],
@@ -2663,13 +2663,13 @@
       "q": "你在健身房认识了一位新朋友。写一句英语，问对方喜不喜欢跑步。",
       "need": [
        {
-        "re": "(?i)^\\s*do you like running",
+        "re": "(?i)\\bdo you like (running|to run)\\b",
         "label": "Do you like running?"
        }
       ],
       "errs": [
        {
-        "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake|travel)\\b",
+        "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance(?!\\s+(?:music|class))|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake)\\b",
         "hint": "回看「like / love / hate」第 2 段：like 后面接动作要用 -ing，说 like cooking"
        },
        {
@@ -2699,13 +2699,13 @@
       ],
       "need": [
        {
-        "re": "(?i)likes reading",
-        "label": "likes reading"
+        "re": "(?i)likes (reading|to read)",
+        "label": "likes (reading|to read)"
        }
       ],
       "errs": [
        {
-        "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake|travel)\\b",
+        "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance(?!\\s+(?:music|class))|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake)\\b",
         "hint": "回看「like / love / hate」第 2 段：like 后面接动作要用 -ing，说 like cooking"
        },
        {
@@ -2747,13 +2747,13 @@
       "q": "你想了解新网友的爱好。写一句英语提问（不能用 yes 或 no 回答的那种）。",
       "need": [
        {
-        "re": "(?i)^\\s*what('s| is| do)",
+        "re": "(?i)^\\s*what('s| is| are| do)",
         "label": "用 What 开头"
        }
       ],
       "errs": [
        {
-        "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake|travel)\\b",
+        "re": "(?i)\\b(like|likes|love|loves|hate|hates)\\s+(cook|dance(?!\\s+(?:music|class))|swim|read|sing|shop|run|play|watch|ride|write|draw|walk|bake)\\b",
         "hint": "回看「like / love / hate」第 2 段：like 后面接动作要用 -ing，说 like cooking"
        },
        {
@@ -3032,7 +3032,7 @@
        "note": "visit 表示看望、拜访，后面直接接人或地方：visit my grandma、visit Kyoto，不加 to，比 go to see my grandma 更利落。"
       },
       {
-       "say": "when 和第 6 单元的 what time 有什么区别？what time 管得窄，只问具体钟点；when 管得宽，钟点、哪一天、哪个月、哪个季节全都能问。所以问几点上课，When does the class start? 和 What time does the class start? 都通；但问生日、假期只能用 when。如果问成 What time is your birthday?，对方会以为你在打听生日派对几点开席。",
+       "say": "when 和第 6 单元的 what time 有什么区别？what time 管得窄，只问具体钟点；when 管得宽，钟点、哪一天、哪个月、哪个季节全都能问。所以问几点上课，When does the class start? 和 What time does the class start? 都通；但问生日、假期是哪天，就用 when，不用 what time。如果问成 What time is your birthday?，对方会以为你在打听生日派对几点开席。",
        "table": [
         [
          "问句",
@@ -3152,7 +3152,7 @@
          "爽快答应"
         ]
        ],
-       "note": "Why don't you…? 适合熟人朋友之间，亲切自然；对上司或长辈提建议，现阶段先用 Can you…? 这类请求更稳妥。"
+       "note": "Why don't you…? 适合熟人朋友之间，亲切自然；对上司或长辈提建议，语气要再委婉一些，更客气的说法以后会学。"
       },
       {
        "say": "接着看 how。它的第一个意思是问方式——“怎么做”。How do you come to class? 你怎么来上课？答交通方式用 by＋交通工具，中间不加 a 或 the：By bike. / By bus. / By train.；走路说 on foot 或 I walk. 再送你一句学英语的万能钥匙：How do you say 谢谢 in English?（这个用英语怎么说？），随时能派上用场。",
@@ -3213,7 +3213,7 @@
        ]
       },
       {
-       "say": "你可能会问：中文里的“怎么”，翻成英语都用 how 吗？小心这个坑！“你怎么去车站”问的是方法，用 how；但“你怎么不高兴”“你怎么不吃”问的其实是原因，带着一点诧异或关心，英语必须用 why：Why are you sad? / Why don't you eat? 如果直译成 How are you sad?，母语者会一头雾水。教你一招秒辨：把“怎么”换成“为什么”，意思没变就用 why；换成“用什么办法”才顺，就用 how。",
+       "say": "你可能会问：中文里的“怎么”，翻成英语都用 how 吗？小心这个坑！“你怎么去车站”问的是方法，用 how；但“你怎么不高兴”“你怎么不喝咖啡”问的其实是原因，带着一点诧异或关心，英语必须用 why：Why are you sad? / Why don't you drink coffee? 如果直译成 How are you sad?，母语者会一头雾水。教你一招秒辨：把“怎么”换成“为什么”，意思没变就用 why；换成“用什么办法”才顺，就用 how。",
        "table": [
         [
          "中文",
@@ -3231,9 +3231,9 @@
          "Why are you sad?"
         ],
         [
-         "你怎么不吃？",
-         "为什么不吃",
-         "Why don't you eat?"
+         "你怎么不喝咖啡？",
+         "为什么平时不喝",
+         "Why don't you drink coffee?"
         ]
        ],
        "ex": [
@@ -3250,7 +3250,7 @@
          "这里的“怎么”在问原因，英语用 why；how 只问方式或状态。"
         ]
        ],
-       "note": "Why don't you eat? 看语调和场景：关心发问是“为什么不吃”，笑着指菜劝人吃就是第 6 段的提建议。"
+       "note": "Why don't you…? 要看场景：Why don't you drink coffee? 问对方平时为什么不喝，是在问原因；Why don't you have some coffee? 是劝对方来一点，就是第 6 段的提建议。"
       },
       {
        "say": "顺手再避一个“怎么”惹的祸：别说 How do you think? 中文爱说“你怎么想”“你觉得怎么样”，可英语里 think 后面接的是想法的内容，问内容要用 what：What do you think?，直接问“你怎么看”。如果照中文说成 How do you think?，听起来会像在问“你靠什么办法思考”。想问对某件东西的评价，就在后面加上 of，说 What do you think of…? 比如拿张照片给朋友看：What do you think of this photo?（你觉得这张照片怎么样？）",
@@ -3604,7 +3604,7 @@
        "note": "三套骨架怎么选？看句子原本的动词：有 be 用 be，有 can 用 can，都没有就请 do / does。先想成一般疑问句，再戴疑问词，几乎不会出错。"
       },
       {
-       "say": "你可能会问：我在电影里听过母语者说 You live where?，那样不行吗？行，但意思变味了！把疑问词留在原地、句尾读升调，只在没听清或吃了一惊时才用，比如对方说 I live in a castle，你瞪大眼睛追问 You live where?（你住哪儿？！）。平常正经打听信息，老老实实把疑问词放句首、配好 be / do / can。中文把“哪里”放原位是正常问，英语放原位却成了惊讶追问，最容易踩坑。",
+       "say": "你可能会问：我在电影里听过母语者说 You live where?，那样不行吗？行，但意思变味了！把疑问词留在原地、句尾读升调，多半用在没听清或吃了一惊的时候，比如对方说 I live in a castle，你瞪大眼睛追问 You live where?（你住哪儿？！）。平常正经打听信息，老老实实把疑问词放句首、配好 be / do / can。中文把“哪里”放原位是正常问，英语放原位却成了惊讶追问，最容易踩坑。",
        "ex": [
         [
          "A: I live in a castle. B: You live where?",
@@ -3946,7 +3946,7 @@
      "id": "p3",
      "sec": "practice",
      "t": "c",
-     "q": "你想问新同学怎么去机场。最自然的说法是？",
+     "q": "你想问新同学怎么去机场。哪一句对？",
      "o": [
       "How do you go to the airport?",
       "How you go to the airport?",
@@ -3989,7 +3989,7 @@
        "hint": "回看「wh 问句语序归纳」第 6 段：does 后面的动词用原形，不再加 -s"
       },
       {
-       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
+       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(?!(?:your|his|her|my|our|their|the)\\s+(?:\\w+\\s+)?(?:work|start|play|visit|cook|study)\\s*(?:[?.!]|$))(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
        "hint": "回看「wh 问句语序归纳」第 5 段：句子里有一般动词时用 do / does，不用 be，说 Where do you live?"
       },
       {
@@ -4016,7 +4016,7 @@
      ],
      "need": [
       {
-       "re": "(?i)^\\s*why do you like running",
+       "re": "(?i)^\\s*why do you like (running|to run)\\b",
        "label": "Why do you like running?"
       }
      ],
@@ -4030,7 +4030,7 @@
        "hint": "回看「wh 问句语序归纳」第 6 段：does 后面的动词用原形，不再加 -s"
       },
       {
-       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
+       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(?!(?:your|his|her|my|our|their|the)\\s+(?:\\w+\\s+)?(?:work|start|play|visit|cook|study)\\s*(?:[?.!]|$))(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
        "hint": "回看「wh 问句语序归纳」第 5 段：句子里有一般动词时用 do / does，不用 be，说 Where do you live?"
       },
       {
@@ -4084,7 +4084,7 @@
        "hint": "回看「wh 问句语序归纳」第 6 段：does 后面的动词用原形，不再加 -s"
       },
       {
-       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
+       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(?!(?:your|his|her|my|our|their|the)\\s+(?:\\w+\\s+)?(?:work|start|play|visit|cook|study)\\s*(?:[?.!]|$))(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
        "hint": "回看「wh 问句语序归纳」第 5 段：句子里有一般动词时用 do / does，不用 be，说 Where do you live?"
       },
       {
@@ -4152,7 +4152,7 @@
      "q": "写一句英语，问朋友的哥哥在哪里工作。",
      "need": [
       {
-       "re": "(?i)^\\s*where does your (older )?brother work",
+       "re": "(?i)^\\s*where does your (older |elder |big )?brother work",
        "label": "Where does your brother work?"
       }
      ],
@@ -4166,7 +4166,7 @@
        "hint": "回看「wh 问句语序归纳」第 6 段：does 后面的动词用原形，不再加 -s"
       },
       {
-       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
+       "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(?!(?:your|his|her|my|our|their|the)\\s+(?:\\w+\\s+)?(?:work|start|play|visit|cook|study)\\s*(?:[?.!]|$))(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
        "hint": "回看「wh 问句语序归纳」第 5 段：句子里有一般动词时用 do / does，不用 be，说 Where do you live?"
       },
       {
@@ -4192,7 +4192,7 @@
      "q": "新同学问你：Why do you study English? 先大声用 because 说一句完整的回答，再写下来，对照参考答案。",
      "need": [
       {
-       "re": "(?i)^\\s*because\\s+(i|it|my|the|we|they|people|she|he|you|english)\\b",
+       "re": "(?i)\\bbecause\\s+(i|it|there|this|my|the|we|they|people|she|he|you|english)\\b",
        "label": "Because＋主语…"
       }
      ],
@@ -4260,7 +4260,7 @@
       "q": "朋友问：Why do you like Sundays? 用 because 写一句完整的回答。",
       "need": [
        {
-        "re": "(?i)^\\s*because\\s+(i|it|my|the|we|they|she|he|you)\\b",
+        "re": "(?i)\\bbecause\\s+(i|it|there|my|the|we|they|she|he|you)\\b",
         "label": "Because＋主语…"
        }
       ],
@@ -4304,7 +4304,7 @@
         "hint": "回看「wh 问句语序归纳」第 6 段：does 后面的动词用原形，不再加 -s"
        },
        {
-        "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
+        "re": "(?i)^\\s*(what|where|when|why|how)\\s+(is|are|am)\\s+(?!(?:your|his|her|my|our|their|the)\\s+(?:\\w+\\s+)?(?:work|start|play|visit|cook|study)\\s*(?:[?.!]|$))(you|he|she|they|we|i|[a-z]+\\s+[a-z]+|[a-z]+)\\s+(live|work|like|go|come|start|play|visit|cook|study|get)\\b",
         "hint": "回看「wh 问句语序归纳」第 5 段：句子里有一般动词时用 do / does，不用 be，说 Where do you live?"
        },
        {
@@ -4339,7 +4339,7 @@
       "t": "free",
       "ev": "C",
       "ctx": "新语境：新外套",
-      "q": "你穿上一件新外套，想问朋友觉得怎么样。写一句英语。",
+      "q": "你穿上一件新外套，想问朋友觉得怎么样。写一句英语（用 think）。",
       "need": [
        {
         "re": "(?i)what do you think",
@@ -4611,7 +4611,7 @@
        ]
       },
       {
-       "say": "宾格代词的第一个固定座位：动词后面，当宾语。help me、call him、like her、visit us、see them，只要它跟在动作后面、承受这个动作，就用宾格。前两课的句型里也常见：Can you help me? I can call her at three. My kids love dancing with me. 拿不准时有个简单的测法：把代词换成一个真实人名，如果这个人是被做动作的，就用宾格。",
+       "say": "宾格代词的第一个固定座位：动词后面，当宾语。help me、call him、like her、visit us、see them，只要它跟在动作后面、承受这个动作，就用宾格。前两课的句型里也常见：Can you help me? I can call her at three. My kids like helping me. 拿不准时有个简单的测法：把代词换成一个真实人名，如果这个人是被做动作的，就用宾格。",
        "ex": [
         [
          "Ken can call her at three.",
@@ -4784,7 +4784,7 @@
        ]
       },
       {
-       "say": "最后听听读音。宾格代词在句子里通常不重读，读得很轻：him 常把 h 吞掉，读成 /ɪm/，call him 连起来就像 callim；her 也常省掉 h，读成 /ər/；them 常弱读成 /ðəm/，口语快起来甚至只剩 /əm/。第 3 单元讲的弱读，这里正好派上用场。听的时候别慌，自己说的时候轻轻带过反而更地道；只有刻意强调时才重读：Call HIM, not me.",
+       "say": "最后听听读音。宾格代词在句子里通常不重读，读得很轻：him 常把 h 吞掉，读成 /ɪm/，call him 连起来就像 callim；her 也常省掉 h，读成 /ɚ/；them 常弱读成 /ðəm/，口语快起来甚至只剩 /əm/。第 3 单元讲的弱读，这里正好派上用场。听的时候别慌，自己说的时候轻轻带过反而更地道；只有刻意强调时才重读：Call HIM, not me.",
        "table": [
         [
          "词",
@@ -4799,7 +4799,7 @@
         [
          "her",
          "/hɝ/",
-         "/ər/"
+         "/ɚ/"
         ],
         [
          "them",
@@ -4966,7 +4966,7 @@
        "note": "如果单指一只鞋，就说 this shoe 或 one shoe，代词用 it。I can't find my left shoe. 是找不到左脚那一只；Where are my shoes? 问的是一双。"
       },
       {
-       "say": "第二个常见坑：把宾语省掉了。中文里，前面刚提过的东西，后面经常直接略过：「这件衣服你喜欢吗？」「喜欢，我买了。」英语不吃这一套。like、find、call、help、buy 这些及物动词，后面必须有人或东西接住，前面提过的就用 it 或 them 补上：Do you like it? — Yes, I like it. 要是只说 I like. 或 I can make for her.，对方会愣着等你往下说，因为句子少了一截。",
+       "say": "第二个常见坑：把宾语省掉了。中文里，前面刚提过的东西，后面经常直接略过：「这件衣服你喜欢吗？」「喜欢，我买了。」英语不吃这一套。like、find、make、buy 这些及物动词，后面必须有人或东西接住，前面提过的就用 it 或 them 补上：Do you like it? — Yes, I like it. 要是只说 I like. 或 I can make for her.，对方会愣着等你往下说，因为句子少了一截。",
        "ex": [
         [
          "Do you like this jacket? — Yes, I like it a lot.",
@@ -5250,7 +5250,7 @@
        }
       },
       {
-       "say": "第三组：拿一段小对话把三套代词串起来。Ken：Is this your bag? Emma：No, it's Mia's. Her bag is red, too. Ken：OK. Can you give it to her? Emma：Sure. Where is she? Ken：She's with the new neighbors. They're in the garden. 一共七个代词：your、it、her（物主）、it、her（宾格）、she、they。读的时候逐个问自己：它在动词前、动词后，还是名词前？指人还是指东西？这样过几遍，三套代词就串活了。",
+       "say": "第三组：拿一段小对话把三套代词串起来。Ken：Is this your bag? Emma：No, it's Mia's. Her bag is red, too. Ken：OK. Can you give it to her? Emma：Sure. Where is she? Ken：She's with the new neighbors. They're in the garden. 一共八个代词：your、it、her（物主）、it、her（宾格）、she、she、they。读的时候逐个问自己：它在动词前、动词后，还是名词前？指人还是指东西？这样过几遍，三套代词就串活了。",
        "ex": [
         [
          "Can you give it to her?",
@@ -5370,7 +5370,7 @@
      ],
      "errs": [
       {
-       "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Ss]ee|[Kk]now|[Tt]ell|[Aa]sk|[Ff]ind|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b",
+       "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Tt]ell|[Aa]sk|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b|\\b([Ss]ee|[Kk]now|[Ff]ind)\\s+(he|she|we|they)\\s*([.?!,]|$)",
        "hint": "回看「宾格代词」第 4、5 段：动词和介词后面用宾格，说 help me、for him、with them"
       },
       {
@@ -5414,7 +5414,7 @@
      ],
      "errs": [
       {
-       "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Ss]ee|[Kk]now|[Tt]ell|[Aa]sk|[Ff]ind|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b",
+       "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Tt]ell|[Aa]sk|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b|\\b([Ss]ee|[Kk]now|[Ff]ind)\\s+(he|she|we|they)\\s*([.?!,]|$)",
        "hint": "回看「宾格代词」第 4、5 段：动词和介词后面用宾格，说 help me、for him、with them"
       },
       {
@@ -5435,7 +5435,7 @@
      "check": [
       "动词后面、介词后面都用宾格（me, him, her, us, them）",
       "him、her 和那个人的性别一致；shoes、jeans 这类东西用 them",
-      "like、find、help 这类动词后面没有漏掉宾语",
+      "like、find、make 这类动词后面没有漏掉宾语",
       "每个代词都能马上找到它指的人或东西"
      ]
     },
@@ -5470,13 +5470,13 @@
      "q": "第一句是 My grandma lives in Kyoto. 先大声说出第二句，再写下来，对照参考答案：我每个月去看她。",
      "need": [
       {
-       "re": "(?i)visit her\\b",
+       "re": "(?i)(visit|see) her\\b",
        "label": "visit her"
       }
      ],
      "errs": [
       {
-       "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Ss]ee|[Kk]now|[Tt]ell|[Aa]sk|[Ff]ind|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b",
+       "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Tt]ell|[Aa]sk|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b|\\b([Ss]ee|[Kk]now|[Ff]ind)\\s+(he|she|we|they)\\s*([.?!,]|$)",
        "hint": "回看「宾格代词」第 4、5 段：动词和介词后面用宾格，说 help me、for him、with them"
       },
       {
@@ -5552,7 +5552,7 @@
       ],
       "errs": [
        {
-        "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Ss]ee|[Kk]now|[Tt]ell|[Aa]sk|[Ff]ind|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b",
+        "re": "\\b([Hh]elp|[Cc]all|[Ll]ike|[Ll]ove|[Vv]isit|[Tt]ell|[Aa]sk|[Mm]eet|with|for|to)\\s+(I|he|she|we|they)\\b|\\b([Ss]ee|[Kk]now|[Ff]ind)\\s+(he|she|we|they)\\s*([.?!,]|$)",
         "hint": "回看「宾格代词」第 4、5 段：动词和介词后面用宾格，说 help me、for him、with them"
        },
        {
@@ -5790,7 +5790,7 @@
      "a": 0,
      "why": [
       "✓ Lena 说 I can't meet on Saturday because I work on Saturdays，Sam 问 Lunch or dinner? 她选了 Lunch，最后定在周日中午。",
-      "✗ Lena 说累是因为现在正在上班，周六不能见面的原因是周六上班；晚上她要给孩子做饭，所以约的是午饭。",
+      "✗ Lena 说累，说的是现在的状态，周六不能见面的原因是周六上班；晚上她要给孩子做饭，所以约的是午饭。",
       "✗ 不能见面的是 Lena 不是 Sam，而且两人约的是中午不是晚上。"
      ],
      "act": "理解",
@@ -6115,7 +6115,7 @@
      "board": "A or B? ↗↘（二选一，回答其中一个）｜否定句用 or：I don't like sugar or honey.｜结果 ＋ because ＋ 原因（I'm tired because I work at night.）｜Because ＋ 原因, 结果（前置加逗号）｜because 和 so 只用一个｜书面里 because 句不单独成句",
      "beats": [
       {
-       "say": "再看 Mei 和 Lena 的对话。Mei 连续抛出三个问题：Tea or coffee? Milk or sugar? Here or in the garden? 个个都是二选一。Lena 给朋友发消息又说：I can't meet on Saturday because I work on Saturdays. 用 because 接出原因。这一讲我们就讲表示选择的 or 和表示原因的 because——看着不难，但各自藏着一个中国学习者高频踩雷的点。",
+       "say": "再看 Mei 和 Lena 的对话。Mei 连续抛出三个问题：Tea or coffee? Milk or sugar? Here or in the garden? 都用 or 把选项摆出来。Lena 给朋友发消息又说：I can't meet on Saturday because I work on Saturdays. 用 because 接出原因。这一讲我们就讲表示选择的 or 和表示原因的 because——看着不难，但各自藏着一个中国学习者高频踩雷的点。",
        "ex": [
         [
          "Tea or coffee?",
@@ -6174,7 +6174,7 @@
        ]
       },
       {
-       "say": "or 还有一个高频考点：在否定句里连接两样东西。Lena 说 I don't like sugar or honey in my coffee. 意思是糖和蜂蜜两样都不要。中文说「我不喜欢糖和蜂蜜」，顺手翻译就成了 I don't like sugar and honey。可英语否定句里用 and，听着像「糖和蜂蜜混在一起才不喜欢」，单放糖说不定还行。要表达「两样都不」，否定句里得用 or。这又是中文的「和」跟英语 and 不一一对应的典型例子。",
+       "say": "or 还有一个高频考点：在否定句里连接两样东西。Lena 说 I don't like sugar or honey in my coffee. 意思是糖和蜂蜜两样都不要。中文说「我不喜欢糖和蜂蜜」，顺手翻译就成了 I don't like sugar and honey。可英语否定句里用 and，听着像「糖和蜂蜜混在一起才不喜欢」，单放糖说不定还行。要表达「两样都不」，否定句里一般用 or。这又是中文的「和」跟英语 and 不一一对应的典型例子。",
        "ex": [
         [
          "I don't like sugar or honey in my coffee.",
@@ -6196,12 +6196,12 @@
         [
          "I don't eat meat and fish.",
          "I don't eat meat or fish.",
-         "否定句里说两样都不，要用 or；用 and 会变成「两样混在一起才不吃」。"
+         "否定句里说两样都不，要用 or；用 and 容易被听成「两样混在一起才不吃」。"
         ]
        ]
       },
       {
-       "say": "or 也能放在陈述句里，表示几种方式都可以：You can come by bus or by train.（坐公交或电车来都行）。说大概数字时也靠它：two or three（两三个）、five or six minutes（五六分钟）。中文「两三个」中间不加词，英语必须放一个 or。读音上，or 在句中常弱读成 /ər/，和 her 的弱读很接近，听的时候结合语境就能分清。",
+       "say": "or 也能放在陈述句里，表示几种方式都可以：You can come by bus or by train.（坐公交或电车来都行）。说大概数字时也靠它：two or three（两三个）、five or six minutes（五六分钟）。中文「两三个」中间不加词，英语必须放一个 or。读音上，or 在句中常弱读成 /ɚ/，和 her 的弱读很接近，听的时候结合语境就能分清。",
        "ex": [
         [
          "You can come by bus or by train.",
@@ -6217,7 +6217,7 @@
        "note": "约朋友吃饭逛街时，用 or 直接给出两个选项，对方不用费脑子想，一拍即合。比如 Pizza or sushi tonight? 就比 What do you like? 好接话得多，对方一句 Sushi! 就定下来了。"
       },
       {
-       "say": "再看 because。because 是「因为」，后面接的必须是一个完整的句子。第 3 课学过 Why…? — Because…，那是口头单独作答；今天我们把它接进完整句子里。最常见的顺序是先说结果，再接 because＋原因：I'm tired because I work at night. 也可以把 because 提到最前面，这时原因半句后面要加逗号：Because I work at night, I'm tired. 两种意思一样，日常多用第一种，先亮结论再补理由；放前面时，原因就成了强调焦点。",
+       "say": "再看 because。because 是「因为」，后面接的必须是一个完整的句子。第 3 课学过 Why…? — Because…，那是口头单独作答；今天我们把它接进完整句子里。最常见的顺序是先说结果，再接 because＋原因：I'm tired because I work at night. 也可以把 because 提到最前面，这时原因半句后面要加逗号：Because I work at night, I'm tired. 两种意思一样，日常多用第一种，先亮结论再补理由；放前面时，是先交代原因，重点落在后面的结果上。",
        "table": [
         [
          "顺序",
@@ -6625,7 +6625,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
+       "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
        "hint": "回看「or 和 because」第 6 段：because 和 so 只用一个，说 I stay home because it's cold."
       },
       {
@@ -6650,7 +6650,7 @@
      ],
      "need": [
       {
-       "re": "(?i)\\bbut\\b",
+       "re": "(?i)\\bbut\\b.*(n't|not)\\b",
        "label": "用 but"
       }
      ],
@@ -6690,7 +6690,7 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
+       "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
        "hint": "回看「or 和 because」第 6 段：because 和 so 只用一个，说 I stay home because it's cold."
       },
       {
@@ -6698,7 +6698,7 @@
        "hint": "回看「and 和 but」第 6 段：although 和 but 只用一个，说 I'm tired, but I'm happy."
       },
       {
-       "re": "[.!]\\s*Because\\b",
+       "re": "[.!]\\s*Because\\b(?![^.?!]*,)",
        "hint": "回看「or 和 because」第 7 段：书面里 because 句要连在前一句后面，不单独成句"
       },
       {
@@ -6784,11 +6784,11 @@
      ],
      "errs": [
       {
-       "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
+       "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
        "hint": "回看「or 和 because」第 6 段：because 和 so 只用一个，说 I stay home because it's cold."
       },
       {
-       "re": "[.!]\\s*Because\\b",
+       "re": "[.!]\\s*Because\\b(?![^.?!]*,)",
        "hint": "回看「or 和 because」第 7 段：书面里 because 句要连在前一句后面，不单独成句"
       }
      ],
@@ -6822,7 +6822,7 @@
       "q": "写一句英语：我不喝牛奶，也不喝果汁。（用 or）",
       "need": [
        {
-        "re": "(?i)don't drink milk or juice|do not drink milk or juice",
+        "re": "(?i)(don't|do not) drink (milk or (fruit )?juice|(fruit )?juice or milk)",
         "label": "don't drink milk or juice"
        }
       ],
@@ -6855,7 +6855,7 @@
       ],
       "errs": [
        {
-        "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
+        "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
         "hint": "回看「or 和 because」第 6 段：because 和 so 只用一个，说 I stay home because it's cold."
        }
       ],
@@ -6912,17 +6912,17 @@
       "q": "写一句英语：我喜欢游泳，因为很好玩。（好玩：fun）",
       "need": [
        {
-        "re": "(?i)because (it's|it is) fun",
+        "re": "(?i)because (it's|it is|swimming is) (very |really |so |a lot of |great )?fun",
         "label": "because it's fun"
        }
       ],
       "errs": [
        {
-        "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
+        "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|you|he|she|they|it|my|the)\\b",
         "hint": "回看「or 和 because」第 6 段：because 和 so 只用一个，说 I stay home because it's cold."
        },
        {
-        "re": "[.!]\\s*Because\\b",
+        "re": "[.!]\\s*Because\\b(?![^.?!]*,)",
         "hint": "回看「or 和 because」第 7 段：书面里 because 句要连在前一句后面，不单独成句"
        },
        {
@@ -7180,7 +7180,7 @@
      "board": "邮件四部分：Subject（主题）→ Hi / Dear＋名字＋逗号 → 正文分段 → Best wishes,＋署名｜I'm 29.（年龄用 be）｜from Chengdu, China（从小到大）｜I have a small flat, and there is a park next to it.｜I like my job because I can help people.｜I can…, but my English isn't very good.",
      "beats": [
       {
-       "say": "本学期最后一课，咱们来读一封真实的英文邮件。林浩在语言交换网站上认识了 Clara，这是他的第一封信。全文九十多词，串齐了本学期核心句型：be、have、there is、一般现在时、频率副词、can、like＋-ing、wh 问句、宾格代词和 and / but / because。一封英文邮件通常有四部分：主题、称呼、正文、结尾。",
+       "say": "本学期最后一课，咱们来读一封完整的英文邮件。林浩在语言交换网站上认识了 Clara，这是他的第一封信。全文九十多词，串齐了本学期核心句型：be、have、there is、一般现在时、频率副词、can、like＋-ing、wh 问句、宾格代词和 and / but / because。一封英文邮件通常有四部分：主题、称呼、正文、结尾。",
        "table": [
         [
          "部分",
@@ -7210,7 +7210,7 @@
        ]
       },
       {
-       "say": "看开头两行。主题 Subject: Hi from Tokyo! 短小清楚，不必写成完整句子，让对方在收件箱里一眼看懂就行。称呼 Hi Clara, 适合朋友和同龄人；对老师或不太熟的人可换 Dear Clara,。留意标点：称呼后用逗号，不用冒号。中文写信常打冒号，但英文朋友邮件一律用逗号。称呼单独占一行，下面另起一行写正文。",
+       "say": "看开头两行。主题 Subject: Hi from Tokyo! 短小清楚，不必写成完整句子，让对方在收件箱里一眼看懂就行。称呼 Hi Clara, 适合朋友和同龄人；对老师或不太熟的人可换 Dear Clara,。留意标点：称呼后用逗号，不用冒号。中文写信常打冒号，但英文朋友邮件用逗号（美式的正式商务信里会见到 Dear Mr. Brown:，朋友之间不这么写）。称呼单独占一行，下面另起一行写正文。",
        "ex": [
         [
          "Hi Clara,",
@@ -7390,7 +7390,7 @@
        }
       },
       {
-       "say": "你可能会问：给新朋友写第一封邮件，篇幅写多少才合适，具体该聊些什么？一般来说，正文分三段就刚刚好：第一段交代你是谁、从哪里来、住在哪里；第二段聊聊你的工作或学习、喜欢什么、会些什么；第三段说说周末爱好，再顺手问对方两三个问题。每段两三句话，整封信八到十句，对方读起来轻松不累，回信时也有现成的话题可以接。林浩这封信就是标准示范。另外，第一封信不用聊收入、家庭矛盾这类太私人的事，落落大方介绍基本情况最舒服。",
+       "say": "你可能会问：给新朋友写第一封邮件，篇幅写多少才合适，具体该聊些什么？一般来说，正文分三段就刚刚好：第一段交代你是谁、从哪里来、住在哪里；第二段聊聊你的工作或学习、喜欢什么、会些什么；第三段说说周末爱好，再顺手问对方两三个问题。每段三到六句短句，整封信十来句，对方读起来轻松不累，回信时也有现成的话题可以接。林浩这封信就是标准示范。另外，第一封信不用聊收入、家庭矛盾这类太私人的事，落落大方介绍基本情况最舒服。",
        "table": [
         [
          "段",
@@ -7485,7 +7485,7 @@
        ]
       },
       {
-       "say": "第一句：On weekends, I love cooking, and I sometimes go swimming. 星期和周末前用 on（美式 on weekends，英式常说 at the weekend），放句首要加逗号。love 后面接动作变 -ing。sometimes 站在实义动词 go 前面，go swimming 是 go＋-ing，中间不加 to。",
+       "say": "第一句：On weekends, I love cooking, and I sometimes go swimming. 星期和周末前用 on（美式 on weekends，英式常说 at the weekend），放句首时一般加逗号。love 后面接动作变 -ing。sometimes 站在实义动词 go 前面，go swimming 是 go＋-ing，中间不加 to。",
        "table": [
         [
          "部分",
@@ -7633,7 +7633,7 @@
        }
       },
       {
-       "say": "最后看结尾两行：Best wishes,，另起一行写 Lin Hao。Best wishes 最百搭，注意 wishes 固定用复数，后面加逗号。更随意可用 Take care, 或 See you,；偏正式的工作邮件用 Best regards,。署名只写名字，不加“你的朋友”，也不点句号。",
+       "say": "最后看结尾两行：Best wishes,，另起一行写 Lin Hao。Best wishes 最百搭，注意 wishes 固定用复数，后面加逗号。更随意可用 Take care, 或 See you,；偏正式的工作邮件用 Best regards,。署名写上名字就够了，后面不点句号。",
        "table": [
         [
          "结尾语",
@@ -7774,7 +7774,7 @@
        "why": [
         "✓ 回看第 7 段：wishes 用复数，后面加逗号，名字另起一行。",
         "✗ wishes 要用复数，后面用逗号，不用句号。",
-        "✗ 结尾语后面用逗号；署名只写名字，不加句号。"
+        "✗ 结尾语后面用逗号；名字后面也不加句号。"
        ]
       }
      ]
@@ -8049,7 +8049,7 @@
        "hint": "回看「精读讲解（二）」第 7 段：结尾语是 Best wishes，wishes 要用复数"
       },
       {
-       "re": "(?i)\\b(like|love|hate)\\s+(cook|swim|run|read|dance|sing|shop|play|watch)\\b",
+       "re": "(?i)\\b(like|love|hate)\\s+(cook|swim|run|read|dance(?!\\s+(?:music|class))|sing|shop|play|watch)\\b",
        "hint": "回看第 2 课：like 后面接动作用 -ing"
       },
       {
@@ -8057,7 +8057,7 @@
        "hint": "回看第 1 课：can 后面用动词原形"
       },
       {
-       "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|my)\\b",
+       "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|my)\\b",
        "hint": "回看第 5 课：because 和 so 只用一个"
       },
       {
@@ -8065,7 +8065,7 @@
        "hint": "回看「精读讲解（一）」第 4 段：地名从小到大写，说 Chengdu, China"
       },
       {
-       "re": "(?i)\\bI have (\\d+|[a-z]+-?[a-z]*) years\\b",
+       "re": "(?i)\\bI have (\\d+|[a-z]+-?[a-z]*) years\\b(?!\\s+of)",
        "hint": "回看「精读讲解（一）」第 3 段：说年龄用 be，说 I'm 29."
       },
       {
@@ -8158,7 +8158,7 @@
        "label": "Where do you live?"
       },
       {
-       "re": "(?i)write to me|write me|email me|reply",
+       "re": "(?i)write to me|write me|write back|email me|reply",
        "label": "请对方回信"
       }
      ],
@@ -8217,7 +8217,7 @@
       ],
       "errs": [
        {
-        "re": "(?i)\\b(like|love|hate)\\s+(cook|swim|run|read|dance|sing|shop|play|watch)\\b",
+        "re": "(?i)\\b(like|love|hate)\\s+(cook|swim|run|read|dance(?!\\s+(?:music|class))|sing|shop|play|watch)\\b",
         "hint": "回看第 2 课：like 后面接动作用 -ing"
        },
        {
@@ -8225,7 +8225,7 @@
         "hint": "回看第 1 课：can 后面用动词原形"
        },
        {
-        "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|my)\\b",
+        "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|my)\\b",
         "hint": "回看第 5 课：because 和 so 只用一个"
        },
        {
@@ -8233,7 +8233,7 @@
         "hint": "回看「精读讲解（一）」第 4 段：地名从小到大写，说 Chengdu, China"
        },
        {
-        "re": "(?i)\\bI have (\\d+|[a-z]+-?[a-z]*) years\\b",
+        "re": "(?i)\\bI have (\\d+|[a-z]+-?[a-z]*) years\\b(?!\\s+of)",
         "hint": "回看「精读讲解（一）」第 3 段：说年龄用 be，说 I'm 29."
        },
        {
@@ -8303,7 +8303,7 @@
       ],
       "errs": [
        {
-        "re": "(?i)\\b(like|love|hate)\\s+(cook|swim|run|read|dance|sing|shop|play|watch)\\b",
+        "re": "(?i)\\b(like|love|hate)\\s+(cook|swim|run|read|dance(?!\\s+(?:music|class))|sing|shop|play|watch)\\b",
         "hint": "回看第 2 课：like 后面接动作用 -ing"
        },
        {
@@ -8311,7 +8311,7 @@
         "hint": "回看第 1 课：can 后面用动词原形"
        },
        {
-        "re": "(?i)\\bbecause\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|my)\\b",
+        "re": "(?i)(?:^|[.?!\\n]\\s*)because\\b[^.?!]*(,\\s*|\\s)so\\s+(i|we|my)\\b",
         "hint": "回看第 5 课：because 和 so 只用一个"
        },
        {
@@ -8319,7 +8319,7 @@
         "hint": "回看「精读讲解（一）」第 4 段：地名从小到大写，说 Chengdu, China"
        },
        {
-        "re": "(?i)\\bI have (\\d+|[a-z]+-?[a-z]*) years\\b",
+        "re": "(?i)\\bI have (\\d+|[a-z]+-?[a-z]*) years\\b(?!\\s+of)",
         "hint": "回看「精读讲解（一）」第 3 段：说年龄用 be，说 I'm 29."
        },
        {
@@ -8341,7 +8341,7 @@
       "q": "写邮件的结尾两行：祝福语和署名（用你自己的名字）。",
       "need": [
        {
-        "re": "(?i)best wishes,|take care,|best regards,",
+        "re": "(?i)(best wishes|take care|regards|see you( soon)?|best|all the best),",
         "label": "Best wishes, 等结尾语加逗号"
        }
       ],
