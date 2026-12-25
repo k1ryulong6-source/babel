@@ -1149,7 +1149,7 @@
        "label": "第一句：I am a/an＋身份"
       },
       {
-       "re": "(?i)\\bI\\s+(work|study)\\b",
+       "re": "(?i)\\bI\\s+(work|study|teach|learn|cook)\\b",
        "label": "第二句：I work / I study"
       }
      ],
@@ -1588,7 +1588,7 @@
        ]
       },
       {
-       "say": "现在来看怎么拼，一共四条小规则，其实都很顺手。第一条：大多数动词直接加 -s，work 变 works，eat 变 eats，live 变 lives，sleep 变 sleeps。第二条：以 ch、sh、s、x、o 结尾的动词加 -es，比如 watch 变 watches，wash 变 washes，teach 变 teaches，finish 变 finishes，fix 变 fixes，go 变 goes，do 变 does。为什么要多加一个 e？因为 ch、sh、s、x 本身就是嘶嘶的摩擦音，后面再紧贴一个 s 根本读不出来，必须塞个元音把它们隔开。",
+       "say": "现在来看怎么拼，一共四条小规则，其实都很顺手。第一条：大多数动词直接加 -s，work 变 works，eat 变 eats，live 变 lives，sleep 变 sleeps。第二条：以 ch、sh、s、x、o 结尾的动词加 -es，比如 watch 变 watches，wash 变 washes，teach 变 teaches，finish 变 finishes，fix 变 fixes，go 变 goes，do 变 does。为什么要多加一个 e？因为 ch、sh、s、x 本身就带着嘶嘶声，后面再紧贴一个 s 根本读不出来，必须塞个元音把它们隔开。",
        "table": [
         [
          "结尾",
@@ -1965,7 +1965,7 @@
        ]
       },
       {
-       "say": "第三种是 /ɪz/。原形以 /s/、/z/、/ʃ/、/tʃ/、/dʒ/ 这些嘶嘶声结尾时，-es 读成一个独立的小音节 /ɪz/：washes /ˈwɑʃɪz/、watches /ˈwɑtʃɪz/、teaches /ˈtitʃɪz/、finishes /ˈfɪnɪʃɪz/、fixes /ˈfɪksɪz/。这一类会多出一拍，所以 watch 是一拍，watches 是两拍。你看，这一批刚好就是拼写里加 -es 的词，写和读严丝合缝。",
+       "say": "第三种是 /ɪz/。原形以 /s/、/z/、/ʃ/、/tʃ/、/dʒ/ 这些嘶嘶声结尾时，-es 读成一个独立的小音节 /ɪz/：washes /ˈwɑʃɪz/、watches /ˈwɑtʃɪz/、teaches /ˈtitʃɪz/、finishes /ˈfɪnɪʃɪz/、fixes /ˈfɪksɪz/。这一类会多出一拍，所以 watch 是一拍，watches 是两拍。你看，拼写里以 ch、sh、s、x 结尾、要加 -es 的词都在这一批，写和读基本对得上。只有 goes、does 要当心：拼写也加 -es，但读音没有多出一拍。",
        "ex": [
         [
          "My mom watches the news.",
@@ -2461,7 +2461,7 @@
        "hint": "回看「三单 -s 的拼写」第 5 段：元音字母＋y 结尾直接加 -s，如 plays"
       },
       {
-       "re": "(?i)\\b(he|she|it|mom|dad)\\s+haves?\\b",
+       "re": "(?i)(?<!\\band )\\b(he|she|it|mom|dad)\\s+haves?\\b",
        "hint": "回看「三单 -s 的拼写」第 6 段：have 的三单形式是 has"
       }
      ],
@@ -2692,11 +2692,12 @@
       "a": [
        "Our dog walks with my dad every morning. It has a red ball.",
        "Our dog walks with my dad every morning, and it has a red ball.",
-       "Every morning, our dog walks with my dad. It has a red ball."
+       "Every morning, our dog walks with my dad. It has a red ball.",
+       "Our dog goes for a walk with my dad every morning. It has a red ball."
       ],
       "need": [
        {
-        "re": "(?i)\\bwalks\\b",
+        "re": "(?i)\\bwalks\\b|\\b(goes for|takes) a walk\\b",
         "label": "walk → walks"
        },
        {
@@ -2995,7 +2996,7 @@
        ]
       },
       {
-       "say": "那三单的 -s 跑哪儿去了？你看：肯定句 She likes tea，-s 挂在 like 身上；一变成否定句，帮手 do 进场，-s 立刻从 like 搬家到 do 身上变成 does，加上 not 就是 doesn't。like 既然把 -s 交出去了，自己就干干净净回到原形。记住这条铁律：一句话里只出现一个 -s，要么在主动词上（She likes），要么在帮手上（She doesn't like），不会两头都挂。",
+       "say": "那三单的 -s 跑哪儿去了？你看：肯定句 She likes tea，-s 挂在 like 身上；一变成否定句，帮手 do 进场，-s 立刻从 like 搬家到 do 身上变成 does，加上 not 就是 doesn't。like 既然把 -s 交出去了，自己就干干净净回到原形。记住这条：一个小句里，三单的 -s 只出现一次，要么在主动词上（She likes），要么在帮手上（She doesn't like），不会两头都挂。",
        "table": [
         [
          "肯定",
@@ -3556,7 +3557,7 @@
        ]
       },
       {
-       "say": "回答时还有一个小细节：人称要换对。问 Do you…? 时，you 指「你」就答 I，指「你们」就答 we——就像肯问艾米 Do you and Nora cook together?，you 算上艾米和诺拉两个人，所以艾米答 Yes, we do. 问 Do they…? 答 they；问 Does Nora…? 答 she；问 Does this bus…? 答 it。别顺嘴照抄问句里的 you 答成 Yes, you do，不然就变成「对，你们是」，对方会一头雾水。",
+       "say": "回答时还有一个小细节：人称要换对。问 Do you…? 时，you 指「你」就答 I，指「你们」就答 we——就像肯问艾米 Do you and Nora cook together?，you 算上艾米和诺拉两个人，所以艾米答 Yes, we do. 问 Do they…? 答 they；问 Does Nora…? 答 she；问 Does this bus…? 答 it。别顺嘴照抄问句里的 you 答成 Yes, you do，不然就变成「对，你们一起做饭」，对方会一头雾水。",
        "ex": [
         [
          "Do you and your sister live together? — Yes, we do.",
@@ -3795,7 +3796,7 @@
      ],
      "a": 0,
      "why": [
-      "✓ 回看「Do…? 和 Does…?」第 3、13 段：问句用 Do，回答用 do；you 指你们姐妹俩，主语用 we。",
+      "✓ 回看「Do…? 和 Does…?」第 3、13 段：问句用 Do，回答用 do；you 指你和姐姐两个人，主语用 we。",
       "✗ 问句用的是 Do，不是 Are，回答不能用 are，回看「Do…? 和 Does…?」第 4 段。",
       "✗ live 后面的 together 被丢掉了，话没说完；简短回答要用帮手 do 代替整个 live together。"
      ],
@@ -3852,7 +3853,7 @@
      "act": "翻译",
      "lv": "用",
      "t": "tr",
-     "zh": "你妈妈会说英语吗？——不会。",
+     "zh": "你妈妈会说英语吗？——不会。（用 Does 提问）",
      "a": [
       "Does your mom speak English? No, she doesn't.",
       "Does your mom speak English? — No, she doesn't.",
@@ -3941,7 +3942,7 @@
        "hint": "回看「don't 和 doesn't」第 4 段：don't/doesn't 后面的动词回到原形，-s 已经被 does 拿走了"
       },
       {
-       "re": "(?i)\\b(he|she|it|mom|dad|nora|sam)\\s+(don['’]?t|do not|dont)\\b",
+       "re": "(?i)(?<!\\band )\\b(he|she|it|mom|dad|nora|sam)\\s+(don['’]?t|do not|dont)\\b",
        "hint": "回看「don't 和 doesn't」第 4 段：主语是三单，用 doesn't"
       },
       {
@@ -4109,13 +4110,13 @@
       "o": [
        "doesn't speak",
        "doesn't cook",
-       "doesn't need"
+       "doesn't drink"
       ],
       "a": 0,
       "why": [
        "✓ speak 后面接语言：不会说中文，但想学，前后意思对得上。",
        "✗ cook 是做饭，后面不能接语言 Chinese。",
-       "✗ doesn't need Chinese 是「不需要中文」，和后半句「想学」有点矛盾，不如 speak 自然。"
+       "✗ drink 是喝，后面接饮料，不能接语言 Chinese。"
       ]
      },
      {
@@ -5100,7 +5101,7 @@
         ],
         [
          "What time do you work? — From nine to five.",
-         "你几点上班？——九点到五点。",
+         "你几点到几点上班？——九点到五点。",
          "from…to…：从……到……"
         ]
        ]
@@ -5455,7 +5456,7 @@
        "label": "What time do you have/eat…?"
       },
       {
-       "re": "(?i)\\bat\\s+(seven thirty|7:30|half past seven)",
+       "re": "(?i)\\bat\\s+(seven[ -]thirty|7[:.]30|half past seven)",
        "label": "At seven thirty"
       }
      ],
@@ -5497,7 +5498,7 @@
        "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
       },
       {
-       "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+       "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
        "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
       }
      ],
@@ -5513,11 +5514,11 @@
      "prompt": "像妮娜那样，用英语写三句你的作息：① 你几点起床（at＋钟点＋in the morning）；② 你哪天不上班或不上课（on＋星期几）；③ 你在某个月或季节做的一件事（in＋月份或季节）。",
      "need": [
       {
-       "re": "(?i)\\bat\\s+(\\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|noon)",
+       "re": "(?i)\\bat\\s+((around|about)\\s+)?(\\d|half past|a quarter|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|noon)",
        "label": "① at＋钟点"
       },
       {
-       "re": "(?i)\\bon\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?",
+       "re": "(?i)\\bon\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday|weekend|the weekend)s?",
        "label": "② on＋星期几"
       },
       {
@@ -5547,7 +5548,7 @@
        "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
       },
       {
-       "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+       "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
        "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
       }
      ],
@@ -5599,7 +5600,7 @@
      "q": "口头表达：你星期六早上几点起床？先大声说出来（用 at＋钟点 和 on Saturday 或 on Saturdays；at 读得轻，重音放在钟点上），再把句子打出来，对照参考答案。",
      "need": [
       {
-       "re": "(?i)\\bat\\s+(\\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)",
+       "re": "(?i)\\bat\\s+((around|about)\\s+)?(\\d|half past|a quarter|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)",
        "label": "at＋钟点"
       },
       {
@@ -5629,7 +5630,7 @@
        "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
       },
       {
-       "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+       "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
        "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
       }
      ],
@@ -5693,7 +5694,7 @@
        "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
       },
       {
-       "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+       "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
        "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
       },
       {
@@ -5797,7 +5798,7 @@
         "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
        },
        {
-        "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+        "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
         "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
        }
       ],
@@ -5813,7 +5814,8 @@
        "It's hot here in July, and it's cool at night.",
        "It is hot here in July, and it is cool at night.",
        "It's very hot here in July, and it's cool at night.",
-       "In July, it's hot here, and it's cool at night."
+       "In July, it's hot here, and it's cool at night.",
+       "It's hot here in July, and it's cool in the evening."
       ],
       "need": [
        {
@@ -5821,7 +5823,7 @@
         "label": "in July"
        },
        {
-        "re": "(?i)\\bat night\\b",
+        "re": "(?i)\\b(at night|in the evenings?)\\b",
         "label": "at night"
        }
       ],
@@ -5847,11 +5849,11 @@
         "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
        },
        {
-        "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+        "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
         "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
        }
       ],
-      "e": "回看「at、on、in 表时间」第 3、5 段：月份用 in July；“晚上、夜里”用 at night，不加 the。hot、cool 是形容词，前面要 is。"
+      "e": "回看「at、on、in 表时间」第 3、5 段：月份用 in July；“晚上、夜里”用 at night，不加 the，说 in the evening 也可以。hot、cool 是形容词，前面要 is。"
      },
      {
       "t": "free",
@@ -5906,7 +5908,7 @@
         "hint": "回看「at、on、in 表时间」第 6 段：“晚上、夜里”说 at night，不加 the"
        },
        {
-        "re": "(?i)\\b(at|on|in)\\s+(every|this|next|tomorrow|today)\\b",
+        "re": "(?i)\\b(at|on|in)\\s+((every|this|next)\\s+(day|morning|afternoon|evening|night|week|weekend|month|year|spring|summer|autumn|fall|winter|(mon|tues|wednes|thurs|fri|satur|sun)day)|tomorrow|today)\\b",
         "hint": "回看「at、on、in 表时间」第 8 段：every、this、tomorrow 前面不加介词"
        }
       ],
@@ -6366,7 +6368,7 @@
        ]
       },
       {
-       "say": "收个尾，记住三句话：第一，always、usually、often、sometimes、never 从多到少，说“多常做”。第二，在动作句里，它们站在主语后、实义动词前，和中文语序一样，不放句尾。第三，副词插在中间不影响对号，三单动词照样加 -s；never 本身就是否定，后面的动词照样按肯定句走。"
+       "say": "收个尾，记住三句话：第一，always、usually、often、sometimes、never 从多到少，说“多常做”。第二，在动作句里，它们站在主语后、实义动词前，和中文语序一样，一般不放句尾（sometimes 自由些）。第三，副词插在中间不影响对号，三单动词照样加 -s；never 本身就是否定，后面的动词照样按肯定句走。"
       }
      ],
      "check": [
@@ -6470,9 +6472,9 @@
          "be 句里频率副词一般放在 is 后面，紧挨着它要修饰的状态 late。"
         ],
         [
-         "I usually am tired on Fridays.",
+         "I usually tired on Fridays.",
          "I'm usually tired on Fridays.",
-         "频率副词要放在 am 后面，而且 I am 常缩写成 I'm。"
+         "tired 是形容词，句子里要有 am；频率副词 usually 放在 am 后面，I am 常缩写成 I'm。"
         ]
        ],
        "pause": {
@@ -6592,7 +6594,7 @@
        ]
       },
       {
-       "say": "你可能会问：怎么直接问“多久一次”？英语有个现成的句型：How often do you…? 意思是“你多常……？”回答既可以用今天的频率副词（Always、Usually、Sometimes、Never），也可以报具体次数：every day（每天）、once a week（一周一次）、twice a week（一周两次）、three times a week（一周三次）。注意一次、两次有专门的词 once、twice，三次起就用“数字＋times”。这些先认个脸熟，How 开头的问句第 8 单元会集中讲。",
+       "say": "你可能会问：怎么直接问“多久一次”？英语有个现成的句型：How often do you…? 意思是“你多常……？”回答既可以用今天的频率副词（Often、Sometimes、Never），也可以报具体次数：every day（每天）、once a week（一周一次）、twice a week（一周两次）、three times a week（一周三次）。注意一次、两次有专门的词 once、twice，三次起就用“数字＋times”。这些先认个脸熟，How 开头的问句第 8 单元会集中讲。",
        "table": [
         [
          "问",
@@ -6600,7 +6602,7 @@
         ],
         [
          "How often do you cook?",
-         "Every day. / Usually. / Sometimes. / Never."
+         "Every day. / Often. / Sometimes. / Never."
         ],
         [
          "How often does she go to the gym?",
@@ -6972,7 +6974,7 @@
        "label": "② never"
       },
       {
-       "re": "(?i)\\b(am|is|are|['’]m|['’]re)\\s+(always|usually|often|sometimes|never)\\b",
+       "re": "(?i)\\b(am|is|are|['’]m|['’]re|['’]s)\\s+(always|usually|often|sometimes|never)\\b",
        "label": "③ be＋频率副词"
       }
      ],
@@ -7050,7 +7052,7 @@
      "q": "口头表达：先大声说一句“你的同事通常坐公交车上班”（主语用同事的名字，用 usually；takes 结尾的 /s/ 要读出来），再把句子打出来，对照参考答案。",
      "need": [
       {
-       "re": "(?i)\\busually\\s+(takes|goes|rides|comes)\\b",
+       "re": "(?i)\\busually\\s+(takes|goes|rides|comes|gets|catches)\\b",
        "label": "usually＋三单动词"
       }
      ],
@@ -7599,7 +7601,7 @@
        ]
       },
       {
-       "say": "第二句：I usually get up at six thirty。短短六个词，藏着两个本单元考点。一是频率副词 usually，稳稳待在主语 I 和动词 get up 中间，跟中文“我通常六点半起床”语序一致。二是 at six thirty，钟点配 at，6:30 按“小时＋分钟”读成 six thirty。为什么作者挑了 usually 而不是 always？因为她想表达“平时一般如此”，周末或放假说不定会多睡会儿。换一个小词，生活味儿就出来了。",
+       "say": "第二句：I usually get up at six thirty。短短七个词，藏着两个本单元考点。一是频率副词 usually，稳稳待在主语 I 和动词 get up 中间，跟中文“我通常六点半起床”语序一致。二是 at six thirty，钟点配 at，6:30 按“小时＋分钟”读成 six thirty。为什么作者挑了 usually 而不是 always？因为她想表达“平时一般如此”，周末或放假说不定会多睡会儿。换一个小词，生活味儿就出来了。",
        "ex": [
         [
          "I usually get up at six thirty.",
@@ -7858,9 +7860,9 @@
        ],
        "bad": [
         [
-         "I finish work in the afternoon at five.",
+         "I finish work in five in the afternoon.",
          "I finish work at five in the afternoon.",
-         "钟点和时段一起说时，英语一般小的在前、大的在后，所以先说 at five，再说 in the afternoon。"
+         "五点是钟点，前面用 at；in 是给 the afternoon 这样的时段用的。"
         ]
        ]
       },
@@ -8386,11 +8388,11 @@
        "hint": "回看第 3 课：三单主语用 doesn't"
       },
       {
-       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
        "hint": "回看第 4 课：钟点前用 at"
       },
       {
-       "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+       "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
        "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
       },
       {
@@ -8422,7 +8424,7 @@
        "label": "gets up"
       },
       {
-       "re": "(?i)\\b(doesn['’]?t|does not)\\s+eat\\b",
+       "re": "(?i)\\b(doesn['’]?t|does not)\\s+(eat|have)\\b",
        "label": "doesn't eat"
       },
       {
@@ -8452,11 +8454,11 @@
        "hint": "回看第 3 课：三单主语用 doesn't"
       },
       {
-       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
        "hint": "回看第 4 课：钟点前用 at"
       },
       {
-       "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+       "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
        "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
       },
       {
@@ -8485,7 +8487,7 @@
      "prompt": "照着《My Day》的骨架，写一段 30–50 个英语单词的短消息，向笔友介绍你自己的一天。要包括：① 你是谁、在哪里工作或学习；② 早上几点起床（用一个频率副词和 at）；③ 白天或周末的一件事（用 on 或 in，或者用 be＋频率副词）；④ 晚上的一件事，或者你从不做的一件事（用 never 或 don't）。",
      "need": [
       {
-       "re": "(?i)\\b(work|study|am a|['’]m a)\\b",
+       "re": "(?i)\\b(work|study|teach|(am|['’]m)\\s+an?)\\b",
        "label": "① 工作或学习"
       },
       {
@@ -8523,11 +8525,11 @@
        "hint": "回看第 3 课：三单主语用 doesn't"
       },
       {
-       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
        "hint": "回看第 4 课：钟点前用 at"
       },
       {
-       "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+       "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
        "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
       },
       {
@@ -8621,11 +8623,11 @@
        "hint": "回看第 3 课：三单主语用 doesn't"
       },
       {
-       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
        "hint": "回看第 4 课：钟点前用 at"
       },
       {
-       "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+       "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
        "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
       },
       {
@@ -8689,11 +8691,11 @@
        "hint": "回看第 3 课：三单主语用 doesn't"
       },
       {
-       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+       "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
        "hint": "回看第 4 课：钟点前用 at"
       },
       {
-       "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+       "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
        "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
       },
       {
@@ -8774,11 +8776,11 @@
         "hint": "回看第 3 课：三单主语用 doesn't"
        },
        {
-        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
         "hint": "回看第 4 课：钟点前用 at"
        },
        {
-        "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+        "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
         "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
        },
        {
@@ -8852,11 +8854,11 @@
         "hint": "回看第 3 课：三单主语用 doesn't"
        },
        {
-        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
         "hint": "回看第 4 课：钟点前用 at"
        },
        {
-        "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+        "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
         "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
        },
        {
@@ -8921,11 +8923,11 @@
         "hint": "回看第 3 课：三单主语用 doesn't"
        },
        {
-        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
         "hint": "回看第 4 课：钟点前用 at"
        },
        {
-        "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+        "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
         "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
        },
        {
@@ -8988,11 +8990,11 @@
         "hint": "回看第 3 课：三单主语用 doesn't"
        },
        {
-        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
+        "re": "(?i)\\b(in|on)\\s+(\\d{1,2}(:\\d\\d)?\\b(?!\\s*(minutes|hours|days|weeks))|(five|six|seven|eight|nine|ten|eleven) (thirty|o['’]?clock))",
         "hint": "回看第 4 课：钟点前用 at"
        },
        {
-        "re": "(?i)\\b(in|at)\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+        "re": "(?i)\\bin\\s+(the\\s+)?weekends?\\b|\\bat\\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
         "hint": "回看第 4 课：星期几、周末用 on，说 on weekends"
        },
        {
