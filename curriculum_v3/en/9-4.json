@@ -1,0 +1,4653 @@
+{
+ "id": "en.9.4",
+ "title": "早期现代英语",
+ "goal": "en.9 文学与经典英语：thou/thee/thy/thine 和 you 的区别；动词词尾 -est/-eth 和 art/hast/doth；旧式否定和疑问（I know not, Know you...?）；旧式语序和省略；已经变义的词（wherefore, anon, presently）",
+ "lessons": [
+  {
+   "id": "en.9.4.1",
+   "title": "thou/thee/thy/thine 和 you 的区别",
+   "en": "Thou, Thee, Thy, Thine, and You",
+   "goal": "分清早期现代英语里 thou/thee/thy/thine 的四个格，读懂它和 you 之间亲疏与尊卑的社交信号。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上个单元我们读了莎士比亚的十四行诗。十四行诗里常在第 9 行或第 13 行出现语气或视角的大转折，这个结构位置叫什么？",
+     "o": [
+      "押韵对句（rhyming couplet）",
+      "诗行转折（volta）",
+      "跨行连续（enjambment）",
+      "半韵（slant rhyme）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 押韵对句是指末尾两行押同韵的诗句，负责收束全诗，并不是专门指代观点转折点的术语。",
+      "✓ 没错，volta 源自意大利语的「转身」，正是十四行诗里情感、论点或视角发生关键转折的位置。",
+      "✗ 跨行连续是指句子在行尾不停顿、直接跨到下一行继续，和诗歌段落的语义转折点不是一回事。",
+      "✗ 半韵是指末尾辅音或元音近似但不完全相同的押韵方式，属于语音技巧，而不是诗歌结构转折。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "读传统英文格律诗时，莎士比亚最常用的节奏是五步抑扬格（iambic pentameter）。标准的一行里有多少个音步？",
+     "o": [
+      "3 个音步（6 个音节）",
+      "4 个音步（8 个音节）",
+      "5 个音步（10 个音节）",
+      "6 个音步（12 个音节）"
+     ],
+     "a": 2,
+     "why": [
+      "✗ 3 个音步叫三步格（trimeter），节奏短促，并不是莎士比亚十四行诗和戏剧对白的标准行长。",
+      "✗ 4 个音步叫四步格（tetrameter），常见于民谣或短诗，比五步抑扬格少了一个轻重音步。",
+      "✓ 正确，penta- 表示「五」，五步抑扬格就是五个「轻—重」音步，标准状态下刚好构成 10 个音节。",
+      "✗ 6 个音步叫六步格（hexameter），在英文诗里偶尔用于行尾收束，不是莎士比亚的常规节奏。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Shall I compare thee to a summer's day?",
+       "我该把你比作夏日吗？"
+      ],
+      [
+       "Thou art more lovely and more temperate.",
+       "你比夏日更可爱，也更温和。"
+      ]
+     ],
+     "q": "这是莎士比亚《十四行诗第 18 首》的开篇两句。同样都在指「你」，为什么第一句用 thee，第二句却换成 thou？",
+     "o": [
+      "thee 是复数「你们」，thou 是单数「你」",
+      "thee 放在动词后面作宾语，thou 放在句首作主语",
+      "thee 表示尊敬的「您」，thou 表示随意的「你」",
+      "thee 用于疑问句，thou 只能用于肯定陈述句"
+     ],
+     "a": 1,
+     "why": [
+      "✗ thee 和 thou 都是单数的「你」，并不区分单复数；当时表示复数「你们」的是 ye 和 you。",
+      "✓ 对了，第一句里 compare thee 是「把你拿来比」，作宾语用 thee；第二句里 Thou art 是「你是」，作主语用 thou。",
+      "✗ thee 和 thou 属于同一套代词的不同语法格，两者在亲疏尊卑上完全相同，区别尊卑的是 thou 和 you。",
+      "✗ 疑问句里同样可以用 thou，比如 Art thou there?，它们切换的依据是句子成分，而不是句型。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "O Romeo, Romeo, wherefore art thou Romeo?",
+       "哦，罗密欧，罗密欧，你为什么偏偏是罗密欧？"
+      ],
+      [
+       "Deny thy father and refuse thy name.",
+       "抛弃你的父亲，拒绝你的姓氏吧。"
+      ]
+     ],
+     "q": "这是《罗密欧与朱丽叶》第二幕第二场的经典台词。句中的 thy father 和 thy name 里，thy 相当于现代英语里的哪个词？",
+     "o": [
+      "you（你）",
+      "your（你的）",
+      "yours（你的东西）",
+      "yourself（你自己）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 相当于主格或宾格 you 的是 thou 和 thee，而 thy 后面紧跟着名词 father 和 name，起修饰作用。",
+      "✓ 准确，thy 相当于现代英语的形容词性物主代词 your，放在名词前面表示「你的父亲」「你的姓氏」。",
+      "✗ 独立使用、后面不接名词的 yours 对应的是 thine，而不是需要紧贴名词的 thy。",
+      "✗ 反身代词 yourself 在早期现代英语里对应的是 thyself，和物主代词 thy 的用法不同。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "thou/thee/thy/thine 的四格对应",
+     "beats": [
+      {
+       "say": "今天我们正式走进早期现代英语（Early Modern English），也就是大约 1500 年到 1700 年间、莎士比亚和《钦定本圣经》所用的英语。很多学习者一翻开莎士比亚，最先被绊住的不是生词，而是满纸的 thou、thee、thy、thine。其实这组词一点也不神秘，它们并不是什么高深的文言文，只是英语在几百年前保留下来的一套「单数第二人称」代词。现代英语把单数的「你」和复数的「你们」全合并成了一个 you，所以你会觉得奇怪。但在莎士比亚的时代，单数「你」有自己完整的一套变格，就像今天的 I、me、my、mine 一样工整。只要你把这套四格表格和 I/me/my/mine 对齐来看，所有句子马上就能看懂。",
+       "note": "早期现代英语约指 1500–1700 年；thou 一族原本只是单数的「你」。",
+       "ex": [
+        [
+         "I / me / my / mine",
+         "我（主格 / 宾格 / 形容词性物主 / 名词性物主）",
+         "现代英语第一人称仍保留完整四格"
+        ],
+        [
+         "thou / thee / thy / thine",
+         "你（主格 / 宾格 / 形容词性物主 / 名词性物主）",
+         "与 I/me/my/mine 一一对应，规律整齐"
+        ],
+        [
+         "you / you / your / yours",
+         "你们；或敬称的您",
+         "现代英语只留下了这一套并兼管单复数"
+        ]
+       ]
+      },
+      {
+       "say": "先看最核心的一对：主格 thou 和宾格 thee。thou 的美式读音是 /ðaʊ/，和现代词 now、how 押韵，开头的 th 发浊齿擦音 /ð/，跟 this、that 的开头一样。它在句子里专门做主语，也就是发出动作的那个人，对应现代英语里做主语的 you。而 thee 读作 /ði/，和 see、tree 押韵，专门做动词宾语或介词宾语，也就是承受动作的那个人，对应现代英语里做宾语的 you。你可以用最直白的办法记：I 对 thou，me 对 thee。你看，me 和 thee 尾巴都是 -ee 的长音 /i/，天然就是一对宾格搭档。以后读到 I tell thee 或 look at thee，马上反应过来就是 I tell you 和 look at you。",
+       "note": "thou /ðaʊ/ = 主语「你」；thee /ði/ = 宾语「你」（记住 me ↔ thee）。",
+       "ex": [
+        [
+         "Thou art more lovely and more temperate.",
+         "你更可爱，也更温和。（莎士比亚《十四行诗第 18 首》）",
+         "thou 在动词 art 前作主语"
+        ],
+        [
+         "Shall I compare thee to a summer's day?",
+         "我该把你比作夏日吗？（莎士比亚《十四行诗第 18 首》）",
+         "thee 在动词 compare 后作宾语"
+        ],
+        [
+         "Get thee to a nunnery.",
+         "你去修道院吧。（莎士比亚《哈姆雷特》）",
+         "thee 跟在动词 get 后作宾语，此处带反身意味"
+        ]
+       ]
+      },
+      {
+       "say": "接下来看物主代词这一对：thy 和 thine。thy 读作 /ðaɪ/，和 my 押韵；thine 读作 /ðaɪn/，和 mine 押韵。它们的分工跟 my 和 mine 很像，但多了一个你熟悉的小规矩——就像不定冠词 a 和 an 的区别一样。当后面紧跟的名词以辅音音素开头时，用 thy，比如 thy father、thy name。当后面紧跟的名词以元音音素开头时，为了读起来顺口不打结，就要用带鼻音结尾的 thine，比如 thine eyes、thine own self。在早期现代英语里，以字母 h 开头的词前面也常放 thine，比如 thine heart。此外，如果「你的」后面不接名词、单独站着，就一律用 thine，相当于现代英语的 yours，例如 All that is mine is thine。",
+       "note": "thy + 辅音音素名词；thine + 元音音素名词（及部分 h 开头词），或独立作「你的（东西）」。",
+       "ex": [
+        [
+         "Deny thy father and refuse thy name.",
+         "抛弃你的父亲，拒绝你的姓氏。（莎士比亚《罗密欧与朱丽叶》）",
+         "father 和 name 均以辅音开头，用 thy"
+        ],
+        [
+         "To thine own self be true.",
+         "要忠于你自己。（莎士比亚《哈姆雷特》）",
+         "own 以元音开头，所以用 thine 而非 thy"
+        ],
+        [
+         "For thine is the kingdom, and the power, and the glory.",
+         "因为国度、权柄、荣耀，全是你的。（《钦定本圣经·马太福音》）",
+         "thine 独立作表语，相当于现代的 yours"
+        ]
+       ]
+      },
+      {
+       "say": "把反身代词 thyself（/ðaɪˈsɛlf/）也加进来，这张全家福就齐了：thou、thee、thy、thine、thyself，刚好对应现代英语的 you、you、your、yours、yourself。为什么现代英语学习者读莎士比亚时总觉得绕？因为现代的 you 把主格和宾格混在一起了，我们平时看 you 不必管它是主语还是宾语。而早期现代英语把每个语法位置都标得清清楚楚，其实反而帮你拆解长句！遇到语序倒装的诗句时，只要一眼扫到 thou，你就知道它一定是主语；扫到 thee，你就知道它一定是宾语，根本不用猜谁对谁做了什么。这个辨认技巧在第四课讲旧式语序时会派上大用场。",
+       "note": "倒装诗句中，thou 锁定主语，thee 锁定宾语，反而能帮你秒拆句子结构。",
+       "ex": [
+        [
+         "Know thyself.",
+         "认识你自己。（经典格言英译）",
+         "thyself 对应 yourself"
+        ],
+        [
+         "Thee I trust, not him.",
+         "我信任的是你，不是他。（仿写）",
+         "即使宾语提前到句首，thee 的格位依然标明它是宾语"
+        ]
+       ]
+      },
+      {
+       "say": "最后顺手记一下这几个词在诗歌里的朗读感觉。整套词都以柔和的浊音 /ð/ 开头，读起来不像 t 那样生硬。你可以把四个韵脚连成一串顺口溜来读：thou 押 now，thee 押 see，thy 押 my，thine 押 mine。当你大声念出 Shall I compare thee to a summer's day? 时，试着把 thee 读成饱满的 /ði/，不要读成 /si/ 或 /ti/。舌尖轻轻抵在上下门牙之间，声带振动，就能念出那种地道又流畅的古雅质感。顺带一提，和 thou 配套的动词往往还会带 -st 或 -est 词尾，比如 thou art、thou hast、thou dost，这些动词变化我们留到下一课专门拆解，这节课你先认出它们的主语是 thou 就够了。",
+       "note": "全部以浊齿擦音 /ð/ 开头：thou /ðaʊ/、thee /ði/、thy /ðaɪ/、thine /ðaɪn/。",
+       "ex": [
+        [
+         "Where art thou now?",
+         "你现在在哪里？（仿写）",
+         "thou 与 now 押韵，均发 /aʊ/"
+        ],
+        [
+         "I give thee all my heart, and ask for thine.",
+         "我把整颗心交给你，也求取你的心。（仿写）",
+         "thee 作宾语，thine 独立作宾语相当于 yours"
+        ]
+       ]
+      },
+      {
+       "say": "学完四格，有三个新手最常踩的坑，我提前帮你标出来。第一，很多人凭感觉乱用 thou，觉得它听起来古风就到处塞，结果写出 I love thou 这种句子。记住，动词 love 后面需要宾格，必须用 thee，也就是 I love thee。第二，不少人背过 thy = your，于是在元音开头名词前也写 thy own 或 thy eyes，忽略了早期现代英语里「元音前用 thine」的习惯。第三，最常见也最深的误解，是以为 thou 比 you 更尊敬、更客气。恰恰相反，在莎士比亚的年代，thou 是亲近、随便或者上对下的称呼，you 才是客气、体面、带距离感的称呼。至于为什么我们今天会产生相反的错觉，我们马上在下一段揭晓。",
+       "note": "三大误区：主宾混用、元音前漏用 thine、把 thou 误当成敬称。",
+       "bad": [
+        [
+         "I love thou with all my heart.",
+         "I love thee with all my heart.",
+         "love 后面需要宾格，thou 只能作主语，宾语必须用 thee"
+        ],
+        [
+         "Open thy eyes and look around.",
+         "Open thine eyes and look around.",
+         "eyes 以元音音素开头，早期现代英语习惯用 thine 避免元音相撞"
+        ],
+        [
+         "把 thou 翻译成恭敬的「您」",
+         "按语境把 thou 译成亲密的「你」或居高临下的「你」",
+         "在早期现代英语里，敬称是 you，thou 才是亲疏距离近或地位较低一方的称呼"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然 thou 在当时不是敬称，那为什么 1611 年的《钦定本圣经》和基督教祈祷文里，人们对上帝说话却一口一个 Thou、Thee、Thy 呢？这不是前后矛盾吗？其实一点也不矛盾。1611 年翻译《圣经》时，译者非常忠实于希伯来语和希腊语原文的「单复数区分」：上帝只有一位，是单数，所以用单数的 thou，同时这也传达出信徒与上帝之间直接、亲近、不隔一层客套的关系。后来到了 17 世纪中后期，日常英语里的 thou 渐渐消失了，只保留在教堂祷告、诗歌和古书里。几百年过去，现代人平时听不到 thou，只在庄严的宗教和古典文学里遇见它，于是大脑就自动给它贴上了「庄重、神圣、高级」的标签。历史开了个很有意思的玩笑。",
+       "note": "圣经用 thou 最初是为了忠实区分单数与表达亲近，后世才因罕见而显得庄重。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句的代词格位完全符合早期现代英语的规范？",
+        "o": [
+         "I shall never forget thou.",
+         "Thee art my dearest friend.",
+         "Keep this secret in thine own heart.",
+         "This sword is thy, not mine."
+        ],
+        "a": 2,
+        "why": [
+         "✗ forget 后面需要宾语，这里应该用宾格 thee，不能用主格 thou。",
+         "✗ 句首作主语必须用主格 thou，thee 是宾格，不能放在动词 art 前面作主语。",
+         "✓ 正确，own 以元音音素开头，前面用 thine 修饰，完全符合早期现代英语的拼读习惯。",
+         "✗ 独立作表语、后面不接名词时，应该用相当于 yours 的 thine，而不是形容词性的 thy。"
+        ]
+       }
+      },
+      {
+       "say": "总结一下这一节的核心：thou、thee、thy、thine、thyself 并不是神秘的古语咒语，它们就是早期现代英语里完整的单数「你」四格体系，和 I、me、my、mine、myself 一一对应。读古诗或戏剧时，认准 thou 作主语、thee 作宾语，就能一眼看清句子骨架；遇到元音开头的名词或独立作表语时，自然切换到 thine。把这套格位表装进脑子，接下来我们就能去听懂人物之间微妙的人际暗流了。",
+       "note": "四格速记：thou(主) / thee(宾) / thy(辅音前) / thine(元音前或独立)。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "句子「I thank ____ for ____ kindness.」里，按早期现代英语应该依次填入哪两个词？",
+       "o": [
+        "thou / thy",
+        "thee / thy",
+        "thee / thine",
+        "thou / thine"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 第一空跟在动词 thank 后面作宾语，必须用宾格 thee，不能用主格 thou。",
+        "✓ 准确，thank 后面接宾格 thee，而 kindness 以辅音音素 /k/ 开头，前面用 thy。",
+        "✗ 第一空的 thee 没问题，但 kindness 以辅音开头，不需要用元音前的 thine。",
+        "✗ 第一空错把主格 thou 放在了宾语位置，第二空也不该在辅音词前用 thine。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "如果把现代英语的「Take care of yourself, and trust your own ears.」改成早期现代英语单数形式，最自然的是哪一句？",
+       "o": [
+        "Take care of thyself, and trust thine own ears.",
+        "Take care of thyself, and trust thy own ears.",
+        "Take care of thee, and trust thine own ears.",
+        "Take care of thou, and trust thy own ears."
+       ],
+       "a": 0,
+       "why": [
+        "✓ 非常准确，yourself 对应反身代词 thyself，own 以元音开头前面用 thine，两处都地道。",
+        "✗ 前半句的 thyself 正确，但后半句 own 以元音开头，按早期现代英语规范应该用 thine own。",
+        "✗ 介词 of 后面表达「你自己」用反身代词 thyself 更贴合原句的 yourself，而不是普通宾格 thee。",
+        "✗ 介词后面不能用主格 thou，且 own 前面也应该使用 thine 而不是 thy。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "thou 和 you 的社交密码：亲密、尊卑与翻脸",
+     "beats": [
+      {
+       "say": "弄清了格位，我们来看更有意思的一层：既然 thou 是单数、you 原本是复数，为什么在莎士比亚的戏剧里，一个人对着另一个人说话，一会儿用 you，一会儿又换成 thou？这就涉及语言学里著名的「T-V 区分」，就像法语的 tu 和 vous、德语的 du 和 Sie，也像中文里的「你」和「您」。大约从 13 世纪起，受诺曼法语影响，英语里的复数 you 开始被借来称呼单个高贵人物，表示尊敬和礼貌。到了莎士比亚的年代，伦敦街头每个人都精通这套社交密码：用 you 还是用 thou，不仅说明你们的阶级高低，更实时直播着你们此刻的感情温度。",
+       "note": "T-V 区分：you = 礼貌、正式、保持距离；thou = 亲密、随意或居高临下。",
+       "ex": [
+        [
+         "you（礼貌与距离）",
+         "类似于中文的「您」或客气的「你」",
+         "用于下对上、陌生人、体面的上层平辈之间"
+        ],
+        [
+         "thou（亲密或居高临下）",
+         "类似于极熟的「你」或居高临下的「你小子」",
+         "用于恋人、至交、长辈对晚辈、主人对仆人"
+        ],
+        [
+         "从 you 突然切到 thou",
+         "戏剧里的情绪警报",
+         "要么是彻底卸下防备、坠入爱河，要么是撕破脸皮、当面羞辱"
+        ]
+       ]
+      },
+      {
+       "say": "先看最温暖的用法：亲密与爱意。在恋人、夫妻、生死之交，或者父母对年幼子女说话时，thou 是一股扑面而来的热乎气。你回想一下刚才读过的《罗密欧与朱丽叶》：朱丽叶对着夜空呼唤罗密欧，开口就是 wherefore art thou Romeo 和 Deny thy father。她不需要用客套的 you 来保持体面，因为她心里早已把罗密欧当成最亲密的人。同样，在《十四行诗第 18 首》里，诗人用 Shall I compare thee 和 Thou art，把读者拉进一种贴近耳畔的私密倾诉里。在现代英语里，因为只剩一个 you，我们很难单凭代词就听出两人熟不熟；但在早期现代英语里，一个 thou 就把亲密感全写在了脸上。",
+       "note": "恋人、挚友、父母对子女用 thou，表达毫无隔阂的亲近与爱意。",
+       "ex": [
+        [
+         "Thou art my love, and I will follow thee.",
+         "你是我的爱人，我将追随你。（仿写）",
+         "恋人之间用 thou/thee 传递毫无保留的亲近"
+        ],
+        [
+         "Come hither, my child; what troubles thee?",
+         "过来，孩子，什么事让你烦恼？（仿写）",
+         "父母对孩子常用 thou/thee，既有亲情也有长幼次序"
+        ],
+        [
+         "Good night, sweet prince, and flights of angels sing thee to thy rest.",
+         "晚安，亲爱的王子，愿成群的天使歌唱着送你安息。（莎士比亚《哈姆雷特》）",
+         "挚友霍拉旭在哈姆雷特临终时改用 thee/thy，悲痛而深情"
+        ]
+       ]
+      },
+      {
+       "say": "再看冷峻的一面：社会等级。伊丽莎白时代的英国阶层分明，对话双方往往是不对称的。主人对仆人、贵族对平民、国王对臣子说话时，通常向下使用 thou，透着一种理所当然的权威；而仆人对主人、平民对贵族、臣子对国王回话时，则必须向上使用恭敬的 you。哪怕两个都是贵族，只要互相之间不算极亲密，平时见面也会互称 you，维持体面与分寸。你看《哈姆雷特》里，霍拉旭平时对王子哈姆雷特一直毕恭毕敬地用 you，直到最后一幕哈姆雷特中剑倒地、生命垂危，霍拉旭才在极度悲痛中冲破礼数，说出了上面那句 sing thee to thy rest。一个代词的切换，胜过十句舞台说明。",
+       "note": "阶级不对称：上对下用 thou，下对上用 you；体面平辈互称 you。",
+       "ex": [
+        [
+         "Fetch me my cloak, and haste thee.",
+         "把我的斗篷拿来，快点。（仿写）",
+         "主人吩咐仆人，习惯向下用 thou/thee"
+        ],
+        [
+         "As you command, my lord.",
+         "遵命，大人。（仿写）",
+         "仆人回复主人，必须用尊敬的 you"
+        ],
+        [
+         "You are welcome, sir; I pray you enter.",
+         "欢迎您，先生，请进。（仿写）",
+         "体面的平辈或陌生人之间，用 you 保持礼貌距离"
+        ]
+       ]
+      },
+      {
+       "say": "最精彩的戏剧张力，藏在「翻脸」的那一刻。想象一下：两个平时客客气气互称 you 的体面人，吵着吵着，其中一方突然把称呼换成了 thou。这在当时相当于当面把对方降格成仆人、孩童甚至禽兽，是赤裸裸的轻蔑和挑衅！莎士比亚在喜剧《第十二夜》里甚至把 thou 当成了动词来用。托比爵士教唆傻气的安德鲁爵士去写挑战信，故意煽风点火说：If thou thou'st him some thrice, it shall not be amiss——「你要是冲他连着『你』上三回，准没错」。历史上真实发生过的一幕更有名：1603 年沃尔特·罗利爵士受审时，检察官爱德华·科克气急败坏地冲这位贵族吼道：I thou thee, thou traitor!（我偏要冲你叫 thou，你这叛徒！）读懂这层潜台词，你再看莎剧里的吵架戏，立刻就能听见刀光剑影。",
+       "note": "平辈或下对上突然改用 thou = 蓄意降格、轻蔑与羞辱（甚至动词化为 to thou someone）。",
+       "ex": [
+        [
+         "If thou thou'st him some thrice, it shall not be amiss.",
+         "如果你冲他连着用三次「thou」，准没错。（莎士比亚《第十二夜》）",
+         "把 thou 活用成动词，意思是「故意用 thou 羞辱对方」"
+        ],
+        [
+         "I thou thee, thou traitor!",
+         "我就用 thou 叫你，你这个叛徒！（1603 年庭审实录）",
+         "用 thou 强行剥夺对方的体面地位，充满敌意"
+        ]
+       ]
+      },
+      {
+       "say": "听到这里你可能会好奇：这么好用的一套社交密码，后来怎么消失了呢？主要原因其实很接地气——怕得罪人。17 世纪的英国，城市商业越来越发达，中产阶层壮大，大家在街上、酒馆里遇到的陌生人越来越多，一时摸不清对方的身家地位。如果喊错一声 thou，可能当场引发决斗或结仇；而一律喊 you，既安全又体面，谁也不会被冒犯。久而久之，礼貌的 you 不断扩张地盘，把单数的 thou 挤出了日常口语。顺便提一句，原本复数主格还有个词叫 ye（如 Hear ye! 听着！），复数宾格是 you；后来宾格 you 不仅吃掉了单数的 thou，还顺手吃掉了复数主格 ye，成了今天一统江湖的唯一第二人称。",
+       "note": "17 世纪为避免冒犯陌生人，安全的 you 逐渐取代 thou，也合并了复数主格 ye。",
+       "ex": [
+        [
+         "O ye of little faith!",
+         "你们这些小信的人哪！（《钦定本圣经·马太福音》）",
+         "ye 原为复数主格「你们」，现代英语已合并为 you"
+        ],
+        [
+         "You know not what you say.",
+         "您不知道自己在说什么。（仿写）",
+         "无论单复数或尊卑，17 世纪后期起都逐渐统一为 you"
+        ]
+       ]
+      },
+      {
+       "say": "读戏剧对白时，有三个关于 thou 和 you 的常见误判需要避开。第一，以为同一场戏里两个人只会有一种固定称呼。其实莎士比亚最擅长在短短十行内让人物在 you 和 thou 之间来回切换，每次切换都对应着情绪升温、突然动怒或强行拉回冷静。第二，把 you 一概当成复数「你们」。在 16 世纪末，对着单个人用 you 早已是常态，必须结合上下文判断是在对一个人说还是对一群人说。第三，看到 ye 就以为它和 thou 是同义词。其实 ye 是复数主格「你们」，和单数的 thou 根本不是一拨，只是因为现在都不常用，大家容易混成一团。",
+       "note": "留心同一场景内 you ↔ thou 的切换；区分单数 thou 与复数主格 ye。",
+       "bad": [
+        [
+         "看见 you 就译成复数「你们」",
+         "先看对话对象有几人，单人时多表礼貌或距离感的「你/您」",
+         "早期现代英语里 you 既可指复数，也是单数礼貌称呼"
+        ],
+        [
+         "把 ye 当成 thou 的另一种拼法",
+         "把 ye 认作复数主格「你们」",
+         "ye 属于 ye/you 复数家族，而 thou 属于单数家族"
+        ],
+        [
+         "忽略同一段台词里 you 和 thou 的转换",
+         "专门停下来问：人物在这一句为什么换了称呼？",
+         "称呼突变往往是剧本里最直接的情绪转折信号"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然日常英语已经抛弃了 thou，那今天还有没有地方能听到它？还真有！在英格兰北部的约克郡、兰开夏郡等部分传统方言里，老一辈人偶尔还会用 tha 或 thee 称呼熟人。另外，宗教派别贵格会（Quakers）在 17 世纪曾坚决反对用 you 奉承权贵，主张人人平等、对谁都用单数的 thee 和 thou，这种说法在部分历史文献和老派信徒中流传了很久。而对我们现代英语读者来说，学懂 thou 和 you 的最大收获，是不再把莎士比亚读成一堆扁平的中文「你」，而是能像当年伦敦剧场的观众一样，听出每一句台词背后是温柔、客套，还是剑拔弩张。",
+       "note": "读懂 you/thou 切换，就能听出莎剧对白里隐藏的温度与火药味。",
+       "pause": {
+        "t": "c",
+        "q": "在莎士比亚的戏剧里，两位平时互称 you 的贵族在争执中，其中一方突然改口对另一方说「Thou liest!（你在撒谎！）」。这个称呼变化最可能传达什么情绪？",
+        "o": [
+         "他突然想起了两人的深厚友谊，试图缓和气氛",
+         "他故意把对方降格，表达强烈的轻蔑、愤怒与挑衅",
+         "他想提醒对方在场还有其他听众，所以换了复数",
+         "他出于礼貌，把称呼升格为更正式的敬称"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 正在争执并指责对方撒谎，语境明显敌对，并不是在表达亲密或缓和气氛。",
+         "✓ 完全正确，平时互称 you 的平辈在吵架时改用 thou，就是故意贬低对方地位的激烈羞辱。",
+         "✗ thou 是单数而不是复数，改用 thou 并不是为了指代在场的其他听众。",
+         "✗ 在早期现代英语中，you 才是正式敬称，thou 的礼貌级别低于 you，不是升格。"
+        ]
+       }
+      },
+      {
+       "say": "这一节我们拆开了 thou 和 you 背后的社交密码：you 负责礼貌、体面与距离，thou 则负责亲密、上对下的权威，以及平辈翻脸时的当面羞辱。后来为了避免在陌生人之间用错称呼惹麻烦，安全的 you 逐渐接管了所有场合，也顺手合并了复数主格 ye。以后你再读早期现代英语剧本，只要留心人物什么时候用 you、什么时候切到 thou，就能直接读出潜台词。",
+       "note": "看懂代词切换 = 听懂早期现代英语对白的潜台词。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "17 世纪中后期，日常口语里 you 逐渐淘汰 thou 的主要社交原因是什么？",
+       "o": [
+        "thou 的发音太长，人们念起来太费劲",
+        "国王颁布法律禁止平民继续使用 thou",
+        "社会流动加快后，用礼貌的 you 最稳妥，不容易冒犯摸不清身份的陌生人",
+        "圣经翻译完全删掉了 thou，导致大家不再认识这个词"
+       ],
+       "a": 2,
+       "why": [
+        "✗ thou 只有一个音节，发音并不长也不费劲，淘汰它并不是因为语音长度问题。",
+        "✗ 英国历史上并没有禁止使用 thou 的国王法令，这是日常交际中自然发生的语言演变。",
+        "✓ 对了，随着城市交往变多，贸然对陌生人用 thou 容易失礼，一律用 you 最安全体面。",
+        "✗ 1611 年的《钦定本圣经》反而大量保留了 thou，并没有删掉这个词。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "关于早期现代英语里的 ye，下面哪一项说法最准确？",
+       "o": [
+        "ye 是单数宾格，和 thee 的用法完全一样",
+        "ye 原本是复数主格「你们」，后来被复数宾格 you 统一替代了",
+        "ye 是物主代词，相当于现代英语的 your",
+        "ye 只能用来称呼国王或神明，不能对普通人使用"
+       ],
+       "a": 1,
+       "why": [
+        "✗ ye 属于复数体系且原本作主语，并不是单数宾格，和 thee 的功能不同。",
+        "✓ 准确，早期现代英语里 ye 是复数主格、you 是复数宾格，后来 you 兼管了主格和宾格。",
+        "✗ 物主代词是 thy/thine（单数）或 your/yours（复数），ye 不是物主代词。",
+        "✗ ye 可以对着一群普通听众使用，比如集市公告里的 Hear ye!，并非专指王室或神明。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "中文「你/您」对照英文 thou/you",
+     "beats": [
+      {
+       "say": "很多中文母语者学 thou 和 you，最大的障碍并不是记不住规则，而是第一反应把它们放反了。因为中文的「你」和「您」直到今天还在日常使用，而且我们习惯把「古雅少见的词」自动对应到「尊敬」。于是看见现代英语里天天用的 you，大脑会觉得它平平无奇像「你」；看见几百年没见过的 thou，大脑反而给它加上一层敬畏滤镜，误以为它是「您」。其实只要把方向彻底翻过来，你会发现中文的「你/您」刚好就是理解早期现代英语最好的参照系：当时的 you 对应今天的「您」或客气的「你」，而当时的 thou 才对应熟人之间的「你」或训斥时的「你」。",
+       "note": "别被古雅错觉误导：早期现代英语的 you ≈ 您，thou ≈ 亲近或居高临下的你。",
+       "ex": [
+        [
+         "I thank you, sir. / 谢谢您，先生。",
+         "下对上或陌生人之间，用 you 表达尊重与分寸",
+         "对应中文的「您」"
+        ],
+        [
+         "I love thee, my dear. / 我爱你，亲爱的。",
+         "亲密关系里用 thou/thee，毫无客套感",
+         "对应中文亲昵的「你」"
+        ]
+       ]
+      },
+      {
+       "say": "不过，中文的「你/您」和早期现代英语的 thou/you 也有一个关键差别：在现代汉语里，平辈吵架时通常不会单靠从「您」改成「你」就构成重大羞辱，除非原本在极其正式的场合故意撤掉敬称；但在莎士比亚时代的阶层社会里，代词直接绑定着身份尊严。如果一位贵族在法庭上被人改口叫 thou，那种冒犯感更接近中文古装剧里突然把「大人」「阁下」狠狠改成「你这厮」或「尔等」。翻译莎剧时，优秀的译者不会把所有 thou 和 you 都机械地译成同一个「你」，而是会看上下文：温情时加亲昵语气，客套时用「您」，翻脸时则用更尖锐的称呼把火药味传出来。",
+       "note": "翻脸时的 thou 带有强烈降格意味，接近中文古语里从「阁下」改口称「你这厮」。",
+       "ex": [
+        [
+         "Thou villain! / 你这恶徒！",
+         "冲突中改用 thou，直接剥夺对方的体面",
+         "中文翻译常配合贬义称呼还原攻击性"
+        ]
+       ]
+      },
+      {
+       "say": "还有一个特别值得留意的对照点：中文的「你」和「您」没有主格、宾格、物主格的形态变化，放在动词前面还是后面都长一个样；而早期现代英语的 thou 家族不仅表达亲疏，还同时承担四格分工。所以从中文切到读早期现代英语时，你要养成「双通道扫描」的习惯——第一眼看词形（thou/thee/thy/thine）定语法成分，第二眼看阵营（thou 还是 you）定人物关系。只要这两个开关同时打开，哪怕面对一整页莎士比亚原版对白，你也能既抓准句子主干，又读出字里行间的人情冷暖。",
+       "note": "双通道读法：词形定语法格位，阵营定人物关系。",
+       "ex": [
+        [
+         "I pray you, tell me what thou hast heard. / （刻意混用示例，仿写）",
+         "前句用 you 显客套，后句切 thou 显急切或压迫",
+         "双通道扫描能同时抓出语法成分与情绪转变"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "翻译下面这句对白时，哪一种中文处理最能还原早期现代英语里 thou 的社交味道？原句（老主人对贴身老仆人温和地说）：「Rest thee now, old friend; thy work is done.」",
+        "o": [
+         "「您现在歇着吧，老朋友；您的活儿干完了。」",
+         "「现在歇会儿吧，老伙计；你的活儿干完了。」",
+         "「你们现在都休息吧，老朋友们；你们的工作结束了。」",
+         "「尔等即刻退下安歇，汝之差事已毕。」"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 老主人对贴身老仆人用 thee 和 thy，体现的是亲近且上对下的自然口吻，译成「您」把尊卑弄反了。",
+         "✓ 很贴切，用平实亲近的「你」和「老伙计」，既保留了老主人的权威，又传达出长期相处的温情。",
+         "✗ thee 和 thy 都是单数第二人称，old friend 也是单数，不能翻译成复数的「你们」。",
+         "✗ 早期现代英语的 thou 在当时只是自然口语，译成过分生硬的文言文会丢掉原文的亲切温度。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：用早期现代英语正确的物主代词补全哈姆雷特里的名句「To ____ own self be true.」（要忠于你自己）。",
+     "ans": [
+      "thine"
+     ],
+     "e": "后面的 own 以元音音素开头，早期现代英语在元音前要用 thine 而不是 thy，读起来才顺口。回看「thou/thee/thy/thine 的四格对应」第 3 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "rw",
+     "q": "改写：把现代英语「I trust you, and I will guard your house.」改写成早期现代英语单数亲密说法（保留 I trust / I will guard 动词不变，只替换两个第二人称代词）。",
+     "ans": [
+      "I trust thee, and I will guard thy house.",
+      "I trust thee and I will guard thy house."
+     ],
+     "e": "trust 后面作宾语要把 you 换成宾格 thee；house 以辅音音素 /h/ 开头且是一般辅音环境，your 换成 thy（写成 thine house 虽在极古用法偶见，但常规教学以 thy house 为标准）。回看「thou/thee/thy/thine 的四格对应」第 2 段和第 3 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把下面这句早期现代英语仿写译成自然中文（背景：恋人临别时的深情叮嘱）：「Keep this ring, for all my heart is thine.」",
+     "ans": [
+      "收好这枚戒指，因为我的整颗心都是你的。",
+      "留着这枚戒指吧，因为我的全部真心都属于你。",
+      "收好这枚戒指，因为我整颗心都是你的。"
+     ],
+     "e": "句末的 thine 独立作表语，相当于现代英语的 yours，译成「你的」或「属于你」；恋人语境用亲密的「你」而不是「您」。回看「thou/thee/thy/thine 的四格对应」第 3 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "在一段 16 世纪的剧本对白里，年轻商人在集市上遇到一位素不相识的绅士，想礼貌地问对方是否见过他的马。下面哪一句最符合当时的社交礼仪？",
+     "o": [
+      "Sir, have you seen my horse?",
+      "Sir, hast thou seen my horse?",
+      "Sir, hath thee seen my horse?",
+      "Sir, have thy seen my horse?"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 完全正确，面对素不相识且地位较高的绅士，必须使用礼貌的 you，避免冒犯对方。",
+      "✗ 对陌生的绅士直接用 thou 显得极不礼貌，甚至带有居高临下的挑衅意味，不符合礼仪。",
+      "✗ 除了对陌生绅士不该用 thou 家族外，thee 是宾格，语法上也不能放在主语位置。",
+      "✗ thy 是形容词性物主代词，必须修饰名词，根本不能单独充当句子的主语。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "请写 3 句简短的早期现代英语单数例句（仿写即可，每句至少包含一个 thou/thee/thy/thine/thyself），并用中文括号标出说话人的关系场景：第 1 句用 thou 作主语；第 2 句用 thee 作宾语；第 3 句用 thy 或 thine（并在句末注明为什么选它）。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单检查你刚才写的 3 个句子，修正任何格位或场景不匹配的地方：",
+     "checklist": [
+      "第 1 句的 thou 确实充当句子主语，而不是放在动词或介词后面",
+      "第 2 句的 thee 确实充当动词或介词的宾语，且场景符合亲密、上对下或翻脸之一",
+      "第 3 句准确区分了 thy（辅音前）与 thine（元音前或独立作「你的」）"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "离开本课前最后确认一次：下面关于 thou 和 you 的总结，哪一项完全正确？",
+     "o": [
+      "thou 是敬称、you 是亲昵称呼，因为圣经里对上帝都用 thou",
+      "thou/thee/thy/thine 是单数四格，社交上用于亲密、上对下或翻脸；you 则用于复数及单数礼貌称呼",
+      "thee 只能用在疑问句，thy 只能用在感叹句",
+      "ye 和 thou 都是单数主格，在莎士比亚戏剧里可以完全互换"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 正好说反了，圣经用 thou 是因为上帝是单数且表亲近，在当时的日常社交中 you 才是敬称。",
+      "✓ 精准概括了本课的全部核心：语法上分清四格，社交上读懂亲疏、尊卑与翻脸的切换。",
+      "✗ thee 和 thy 的区别在于宾格与物主格，和疑问句或感叹句的句型完全没有绑定关系。",
+      "✗ ye 是复数主格「你们」，thou 是单数主格「你」，两者单复数不同，不能互换。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文，向一个刚准备读莎士比亚的朋友解释：为什么读到两个体面人吵架时突然从 you 换成 thou，比直接骂一句脏话更有戏剧杀伤力？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "大声朗读莎士比亚《十四行诗第 18 首》的开篇两句，注意浊齿擦音 /ð/ 和四个代词的韵脚：Shall I compare thee to a summer's day? / Thou art more lovely and more temperate."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：在早期现代英语里，与现代宾格 me 语法位置完全对应的是哪一个词？",
+      "o": [
+       "thou",
+       "thee",
+       "thy",
+       "thine"
+      ],
+      "a": 1,
+      "why": [
+       "✗ thou 是主格，对应现代英语的主格 I 或作主语的 you，并不能放在动词或介词后面作宾语。",
+       "✓ 对了，thee 专门作动词或介词宾语，读音 /ði/，刚好和宾格 me 形成一对记忆搭档。",
+       "✗ thy 是形容词性物主代词，相当于 your，必须放在名词前面，不能单独充当宾语。",
+       "✗ thine 是物主代词，用于元音开头名词前或独立表「你的东西」，不是人称宾格。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "下面哪一个短语符合早期现代英语里 thy 与 thine 的搭配习惯？",
+      "o": [
+       "thy own brother",
+       "thine sword",
+       "thine eyes",
+       "thy is the crown"
+      ],
+      "a": 2,
+      "why": [
+       "✗ own 以元音音素开头，按早期现代英语习惯应该用 thine own，而不是 thy own。",
+       "✗ sword 以辅音音素 /s/ 开头，前面直接用 thy sword 即可，不需要加鼻音变成 thine。",
+       "✓ 准确，eyes 以元音音素开头，前面用 thine 衔接，读起来自然顺滑不打结。",
+       "✗ 独立作主语或表语、后面不接名词时必须用 thine（相当于 yours），不能用 thy。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在莎士比亚戏剧中，仆人对主人说话通常应该使用哪一套代词？",
+      "o": [
+       "thou / thee",
+       "you / your",
+       "ye / thine",
+       "随意混用，没有规矩"
+      ],
+      "a": 1,
+      "why": [
+       "✗ thou 和 thee 用于亲密或上对下，仆人对主人用 thou 属于大不敬，会显得僭越无礼。",
+       "✓ 正确，在阶层分明的早期现代英语里，下对上必须使用表示尊敬与距离的 you 和 your。",
+       "✗ ye 是复数主格「你们」，thine 是单数亲昵物主代词，把两套混在一起既不合语法也不合礼仪。",
+       "✗ 伊丽莎白时代的称呼规矩十分鲜明，剧作家正是靠这套规矩来刻画人物地位与情绪的。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：《钦定本圣经》里对上帝使用 thou，最根本的历史原因是什么？",
+      "o": [
+       "1611 年时 thou 是全英国最高级的宫廷敬称",
+       "译者为忠实区分原文单复数（上帝是单数）并保留直接亲近感，后世因日常不再用 thou 才觉得它庄重",
+       "印刷厂当时缺少字母 y 和 o 的活字",
+       "早期现代英语里还没有出现 you 这个词"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 1611 年时宫廷和上流社会的敬称是 you，thou 并不是最高级的社交敬称。",
+       "✓ 记得很牢，原本是为了忠实对应原文的单数并体现亲近，后来 thou 退出日常口语，才反过来显得神圣古雅。",
+       "✗ 活字短缺是无稽之谈，《钦定本圣经》里同样大量出现了复数的 ye 和 you。",
+       "✗ you 早在中古英语时期就已存在，到了 1611 年早已成为日常礼貌称呼的主力。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "读到莎剧里两位平时互称 you 的骑士，一人突然冲另一人喊「I defy thee!（我向你挑战！）」，这说明了什么？",
+      "o": [
+       "两人决定结拜为兄弟，关系很快拉近",
+       "说话人故意用单数宾格 thee 降格对方，宣示彻底决裂与轻蔑",
+       "说话人把对方认成了好几个人",
+       "说话人是在用客套话邀请对方共进晚餐"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 动词 defy 是「公然反抗、挑战」的意思，结合语境显然不是结拜拉近关系。",
+       "✓ 精准，在平辈冲突中从 you 切到 thee/thou，是把对方当面降格的强烈侮辱与宣战信号。",
+       "✗ thee 是明确的单数宾格，不可能指代好几个人，这是针对单个对手的正面挑衅。",
+       "✗ 这句台词充满敌意，而且客套邀请应该使用 you，不会改口使用 thee。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "把早期现代英语名句「Thee I love, and thine I am.」（仿写）还原成现代英语，最准确的是哪一句？",
+      "o": [
+       "You love me, and I am yours.",
+       "I love you, and I am yours.",
+       "I love you, and you are mine.",
+       "You love me, and you are mine."
+      ],
+      "a": 1,
+      "why": [
+       "✗ 句首的 Thee 是宾格而不是主格，所以「你」是爱这个动作的承受者，不是发出者。",
+       "✓ 漂亮，尽管宾语 Thee 提前倒装到了句首，但宾格形态直接锁定了 I love you，后半句 thine 对应 yours。",
+       "✗ 后半句主语是 I、表语是 thine（你的），意思是「我属于你」，不是「你属于我」。",
+       "✗ 前半句把主宾语弄反了，后半句也把 I am yours 错当成了 you are mine。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.4.2",
+   "title": "动词词尾 -est/-eth 和 art/hast/doth",
+   "en": "Verb Endings -est/-eth and Art, Hast, Doth",
+   "goal": "认出早期现代英语里的动词词尾 -est/-eth 和高频不规则形式 art/hast/doth，把旧式动词快速还原成现代英语。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上节课我们学了早期现代英语单数第二人称的四格。在句子「Keep this in ____ own heart.」里，空白处应该填哪个词？",
+     "o": [
+      "thou",
+      "thee",
+      "thy",
+      "thine"
+     ],
+     "a": 3,
+     "why": [
+      "✗ thou 是主格代词，只能在句子里充当主语，不能放在名词短语 own heart 前面作定语。",
+      "✗ thee 是宾格代词，用来承受动词或介词的作用，不能充当「你的」来修饰后面的名词。",
+      "✗ thy 用在辅音音素开头的名词前，而 own 以元音音素开头，早期现代英语习惯在此处用 thine。",
+      "✓ 记得很准，own 以元音音素开头，前面用带鼻音结尾的 thine 衔接，读起来自然顺滑。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在莎士比亚戏剧里，两位平时互称 you 的平辈贵族吵到激烈处，其中一人突然改口叫对方 thou。这通常传递什么信号？",
+     "o": [
+      "表示极度尊敬，相当于把称呼升格成敬称",
+      "故意把对方降格，表达强烈的轻蔑、愤怒或挑衅",
+      "提醒对方周围还有其他人，需要改用复数称呼",
+      "仅仅是为了凑足诗行的字数，没有任何情感含义"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 在早期现代英语里 you 才是敬称，平辈之间改用 thou 绝不是升格尊敬，而是反向操作。",
+      "✓ 准确，平辈冲突时从礼貌的 you 切到 thou，相当于当面剥夺对方的体面地位，充满挑衅意味。",
+      "✗ thou 是明确的单数代词，并不能用来指代周围的其他人或表达复数「你们」。",
+      "✗ 莎士比亚对代词切换非常敏感，称呼的改变几乎总是直接服务于人物关系与情绪张力。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "The LORD is my shepherd; I shall not want.",
+       "耶和华是我的牧者，我必不致缺乏。"
+      ],
+      [
+       "He maketh me to lie down in green pastures: he leadeth me beside the still waters.",
+       "他使我躺卧在青草地上，领我在可安歇的水边。"
+      ]
+     ],
+     "q": "这是 1611 年《钦定本圣经·诗篇》第 23 篇开篇。句中的 maketh 和 leadeth，相当于现代英语里的哪两个动词形式？",
+     "o": [
+      "made 和 led（一般过去时）",
+      "makes 和 leads（第三人称单数一般现在时）",
+      "making 和 leading（现在分词）",
+      "will make 和 will lead（一般将来时）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ -eth 并不是过去时标记，这两句描写的是牧者持续不断的看护，属于一般现在时而非过去时。",
+      "✓ 完全正确，主语是第三人称单数 He，词尾 -eth 正是早期现代英语里对应现代 -s 的现在时标记。",
+      "✗ 现代英语的现在分词以 -ing 结尾，而这里的 maketh 和 leadeth 是独立作谓语的限定动词。",
+      "✗ 英语将来时需要助动词 will 或 shall（如第一句的 shall not want），-eth 并不表示将来时。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "The lady doth protest too much, methinks.",
+       "依我看，这位夫人发誓发得太过了。"
+      ],
+      [
+       "Thou know'st 'tis common; all that lives must die.",
+       "你知道这是常事；凡有生命的终有一死。"
+      ]
+     ],
+     "q": "这两句都出自莎士比亚的《哈姆雷特》。对比第一句的 The lady doth 和第二句的 Thou know'st，下面哪项对应是正确的？",
+     "o": [
+      "doth 对应现代的 does，know'st 对应现代的 know",
+      "doth 对应现代的 did，know'st 对应现代的 knew",
+      "doth 对应现代的 do，know'st 对应现代的 knows",
+      "doth 对应现代的 done，know'st 对应现代的 known"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 精准，第三人称单数 The lady 后面接 doth（等于 does），单数第二人称 Thou 后面接带 -st 的 know'st（等于 know）。",
+      "✗ 这两句都在陈述当下事实或普遍规律，用的是一般现在时，并不是过去时的 did 和 knew。",
+      "✗ The lady 是第三人称单数，现代英语用 does 而不是 do；Thou 是第二人称，对应 know 而不是 knows。",
+      "✗ done 和 known 都是过去分词，不能像 doth 和 know'st 这样直接放在主语后面作谓语动词。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "两大规则词尾：thou 配 -est，第三人称单数配 -eth",
+     "beats": [
+      {
+       "say": "学完 thou 和 you，翻开莎士比亚或《钦定本圣经》时，迎面撞上的第二道关卡就是动词尾巴。现代英语的动词变位已经简化到几乎只剩第三人称单数的 -s，可早期现代英语还保留着两个非常醒目的尾巴：一个叫 -(e)st，专门配单数第二人称 thou；另一个叫 -(e)th，专门配第三人称单数 he、she、it。很多读者一看见 speakest、loveth、cometh 就觉得满眼生词，其实把尾巴轻轻一剪，里面全是你初中就背过的熟面孔：speak、love、come。今天这节课的任务，就是让你练出「一眼剥壳」的反射速度。",
+       "note": "早期现代英语两大核心动词词尾：thou 配 -(e)st；he/she/it 配 -(e)th。",
+       "ex": [
+        [
+         "thou speakest / thou lovest",
+         "你说 / 你爱（现代：you speak / you love）",
+         "主语是 thou，动词尾巴加 -est 或 -st"
+        ],
+        [
+         "he maketh / she cometh",
+         "他使…… / 她来（现代：he makes / she comes）",
+         "主语是第三人称单数，动词尾巴加 -eth 或 -th"
+        ],
+        [
+         "you speak / they make",
+         "你们说（或您说） / 他们做",
+         "复数以及礼貌称呼 you 后面不加 -est 或 -eth，和现代一样"
+        ]
+       ]
+      },
+      {
+       "say": "先仔细看第一条规矩：只要主语是 thou，后面的动词就要戴上 -est 或 -st 的帽子。如果动词原形以不发音的 e 结尾，像 love、give、make，直接加 -st 就行，变成 lovest、givest、makest；否则就加 -est，像 speakest、knowest、walkest。在莎士比亚的五步抑扬格诗行里，为了凑出刚好 10 个音节，诗人经常把 -est 里的 e 省掉、画上一撇，写成 know'st、lov'st、hear'st、ow'st。更有趣的是，过去时动词碰到 thou 也要加 -(e)st，比如 thou lovedst（你爱过）、thou knewest（你知道过）、thou spakest（你说过）。遇到它们时别慌，先找词干，再看有没有过去时痕迹。",
+       "note": "thou 的动词现在时和过去时都要加 -(e)st；诗歌中常缩略为 -'st 以控制音节数。",
+       "ex": [
+        [
+         "Thou know'st 'tis common; all that lives must die.",
+         "你知道这是常事；凡有生命的终有一死。（莎士比亚《哈姆雷特》）",
+         "know'st = knowest，省略 e 刚好省出一个音节"
+        ],
+        [
+         "Nor lose possession of that fair thou ow'st.",
+         "你所拥有的美也不会失落。（莎士比亚《十四行诗第 18 首》）",
+         "ow'st = owest，此处意为「拥有」（own 的早期形式）"
+        ],
+        [
+         "Thou spakest the truth before the court.",
+         "你在法庭上说了真话。（仿写）",
+         "spakest 是旧式过去时 spake 加 -st，对应现代 you spoke"
+        ]
+       ]
+      },
+      {
+       "say": "再看第二条规矩：第三人称单数 he、she、it 后面接 -(e)th。它的功能跟现代英语的 -s 一模一样，只是更古老。拼写上也很简单：动词原形加 -eth（如 maketh、leadeth、cometh、giveth），美式读音发成轻巧的 /ɪθ/ 或 /əθ/，比如 maketh 读作 /ˈmeɪkɪθ/。有一个高频词的读音要特别记牢：say 加上 -th 写成 saith，它不读成 /seɪɪθ/，而是读作 /sɛθ/，刚好对应现代 says 读作 /sɛz/ 的元音缩短规律。看到 He saith、It seemeth、The sun riseth，你大脑里直接把 -eth 替换成 -s，就能零延迟还原成 He says、It seems、The sun rises。",
+       "note": "-(e)th 对应现代第三人称单数 -s；saith 读作 /sɛθ/（现代 says）。",
+       "ex": [
+        [
+         "He maketh me to lie down in green pastures.",
+         "他使我躺卧在青草地上。（《钦定本圣经·诗篇》第 23 篇）",
+         "maketh = makes，读作 /ˈmeɪkɪθ/"
+        ],
+        [
+         "He leadeth me beside the still waters.",
+         "他领我在可安歇的水边。（《钦定本圣经·诗篇》第 23 篇）",
+         "leadeth = leads"
+        ],
+        [
+         "Thus saith the LORD.",
+         "耶和华如此说。（《钦定本圣经》高频固定句式）",
+         "saith = says，读作 /sɛθ/"
+        ]
+       ]
+      },
+      {
+       "say": "接下来是个特别迷人的语言史现场：在莎士比亚生活的 16 世纪末到 17 世纪初，第三人称单数的老词尾 -eth 和新词尾 -s 其实是「同台竞技」的。-s 原本流行于英格兰北部，慢慢一路南下占领伦敦口语；而 -eth 则代表传统南方书面语、庄重文体和宗教语感。所以 1611 年出版的《钦定本圣经》为了显得庄严古雅，几乎通篇坚持用 -eth；而同时代的莎士比亚却把两者玩得出神入化——平时说话多用更轻快的 -s，可一旦诗行差一个音节，或者想让台词显得庄重，他立刻就换上多一个音节的 -eth。在《威尼斯商人》里，他甚至在同一行诗里把 -eth 和 -s 并排写在一起：It blesseth him that gives and him that takes。",
+       "note": "莎士比亚时代 -eth 与 -s 并存；诗人常利用 -eth 多一个音节的特点来调配格律。",
+       "ex": [
+        [
+         "It blesseth him that gives and him that takes.",
+         "慈悲既赐福于施与的人，也赐福于接受的人。（莎士比亚《威尼斯商人》）",
+         "同一句里 blesseth 用 -eth（两音节），gives/takes 用 -s（单音节）"
+        ],
+        [
+         "The quality of mercy is not strained; / It droppeth as the gentle rain from heaven.",
+         "慈悲的属性不是勉强的；它像甘霖一样从天而降。（莎士比亚《威尼斯商人》）",
+         "droppeth 用 -eth 既契合五步抑扬格，又带出庄严的法庭语感"
+        ]
+       ]
+      },
+      {
+       "say": "实战阅读时，你可以用一条极简的「两步剥壳法」处理所有带古风尾巴的规则动词。第一步，扫一眼句子的主语：如果是 thou，动词尾巴的 -est 或 -st 只是一个人称挂件，剥掉之后看词干是不是过去时就行；如果是 he、she、it 或单数名词，尾巴的 -eth 或 -th 就直接换成现代的 -s。第二步，留心缩略撇号：早期现代英语特别爱省字母，像 walk'st（walkest）、speak'st（speakest）都只是为了读起来顺口、不拖音节。只要养成这个剥壳习惯，你读古书时的卡顿感马上就能少掉一大半。",
+       "note": "两步剥壳法：thou 剥掉 -(e)st；第三人称单数把 -(e)th 换成 -s。",
+       "ex": [
+        [
+         "Why look'st thou so pale today?",
+         "你今天脸色为何如此苍白？（仿写）",
+         "剥掉 -'st 即还原为 Why do you look so pale today?"
+        ],
+        [
+         "Time healeth every wound.",
+         "时间会抚平每一道伤口。（仿写）",
+         "把 -eth 换成 -s 即还原为 Time heals every wound."
+        ]
+       ]
+      },
+      {
+       "say": "学这两组规则词尾时，最常出错的是下面三个地方。第一，把 -est 和 -eth 搭错主语，写出 Thou maketh 或 He makest 这种错位搭配。记住一个小窍门：thou 结尾没有 t，却偏偏配带 s-t 的 -est；而第三人称单数 he/she/it 反而配带 t-h 的 -eth。第二，误把 -eth 当成一般过去时，看到 He cometh 就译成「他来了（过去）」。一定别搞混，-eth 永远是一般现在时，相当于现代的 -s。第三，看见动词中间插着撇号的 know'st、hear'st，误以为是名词所有格或 is 的缩写，其实它只是把 -est 里的字母 e 挤掉了。",
+       "note": "三大避坑：主语与词尾别错配、-eth 是现在时而非过去时、-'st 是 -est 的省音写法。",
+       "bad": [
+        [
+         "Thou maketh me glad.",
+         "Thou makest me glad.",
+         "thou 必须搭配 -(e)st，-(e)th 只能用于第三人称单数 he/she/it"
+        ],
+        [
+         "把 He cometh 理解成「他曾经来过（came）」",
+         "还原为一般现在时 He comes（他来了 / 他正在到来）",
+         "-eth 对应现代英语第三人称单数现在时 -s，并不表示过去时"
+        ],
+        [
+         "把 Thou speak'st 里的 'st 当成某种缩写代词",
+         "还原为 Thou speakest（现代：You speak）",
+         "这里的撇号只是省略了词尾 -est 中的元音字母 e，方便诗歌控制音节"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：既然 -eth 在 1611 年还那么庄重体面，后来为什么还是败给了小小的 -s？背后有两个很实在的原因。第一，省力。maketh、leadeth、cometh 都会硬生生多出一个音节，说快了舌头要多绕一次齿间音 /θ/；而 makes、leads、comes 不增加音节，一口气就能带过去。第二，人口流动。16 世纪末的伦敦涌入了大量来自英格兰中北部的移民，他们口语里早就习惯用 -s，结果这种更轻便的北方用法迅速在城市口语中胜出。到了 17 世纪末，除了教堂和仿古诗歌，日常生活里几乎没人再说 -eth 了。",
+       "note": "-s 胜出的两大推力：省音节更顺口 + 北方移民带入伦敦口语。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句里的主语和动词词尾完全符合早期现代英语的语法规范？",
+        "o": [
+         "Thou leadeth me through the dark wood.",
+         "She knowest the whole story already.",
+         "He speaketh softly, yet thou hearest every word.",
+         "They cometh from the northern hills."
+        ],
+        "a": 2,
+        "why": [
+         "✗ 主语是单数第二人称 Thou，应该配 -est 写成 leadest，而不能用第三人称词尾 -eth。",
+         "✗ 主语是第三人称单数 She，应该配 -eth 写成 knoweth（或 knows），不能用 thou 的词尾 -est。",
+         "✓ 完全正确，第三人称单数 He 配 speaketh，单数第二人称 thou 配 hearest，两边严丝合缝。",
+         "✗ 主语是复数 They，早期现代英语里复数主语用动词原形 come，不加第三人称单数词尾 -eth。"
+        ]
+       }
+      },
+      {
+       "say": "这一节我们收下了两条最管用的规则：主语是 thou 时动词加 -(e)st（诗歌里常缩写成 -'st），主语是 he/she/it 时动词加 -(e)th（对应现代的 -s）。莎士比亚时代正好处在 -eth 向 -s 过渡的窗口期，所以你在同一首诗里同时看见两者并存，一点也不奇怪。掌握了规则动词的剥壳法，下一节我们专攻四个最常露面、也最容易看走眼的不规则高频动词。",
+       "note": "规则词尾总表：thou + -(e)st；he/she/it + -(e)th（≈ -s）；复数与 you 用原形。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "把早期现代英语的「He giveth, and he taketh away.」（《钦定本圣经·约伯记》）还原成现代英语，最准确的是哪一句？",
+       "o": [
+        "He gave, and he took away.",
+        "He gives, and he takes away.",
+        "You give, and you take away.",
+        "He will give, and he will take away."
+       ],
+       "a": 1,
+       "why": [
+        "✗ -eth 是第三人称单数一般现在时标记，并不是过去时，不能还原成 gave 和 took。",
+        "✓ 准确，把两个 -eth 直接换成现代第三人称单数 -s，就是 He gives, and he takes away.",
+        "✗ 主语明确是第三人称单数 He，并不是第二人称 You。",
+        "✗ 句中没有 will 或 shall，-eth 表达的是恒常的现在时，而不是将来时。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "莎士比亚在《威尼斯商人》里写出「It blesseth him that gives and him that takes.」，同一句里既用了 blesseth 又用了 gives/takes，最主要的原因是什么？",
+       "o": [
+        "印刷工把 blesses 错印成了 blesseth",
+        "当时 -eth 和 -s 处于并存过渡期，诗人根据音节数量和韵律需要灵活选用",
+        "blesseth 表示过去时，而 gives 和 takes 表示现在时",
+        "只有宗教词汇才能用 -eth，普通动词不能用 -eth"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 这不是印刷错误，而是莎士比亚剧本中大量出现的有意选择，用来精准控制五步抑扬格的音节数。",
+        "✓ 说得透彻，1600 年前后两套词尾并存，用两音节的 blesseth 和单音节的 gives/takes 刚好凑出工整节奏。",
+        "✗ blesseth、gives、takes 全部都是一般现在时，三者在时态上完全一致。",
+        "✗ 普通日常动词同样可以用 -eth，比如 cometh、maketh、leadeth、droppeth，并非宗教词专属。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "四大高频不规则动词：be、have、do 与情态动词",
+     "beats": [
+      {
+       "say": "光会剥规则词尾还不够，因为早期现代英语里出场率最高的几个词，偏偏全是不规则变化。就像现代英语里 be、have、do 和情态动词总是不按常理出牌一样，在莎士比亚和《钦定本圣经》里，这四大家族也各自有固定马甲：art、wast、hast、hath、dost、doth，再加上 wilt、shalt、canst、mayst。好消息是，它们数量极少、来来回回就那么十来个词，却能覆盖古英语文学里一半以上的谓语动词。只要把这四个家族认熟，你再翻开原著，眼睛马上就会亮起来。",
+       "note": "四大高频不规则家族：be (art/wast)、have (hast/hath)、do (dost/doth)、情态动词 (wilt/shalt/canst)。",
+       "ex": [
+        [
+         "thou art / thou wast",
+         "你是 / 你曾经是（现代：you are / you were）",
+         "be 动词配 thou 的现在时与过去时"
+        ],
+        [
+         "thou hast / he hath",
+         "你有 / 他有（现代：you have / he has）",
+         "have 的早期高频形式"
+        ],
+        [
+         "thou dost / he doth",
+         "你做 / 他做（现代：you do / he does）",
+         "do 的早期高频形式，既可作实义动词也可作助动词"
+        ]
+       ]
+      },
+      {
+       "say": "先认识出镜率冠军——be 动词家族。单数第二人称 thou 配现在时，不是 thou are，也不是 thou best，而是 thou art（/ɑrt/）。你肯定早听过《罗密欧与朱丽叶》里的 wherefore art thou Romeo，或者《十四行诗第 18 首》里的 Thou art more lovely。到了过去时，thou 后面接 wast（/wɑst/）或者带虚拟语气的 wert（/wɜrt/），对应现代的 you were。比如 Thou wast my friend 就是「你曾是我的朋友」。至于第三人称单数和复数，is 和 are 已经跟现代英语基本一样了，偶尔会见到复数用 be（如 They be honest men），知道它是 are 就行。",
+       "note": "be 动词：thou art = you are；thou wast / wert = you were。",
+       "ex": [
+        [
+         "Thou art the man.",
+         "你就是那人。（《钦定本圣经·撒母耳记下》第 12 章）",
+         "art 对应现代的 are，不是名词「艺术」"
+        ],
+        [
+         "Where wast thou when I laid the foundations of the earth?",
+         "我立大地根基的时候，你在哪里呢？（《钦定本圣经·约伯记》第 38 章）",
+         "wast 是过去时，对应现代 Where were you"
+        ],
+        [
+         "If thou wert in my place, what wouldst thou do?",
+         "如果你处在我的位置，你会怎么做？（仿写）",
+         "wert 常用于虚拟条件句，对应现代的 were"
+        ]
+       ]
+      },
+      {
+       "say": "第二位常客是 have 家族。配 thou 时，have 缩成了 hast（/hæst/），对应现代的 you have；配第三人称单数 he/she/it 时，have 缩成了 hath（/hæθ/），对应现代的 has；过去时配 thou 则是 hadst（/hædst/），对应现代的 you had。它们和现代的 have/has/had 一样，既可以表示「拥有」，也大量用来构成完成时态。比如 What hast thou done? 就是 What have you done?（你干了什么？），而 Hell hath no fury 里的 hath 就是 has。因为 hast 和 hath 只有一个音节、读起来干脆利落，直到 18 世纪在文学作品里都依然非常活跃。",
+       "note": "have 家族：thou hast = you have；he/she/it hath = has；thou hadst = you had。",
+       "ex": [
+        [
+         "What hast thou done?",
+         "你做了什么事呢？（《钦定本圣经·创世记》第 4 章）",
+         "hast 作完成时助动词，对应现代 What have you done?"
+        ],
+        [
+         "He that hath ears to hear, let him hear.",
+         "有耳可听的，就应当听。（《钦定本圣经·马太福音》第 11 章）",
+         "hath = has，作实义动词表「拥有」"
+        ],
+        [
+         "Thou hadst promised to return before nightfall.",
+         "你曾答应在天黑前回来。（仿写）",
+         "hadst = had，构成过去完成时"
+        ]
+       ]
+      },
+      {
+       "say": "第三位是 do 家族：配 thou 用 dost（/dʌst/），对应现代的 you do；配第三人称单数用 doth（/dʌθ/），对应现代的 does；过去时配 thou 用 didst（/dɪdst/），对应现代的 you did。特别提醒一下读音：dost 押 dust，doth 押 nothing 的前半段 /dʌθ/，不要按字母 o 读成 /dɔst/ 或 /doʊθ/。在功能上，dost 和 doth 有一个很妙的用法——除了构成疑问句和否定句，莎士比亚还常常把它们放在肯定句里起强调作用，或者单纯凑足音节，比如前面读过的 The lady doth protest too much（等于 The lady does protest too much），翻译成中文就是「这位夫人发誓发得也太过了」。",
+       "note": "do 家族：thou dost /dʌst/ = you do；he doth /dʌθ/ = he does；thou didst = you did。",
+       "ex": [
+        [
+         "The lady doth protest too much, methinks.",
+         "依我看，这位夫人表白得太过了。（莎士比亚《哈姆雷特》）",
+         "doth 放在肯定句动词 protest 前起强调作用"
+        ],
+        [
+         "Why dost thou weep?",
+         "你为何哭泣？（仿写）",
+         "dost 作疑问助动词，对应现代 Why do you weep?"
+        ],
+        [
+         "Thou didst well to warn me in time.",
+         "你及时提醒了我，做得很好。（仿写）",
+         "didst = did，过去时实义动词"
+        ]
+       ]
+      },
+      {
+       "say": "第四位是情态动词家族。现代英语里，will、shall、can、may、would、should 无论配谁都不变尾；但在早期现代英语里，它们只要碰上 thou，就得悄悄变个身：thou wilt（you will）、thou shalt（you shall）、thou canst（you can）、thou mayst（you may）、thou wouldst（you would）、thou shouldst（you should）。这里面最有名的一定是《十诫》里反复响起的 Thou shalt not...（你不可……）。不过要记住一个关键边界：情态动词只为 thou 变尾，碰上第三人称单数 he/she/it 时跟现代一样，绝不加 -eth，也就是说只有 he will、he shall、he can，没有 he willeth 这种情态用法。",
+       "note": "情态动词配 thou：wilt / shalt / canst / mayst / wouldst / shouldst；配 he/she/it 不加 -eth。",
+       "ex": [
+        [
+         "Thou shalt not steal.",
+         "不可偷盗。（《钦定本圣经·出埃及记》第 20 章）",
+         "shalt = shall，构成庄严禁令"
+        ],
+        [
+         "If thou wilt, thou canst make me clean.",
+         "你若肯，必能叫我洁净了。（《钦定本圣经·马太福音》第 8 章）",
+         "wilt = will（此处带「愿意」义），canst = can"
+        ],
+        [
+         "Thou wouldst not believe what mine eyes have seen.",
+         "你不会相信我亲眼所见的一切。（仿写）",
+         "wouldst = would，保留了温和的假设语气"
+        ]
+       ]
+      },
+      {
+       "say": "这四个高频家族里，藏着三个最容易「看成别的现代词」的视觉陷阱。第一，把 Thou art 里的 art 看成名词「艺术」，结果把一句好好的「你是我的光」看懵了；只要 art 紧挨着 thou（在 thou 后面或疑问句 thou 前面），它就是 are。第二，把 hast 看成名词或动词 haste（匆忙），其实少了末尾那个 e 的 hast 就是 have。第三，把 Thou wilt 里的 wilt 看成现代动词「枯萎」，其实放在 thou 后面再接动词原形时，wilt 就是助动词 will。记住看词位不孤立看词形，这三个陷阱就能轻松绕开。",
+       "note": "三大视觉伪装词：art (= are ≠ 艺术)、hast (= have ≠ 匆忙)、wilt (= will ≠ 枯萎)。",
+       "bad": [
+        [
+         "把 Where art thou? 理解成「你的艺术在哪里？」",
+         "还原为 Where are you?（你在哪里？）",
+         "art 与 thou 搭配时是 be 动词的现在时，不是名词「艺术」"
+        ],
+        [
+         "把 What hast thou heard? 里的 hast 误认为 haste（匆忙）",
+         "还原为 What have you heard?（你听到了什么？）",
+         "hast（无结尾 e）是 thou 专用的 have，haste（有结尾 e）才表示匆忙"
+        ],
+        [
+         "把 Thou wilt soon see 里的 wilt 误解为「枯萎」",
+         "还原为 You will soon see（你很快就会看到）",
+         "wilt 紧跟在 thou 后且后面接动词原形 see，是助动词 will 的旧式形式"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：刚才《哈姆雷特》那句 The lady doth protest too much, methinks 里，末尾那个奇怪的 methinks 是怎么回事？明明是「我觉得」，为什么既用了宾格 me，又在 think 后面加了第三人称单数的 -s？其实 methinks 跟现代的 I think 源自两个不同的古英语动词：它来自古英语的无人称结构 me thyncth，字面意思是「在我的感觉里，这件事看起来像是……」（it seems to me）。所以这里的 me 原本是「对我而言」，真正的主语是那件事（隐含的 it），动词才理直气壮地加了第三人称单数词尾 -s。读莎士比亚时碰到 methinks 或它的过去时 methought，直接译成「依我看」「我觉得」就对了。",
+       "note": "methinks = it seems to me（依我看），不是语法错误，而是古英语无人称结构的遗留。",
+       "pause": {
+        "t": "c",
+        "q": "把早期现代英语的「Thou hast spoken wisely, and thou shalt be rewarded.」（仿写）还原成现代英语，最准确的是哪一句？",
+        "o": [
+         "You hastened to speak wisely, and you should be rewarded.",
+         "You have spoken wisely, and you shall be rewarded.",
+         "You had spoken wisely, and you will be rewarded.",
+         "He has spoken wisely, and he shall be rewarded."
+        ],
+        "a": 1,
+        "why": [
+         "✗ hast 不是动词 haste（匆忙），而是完成时助动词 have；shalt 对应的是 shall 而不是 should。",
+         "✓ 完全准确，thou hast 对应 you have，thou shalt 对应 you shall，时态和人称丝毫不差。",
+         "✗ had 对应的旧式形式是 hadst 而不是 hast；后半句 shalt 对应的是 shall 而不是 will。",
+         "✗ 主语明确是第二人称 thou 而不是第三人称 he，且第三人称的 has 应写作 hath 而不是 hast。"
+        ]
+       }
+      },
+      {
+       "say": "总结一下这一节的四大高频家族：be 动词记 art 与 wast/wert，have 动词记 hast、hath 与 hadst，do 动词记 dost、doth 与 didst，情态动词记 wilt、shalt、canst、mayst，它们加起来不到二十个词形，却支撑起了早期现代英语文学里绝大多数核心谓语。阅读原著时，顺便提防 art、hast、wilt 这三个容易撞脸现代实词的「视觉伪装词」，不要在主语 thou 旁边把它们看成艺术、匆忙或枯萎，再顺手收下 methinks 这个源自古英语无人称结构的「依我看」。把这四个高频家族牢牢装进脑海里，以后你翻开莎士比亚剧本和《钦定本圣经》，动词变位这一关就彻底打通了。",
+       "note": "四大高频不规则词速查：art/wast、hast/hath、dost/doth、wilt/shalt/canst。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "下列哪一组「早期现代英语 → 现代英语」的对应完全正确？",
+       "o": [
+        "thou art → you were；he hath → he had",
+        "thou wast → you were；he doth → he does",
+        "thou dost → you did；thou shalt → you should",
+        "thou wilt → you would；he hath → he has"
+       ],
+       "a": 1,
+       "why": [
+        "✗ thou art 是一般现在时 you are（过去时是 wast），he hath 是一般现在时 he has（不是 had）。",
+        "✓ 完全正确，wast 是 be 动词配 thou 的过去时 you were，doth 是 do 配第三人称单数的现在时 does。",
+        "✗ dost 是现在时 do（过去时是 didst），shalt 是 shall（should 对应 shouldst）。",
+        "✗ wilt 对应的是 will（would 对应 wouldst），虽然 he hath 对应 he has 正确，但前半组错了。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "读到莎士比亚台词「Methinks he hath no great love for this place.」（仿写），下面哪一项翻译最准确？",
+       "o": [
+        "他觉得我不太喜欢这个地方。",
+        "依我看，他对这个地方并没有多少喜爱。",
+        "我想他以前曾经很喜欢这个地方。",
+        "我觉得你对这个地方不太满意。"
+       ],
+       "a": 1,
+       "why": [
+        "✗ methinks 的意思是「依我看 / 对我而言似乎」，发话视角是「我」，并不是「他觉得我」。",
+        "✓ 精准到位，methinks 译作「依我看」，he hath no great love 还原为 he has no great love。",
+        "✗ hath 是第三人称单数一般现在时 has，不是过去时，且句中有否定词 no。",
+        "✗ 从句主语是第三人称 he，动词也是第三人称 hath，并不是第二人称「你」。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "中文无变位 vs 早期现代英语词尾「人称标签」",
+     "beats": [
+      {
+       "say": "中文动词从来不随人称变尾巴：「我来、你来、他来、他们来」，四个句子里的「来」字长得一模一样。现代英语也已经退化得非常接近中文，只剩下第三人称单数那个小小的 -s。可早期现代英语正好相反——它给动词尾巴贴上了醒目的「人称标签」。看见 -est、art、hast、dost，哪怕句子倒装得主语跑到了后面，或者主语干脆被省略了，你光看动词尾巴就知道动作发出者一定是单数「你」（thou）；看见 -eth、hath、doth，你就知道主语一定是第三人称单数「他/她/它」。这种「动词自带人称定位」的特点，其实和西班牙语、法语、德语非常相像。",
+       "note": "中文动词无形态变化；早期现代英语的动词词尾本身就是人称定位器。",
+       "ex": [
+        [
+         "Dost hear that bell? / 听见那钟声了吗？（仿写）",
+         "即使口语里省掉了主语 thou，dost 一出场就锁死了「你」",
+         "动词词尾自带主语身份"
+        ],
+        [
+         "What sayest thou? / 你说什么？（仿写）",
+         "疑问倒装把动词提前，-est 立刻提示后面跟着的是 thou",
+         "中文靠语序和代词，早期英语靠代词加词尾双重标明"
+        ]
+       ]
+      },
+      {
+       "say": "把早期现代英语的句子翻成中文时，中文母语者最容易犯的毛病，是觉得既然英文用了 -eth 或 doth，中文就必须硬凑成文言文「汝」「之乎者也」。其实不必一刀切！要看原文的文体：如果读的是《钦定本圣经》的《十诫》或《诗篇》，中文选庄重雅致的书面语（比如「不可偷盗」「他领我在可安歇的水边」）非常贴合；可如果读的是莎士比亚戏剧里两个普通角色斗嘴，比如 Why dost thou laugh?，在当时就是再自然不过的日常口语，翻成「你笑什么呢？」反而比「汝何故发笑？」更忠实于舞台上的活人语气。",
+       "note": "翻译看文体而非机械套文言：圣经体可庄重雅致，戏剧口语宜自然生动。",
+       "ex": [
+        [
+         "Why dost thou mock me? / 你干嘛拿我寻开心？（仿写）",
+         "戏剧吵架对白里的 dost 只是日常语境，译成自然口语更有戏剧张力",
+         "不要把所有旧式词尾都翻译成僵硬文言"
+        ]
+       ]
+      },
+      {
+       "say": "还有一个特别实用的对照视角：现代汉语里「你做了」和「你做」靠「了」字表完成或过去，而早期现代英语既有过去时变位（thou didst / thou spakest），又把现在时词尾 -eth 和过去时严格分开。很多同学习惯了中文不靠动词尾巴分时态，读英文古诗时一看到陌生词尾，就凭感觉一律按「古代的事」译成过去时。记住一条硬底线：-(e)th、art、hast、hath、dost、doth 统统是一般现在时，描述的是眼下正在发生或永恒不变的事实；只有见到 wast、hadst、didst 或过去时词干加 -st（如 knewest、spakest）时，才切到过去时去理解。",
+       "note": "别把「古老的词形」等同于「过去的时态」：-eth/art/hast/doth 全是一般现在时。",
+       "ex": [
+        [
+         "The sun riseth, and the sun goeth down. / 日头出来，日头落下。（《钦定本圣经·传道书》第 1 章）",
+         "两个 -eth 都是现在时，写的是日复一日的自然规律，不是过去发生的某一天",
+         "区分「词形古」与「时态旧」"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "阅读莎士比亚喜剧里一段老朋友在酒馆开玩笑的对白：「What hast thou in thy pocket, Jack?」下面哪一句中文翻译最贴合原文的时态和语体？",
+        "o": [
+         "「杰克，你从前口袋里曾经装过什么东西？」",
+         "「杰克，你口袋里揣着什么好东西呢？」",
+         "「杰克，汝之囊中何物曾存焉？」",
+         "「杰克，他口袋里现在装着什么东西？」"
+        ],
+        "a": 1,
+        "why": [
+         "✗ hast 是一般现在时 have，问的是此刻口袋里有什么，并不是问从前曾经装过什么。",
+         "✓ 最贴合，既准确还原了 hast 的现在时含义，又用自然的口语传达出酒馆老友打趣的轻松氛围。",
+         "✗ 这只是酒馆里熟人随口打趣的日常台词，译成生硬文言反而把喜剧的鲜活感弄丢了。",
+         "✗ 主语是第二人称 thou，物主代词是 thy，问的是杰克自己的口袋，不是第三人称「他」。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：用早期现代英语中 have 的正确形式补全《钦定本圣经》名句「He that ____ ears to hear, let him hear.」（有耳可听的，就应当听）。",
+     "ans": [
+      "hath"
+     ],
+     "e": "主语 He 是第三人称单数，早期现代英语里 have 的第三人称单数现在时是 hath（对应现代 has）。回看「四大高频不规则动词：be、have、do 与情态动词」第 3 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "rw",
+     "q": "改写：把下面这句早期现代英语还原成地道的现代英语：「Thou art my friend, and he knoweth thy heart.」",
+     "ans": [
+      "You are my friend, and he knows your heart.",
+      "You are my friend and he knows your heart."
+     ],
+     "e": "把 Thou art 还原为 You are，第三人称单数 knoweth 的 -eth 换成 -s 变成 knows，再把 thy 换成 your。回看「两大规则词尾：thou 配 -est，第三人称单数配 -eth」第 3 段和「四大高频不规则动词：be、have、do 与情态动词」第 2 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把下面这句早期现代英语仿写译成自然流畅的现代中文：「Where wast thou when the storm broke, and why didst thou not answer?」",
+     "ans": [
+      "暴风雨来袭时你在哪里，你为什么没有回答？",
+      "暴风雨爆发的时候你在哪儿，你为什么不回答？",
+      "暴风雨来的时候你在哪里，为什么没有回应？"
+     ],
+     "e": "wast 是 be 配 thou 的过去时（were），didst 是 do 配 thou 的过去时（did），整句都在追问过去发生的事。回看「四大高频不规则动词：be、have、do 与情态动词」第 2 段和第 4 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "在早期现代英语里，下面哪一句的动词形式全部正确，没有把人称或时态搭错？",
+     "o": [
+      "Thou doth not know what he hast done.",
+      "Thou dost not know what he hath done.",
+      "Thou doeth not know what he hast done.",
+      "Thou does not know what he hath done."
+     ],
+     "a": 1,
+     "why": [
+      "✗ 前半句主语 thou 应该配 dost（不能用第三人称 doth），后半句主语 he 应该配 hath（不能用 hast）。",
+      "✓ 完全正确，单数第二人称 thou 配 dost，第三人称单数 he 配 hath，两处搭配都符合规范。",
+      "✗ 前半句用第三人称词尾 -eth 配 thou 是错配，后半句用第二人称 hast 配 he 也是错配。",
+      "✗ 前半句主语是 thou，不能搭配第三人称单数的 does，而应该使用 dost。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "请写 3 句简短的早期现代英语仿写句子，并在每句后面用括号写出对应的现代英语还原句：第 1 句包含 thou + 规则动词 -(e)st；第 2 句包含第三人称单数 + -(e)th；第 3 句同时用到至少两个高频不规则形式（从 art/wast/hast/hath/dost/doth/wilt/shalt 中任选）。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单逐句核对你的 3 句仿写，修正任何人称错配或时态偏差：",
+     "checklist": [
+      "第 1 句主语确实是 thou，且规则动词准确加上了 -est 或 -st（如 speakest / lovest）",
+      "第 2 句主语是第三人称单数 he/she/it 或单数名词，且括号里的现代还原句用一般现在时 -s",
+      "第 3 句选用的不规则动词与主语严格匹配（thou 配 art/wast/hast/dost/wilt/shalt；第三人称单数配 hath/doth）"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "离开本课前最后核对一次：下面哪一项关于早期现代英语动词词尾的总结完全准确？",
+     "o": [
+      "-(e)th 用于一般过去时，-(e)st 用于一般将来时",
+      "主语 thou 配 -(e)st（及 art/hast/dost/wilt/shalt），第三人称单数配 -(e)th（及 hath/doth），且它们都表示一般现在时（wast/hadst/didst 为过去时）",
+      "情态动词在第三人称单数后面也要加 -eth，比如 he willeth go",
+      "莎士比亚时代已经完全淘汰了 -eth，只有《圣经》才用 -eth"
+     ],
+     "a": 1,
+     "why": [
+      "✗ -(e)th 和 -(e)st 都是人称变位词尾，并不是过去时和将来时的时态标记。",
+      "✓ 概括得滴水不漏，既分清了人称对应，也守住了现在时与过去时的边界。",
+      "✗ 情态动词在第三人称单数后面不加 -eth，依然写作 he will、he shall、he can。",
+      "✗ 莎士比亚时代正好是 -eth 与 -s 并存的时期，他在剧本里经常同时使用两者来调节音节。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文总结：当你读到一句陌生的早期现代英语台词，里面同时出现 art、hast、-eth 和 -'st 时，你打算按哪两步把它快速还原成现代英语？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "大声朗读下面两句经典原句，注意 doth /dʌθ/、blesseth /ˈblɛsɪθ/ 和 know'st 的清晰发音：The lady doth protest too much, methinks. / It blesseth him that gives and him that takes."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：在早期现代英语里，dost 和 doth 的美式标准读音更接近哪一组？",
+      "o": [
+       "/doʊst/ 和 /doʊθ/",
+       "/dʌst/ 和 /dʌθ/",
+       "/dɑst/ 和 /dɑθ/",
+       "/dust/ 和 /duθ/"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 虽然拼写里有字母 o，但它们并不是长双元音 /oʊ/，不能按 post 或 both 的元音来读。",
+       "✓ 记得很牢，dost 押 dust 发 /dʌst/，doth 发 /dʌθ/，和现代英语 does /dʌz/ 的元音同源。",
+       "✗ 它们的元音是央元音 /ʌ/，而不是美式英语里的低后元音 /ɑ/。",
+       "✗ 这两个词不发长元音 /u/，而是发短促的 /ʌ/，记住 dost 押 dust 最不容易忘。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "看到《钦定本圣经》里的名句「Thou shalt not bear false witness.」，其中的 shalt 对应现代英语哪个词？",
+      "o": [
+       "should",
+       "shall",
+       "will",
+       "must"
+      ],
+      "a": 1,
+      "why": [
+       "✗ should 对应的早期现代英语单数第二人称形式是 shouldst，而不是 shalt。",
+       "✓ 准确，shalt 是情态动词 shall 配 thou 时的变体，常用来表达庄严的命令或禁令。",
+       "✗ will 配 thou 时的变体是 wilt，而不是以 sh 开头的 shalt。",
+       "✗ must 在早期现代英语里虽然也用于义务，但 shalt 对应的词源和词形明确是 shall。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在诗句「Thou know'st my mind.」里，know'st 里的撇号起什么作用？",
+      "o": [
+       "表示名词所有格",
+       "表示省略了词尾 -est 中的字母 e（原形为 knowest），以减少一个音节",
+       "表示 is 的缩写",
+       "表示过去时标记"
+      ],
+      "a": 1,
+      "why": [
+       "✗ know 是动词而不是名词，这里的撇号不可能是表示所属关系的名词所有格。",
+       "✓ 完全正确，诗歌为了凑足五步抑扬格的音节数，常把 knowest 里的 e 省掉写成 know'st。",
+       "✗ 这里后面跟着的是 st 而不是 s，并不是 know is 的缩写。",
+       "✗ know'st 是现在时 knowest 的缩略，过去时配 thou 应该写成 knewest 或 knew'st。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：下面哪一句是「She says the wind blows cold」的早期现代英语正确对应？",
+      "o": [
+       "She sayest the wind blowest cold.",
+       "She saith the wind bloweth cold.",
+       "She hath say the wind doth blowed cold.",
+       "She art saying the wind bloweth cold."
+      ],
+      "a": 1,
+      "why": [
+       "✗ -est 是单数第二人称 thou 的词尾，不能用在第三人称单数 She 和 the wind 后面。",
+       "✓ 非常准确，第三人称单数 She 配 saith（读作 /sɛθ/），the wind 配 bloweth，两处都地道。",
+       "✗ hath 后面要接过去分词 said，且 doth 后面要接动词原形 blow，不能接 blowed。",
+       "✗ art 是 be 动词配 thou 时的形式，第三人称单数 She 后面依然应该用 is 而不是 art。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "读到句子「Thou wilt regret this hour, yet thou canst still turn back.」（仿写），句中 wilt 和 canst 分别对应现代英语哪两个词？",
+      "o": [
+       "wilt（枯萎）和 canst（罐头）",
+       "will 和 can",
+       "would 和 could",
+       "want 和 could"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 两个词都紧跟在主语 thou 后面且后面接动词原形 regret 和 turn，都是情态动词而非实词。",
+       "✓ 精准，wilt 是 will 配 thou 的形式，canst 是 can 配 thou 的形式，整句是「你会后悔，但你仍能回头」。",
+       "✗ would 和 could 配 thou 时应该分别写成 wouldst 和 couldst，而不是 wilt 和 canst。",
+       "✗ wilt 源自 will，canst 源自 can，与 want 和 could 并不是同一组对应关系。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "为什么《哈姆雷特》里的「methinks」前面是宾格 me、后面动词却带第三人称单数的 -s？",
+      "o": [
+       "莎士比亚故意写错语法，用来表现人物精神错乱",
+       "它源自古英语无人称结构「对我而言似乎……」（it seems to me），me 表示「对我」，真正的主语是隐含的「这件事」",
+       "早期现代英语里第一人称单数 I 也可以写成 me 并加 -s",
+       "这是印刷错误，原本应该是 me thinketh you"
+      ],
+      "a": 1,
+      "why": [
+       "✗ methinks 是早期现代英语中非常标准、常见的成语，并非莎士比亚故意制造的病句。",
+       "✓ 记性很好，它保留了古英语的无人称句法，me 原本是与格「对我而言」，动词随隐含的「它」加 -s。",
+       "✗ 早期现代英语里第一人称主语依然是 I 且不加 -s，methinks 是特殊的古英语遗留结构。",
+       "✗ methinks 在大量 16–17 世纪文献中反复出现，并不是印刷厂的排字错误。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.4.3",
+   "title": "旧式否定和疑问（I know not, Know you...?）",
+   "en": "Archaic Negation and Questions Without Do-Support",
+   "goal": "看懂不用助动词 do 的旧式否定（I know not）与旧式疑问（Know you...?），熟悉早期现代英语向现代 do-support 过渡的规律。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上节课我们学了早期现代英语的动词变位。在句子「He ____ the truth, yet thou ____ nothing.」里，按一般现在时最标准的搭配是哪一组？",
+     "o": [
+      "knowest / sayeth",
+      "knoweth / sayest",
+      "knows / saith",
+      "knewest / sayeth"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 主语 He 是第三人称单数，应该配 -eth（knoweth），而单数第二人称 thou 应该配 -est（sayest），这里刚好搭反了。",
+      "✓ 记得很准，第三人称单数 He 配 -eth 写成 knoweth，单数第二人称 thou 配 -est 写成 sayest。",
+      "✗ 前半句用 knows 可以，但后半句主语是 thou，不能配第三人称单数的 saith。",
+      "✗ knewest 是 thou 专用的过去时，不能配第三人称 He，后半句也把词尾搭错了。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "莎士比亚《哈姆雷特》名句「The lady doth protest too much, methinks.」里，doth 对应现代英语里的哪个词？",
+     "o": [
+      "did（do 的过去时）",
+      "does（do 的第三人称单数现在时）",
+      "do（do 的原形）",
+      "done（do 的过去分词）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 过去时 did 对应的早期现代英语单数第二人称是 didst，第三人称依然是 did，而不是 doth。",
+      "✓ 准确，doth（读作 /dʌθ/）正是助动词 do 配第三人称单数时的现在时形式，相当于现代的 does。",
+      "✗ 主语 The lady 是第三人称单数，在现代英语中需要用 does，而不是原形 do。",
+      "✗ done 是过去分词，不能像 doth 这样直接接动词原形 protest 充当助动词。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Father, forgive them; for they know not what they do.",
+       "父啊，赦免他们；因为他们所做的，他们不晓得。"
+      ],
+      [
+       "In sooth, I know not why I am so sad.",
+       "说实话，我不知道自己为什么这样忧郁。"
+      ]
+     ],
+     "q": "第一句出自《钦定本圣经·路加福音》，第二句是莎士比亚《威尼斯商人》的开篇第一句。两句里的 they know not 和 I know not，和现代英语的否定句相比少了什么成分？",
+     "o": [
+      "少了主语",
+      "少了助动词 do（现代英语要说 do not know）",
+      "少了否定副词 not",
+      "少了宾语从句"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 两句的主语 they 和 I 都明明白白地写在句中，并没有省略主语。",
+      "✓ 一眼看穿了核心：早期现代英语可以直接把 not 放在实义动词 know 后面，不需要现代英语必备的助动词 do。",
+      "✗ 否定副词 not 就在动词 know 后面，并没有缺少否定词，只是位置不同。",
+      "✗ 两句后面都完整跟着宾语从句 what they do 和 why I am so sad，并没有缺宾语。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "Knew you not Pompey?",
+       "你们难道不认识庞培吗？"
+      ],
+      [
+       "What do you read, my lord?",
+       "殿下，您在读什么书呢？"
+      ]
+     ],
+     "q": "第一句出自莎士比亚《裘力斯·凯撒》，第二句出自《哈姆雷特》。对比这两句疑问句，下面哪项观察最准确？",
+     "o": [
+      "莎士比亚时代所有的疑问句都禁止使用助动词 do",
+      "第一句直接把实义动词 Knew 提到主语 you 前面，第二句已经用了助动词 do，说明当时两种疑问方式并存",
+      "第一句是陈述句，只是末尾不小心多印了一个问号",
+      "只有过去时才能省掉 do，现在时必须用 do"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 第二句 What do you read 里明明白白用上了助动词 do，可见当时并不禁止使用 do。",
+      "✓ 非常敏锐，莎士比亚正好处在英语语法过渡期，旧式直接倒装（Knew you not）和现代 do 助动词疑问句并行不悖。",
+      "✗ 把实义动词 Knew 提到主语 you 之前，本身就是早期现代英语非常标准的疑问语序，不是印错标点。",
+      "✗ 早期现代英语的现在时同样可以不用 do 直接提问，比如 Know you this man? 或 What say you?。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "不用 do 的旧式否定：动词 + not 与双重否定",
+     "beats": [
+      {
+       "say": "现代英语有个让所有外语学习者都很熟悉的硬规矩：给普通实义动词变否定或提问题时，必须请出「空心助动词」do、does 或 did 来撑场子——语言学上叫 do-support（do 支撑）。比如你只能说 I do not know，不能说 I know not。可如果你穿越回 1600 年的伦敦，就会发现这条规矩当时才刚刚在兴起！在早期现代英语里，普通实义动词完全有资格像 be 动词一样，直接把否定词 not 挂在自己屁股后面，写成 I know not、She loves him not、He came not。读起来干净利落，比现代英语还少了一个词。",
+       "note": "早期现代英语普通实义动词可直接「动词 + not」构成否定，不必借助 do。",
+       "ex": [
+        [
+         "In sooth, I know not why I am so sad.",
+         "说实话，我不知道自己为何如此忧郁。（莎士比亚《威尼斯商人》）",
+         "know not = do not know（in sooth 意为「说实话」）"
+        ],
+        [
+         "Father, forgive them; for they know not what they do.",
+         "父啊，赦免他们；因为他们不知道自己在做什么。（《钦定本圣经·路加福音》）",
+         "they know not = they do not know"
+        ],
+        [
+         "He came not at the appointed hour.",
+         "他没有在约定的时辰到来。（仿写）",
+         "过去时同样直接加 not，came not = did not come"
+        ]
+       ]
+      },
+      {
+       "say": "这种「动词 + not」的旧式否定，在祈使句里尤其常见，而且力量感十足。现代英语叫人「别怕」「别说话」，得说 Do not fear、Do not speak；早期现代英语直接砍掉助动词，干脆利落地喝一声 Fear not!、Speak not!、Touch me not!。你可能早就见过它留在现代英语里的「活化石」——比如那种蓝色的可爱小花「勿忘我」，英文就叫 forget-me-not，字面结构就是旧式否定祈使句「莫忘我」。还有英语里常用来安慰人的 Fear not（别怕）和 Waste not, want not（不浪费，不匮乏），全都是当年不带 do 的旧式否定留下的印记。",
+       "note": "旧式否定祈使句：动词原形 (+ 宾语) + not，如 Fear not / Speak not / forget-me-not。",
+       "ex": [
+        [
+         "Fear not: for, behold, I bring you good tidings of great joy.",
+         "不要惧怕！我报给你们大喜的信息。（《钦定本圣经·路加福音》）",
+         "Fear not = Do not fear"
+        ],
+        [
+         "Judge not, that ye be not judged.",
+         "你们不要论断人，免得你们被论断。（《钦定本圣经·马太福音》）",
+         "Judge not = Do not judge"
+        ],
+        [
+         "Speak not a word until I return.",
+         "在我回来之前，一个字也别说。（仿写）",
+         "Speak not = Do not speak"
+        ]
+       ]
+      },
+      {
+       "say": "当句子里有宾语时，not 的位置有两种常见排法。如果宾语是个简短的人称代词，比如 him、her、me、thee、it，它往往紧贴在动词后面，把 not 挤到最后，变成 I love him not、She knows it not、Touch me not。如果宾语是个较长的名词短语或从句，not 则紧跟在动词后面，比如 I know not the man、I know not why I am so sad。你不用死背这两种排法，读的时候只要记住：不管 not 落在动词正后方还是短宾语后面，它否定的都是前面那个实义动词，在脑子里把 do/does/did not 补回动词前面，句子马上就通顺了。",
+       "note": "短代词宾语常夹在动词与 not 之间（I love him not）；名词或从句宾语则放在 not 之后。",
+       "ex": [
+        [
+         "I love him not, nor hate him.",
+         "我不爱他，也不恨他。（仿写）",
+         "代词 him 夹在 love 与 not 中间，等于 I do not love him"
+        ],
+        [
+         "I know not the man of whom you speak.",
+         "我不认识您说的那个人。（仿写）",
+         "较长名词宾语放在 not 之后，等于 I do not know the man..."
+        ],
+        [
+         "We fear them not.",
+         "我们不怕他们。（仿写）",
+         "等于 We do not fear them"
+        ]
+       ]
+      },
+      {
+       "say": "讲旧式否定，还有一个绕不开的经典现象：双重否定（double negation）。现代英语老师反复叮嘱我们，两个否定词连用会负负得正，所以标准现代英语不能说 I don't know nothing。但在莎士比亚和乔叟的时代，英语的逻辑正好相反——两个甚至三个否定词叠在一起，不是互相抵消，而是「火上浇油」，让否定语气加倍强烈！比如《罗密欧与朱丽叶》里，茂丘西奥和提伯尔特拔剑对峙，茂丘西奥傲气十足地放话：I will not budge for no man's pleasure, I。他可不是说「我会动弹」，而是咬牙切齿地说「我为了谁的面子都不会挪半步」。《第十二夜》里薇奥拉甚至连用三个否定词：Nor never none shall mistress be of it, save I alone（除了我自己，谁也休想做它的女主人）。",
+       "note": "早期现代英语的双重/多重否定表示「加强否定」，绝不是负负得正。",
+       "ex": [
+        [
+         "I will not budge for no man's pleasure, I.",
+         "我绝不为了任何人的高兴而挪动半步。（莎士比亚《罗密欧与朱丽叶》）",
+         "not + no 加强否定语气，现代标准语改作 not ... any"
+        ],
+        [
+         "Nor never none / Shall mistress be of it, save I alone.",
+         "除了我自己，绝无任何人能成为它的女主人。（莎士比亚《第十二夜》）",
+         "nor + never + none 三重否定叠加，把决心推到顶点"
+        ]
+       ]
+      },
+      {
+       "say": "当然，就像上一课的 -eth 和 -s 并存一样，早期现代英语的否定句也是新旧同台。莎士比亚一边写 I know not，一边也照样写 I do not know、Thou dost not know、He doth not care。特别是当句子里出现普通动词搭配复杂宾语，或者诗人需要多凑一个音节来对齐五步抑扬格时，带 do 的新式否定就会立刻登场。到了 17 世纪后期，带 do 的否定慢慢成了主流，只有在少数固定动词（如 know、care、doubt、fear）后面，I know not、I care not 这种复古写法又多活了一百多年。",
+       "note": "莎士比亚时代 I know not 与 I do not know 并存，按节奏与语气灵活切换。",
+       "ex": [
+        [
+         "I do not know what you mean.",
+         "我不知道您是什么意思。（仿写）",
+         "现代式 do-support 否定在 1600 年前后已很常见"
+        ],
+        [
+         "I care not whether he comes or goes.",
+         "他来不来我都不在乎。（仿写）",
+         "know/care/doubt/fear 是最晚放弃「动词 + not」的高频动词"
+        ]
+       ]
+      },
+      {
+       "say": "理解旧式否定时，有三个最容易让人踩坑的误区。第一，看见过去时动词加 not（如 He came not），还原成现代英语时忘了把过去时转移给助动词 did，结果写成 He did not came。记住：请出 did 之后，实义动词要退回原形 He did not come。第二，把莎士比亚里的双重否定当成数学题来算「负负得正」，把一句斩钉截铁的拒绝完全理解反了。第三，把祈使句 Fear not 里的 not 误看成宾语「无物」，其实它是对动词 Fear 的否定，意思是「不要怕」，不是「去怕无物」。",
+       "note": "三大避坑：过去时还原用 did + 原形、双重否定表强调不表肯定、Fear not 是否定祈使句。",
+       "bad": [
+        [
+         "把 She spoke not 还原成 She did not spoke.",
+         "She did not speak.",
+         "还原成现代英语时，过去时由助动词 did 承担，实义动词要回到原形 speak"
+        ],
+        [
+         "把 I will not budge for no man's pleasure 译成「我会为了某个人的高兴而挪步」",
+         "译成「我绝不会为了任何人的高兴而挪动半步」",
+         "早期现代英语的双重否定是叠加加强否定，不是逻辑上的负负得正"
+        ],
+        [
+         "把 Judge not 误解成「去评判虚无」",
+         "还原为 Do not judge（不要论断他人）",
+         "动词原形 + not 是早期现代英语最常见的否定祈使句"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么英语最初会把否定词 not 放在动词后面，而不是像中文「不知道」那样放在动词前面呢？这其实是一段很有趣的演变史。古英语原本也像中文一样，把否定词 ne 放在动词前面，说 ic ne wat（我不晓得）。后来人们嫌单个 ne 念起来太轻、不够带劲，就在动词后面顺手加一个表示「一点也不、什么也没有」的加强词 nawiht（也就是后来 naught 和 not 的老祖宗），说成「我不晓得一丁点儿」。久而久之，动词前面那个轻轻的 ne 磨没了，后面负责加强语气的 not 反而成了唯一的否定词——于是就留下了 I know not 这种「动词在前、not 在后」的格局。法语今天的 ne... pas 正在走完全一样的路！",
+       "note": "not 原是放在动词后加强语气的「一点也不」，后来动词前的旧否定词 ne 脱落，才形成「动词 + not」。",
+       "pause": {
+        "t": "c",
+        "q": "把早期现代英语的「She heard him not, for the wind blew loud.」（仿写）还原成现代英语，最准确的是哪一句？",
+        "o": [
+         "She does not hear him, for the wind blew loud.",
+         "She did not heard him, for the wind blew loud.",
+         "She did not hear him, for the wind blew loud.",
+         "She heard nothing from him, for the wind blew loud."
+        ],
+        "a": 2,
+        "why": [
+         "✗ 原句动词 heard 是一般过去时，还原成现代英语必须用过去时助动词 did，不能用现在时 does。",
+         "✗ 请出助动词 did 承担过去时之后，后面的实义动词必须退回原形 hear，不能继续保留 heard。",
+         "✓ 完全正确，代词宾语 him 夹在 heard 与 not 之间，还原为现代一般过去时否定就是 She did not hear him。",
+         "✗ 原句只是单纯否定「她没听见他」，并没有「从他那里没收到任何消息」的含义。"
+        ]
+       }
+      },
+      {
+       "say": "总结一下这一节的旧式否定规律：在早期现代英语里，普通动词可以直接带 not 构成否定，短代词宾语常夹在中间（I love him not），祈使句直接写作动词加 not（Fear not）。遇到过去时还原要记得换成 did 加动词原形，遇到双重或多重否定则要按「语气加倍否定」来读。看懂了不用 do 的否定句，接下来我们顺理成章来看不用 do 的疑问句。",
+       "note": "旧式否定三要点：Verb (+ pron) + not；祈使句 Verb + not；多重否定 = 加强否定。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在莎士比亚《罗密欧与朱丽叶》中，角色喊出「I will not budge for no man's pleasure.」，这句话的真实意思是？",
+       "o": [
+        "我一定会为了所有人的高兴而退让",
+        "我绝不会为了任何人的高兴而挪动半步",
+        "我只会为了没有乐趣的人挪动一步",
+        "我已经挪动过了，现在不想再动"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 不能用现代数学的负负得正去理解早期现代英语的双重否定，否则会把句意彻底弄反。",
+        "✓ 准确，早期现代英语里 not 与 no 连用是叠加加强否定语气，意思是「绝不为了任何人挪步」。",
+        "✗ no man's pleasure 是「任何人的高兴/意愿」的加强否定写法，不是「没有乐趣的人」。",
+        "✗ 助动词 will 表示当下的顽固意志，并不是描述已经发生过的过去动作。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "现代英语花名「forget-me-not（勿忘我）」保留了早期现代英语的哪一种句法结构？",
+       "o": [
+        "不用助动词 do 的否定祈使句，代词宾语 me 夹在动词 forget 和否定词 not 之间",
+        "带主语倒装的一般疑问句",
+        "第三人称单数现在时动词变位",
+        "省略连词 if 的虚拟条件句"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 抓得很准，现代英语要说 Do not forget me，而旧式否定祈使句直接说 Forget me not。",
+        "✗ 这是一句叮嘱对方「不要忘记我」的祈使句，并不是在向对方提问的一般疑问句。",
+        "✗ 句中动词是原形 forget，没有出现第三人称单数词尾 -eth 或 -s。",
+        "✗ 句中没有任何假设条件含义，也没有出现虚拟倒装结构。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "不用 do 的旧式疑问：动词 + 主语与 do-support 的崛起",
+     "beats": [
+      {
+       "say": "弄通了旧式否定，旧式疑问其实是一枚硬币的另一面——同样是不请助动词 do，直接由实义动词亲自上阵！现代英语里，只有 be 动词、情态动词和完成时的 have 能够跳到主语前面提问（比如 Are you ready?、Can you hear?），普通动词必须派 do 去打头阵（Do you know?）。但在早期现代英语里，任何普通实义动词都可以大摇大摆地跳到主语前面，直接形成「实义动词 + 主语」的疑问语序：Know you this man?、Saw you my brother?、Loves she him?。一开始看会觉得有点像倒着说话，练熟之后反而觉得干脆俐落。",
+       "note": "旧式一般疑问句：实义动词直接提到主语之前（Verb + Subject），不必加 do。",
+       "ex": [
+        [
+         "Know you this man?",
+         "您认识这个人吗？（仿写，现代：Do you know this man?）",
+         "实义动词 Know 直接提到主语 you 前面"
+        ],
+        [
+         "Saw you my brother in the market?",
+         "你在集市上看见我哥哥了吗？（仿写，现代：Did you see...?）",
+         "过去时实义动词 Saw 直接提前，还原时改用 Did + 原形 see"
+        ],
+        [
+         "Hear'st thou the bell?",
+         "你听见钟声了吗？（仿写，现代：Do you hear the bell?）",
+         "配 thou 时动词依然保留 -st 词尾并提前到 thou 前面"
+        ]
+       ]
+      },
+      {
+       "say": "特殊疑问句也完全遵循同一套打法：把疑问词（what、where、why、how、when）留在句首，紧接着就把实义动词提到主语前面，组成「疑问词 + 实义动词 + 主语」。莎士比亚剧里最常听见的台词之一就是 What say you?（您怎么说？等于现代 What do you say?），以及 Where goest thou?（你去哪里？）、Why weepest thou?（你为何哭泣？）。更有意思的是，这种旧式特殊疑问句在现代英语里也留下了几颗活化石——比如熟人打招呼常说的 How goes it?（近况如何？），还有正式辩论里偶尔还能听见的 What say you?，它们全都没有用 do，正是几百年前留下的老习惯。",
+       "note": "旧式特殊疑问句：Wh-词 + 实义动词 + 主语（如 What say you? / Where goest thou?）。",
+       "ex": [
+        [
+         "What say you to this offer?",
+         "您对这个提议怎么看？（仿写，现代：What do you say...?）",
+         "What say you? 至今仍在文学与法律语境中偶有使用"
+        ],
+        [
+         "Where goest thou so late at night?",
+         "这么晚了你去哪里？（仿写，现代：Where are you going / Where do you go...?）",
+         "疑问词 Where 后直接跟带 -est 词尾的动词 goest，再跟主语 thou"
+        ],
+        [
+         "How goes it with thy father?",
+         "你父亲近来可好？（仿写）",
+         "How goes it? 至今仍是现代口语的常见寒暄语"
+        ]
+       ]
+      },
+      {
+       "say": "把第一讲的旧式否定和第二讲的旧式疑问叠在一起，就得到了莎士比亚最爱用来表达惊讶、质问和反问的「旧式否定疑问句」：结构是「实义动词 + 主语 + not」。比如开篇我们读过的《裘力斯·凯撒》名句 Knew you not Pompey?（你们难道不认识庞培吗？等于现代 Did you not know Pompey?），还有《哈姆雷特》或日常对白里常见的 See you not?（你看不见吗？）、Rememberest thou not?（你不记得了吗？）。读到这种句子时，只要按「实义动词提前 = 疑问，主语后面跟 not = 否定」两步一拼，反问的火气立刻就跃然纸上。",
+       "note": "旧式否定疑问句：实义动词 + 主语 + not（如 Knew you not...? = Did you not know...?）。",
+       "ex": [
+        [
+         "Knew you not Pompey?",
+         "你们难道不认识庞培吗？（莎士比亚《裘力斯·凯撒》）",
+         "过去时 Knew 提前表疑问，not 跟在主语 you 后表否定"
+        ],
+        [
+         "See you not the danger before us?",
+         "您没看见眼前的危险吗？（仿写，现代：Do you not see...?）",
+         "否定反问自带强烈质问与提醒语气"
+        ],
+        [
+         "Heardst thou not my call?",
+         "你没听见我的呼唤吗？（仿写，现代：Did you not hear...?）",
+         "过去时配 thou 写作 heardst，提前到 thou 前面"
+        ]
+       ]
+      },
+      {
+       "say": "讲到这里，我们正好把整个早期现代英语里「do-support 崛起」的故事拼完整。大约在 1500 年左右，用 do 来造疑问句和否定句还只是少数派；到了 1600 年莎士比亚创作高峰期，两种写法大约五五开——所以你在《哈姆雷特》里既能读到 What do you read, my lord?（现代式），也能读到 What say you?（旧式）。当时 do 甚至在普通肯定陈述句里也很活跃，比如 I do believe him、The lady doth protest too much，有时表示强调，有时纯粹是为了凑音节。到了 1700 年前后，现代英语的分工彻底定型：肯定句里不再随便加空心 do（除非重读强调），而普通动词的疑问句和否定句则全面交给了 do、does、did 去打头阵。",
+       "note": "1500–1700 是 do-support 崛起期：从可有可无的选项，逐渐定型为疑问句与否定句的标配。",
+       "ex": [
+        [
+         "What do you read, my lord?",
+         "殿下，您在读什么呢？（莎士比亚《哈姆雷特》）",
+         "与 Knew you not 并存的现代式 do 疑问句"
+        ],
+        [
+         "Dost thou love me?",
+         "你爱我吗？（仿写）",
+         "用 dost 构成带 do-support 的单数第二人称疑问句"
+        ]
+       ]
+      },
+      {
+       "say": "最后给你一套读莎士比亚疑问句的「三秒还原口诀」。第一，看到句尾有问号、句首却没有 do/does/did，先别愣神，直接去句首（或疑问词正后方）抓出那个实义动词。第二，确认它的时态和人称：如果它是过去时（如 Saw、Knew、Came），就用 Did 开头并把动词还原成原形；如果是现在时，就按主语用 Do 或 Does 开头。第三，把紧跟在动词后面的代词或名词放回主语位置，如果有 not 就接在助动词或主语后面。三步走完，再古老的疑问句都会乖乖变回你最熟悉的现代英语。",
+       "note": "三秒还原口诀：找提前的实义动词 → 看时态配 Do/Does/Did → 实义动词退回原形归位。",
+       "ex": [
+        [
+         "Came he alone? → Did he come alone?",
+         "他是一个人来的吗？（仿写）",
+         "Came 是过去时，配 Did 并将 Came 还原为 come"
+        ],
+        [
+         "Lives thy mother still? → Does your mother still live?",
+         "你的母亲还健在吗？（仿写）",
+         "Lives 是第三人称单数现在时，配 Does 并将 Lives 还原为 live"
+        ]
+       ]
+      },
+      {
+       "say": "读旧式疑问句时，有三个误区特别值得提前排雷。第一，把「动词 + you」误看成祈使句，比如看到 Know you this man? 时，没注意末尾的问号，误以为在命令对方「去认识这个人」。记住，祈使句通常省略主语，而句首实义动词紧跟主语且带问号，几乎都是旧式疑问句。第二，在 Wh-疑问句里找错主语，看到 What say you? 时以为 What 是主语，奇怪为什么 say 不加 -s；其实 you 才是主语，What 是 say 的宾语！第三，还原过去时疑问句时忘了把实义动词改回原形，把 Saw you him? 错写成 Did you saw him?。",
+       "note": "三大排雷：别把带问号的 Verb + you 看成祈使句；What say you 里 you 是主语；Did 后用动词原形。",
+       "bad": [
+        [
+         "把 Know you this man? 理解成祈使句「认识这个人吧」",
+         "还原为一般疑问句 Do you know this man?（您认识这个人吗？）",
+         "句末有问号且实义动词 Know 提前到主语 you 之前，是标准旧式疑问句"
+        ],
+        [
+         "把 What say you? 里的 What 当成主语，疑惑为何不是 What says you?",
+         "认出 you 是主语、What 是宾语，还原为 What do you say?",
+         "早期现代英语里实义动词直接提到主语前，动词要随主语 you 保持原形"
+        ],
+        [
+         "把 Knew you not Pompey? 还原成 Did you not knew Pompey?",
+         "Did you not know Pompey?（或 Didn't you know Pompey?）",
+         "助动词 Did 已经标明了过去时，后面的实义动词必须退回原形 know"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：法语至今还在说 Sais-tu?（你知道吗？），德语至今还在说 Weißt du?（你知道吗？），都是把实义动词直接提到主语前面，为什么偏偏英语费劲巴拉地发明了 do-support，硬要把一个没有实义的 do 塞进疑问句和否定句呢？语言学家发现，这和英语的词序演化紧密相关。英语的格位变化比德语少得多，全靠「主语—动词—宾语」（SVO）的固定顺序来分清谁对谁做了什么。如果每次提问都要把实义动词拎到句首，就会把动词和它的宾语硬生生拆开（比如 Saw you [my brother]）；而派一个轻量级的助动词 do 顶在前面（Did you [see my brother]），实义动词和宾语就能紧紧挨在一起，整个句子的主干逻辑一目了然！",
+       "note": "do-support 的隐藏好处：让实义动词和宾语紧贴在一起，守住英语严格的 SVO 骨架。",
+       "pause": {
+        "t": "c",
+        "q": "下面哪一句是把早期现代英语「Why came you not earlier?」（仿写）还原成现代英语的正确结果？",
+        "o": [
+         "Why do you not come earlier?",
+         "Why did you not came earlier?",
+         "Why did you not come earlier?",
+         "Why you came not earlier?"
+        ],
+        "a": 2,
+        "why": [
+         "✗ 原句的 came 是过去时，还原成现代英语不能用现在时助动词 do，必须用过去时 did。",
+         "✗ 使用过去时助动词 did 之后，实义动词必须退回原形 come，不能继续写成过去式 came。",
+         "✓ 完全正确，提取出过去时助动词 did，主语 you 归位，实义动词 came 退回原形 come。",
+         "✗ 现代标准英语的疑问句需要把助动词 did 放在主语 you 前面，不能只把 not 留在动词后。"
+        ]
+       }
+      },
+      {
+       "say": "这一节我们打通了不用 do 的旧式疑问句：无论是「动词 + 主语」的一般疑问（Know you...?），还是「疑问词 + 动词 + 主语」的特殊疑问（What say you?），或是叠加上否定的「动词 + 主语 + not」（Knew you not...?），本质都是实义动词亲自提前。随着 17 世纪末 do-support 定型，这些句式大多退出了日常口语，只留下 How goes it? 之类的活化石。掌握了这三步还原法，莎士比亚剧本里的所有问句都难不倒你了。",
+       "note": "旧式疑问三模板：Verb + Subj? / Wh + Verb + Subj? / Verb + Subj + not?。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "早期现代英语的「Lives thy father still?」（仿写）对应的现代英语标准问句是哪一句？",
+       "o": [
+        "Is your father still live?",
+        "Does your father still live?",
+        "Did your father still live?",
+        "Do your father still lives?"
+       ],
+       "a": 1,
+       "why": [
+        "✗ live 在这里是实义动词而不是形容词 alive，不能直接用 Is ... live 构成一般现在时疑问句。",
+        "✓ 非常准确，Lives 是第三人称单数现在时，提取助动词 Does 开头，并把动词还原为原形 live。",
+        "✗ 原句 Lives 是一般现在时而不是过去时，问的是现在是否健在，不需要用过去时 Did。",
+        "✗ 主语 your father 是第三人称单数，助动词应该用 Does 而不是 Do，且后面动词要退回原形。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "为什么说「How goes it?」是现代英语里的一颗早期现代英语活化石？",
+       "o": [
+        "因为它使用了古英语的动词词尾 -eth",
+        "因为它没有使用助动词 does，而是直接把实义动词 goes 提到了主语 it 前面",
+        "因为它包含了双重否定结构",
+        "因为它保留了单数第二人称代词 thou"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 句中的 goes 已经使用了现代的 -s 词尾，并不是古老的 -eth 词尾。",
+        "✓ 一语中的，按现代语法它本该说 How does it go?，而它直接把实义动词 goes 提前，正是旧式疑问语序的遗存。",
+        "✗ 这是一句纯粹的肯定式寒暄问句，里面没有任何否定词。",
+        "✗ 句中的主语是第三人称单数代词 it，并没有出现第二人称代词 thou。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "中文「不/吗」vs 英语助动词 do 的历史出现",
+     "beats": [
+      {
+       "say": "如果把中文、早期现代英语和现代英语并排摆在一起，你会发现一个很有意思的倒转：中文的否定和疑问从来不需要「空心助动词」——陈述句是「你知道」，变否定只要在动词前加一个「不」（你不知道），变疑问只要在句尾加一个「吗」（你知道吗？），整条句子从头到尾不用请任何多余的帮手。早期现代英语其实离中文的简洁感近得多：陈述是 You know，否定是 You know not，疑问是 Know you?，全靠动词自己和 not 搞定，根本没有现代英语里那么多 do、does、did 的折腾。",
+       "note": "中文靠「不/吗」直接变否定与疑问；早期现代英语同样不借 do，直接用「动词 + not」和「动词 + 主语」。",
+       "ex": [
+        [
+         "I know not. / 我不知道。",
+         "旧式英语与中文一样不借空心助动词，只是 not 放在动词后，中文「不」放在动词前",
+         "结构上反而比现代英语 I do not know 更精简"
+        ],
+        [
+         "Know you him? / 你认识他吗？",
+         "旧式英语靠动词提前标示疑问，中文靠句尾「吗」标示疑问",
+         "两者都省去了空心助动词 do"
+        ]
+       ]
+      },
+      {
+       "say": "很多中文母语者在初学现代英语时，最常犯的错误就是漏掉助动词 do，说出 I not know 或 Know you?。有意思的是，你在今天觉得「不地道」的那些句子，放在四百年前的伦敦街头，竟然有一大半是完完全全的语法标准句！这也解释了为什么不少中国读者翻开莎士比亚和《钦定本圣经》时，一旦认出了「动词 + not」和「动词 + 主语」这两个模板，反而觉得特别亲切、一眼就能懂——因为省掉空心助动词之后，实义动词直接站到了聚光灯下，意思更集中，读起来也更有力度。",
+       "note": "现代英语的 do-support 反而是英语历史上后来才定型的特殊规则；读古典英语时要切换回「无 do 视角」。",
+       "ex": [
+        [
+         "Fear not! / 别怕！",
+         "现代英语必须说 Do not be afraid / Don't fear，而旧式否定直接把核心动词 Fear 推到最前面",
+         "去掉助动词后，语气更短促、庄严、有冲击力"
+        ]
+       ]
+      },
+      {
+       "say": "不过在阅读和写作之间，你一定要在脑子里竖起一道清晰的「古今防火墙」。读莎士比亚、弥尔顿和《钦定本圣经》时，遇到 I know not、What say you?、Knew you not? 以及加强语气的双重否定，要顺畅接受并读出它们的节奏感；但回到你自己的现代英语写作和口语里，除非是刻意引用 forget-me-not、Fear not、How goes it? 这些固定表达，否则否定句和疑问句依然要老老实实请出 do、does、did，也不要在正式现代英语里使用双重否定。分清「欣赏古典」与「当代输出」两套系统，你才真正做到了古今通吃。",
+       "note": "古今防火墙：读古典作品用无 do 视角欣赏节奏；当代日常写作严格遵守 modern do-support。",
+       "ex": [
+        [
+         "古典读懂：I doubt not his word. / 当代写作：I do not doubt his word.",
+         "同一句意思在 1600 年和今天的标准写法对照",
+         "输入端能欣赏古典精炼，输出端守住现代规范"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "下面关于「中文、早期现代英语、现代英语」否定与疑问结构的对比，哪一项最准确？",
+        "o": [
+         "现代英语从古到今一直强制要求所有否定句和疑问句都必须使用助动词 do",
+         "早期现代英语的否定和疑问常常不用 do，但在当代日常英语写作里除少数固定短语外仍须遵循 do-support",
+         "中文的「不」和早期现代英语的 not 一样，都放在实义动词的后面",
+         "学会早期现代英语后，在当代商务邮件里把 I do not know 写成 I know not 会显得更专业"
+        ],
+        "a": 1,
+        "why": [
+         "✗ do-support 是在 16–17 世纪逐步发展起来的，并不是英语从古到今一直强制执行的规则。",
+         "✓ 准确把握了古今边界：读古典文本要懂无 do 结构，写现代英语则要遵守现行 do-support 规范。",
+         "✗ 中文的否定词「不」放在动词前面（不知道），而早期现代英语的 not 放在动词后面（know not）。",
+         "✗ 在当代商务邮件里写 I know not 会显得刻意仿古甚至怪异，正式现代写作应使用 I do not know。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：用早期现代英语「不用 do 的旧式否定」补全莎士比亚《威尼斯商人》的开篇第一句：「In sooth, I ____ ____ why I am so sad.」（填两个英文单词，中间用空格隔开）。",
+     "ans": [
+      "know not"
+     ],
+     "e": "早期现代英语可以直接把否定副词 not 放在实义动词 know 后面构成否定，不需要助动词 do。回看「不用 do 的旧式否定：动词 + not 与双重否定」第 1 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "rw",
+     "q": "改写：把下面这句早期现代英语的旧式否定疑问句还原成标准现代英语（不用缩写）：「Saw you not the ship in the harbor?」",
+     "ans": [
+      "Did you not see the ship in the harbor?",
+      "Did you not see the ship in the harbour?"
+     ],
+     "e": "Saw 是过去时，还原成现代英语要请出过去时助动词 Did 放在主语 you 前面，同时把实义动词 Saw 退回原形 see。回看「不用 do 的旧式疑问：动词 + 主语与 do-support 的崛起」第 3 段和第 5 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把下面这句带早期现代英语双重否定的仿写台词译成自然中文（注意不要误译成肯定句）：「Speak not to me of peace; I will not trust no traitor in this hall.」",
+     "ans": [
+      "别跟我提和平；我绝不会信任这座大厅里的任何叛徒。",
+      "不要跟我谈和平；这座大厅里的叛徒我一个也不会信任。",
+      "别跟我说和平；我绝不信任大厅里的任何叛徒。"
+     ],
+     "e": "前半句 Speak not 是旧式否定祈使句（不要说），后半句 not + no 是早期现代英语的加强型双重否定（绝不信任任何叛徒）。回看「不用 do 的旧式否定：动词 + not 与双重否定」第 2 段和第 4 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "读到早期现代英语对白「What mean you by these words, and why answer you not?」（仿写），下面哪一项现代英语还原完全正确？",
+     "o": [
+      "What means you by these words, and why do you not answer?",
+      "What do you mean by these words, and why do you not answer?",
+      "What did you mean by these words, and why did you not answered?",
+      "What are you mean by these words, and why are you not answer?"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 前半句主语是 you 而不是 What，还原成现代英语必须请出助动词 do 构成 What do you mean。",
+      "✓ 完全正确，两半句都是一般现在时，主语都是 you，分别还原为 What do you mean 和 why do you not answer。",
+      "✗ 原句的 mean 和 answer 都是一般现在时，且助动词 did 后面也不能接过去式 answered。",
+      "✗ mean 和 answer 都是实义动词原形，一般现在时疑问句应该配助动词 do，不能直接配 are。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "请写 3 组「早期现代英语（仿写）→ 现代英语」对照句：第 1 组写一个不用 do 的旧式否定陈述句或否定祈使句；第 2 组写一个不用 do 的过去时旧式疑问句（注意还原时用 Did + 动词原形）；第 3 组写一个旧式否定疑问句（实义动词 + 主语 + not）。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单逐组检查你写的句子，修改任何时态或词序遗漏：",
+     "checklist": [
+      "第 1 组的旧式否定句里没有使用 do/does/did，且短代词宾语（如果有）放在动词和 not 之间",
+      "第 2 组的现代还原句用 Did 开头，并且把原本的过去式实义动词准确改回了动词原形",
+      "第 3 组的旧式否定疑问句严格采用「实义动词 + 主语 + not?」结构，现代还原句语义与时态完全一致"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "离开本课前最后确认一次：下面哪一项对早期现代英语否定与疑问的概括完全正确？",
+     "o": [
+      "早期现代英语里，普通动词可以直接加 not 构成否定、直接提到主语前构成疑问，且多重否定表示加强否定语气",
+      "早期现代英语里，只有 be 动词才能直接加 not，普通动词必须使用 do-support",
+      "早期现代英语里的双重否定和数学一样，总是负负得正变成肯定句",
+      "莎士比亚作品里完全没有出现过助动词 do 的疑问句"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 精准概括了本课三大核心规律：无 do 否定、无 do 疑问以及加强语气的多重否定。",
+      "✗ 恰恰相反，早期现代英语里普通实义动词（如 know、see、speak）也能直接加 not 或提前提问。",
+      "✗ 在莎士比亚时代，双重否定和多重否定是用来叠加加强否定语气的，而不是互相抵消成肯定。",
+      "✗ 莎士比亚时代正处于过渡期，像 What do you read, my lord? 这样带 do 的疑问句已经经常出现。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文解释：为什么现代英语后来放弃了 Know you this man? 这样更简短的问法，转而普遍采用 Do you know this man?？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "大声朗读下面两句经典莎士比亚台词，感受去掉助动词 do 之后干脆直接的舞台节奏：In sooth, I know not why I am so sad. / Knew you not Pompey?"
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：把早期现代英语「I love him not.」（仿写）还原成标准现代英语，应该怎么写？",
+      "o": [
+       "I do not love him.",
+       "I am not love him.",
+       "He does not love me.",
+       "I did not love him."
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记得很牢，短代词宾语 him 夹在动词 love 和 not 之间，还原成一般现在时就是 I do not love him。",
+       "✗ love 是实义动词原形，不能用 be 动词 am 直接加 not 来否定，必须用助动词 do。",
+       "✗ 句子的主语是主格 I、宾语是宾格 him，动作发出者是「我」，并不是「他不爱我」。",
+       "✗ 原句动词 love 是一般现在时而不是过去时 loved，还原时应用 do 而不是 did。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在莎士比亚戏剧里读到「Where goest thou?」（仿写），这句问话相当于现代英语里的哪一句？",
+      "o": [
+       "Where did you go?",
+       "Where are you going?（或 Where do you go?）",
+       "Where does he go?",
+       "Where have you gone?"
+      ],
+      "a": 1,
+      "why": [
+       "✗ goest 是 go 配 thou 的一般现在时（过去时是 wentest），并不是在问过去去过哪里。",
+       "✓ 准确，疑问词 Where 后面直接把现在时动词 goest 提到主语 thou 前面，问的是「你去哪里」。",
+       "✗ 主语明确是单数第二人称 thou（你），不是第三人称单数 he（他）。",
+       "✗ 句中没有出现完成时助动词 hast 和过去分词 gone，不属于现在完成时提问。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "早期现代英语里，否定祈使句「Touch me not.」对应的现代标准英语是？",
+      "o": [
+       "Do not touch me.",
+       "Touch not I.",
+       "You do not touch me.",
+       "Did you not touch me?"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 完全正确，旧式否定祈使句直接用「动词原形 + 短代词宾语 + not」，对应现代的 Do not touch me。",
+       "✗ 动词后面必须用宾格 me 而不能用主格 I，而且这也不是现代标准英语的祈使句结构。",
+       "✗ 加上主语 You 之后变成了陈述事实的陈述句，而不是直接命令对方的祈使句。",
+       "✗ 原句句尾是句号而不是问号，表达的是禁止命令，不是过去时的否定疑问句。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：下面哪一句是把「Came they not at dawn?」（仿写）还原成现代英语的正确结果？",
+      "o": [
+       "Did they not came at dawn?",
+       "Do they not come at dawn?",
+       "Did they not come at dawn?",
+       "Were they not come at dawn?"
+      ],
+      "a": 2,
+      "why": [
+       "✗ 助动词 Did 已经承担了过去时，后面的实义动词必须退回原形 come，不能保留过去式 came。",
+       "✗ 原句的 Came 是过去时，不能用一般现在时的助动词 Do 来还原。",
+       "✓ 非常稳，Came 提前表过去时疑问，主语后加 not 表否定，还原为 Did they not come at dawn?。",
+       "✗ 现代英语一般过去时动词 come 的否定疑问用 Did ... come，而不是用被动形式的 Were ... come。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在莎士比亚《第十二夜》里读到「Nor never none shall mistress be of it, save I alone.」，这三个否定词叠用起什么作用？",
+      "o": [
+       "把句子变成柔和的肯定语气",
+       "互相抵消，只留下一层最弱的否定",
+       "叠加放大否定语气，斩钉截铁地强调「绝无任何人」",
+       "说明说话人紧张得把语法说乱了"
+      ],
+      "a": 2,
+      "why": [
+       "✗ 早期现代英语的多重否定不会转成肯定，而是用来把否定的态度说得更坚决。",
+       "✗ 当时的英语语法并不按「两个否定抵消」来计算，三个否定词全部朝同一个方向发力。",
+       "✓ 记性很好，nor + never + none 三重叠加在早期现代英语里是地道的高强度否定表达。",
+       "✗ 这是当时完全合乎规范的修辞强调写法，并不是人物紧张说错话的语病。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "英语里的否定词 not 最初为什么会出现在实义动词后面（如 I know not）？",
+      "o": [
+       "因为古英语原本在动词前用 ne 表否定、在动词后加 nawiht（一点也不）加强语气，后来动词前的 ne 脱落，只留下了动词后的 not",
+       "因为 16 世纪的英国议会通过法案规定必须把 not 放到动词后面",
+       "因为莎士比亚个人发明了把 not 放动词后面的玩法",
+       "因为从拉丁语直接借用了 not 这个动词后缀"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记得很透彻，古英语原本前后夹击（ne + 动词 + nawiht），后来前面的 ne 磨损消失，就留下了动词后置的 not。",
+       "✗ 英语语序的演变是几百年自然口语变化的结果，从来没有英国议会立法规定 not 的位置。",
+       "✗ 这种写法在莎士比亚出生前几百年的中古英语里就已经普遍存在，并非莎士比亚个人发明。",
+       "✗ not 源自古英语本土词 nawiht（意为 nothing），并不是从拉丁语借来的动词后缀。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.4.4",
+   "title": "旧式语序和省略",
+   "en": "Archaic Word Order and Ellipsis",
+   "goal": "拆解早期现代英语里的语序倒装与常见缩略省略（如 'tis、o'er 与动词/主语省去），快速还原句子主干。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上节课我们学了不用助动词 do 的旧式疑问和否定。把早期现代英语「Saw you not the messenger?」还原成标准现代英语，正确的一项是？",
+     "o": [
+      "Do you not see the messenger?",
+      "Did you not saw the messenger?",
+      "Did you not see the messenger?",
+      "Were you not see the messenger?"
+     ],
+     "a": 2,
+     "why": [
+      "✗ 原句的 Saw 是过去时而不是现在时，还原成现代英语必须用过去时助动词 Did。",
+      "✗ 使用助动词 Did 承担过去时之后，后面的实义动词必须退回原形 see，不能保留过去式 saw。",
+      "✓ 记得很牢，Saw 提前构成过去时疑问、not 跟在主语后表否定，还原为 Did you not see the messenger?。",
+      "✗ see 在这里是实义动词原形，构成一般过去时否定疑问句要配 Did，不能配 Were。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在莎士比亚的早期现代英语里，句子里连用两个或三个否定词（如 I will not budge for no man's pleasure），起什么语法效果？",
+     "o": [
+      "像数学一样负负得正，把整句话变成肯定意思",
+      "叠加放大否定语气，表达极其坚决的「绝不」",
+      "表示说话人犹豫不决、拿不定主意",
+      "只是印刷工多排了一个否定词的误印"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 早期现代英语并不遵循「双重否定变肯定」的数学规则，按肯定去理解会把原意彻底读反。",
+      "✓ 准确，在莎士比亚时代，多重否定是地道且常见的修辞强化手段，用来把否定态度推到更强。",
+      "✗ 叠加否定词并不会削弱语气或表现犹豫，反而会让拒绝和否定的态度更加斩钉截铁。",
+      "✗ 多重否定在莎士比亚及同时代文献中反复出现，是当时完全正常的语法用法，并非误印。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "But soft! What light through yonder window breaks?",
+       "且慢！从那边窗户透出来的是什么光？"
+      ],
+      [
+       "It is the east, and Juliet is the sun.",
+       "那是东方，而朱丽叶就是太阳。"
+      ]
+     ],
+     "q": "这是《罗密欧与朱丽叶》阳台场景的开篇名句。第一句「What light through yonder window breaks?」如果按现代英语常规语序排列，应该是哪一句？",
+     "o": [
+      "What window breaks through yonder light?",
+      "What light breaks through yonder window?",
+      "Through yonder light what window breaks?",
+      "What breaks light through yonder window?"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 主语是 What light（什么光），yonder window（那边的窗户）跟在介词 through 后面作地点状语，不是主语。",
+      "✓ 一眼看穿了倒装：原句把介词短语 through yonder window 插在了主语 What light 和动词 breaks 之间，还原后就是 What light breaks through yonder window?。",
+      "✗ 这个语序把介词短语的主客体弄混了，而且同样不是现代英语常规的「主语 + 动词 + 状语」顺序。",
+      "✗ 把动词 breaks 放到 light 前面会变成「什么打破了光」，偏离了原句「什么光透出来」的意思。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "'Tis not alone my inky cloak, good mother,",
+       "好母亲，不单是我这身墨黑的斗篷，"
+      ],
+      [
+       "Nor customary suits of solemn black,",
+       "也不单是按习俗穿上的庄严黑衣，"
+      ]
+     ],
+     "q": "这是莎士比亚《哈姆雷特》第一幕第二场的台词。句首的 'Tis 是哪两个英文单词的缩略？",
+     "o": [
+      "This is",
+      "It is",
+      "That is",
+      "There is"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 'Tis 并不是 This is 的缩写，开头的撇号省掉的是代词 it 里的字母 i。",
+      "✓ 准确，现代英语把 it is 缩成 it's，而早期现代英语更习惯省掉前面的 i、缩成 'tis（单音节）。",
+      "✗ That is 的缩略形式是 that's，并不是以 t-i-s 结尾的 'tis。",
+      "✗ There is 通常缩略为 there's，不会省略成 'tis。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "三大旧式语序倒装：宾语前置、状语插队与表语提前",
+     "beats": [
+      {
+       "say": "读莎士比亚时，很多人都有过一种挫败感：一行诗里十个词全认识，连在一起却死活读不懂。十有八九，卡住你的不是词汇，而是「语序倒装」（inversion）。现代英语的语序非常死板，几乎铁板一块地按「主语—动词—宾语—状语」（SVO）排排坐；但早期现代英语的语序弹性大得多，再加上戏剧诗行要凑五步抑扬格的轻重音、要押尾韵、还要把最炸裂的词推到句首抓观众耳朵，诗人动不动就把句子零件拆开重组。今天我们把最常见的三种旧式倒装摊开来，只要认出这三种摆法，你再读古诗就不会晕头转向了。",
+       "note": "早期现代英语诗行常为格律、押韵或强调而调整语序，三大高频类型：宾语前置、状语插队、表语提前。",
+       "ex": [
+        [
+         "现代常规：What light breaks through yonder window?",
+         "从那边窗户透出来的是什么光？（SVO 正常语序）",
+         "主语 What light 紧挨着谓语动词 breaks"
+        ],
+        [
+         "莎士比亚：What light through yonder window breaks?",
+         "从那边窗户透出来的是什么光？（《罗密欧与朱丽叶》）",
+         "把介词短语插到主谓之间，让 breaks 落到行尾重音上"
+        ],
+        [
+         "现代常规：I have no silver and gold.",
+         "金和银我都没有。（SVO 正常语序）",
+         "宾语放在动词 have 之后"
+        ]
+       ]
+      },
+      {
+       "say": "第一种高频倒装叫「宾语前置」（OSV 或 OVS）：把原本该老实待在动词后面的宾语，一把拎到句首聚光灯下。最经典的例子出自《钦定本圣经·使徒行传》：Silver and gold have I none（金和银我都没有）。你看，主语 I 被挤到了动词 have 后面，而宾语 Silver and gold 站在句首，一下子把「我身无分文，但我有别的东西给你」的对比感拉满！莎士比亚也极爱这一招，比如 Thee I trust（我信任的是你）、This ring I give thee（这枚戒指我赠予你）。还记得第一课学过的格位吗？在宾语前置句里，只要出现主格 I/thou/he 和宾格 me/thee/him，谁是主语、谁是宾语一眼就分明。",
+       "note": "宾语前置（OSV/OVS）：把宾语推到句首聚光灯下强调，如 Silver and gold have I none。",
+       "ex": [
+        [
+         "Silver and gold have I none; but such as I have give I thee.",
+         "金银我都没有，只把我所有的给你。（《钦定本圣经·使徒行传》第 3 章）",
+         "前半句宾语 Silver and gold 前置，后半句宾语 such as I have 前置"
+        ],
+        [
+         "Thee I fear not, proud knight.",
+         "我不怕你，傲慢的骑士。（仿写）",
+         "宾格 Thee 提前到句首，主格 I 依然标明主语"
+        ],
+        [
+         "This crown I lay before your feet.",
+         "我将这顶王冠呈放在您的脚下。（仿写）",
+         "宾语 This crown 前置，突出献出的物件"
+        ]
+       ]
+      },
+      {
+       "say": "第二种高频倒装叫「介词短语或状语插队」：把原本放在句尾的时间、地点或方式状语，直接塞进主语和谓语动词之间，硬生生把主语和动词隔开。刚才《罗密欧与朱丽叶》里的 What light [through yonder window] breaks? 就是最标准的示范。还有莎士比亚《十四行诗第 30 首》的开篇：When [to the sessions of sweet silent thought] I summon up remembrance of things past（当我在甜蜜寂静的思绪法庭里，唤起对往事的追忆）。整整七个词的介词短语插在连词 When 和主语 I 之间！读这类句子时，心里拿括号把介词短语先框起来，主谓骨架立刻浮出水面。",
+       "note": "状语插队：把介词短语或副词塞进主语和动词之间，读时先用括号框出修饰成分。",
+       "ex": [
+        [
+         "When to the sessions of sweet silent thought / I summon up remembrance of things past,",
+         "当我步入甜蜜寂静的思绪法庭，唤起往事的追忆，（莎士比亚《十四行诗第 30 首》）",
+         "介词短语 to the sessions... 提前插在主语 I 之前"
+        ],
+        [
+         "In this dark wood no traveler safely walks.",
+         "在这片幽暗的树林里，没有旅人能安全行走。（仿写）",
+         "状语提前并夹在主谓之间，还原为 No traveler walks safely in this dark wood"
+        ],
+        [
+         "The storm with sudden fury broke upon the shore.",
+         "暴风雨带着骤然的狂怒扑向海岸。（仿写）",
+         "把 with sudden fury 挪到句尾即可还原常规语序"
+        ]
+       ]
+      },
+      {
+       "say": "第三种高频倒装叫「表语或副词提前引起主谓倒装」：把形容词表语、分词表语或强调副词顶到句首，紧接着放动词，把真正的主语压轴放在最后。莎士比亚《皆大欢喜》里有一句流传四百年的名言：Sweet are the uses of adversity（逆境的益处是甘甜的）。常规语序本该是 The uses of adversity are sweet，可诗人把 Sweet 推到第一个词，先声夺人，再让真正的主语 the uses of adversity 稳稳压轴。还有《亨利四世（下篇）》里国王失眠时的叹息：Uneasy lies the head that wears a crown（戴王冠的头颅睡不安稳），把形容词 Uneasy 和动词 lies 推到最前，那种沉重焦虑感一下就扑面而来。",
+       "note": "表语/状语前置倒装：形容词或副词 + 动词 + 压轴主语（如 Sweet are the uses of adversity）。",
+       "ex": [
+        [
+         "Sweet are the uses of adversity.",
+         "逆境的益处是甘甜的。（莎士比亚《皆大欢喜》）",
+         "表语 Sweet 提前，主语 the uses of adversity 压轴"
+        ],
+        [
+         "Uneasy lies the head that wears a crown.",
+         "戴着王冠的头颅难以安眠。（莎士比亚《亨利四世（下篇）》）",
+         "表语状语 Uneasy 提前，主语 the head that wears a crown 后置"
+        ],
+        [
+         "Great was his sorrow when the news arrived.",
+         "消息传来时，他的悲痛何其深重。（仿写）",
+         "还原为 His sorrow was great when the news arrived"
+        ]
+       ]
+      },
+      {
+       "say": "面对任何一条绕来绕去的早期现代英语长句，都可以用这套「三步还原法」把它拆直。第一步，先找核心限定动词（比如 breaks、have、are、lies），因为动词是全句的发动机。第二步，问自己「谁发出了这个动作，或谁处于这个状态？」，找出真正的主语（注意看单复数一致和主格代词）。第三步，把剩下的宾语归回动词后面，把插队的介词短语和副词挪回句尾或句首。这三步就像把打结的耳机线从中间顺开，只要抓牢「动词 → 主语 → 宾语」这条中轴线，再曲折的诗句都能立刻变清澈。",
+       "note": "三步还原法：① 找核心动词 → ② 找真正主语（看单复数与格位）→ ③ 把宾语和介词短语归位。",
+       "ex": [
+        [
+         "Foul deeds will rise, / Though all the earth o'erwhelm them, to men's eyes.",
+         "罪恶的行径终将浮现于世人眼前，纵使整个大地将它们掩埋。（莎士比亚《哈姆雷特》）",
+         "拿掉中间插队的 Though 从句，主干 Foul deeds will rise to men's eyes 一目了然"
+        ],
+        [
+         "Fair words butter no parsnips, yet gentle speech wins many hearts.",
+         "漂亮话当不了饭吃，但温和的言语能赢得许多人心。（仿写）",
+         "抓紧主谓宾中轴线，复杂句也能快速顺读"
+        ]
+       ]
+      },
+      {
+       "say": "拆解旧式语序时，新手最容易掉进三个坑里。第一，习惯性把句子开头第一个名词当主语，结果读到 Silver and gold have I none 时，以为「金和银拥有我」，完全漏看了后面的主格 I 和动词搭配。第二，被插在主谓之间的长从句或介词短语带偏，读到动词时早忘了主语是谁，就像上面那句 Foul deeds will rise... to men's eyes，中间插了一个让步从句。第三，把提前的表语形容词错看成名词，比如把 Uneasy lies the head 里的 lies 误看成名词「谎言」，读成了「不安的谎言」，其实 lies 是动词「躺卧」！",
+       "note": "三大避坑：别默认句首名词就是主语；用括号跳过中间插队从句；警惕 Uneasy lies 里 lies 是动词而非名词。",
+       "bad": [
+        [
+         "把 Silver and gold have I none 理解成「金和银拥有我」",
+         "还原为 I have no silver and gold（金银我都没有）",
+         "Silver and gold 是前置宾语，I 才是主格主语，none 与 have 呼应表否定"
+        ],
+        [
+         "把 Uneasy lies the head 里的 lies 误当成名词「谎言」",
+         "认出 lies 是动词「躺卧」，还原为 The head that wears a crown lies uneasy",
+         "主语 the head 是第三人称单数，所以动词 lie 加了 -s 变成 lies"
+        ],
+        [
+         "读长句时逐字硬译，被中间插入语打断主谓联系",
+         "先在心里括号跳读插入的介词短语或从句，把主语和动词连起来再补回修饰语",
+         "抓牢主干后再添枝叶，理解速度和准确度都会大幅提升"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：1600 年伦敦街头买面包的普通人，平时聊天真的会说 What light through yonder window breaks? 或者 Silver and gold have I none 吗？其实并不会！历史语料研究表明，当时英国人的日常聊天和普通散文，绝大多数时候早就用正常 SVO 语序了。我们在莎士比亚和《圣经》里频繁见到倒装，主要有两个原因：一是舞台诗剧要严守五步抑扬格的轻重拍，把词序微调一下就能让重音完美踩在点子上；二是演说和文学讲究修辞聚光灯，把关键词推到句首或压轴，听众的注意力就会顺着语序被牢牢牵引。",
+       "note": "1600 年日常口语已以 SVO 为主；旧式倒装主要是诗歌格律与修辞聚光灯的艺术手段。",
+       "pause": {
+        "t": "c",
+        "q": "把莎士比亚《皆大欢喜》里的名句「Sweet are the uses of adversity.」还原成现代英语常规 SVO 语序，正确的一项是？",
+        "o": [
+         "Adversity uses sweet things.",
+         "The uses of adversity are sweet.",
+         "Sweet adversity is of great use.",
+         "The sweet are using adversity."
+        ],
+        "a": 1,
+        "why": [
+         "✗ 原句里的 uses 是复数名词「益处、用处」（前面有定冠词 the），并不是动词「使用」。",
+         "✓ 完全准确，把提前到句首的表语形容词 Sweet 放回系动词 are 后面，主语 the uses of adversity 回到句首。",
+         "✗ 原句说的是「逆境带来的益处是甘甜的」，并不是把逆境本身直接叫做「甘甜的逆境」。",
+         "✗ 原句没有进行时动词 using，are 是系动词，与表语 Sweet 共同构成主系表结构。"
+        ]
+       }
+      },
+      {
+       "say": "总结一下这一节的旧式语序攻略：宾语前置把焦点推到句首，状语插队把修饰塞进主谓之间，表语提前则让形容词先声夺人、主语压轴登场。不管句子拐了几个弯，只要套用「找动词 → 找主语 → 归位宾语与修饰语」三步法，就能把诗行迅速捋直。解决了「词序挪位」，下一节我们来看早期现代英语里同样高频的「省音与省词」。",
+       "note": "三步拆倒装：找动词 → 锁主语 → 归位宾语与修饰语。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在《钦定本圣经》名句「Silver and gold have I none.」中，真正的主语和宾语分别是？",
+       "o": [
+        "主语是 Silver and gold，宾语是 I",
+        "主语是 I，宾语是 Silver and gold（配合 none 表否定）",
+        "主语是 none，宾语是 Silver and gold",
+        "这句话没有主语，是一个祈使句"
+       ],
+       "a": 1,
+       "why": [
+        "✗ I 是主格代词，只能充当主语而不能充当宾语，句首的 Silver and gold 是被提前强调的宾语。",
+        "✓ 抓得很准，主格 I 锁死了主语身份，Silver and gold 是前置宾语，整句即 I have no silver and gold。",
+        "✗ none 是否定限定/代词成分，用来修饰前置的 Silver and gold，并不是动作发出者。",
+        "✗ 句中有明确的主格主语 I 和限定动词 have，属于陈述句而不是祈使句。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在诗句「Uneasy lies the head that wears a crown.」中，lies 的词性和含义是什么？",
+       "o": [
+        "复数名词，意思是「谎言」",
+        "动词第三人称单数现在时，意思是「躺卧、安眠」",
+        "形容词，意思是「虚伪的」",
+        "介词，意思是「位于……之上」"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 如果把 lies 当名词「谎言」，后面的 the head 就失去了谓语动词，整个句子会直接断掉。",
+        "✓ 精准，主语是单数名词 the head（带着定语从句 that wears a crown），lies 是谓语动词「躺卧」。",
+        "✗ lies 不是形容词，形容词「不安稳的」是句首的 Uneasy。",
+        "✗ 英语里并没有 lies 这个介词，它是动词 lie 的第三人称单数现在时形式。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "旧式缩略与省略：'tis/o'er 与悄悄省去的词",
+     "beats": [
+      {
+       "say": "除了把词序搬来搬去，早期现代英语还有第二个让初学者眼花缭乱的习惯：到处画撇号（apostrophe）省字母，以及干脆把整个词省略不写。现代英语的缩略词集中在动词和否定词身上，比如 it's、don't、won't；而早期现代英语更喜欢「往前缩」或「往中间缩」，把两个音节压成一个音节，好让台词刚好塞进五步抑扬格的十个拍子里。一旦你认熟了那十来个高频缩略词，再摸清哪三类词最常被整词省掉，阅读古诗时的卡壳感会立刻消失。",
+       "note": "早期现代英语的省音缩略与整词省略，核心目的是压缩音节、贴合诗行节奏与口语流利度。",
+       "ex": [
+        [
+         "'tis / 'twas / 'twill / 'twere",
+         "it is / it was / it will / it were",
+         "省掉代词 it 开头的 i，把两音节压成单音节"
+        ],
+        [
+         "o'er / e'er / ne'er / e'en",
+         "over / ever / never / even",
+         "省掉词中的辅音 v，把两音节压成单音节"
+        ],
+        [
+         "i' / o' / th'",
+         "in / of (或 on) / the",
+         "诗歌与戏剧口语里常见的功能词省音写法"
+        ]
+       ]
+      },
+      {
+       "say": "先收下第一批最高频的「句首省音」家族：'tis（it is）、'twas（it was）、'twill（it will）、'twere（it were）。你可以把它们和现代英语对比着记：今天我们把 it is 缩成 it's，保留前面的 i、省掉后面的 i；而莎士比亚时代习惯省掉前面的 i、保留后面的 tis，念作 /tɪz/。在《哈姆雷特》里，哈姆雷特一开口就说 'Tis not alone my inky cloak, good mother，后文那句著名的独白里还有 'Tis a consummation devoutly to be wished（这是多么值得虔诚企盼的结局）。同样，i' th' sun 就是 in the sun，o'clock（of the clock，几点钟）更是直接活到了今天的现代英语里！",
+       "note": "'tis (/tɪz/) = it is；'twas (/twɑz/) = it was；现代词 o'clock 正源自 of the clock 的旧式缩略。",
+       "ex": [
+        [
+         "'Tis a consummation / Devoutly to be wished.",
+         "这是多么值得虔诚企盼的归宿。（莎士比亚《哈姆雷特》）",
+         "'Tis = It is，开头的撇号代表省去的字母 i"
+        ],
+        [
+         "'Twas the night before Christmas, when all through the house...",
+         "那是圣诞夜前夕，整座屋子里……（19 世纪经典童诗借用古风）",
+         "'Twas = It was，在后世诗歌中仍常用来制造故事感"
+        ],
+        [
+         "What o'clock is it?（源自 What of the clock is it?）",
+         "现在几点钟了？（现代英语保留至今的活化石）",
+         "o' 就是 of 的早期缩略形式"
+        ]
+       ]
+      },
+      {
+       "say": "第二批是「词中抽骨」家族——把双音节词中间那个辅音 v（或 k）抽掉，画上一撇，让它瘦身成单音节：over 变成 o'er（读作 /ɔr/），ever 变成 e'er（读作 /ɛr/），never 变成 ne'er（读作 /nɛr/），even 变成 e'en（读作 /in/），taken 变成 ta'en（读作 /teɪn/）。你看华兹华斯的《水仙花》里写 That floats on high o'er vales and hills，如果写成 over，这行就多出一个音节，节奏立刻磕绊；抽掉 v 写成单音节的 o'er，读起来就像一阵轻风滑过山谷。记住这五个词，你几乎就扫平了 16 到 19 世纪所有英文诗歌里的词中撇号。",
+       "note": "词中抽 v 五巨头：o'er (over)、e'er (ever)、ne'er (never)、e'en (even)、ta'en (taken)。",
+       "ex": [
+        [
+         "That floats on high o'er vales and hills,",
+         "高高漂浮在山谷和丘陵之上，（华兹华斯《水仙花》）",
+         "o'er = over，单音节贴合抑扬格拍子"
+        ],
+        [
+         "Ne'er saw I, never felt, a calm so deep!",
+         "我从未见过、也从未感受过如此深沉的宁静！（华兹华斯《威斯敏斯特桥上》）",
+         "同一行里先用单音节 ne'er 再用双音节 never，精准控拍"
+        ],
+        [
+         "The city was ta'en before sunrise.",
+         "这座城市在日出前就被攻占了。（仿写）",
+         "ta'en = taken，抽掉 k 压成单音节"
+        ]
+       ]
+      },
+      {
+       "say": "说完省字母，再看更隐蔽的「整词省略」（ellipsis）——早期现代英语常常直接把整个词吞掉，全靠上下文和词尾来补。最常见的有三种：第一，省略单数主语 thou。因为动词尾巴已经写着 art、hast、dost，说话人常干脆省掉 thou，直接说 Dost hear?（听见了吗？）、Art mad?（你疯了吗？）。第二，情态动词后面省略「去、来」等位移主动词。比如 I must to Coventry（我必须去考文垂）、We will to France（我们要去法国），省掉了 go！第三，省略定语从句里作主语的关系代词 who 或 that。现代标准英语只能省宾语关系代词，可莎士比亚常写 There is a man waits at the door（门口有个人在等），直接省掉了 who。",
+       "note": "三大整词省略：① 省主语 thou（Dost hear?）；② 情态动词后省 go（I must to France）；③ 省主语关系代词 who/that。",
+       "ex": [
+        [
+         "Art mad, to speak so before the king?",
+         "你在国王面前这么说话，疯了吗？（仿写）",
+         "省掉主语 thou，动词 art 自带「你」的身份"
+        ],
+        [
+         "I must to London before the gates are shut.",
+         "城门关闭前我必须赶去伦敦。（仿写）",
+         "情态动词 must 后直接接方向介词 to，省略了动词 go"
+        ],
+        [
+         "I have a brother is condemned to die.",
+         "我有一个兄弟被判了死刑。（莎士比亚《一报还一报》）",
+         "brother 与 is 之间省略了作主语的关系代词 who"
+        ]
+       ]
+      },
+      {
+       "say": "读带有缩略和省略的古典文本时，可以采用「默读还原，朗读保拍」的策略。第一次默读理解意思时，在脑子里顺手把 'tis 补成 it is、把 o'er 补成 over、把 I must to France 补成 I must go to France、把 a brother is condemned 补成 a brother who is condemned，语义马上通透。等你真正开口大声朗读诗剧时，则要照着原书的缩略形式念单音节的 'tis 和 o'er，这样才不会把五步抑扬格原本丝滑的十个拍子念得磕磕绊绊。",
+       "note": "默读时补全还原以求秒懂，朗读时按原缩略音节念以保节奏。",
+       "ex": [
+        [
+         "默读：It is a consummation... / 朗读：'Tis a consummation...",
+         "理解靠还原，念诗靠缩略",
+         "两种模式自如切换，既懂意思又享韵律"
+        ],
+        [
+         "默读：I have a brother [who] is condemned to die.",
+         "发现两个谓语动词挨着出现时，优先检查中间是否省了 who/that",
+         "识别省主语关系代词的关键线索"
+        ]
+       ]
+      },
+      {
+       "say": "缩略和省略里藏着三个高频陷阱，尤其第一个坑几乎每个读者都会撞上一次。第一，把不带撇号的 ere 和带撇号的 e'er 混成同一个词！其实 ere（/ɛr/，没有撇号）是个古介词和连词，意思是「在……之前」（before），比如 ere the sun sets（日落之前）；而带撇号的 e'er（/ɛr/）才是 ever（曾经、永远）的缩略。第二，看见 I must to Rome 以为是漏印了动词 go，其实情态动词加方向介词短语在当时完全合法。第三，把句首的 'Tis 错看成 This，结果把「这件事很奇怪」（'Tis strange）看成缺了动词的残句。",
+       "note": "三大避坑：分清 ere (= before，无撇号) 与 e'er (= ever，有撇号)；情态动词后常省 go；'Tis 是 It is 不是 This。",
+       "bad": [
+        [
+         "把 Return ere nightfall 里的 ere 译成「永远（ever）」",
+         "译成「在夜幕降临之前回来」（ere = before）",
+         "无撇号的 ere 意为「在……之前」，有撇号的 e'er 才是 ever 的缩略"
+        ],
+        [
+         "把 We will to the harbor 当成漏印动词的错句",
+         "补出省略的位移词 go，理解为 We will go to the harbor",
+         "早期现代英语常在 must/will/shall 后直接接方向介词短语，省去动词 go"
+        ],
+        [
+         "把 'Tis true 误看成 This true 而觉得少了 is",
+         "还原为 It is true",
+         "'Tis 已经包含了代词 it 和系动词 is，开头的撇号标示省去的字母 i"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么莎士比亚时代的定语从句敢省掉主语关系代词（I have a brother is condemned to die），现代标准英语却只允许省宾语关系代词（the book I read），不让省主语关系代词呢？其实在今天的英语口语和某些方言里，这种省法并没有完全灭绝！你肯定听过老歌或者电影台词里说 There's a man outside wants to see you（外面有个人想见你）。只是到了 18 世纪，语法学家推行更严格的书面规范，觉得两个动词连在一起容易引起歧义，才在标准书面语里把主语 who/that 固定成了必填项。读莎士比亚时遇到「名词 + 动词」突然冒出来，脑子里自动塞进一个 who 或 that 就豁然开朗了。",
+       "note": "「名词 + 动词」紧贴出现时，先试着在中间补一个 who 或 that（早期英语常省主语关系代词）。",
+       "pause": {
+        "t": "c",
+        "q": "对比下面两句里的 ere 和 e'er，哪一项解释完全正确？\n句一：Finish thy task ere the sun goes down.\n句二：Was there e'er a fairer morning?",
+        "o": [
+         "两句里的词意思完全一样，都是 ever（曾经）的缩写",
+         "句一的 ere（无撇号）意为「在……之前」（before）；句二的 e'er（有撇号）是 ever（曾经）的缩略",
+         "句一的 ere 意为「曾经」，句二的 e'er 意为「在……之前」",
+         "句一的 ere 意为「耳朵」，句二的 e'er 意为「空气」"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 两个词虽然美式读音相近，但拼写有无撇号截然不同，词源和词义也完全不是一回事。",
+         "✓ 分辨得非常清楚，无撇号的 ere 是介词/连词 before，有撇号的 e'er 才是抽掉字母 v 的 ever。",
+         "✗ 正好把两个词的意思记反了，记住撇号代表「从 ever 中抽掉了一个 v」最不容易混。",
+         "✗ 耳朵是 ear，空气是 air，与这里的古连词 ere 和缩略词 e'er 毫无关系。"
+        ]
+       }
+      },
+      {
+       "say": "这一节我们收齐了早期现代英语的「瘦身工具箱」：句首省音记 'tis/'twas/'twill，词中抽 v 记 o'er/e'er/ne'er/e'en，特别留心无撇号的 ere 是 before 而不是 ever；整词省略记省 thou、情态动词后省 go，以及省去主语关系代词 who/that。默读时补全意思，朗读时保留拍子，古诗和剧本读起来就会既明白又好听。",
+       "note": "缩略与省略速查：'tis(it is) / o'er(over) / ere(before) / 省 thou、省 go、省主语 who/that。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在莎士比亚《一报还一报》的台词「I have a brother is condemned to die.」中，按现代标准英语需要在哪两个词之间补上哪个词？",
+       "o": [
+        "在 I 和 have 之间补 do",
+        "在 brother 和 is 之间补关系代词 who（或 that）",
+        "在 condemned 和 to 之间补 going",
+        "在 to 和 die 之间补 be"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 前半句 I have a brother 本身结构完整，并不需要加强调助动词 do。",
+        "✓ 非常敏锐，早期现代英语允许省略定语从句的主语关系代词，补上 who 后就是现代标准句 I have a brother who is condemned to die。",
+        "✗ be condemned to die 是固定搭配「被判处死刑」，中间不需要加 going。",
+        "✗ die 是不及物动词，to die 构成不定式表结果，不能改成被动形式 to be die。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "早期现代英语台词「I must to the castle ere midnight, for 'tis no safe road in the dark.」（仿写）还原成现代英语后，下面哪一项最准确？",
+       "o": [
+        "I must go to the castle before midnight, for it is no safe road in the dark.",
+        "I must stay at the castle ever midnight, for this is no safe road in the dark.",
+        "I must go to the castle after midnight, for it was no safe road in the dark.",
+        "I must leave the castle ever at midnight, for it is no safe road in the dark."
+       ],
+       "a": 0,
+       "why": [
+        "✓ 三处考点全部命中：must to 补出 go，ere 还原为 before，'tis 还原为 it is。",
+        "✗ 介词 to 表示方向「去往」而非「留在」，ere 是 before 不是 ever，'tis 是 it is 不是 this is。",
+        "✗ ere 意思是「在……之前」（before）而不是 after，且 'tis 是现在时 it is 而不是过去时 it was。",
+        "✗ to the castle 表示前往城堡而不是离开，ere 也不能还原成 ever。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "中文话题前置与省主语 vs 早期现代英语的倒装与省略",
+     "beats": [
+      {
+       "say": "学完旧式语序和省略，你也许会突然觉得：早期现代英语某些地方，竟然比现代英语更像中文！先看宾语前置——中文里我们天天把宾语拎到最前面当「话题」，比如「金银我都没有」「这事儿我不管」「这个人我不认识」。如果拿现代英语去直译，你得老老实实退回 I have no silver or gold、I don't know this man；可你看《钦定本圣经》的 Silver and gold have I none，语序竟然跟中文「金银我都没有」如出一辙！中文母语者对这种「先亮焦点、再说主谓」的节奏天然有语感，读到早期现代英语的宾语前置时，顺着中文话题句的直觉走，反而能一下子品出那股强调劲儿。",
+       "note": "中文的「话题前置」（金银我都没有）与早期现代英语的宾语前置（Silver and gold have I none）节奏高度相通。",
+       "ex": [
+        [
+         "Silver and gold have I none. / 金银我都没有。",
+         "英中两国文本不约而同地把强调对象推到句首",
+         "借助中文话题句直觉，一眼读懂宾语前置的修辞焦点"
+        ],
+        [
+         "This promise I will keep forever. / 这个承诺我会永远守住。（仿写）",
+         "前置宾语 This promise 直接对应中文话题「这个承诺」",
+         "翻译时保留前置语序反而比硬改回主谓宾更有力量"
+        ]
+       ]
+      },
+      {
+       "say": "再看「省主语」的对照：中文是出了名的「零主语」高语境语言，只要上下文清楚，我们随口就说「听见了吗？」「疯了吗？」「明天去伦敦」。现代英语在这方面管得极严，除了祈使句几乎每句都必须填满主语；可早期现代英语因为有动词人称词尾撑腰，省起主语来比现代英语大方得多——Dost hear?（听见了吗？）、Art mad?（疯了吗？），还有情态动词后省位移词 I must to London（我得去伦敦了），读起来竟然跟中文口语一样干脆。这背后的区别也很值得记：中文省主语靠的是语境，早期现代英语省 thou 靠的则是动词尾巴 -st 和 art 自带的人称标签。",
+       "note": "中文省主语靠语境，早期现代英语省 thou 靠动词词尾（dost/art）标明人称。",
+       "ex": [
+        [
+         "Dost hear that sound? / 听见那声音了吗？（仿写）",
+         "英语靠 dost 锁死主语「你」，中文靠对话语境自然省去主语",
+         "两者的精炼感异曲同工"
+        ]
+       ]
+      },
+      {
+       "say": "唯独有一种旧式语序，中文和英语习惯恰好相反，需要你特别留神：那就是「长介词短语插在主语和动词之间」，或者「把定语从句和中心词拆开」。中文习惯把所有修饰语一股脑放在名词或动词前面，最后用中心词或谓语收口；而早期现代英语有时候会把状语插进主谓中间（What light through yonder window breaks?），甚至把宾语的补语甩到两行之后。遇到这种长句，别拿中文的线性顺读硬扛，直接启动第一节学的「三步还原法」：先抓动词、再抓主语、再接宾语和状语，把英文骨架搭牢，再按中文习惯重新组织语序，翻译出来的句子就会既准确又流畅。",
+       "note": "遇到长状语插队拆散主谓时，先抓英语句子主干（动 → 主 → 宾），再按中文语序重组。",
+       "ex": [
+        [
+         "What light through yonder window breaks? / 从那边窗户透出来的是什么光？",
+         "英文把状语夹在主谓间，译成中文时把「从那边窗户」放到「透出来」前面最自然",
+         "先拆英文主干，再顺中文语序"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "翻译莎士比亚式的宾语前置句「Thy mercy I beg, not thy gold.」（仿写）时，哪一种中文处理既准确又保留了原文的强调重心？",
+        "o": [
+         "「你的仁慈乞求着我，而不是你的金子。」",
+         "「我恳求的是你的仁慈，而不是你的金子。」",
+         "「你恳求我的仁慈，不要我的金子。」",
+         "「你的仁慈和金子我全都要乞求。」"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 句中的主格代词 I 才是动词 beg 的主语，Thy mercy 是前置宾语，不能把「仁慈」当成主语。",
+         "✓ 精准且传神，既抓住了 I beg thy mercy 的主谓宾关系，又用中文「是……而不是……」保住了句首焦点的强调感。",
+         "✗ 句中的主语是 I（我），Thy（你的）修饰 mercy 和 gold，不是「你恳求我」。",
+         "✗ 原句后半部分有明确否定词 not（not thy gold），明确排除了金子，并不是全都要。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：补全早期现代英语里的词中省音词——把「over hills and valleys」里的 over 改成单音节诗体缩略形式：____ hills and valleys（注意带撇号）。",
+     "ans": [
+      "o'er",
+      "O'er"
+     ],
+     "e": "早期现代英语诗歌常把 over 中间的字母 v 抽掉、画上撇号缩成单音节的 o'er（/ɔr/），以贴合诗行拍子。回看「旧式缩略与省略：'tis/o'er 与悄悄省去的词」第 3 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "rw",
+     "q": "改写：把下面这句早期现代英语的倒装与缩略句还原成标准现代英语（不用缩写）：「'Twas a cold night, and great was our fear.」",
+     "ans": [
+      "It was a cold night, and our fear was great.",
+      "It was a cold night and our fear was great."
+     ],
+     "e": "把 'Twas 还原为 It was，再把后半句表语前置倒装 great was our fear 还原为常规主系表语序 our fear was great。回看「三大旧式语序倒装：宾语前置、状语插队与表语提前」第 4 段和「旧式缩略与省略：'tis/o'er 与悄悄省去的词」第 2 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把下面这句包含省略与古介词的仿写台词译成自然中文：「We must to the harbor ere dawn, for there is a ship waits for us.」",
+     "ans": [
+      "我们必须在黎明前赶到港口，因为有一艘船正等着我们。",
+      "黎明前我们必须去港口，因为有条船在等我们。",
+      "我们得在天亮前去港口，因为有一艘船在等我们。"
+     ],
+     "e": "must to 省略了位移词 go，ere 意为「在……之前」（before），a ship waits 中间省略了主语关系代词 that/which。回看「旧式缩略与省略：'tis/o'er 与悄悄省去的词」第 4 段和第 6 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "下面哪一句对早期现代英语诗句「Ne'er did I see a storm so fierce, nor e'er shall I forget it.」（仿写）的词义拆解完全正确？",
+     "o": [
+      "Ne'er = near（靠近）；e'er = ere（在……之前）",
+      "Ne'er = never（从未）；e'er = ever（曾经/永远）",
+      "Ne'er = neither（两者都不）；e'er = either（两者之一）",
+      "Ne'er = never（从未）；e'er = before（在……之前）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 带撇号的 ne'er 和 e'er 都是抽掉字母 v 的缩略词，分别对应 never 和 ever，并不是 near 和 before。",
+      "✓ 完全正确，ne'er 是 never 抽掉 v 的单音节写法，e'er 是 ever 抽掉 v 的单音节写法，整句意为「我从未见过如此猛烈的风暴，也永不会忘记它」。",
+      "✗ neither 和 either 的拼写与发音都不是 ne'er 和 e'er，而且句中并无两者择一的结构。",
+      "✗ 前半个 ne'er = never 正确，但带撇号的 e'er 是 ever，不带撇号的 ere 才是 before。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "请写 3 组「早期现代英语（仿写）→ 现代英语常规语序」对照句：第 1 组包含 1 处宾语前置或表语前置倒装；第 2 组包含至少两个缩略词（从 'tis/'twas/o'er/e'er/ne'er 中任选）；第 3 组包含 1 处整词省略（省 thou、情态动词后省 go 或省主语关系代词 who/that）。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单检查你的 3 组对照句，确保还原后的现代英语自然准确：",
+     "checklist": [
+      "第 1 组的现代还原句严格回到了常规 SVO / 主系表语序，且没有把前置宾语误当成主语",
+      "第 2 组准确拼写了缩略词的撇号位置，没有把 ere（before）和 e'er（ever）混用",
+      "第 3 组的现代还原句完整补出了原句省略的主语、动词 go 或主语关系代词 who/that"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "离开本课前最后确认一次：读到一条语序拗口、带撇号的早期现代英语长诗句时，最稳妥的处理流程是？",
+     "o": [
+      "直接按从左到右第一个名词当主语逐字硬译",
+      "先还原缩略词与省去的词，再按「找核心动词 → 锁真正主语 → 归位宾语与修饰语」拆出主干",
+      "凡是带撇号的词都可以直接跳过去不读，不影响句意",
+      "把所有倒装句都当成疑问句来翻译"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 宾语前置和表语前置时，句首的词往往不是主语，从左到右硬译极易把主宾关系读反。",
+      "✓ 这正是本课最核心的阅读法宝：补全缩略省略、锁定动主宾骨架，再长再绕的诗句都能迎刃而解。",
+      "✗ 'tis、ne'er、e'er 等缩略词承载着核心的动词、主语甚至否定意义，跳过不读会彻底改变句意。",
+      "✗ 倒装不只用于疑问句，在陈述句里也大量用于强调宾语、表语或配合诗行节奏。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文总结：为什么读莎士比亚时，我们常常需要「默读时补全缩略词，大声朗读时保留原缩略形式」？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "大声朗读下面两句经典莎士比亚台词，体会倒装聚光灯与单音节缩略的节奏美：But soft! What light through yonder window breaks? / 'Tis a consummation devoutly to be wished."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：在早期现代英语诗歌中，'tis、'twas、o'er、ne'er 依次对应现代英语哪四个表达？",
+      "o": [
+       "this is / that was / or / near",
+       "it is / it was / over / never",
+       "it is / there was / our / near",
+       "that is / it was / over / neither"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 'tis 和 'twas 省掉的是 it 的首字母 i，不是 this 或 that；o'er 和 ne'er 是抽掉 v 的 over 和 never。",
+       "✓ 全部精准命中，这四个高频缩略词在莎士比亚和 17–19 世纪诗歌里随处可见。",
+       "✗ 'twas 对应 it was 而不是 there was，o'er 是 over 不是 our，ne'er 是 never 不是 near。",
+       "✗ 'tis 对应 it is 而不是 that is，ne'er 对应 never 而不是 neither。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "读到句子「This secret I shall carry to my grave.」（仿写），它属于哪种旧式语序现象？",
+      "o": [
+       "宾语前置（把宾语 This secret 提到主语 I 之前以加强强调）",
+       "表语前置倒装",
+       "不用 do 的旧式疑问句",
+       "省略主语关系代词"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 准确，常规语序是 I shall carry this secret to my grave，把宾语 This secret 推到句首凸显份量。",
+       "✗ 句中没有系动词 be，This secret 是动词 carry 的宾语，而不是系表结构里的表语。",
+       "✗ 这是一句带句号的陈述句，并不是提问，也没有把实义动词提到主语前。",
+       "✗ 句中只有一个简单主谓宾结构，并不包含定语从句或关系代词省略。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "台词「We will to Dover at daybreak.」（仿写）里省略了哪一个成分？",
+      "o": [
+       "省略了主语 they",
+       "在情态动词 will 后面省略了表示移动的动词 go",
+       "省略了否定词 not",
+       "省略了介词 from"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 句首已经明确写出了主语 We，并没有省略主语。",
+       "✓ 记得很牢，早期现代英语里情态动词 will/must/shall 后面直接接方向介词短语时，常省略动词 go。",
+       "✗ 句意是肯定表达「我们拂晓就去多佛」，并没有任何否定含义。",
+       "✗ 介词 to 已经清楚标明了目的地「去往多佛」，不需要再补介词 from。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：在句子「Come back ere the bell tolls, for 'twill soon be dark.」（仿写）中，ere 和 'twill 分别是什么意思？",
+      "o": [
+       "ere = ever（曾经）；'twill = that will",
+       "ere = before（在……之前）；'twill = it will",
+       "ere = after（在……之后）；'twill = it will",
+       "ere = before（在……之前）；'twill = they will"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 无撇号的 ere 意为 before（带撇号的 e'er 才是 ever）；'twill 省掉的是 it 的首字母 i，不是 that。",
+       "✓ 记性很好，ere 是古连词「在……之前」，'twill 是 it will 的单音节缩略，整句即「钟响前回来，天很快就要黑了」。",
+       "✗ ere 表示时间在先的「在……之前」（before），并不是「在……之后」（after）。",
+       "✗ 'twill 的首字母 t 来自代词 it 的尾字母，代表 it will，并不是复数的 they will。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "下面哪一句是把「There is a messenger waits outside the gate.」（仿写）还原成现代标准英语的正确写法？",
+      "o": [
+       "There is a messenger who waits outside the gate.",
+       "There is a messenger waited outside the gate.",
+       "There is a messenger wait outside the gate.",
+       "There is a messenger whom waits outside the gate."
+      ],
+      "a": 0,
+      "why": [
+       "✓ 非常准确，原句省略了定语从句里的主语关系代词，补上 who（或 that）后即符合现代标准书面语。",
+       "✗ waits 是一般现在时主动动作「正在等候」，不能改成过去分词 waited。",
+       "✗ 缺少关系代词的同时还把单数动词 waits 改成了原形 wait，不符合现代语法规范。",
+       "✗ whom 是宾格关系代词，而这里在从句里充当 waits 的主语，必须用主格 who。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "面对莎士比亚式的长倒装句「When through the silent hall the midnight wind blows cold」（仿写），最快看清主干的顺序是？",
+      "o": [
+       "先把介词短语 through the silent hall 括起来跳读，锁定主语 the midnight wind 和谓语动词 blows",
+       "把 through the silent hall 当成句子的主语",
+       "把形容词 cold 当成句子的主语",
+       "把 When 和 blows 删掉，只留名词短语"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 完全掌握了「三步还原法」：先跳过插队的介词短语，主干 the midnight wind blows cold 一眼清晰。",
+       "✗ 介词短语 through the silent hall 是地点状语，在英语里不能直接充当句子主语。",
+       "✗ cold 是跟在系动词性质的 blows 后面的表语形容词，说明风吹得冰冷，不是主语。",
+       "✗ 删掉核心动词 blows 会让从句失去谓语，无法理解整个句子的动作和含义。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.4.5",
+   "title": "已经变义的词（wherefore, anon, presently）",
+   "en": "Words Whose Meanings Have Shifted",
+   "goal": "识破早期现代英语里词形眼熟、词义却已偏移的古今假朋友（wherefore, anon, presently, soft, marry 等），避免望文生义。",
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "上节课我们学了早期现代英语的缩略与省略。在诗句「Return ere the sun sets, for 'twill grow cold.」里，ere 和 'twill 分别是什么意思？",
+     "o": [
+      "ere = ever（曾经）；'twill = that will",
+      "ere = before（在……之前）；'twill = it will",
+      "ere = after（在……之后）；'twill = it was",
+      "ere = near（靠近）；'twill = it is"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 不带撇号的 ere 意为「在……之前」（before），带撇号的 e'er 才是 ever；'twill 省掉的是 it 的首字母 i。",
+      "✓ 记得很准，ere 是古介词/连词 before，'twill 是 it will 的单音节缩略，整句意为「日落前回来，天会变冷」。",
+      "✗ ere 的意思是「在……之前」而不是「在……之后」，且 'twill 对应的是将来时 it will 而非过去时。",
+      "✗ ere 并不表示「靠近」，'twill 对应的是 it will 而不是现在时的 it is（'tis）。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "莎士比亚《皆大欢喜》里的倒装句「Sweet are the uses of adversity.」中，全句真正的主语是哪一部分？",
+     "o": [
+      "Sweet",
+      "the uses of adversity",
+      "adversity",
+      "are"
+     ],
+     "a": 1,
+     "why": [
+      "✗ Sweet 是提前到句首的表语形容词，用来描述主语的性质，并不是主语本身。",
+      "✓ 准确，这是典型的表语前置倒装，还原成现代常规语序就是 The uses of adversity are sweet。",
+      "✗ adversity 跟在介词 of 后面充当定语，真正的核心复数主语是整个短语 the uses of adversity（所以动词用 are）。",
+      "✗ are 是连接主语和表语的系动词，并不是句子的主语。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "O Romeo, Romeo, wherefore art thou Romeo?",
+       "哦，罗密欧，罗密欧，你为什么偏偏是罗密欧？"
+      ],
+      [
+       "Deny thy father and refuse thy name.",
+       "抛弃你的父亲，拒绝你的姓氏吧。"
+      ]
+     ],
+     "q": "这是全英语文学里最常被误解的台词之一。朱丽叶在阳台上喊出 wherefore art thou Romeo 时，wherefore 的真正意思是？",
+     "o": [
+      "where（你在哪里？她在黑夜里找罗密欧藏在哪里）",
+      "why（你为什么偏偏是罗密欧？她在感叹为何他姓蒙太古）",
+      "when（你什么时候变成罗密欧的？）",
+      "who（你究竟是谁？）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 很多人因为看见 where 开头就以为她在问「你在哪儿」，其实后一句「抛弃你的父亲和姓氏」已经暴露了她问的是原因。",
+      "✓ 精准识破了头号古今假朋友：wherefore 字面是 for what（为了什么），意思就是 why，她在叹息为什么爱上的是仇家的儿子。",
+      "✗ wherefore 并不询问时间，它由 where（什么）和 fore（为了）组成，指向原因而非时刻。",
+      "✗ 询问身份用 who，而朱丽叶清清楚楚知道他是罗密欧，她追问的是「为何偏偏是他」。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "I come, anon! — But if thou mean'st not well, / I do beseech thee...",
+       "我马上就来！——可你若不是真心实意，我恳求你……"
+      ],
+      [
+       "But soft! What light through yonder window breaks?",
+       "且慢！从那边窗户透出来的是什么光？"
+      ]
+     ],
+     "q": "两句都出自《罗密欧与朱丽叶》第二幕第二场。奶妈在屋里催朱丽叶回去，朱丽叶答 I come, anon!；罗密欧看见窗户亮起时说 But soft!。句中的 anon 和 soft 在当时分别表示？",
+     "o": [
+      "anon = 以后再说；soft = 柔软地",
+      "anon = 马上、立刻；soft = 且慢、停一停、嘘",
+      "anon = 匿名地；soft = 软弱地",
+      "anon = 从不；soft = 温柔地"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 在 1600 年前后，anon 还没漂移成「过会儿」，而是催促回应里的「立刻」；soft 也不是形容触感柔软。",
+      "✓ 完全正确，anon 源自古英语「在一瞬间」（at once），表示「马上来」；But soft! 是舞台高频感叹语「且慢、慢着」。",
+      "✗ 现代英文里 anon. 虽然可作 anonymous（匿名）的缩写，但剧本对白里不带句点的 anon 是时间副词「立刻」。",
+      "✗ anon 并不表示否定「从不」，soft 在这里也不是形容性格温柔，而是让动作或话语暂停的感叹词。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "时间与疑问类「古今假朋友」：wherefore、anon、presently",
+     "beats": [
+      {
+       "say": "读早期现代英语时，生僻的古词反而不可怕——你不认识它，自然会查注释；真正容易让人阴沟翻船的，是那些「长着一张现代熟面孔、骨子里却装着四百年前旧意思」的词，语言学里常把它们叫做时间维度的「假朋友」（false friends）。你以为自己早就认识它，直接拿现代词义往里套，结果把一场生死离别读成了笑话。今天这一节，我们先专攻最容易坑人的「疑问、时间和方向类」变义词，把这几个老面孔的真实身份一次查清。",
+       "note": "古今假朋友：拼写和现代词一模一样或极像，但 1600 年时的词义与今天大不相同。",
+       "ex": [
+        [
+         "wherefore ≠ where（哪里）→ 实为 why（为什么）",
+         "朱丽叶问的是「你为何偏偏叫罗密欧」，不是「你藏在哪儿」",
+         "英语文学史上误解率最高的词之一"
+        ],
+        [
+         "presently ≠ currently（目前）→ 1600 年实为 immediately（立刻）",
+         "国王说 Send him presently，是「立刻把他叫来」，不是「过一阵再说」",
+         "现今美式多指「目前」，英式多指「很快」，均与莎剧原义不同"
+        ],
+        [
+         "anon ≠ soon / later → 1600 年实为 at once（马上）",
+         "酒馆小二和侍女最爱喊的应答词：Anon, sir!（马上来，先生！）",
+         "后来同样因为拖延习惯而慢慢变慢了"
+        ]
+       ]
+      },
+      {
+       "say": "先彻底记住第一号假朋友：wherefore（/ˈwɛrfɔr/）。为什么它长着一个 where，意思却是 why？拆开构词法你就懂了：在早期英语里，where- 并不只指地点，还充当疑问和关系代词「什么」（what），所以 where + fore（为了）字面就是「为了什么」（for what reason），也就是 why。它有一整套同宗兄弟：therefore（为了那个原因 = 因此）、herein（在这个里面）、thereof（关于那个）。你只要拿 therefore（因此）去类比 wherefore（为何），以后再看见 O Romeo, Romeo, wherefore art thou Romeo?，就再也不会脑补朱丽叶趴在阳台上到处找罗密欧了。",
+       "note": "wherefore = where(what) + fore(for) = why（为什么），可借 therefore（因此）成对记忆。",
+       "ex": [
+        [
+         "O Romeo, Romeo, wherefore art thou Romeo?",
+         "哦，罗密欧，罗密欧，你为什么偏偏是罗密欧？（莎士比亚《罗密欧与朱丽叶》）",
+         "下一句紧接「抛弃你的姓氏」，印证 wherefore 问的是原因"
+        ],
+        [
+         "Wherefore rejoice? What conquest brings he home?",
+         "你们为何欢呼？他带回了什么战利品？（莎士比亚《裘力斯·凯撒》）",
+         "护民官质问罗马市民为什么庆祝凯撒归来"
+        ],
+        [
+         "Therefore I ask thee, wherefore art thou come?",
+         "因此我问你，你为何而来？（仿写）",
+         "therefore（因此）与 wherefore（为何）形成工整对照"
+        ]
+       ]
+      },
+      {
+       "say": "接下来认识一组特别有意思的「集体变慢三兄弟」：presently、anon 和 by and by。在今天的英语里，这三个词听起来都慢悠悠的——presently 在美式英语里常指「目前」，在英式英语里指「过一会儿」；by and by 更是「早晚、日后」。可在莎士比亚的 1600 年，它们三个全都是火急火燎的「立刻、马上、当场」（immediately）！比如《暴风雨》里普罗斯佩罗吩咐精灵去办事，精灵答 Presently?（立刻吗？）；《亨利四世》里酒馆跑堂的弗朗西斯被客人四面八方催酒，一路小跑嘴里反复喊着 Anon, anon, sir!（马上来，马上来，先生！）。读莎剧时，只要碰到这三个词，脑子里一律拉响「立刻执行」的警报。",
+       "note": "1600 年「立刻」三兄弟：presently = 立刻；anon = 马上；by and by = 马上就。",
+       "ex": [
+        [
+         "I come, anon!",
+         "我马上就来！（莎士比亚《罗密欧与朱丽叶》）",
+         "anon 源自古英语 on an（在一瞬间），意为 at once"
+        ],
+        [
+         "Go, fetch the doctor presently.",
+         "快去，立刻把医生请来。（仿写）",
+         "presently 在早期现代英语里指「就在当下这一刻（immediately）」"
+        ],
+        [
+         "I will come to you by and by.",
+         "我马上就过来找你。（仿写）",
+         "by and by 在 1600 年意为「即刻」，后世才漂移为「迟早、过些时候」"
+        ]
+       ]
+      },
+      {
+       "say": "这三兄弟集体变慢，背后藏着一个让人会心一笑的人性规律——拖延症！语言学家发现，全世界的「马上」类副词几乎都逃不过同一条宿命：仆人听见主人叫，嘴上立刻喊「马上来！（Anon! / Presently! / By and by!）」，实际上手里活没干完，过三五分钟才到；听话的人听久了，潜意识里就把这个词的意思重新定义成了「过一会儿」。其实连现代英语里的 soon（很快）当年也经历过一模一样的漂移：在古英语里，sona 的原义就是「立刻、马上」，结果被人类一代代拖延成了「不久之后」。",
+       "note": "「拖延漂移律」：soon、anon、presently、by and by 最初全都是「立刻」，被日常拖延磨成了「过会儿」。",
+       "ex": [
+        [
+         "古英语 sona（立刻）→ 现代 soon（很快）",
+         "最早被拖延症拉慢的时间副词之一",
+         "语言演变忠实记录了人类的日常心理"
+        ],
+        [
+         "1600 年 presently（立刻）→ 现代英式（一会儿）/ 美式（目前）",
+         "读不同年代的英文作品，要给时间副词校对年代时钟",
+         "按时代校准词义，才不会误判剧情紧迫度"
+        ]
+       ]
+      },
+      {
+       "say": "顺手把早期现代英语里最整齐的一套「方向六词」也收进工具箱，因为它们在莎士比亚和《钦定本圣经》里几乎每页都露面：表达「向哪里去」的是 hither（到这里来）、thither（到那里去）、whither（到哪里去）；表达「从哪里来」的是 hence（从这里离去）、thence（从那里出发）、whence（从哪里来）。你看它们的结尾规律多工整：带 -ther 的都表方向「往……去」（to here/there/where），带 -nce 的都表来源「从……来」（from here/there/where）。以后读到 Come hither（过来）或 Get thee hence（给我滚出去），马上就能接住。",
+       "note": "方向六词：hither/thither/whither = 到这/那/哪儿去；hence/thence/whence = 从这/那/哪儿来。",
+       "ex": [
+        [
+         "Come hither, boy, and tell me what thou saw'st.",
+         "过来，孩子，告诉我你看见了什么。（仿写）",
+         "hither = to this place（到这里来），前面不需要再加 to"
+        ],
+        [
+         "Whither goest thou?",
+         "你往哪里去？（《钦定本圣经》常见问句）",
+         "whither = to what place（往何处去）"
+        ],
+        [
+         "Get thee hence, and trouble me no more.",
+         "快从这里离开，别再烦我。（仿写）",
+         "hence = from here（从这里），前面不需要再加 from"
+        ]
+       ]
+      },
+      {
+       "say": "这一组时间与方向词里，有三个最常让读者栽跟头的陷阱。第一，把 wherefore 当成 where，把一段悲伤质问读成找人捉迷藏。第二，在 hither、hence 前面画蛇添足地多读出介词，或者把 whither（往哪里去）看成动词 wither（枯萎）或连词 whether（是否）。第三，按现代美式英语把莎剧里的 presently 译成「目前、现如今」，结果把皇帝火烧眉毛的一句「立刻处决他」（Execute him presently）译成了「目前处决他」，整段戏的紧张感荡然无存。",
+       "note": "三大避坑：wherefore = why；whither (往哪儿) ≠ wither (枯萎)；1600 年 presently = 立刻。",
+       "bad": [
+        [
+         "把 Wherefore art thou Romeo? 译成「罗密欧，你在哪里？」",
+         "译成「罗密欧，你为什么偏偏是罗密欧？」",
+         "wherefore 意为 why（为什么），问的是家族身份的无奈，不是位置"
+        ],
+        [
+         "把 Bring him before me presently 译成「目前把他带到我面前」",
+         "译成「立刻把他带到我面前」",
+         "在早期现代英语里 presently 意为 immediately（立刻）"
+        ],
+        [
+         "把 Whither dost thou go? 里的 whither 误看成 wither（枯萎）",
+         "认出多了一个 h 的 whither 意为「往哪里去」（to where）",
+         "wh- 开头属于疑问方向家族，wither（无 h）才是动词「枯萎」"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：为什么现代英语里还保留了 hence 和 whence，却几乎把 hither 和 whither 淘汰了呢？其实 hence 之所以活下来，是因为它从「从这里出发」引申出了逻辑上的「因此、由此可见」（例如 It rained heavily; hence the roads were flooded），在学术和正式写作里非常实用。而表示物理空间的「来这里」「去那里」，现代英语干脆全部用更简单的 here、there、where 兼管了，于是 hither 和 whither 就光荣退休，留在了经典文学和《圣经》里。",
+       "note": "hence 靠逻辑引申义「因此」留在了现代正式写作中；空间义的 hither/whither 则被 here/where 替代。",
+       "pause": {
+        "t": "c",
+        "q": "在莎士比亚的剧本里，一位将军神色慌张地冲进营帐，对传令兵下令：「Ride to the harbor presently, and warn the fleet!」将军要求传令兵什么时候出发？",
+        "o": [
+         "等忙完手头的事、过几天再去",
+         "立刻、马上骑马出发",
+         "现在已经正在港口里了",
+         "只有在收到礼物之后才出发"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 1600 年前后 presently 还没有漂移成「过会儿」，更不是「过几天再去」，军情紧急容不得拖延。",
+         "✓ 完全正确，在早期现代英语里 presently 等于 immediately，将军下达的是立刻出发的紧急军令。",
+         "✗ 现代美式英语里 presently 可指「目前」，但这里配祈使句 Ride to... 显然是指立刻行动，而非描述现状。",
+         "✗ presently 虽然与 present 同源，但这里的 present 是「当下这一刻」，和名词「礼物」毫无关系。"
+        ]
+       }
+      },
+      {
+       "say": "总结一下这一节的「古今假朋友」第一批：wherefore 是 why 不是 where；presently、anon、by and by 在 1600 年全都是火急火燎的「立刻」，后来才被人类拖延症拉慢；方向六词记住 -ther 往里去（hither/thither/whither）、-nce 从里来（hence/thence/whence）。识破了时间与疑问里的假面具，下一节我们继续揭开日常形容词和舞台感叹词的变义秘密。",
+       "note": "时间与方向变义词：wherefore(why) / anon·presently·by and by(立刻) / hither·whither(-ther 往) / hence·whence(-nce 从)。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "在莎士比亚《裘力斯·凯撒》的台词「Wherefore rejoice? What conquest brings he home?」中，Wherefore 的准确意思是？",
+       "o": [
+        "在哪里（Where）",
+        "为什么（Why）",
+        "什么时候（When）",
+        "无论哪里（Wherever）"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 不能被字母 where 误导，wherefore 询问的是欢呼的理由，并不是询问欢呼的地点。",
+        "✓ 准确，wherefore = for what reason = why，护民官是在质问民众为何欢呼庆祝。",
+        "✗ 询问时间用 when，wherefore 由 where（什么）和 fore（为了）构成，专问原因。",
+        "✗ 表达「无论哪里」是 wherever，而不是带 -fore 结尾的 wherefore。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "句子「Whence came this stranger, and whither will he go?」（仿写）还原成现代英语，最准确的是哪一句？",
+       "o": [
+        "Where did this stranger come from, and where will he go?",
+        "When did this stranger come, and whether will he go?",
+        "Why did this stranger come, and why will he wither?",
+        "Where will this stranger go, and where did he come from?"
+       ],
+       "a": 0,
+       "why": [
+        "✓ 完美对应：-nce 结尾的 whence 意为「从哪里来」（from where），-ther 结尾的 whither 意为「到哪里去」（to where）。",
+        "✗ whence 不是 when（何时），whither 也不是 whether（是否），两个词都被拼写近亲干扰了。",
+        "✗ 询问原因的是 wherefore，枯萎是 wither（少一个 h），这里问的是陌生人的来处与去向。",
+        "✗ 把来处（whence）和去向（whither）的前后顺序弄反了。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "性格、感叹与日常高频变义词：soft、marry、still、fond、prevent",
+     "beats": [
+      {
+       "say": "比起时间副词，莎士比亚剧本里更让人措手不及的，是一批你小学就背过的极简单单词：soft、marry、still、fond、nice、silly、prevent。它们天天出现在现代口语里，可一旦放进 1600 年的舞台台词，意思往往让人大吃一惊。如果你拿现代词义去读，就会看见角色莫名其妙让人「结婚」、让暴风雨「柔软」、或者宣称自己「阻止了黎明」。这一节我们把这批舞台高频变义词逐个拆开，让你再也不会被熟词耍得团团转。",
+       "note": "一批极常见的日常简单词（soft, marry, still, fond, prevent, nice, silly）在早期现代英语里另有原义。",
+       "ex": [
+        [
+         "But soft! ≠ 柔软的 → 实为「且慢！停一下！嘘！」",
+         "舞台角色突然看见新动静时的常用感叹语",
+         "《罗密欧与朱丽叶》《哈姆雷特》里反复出现"
+        ],
+        [
+         "Marry! ≠ 结婚 → 实为「确实！天哪！」",
+         "源自发誓语 by the Virgin Mary（以圣母玛利亚起誓）的委婉缩音",
+         "莎士比亚喜剧里最爱用的温和感叹词"
+        ],
+        [
+         "still ≠ 仍然 → 在古诗中常为「总是、一直」（always）",
+         "读到 The still-vexed Bermoothes 指「终年风浪不息的百慕大」",
+         "现代英语还保留着形容词「静止的」，但副词「总是」已基本消失"
+        ]
+       ]
+      },
+      {
+       "say": "先认识舞台上最常响起的两声感叹：But soft! 和 Marry!。当你读到罗密欧突然停住脚步说 But soft! What light through yonder window breaks?，或者哈姆雷特听见脚步声压低声音说 Soft you now!，这里的 soft 并不是说光线很柔和——它是早期现代英语里叫人「且慢、先别动、小声点」的口头禅。再看 Marry!，在莎士比亚剧里，角色开口动不动就是 Marry, sir! 或 Marry, I will!。难道英国人动不动就向陌生人求婚吗？当然不是！它是宗教誓言 by Mary（以圣母玛利亚起誓）为了避开亵渎罪而改拼出来的温和感叹词，意思相当于现代的 Indeed!（确实！）或 Why, yes!（那当然！）。",
+       "note": "But soft! = 且慢、慢着；Marry! = 确实、天哪（源自 by Mary，与结婚无关）；forsooth = 确实（常带反讽）。",
+       "ex": [
+        [
+         "Soft you now! The fair Ophelia!",
+         "且慢！美丽的奥菲莉亚来了！（莎士比亚《哈姆雷特》）",
+         "Soft you now! = Hold on! / Quiet now!"
+        ],
+        [
+         "Marry, sir, I know the man well.",
+         "那当然，先生，我熟知这个人。（仿写）",
+         "Marry 放在句首作感叹词，相当于 Indeed / Why"
+        ],
+        [
+         "In sooth, I know not why I am so sad.",
+         "说实话，我不知道自己为何如此忧郁。（莎士比亚《威尼斯商人》）",
+         "sooth 意为 truth（真相），forsooth 意为「确实」（常带挖苦语气）"
+        ]
+       ]
+      },
+      {
+       "say": "接着看三个极易误读的形容词与副词：still、fond 和 sad。第一，still 作为副词在莎士比亚和济慈诗里常常表示「总是、永远、持续不断」（always）。比如《暴风雨》里把波涛汹涌的百慕大群岛称作 the still-vexed Bermoothes——意思是「终年被风浪搅扰的百慕大」，不是「依然生气」。第二，fond 在当时最核心的意思是「愚蠢的、糊涂的、盲目溺爱的」（foolish），而不是今天纯粹褒义的「喜爱的」。《李尔王》里饱经沧桑的老国王醒来后叹息：I am a very foolish fond old man，这里的 foolish 和 fond 是同义叠加，「一个糊涂又愚笨的老头」。第三，sad 在 1600 年除了「悲伤」，还经常表示「严肃的、郑重的、一本正经的」（serious / sober）。",
+       "note": "still = 总是 (always)；fond = 愚蠢/糊涂的 (foolish)；sad = 严肃郑重的 (serious)。",
+       "ex": [
+        [
+         "I am a very foolish fond old man.",
+         "我是一个极其糊涂愚笨的老人。（莎士比亚《李尔王》）",
+         "fond 在此与 foolish 同义，意为「愚蠢糊涂的」"
+        ],
+        [
+         "From the still-vexed Bermoothes, there she's hid.",
+         "她就藏在终年风浪不息的百慕大群岛那边。（莎士比亚《暴风雨》）",
+         "still-vexed = always troubled / constantly storm-tossed"
+        ],
+        [
+         "Speak to me in sad earnest, without jest.",
+         "请你一本正经地跟我说，别开玩笑。（仿写）",
+         "in sad earnest = in serious earnest（郑重其事地）"
+        ]
+       ]
+      },
+      {
+       "say": "再看三位词义演变史上最著名的「大变身明星」：silly、nice 和 prevent。silly 原本源自古英语 saelig，意思是「受祝福的、纯洁的」；后来从「纯真」滑向「无助、可怜、质朴」，最后才变成今天的「傻里傻气」。nice 的旅程更魔幻：它来自拉丁语 nescius（无知的），中世纪时意为「愚蠢的」，到了 1600 年莎士比亚时代，nice 最常指「挑剔的、细微的、精准的」（比如《罗密欧与朱丽叶》里的 The letter was not nice, but full of charge——信不是无关紧要的琐事，而是分量极重），直到 18 世纪才慢慢变成今天万能的「友好的、不错的」。至于 prevent，它按拉丁词根 prae（在前）+ venire（来）字面就是「抢在前面、预先到达」，《钦定本圣经·诗篇》里写 I prevented the dawning of the morning，意思是「我趁天亮之前就起身了」，可不是「我把太阳按住不让它升起」！",
+       "note": "三大变身词：silly (纯洁→无助→傻)；nice (愚蠢→细微挑剔→友好)；prevent (抢先/先于→阻止)。",
+       "ex": [
+        [
+         "I prevented the dawning of the morning, and cried.",
+         "我趁天未亮呼求。（《钦定本圣经·诗篇》第 119 篇）",
+         "prevented = anticipated / rose before（先于……到来），不是「阻止」"
+        ],
+        [
+         "The letter was not nice, but full of charge.",
+         "那封信并非无关紧要的琐事，而是事关重大。（莎士比亚《罗密欧与朱丽叶》）",
+         "nice 在此意为「琐碎的、轻微的、过分讲究细节的」"
+        ],
+        [
+         "A nice distinction between right and wrong.",
+         "是非之间一道极其精细的界限。（现代英语保留的旧义遗迹）",
+         "现代固定搭配 a nice distinction 仍保留「精细准确」的古义"
+        ]
+       ]
+      },
+      {
+       "say": "最后再顺手收下三个在莎剧里高频出现的「半熟词」：discover、cunning 和 owe。discover 拆开就是 dis-（去掉）+ cover（遮盖），在早期现代英语里它常常表示「揭开、暴露、把秘密说出来」（reveal），而不是今天「发现新大陆」的意思。cunning 在 1600 年往往是褒义词，意思是「心灵手巧的、技艺高超的」（skillful），比如《钦定本圣经》里赞美猎人或乐师 cunning（技艺精湛），不像今天总带贬义的「狡猾」。至于 owe，我们在第二课读《十四行诗第 18 首》时已经见过一次：that fair thou ow'st 里的 owe 就是「拥有」（own），而不是今天「欠债」的 owe。",
+       "note": "discover = 揭开/暴露 (reveal)；cunning = 技艺高超的 (skillful)；owe = 拥有 (own)。",
+       "ex": [
+        [
+         "Go not to discover our secret to the enemy.",
+         "别把我们的秘密泄露给敌人。（仿写）",
+         "discover = reveal / uncover（揭露、泄露）"
+        ],
+        [
+         "Esau was a cunning hunter, a man of the field.",
+         "以扫善于打猎，常在田野。（《钦定本圣经·创世记》第 25 章）",
+         "cunning 在此处是纯褒义的「技艺娴熟的、擅长的」"
+        ],
+        [
+         "Nor lose possession of that fair thou ow'st.",
+         "你所拥有的美也不会失落。（莎士比亚《十四行诗第 18 首》）",
+         "ow'st = ownest（拥有），并非「欠债」"
+        ]
+       ]
+      },
+      {
+       "say": "读这些变义词时，最容易踩中下面三个误区。第一，看见 Marry 放在句首加逗号，脑子里硬凑「结婚」，完全没意识到它只是个感叹词。第二，把《钦定本圣经》里的 cunning hunter 或 cunning player 误读成「阴险狡诈的猎人」，其实原文是在大大夸奖他们身手高明。第三，读到莎剧里人物说 I will discover the plot to the king，按现代词义以为「我要去侦查发现阴谋」，其实说话人早就知道阴谋，他的意思是「我要向国王揭发这个阴谋」！",
+       "note": "三大避坑：句首 Marry, 是感叹词；cunning 在古典文献常表「技艺高超」；discover 常表「揭发、暴露」。",
+       "bad": [
+        [
+         "把 Marry, sir, I think so 译成「结婚吧，先生，我也这么想」",
+         "译成「确实，先生，我也这么认为」",
+         "句首带逗号的 Marry 是由 by Mary 演变而来的温和感叹词，与婚姻无关"
+        ],
+        [
+         "把 a cunning player on the harp 译成「一个狡猾阴险的竖琴手」",
+         "译成「一位技艺精湛的竖琴手」",
+         "cunning 源自古英语「知道、精通」，1600 年时多指专业技能高超"
+        ],
+        [
+         "把 I prevented the dawn 译成「我阻止了黎明的到来」",
+         "译成「我抢在黎明之前起身」",
+         "prevent 在 17 世纪早期保留拉丁词根原义「先于……而至」"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：英语里几百年变义的词成百上千，我不可能把整本历史词典全背下来，读莎士比亚原著时怎么第一时间察觉「这个熟词可能变义了」？教你一招特别灵敏的「荒谬警报法」：当你把一个熟词的现代意思放进句子，发现整句话变得荒唐可笑、前言不搭后语，或者跟人物情绪完全拧巴（比如朱丽叶问「你在哪里」却紧接着叫他「改姓」，诗人宣称自己「阻止了天亮」，老国王自称「愚蠢又喜爱人的老头」），立刻停下来！只要现代词义讲不通，十有八九你撞上了一颗古今假朋友，翻一下页脚注释或词源，真相马上大白。",
+       "note": "荒谬警报法：熟词按现代义套进句子若显得荒唐或拧巴，优先怀疑它属于古今变义词。",
+       "pause": {
+        "t": "c",
+        "q": "在莎士比亚《暴风雨》中，精灵提到「the still-vexed Bermoothes」（百慕大群岛）。这里的 still-vexed 最准确的意思是？",
+        "o": [
+         "安静得让人心烦的百慕大",
+         "终年被风浪搅扰不息的百慕大",
+         "至今仍然在生气的百慕大",
+         "刚刚才开始刮风的百慕大"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 这里的 still 不是形容词「静止安静的」，安静和 vexed（受搅扰、动荡）连在一起会自相矛盾。",
+         "✓ 抓得很准，still 在早期现代英语副词用法里常表示「总是、一直」（always），still-vexed 即终年风浪不息。",
+         "✗ vexed 在这里指海面被风暴不断搅动，still 指「持续不断地」，并不是现代口语里的「依然生气」。",
+         "✗ still 并不表示「刚刚开始」，而是强调长年累月、无休无止的持续状态。"
+        ]
+       }
+      },
+      {
+       "say": "这一节我们揭开了第二批古今假朋友的真面目：舞台感叹记 But soft!（且慢）与 Marry!（确实）；常用词记 still（总是）、fond（愚蠢糊涂）、sad（严肃郑重）；词义大变身记 prevent（先于）、nice（细微精准）、cunning（技艺高超）、discover（揭露）和 owe（拥有）。以后读古典原著，只要打开「荒谬警报」，遇到熟词讲不通就多留一个心眼，你就能避开绝大多数阅读误区。",
+       "note": "日常高频变义词速查：soft(且慢) / marry(确实) / still(总是) / fond(愚蠢) / prevent(先于) / cunning(巧手) / discover(揭露)。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "莎士比亚《李尔王》里的名句「I am a very foolish fond old man.」中，fond 在当时的核心意思是？",
+       "o": [
+        "受人喜爱的、人见人爱的",
+        "愚蠢的、糊涂的（与前面的 foolish 同义加强）",
+        "富裕慷慨的",
+        "严厉冷酷的"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 现代英语里 fond 多指「喜爱的」，但在 1600 年它常带「糊涂、愚笨」义，和前面的 foolish 情绪完全一致。",
+        "✓ 完全正确，老李尔王在清醒后痛心自责，连用 foolish 和 fond 强调自己当初昏庸糊涂。",
+        "✗ fond 与财富或慷慨无关，且此时李尔王已经失去王位流落荒野，处境凄凉。",
+        "✗ fond 并不表示严厉冷酷，它的核心古义是「愚笨的、盲目轻信的」。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "《钦定本圣经·诗篇》里说「I prevented the dawning of the morning」，这句话最忠实于 1611 年词义的理解是？",
+       "o": [
+        "我设法阻止了清晨太阳的升起",
+        "我抢在黎明到来之前就起身了",
+        "我错过了清晨的日出",
+        "我预言了明天早上会天亮"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 凡人不可能阻止天亮，这是「荒谬警报」响起的典型信号——不能拿现代的「阻止」硬套。",
+        "✓ 非常准确，prevent 源自拉丁语「走在前面」（prae-venire），1611 年时表示「抢在……之前」。",
+        "✗ 刚好理解反了，原句强调起得比黎明还早，而不是睡过头错过了日出。",
+        "✗ prevent 强调时间上的「先于、抢先」，并不是「预言」（predict）。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "汉语古今异义（走、汤、妻子）对照英文词义演变",
+     "beats": [
+      {
+       "say": "学早期现代英语的变义词，中文母语者其实天生自带一份格外直观的参照系——那就是中学语文课本里背过的「古今异义词」！你想想，文言文里「走」不是慢悠悠地散步，而是「奔跑」（如「走马观花」「弃甲曳兵而走」）；「汤」不是喝的菜汤，而是「热水」（如「赴汤蹈火」）；「妻子」不是单指太太，而是「妻子和儿女」；「涕」不是鼻涕，而是「眼泪」。我们读古文时早就吃过望文生义的亏，知道「字还是那个字，意思却换了魂」。英语的 wherefore、presently、fond、prevent、nice，本质上和汉语的「走、汤、涕」是完完全全同一种语言规律。",
+       "note": "英文古今假朋友与中文文言古今异义完全同构：词形未变，词义却在数百年间悄然漂移。",
+       "ex": [
+        [
+         "汉语「走」（古：跑 → 今：走） ↔ 英语 presently / anon（古：立刻 → 今：一会儿）",
+         "两者都是动作或时间节奏在几百年里逐渐放慢",
+         "时间推移让许多急促的词变得舒缓"
+        ],
+        [
+         "汉语「汤」（古：热水 → 今：菜汤） ↔ 英语 prevent（古：抢先 → 今：阻止）",
+         "词义从广义或字面源头收窄、转折到了一个更具体的现代义",
+         "读古典文本必须用当时词义，不可拿现代义硬套"
+        ]
+       ]
+      },
+      {
+       "say": "更有意思的是，语言学里总结的几大词义演变方向，在中文和英文里居然如出一辙。比如「词义贬降」（pejoration）：英文的 silly 从「受祝福的纯真」一路滑向「愚蠢」，cunning 从「心灵手巧」滑向「狡猾」；中文里的「爪牙」原本指得力猛将，后来也滑向了贬义的帮凶。又比如「词义褒升」（amelioration）：英文的 nice 从「无知愚蠢」华丽转身成「美好友好」，fond 从「糊涂溺爱」升格成「喜爱」；中文里的「锻炼」原本指拷打审讯或锤炼金属，后来也升格成了积极的体能与意志磨练。看懂这套跨语言的共同规律，记变义词就不再是死记硬背，而是在看语言活生生的成长史。",
+       "note": "词义贬降（silly / cunning ↔ 爪牙）与词义褒升（nice / fond ↔ 锻炼）是中英文共享的演变规律。",
+       "ex": [
+        [
+         "词义贬降：cunning（巧手 → 狡猾）/ silly（纯洁 → 傻气）",
+         "对应汉语「爪牙」（得力干将 → 坏人帮凶）",
+         "褒义词或中性词随时代滑向负面评价"
+        ]
+       ]
+      },
+      {
+       "say": "因此，读莎士比亚和《钦定本圣经》时，最好的心态就像读《史记》或唐诗一样：遇到生僻词要查，遇到「太眼熟却怎么都读不顺」的简单词更要查！把你的中文古文阅读直觉直接迁移到英文古典阅读上——看到 wherefore 想到「何以」，看到 presently 想到「即刻」，看到 But soft! 想到「且慢」，看到 Marry! 想到「诚然」。一旦把这两套古典语感打通，英语四百年前的文字世界立刻就会变得亲切又鲜活。",
+       "note": "把读文言文「警惕古今异义」的直觉迁移到早期现代英语，熟词读不通时立刻核查古义。",
+       "ex": [
+        [
+         "But soft! / 且慢！  |  In sooth / 诚然、说实话",
+         "中英文古典舞台感叹语在语气和功能上高度呼应",
+         "用母语古文直觉辅助理解英文古义"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "下面哪一对英文变义词的演变方向，属于「词义褒升」（原本偏负面或挑剔，后来变成了正面好词）？",
+        "o": [
+         "silly（纯洁受祝福 → 愚蠢）和 cunning（技艺高超 → 狡猾）",
+         "nice（无知/挑剔 → 友好美好）和 fond（愚蠢糊涂 → 喜爱）",
+         "wherefore（为什么 → 哪里）和 anon（立刻 → 匿名）",
+         "hither（到这里 → 从这里）和 hence（从这里 → 到那里）"
+        ],
+        "a": 1,
+        "why": [
+         "✗ silly 和 cunning 都是从原本的褒义或正面评价滑向负面评价，属于「词义贬降」而不是褒升。",
+         "✓ 非常准确，nice 和 fond 在几百年间都从负面的「愚蠢/糊涂」一路逆袭成了今天温暖正面的常用褒义词。",
+         "✗ wherefore 和 anon 并没有演变成「哪里」和「匿名」，而是退出了日常口语，属于误读而非词义褒升。",
+         "✗ hither 和 hence 的空间方向并没有互相颠倒，也不涉及感情色彩的褒贬升降。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：在莎士比亚《罗密欧与朱丽叶》名句「O Romeo, Romeo, wherefore art thou Romeo?」中，wherefore 相当于现代英语里的哪一个单音节疑问词？（填 1 个英文单词，小写即可）",
+     "ans": [
+      "why",
+      "Why"
+     ],
+     "e": "wherefore 由 where（什么）+ fore（为了）构成，意思是「为了什么、为什么」（why），而不是「在哪里」（where）。回看「时间与疑问类「古今假朋友」：wherefore、anon、presently」第 2 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "rw",
+     "q": "改写：把下面这句早期现代英语台词里的三个变义词（But soft、hither、presently）替换成地道的现代英语表达：「But soft! Call the watchman hither presently.」",
+     "ans": [
+      "Wait! Call the watchman here immediately.",
+      "Hold on! Call the watchman here immediately.",
+      "Wait! Call the watchman here right now.",
+      "Hold on! Call the watchman here at once."
+     ],
+     "e": "But soft! 意为「且慢」（Wait / Hold on），hither 意为「到这里来」（here），presently 在 1600 年意为「立刻」（immediately / right now / at once）。回看「时间与疑问类「古今假朋友」：wherefore、anon、presently」第 3 段、第 5 段和「性格、感叹与日常高频变义词：soft、marry、still、fond、prevent」第 2 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把下面这句包含多个变义词的仿写台词译成自然中文（注意不要望文生义）：「Marry, sir, he is a cunning craftsman, yet he will not discover his trade to any stranger.」",
+     "ans": [
+      "确实，先生，他是一位技艺高超的工匠，但他不会向任何陌生人透露自己的手艺。",
+      "那当然，先生，他是个手艺精湛的匠人，不过他绝不会把秘诀泄露给陌生人。",
+      "真的，先生，他是一位心灵手巧的工匠，但他不会把自己的手艺透露给任何陌生人。"
+     ],
+     "e": "句首的 Marry 是感叹词「确实、那当然」；cunning 在古典语境指「技艺高超、心灵手巧」；discover 意为「揭露、透露」（reveal）。回看「性格、感叹与日常高频变义词：soft、marry、still、fond、prevent」第 2 段和第 5 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "在莎士比亚剧本里读到角色回答主人说「Anon, my lord! I will wait upon you by and by.」（仿写），这位仆人表达的意思是？",
+     "o": [
+      "大人，等我过两天有空了再来伺候您。",
+      "马上来，大人！我即刻就过去伺候您。",
+      "大人，请您匿名写信给我，我以后再回复。",
+      "大人，我绝不会过去伺候您。"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 在 1600 年前后，anon 和 by and by 都还没被拖延症拉慢成「以后」，仆人是在表示立刻响应。",
+      "✓ 精准到位，anon（at once）和 by and by（immediately）在早期现代英语里都表示「马上、即刻」。",
+      "✗ 不带句点的 anon 不是「匿名」（anonymous）的缩写，而是时间副词「立刻」。",
+      "✗ 这句答话里没有任何否定词，是顺从且迅速回应主人的呼唤。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "请写 3 句简短的早期现代英语仿写句子，并在每句后面用中文注明你用到的古今变义词在 1600 年的原义和现代常见义：第 1 句使用 wherefore 或 whither/whence；第 2 句使用 anon、presently 或 by and by 之一（体现「立刻」）；第 3 句使用 soft、marry、fond、still、prevent、cunning 或 discover 之一。",
+     "n": 3
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单检查你写的 3 个句子，确保每个变义词都用在了 1600 年的地道语境里：",
+     "checklist": [
+      "第 1 句的 wherefore 确实在问「为什么」（不是哪里），或 whither/whence 没有在前面多加 to/from",
+      "第 2 句的语境清晰体现出「立刻、马上」的紧迫感，且中文注释同时写出了古义与今义的对比",
+      "第 3 句准确使用了该词在早期现代英语里的旧义（例如 Marry 作句首感叹词、discover 表揭露秘密、cunning 表技艺高超）"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "离开本课前最后核对一次：下面四组「早期现代英语词义 → 现代常见词义」的对照中，哪一组完全准确？",
+     "o": [
+      "wherefore（哪里 → 为什么）；presently（目前 → 立刻）",
+      "wherefore（为什么 → 已退出口语）；presently（立刻 → 目前/一会儿）；fond（愚蠢糊涂 → 喜爱）",
+      "Marry（结婚 → 确实）；But soft!（温柔地 → 且慢）",
+      "cunning（狡猾 → 技艺高超）；silly（傻气 → 纯洁受祝福）"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 两组的古今方向全说反了：wherefore 古义是「为什么」，presently 古义是「立刻」。",
+      "✓ 完全正确，三个词的历史原义与现代演变方向都精准无误。",
+      "✗ Marry 作感叹词「确实」和 But soft! 作「且慢」都是早期现代英语的古义，并不是现代演变出来的新义。",
+      "✗ cunning 和 silly 都经历了「词义贬降」，原本是正面义（巧手、纯洁），后来才变成负面义，这里写反了。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文，向朋友讲清楚：为什么 presently、anon、by and by 甚至 soon 这四个原本都表示「立刻」的英文词，几百年后不约而同地都变慢了？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "大声朗读下面两句经典莎士比亚台词，边读边在心里对应出 wherefore、soft 和 fond 的 1600 年原义：O Romeo, Romeo, wherefore art thou Romeo? / I am a very foolish fond old man."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：在莎士比亚剧本里，如果一个角色突然喊「But soft! Who comes here?」，这里的 But soft! 意思是？",
+      "o": [
+       "但是这很柔软！",
+       "且慢！先别动！看谁来了？",
+       "可是他太软弱了！",
+       "请温柔一点说话！"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 看到谁走过来时说「这很柔软」完全讲不通，不能拿形容词 soft 的现代触感义硬套。",
+       "✓ 记得很牢，But soft! 是早期现代英语舞台上最常用的感叹语之一，意思是「且慢、慢着、嘘」。",
+       "✗ soft 在这里并不是评价来人的性格软弱，而是让当前对话或动作暂停的感叹词。",
+       "✗ 说话人是在提醒自己或同伴停下来注意新出现的人，并不是在要求对方温柔说话。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "《钦定本圣经》里称以扫为「a cunning hunter」，其中的 cunning 在 1611 年表达什么意思？",
+      "o": [
+       "阴险狡诈、爱耍花招的",
+       "技艺精湛、极其擅长打猎的",
+       "胆小怕事、不敢进林子的",
+       "穷困潦倒的"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 「狡猾阴险」是 cunning 后来词义贬降的结果，在 1611 年的圣经语境里这里并无贬义。",
+       "✓ 准确，cunning 原指「精通、技艺高超」，在这里是正面夸奖以扫打猎本领高强。",
+       "✗ cunning 与胆小毫无关系，原句后半句还说他是常在田野驰骋的猎人。",
+       "✗ cunning 源自古英语表示「知识、技能」的词根，与经济是否穷困无关。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "早期现代英语的「hither」和「hence」分别表示什么方向？",
+      "o": [
+       "hither = 到这里来；hence = 从这里离去",
+       "hither = 从这里离去；hence = 到这里来",
+       "hither = 到那里去；hence = 到哪里去",
+       "两者意思完全相同，都指「在这里」"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记律清晰：-ther 结尾表「往……去」（hither = to here），-nce 结尾表「从……来」（hence = from here）。",
+       "✗ 正好把两个方向记反了，记住 Come hither（过来）和 Get thee hence（离开这里）最稳妥。",
+       "✗ 「到那里去」是 thither，「到哪里去」是 whither，h- 开头的都以说话人所在的「这里」为原点。",
+       "✗ 两个词一个指向「朝这里来」，一个指向「从这里离开」，方向恰好相反。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：如果在 1600 年的戏剧台词里读到「I will discover the whole plot to the queen presently.」（仿写），这句话最准确的现代意思是？",
+      "o": [
+       "我目前正在努力调查并发现针对女王的阴谋。",
+       "我将立刻向女王揭发整个阴谋。",
+       "我打算过几天再把阴谋藏起来不让女王知道。",
+       "我发现女王目前正躲在阴谋后面。"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 这里踩中了双重假朋友陷阱：1600 年的 discover 是「揭发、暴露」，presently 是「立刻」，都不是现代义。",
+       "✓ 非常稳，同时拆穿了两颗古今假朋友：discover = reveal（揭露），presently = immediately（立刻）。",
+       "✗ discover 是去掉遮盖（揭开）而不是藏起来，presently 也是立刻而不是过几天。",
+       "✗ to the queen 是介词短语「向女王」，表明女王是听取揭发的对象，不是躲在阴谋后面的人。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "下面哪一句台词里的「Marry」是早期现代英语的感叹词，而不是动词「结婚」？",
+      "o": [
+       "He shall marry her before the summer ends.",
+       "Marry, sir, you speak the plain truth!",
+       "Will you marry my daughter this autumn?",
+       "They wish to marry in the village church."
+      ],
+      "a": 1,
+      "why": [
+       "✗ 这里的 marry 跟在助动词 shall 后面并带宾语 her，是货真价实的动词「娶、结婚」。",
+       "✓ 一眼认出，句首独立出现且后面带逗号的 Marry 源自 by Mary，是温和感叹词「确实、那当然」。",
+       "✗ 这里的 marry 放在助动词 Will 和主语 you 后面带宾语 my daughter，是普通动词「娶」。",
+       "✗ 这里的 to marry 跟在 wish 后面作不定式宾语，意思是「想要结婚」，不是感叹词。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "读古典英文原著时，怎样最有效地第一时间发现某个眼熟的简单词其实是「古今假朋友」？",
+      "o": [
+       "把所有单音节词全部跳过去不看",
+       "运用「荒谬警报」：一旦按现代词义套进句子显得荒唐或与上下文拧巴，立刻核查它在 1600 年的历史原义",
+       "凡是莎士比亚用过的词，一律按现代词义的反义词去猜",
+       "只查长度超过 10 个字母的长难词，短词不用管"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 跳过单音节词会把 soft、fond、still、owe 这些关键信息全漏掉，根本无法读懂句子。",
+       "✓ 掌握了核心阅读心法：熟词按今义讲不通，往往正是古今词义演变留下的明显线索。",
+       "✗ 古今变义有贬降、褒升、变慢、转折等多种方向，并不是简单机械地取现代词的反义词。",
+       "✗ 恰恰相反，最容易让人望文生义的古今假朋友（soft、fond、nice、still、marry）大多是极短的日常词。"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "en.9.4.6",
+   "title": "读一段莎士比亚对白",
+   "en": "Reading a Shakespeare Dialogue",
+   "goal": "综合运用本单元学过的代词四格、动词词尾、旧式否定、倒装缩略与变义词，独立精读《罗密欧与朱丽叶》阳台对白并写出赏析。",
+   "read": {
+    "title": "《罗密欧与朱丽叶》第二幕第二场（节选）— William Shakespeare, Romeo and Juliet, Act 2, Scene 2",
+    "lines": [
+     [
+      "ROMEO: But soft! What light through yonder window breaks?",
+      "罗密欧：且慢！从那边窗户透出来的是什么光？"
+     ],
+     [
+      "It is the east, and Juliet is the sun.",
+      "那是东方，而朱丽叶就是太阳。"
+     ],
+     [
+      "JULIET: O Romeo, Romeo! wherefore art thou Romeo?",
+      "朱丽叶：哦，罗密欧，罗密欧！你为什么偏偏是罗密欧？"
+     ],
+     [
+      "Deny thy father and refuse thy name;",
+      "抛弃你的父亲，拒绝你的姓氏吧；"
+     ],
+     [
+      "Or, if thou wilt not, be but sworn my love,",
+      "或者，如果你不愿意，只要发誓做我的爱人，"
+     ],
+     [
+      "And I'll no longer be a Capulet.",
+      "我就不再姓凯普莱特。"
+     ],
+     [
+      "ROMEO: [Aside] Shall I hear more, or shall I speak at this?",
+      "罗密欧：（旁白）我该继续听下去，还是现在就开口？"
+     ],
+     [
+      "JULIET: 'Tis but thy name that is my enemy;",
+      "朱丽叶：只有你的姓氏才是我的仇敌；"
+     ],
+     [
+      "Thou art thyself, though not a Montague.",
+      "哪怕你不姓蒙太古，你依然是你自己。"
+     ],
+     [
+      "What's in a name? That which we call a rose",
+      "姓名里究竟有什么？我们叫做玫瑰的东西，"
+     ],
+     [
+      "By any other name would smell as sweet;",
+      "换上任何别的名字，闻起来也一样芬芳；"
+     ],
+     [
+      "ROMEO: I take thee at thy word:",
+      "罗密欧：我照你说的办："
+     ],
+     [
+      "Call me but love, and I'll be new baptized;",
+      "只要叫我「爱人」，我就算重新受洗；"
+     ],
+     [
+      "Henceforth I never will be Romeo.",
+      "从今往后，我再也不叫罗密欧。"
+     ],
+     [
+      "JULIET: What man art thou that, thus bescreened in night,",
+      "朱丽叶：你是什么人，这样躲在夜幕掩护下，"
+     ],
+     [
+      "So stumblest on my counsel?",
+      "竟闯入了我的私密心事？"
+     ],
+     [
+      "ROMEO: By a name / I know not how to tell thee who I am.",
+      "罗密欧：用名字的话，我不知道该怎么告诉你我是谁。"
+     ],
+     [
+      "My name, dear saint, is hateful to myself, / Because it is an enemy to thee.",
+      "亲爱的圣人，连我自己都痛恨我的名字，因为它是你的仇敌。"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "id": "r1",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "回顾前五课工具箱：在台词「What man art thou that so stumblest on my counsel?」里，art 和 stumblest 分别对应现代英语的哪两个动词形式？",
+     "o": [
+      "are 和 stumble（一般现在时，配主语 you）",
+      "were 和 stumbled（一般过去时，配主语 you）",
+      "is 和 stumbles（一般现在时，配主语 he）",
+      "art（艺术）和 stumbling（现在分词）"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 反应很快，主语是单数第二人称 thou，所以 be 动词用 art（are），规则动词 stumble 加 -est 写成 stumblest。",
+      "✗ art 是一般现在时 are（过去时是 wast），stumblest 也是现在时 stumble 加 -est，都不是过去时。",
+      "✗ 主语明确是第二人称 thou，第三人称单数配的是 is 和 stumbleth/stumbles。",
+      "✗ 紧挨着主语 thou 的 art 是系动词 are，并不是名词「艺术」；stumblest 是限定动词而非现在分词。"
+     ]
+    },
+    {
+     "id": "r2",
+     "sec": "retrieve",
+     "t": "c",
+     "q": "在台词「I know not how to tell thee who I am.」里，一共体现了哪两项早期现代英语核心特征？",
+     "o": [
+      "不用助动词 do 的旧式否定（know not）+ 单数第二人称宾格（thee）",
+      "表语前置倒装 + 双重否定",
+      "动词词尾 -eth + 省去位移词 go",
+      "古今变义词 + 复数主格 ye"
+     ],
+     "a": 0,
+     "why": [
+      "✓ 抓得精准，know not 对应现代 do not know（无 do 否定），tell 后面接宾格 thee 对应现代 tell you。",
+      "✗ 句中没有把表语提到句首，也没有连用两个或以上否定词构成双重否定。",
+      "✗ 句中没有出现第三人称单数 -eth 词尾，也没有出现情态动词后省去 go 的结构。",
+      "✗ 句中所有实词都保留了现代常见义，且没有出现复数主格代词 ye。"
+     ]
+    },
+    {
+     "id": "i1",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "JULIET: 'Tis but thy name that is my enemy;",
+       "朱丽叶：只有你的姓氏才是我的仇敌；"
+      ],
+      [
+       "Thou art thyself, though not a Montague.",
+       "哪怕你不姓蒙太古，你依然是你自己。"
+      ]
+     ],
+     "q": "在这两行台词里，'Tis but 里的 but 在早期现代英语中起什么作用？",
+     "o": [
+      "表示转折连词「但是」",
+      "作副词，意思是「仅仅、不过、只是」（only / merely）",
+      "表示介词「除了……之外没有」",
+      "表示时间副词「立刻」"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 'Tis but 紧跟在句首，前面并没有需要转折的分句，这里的 but 不是连词「但是」。",
+      "✓ 非常敏锐，早期现代英语极常用 but 表示 only（仅仅、只是），'Tis but thy name 即「仅仅是你的姓氏而已」。",
+      "✗ 这里并不是排除某个选项的介词用法，而是副词修饰名词短语 thy name。",
+      "✗ 早期现代英语表示「立刻」的是 presently、anon 和 by and by，不是 but。"
+     ]
+    },
+    {
+     "id": "i2",
+     "sec": "input",
+     "t": "c",
+     "lines": [
+      [
+       "JULIET: What man art thou that, thus bescreened in night,",
+       "朱丽叶：你是什么人，这样躲在夜幕掩护下，"
+      ],
+      [
+       "So stumblest on my counsel?",
+       "竟闯入了我的私密心事？"
+      ]
+     ],
+     "q": "罗密欧突然从暗处开口答话，朱丽叶吓了一跳，质问他「So stumblest on my counsel?」。句中的 counsel 在 1600 年最贴合此处的意思是？",
+     "o": [
+      "律师团或法律顾问",
+      "私密心事、内心秘密（private thoughts / secrets）",
+      "城市议会大厅",
+      "父亲的书房"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 现代英语里 counsel 常用作「法律顾问、辩护律师」，但朱丽叶正在深夜阳台吐露少女心事，和律师毫无关系。",
+      "✓ 精准捕捉了又一颗古今假朋友：早期现代英语里 counsel 常指「私密想法、秘密」，stumble on my counsel 即「偷听/撞破了我的心事」。",
+      "✗ 表示「议会」的词拼作 council，和这里的 counsel（拼写与词义）不同。",
+      "✗ counsel 指的是心理层面的秘密与心事，而不是具体的房间或书房。"
+     ]
+    },
+    {
+     "id": "i3",
+     "sec": "input",
+     "t": "c",
+     "say": "By a name I know not how to tell thee who I am. My name, dear saint, is hateful to myself, because it is an enemy to thee.",
+     "lines": [
+      [
+       "ROMEO: By a name / I know not how to tell thee who I am.",
+       "罗密欧：用名字的话，我不知道该怎么告诉你我是谁。"
+      ],
+      [
+       "My name, dear saint, is hateful to myself, / Because it is an enemy to thee.",
+       "亲爱的圣人，连我自己都痛恨我的名字，因为它是你的仇敌。"
+      ]
+     ],
+     "q": "听完并读完罗密欧这两句回应，为什么他把介词短语 By a name 提前放到句首，紧接着才说 I know not how to tell thee who I am？",
+     "o": [
+      "因为他忘了自己姓什么，只能先随便说个介词短语拖时间",
+      "通过前置状语 By a name，直接承接朱丽叶对「姓氏」的讨厌，强调「如果非要用名字报家门，我实在不知怎么开口」",
+      "因为早期现代英语规定所有介词短语都必须写在句首",
+      "因为 By a name 是这整句话的主语"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 罗密欧清楚自己的姓氏，只是刚听见朱丽叶痛恨蒙太古这个姓，所以不愿用那个仇敌姓氏来介绍自己。",
+      "✓ 读透了语序与戏剧心理的配合：把 By a name 拎到句首聚光灯下，既接住前文「名字」的话题，又显出他的小心翼翼与机敏。",
+      "✗ 早期现代英语并没有强制介词短语放句首的硬规定，这是为强调焦点和贴合诗行节奏而做的有意选择。",
+      "✗ 介词短语 By a name 在句中作方式状语，真正的主语是后面的主格代词 I。"
+     ]
+    },
+    {
+     "id": "t1",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "五步精读法拆解《罗密欧与朱丽叶》阳台对白（上）",
+     "beats": [
+      {
+       "say": "走到本单元最后一课，是时候把前面五课装进工具箱的钥匙全部拿出来，亲手打开英语文学史上最著名的一段对白——《罗密欧与朱丽叶》第二幕第二场的阳台相会！整段选文只有短短十八行，却像一座微缩博物馆，把 thou/thee/thy/thyself、art/wilt/stumblest、know not、语序倒装、'Tis 缩略，以及 wherefore、soft、but、counsel 等变义词全装进去了。今天我们用「五步精读法」逐段拆解，让你体验第一次不用看逐字白话改写、直接读懂莎士比亚原汁原味对白的畅快感。",
+       "note": "阳台对白短短 18 行，集中复现了本单元 L1–L5 的全部早期现代英语核心现象。",
+       "ex": [
+        [
+         "第 1 步：扫代词（thou / thee / thy / thyself）",
+         "锁定人物亲疏关系与主宾格位",
+         "对应本单元第 1 课"
+        ],
+        [
+         "第 2 步：剥动词（art / wilt / stumblest）与无 do 否定（know not）",
+         "把古旧动词与否定还原成现代时态骨架",
+         "对应本单元第 2–3 课"
+        ],
+        [
+         "第 3 步：捋语序、补缩略、查假朋友（What light... breaks? / 'Tis / wherefore / soft / counsel）",
+         "把倒装捋直，把古义校回 1600 年",
+         "对应本单元第 4–5 课"
+        ]
+       ]
+      },
+      {
+       "say": "先看开场两行：罗密欧悄悄翻进凯普莱特家的果园，抬头看见楼上亮起灯光，脱口而出：But soft! What light through yonder window breaks? / It is the east, and Juliet is the sun。用工具箱一扫：But soft! 是舞台感叹词「且慢、慢着」；yonder 是古指示词「那边远处的」；What light [through yonder window] breaks? 是状语插队倒装，把介词短语挪回句尾就是 What light breaks through yonder window?。为什么要倒装？一来让 breaks 稳稳落在五步抑扬格末尾的重拍上，二来模拟罗密欧屏住呼吸、视线先扫过窗户、最后才看见光芒「破晓而出」的电影运镜感。",
+       "note": "But soft!（且慢）+ 状语插队倒装（What light [through yonder window] breaks?）营造出屏息凝望的画面感。",
+       "ex": [
+        [
+         "But soft! What light through yonder window breaks?",
+         "且慢！从那边窗户透出来的是什么光？",
+         "soft = wait/hush；yonder = over there；主谓被介词短语隔开"
+        ],
+        [
+         "It is the east, and Juliet is the sun.",
+         "那是东方，而朱丽叶就是太阳。",
+         "紧接着切换回极简现代 SVO 语序，如日出般干脆明亮"
+        ],
+        [
+         "节奏对照：But SOFT! / What LIGHT / through YON- / der WIN- / dow BREAKS?",
+         "标准五步抑扬格（10 音节），五拍轻重严丝合缝",
+         "倒装正是为了把 light、win-、breaks 精准推上重音"
+        ]
+       ]
+      },
+      {
+       "say": "接着镜头切到阳台上的朱丽叶。她以为花园里空无一人，对着夜空喃喃自语：O Romeo, Romeo! wherefore art thou Romeo? / Deny thy father and refuse thy name; / Or, if thou wilt not, be but sworn my love, / And I'll no longer be a Capulet。短短四行，四把钥匙齐上阵：wherefore = why（为什么），art = are，thou/thy 是恋人私密倾诉的单数称呼，wilt not 是不用现代缩写的「如果你不愿意」，be but sworn my love 里的 but = only（只要发誓做我的爱人）。你看，她不是在问他在哪儿，而是像个逻辑清晰的辩手一样，给两人的家族僵局提出了两个干脆的解决方案：要么你改姓，要么我改姓！",
+       "note": "朱丽叶的独白逻辑极强：wherefore(为何) + wilt not(若不愿) + but(只要)，提出两种破局方案。",
+       "ex": [
+        [
+         "O Romeo, Romeo! wherefore art thou Romeo?",
+         "哦，罗密欧，罗密欧！你为什么偏偏是罗密欧？",
+         "wherefore = why；art thou = are you"
+        ],
+        [
+         "Or, if thou wilt not, be but sworn my love,",
+         "或者，如果你不愿意，只要发誓做我的爱人，",
+         "thou wilt not = you will not；but = only（只要）"
+        ],
+        [
+         "And I'll no longer be a Capulet.",
+         "我就不再做凯普莱特家的人。",
+         "单音节缩略 I'll 贴合五步抑扬格，语气坚决果断"
+        ]
+       ]
+      },
+      {
+       "say": "接下来看全段最富哲理的四行：'Tis but thy name that is my enemy; / Thou art thyself, though not a Montague. / What's in a name? That which we call a rose / By any other name would smell as sweet。这里出现了三个值得细品的语言细节：第一，'Tis but thy name（= It is only your name），用缩略 'Tis 和副词 but 把语气收得极紧。第二，Thou art thyself（= You are yourself），把人本身和家族姓氏彻底剥离。第三，That which we call a rose 里的 That which 是早期现代英语极常用的写法，相当于现代的 What（我们叫做玫瑰的东西），而中间 again 插入了介词短语 By any other name，让句尾稳稳收在 sweet 上。",
+       "note": "That which = 现代 what；'Tis but = It is only；玫瑰比喻把「本质」与「名称」彻底剥离。",
+       "ex": [
+        [
+         "'Tis but thy name that is my enemy;",
+         "只有你的姓氏才是我的仇敌；",
+         "'Tis = It is；but = only；强调句 It is ... that ..."
+        ],
+        [
+         "Thou art thyself, though not a Montague.",
+         "哪怕不姓蒙太古，你依然是你自己。",
+         "反身代词 thyself 凸显个体独立身份"
+        ],
+        [
+         "That which we call a rose / By any other name would smell as sweet;",
+         "我们叫做玫瑰的东西，换上别的任何名字，闻起来也一样芬芳；",
+         "That which = What；By any other name 插在主语和 would smell 之间"
+        ]
+       ]
+      },
+      {
+       "say": "读完这前半段，回头看看朱丽叶为什么通篇对空气用 thou、thy、thyself，而不用礼貌的 you。因为她此时以为只有自己一个人，内心毫无社交防备，对着心上人的名字倾诉，自然用最亲密、最炽热的单数 thou。同时你也能感受到莎士比亚的高明之处：在前半段，朱丽叶虽然只有十几岁，却一边用浪漫的玫瑰意象，一边用极其严密的逻辑推演（如果 A，就 B；因为名字不是手也不是脚，所以换名不改本质）。懂了早期现代英语的骨架，你读到的就不再是模糊的爱情口号，而是一个清醒勇敢的少女在向家族世仇宣战。",
+       "note": "对空气独白全程使用 thou/thy/thyself，暴露了朱丽叶毫无防备的真情与勇气。",
+       "ex": [
+        [
+         "What's Montague? It is nor hand, nor foot,",
+         "蒙太古是什么？它既不是手，也不是脚，",
+         "早期现代英语常说 nor ... nor ...，对应现代 neither ... nor ..."
+        ],
+        [
+         "Shall I hear more, or shall I speak at this?",
+         "我该继续听下去，还是趁现在开口？",
+         "罗密欧的旁白（Aside）直接面向剧场观众，制造喜剧式的偷听张力"
+        ]
+       ]
+      },
+      {
+       "say": "读这前半段时，新手最容易在三个地方看偏。第一，看见 'Tis but thy name 和 Call me but love 里的 but，按现代习惯一律译成「但是」，结果怎么读都觉得逻辑转折莫名其妙；记住，跟在动词或系动词后面的 but 在莎剧里十有八九是 only（仅仅、只要）。第二，把 It is nor hand, nor foot 里的第一个 nor 当成印错的 neither，其实早期现代英语完全允许用 nor ... nor ... 代替 neither ... nor ...。第三，看见 That which we call a rose 被两个连在一起的代词绕晕，直接把 That which 整体打包成现代的 What 就畅通无阻了。",
+       "note": "三大高频阅读卡点：but = only；nor ... nor ... = neither ... nor ...；That which = What。",
+       "bad": [
+        [
+         "把 'Tis but thy name 译成「但它是你的名字」",
+         "译成「仅仅是你的名字而已」（'Tis but = It is only）",
+         "这里的 but 作副词修饰 thy name，意思是「仅仅、不过」，不是转折连词"
+        ],
+        [
+         "把 Call me but love 译成「叫我，但是爱」",
+         "译成「只要叫我『爱人』就好」（but = only）",
+         "but 放在动词 Call me 与宾补 love 之间，意为「仅仅、只要」"
+        ],
+        [
+         "被 That which we call a rose 里的两个代词绕晕",
+         "直接将 That which 整体理解为现代英语的 What",
+         "That which 是早期现代英语和 19 世纪文学常用的「……的东西」结构"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：刚才罗密欧那句 Shall I hear more, or shall I speak at this? 前面标着 [Aside]，在莎士比亚的舞台上，[Aside] 是什么意思？Aside 叫「旁白」，意思是角色当着台上另一个人的面、扭头直接对台下观众小声嘀咕，舞台规矩默认阳台上的朱丽叶「听不见」这句悄悄话。伊丽莎白时代的环球剧场没有麦克风，也没有暗场灯光，观众三面围着伸出式舞台站着，演员迈出一步冲观众眨眼说一句 Shall I hear more, or shall I speak at this?，全场观众都会跟着捂嘴偷笑——你读剧本时把剧场画面在脑子里放出来，台词立刻就活了。",
+       "note": "[Aside]（旁白）：角色向观众吐露心声，舞台约定台上其他人物听不见。",
+       "pause": {
+        "t": "c",
+        "q": "在朱丽叶的台词「Or, if thou wilt not, be but sworn my love」和「'Tis but thy name that is my enemy」中，两处出现的 but 共同表达什么意思？",
+        "o": [
+         "转折连词「但是、然而」",
+         "副词「仅仅、只要、不过」（only / merely）",
+         "介词「除了……以外」",
+         "动词「撞击、顶撞」"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 两处 but 都紧贴在动词或系动词后面，前面并没有需要逻辑转折的对比分句。",
+         "✓ 完全正确，be but sworn = 只要发誓，'Tis but thy name = 仅仅是你的姓氏，这是莎剧极高频的副词用法。",
+         "✗ 介词「除了」后面通常接被排除的对象，而这里两处都是强调「只需要、仅仅是」。",
+         "✗ 动词「顶撞」拼作 butt（双 t），与这里的单 t 副词 but 完全无关。"
+        ]
+       }
+      },
+      {
+       "say": "前半段精读先收个尾：通过扫代词、剥动词、捋倒装、查假朋友，我们把阳台戏最经典的独白拆得清清楚楚——But soft! 开启屏息凝望，wherefore 与玫瑰比喻撑起朱丽叶的清醒逻辑，'Tis but 与 That which 让诗行紧凑而有力量。下一节我们接着拆下半段，看罗密欧突然现身开口后，两人台词里的代词、旧式否定和词汇暗流怎么把戏剧张力推向高潮。",
+       "note": "前半段关键收获：But soft! / wherefore / 'Tis but / That which / nor...nor...。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "莎士比亚《罗密欧与朱丽叶》名句「That which we call a rose / By any other name would smell as sweet」中，That which 相当于现代英语里的哪个词？",
+       "o": [
+        "Who",
+        "What（……的东西）",
+        "Where",
+        "Why"
+       ],
+       "a": 1,
+       "why": [
+        "✗ Who 只能用来指代人，而这里指代的是后面提到的事物「玫瑰」（a rose）。",
+        "✓ 准确，That which 是早期现代英语常见搭配，整体等于现代英语的关系代词 What（我们称之为玫瑰的那种东西）。",
+        "✗ Where 指代地点，不符合句中作 call 宾语的语法位置。",
+        "✗ Why 询问原因，不能充当动词 call 的宾语以及主句 would smell 的主语。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "罗密欧在台词里说「Call me but love, and I'll be new baptized; / Henceforth I never will be Romeo.」，其中 Henceforth 的意思是？",
+       "o": [
+        "从前、很久以前",
+        "从今往后、从此以后（from now on）",
+        "在远方那里",
+        "立刻、当场"
+       ],
+       "a": 1,
+       "why": [
+        "✗ hence 指「从这里/此时出发」，forth 指「向前」，合起来指向未来而不是过去。",
+        "✓ 抓得很准，hence（从这里/此时）+ forth（向前）= 从今往后（from this time forward）。",
+        "✗ 表示「在那边远方」的是前文出现过的 yonder，而不是 hence 开头的 Henceforth。",
+        "✗ 表示「立刻」的是 anon 和 presently，Henceforth 强调的是「从此以后一直持续下去」。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "sec": "teach",
+     "t": "lecture",
+     "title": "精读下半段：现身交锋、声韵节奏与人物关系暗流",
+     "beats": [
+      {
+       "say": "现在进入选文下半段——全剧最让人心跳加速的「破壁时刻」！罗密欧再也忍不住，从暗影里一步跨出来接话：I take thee at thy word: / Call me but love, and I'll be new baptized; / Henceforth I never will be Romeo。先看代词：罗密欧开口就用了最亲密的 thee 和 thy（I take thee at thy word = 我照你的话办），说明他顺着朱丽叶刚才的真心话，直接把两人的距离拉到零！再看 new baptized（重新受洗）：在当时的宗教文化里，婴儿受洗才会获赐教名；罗密欧说「只要你叫我爱人，我就算重新受洗换名」，把爱情直接抬到了与重生同等的高度。",
+       "note": "罗密欧一开口就用 thee/thy，以「重新受洗」（new baptized）呼应朱丽叶抛弃姓氏的呼唤。",
+       "ex": [
+        [
+         "I take thee at thy word:",
+         "我照你说的办（我把你的话当真）：",
+         "take someone at one's word 至今仍是地道现代英语习语"
+        ],
+        [
+         "Call me but love, and I'll be new baptized;",
+         "只要叫我「爱人」，我就算重新受洗；",
+         "but = only；new 在早期现代英语常直接作副词（等于 newly）"
+        ],
+        [
+         "Henceforth I never will be Romeo.",
+         "从今往后，我再也不叫罗密欧。",
+         "把副词 never 放在助动词 will 之前，比 will never 语气更决绝"
+        ]
+       ]
+      },
+      {
+       "say": "紧接着，黑暗里突然冒出个陌生男人的声音，朱丽叶当然吓了一大跳！她立刻警觉地反问：What man art thou that, thus bescreened in night, / So stumblest on my counsel?。请特别留意她这里的用词细节：第一，她虽然受惊发怒，但依然用了 thou（What man art thou）和 stumblest（= stumble）——还记得第一课学的「社交密码」吗？面对深夜私闯自家花园的可疑男子，这里突然抛出的 thou 带着居高临下的戒备与质问，可不再是刚才温柔的绵绵情话了！第二，bescreened（被幕布遮蔽）加上 in night，把夜色比作屏风；第三，stumble on my counsel（撞破我的私密心事），动词 stumble 写出了一种不请自来的冒失感。",
+       "note": "朱丽叶惊问 What man art thou 里的 thou 转为戒备与质问；bescreened = 被遮蔽；counsel = 秘密心事。",
+       "ex": [
+        [
+         "What man art thou that, thus bescreened in night,",
+         "你是什么人，这样躲在夜色屏风后面，",
+         "插入分词短语 thus bescreened in night 隔开了关系代词 that 与动词 stumblest"
+        ],
+        [
+         "So stumblest on my counsel?",
+         "竟如此冒失地撞破了我的秘密心事？",
+         "stumblest 是 stumble 配 thou 的第二人称现在时；counsel = private thoughts"
+        ],
+        [
+         "现代常规语序还原：What man are you who, hidden like this in the night, stumbles upon my secrets?",
+         "捋直插入语后，主谓宾瞬间清澈",
+         "同时演练了 L1 代词、L2 词尾、L4 插入语与 L5 变义词"
+        ]
+       ]
+      },
+      {
+       "say": "面对朱丽叶的警觉质问，罗密欧的回答堪称莎士比亚最机智的情话之一：By a name / I know not how to tell thee who I am. / My name, dear saint, is hateful to myself, / Because it is an enemy to thee。用本单元学过的工具一拆：前置状语 By a name 接住前文；I know not 是第三课学的无 do 否定（= I do not know）；tell thee 和 to thee 依然坚定地用亲昵的宾格 thee，外加一个温柔又虔诚的称呼 dear saint（亲爱的圣人），瞬间把剑拔弩张的戒备融化成柔情。同时他还巧妙避开了直接说出「罗密欧」三个字，免得再次触痛她最讨厌的仇家姓氏。",
+       "note": "罗密欧用前置 By a name + 无 do 否定 I know not + 亲昵称呼 dear saint，机智化解朱丽叶的戒备。",
+       "ex": [
+        [
+         "By a name / I know not how to tell thee who I am.",
+         "用名字的话，我不知道该怎么告诉你我是谁。",
+         "know not = do not know；thee = you（宾格）"
+        ],
+        [
+         "My name, dear saint, is hateful to myself,",
+         "亲爱的圣人，连我自己都痛恨我的名字，",
+         "插入呼语 dear saint 呼应两人在舞会初见时的「朝圣者与圣像」意象"
+        ],
+        [
+         "Because it is an enemy to thee.",
+         "因为它是你的仇敌。",
+         "与前文朱丽叶的 'Tis but thy name that is my enemy 首尾精准呼应"
+        ]
+       ]
+      },
+      {
+       "say": "把全段十八行连起来看，你会发现莎士比亚对「节奏与回声」的掌控简直到了出神入化的地步。整段对白采用五步抑扬格的无韵诗（blank verse），每行大约十个音节，既没有叮当押尾韵带来的刻意做作，又保持着心跳般稳定的五拍律动。而且你注意一个舞台秘密：当朱丽叶说完 So stumblest on my counsel?（只有 7 个音节，没凑满 10 个音节），罗密欧紧接着的 By a name（3 个音节）竟然刚好把她那一行补成了完整的 10 个音节！在莎士比亚戏剧里，这种由两个角色共同拼完一行诗的技巧叫「共享诗行」（shared line），它直接告诉演员：别停顿，立刻接话，一气呵成！",
+       "note": "共享诗行（shared line）：朱丽叶的半行（7 音节）+ 罗密欧的 By a name（3 音节）= 完整十音节，提示演员无缝抢话。",
+       "ex": [
+        [
+         "JULIET: So stumblest on my counsel? (7 音节) / ROMEO: By a name (3 音节)",
+         "两人的台词拼成完整的一行五步抑扬格（10 音节）",
+         "共享诗行是莎士比亚藏在剧本里的「隐形导演指令」：紧凑接词，不要冷场"
+        ],
+        [
+         "关键词回声：name（出现 6 次）、enemy（出现 2 次）、Romeo（出现 4 次）",
+         "全段围绕「名字 vs 本人」的中心冲突层层递进",
+         "抓紧高频复现词，就能直接摸到一场戏的思想脉搏"
+        ]
+       ]
+      },
+      {
+       "say": "最后把我们这六课磨出来的「莎士比亚对白实战流程」浓缩成一张随身卡片，以后你读任何一部莎剧、弥尔顿长诗或 17 世纪英文书信都可以直接套用。第一遍通读，先看标点和对话轮次，摸清「谁在跟谁说话、发生了什么事」，遇到不懂的古词先画圈不卡死。第二遍精拆，专门处理四大结构：代词换现代（thou/thee/thy/thine）、动词剥尾巴（-est/-eth/art/hast/doth）、无 do 补回 do、倒装与缩略捋直（'tis/o'er/插队状语）。第三遍细品，查证让你觉得拧巴的古今假朋友（wherefore/soft/but/counsel），最后开口大声念一遍——你会惊讶地发现，原本像天书一样的四百年前英语，居然清晰得像电影对白一样好懂。",
+       "note": "三遍实战法：一遍抓情节大意 → 二遍拆代词/动词/无 do/倒装缩略 → 三遍查假朋友并开口朗读。",
+       "ex": [
+        [
+         "第一遍：抓情节（罗密欧偷听 → 朱丽叶叹名 → 罗密欧现身 → 朱丽叶惊问 → 罗密欧巧答）",
+         "先立住故事骨架，不被单个生词拖垮",
+         "宏观理解永远先于微观抠字"
+        ],
+        [
+         "第二、三遍：拆语言 + 听节奏",
+         "扫清所有语法和古义障碍后，朗读感受人物呼吸与停顿",
+         "从「读懂字面」跃升到「听懂戏剧」"
+        ]
+       ]
+      },
+      {
+       "say": "精读莎士比亚原著对白时，有三个很常见的阅读习惯会拖慢你的进步。第一，一碰到生词或倒装就立刻去翻全白话「现代英语改写版」，结果永远只读了改写者的句子，没练出自己直面原著的肌肉。第二，只默看、不朗读——莎士比亚写的是给演员在舞台上「喊出来」的剧本，很多你默读觉得拗口的倒装和省略，一旦按节奏念出声，重音落在关键词上，意思自己就跳出来了。第三，忽略人物说话对象的变化：同一段里对着夜空自言自语、对着观众说旁白、对着陌生人突然质问，哪怕用的都是 thou，背后的情绪温度截然不同。",
+       "note": "三大精读避坑：别过度依赖全白话改写、一定要开口朗读、紧盯说话对象与情绪切换。",
+       "bad": [
+        [
+         "遇到一句读不懂就直接放弃原文、只看现代白话改写",
+         "先用本单元五把钥匙自己拆主干，实在卡壳再对照页脚注释",
+         "白话改写会抹掉原诗的节奏、双关与人物语气层次"
+        ],
+        [
+         "全程无声默读莎士比亚剧本，把台词当成枯燥的语法题",
+         "拆清意思后至少大声朗读一遍，体会轻重音与共享诗行的呼吸感",
+         "莎剧是为耳朵和舞台写的，朗读是理解戏剧语气的捷径"
+        ],
+        [
+         "以为朱丽叶全段用 thou 表达的都是同一种温柔情绪",
+         "区分前半段对空气的深情独白 thou，与下半段发现陌生人闯入时的惊怒质问 thou",
+         "同一个代词在不同场景下可以承载完全不同的情感张力"
+        ]
+       ]
+      },
+      {
+       "say": "你可能会问：读完今天这一段，我离真正独立读完一整部莎士比亚原版剧本还有多远？答案其实比你想象的近得多！语言统计显示，现代读者读莎士比亚碰到的障碍里，超过百分之七十都来自我们这六节课刚攻克的那几件事：thou 家族、-est/-eth 与 art/hast/doth、无 do 否定与疑问、诗行倒装与缩略，再加上几十个高频古今变义词。剩下的主要是少量时代背景典故和莎士比亚天马行空的双关语与隐喻——而那些正是下一个单元《莎士比亚》要带你好好把玩的宝藏！",
+       "note": "攻克本单元五把钥匙，已经扫清了阅读莎士比亚原著绝大部分的语言形态障碍。",
+       "pause": {
+        "t": "c",
+        "q": "在选文下半段里，朱丽叶听见暗处有人搭话，质问「What man art thou that, thus bescreened in night, / So stumblest on my counsel?」，罗密欧紧接着答「By a name」。从戏剧节奏来看，这一处「7 音节 + 3 音节 = 10 音节」的设计叫做什么，起什么作用？",
+        "o": [
+         "叫「跨行连续」，要求演员在换人说话前停顿五秒钟",
+         "叫「共享诗行（shared line）」，提示演员立刻无缝接话，制造紧张紧凑的舞台互动感",
+         "叫「视觉韵」，说明两个人押上了相同的尾韵",
+         "叫「印刷脱漏」，是早期出版商把一行印断了"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 跨行连续是同一个说话人把句子从一行跨到下一行，并不要求换人前停顿五秒钟。",
+         "✓ 完全答对了，共享诗行是莎士比亚常用的舞台节奏信号，两人的半行合起来正好凑满五步抑扬格十音节，提醒演员立刻抢话。",
+         "✗ counsel 和 name 既不押音韵也不押视觉韵，这段台词本身是无韵诗（blank verse）。",
+         "✗ 共享诗行在莎士比亚成熟期剧本中俯拾皆是，是刻意为舞台表演设计的紧凑节奏，并非印错。"
+        ]
+       }
+      },
+      {
+       "say": "这一节我们走完了阳台对白的下半场：罗密欧用 thee、thy 和「重新受洗」回应深情，朱丽叶用戒备的 What man art thou 和 counsel 展现惊怒与机敏，罗密欧再用 By a name 前置、无 do 否定 I know not 与共享诗行顺滑化解僵局。掌握了「通读情节 → 拆解四类古法 → 查假朋友并开口朗读」这套实战流程，你就正式拿到了推开早期现代英语经典大门的钥匙。下一个单元，我们一起走进莎士比亚最精彩的独白与双关世界。",
+       "note": "本单元通关：你已具备直接精读早期现代英语经典原著对白的核心语法与词汇工具箱。"
+      }
+     ],
+     "check": [
+      {
+       "t": "c",
+       "q": "对比选文中朱丽叶的两句台词：前半句「O Romeo, Romeo! wherefore art thou Romeo?」和后半句「What man art thou that... so stumblest on my counsel?」，两处都用了 thou，它们的情绪色彩有什么区别？",
+       "o": [
+        "两处都是极度恭敬的宫廷敬称",
+        "前半句是以为独处时对爱人的深情倾诉；后半句是发现陌生人私闯花园时的惊怒与居高临下的质问",
+        "前半句是愤怒责骂，后半句是温柔道歉",
+        "前半句指代多个人，后半句只指代一个人"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 在早期现代英语中 you 才是礼貌敬称，thou 并不用来表达宫廷式的客套恭敬。",
+        "✓ 体会得极细腻，同样的单数 thou，在爱意倾诉与突然遇袭两种情境下，分别释放出亲密和压迫两种截然不同的温度。",
+        "✗ 前半句充满爱慕与无奈，后半句才是被吓到后的警惕质问，把两者的情绪顺序说反了。",
+        "✗ thou 永远只指代单数「你」，两处都是对着单个对象说话，不涉及复数。"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "在罗密欧的台词「Call me but love, and I'll be new baptized; / Henceforth I never will be Romeo.」中，new 在这里充当什么成分，整句是什么意思？",
+       "o": [
+        "new 是名词「新闻」，意思是「我会变成受洗的新闻」",
+        "new 作副词（相当于现代 newly，重新），意思是「只要叫我爱人，我就算重新受洗，从此再也不叫罗密欧」",
+        "new 是动词「更新」，意思是「我会更新我的名字」",
+        "new 修饰 love，意思是「叫我一段新恋情」"
+       ],
+       "a": 1,
+       "why": [
+        "✗ 表示「新闻」的词是带 s 的 news，而且与后面的过去分词 baptized 语法上也接不上。",
+        "✓ 完全正确，早期现代英语常把形容词直接用作副词修饰分词（new baptized = newly baptized），呼应抛弃仇家姓氏的誓言。",
+        "✗ new 在英语里不是动词，这句的主动谓语是 will be baptized 的被动结构。",
+        "✗ new 紧贴在 baptized 前面且位于连词 and 之后，在语法上修饰 baptized 而不是前半句的 love。"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "sec": "teach",
+     "t": "lecture",
+     "kind": "contrast",
+     "title": "对照阅读：莎士比亚原版台词 vs 现代英语白话改写",
+     "beats": [
+      {
+       "say": "很多人在书店见过左右对照的「现代白话版莎士比亚」（左边印原文，右边印现代英语翻译）。把今天这段阳台对白的原版和现代白话改写并排摆在桌上，你就能一眼看出为什么我们费工夫学早期现代英语，而不是直接看现代改写版。你看原文：But soft! What light through yonder window breaks? / It is the east, and Juliet is the sun. 改成现代大白话就成了：Wait! What light is coming through that window over there? That window is the east, and Juliet is the sun. 意思确实一点没丢，可原来那种屏住呼吸的节奏、十个音节的整齐律动，还有 breaks 一词带来的「破晓而出」的迸发感，在现代改写里几乎全被稀释光了。",
+       "note": "现代白话改写能保住字面意思，却会丢失原诗的五步抑扬格节奏、倒装焦点与凝练爆发力。",
+       "ex": [
+        [
+         "原文：'Tis but thy name that is my enemy; / Thou art thyself, though not a Montague.",
+         "现代改写：It is only your name that is my enemy. You are still yourself even if you are not a Montague.",
+         "原文 16 个词干净利落如刀刻，现代改写膨胀到 21 个词，锐度大减"
+        ],
+        [
+         "原文：By a name / I know not how to tell thee who I am.",
+         "现代改写：I don't know how to tell you who I am by using a name.",
+         "原文把 By a name 推到句首并构成共享诗行，改写后戏剧抢话的紧迫感消失"
+        ]
+       ]
+      },
+      {
+       "say": "再看情感温度的流失。现代英语只有一个万能的 you，所以不管朱丽叶是对着夜空温柔喊 wherefore art thou Romeo，还是惊慌质问 What man art thou，现代白话版统统只能印成 you，人物之间那层微妙的亲疏和突然翻脸的戒备感，在字面上完全看不出来。同样，罗密欧把 never 提前说成 Henceforth I never will be Romeo，比现代的 From now on I will never be Romeo 多出一股孤注一掷的决绝。读原版就像听现场交响乐，看现代改写版则像看乐谱的文字简介——简介能帮你快速入场，但真正动人的音乐只在原文里。",
+       "note": "现代英语单一代词 you 抹平了 thou/you 的情感温度，也冲淡了原诗语序的决绝气势。",
+       "ex": [
+        [
+         "原文：Henceforth I never will be Romeo.",
+         "现代改写：From now on, I will never be Romeo.",
+         "never 压在助动词 will 前，重音直接砸在否定词上"
+        ]
+       ]
+      },
+      {
+       "say": "当然，这并不是说现代注释和参考译文一点用也没有。最聪明的读法是「原文为主，注释为拐杖」：自己先拿本单元的五把钥匙（代词、动词、无 do、倒装缩略、变义词）把原文拆一遍，遇到确实卡住的典故或生僻词，再瞄一眼页脚注释或中文译文确认，确认完立刻把眼睛拉回莎士比亚的英文原句，再大声念一遍。坚持用这个方法读上两三场戏，你的大脑就会自动建立起早期现代英语的语感频道，到时候真正甩掉拐杖直读原著，那种成就感无可替代。",
+       "note": "最佳读法：以原文为主、以注释为拐杖，查完立刻回到原句朗读，逐步养成直读语感。",
+       "ex": [
+        [
+         "阅读闭环：原文自拆 → 注释校对卡点 → 回到原文朗读",
+         "既不被生词卡死，又完整保留莎士比亚的声韵与情感",
+         "适合从《罗密欧与朱丽叶》《麦克白》等经典名场开始实践"
+        ]
+       ],
+       "pause": {
+        "t": "c",
+        "q": "对比原文「'Tis but thy name that is my enemy」与现代白话改写「It is only your name that is my enemy」，下面哪一项评价最中肯？",
+        "o": [
+         "现代改写版比原文意思更丰富，完全可以取代原文",
+         "现代改写版有助于快速核对字面意思，但原文通过 'Tis、but 和 thy 保留了紧凑的五步抑扬格拍子与亲密语气",
+         "原文语法有严重错误，现代改写版修正了莎士比亚的病句",
+         "两句话的音节数和节奏感完全一模一样"
+        ],
+        "a": 1,
+        "why": [
+         "✗ 现代改写版只是做了字面解释，并没有增加思想深度，反而稀释了原诗的节奏与语气张力。",
+         "✓ 评价精准客观：改写版适合做辅助拐杖，而原诗的声韵节奏与代词温度只有读原文才能真正体验。",
+         "✗ 'Tis、but 和 thy 在 1600 年前后都是完全规范的早期现代英语，绝不是语法病句。",
+         "✗ 原文 'Tis but thy name 紧凑凝练，而改写版把 'Tis 拆成 It is、but 换成两音节 only，音节数明显变多。"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "sec": "practice",
+     "t": "f",
+     "q": "填空：补全《罗密欧与朱丽叶》阳台对白里的经典原句（注意无 do 否定与单数宾格）：「By a name I ____ ____ how to tell ____ who I am.」（依次填入三个英文单词，中间用空格隔开）。",
+     "ans": [
+      "know not thee"
+     ],
+     "e": "这里同时考查了不用助动词 do 的旧式否定（know not = do not know）以及单数第二人称宾格 thee（tell thee = tell you）。回看「精读下半段：现身交锋、声韵节奏与人物关系暗流」第 3 段。"
+    },
+    {
+     "id": "p2",
+     "sec": "practice",
+     "t": "dict",
+     "say": "O Romeo, Romeo! wherefore art thou Romeo? Deny thy father and refuse thy name.",
+     "q": "听写：听下面这句朱丽叶的经典台词，准确拼写出完整的英文原句（注意 wherefore、art、thou 和 thy 的拼写）。",
+     "ans": [
+      "O Romeo, Romeo! wherefore art thou Romeo? Deny thy father and refuse thy name.",
+      "O Romeo, Romeo, wherefore art thou Romeo? Deny thy father and refuse thy name."
+     ],
+     "e": "重点核对古今假朋友 wherefore（为什么）、be 动词配 thou 的 art、主格 thou 与辅音前物主代词 thy 的准确拼写。回看「五步精读法拆解《罗密欧与朱丽叶》阳台对白（上）」第 3 段。"
+    },
+    {
+     "id": "p3",
+     "sec": "practice",
+     "t": "tr",
+     "q": "翻译：把选文里罗密欧现身后的两句台词译成自然、有舞台感的中文：「I take thee at thy word: / Call me but love, and I'll be new baptized; / Henceforth I never will be Romeo.」",
+     "ans": [
+      "我照你说的办：只要叫我爱人，我就算重新受洗；从今往后，我再也不叫罗密欧。",
+      "我把你的话当真：只要叫我「爱人」，我就重新受洗；从此以后，我绝不再做罗密欧。",
+      "我照你的话办：只要称我为爱人，我就算重新受洗；从今往后，我永不再叫罗密欧。"
+     ],
+     "e": "注意把 Call me but love 中的 but 译成「只要」（only），new baptized 译成「重新受洗」，Henceforth 译成「从今往后」。回看「精读下半段：现身交锋、声韵节奏与人物关系暗流」第 1 段。"
+    },
+    {
+     "id": "p4",
+     "sec": "practice",
+     "t": "c",
+     "q": "在选文最后两行「My name, dear saint, is hateful to myself, / Because it is an enemy to thee.」中，下面哪一项赏析最准确？",
+     "o": [
+      "罗密欧故意用第三人称疏远朱丽叶，表示两人无法在一起",
+      "罗密欧以 dear saint（亲爱的圣人）和宾格 thee 表达深情与虔诚，并用 enemy to thee 精准呼应朱丽叶前文的 'Tis but thy name that is my enemy",
+      "罗密欧说自己恨朱丽叶的名字，因为凯普莱特家族是他的敌人",
+      "这两行使用了不用 do 的旧式疑问句"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 罗密欧不仅没有疏远朱丽叶，反而用 dear saint 和亲密宾格 thee 进一步拉近了两人的情感距离。",
+      "✓ 赏析非常到位，既抓住了称呼里的虔诚爱意，又看出了他巧妙回扣朱丽叶前文关键词 enemy 的呼应技巧。",
+      "✗ 主语明确是 My name（我自己的名字），罗密欧痛恨的是自己的姓氏，不是朱丽叶的名字。",
+      "✗ 这两行是带句号的陈述句，使用的是系动词 is，并没有出现不用 do 的旧式疑问句。"
+     ]
+    },
+    {
+     "id": "o1",
+     "sec": "output",
+     "t": "write",
+     "q": "完成下面两项综合输出任务（总字数不少于 300 词以上的英文，或按题要求结合英文原句引用完成 300 词以上英文赏析）：\n1. 请用英文写一篇 300 词以上的短评，赏析本课节选的《罗密欧与朱丽叶》阳台对白（Act 2, Scene 2）。文章须涵盖三个方面：（1）挑出至少 3 处具体的早期现代英语语言特征（如 thou/thee/thy、art/stumblest、I know not、语序倒装、'Tis 或 wherefore/soft/but/counsel），结合原句说明它们怎么还原成现代英语；（2）分析台词里的代词或语序如何服务于人物情绪与舞台节奏（例如朱丽叶前后两次用 thou 的不同温度，或共享诗行）；（3）谈谈读莎士比亚原版台词与看现代白话改写相比，给你带来了什么不同的体验。\n2. 挑出选文中你最喜欢的 2 行原句，先写出你的现代英语改写，再写 1–2 句英文点评为什么原句更有感染力。",
+     "n": 2
+    },
+    {
+     "id": "o2",
+     "sec": "output",
+     "t": "revise",
+     "of": "o1",
+     "q": "对照下面 3 条清单自查你完成的英文短评与原句改写，修订任何语法或引用细节：",
+     "checklist": [
+      "第 1 项英文短评达到 300 词以上，且准确引用了选文里的至少 3 处早期现代英语特征（没有把 wherefore、but、counsel 或 art 讲错）",
+      "第 1 项不仅做了语法还原，还具体分析了至少 1 处语言形式如何推动戏剧情绪或舞台节奏",
+      "第 2 项的现代英语改写准确无误，且点评清晰指出了原诗在节奏、凝练度或语气上的独特优势"
+     ]
+    },
+    {
+     "id": "e1",
+     "sec": "exit",
+     "t": "c",
+     "q": "结束《早期现代英语》整个单元前，最后确认一次：下面哪一项完整概括了我们在这六课里建立的「莎士比亚原著解码工具箱」？",
+     "o": [
+      "只需要记住 thou = you 就足够读懂所有 16–17 世纪英语文学",
+      "代词四格与亲疏切换（thou/thee/thy/thine vs you）+ 动词词尾与高频不规则词（-est/-eth、art/hast/doth）+ 无 do 否定疑问 + 倒装与缩略省略 + 古今变义假朋友",
+      "把所有早期现代英语当成现代英语语法错误逐一修改即可",
+      "早期现代英语只能用来默读，不适合大声朗读"
+     ],
+     "a": 1,
+     "why": [
+      "✗ 光认识 thou 远远不够，遇到动词词尾、无 do 句型、倒装缩略和古今变义词时依然会频繁卡壳。",
+      "✓ 非常完整，这五大模块正是本单元 L1–L5 搭建、并在今天 L6 实战验证过的全套解码工具。",
+      "✗ 这些都是 16–17 世纪完全合乎当时规范的语言体系，并不是可以随意判定为病句的错误。",
+      "✗ 莎士比亚的戏剧和诗歌本就是为声音和舞台创作的，大声朗读反而最能帮助理解重音与情绪。"
+     ]
+    },
+    {
+     "id": "e2",
+     "sec": "exit",
+     "t": "free",
+     "q": "用 2–3 句中文回顾一下：读完今天这 18 行《罗密欧与朱丽叶》原版对白，本单元哪一把「钥匙」（代词、动词、无 do、倒装缩略、还是变义词）帮你解开了最大的困惑？"
+    },
+    {
+     "id": "e3",
+     "sec": "exit",
+     "t": "free",
+     "mode": "speak",
+     "q": "带着舞台表演的感觉，大声朗读选文中最经典的一问一答，注意共享诗行的紧凑衔接与情感转换：JULIET: What man art thou that, thus bescreened in night, / So stumblest on my counsel? — ROMEO: By a name / I know not how to tell thee who I am. / My name, dear saint, is hateful to myself, / Because it is an enemy to thee."
+    }
+   ],
+   "review": {
+    "d1": [
+     {
+      "t": "c",
+      "q": "隔天回忆：在《罗密欧与朱丽叶》台词「'Tis but thy name that is my enemy」和「Call me but love」中，but 的意思是？",
+      "o": [
+       "但是、然而（转折连词）",
+       "仅仅、只要、不过（only / merely）",
+       "除了……之外（介词）",
+       "立刻、马上（副词）"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 两处 but 都紧贴在系动词或动词后面，并没有构成前后转折关系，不是现代常用的转折连词。",
+       "✓ 记得很准，早期现代英语里 but 极常作副词表示 only（仅仅、只要），这是读莎剧的高频考点。",
+       "✗ 这里不是用来排除某一特例的介词用法，而是限定范围的副词「仅仅、只要」。",
+       "✗ 早期现代英语表示「立刻」的是 anon、presently 和 by and by，不是 but。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "选文中朱丽叶质问罗密欧「So stumblest on my counsel?」，这里的 counsel 指的是？",
+      "o": [
+       "法庭上的辩护律师",
+       "私密心事与内心秘密",
+       "市政议会的会议",
+       "花园里的围墙"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 现代英语里 counsel 常指法律顾问，但放进深夜阳台倾吐恋情的场景里显然不合情理。",
+       "✓ 准确，在早期现代英语里 counsel 常指「私密想法、秘密」，stumble on my counsel 即撞破了我的心事。",
+       "✗ 表示「议会」的词拼作 council，和这里带 s 的 counsel 拼写与含义都不一样。",
+       "✗ counsel 指的是抽象的内心秘密，并不是具体的花园围墙或建筑。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "选文中「That which we call a rose」里的 That which，相当于现代英语里的哪一个词？",
+      "o": [
+       "Who",
+       "What",
+       "Where",
+       "When"
+      ],
+      "a": 1,
+      "why": [
+       "✗ Who 用于指代人，而这里指代的是事物「玫瑰」（a rose），不能用 Who 替换。",
+       "✓ 记得很牢，早期现代英语常用的 That which（那件……的东西），整体就对应现代英语的 What。",
+       "✗ Where 用于指代地点，无法充当动词 call 的宾语和后面 would smell 的主语。",
+       "✗ When 用于指代时间，同样不符合句中作名词性主语从句的语法功能。"
+      ]
+     }
+    ],
+    "w1": [
+     {
+      "t": "c",
+      "q": "一周后复盘：莎士比亚在阳台对白里把朱丽叶的 7 音节问句和罗密欧的 3 音节答句「By a name」拼成一整行 10 音节，这种技巧叫什么？",
+      "o": [
+       "共享诗行（shared line），提示两位演员紧密衔接、无缝抢话",
+       "押韵对句（rhyming couplet），用来给整场戏画句号",
+       "视觉韵（eye rhyme），为了字面上看起来对称",
+       "双重否定（double negation），用来加强拒绝语气"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 记性很好，共享诗行是莎士比亚藏在格律里的舞台调度指令，用来制造紧张紧凑的对话节奏。",
+       "✗ 押韵对句是两行押尾韵的完整诗句，常用于场尾收束，并不是两人共拼一行十音节。",
+       "✗ 视觉韵是行尾两词拼写相似而读音不同的现象，和两人共拼十音节节奏无关。",
+       "✗ 双重否定是句中叠加否定词的语法现象，与共享诗行的音节排布属于不同维度。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "在罗密欧的台词「Henceforth I never will be Romeo.」中，Henceforth 由 hence 和 forth 组合而成，意思是？",
+      "o": [
+       "从今往后、从此以后（from now on）",
+       "从前、往日里",
+       "往这里来",
+       "不知从何处来"
+      ],
+      "a": 0,
+      "why": [
+       "✓ 准确，hence（从此处/此时）加上 forth（向前），合起来就是「从今往后」。",
+       "✗ forth 表示向前推进，因此 Henceforth 指向的是从现在开始的未来，而不是过去。",
+       "✗ 表示「到这里来」的是 hither，与以 hence 开头的 Henceforth 方向相反。",
+       "✗ 表示「从哪里来」的是疑问词 whence，而不是表时间起点的 Henceforth。"
+      ]
+     },
+     {
+      "t": "c",
+      "q": "为什么我们在学完本单元后，仍然提倡「以莎士比亚原文为主，现代白话注释为拐杖」，而不是只看现代英语改写版？",
+      "o": [
+       "因为现代英语改写版全都把剧情改错了",
+       "因为现代改写版只能传达字面大意，会丢失原诗的五步抑扬格节奏、thou/you 情感温度、倒装焦点和共享诗行的戏剧张力",
+       "因为现代英语里已经没有 rose 和 enemy 这些词了",
+       "因为早期现代英语比现代英语语法更简单，完全不需要注释"
+      ],
+      "a": 1,
+      "why": [
+       "✗ 正规的现代白话改写版通常能准确传达基本情节，问题不在于改错剧情，而在于丢失文学与舞台质感。",
+       "✓ 非常通透，原著的韵律、称呼温度和语序聚光灯才是莎士比亚真正迷人的地方，注释只是帮我们走进原文的桥梁。",
+       "✗ rose 和 enemy 至今仍是现代英语里极常用的基础词汇，并没有消失。",
+       "✗ 早期现代英语在词尾、无 do 结构和古今变义词上对现代读者仍有门槛，适度借助注释是明智的阅读策略。"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

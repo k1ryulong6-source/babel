@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The menu of the app's icon (long press): see BackupActivity -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="backup" android:icon="@drawable/ic_backup" android:shortcutShortLabel="@string/backup" android:shortcutLongLabel="@string/backup">
+        <intent android:action="com.babel.tower.BACKUP" android:targetPackage="com.babel.tower" android:targetClass="com.babel.tower.BackupActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="restore" android:icon="@drawable/ic_restore" android:shortcutShortLabel="@string/restore" android:shortcutLongLabel="@string/restore">
+        <intent android:action="com.babel.tower.RESTORE" android:targetPackage="com.babel.tower" android:targetClass="com.babel.tower.BackupActivity" />
+    </shortcut>
+</shortcuts>
